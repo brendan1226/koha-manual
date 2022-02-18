@@ -742,8 +742,8 @@ fields should be entered for new items:
 
 -  o - Full call number
 
-   -  If you'd like you can use the `call number browser
-      plugin <#cnbrowseplugin>`__ for this field. If it's enabled you'll
+   -  If you'd like you can use the value builder plugin 'call number browser' (cn_browser.pl)
+      for this field. If it's enabled you'll
       see a ... to the right of the field. When clicked that will open a
       call number browser window if the row is highlighted in Red then
       the call number is in use, if there is a thin Green line instead
