@@ -2387,7 +2387,9 @@
 .. |image1517| image:: images/circ/koctsent.png
 				:alt: A screenshot of successfully sent records through KOCT
 .. |image1518| image:: images/cataloging/cn_browser_value_builder.png
+                :alt: Signaturenbrowser in Unterfeld o von Feld 952 anschließen
 .. |image1519| image:: images/cataloging/cn_browser_value_builder_eng.png
+                :alt: Activating call numbers browser in subfield o of field 952
 .. |addauthvalue| image:: images/cataloging/addauthvalue.png
 				:alt: Adding a new authorized value from cataloguing
 .. |batchextendselection| image:: images/tools/batchextend/batchextendselection.png
