@@ -5,30 +5,21 @@
 Cataloguing plugins (value builders)
 ====================================
 
-With value builders you can enhance your cataloguing with additional features like ...
+With value builders you can enhance your cataloguing with additional features like validation, link creation, auto-generation of numbers etc.
 
-A value builder is a perl script that is linked via a MARC framework to a certain subfield in biblios, authorities or items.
-
-
-
-value builders = Katalogisierungsplugins
-− Perlskripte, die über die MARC-Frameworks mit Unterfeldern in Titel-, Norm- und
-Exemplardaten verknüpft werden
-− Realisierung von Zusatzfunktionen, wie
-− Ausfüllhilfen
-− Validierung
-− Erstellen von Verknüpfungen
-− Nummern- und Wertegenerierung
-
-− Nicht: `Koha-Plugins` --> LINK!!!
-
+A value builder is a perl script that, within a MARC framework, is linked to a certain subfield in biblios, authorities or items. Cataloguing plugins are not to be confused with :ref:`plugins.rst <Koha plugins>`
 
 .. _setup-valuebuilder-label:
 
 Set up
 -------------------------
+To use a value builder in your MARC framework, navigate to Administration - MARC bibliographic framework and to the MARC structure of the desired framework.
+Search for or browse to a field, and choose Edit subfields from its Actions menu. Go to the subfield's tab, and choose the relevant entry from the drop down list at "plugin".
 
-To use a value builder in your MARC framework you navigate to the subfield structure of the field and choose the relevant entry from the drop down list at "plugin"
+Example
+--------------------------
+
+Adding the call number browser to the items editor
 
 cn_browser.pl
 − Kann mit 952$o (Signatur)
