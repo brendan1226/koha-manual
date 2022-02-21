@@ -2386,6 +2386,7 @@
 				:alt: A screenshot of the KOCT Checkout section
 .. |image1517| image:: images/circ/koctsent.png
 				:alt: A screenshot of successfully sent records through KOCT
+.. |image1518| image:: images/cataloging/cn_browser_value_builder.png
 .. |addauthvalue| image:: images/cataloging/addauthvalue.png
 				:alt: Adding a new authorized value from cataloguing
 .. |batchextendselection| image:: images/tools/batchextend/batchextendselection.png
