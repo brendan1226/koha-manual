@@ -19,11 +19,11 @@ Search for or browse to a field, and choose Edit subfields from its Actions menu
 Example
 --------------------------
 
-Adding the call number browser to the items editor
+Adding the call number browser to the items editor:
 
-cn_browser.pl
-− Kann mit 952$o (Signatur)
-verknüpft werden
-− Browserfenster zeigt, ob
-Signatur bereits vergeben
-wurde und für welche Titel
+#. In your MARC framework, go to field 952 and edit subfield o.
+#. Choose cn_browser.pl from the "plugin"-List.
+#. Save your changes.
+
+|image1518|
+
