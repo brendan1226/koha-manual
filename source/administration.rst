@@ -2978,8 +2978,7 @@ constraints and Other options.
    -  Thesaurus: means that the value is not free text, but must be searched in
       the authority/thesaurus of the selected category
 
-   -  Plugin: means the value is calculated or managed by a plugin. Plugins
-      can do almost anything.
+   -  Plugin: means the value is calculated or managed by a :ref:`cataloguing plugin <valuebuilder.rst>` Cataloguing plugins, or value builders, can do almost anything.
 
       -  Examples:
 
