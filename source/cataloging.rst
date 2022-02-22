@@ -742,7 +742,7 @@ fields should be entered for new items:
 
 -  o - Full call number
 
-   -  If you'd like you can use the value builder plugin 'call number browser' (cn_browser.pl)
+   -  If you'd like you can use the :ref:`cataloguing plugin <valuebuilder-label>` 'call number browser' (cn_browser.pl)
       for this field. If it's enabled you'll
       see a ... to the right of the field. When clicked that will open a
       call number browser window if the row is highlighted in Red then
