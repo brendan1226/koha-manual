@@ -13,7 +13,7 @@ A value builder is a perl script that, within a MARC framework, is linked to a c
 
 Set up
 -------------------------
-To use a value builder in your MARC framework, navigate to Administration - MARC bibliographic framework and to the MARC structure of the desired framework.
+To use a value builder in your MARC framework, navigate to Administration -> MARC bibliographic framework and then to the MARC structure of the desired framework.
 Search for or browse to a field, and choose Edit subfields from its Actions menu. Go to the subfield's tab, and choose the relevant entry from the drop down list at "plugin".
 
 Example
