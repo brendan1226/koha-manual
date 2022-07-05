@@ -492,3 +492,25 @@ The staff interface should now appear
 
 .. seealso::
   For more information about how to use the staff interface, please visit `<https://koha-community.org/documentation/>`_
+
+.. _advanced-configurations-label:
+
+Advanced configurations
+=======================
+
+VirtualHost overrides
+_____________________
+
+Koha allows for the override of some system settings at a VirtualHost level.
+
+OPAC_BRANCH_DEFAULT
+~~~~~~~~~~~~~~~~~~~
+
+The `OPAC_BRANCH_DEFAULT` directive can be used to specify the default branch for anonymous users of the OPAC.
+
+.. code-block:: apache
+
+  SetEnv OPAC_BRANCH_DEFAULT "CPL"
+  RequestHeader add X-Koha-SetEnv "OPAC_BRANCH_DEFAULT CPL"
+
+Note: This override affects which `News` and `HTML Customisation` blocks a user will see prior to logging in to the OPAC.

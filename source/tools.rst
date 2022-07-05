@@ -3823,6 +3823,11 @@ receipt:
 
    -  Library: choose the library for which this news item will be shown
 
+      - Prior to end users logging in to the OPAC only new items listed to
+        appear for 'All libraries' will display unless your system administrator
+        has configured an 'OPAC_BRANCH_DEFAULT' override in virtual host
+        configuration. See :ref:`installation <advanced-configurations-label>` for details.
+
    -  Publication date: use the publication date field to control from which 
       date your news item appears
 
@@ -3922,6 +3927,11 @@ To add content to the OPAC:
          photocopies or scans of articles or chapters
 
    -  Library: choose the library for which this content will be shown
+
+      - Prior to end users logging in to the OPAC only content blocks listed to
+        appear for 'All libraries' will display unless your system administrator
+        has configured an 'OPAC_BRANCH_DEFAULT' override in virtual host
+        configuration.
 
    -  Publication date: use the publication date field to control from which 
       date your content appears
