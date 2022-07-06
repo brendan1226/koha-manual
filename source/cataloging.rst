@@ -194,6 +194,12 @@ cataloging
    warned before saving
 
    |image641|
+   
+   .. Note::
+     
+      To find possible duplicates, the system searches for the ISBN, and 
+      if there is not ISBN, it searches for the same combination of title 
+      and author.
 
 .. _advanced-editor-cataloging-label:
 
