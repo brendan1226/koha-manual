@@ -410,7 +410,7 @@ title, it is not physically separated from the host item.  Learn more
 about Analytics in Chapter 13 of AACR2.
 
 If you would like to catalog analytic records there are two options. One
-is to use the :ref:`Easy Analytics` funtion; the
+is to use the :ref:`Easy Analytics` function; the
 other is the :ref:`Analytics enhanced workflow <analytics-enhanced-workflow-label>`.
 
 .. _easy-analytics-label:
@@ -491,7 +491,7 @@ the 773 field filled in properly to complete the link once the record is saved.
 
 The 'Show analytics' link from the host record will now use the hosts record 
 control number (001) to search for all records on the system of the type 
-'mongragphic component part' or 'serial component part' (Leader position 7) 
+'monographic component part' or 'serial component part' (Leader position 7) 
 with a 773 subfield w that contains the hosts record control number.
 
 .. _editing-analytics-label:
@@ -776,7 +776,7 @@ save until the required fields are filled in.
 You can add a new authorized value directly from the add and edit item screen for any fields that are linked 
 to authorized value categories such as Shelving location (subfield$c) or Collection code (subfield$8).  
 
--  Start to type the authorised value description, if a match is not found you will see the option '(Select to create)'.  
+-  Start to type the authorized value description, if a match is not found you will see the option '(Select to create)'.  
 
 -  Click on this option to display a pop-up window where you can create you new authorized value.  
 
@@ -2510,7 +2510,7 @@ Values
 -  The price must be digits, with a period as the decimal, with no currency 
    symbols (e.g. 24.95)
    
--  The field in the database limits to two decimal points (e.g. 24.95 is ok but 
+-  The field in the database limits to two decimal points (e.g. 24.95 is OK but 
    24.94875 is not)
 
 Display 
@@ -3038,7 +3038,7 @@ Values
 -  The price must be digits, with a period as the decimal, with no currency 
    symbols (e.g. 24.95)
   
--  The field in the database limits to two decimal points (e.g. 24.95 is ok but 
+-  The field in the database limits to two decimal points (e.g. 24.95 is OK but 
    24.94875 is not)
 
 Display 
