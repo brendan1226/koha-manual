@@ -1724,10 +1724,43 @@ item types to apply the rules to
    using the :ref:`ArticleRequests` system preference and configure the form 
    using the other related preferences.
 
--  Finally, if you :ref:`charge a rental fee for the item type <adding-item-types-label>` 
+-  If you :ref:`charge a rental fee for the item type <adding-item-types-label>`
    and want to give this specific patron category a discount on that fee,
    enter the percentage discount (without the % symbol) in the 'Rental
    discount' field
+
+-  If the :ref:`UseRecalls` system preference is enabled, you will have several
+   options to control recalls.
+
+   -  Recalls allowed (total): enter the number of current recalls a patron of
+      this category can have on items or records of this item type.
+
+   -  Recalls per record (count): enter the number of current recalls a patron
+      of this category can have on any one record of this item type.
+
+   -  On shelf recalls allowed: choose if patrons can recall items on records
+      that have available items
+
+      -  If any unavailable: if a record has more than one item and at least
+         one is unavailable, the patron will be able to recall items from this
+         record
+
+      -  If all unavailable: all items of a record must be unavailable in order
+         for a patron to recall an item from this record
+
+   -  Recall due date interval (day): enter the number of days a patron has to
+      return an item that has been recalled
+
+   -  Recall overdue fine amount: enter the fine amount a patron will be
+      charged if they don't return the recalled item by the due date
+
+   -  Recall pickup period: enter the number of days a patron has to come pick
+      up the item they have recalled, once it has been marked as awaiting pickup.
+
+      .. Note::
+
+         This value supercedes the value in the :ref:`RecallsMaxPickUpDelay`
+         system preference.
 
 When finished, click 'Save' to save your changes. To modify a rule,
 simply click the 'Edit' button either at the beginning or at the end of the row.
