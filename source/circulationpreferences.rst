@@ -3908,6 +3908,56 @@ Description:
 -  You can configure which ILL notices should be sent to staff.  More details can be found 
    in the :ref:`ILL email notifications <ILL-email-notification-label>` section.
 
+.. _recalls-preferences-label:
+
+Recalls
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The recalls feature allows users to recall items that are currently checked out.
+
+.. _recallsmaxpickupdelay-label:
+
+RecallsMaxPickUpDelay
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Mark a recall as problematic if it has been waiting to be picked up for
+\_\_\_ days.
+
+Default: 7
+
+Description:
+
+-  This system preference defines the number of days a user has to come pick up
+   their recalled item.
+
+-  The recalls that have been awaiting pickup for more than this number of days
+   will be highlighted in the circulation module.
+
+-  This preference is applied if there is no defined waiting period in the
+   :ref:`circulation rules<circulation-and-fines-rules-label>`.
+
+.. _userecalls-label:
+
+UseRecalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ recalls.
+
+Default: Don't use
+
+Values:
+
+-  Don't use
+
+-  Use
+
+Description:
+
+-  This is the main switch for the recalls feature.
+
+-  Make sure you configure
+   :ref:`circulation and fines rules<circulation-and-fines-rules-label>` for
+   recalls once enabled.
 
 .. _returnclaims-label:
 
