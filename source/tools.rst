@@ -4207,7 +4207,7 @@ or access_files patron permission
 .. _cashup-registers-tool:
 
 Cashup registers
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Tools > Additional tools > Cashup registers
 
@@ -4216,7 +4216,7 @@ Cashup registers
 .. _opac-problem-reports-tool:
 
 OPAC problem reports
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Tools > Additional tools > OPAC problem reports
 
