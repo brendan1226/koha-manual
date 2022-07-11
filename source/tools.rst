@@ -853,6 +853,11 @@ information in these notices. Here are some of what those notices do:
    -  The password reset feature is controlled by the :ref:`OpacResetPassword`
       system preference.
 
+-  PICKUP\_RECALLED\_ITEM
+
+   -  This notice is sent to the patron who has requested a recall when the
+      item is ready for them to pick up.
+
 -  PREDUE
 
    -  This notice is sent as the 'Advanced notice' for an item is due
@@ -914,6 +919,12 @@ information in these notices. Here are some of what those notices do:
 
          -  *Get there:*\ Staff client > Patron record >
             :ref:`Notices`
+
+-  RETURN\_RECALLED\_ITEM
+
+   -  This notice is sent to the patron who currently has an item in their
+      possession that has been recalled. It serves to notify them of the new
+      due date for the checked out item.
 
 -  SERIAL_ALERT (New serial issue)
 
@@ -1007,6 +1018,11 @@ those slips are used for:
 
    -  The overdues slip can be generated manually using the 'print' menu
       in the patron account in staff. It will show all items overdue.
+
+-  RECALL\_REQUESTER\_DET
+
+   -  Used to print the details of the patron who has requested a recall on an
+      item.
 
 -  TRANSFERSLIP
 
