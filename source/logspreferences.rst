@@ -313,6 +313,30 @@ Values:
     This log tracks all notices that go to patrons including the overdue
     notices.
 
+.. _recallslog-label:
+
+RecallsLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ any actions on recalls (create, cancel, expire, fulfill)
+
+Default: Log
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Description:
+
+-  This system preference determines if the actions done on recalls are logged
+   into the action\_logs table of the database.
+
+-  Logged actions can be reported on through
+   :ref:`SQL reports<report-from-sql-label>` and viewed through the
+   :ref:`Log viewer tool<log-viewer-label>`
+
 .. _renewallog-label:
 
 RenewalLog
