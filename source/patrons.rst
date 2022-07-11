@@ -1440,6 +1440,12 @@ Patron permissions defined
 
       -  Grants access to the point of sale module
 
+-  Recalls (recalls)
+
+   -  Manage recalls for patrons (manage_recalls)
+
+      -  Grants access to the recall management page
+
 .. _patron-information-label:
 
 Patron information
