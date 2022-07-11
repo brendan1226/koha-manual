@@ -812,6 +812,50 @@ field in the borrower\_message\_preferences table?
 
 -  5 = item check in
 
+.. _faq-recalls-table-label:
+
+Recalls table
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**Question**: What are the possible codes for the status field in the
+recalls table?
+
+**Answer**:
+
+-  R = Requested
+
+   -  A new recall request has been made and the item must be returned
+
+-  W = Waiting
+
+   -  A recalled item is awaiting pickup at the requester's chosen branch
+
+-  T = In transit
+
+   -  An item has been allocated to a recall and is in transit to the
+      requester's chosen pickup branch
+
+-  O = Overdue
+
+   -  A recalled item is overdue to be returned
+
+-  F = Finished
+
+   -  A recalled item has been checked out to the recall requester, and the
+      recall is complete
+
+-  E = Expired
+
+   -  The recall was not completed before a defined expiration date or the
+      recall requester failed to pick up their waiting recall within the pickup
+      period
+
+-  C = Cancelled
+
+   -  The recall request was cancelled.
+
+   -  Only requested or overdue recalls can be cancelled.
+
 .. _faq-runtime-parameters-label:
 
 Runtime parameters
