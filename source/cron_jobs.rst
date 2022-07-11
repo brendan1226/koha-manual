@@ -380,6 +380,41 @@ Does: automatically checks in items after the loan period. This is set at the
 
 Frequency suggestion: nightly
 
+.. _cron-recalls-label:
+
+Recalls
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _cron-expire-recalls-label:
+
+Expire recalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/cronjobs/recalls/expire\_recalls.pl
+
+Does: automatically marks as expired recalls that
+
+   -  have been requested, but have not been fulfilled and are past their
+      expiry date
+
+   -  recalls that have been awaiting pickup longer than the pickup period in
+      the :ref:`circulation rules<defining-circulation-rules-label>` or the
+      period set in the :ref:`RecallsMaxPickUpDelay` system preference
+
+Frequency suggestion: nightly
+
+.. _cron-overdue-recalls-label:
+
+Overdue recalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/cronjobs/recalls/overdue\_recalls.pl
+
+Does: sets a recalled item as overdue if it hasn't been returned by the
+adjusted due date
+
+Frequency suggestion: nightly
+
 .. _cron-patrons-label:
 
 Patrons
