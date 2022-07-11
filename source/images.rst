@@ -593,7 +593,7 @@
 				:alt: An option to update auto-renewal preferences
 
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
-				:alt: List of options: Place hold, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Highlight, Save record, More searches
+				:alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
 
 .. |forgotpwlink| image:: images/opac/forgotpwlink.png
 				:alt: Under the login fields, there is a 'Forgot your password' link
@@ -610,8 +610,14 @@
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
 				:alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
+.. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
+				:alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
+
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
 				:alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
+
+.. |placerecallform| image:: images/opac/placerecallform.png
+				:alt: The form to request a recall in the OPAC
 
 .. |resetconfirm| image:: images/opac/resetconfirm.png
 				:alt: Confirmation message says You will receive an email shortly. Please click the link in this email to finish the process of resetting your password. This link is valid for 2 days starting now. Return to the main page
@@ -1716,7 +1722,6 @@
 .. |image980| image:: images/opac/emailcart.png
 .. |image981| image:: images/opac/downloadcart.png
 .. |image982| image:: images/opac/opacplaceholdresults.png
-.. |image983| image:: images/opac/opacplaceholdsindiv.png
 .. |image984| image:: images/opac/opacplaceholdsdetail.png
 .. |image985| image:: images/opac/opacplacehold.png
 .. |image986| image:: images/opac/holdnote.png

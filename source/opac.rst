@@ -505,7 +505,7 @@ hold will appear in several different places.
 -  When viewing a list or search results page you'll see the option to
    place the item on hold below the basic information about the title
 
-   |image983|
+   |opacsearchresultsingle|
 
 -  When viewing an individual title you'll see the option to place a
    hold in the box on the right side of the screen
@@ -572,6 +572,48 @@ be brought to the same hold screen.
 
 After clicking the 'Place hold' button the patron will be brought to their
 account page where they'll see all of the items they have on hold.
+
+.. _request-recalls-opac-label:
+
+Requesting recalls
+-------------------------------------------------------------------------------
+
+If your library accepts recalls (see
+:ref:`setting up recalls<recalls-setup-label>` for more information), patrons
+will be able to place recalls on items.
+
+The option to request a recall appears in various places in the OPAC:
+
+-  In the results list after a search, the 'Place recall' option appears at the
+   bottom of each recallable result.
+
+   |opacsearchresultsingle|
+
+-  In the detailed record. the 'Place recall' option appears on the right
+   side of the screen (or bottom in mobile view) in the options
+
+   |biboptions|
+
+Either of those links will lead to the recall form.
+
+|placerecallform|
+
+-  Pick up location: the patron can choose where they'd like to pick up their
+   recalled item.
+
+-  Recall not needed after: if the patron not need this item after a certain
+   date, they can enter it here. The recall will be automatically expired
+   (with the :ref:`expire\_recalls.pl cronjob<cron-expire-recalls-label>`) after
+   that date.
+
+-  Recall next available item or Recall a specific item: the patron can choose
+   to recall any item or a specific one. If they choose 'Recall a specific item',
+   they will be asked to select the item in the list.
+
+Once the patron confirms their recall request, they will have get a message
+saying the the patron who currently has the item will be notified. The request
+will be added to the recalls tab in their account summary, as well as in  their
+recall history list.
 
 .. _enhanced-content-opac-label:
 
