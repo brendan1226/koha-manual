@@ -955,6 +955,55 @@ From here you can click on 'Confirm hold' to keep the existing hold or use the '
 to remove the hold.  If you cancel the hold and further holds exist for the item you will be 
 presented with a new option to confirm the hold for the next patron.
 
+.. _recalls-label:
+
+Recalls
+-------------------------------------------------------------------------------
+
+The recalls feature allows users to recall items that are currently checked out.
+Once the recall is confirmed, the borrower who currently has the item checked
+out will be notified that their due date has been adjusted and they need to
+return their item. Once recalled items are returned, the recall requester will
+be notified that their item is awaiting pickup at their specified pickup
+location.
+
+.. _recalls-setup-label:
+
+Setting up recalls in Koha
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+To use this feature:
+
+-  Enable the :ref:`UseRecalls` system preference
+
+-  Set the :ref:`RecallsMaxPickUpDelay` system preference
+
+-  Optionally, enable the :ref:`RecallsLog` system preference
+
+-  Modifiy the following sections in the relevant
+   :ref:`circulation rules<defining-circulation-rules-label>`
+
+   -  Recalls allowed (count)
+
+   -  Recalls per record (count)
+
+   -  On shelf recalls allowed
+
+   -  Recall due date interval (day)
+
+   -  Recall overdue fine amount
+
+   -  Recall pickup period
+
+-  Make sure all the staff member who will be managing recalls have the
+   superlibrarian or manage\_recalls
+   :ref:`permission<patron-permissions-defined-label>`
+
+-  Schedule the :ref:`recalls cronjobs<cron-recalls-label>`
+
+-  Review the :ref:`recalls notices and slips<existing-notices-and-slips-label>`
+   to make sure they have all the information needed
+
 .. _transfers-label:
 
 Transfers
