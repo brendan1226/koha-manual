@@ -967,6 +967,9 @@ return their item. Once recalled items are returned, the recall requester will
 be notified that their item is awaiting pickup at their specified pickup
 location.
 
+See the :ref:`requesting recalls<request-recalls-opac-label>` section to learn
+how to place a recall in the OPAC.
+
 .. _recalls-setup-label:
 
 Setting up recalls in Koha
@@ -980,7 +983,7 @@ To use this feature:
 
 -  Optionally, enable the :ref:`RecallsLog` system preference
 
--  Modifiy the following sections in the relevant
+-  Modify the following sections in the relevant
    :ref:`circulation rules<defining-circulation-rules-label>`
 
    -  Recalls allowed (count)
@@ -1003,6 +1006,155 @@ To use this feature:
 
 -  Review the :ref:`recalls notices and slips<existing-notices-and-slips-label>`
    to make sure they have all the information needed
+
+.. _recalls-manage-label:
+
+Managing recalls
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The recalls feature is relatively automated. Staff do not have a lot of
+manipulations to do to manage recalls.
+
+.. _recalls-receive-label:
+
+Receiving recalled items
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. _recalls-cancel-label:
+
+Cancelling recalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only requested or overdue recalls can be cancelled.
+
+   It is not possible to cancel a recall that is currently awaiting pickup
+
+Staff can cancel recalls from various screen in the staff interface.
+
+-  Cancel from the :ref:`recalls queue<recalls-queue-label>` either
+   individually by clicking the 'Actions' button and selecting the 'Cancel'
+   option.
+
+   |cancelrecallsqueue|
+
+   Or by selecting several recalls and clicking the 'Cancel selected recalls'
+   button at the bottom of the screen.
+
+-  Cancel from the :ref:`recalls to pull<recalls-to-pull-label>` by clicking
+   the 'Cancel recall' button on the right
+
+   |recallstopull|
+
+.. _recalls-change-status-label:
+
+Changing the recall's status
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The possible statuses for recalls are the following:
+
+-  Requested
+
+   -  A new recall request has been made and the item must be returned
+
+-  Waiting
+
+   -  A recalled item is awaiting pickup at the requester's chosen branch
+
+   -  If a recall is currently awaiting pickup, it cannot be cancelled.
+
+-  In transit
+
+   -  An item has been allocated to a recall and is in transit to the
+      requester's chosen pickup branch
+
+-  Overdue
+
+   -  A recalled item is overdue to be returned
+
+-  Finished
+
+   -  A recalled item has been checked out to the recall requester, and the
+      recall is complete
+
+-  Expired
+
+   -  The recall was not completed before a defined expiration date or the
+      recall requester failed to pick up their waiting recall within the pickup
+      period
+
+-  Cancelled
+
+   -  The recall request was cancelled.
+
+   -  Only requested or overdue recalls can be cancelled.
+
+If a recall is currently awaiting pickup and for some reason the staff needs to
+change this status (for example, the requesting patron called and they won't be
+picking up the recall), it is possible to revert the waiting status.
+
+-  Revert the status from the :ref:`recalls queue<recalls-queue-label>` by
+   clicking the 'Actions' button and selecting the 'Revert waiting' option.
+
+   |revertwaitingrecallsqueue|
+
+
+
+.. _recalls-reports-label:
+
+Recalls reports
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Once :ref:`recalls are set up<recalls-setup-label>`, new sections will appear
+in the circulation module.
+
+-  *Get there*: Circulation > Recalls
+
+.. _recalls-queue-label:
+
+Recalls queue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The recalls queue shows all the current active recalls with their statuses.
+
+|recallsqueue|
+
+From the recalls queue, staff can cancel active recalls either individually by
+clicking the 'Actions' button and selecting the 'Cancel' option.
+
+|cancelrecallsqueue|
+
+Or by selecting several recalls and clicking the 'Cancel selected recalls'
+button at the bottom of the screen.
+
+For recalls that are currently awaiting pickup, it is possible to revert the
+waiting status by clicking the 'Actions' button and selecting the 'Revert
+waiting' option.
+
+|revertwaitingrecallsqueue|
+
+For recalls that are overdue, it is possible to mark them as such from the
+recalls queue by clicking the 'Actions' button and selecting the 'Mark as
+overdue' option.
+
+|markoverduerecallsqueue|
+
+.. _recalls-to-pull-label:
+
+Recalls to pull
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The recalls to pull list shows all the records that have been recalled but that
+have available items that could fulfill the request.
+
+|recallstopull|
+
+Staff can pick up these items from the shelves and
+:ref:`check them in<check-in-(returning)-label>` to fulfill the request.
+
+From the recalls to pull list, staff can cancel recalls if needed, by clicking
+the 'Cancel recall' button on the right.
 
 .. _transfers-label:
 

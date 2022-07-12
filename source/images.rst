@@ -546,11 +546,17 @@
 .. |articlerequestfeewarningstaff| image:: images/circ/articlerequests/articlerequestfeewarningstaff.png
 				:alt: Warning message in the staff interface indicating the patron will be charged 2.00 for every article request
 
+.. |cancelrecallsqueue| image:: images/circ/recalls/cancelrecallsqueue.png
+				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel option.
+
 .. |circsummary| image:: images/circ/circsummary.png
 				:alt: Issues table (circulation summary) in the patron file
 
 .. |holdwaitingcheckinwarn| image:: images/circ/holdwaitingcheckinwarn.png
 				:alt: Hold found item is already waiting checkin message
+
+.. |markoverduerecallsqueue| image:: images/circ/markoverduerecallsqueue.png
+				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Mark as overdue option.
 
 .. |opacarticlerequestnew| image:: images/circ/articlerequests/opacarticlerequestnew.png
 				:alt: The view of an article request in the patron's account in the OPAC, the status is set to new
@@ -567,8 +573,17 @@
 .. |overriderenew| image:: images/circ/overriderenew.png
 				:alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
 
+.. |recallsqueue| image:: images/circ/recalls/recallsqueue.png
+				:alt: Recalls queue table
+
+.. |recallstopull| image:: images/circ/recalls/recallstopull.png
+				:alt: Recalls to pull table
+
 .. |requestmanagement| image:: images/circ/articlerequests/requestmanagement.png
 				:alt: Article requests table
+
+.. |revertwaitingrecallsqueue| image:: images/circ/recalls/revertwaitingrecallsqueue.png
+				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Revert waiting option.
 
 .. |unseenrenewalcheckbox| image:: images/circ/unseenrenewalcheckbox.png
 				:alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.
