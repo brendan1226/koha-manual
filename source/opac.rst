@@ -924,7 +924,7 @@ If their guarantee has allowed it via :ref:`their
 privacy <your-privacy-label>`, when the guarantor logs in they will see a
 tab labeled "Relatives' checkouts" on their summary tab.
 
-|image1304|
+|relativecheckouts|
 
 Clicking on the 'Overdue' tab will show only the items that are overdue.
 
@@ -938,10 +938,10 @@ the :ref:`OPACFinesTab` preference to 'Don't allow.'
 
 |image1009|
 
-Finally, clicking on the 'Holds' tab will show the patron the status of
+The 'Holds' tab shows the patron the status of
 all of the items they have on hold.
 
-|image1010|
+|myholds|
 
 Patrons can cancel or suspend (depending on the value of your
 :ref:`SuspendHoldsOpac` system preference) their own
@@ -949,7 +949,7 @@ holds if they are not in transit or already waiting for them. When they
 click 'Suspend' they will be presented with the option to choose a date
 for their hold to resume.
 
-|image1305|
+|suspenduntil|
 
 They can also suspend all of their holds indefinitely or until a
 specific date if they choose by filling in the suspend options at the
@@ -1164,7 +1164,7 @@ screen.
 When the guarantor logs in they will see a tab labeled "Relatives'
 checkouts" on their summary tab.
 
-|image1310|
+|relativecheckouts|
 
 .. _your-holds-history-label:
 

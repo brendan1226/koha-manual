@@ -601,6 +601,9 @@
 .. |maxoutstanding| image:: images/opac/maxoutstanding.png
 				:alt: Warning message saying Please note Your account has outstanding fees & charges of 12.50. Holds are blocked because your fine balance is over the limit.
 
+.. |myholds| image:: images/opac/myholds.png
+				:alt: The Holds tab in a patron's summary page on the OPAC
+
 .. |newsuggestion| image:: images/opac/newsuggestion.png
 				:alt: New purchase suggestion form
 
@@ -619,6 +622,9 @@
 .. |placerecallform| image:: images/opac/placerecallform.png
 				:alt: The form to request a recall in the OPAC
 
+.. |relativecheckouts| image:: images/opac/relativecheckouts.png
+				:alt: The Relative's checkouts tab in a patron's summary page on the OPAC
+
 .. |resetconfirm| image:: images/opac/resetconfirm.png
 				:alt: Confirmation message says You will receive an email shortly. Please click the link in this email to finish the process of resetting your password. This link is valid for 2 days starting now. Return to the main page
 
@@ -636,6 +642,9 @@
 
 .. |suggestfromsearch| image:: images/opac/suggestfromsearch.png
 				:alt: A link labeled 'Purchase suggestions' appears under the search bar on the main page of the OPAC
+
+.. |suspenduntil| image:: images/opac/suspenduntil.png
+				:alt: Suspend hold pop up modal asking until which date to suspend the hold (clear date to suspend indefinitely) and to confirm the suspension
 
 .. |yoursummary| image:: images/opac/yoursummary.png
 				:alt: View of the account summary on the OPAC
@@ -1745,7 +1754,6 @@
 .. |image1007| image:: images/opac/barcodeoncheckouts.png
 .. |image1008| image:: images/opac/myoverdues.png
 .. |image1009| image:: images/opac/myfines.png
-.. |image1010| image:: images/opac/myholds.png
 .. |image1011| image:: images/opac/nocard.png
 .. |image1012| image:: images/opac/noaddress.png
 .. |image1013| image:: images/opac/debarred.png
@@ -1996,13 +2004,10 @@
 .. |image1299| image:: images/opac/iteminyourcart.png
 .. |image1300| image:: images/opac/cartmoredetails.png
 .. |image1301| image:: images/opac/AllowHoldItemTypeSelection.png
-.. |image1304| image:: images/opac/relativecheckouts.png
-.. |image1305| image:: images/opac/suspenduntil.png
 .. |image1306| image:: images/opac/finescheckboxes.png
 .. |image1307| image:: images/opac/paypalconfirm.png
 .. |image1308| image:: images/opac/staffpaypal.png
 .. |image1309| image:: images/opac/AllowPatronToSetCheckoutsVisibilityForGuarantor.png
-.. |image1310| image:: images/opac/relativecheckouts.png
 .. |image1311| image:: images/opac/opacphonemsg.png
 .. |image1312| image:: images/opac/dischargetab.png
 .. |image1313| image:: images/searching/itemsearchlink.png
