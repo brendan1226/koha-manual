@@ -607,6 +607,9 @@
 .. |myholds| image:: images/opac/myholds.png
 				:alt: The Holds tab in a patron's summary page on the OPAC
 
+.. |myrecalls| image:: images/opac/myrecalls.png
+				:alt: The Recalls tab in a patron's summary page on the OPAC
+
 .. |myoverdues| image:: images/opac/myoverdues.png
 				:alt: The Overdues tab in a patron's summary page on the OPAC
 
@@ -627,6 +630,9 @@
 
 .. |placerecallform| image:: images/opac/placerecallform.png
 				:alt: The form to request a recall in the OPAC
+
+.. |recallshistory| image:: image/opac/recallshistory.png
+				:alt: The Recalls history page in a patron's account in the OPAC
 
 .. |relativecharges| image:: images/opac/relativecharges.png
 				:alt: The Relatives' charges tab in a patron's summary page on the OPAC

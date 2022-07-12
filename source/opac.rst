@@ -920,9 +920,11 @@ at the bottom of the staff interface's home page, and also when the item is chec
 
 |image1391|
 
-If their guarantee has allowed it via :ref:`their
-privacy <your-privacy-label>`, when the guarantor logs in they will see a
-tab labeled "Relatives' checkouts" on their summary tab.
+If their guarantee has allowed it via :ref:`their privacy <your-privacy-label>`,
+or alternatively, if the staff is allowed to change this privacy setting in the
+staff interface with the :ref:`AllowStaffToSetCheckoutsVisibilityForGuarantor`
+system preference and this setting is turned on, when the guarantor logs in
+they will see a tab labeled "Relatives' checkouts" on their summary tab.
 
 |relativecheckouts|
 
@@ -937,6 +939,14 @@ at your library you can turn the display of these tabs off by setting
 the :ref:`OPACFinesTab` preference to 'Don't allow.'
 
 |mycharges|
+
+If their guarantee has allowed it via :ref:`their privacy <your-privacy-label>`,
+or alternatively, if the staff is allowed to change this privacy setting in the
+staff interface with the :ref:`AllowStaffToSetFinesVisibilityForGuarantor`
+system preference and this setting is turned on, when the guarantor logs in
+they will see a tab labeled "Relatives' charges" on their summary tab.
+
+|relativecharges|
 
 The 'Holds' tab shows the patron the status of
 all of the items they have on hold.
@@ -961,6 +971,14 @@ bottom of the page.
     :ref:`AutoResumeSuspendedHolds` preference
     set to "Don't allow" then you will not have the option to put an end
     date on the hold suspension
+
+If your library :ref:`allows recalls<recalls-label>`, the patron can see the
+recalls they have requested and their various statuses in the 'Recalls' tab.
+
+|myrecalls|
+
+The patron can cancel a recall by clicking the 'Cancel' button, provided that
+it is not already awaiting pickup.
 
 .. _patron-flags-label:
 
@@ -1348,6 +1366,20 @@ the screen.  Your modification will be sent to the library for processing.
 For new requests you will also have the option to ‘Request cancellation’.
 Your request will be updated with the status ‘Cancellation requested’ and
 can then be removed by library staff.
+
+.. _your-recalls-history-label:
+
+Your recalls history
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If your library :ref:`allows recalls<recalls-label>`, the patron can see all
+their past and current recalls they have requested and their various statuses
+in the 'your recalls history' tab.
+
+|recallshistory|
+
+The patron can cancel a recall by clicking the 'Cancel' button, provided that
+it is not already awaiting pickup.
 
 .. _purchase-suggestions-opac-label:
 
