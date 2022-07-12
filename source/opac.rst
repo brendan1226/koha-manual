@@ -928,7 +928,7 @@ tab labeled "Relatives' checkouts" on their summary tab.
 
 Clicking on the 'Overdue' tab will show only the items that are overdue.
 
-|image1008|
+|myoverdues|
 
 The 'Fines' tab will show just a total of what the patron owes. Clicking
 on the total will take them to the 'your fines' tab where they will see a
@@ -936,7 +936,7 @@ complete breakdown of their fines and bills. If you don't charge fines
 at your library you can turn the display of these tabs off by setting
 the :ref:`OPACFinesTab` preference to 'Don't allow.'
 
-|image1009|
+|mycharges|
 
 The 'Holds' tab shows the patron the status of
 all of the items they have on hold.

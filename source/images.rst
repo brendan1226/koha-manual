@@ -601,8 +601,14 @@
 .. |maxoutstanding| image:: images/opac/maxoutstanding.png
 				:alt: Warning message saying Please note Your account has outstanding fees & charges of 12.50. Holds are blocked because your fine balance is over the limit.
 
+.. |mycharges| image:: images/opac/mycharges.png
+				:alt: The Charges tab in a patron's summary page on the OPAC
+
 .. |myholds| image:: images/opac/myholds.png
 				:alt: The Holds tab in a patron's summary page on the OPAC
+
+.. |myoverdues| image:: images/opac/myoverdues.png
+				:alt: The Overdues tab in a patron's summary page on the OPAC
 
 .. |newsuggestion| image:: images/opac/newsuggestion.png
 				:alt: New purchase suggestion form
@@ -622,8 +628,11 @@
 .. |placerecallform| image:: images/opac/placerecallform.png
 				:alt: The form to request a recall in the OPAC
 
+.. |relativecharges| image:: images/opac/relativecharges.png
+				:alt: The Relatives' charges tab in a patron's summary page on the OPAC
+
 .. |relativecheckouts| image:: images/opac/relativecheckouts.png
-				:alt: The Relative's checkouts tab in a patron's summary page on the OPAC
+				:alt: The Relatives' checkouts tab in a patron's summary page on the OPAC
 
 .. |resetconfirm| image:: images/opac/resetconfirm.png
 				:alt: Confirmation message says You will receive an email shortly. Please click the link in this email to finish the process of resetting your password. This link is valid for 2 days starting now. Return to the main page
@@ -1752,8 +1761,6 @@
 .. |image1005| image:: images/opac/SHOW_BCODEadd.png
 .. |image1006| image:: images/opac/SHOW_BCODEattribute.png
 .. |image1007| image:: images/opac/barcodeoncheckouts.png
-.. |image1008| image:: images/opac/myoverdues.png
-.. |image1009| image:: images/opac/myfines.png
 .. |image1011| image:: images/opac/nocard.png
 .. |image1012| image:: images/opac/noaddress.png
 .. |image1013| image:: images/opac/debarred.png
