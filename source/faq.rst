@@ -839,7 +839,7 @@ recalls table?
 
    -  A recalled item is overdue to be returned
 
--  finished
+-  fulfilled
 
    -  A recalled item has been checked out to the recall requester, and the
       recall is complete
