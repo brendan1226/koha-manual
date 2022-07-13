@@ -822,35 +822,35 @@ recalls table?
 
 **Answer**:
 
--  R = Requested
+-  requested
 
    -  A new recall request has been made and the item must be returned
 
--  W = Waiting
+-  waiting
 
    -  A recalled item is awaiting pickup at the requester's chosen branch
 
--  T = In transit
+-  in\_transit
 
    -  An item has been allocated to a recall and is in transit to the
       requester's chosen pickup branch
 
--  O = Overdue
+-  overdue
 
    -  A recalled item is overdue to be returned
 
--  F = Finished
+-  finished
 
    -  A recalled item has been checked out to the recall requester, and the
       recall is complete
 
--  E = Expired
+-  expired
 
    -  The recall was not completed before a defined expiration date or the
       recall requester failed to pick up their waiting recall within the pickup
       period
 
--  C = Cancelled
+-  cancelled
 
    -  The recall request was cancelled.
 
