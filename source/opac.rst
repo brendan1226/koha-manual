@@ -677,7 +677,7 @@ see that there are no comments on the item.
 |image993|
 
 Once the comment is approved the patron will see the number of comments
-on the 'Comments' tab and their comment labeled amongst the other
+on the 'Comments' tab and their comment labeled among the other
 comments. If you have set your
 :ref:`ShowReviewerPhoto` preference to 'Show' then
 you'll see the patron's photo pulled from the
@@ -767,8 +767,8 @@ the right of the main OPAC page.
 
 |image999|
 
-When the patron clicks the 'Register here' link they will be brough to a
-registration page. The options on the registration page can be conrolled
+When the patron clicks the 'Register here' link they will be brought to a
+registration page. The options on the registration page can be controlled
 by editing the
 :ref:`PatronSelfRegistrationBorrowerMandatoryField`
 and the
@@ -812,7 +812,7 @@ and add a cardnumber/barcode.
 Your account
 -------------------------------------------------------------------------------
 
-If the :ref:`opacuserlogin` system preferenceis set to 'Allow', patrons can 
+If the :ref:`opacuserlogin` system preference is set to 'Allow', patrons can
 log in and access their account.
 
 Once logged in patrons are brought to their 
@@ -856,7 +856,7 @@ password.
 
 |resetconfirm|
 
-The content of the email can be cutomized with the 
+The content of the email can be customized with the
 :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter 
 is PASSWORD\_RESET.
 
