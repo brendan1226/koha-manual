@@ -3770,19 +3770,26 @@ Actions within the Koha system are tracked in log files. Your :ref:`system
 preferences <logs-label>` can be changed to prevent the logging of
 different actions. These logs can be viewed using the log viewer.
 
-|image385|
+|logviewer|
+
+.. Note::
+
+   The warning sign next to a module name indicates that the actions in this
+   module are not logged. Change your :ref:`logs preferences<logging-label>`
+   to log actions from a module.
 
 Choosing different combinations of menu options will produce the log
 file for that query.
 
 A query for all logs related to the Circulation module produces a result
-|image386|
 
-     **Note**
+|logresults|
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: logst).
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: logst).
 
 .. _news-label:
 

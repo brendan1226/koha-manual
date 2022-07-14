@@ -925,6 +925,12 @@
 .. |importquotes| image:: images/tools/qotd/importquotes.png
 				:alt: Quote uploader screen
 
+.. |logresults| image:: images/tools/logs/logresults.png
+				:alt: Log viewer results table
+
+.. |logviewer| image:: images/tools/logs/logviewer.png
+				:alt: Screenshot of the log viewer tool
+
 .. |managestaged| image:: images/tools/marcimport/managestaged.png
 				:alt: Table of staged files
 
@@ -1337,8 +1343,6 @@
 .. |image382| image:: images/tools/csvprofiles/csvmodified.png
 .. |image383| image:: images/tools/csvprofiles/deletecsv.png
 .. |image384| image:: images/tools/csvprofiles/exportlist.png
-.. |image385| image:: images/tools/logs/logviewer.png
-.. |image386| image:: images/tools/logs/logresults.png
 .. |image391| image:: images/tools/news/slipnews.png
 				:alt: Issue slip with news at the bottom
 .. |image392| image:: images/tools/tasksched/taskscheduler.png
