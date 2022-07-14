@@ -1575,6 +1575,20 @@ cancel or suspend holds.
      system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
      job <cron-unsuspend-holds-label>` is activated.
 
+.. _patron-recalls-label:
+
+Recalls
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+If :ref:`recalls are enabled<recalls-label>`,
+:ref:`recalls requested by the patron<request-recalls-opac-label>` will appear
+in this tab.
+
+|patronrecalls|
+
+From here staff members can see the status of each recall and
+:ref:`manage them<recalls-manage-label>`.
+
 .. _article-requests-label:
 
 Article requests

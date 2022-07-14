@@ -546,17 +546,35 @@
 .. |articlerequestfeewarningstaff| image:: images/circ/articlerequests/articlerequestfeewarningstaff.png
 				:alt: Warning message in the staff interface indicating the patron will be charged 2.00 for every article request
 
+.. |canceloverduerecalls| image:: images/circ/recalls/canceloverduerecalls.png
+				:alt: Screenshot of the overdue recalls, the Actions button is clicked and the mouse cursor is on the Cancel option.
+
+.. |cancelrecallspatrondetails| image:: images/circ/recalls/cancelrecallspatrondetails.png
+				:alt: The recalls tab of a patron details page, the Actions button is clicked and the mouse cursor is on the Cancel option.
+
+.. |cancelrecallspatronhistory| image:: images/circ/recalls/cancelrecallspatronhistory.png
+				:alt: The Recalls history tab of a patron's file, the Actions button is clicked and the mouse cursor is on the Cancel option.
+
 .. |cancelrecallsqueue| image:: images/circ/recalls/cancelrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel option.
+
+.. |canceltransferrecallsqueue| image:: images/circ/recalls/canceltransferrecallsqueue.png
+				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel recall and return to option.
 
 .. |circsummary| image:: images/circ/circsummary.png
 				:alt: Issues table (circulation summary) in the patron file
 
+.. |existingrecallsbibliorecord| image:: images/circ/recalls/existingrecallsbibliorecord.png
+				:alt: Recalls tab of a bibliographic record show all the existing recalls on this record, the Actions button is clicked and the mouse cursor is on the Cancel option.
+
 .. |holdwaitingcheckinwarn| image:: images/circ/holdwaitingcheckinwarn.png
 				:alt: Hold found item is already waiting checkin message
 
-.. |markoverduerecallsqueue| image:: images/circ/markoverduerecallsqueue.png
+.. |markoverduerecallsqueue| image:: images/circ/recalls/markoverduerecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Mark as overdue option.
+
+.. |oldrecalls| image:: images/circ/recalls/oldrecalls.png
+				:alt: Old recalls list
 
 .. |opacarticlerequestnew| image:: images/circ/articlerequests/opacarticlerequestnew.png
 				:alt: The view of an article request in the patron's account in the OPAC, the status is set to new
@@ -567,11 +585,17 @@
 .. |opacarticlerequestprocessing| image:: images/circ/articlerequests/opacarticlerequestprocessing.png
 				:alt: The view of an article request in the patron's account in the OPAC, the status is set to processing
 
+.. |overduerecalls| image:: images/circ/recalls/overduerecalls.png
+				:alt: Overdue recalls list
+
 .. |overdues| image:: images/circ/overdues.png
 				:alt: View of the overdues report
 
 .. |overriderenew| image:: images/circ/overriderenew.png
 				:alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
+
+.. |recallsawaitingpickup| image:: images/circ/recalls/recallsawaitingpickup.png
+				:alt: Recalls awaiting pickup list
 
 .. |recallsqueue| image:: images/circ/recalls/recallsqueue.png
 				:alt: Recalls queue table
@@ -579,11 +603,20 @@
 .. |recallstopull| image:: images/circ/recalls/recallstopull.png
 				:alt: Recalls to pull table
 
+.. |recallstopulltransfer| image:: images/circ/recalls/recallstopulltransfer.png
+				:alt: Recalls to pull table, the Cancel button is replaced by Cancel and return to if the item is in transit
+
 .. |requestmanagement| image:: images/circ/articlerequests/requestmanagement.png
 				:alt: Article requests table
 
+.. |returnrecall| image:: images/circ/recalls/returnrecall.png
+				:alt: Pop up indicating the checked in item has been recalled
+
 .. |revertwaitingrecallsqueue| image:: images/circ/recalls/revertwaitingrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Revert waiting option.
+
+.. |transferrecall| image:: images/circ/recalls/transferrecall.png
+				:alt: Pop up indicating the checked in item has been recalled and needs to be transferred to a different library
 
 .. |unseenrenewalcheckbox| image:: images/circ/unseenrenewalcheckbox.png
 				:alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.

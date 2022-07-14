@@ -1015,10 +1015,127 @@ Managing recalls
 The recalls feature is relatively automated. Staff do not have a lot of
 manipulations to do to manage recalls.
 
+.. _recall-statuses-label:
+
+Recall statuses
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The possible statuses for recalls are the following:
+
+-  Requested
+
+   -  A new recall request has been made and the item must be returned by the
+      patron who currently has it
+
+   -  Requested recalls appear in
+
+      -  the :ref:`recalls queue<recalls-queue-label>`
+
+      -  the :ref:`recalls to pull list <recalls-to-pull-label>`, if an
+         available item can fulfill the recall
+
+      -  the 'Recalls' tab of the bibliographic record
+
+      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
+
+      -  the 'Recalls history' tab of a patron's file
+
+-  Waiting
+
+   -  A recalled item is awaiting pickup at the requester's chosen branch
+
+   -  Waiting recalls appear in
+
+      -  the :ref:`recalls awaiting pickup list<recalls-awaiting-pickup-label>`
+
+      -  the :ref:`recalls queue<recalls-queue-label>`
+
+      -
+
+-  In transit
+
+   -  An item has been assigned to a recall and is in transit to the
+      requester's chosen pickup branch
+
+   -  In transit recalls appear in the :ref:`recalls queue<recalls-queue-label>`
+
+-  Overdue
+
+   -  A recalled item is overdue to be returned by the patron who currently has
+      it
+
+   -  Overdue recalls appear in the
+      :ref:`overdue recalls list<recalls-overdue-label>` as
+      well as in the :ref:`recalls queue<recalls-queue-label>`
+
+-  Fulfilled
+
+   -  A recalled item has been checked out to the recall requester, and the
+      recall is complete
+
+   -  Fulfilled recalls appear in the :ref:`old recalls list<recalls-old-label>`
+
+-  Expired
+
+   -  The recall was not completed before a defined expiration date or the
+      recall requester failed to pick up their waiting recall within the pickup
+      period
+
+-  Cancelled
+
+   -  The recall request was cancelled.
+
+   -  Only requested or overdue recalls can be cancelled.
+
 .. _recalls-receive-label:
 
 Receiving recalled items
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Upon :ref:`checkin in<check-in-(returning)-label>` an item that has been
+recalled, a pop up will appear asking the staff member to confirm or ignore the
+recall.
+
+|returnrecall|
+
+-  Confirm recall: this option will put the recall in 'Waiting' status and,
+   if the patron has an email address in their file, will notify them that
+   their recalled item is now ready for pickup.
+
+   .. Note::
+
+      The notice sent is PICKUP\_RECALLED\_ITEM. You can modify it's content
+      in the :ref:`notices and slips tool<notices-and-slips-label>`
+
+-  Print slip and confirm: this option will print a slip you can attach to the
+   item (similar to a hold slip) in addition to everything the 'confirm recall'
+   does (change the status and send the notice).
+
+   .. Note::
+
+      The slip is RECALL\_REQUESTER\_DET. You can modify it's content
+      in the :ref:`notices and slips tool<notices-and-slips-label>`
+
+-  Ignore: this option will check in the item, but the recall will not be set
+   as awaiting pickup and the patron will not be notified.
+
+If the patron asked to pick up their recalled item at a different library, a
+:ref:`transfer<transfers-label>` will be triggered.
+
+|transferrecall|
+
+-  Confirm recall and transfer: this option will put the recall 'In transit'.
+
+-  Print slip, transfer, and confirm: this option will print a slip you can
+   attach to the item (similar to a hold slip) in addition to setting the recall
+   as 'In transit'.
+
+-  Ignore: this option will check in the item, but the recall will not be set
+   as 'In transit'
+
+.. Note::
+
+   The patron will not be notified that their recall is ready for them with any
+   of the above options.
 
 .. _recalls-cancel-label:
 
@@ -1042,53 +1159,52 @@ Staff can cancel recalls from various screen in the staff interface.
    Or by selecting several recalls and clicking the 'Cancel selected recalls'
    button at the bottom of the screen.
 
+   If the recalled item is currently in transit, the cancel option will also
+   trigger a transfer back to the item's home library.
+
+   |canceltransferrecallsqueue|
+
 -  Cancel from the :ref:`recalls to pull<recalls-to-pull-label>` by clicking
    the 'Cancel recall' button on the right
 
    |recallstopull|
 
-.. _recalls-change-status-label:
+   If the recalled item is currently in transit, the cancel option will also
+   trigger a transfer back to the item's home library.
 
-Changing the recall's status
+   |recallstopulltransfer|
+
+-  Cancel from the :ref:`overdue recalls list<recalls-overdue-label>` either
+   individually by clicking the 'Actions' button and selecting the 'Cancel'
+   option.
+
+   |canceloverduerecalls|
+
+   Or by selecting several recalls and clicking the 'Cancel selected recalls'
+   button at the bottom of the screen.
+
+-  Cancel from the 'Recalls' tab of a bibliographic record by clicking the
+   'Actions' button and selecting the 'Cancel' option.
+
+   |existingrecallsbibliorecord|
+
+   Or by selecting several recalls and clicking the 'Cancel selected recalls'
+   button at the bottom of the screen.
+
+-  Cancel from the 'Recalls' tab of a patron's details page by clicking the
+   'Actions' button and selecting the 'Cancel' option.
+
+   |cancelrecallspatrondetails|
+
+-  Cancel from the 'Recalls history' tab of a patron's file by clicking the
+   'Actions' button and selecting the 'Cancel' option.
+
+   |cancelrecallspatronhistory|
+
+.. _recalls-revert-waiting-label:
+
+Changing waiting recalls' status
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-The possible statuses for recalls are the following:
-
--  Requested
-
-   -  A new recall request has been made and the item must be returned
-
--  Waiting
-
-   -  A recalled item is awaiting pickup at the requester's chosen branch
-
-   -  If a recall is currently awaiting pickup, it cannot be cancelled.
-
--  In transit
-
-   -  An item has been allocated to a recall and is in transit to the
-      requester's chosen pickup branch
-
--  Overdue
-
-   -  A recalled item is overdue to be returned
-
--  Finished
-
-   -  A recalled item has been checked out to the recall requester, and the
-      recall is complete
-
--  Expired
-
-   -  The recall was not completed before a defined expiration date or the
-      recall requester failed to pick up their waiting recall within the pickup
-      period
-
--  Cancelled
-
-   -  The recall request was cancelled.
-
-   -  Only requested or overdue recalls can be cancelled.
 
 If a recall is currently awaiting pickup and for some reason the staff needs to
 change this status (for example, the requesting patron called and they won't be
@@ -1099,7 +1215,42 @@ picking up the recall), it is possible to revert the waiting status.
 
    |revertwaitingrecallsqueue|
 
+-  Revert the status from the
+   :ref:`Recalls awaiting pickup list<recalls-awaiting-pickup-label>` by
+   clicking the 'Revert waiting status' button on the right.
 
+   |recallsawaitingpickup|
+
+.. _recalls-mark-overdue-label:
+
+Marking recalls as overdue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If a recall is not checked in by the new due date, it should be marked as
+overdue by the :ref:`overdue\_recalls cronjob<cron-overdue-recalls-label>`.
+However, it is possible to mark recalls as overdue manually.
+
+From the :ref:`recalls queue<recalls-queue-label>`, click the 'Actions' button
+and selecting the 'Mark as overdue' option.
+
+|markoverduerecallsqueue|
+
+Overdue recalls appear in the :ref:`Overdue recalls list<recalls-overdue-label>`.
+
+.. _recalls-expire-label:
+
+Expiring recalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If a recall as been awaiting pickup for longer than the allowed period, it
+should be expired automatically by the
+:ref:`expire\_recalls cronjob<cron-expire-recalls-label>`. However, it is
+possible to expire recalls manually.
+
+From the :ref:`recalls awaiting pickup list<recalls-awaiting-pickup-label>`,
+click the 'Expire recall' button on the right.
+
+|recallsawaitingpickup|
 
 .. _recalls-reports-label:
 
@@ -1128,6 +1279,11 @@ clicking the 'Actions' button and selecting the 'Cancel' option.
 Or by selecting several recalls and clicking the 'Cancel selected recalls'
 button at the bottom of the screen.
 
+For recalls that are in transit, it is possible to cancel them and this will
+trigger a transfer back to their home library.
+
+|canceltransferrecallsqueue|
+
 For recalls that are currently awaiting pickup, it is possible to revert the
 waiting status by clicking the 'Actions' button and selecting the 'Revert
 waiting' option.
@@ -1140,6 +1296,7 @@ overdue' option.
 
 |markoverduerecallsqueue|
 
+
 .. _recalls-to-pull-label:
 
 Recalls to pull
@@ -1151,10 +1308,72 @@ have available items that could fulfill the request.
 |recallstopull|
 
 Staff can pick up these items from the shelves and
-:ref:`check them in<check-in-(returning)-label>` to fulfill the request.
+:ref:`check them in<check-in-(returning)-label>` to fulfill the requests.
 
 From the recalls to pull list, staff can cancel recalls if needed, by clicking
 the 'Cancel recall' button on the right.
+
+If the item is currently in transit, cancelling the recall will also trigger a
+transfer back the the item's home library.
+
+|recallstopulltransfer|
+
+.. _recalls-overdue-label:
+
+Overdue recalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This list shows the items that have been recalled but have not been returned
+by the new due date.
+
+Recalls can be marked as overdue automatically through the
+:ref:`overdue\_recalls cronjob<cron-overdue-recalls-label>` or
+:ref:`manually<recalls-mark-overdue-label>`.
+
+|overduerecalls|
+
+From this list, staff can cancel active recalls either individually by
+clicking the 'Actions' button and selecting the 'Cancel' option.
+
+|canceloverduerecalls|
+
+Or by selecting several recalls and clicking the 'Cancel selected recalls'
+button at the bottom of the screen.
+
+.. _recalls-awaiting-pickup-label:
+
+Recalls awaiting pickup
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The recalls awaiting pickup list shows all the recalls that are currently
+waiting for the patron to come and get them.
+
+|recallsawaitingpickup|
+
+This list is divided in two tabs:
+
+-  Recalls waiting: shows all the recalls currently awaiting pickup.
+
+-  Recalls waiting over x days: shows the recalls that have been waiting for
+   more than the number of days specified in the :ref:`RecallsMaxPickUpDelay`
+   system preference.
+
+From this list, staff can
+:ref:`revert waiting recalls<recalls-revert-waiting-label>` by clicking on the
+'Revert waiting status' button on the right.
+
+Staff can also manually :ref:`expire recalls<recalls-expire-label>` by clicking
+on the 'Expire recall' button on the far right.
+
+.. _recalls-old-label:
+
+Old recalls
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The old recalls list shows all the inactive recalls (completed, cancelled and
+expired).
+
+|oldrecalls|
 
 .. _transfers-label:
 
