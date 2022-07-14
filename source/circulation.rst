@@ -469,7 +469,7 @@ and then choose the items you would like to renew.
 Checking that box will add checkboxes in the renew column above where
 before the item was not renewable.
 
-You can also mark a renewal as 'unseen', to differenciate between renewals 
+You can also mark a renewal as 'unseen', to differentiate between renewals
 where staff has actually seen the item, versus renewals where they didn't see 
 it (over the phone, for example). To do this, you must first enable 
 the :ref:`UnseenRenewals` system preference. Once enabled, a checkbox will 
@@ -2074,7 +2074,7 @@ with the :ref:`self\_checkin\_module permission <patron-permissions-label>`.
 
     Create a :ref:`staff patron <add-a-staff-patron-label>` specifically for this
     action so that you don't leave a real staff client logged into a
-    computer all day. You can give this patron only the aforementionned
+    computer all day. You can give this patron only the aforementioned
     permission so it cannot be used for anything else.
 
 Once this is done, you can head over to the self check-in page:
@@ -2125,7 +2125,7 @@ They can then click 'Finish' to return to the main self check-in page.
     Even if the patron doesn't click 'Finish' the item will still be checked
     in from their account.
 
-You can cutomize the look of your self check-in screens by using the
+You can customize the look of your self check-in screens by using the
 :ref:`SelfCheckInUserCSS` system preference or
 the :ref:`SelfCheckInUserJS` system preference.
 
@@ -2276,7 +2276,7 @@ Firefox plugin
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 There is an offline circulation tool that you can add to your Firefox
-browser as an addon. To do so, just go to
+browser as an add-on. To do so, just go to
 https://addons.mozilla.org/en/firefox/addon/koct/ page and click on the
 "install now" button. You may have to confirm the installation, just
 click on "install now" and then restart Firefox to complete the
@@ -2291,7 +2291,7 @@ A click on the logo will open the tool in its own window.
 
 |image609|
 
-The plugin connsists of three sections:
+The plugin consists of three sections:
 
 -  The 'Check out' section is where you check out items
 
@@ -2448,7 +2448,7 @@ You have two options for adding this data to Koha
 
 .. _offline-circ-tool-for-windows-label:
 
-Offline circ tool for Windows
+Offline circulation tool for Windows
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The Offline circulation utility can be downloaded at:
@@ -2460,7 +2460,7 @@ job <cron-generate-patron-file-for-offline-circulation-label>`.
 
 .. _upload-offline-circ-file-label:
 
-Upload offline circ file
+Upload offline circulation file
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The :ref:`offline circulation tool for Windows <offline-circ-tool-for-windows-label>` will
