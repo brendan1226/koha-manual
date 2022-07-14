@@ -851,9 +851,9 @@ Description:
 
   It can appear in two locations:
 
-  1. In the "Checkouts" table on the Patron Details screen. It is possible to select on loan items that would otherwise fulfil a hold request to be renewed. When such an item is selected, an additional date selection box is displayed to allow the user to specify the due date for all on hold items that are to be renewed.
+  1. In the "Checkouts" table on the Patron Details screen. It is possible to select on loan items that would otherwise fulfill a hold request to be renewed. When such an item is selected, an additional date selection box is displayed to allow the user to specify the due date for all on hold items that are to be renewed.
 
-  2. In the Circulation > Renew alert screen. When a barcode of an on loan item that would ordinarily fulfil a hold request is entered, the usual alert is displayed indicating that the item is on hold, it is still possible to override this, and renew. With this preference enabled it is also possible to specify a due date.
+  2. In the Circulation > Renew alert screen. When a barcode of an on loan item that would ordinarily fulfill a hold request is entered, the usual alert is displayed indicating that the item is on hold, it is still possible to override this, and renew. With this preference enabled it is also possible to specify a due date.
 
 .. _allowreturntobranch-label:
 
@@ -1188,7 +1188,7 @@ Description:
    wishes to check out will potentially tip the account balance over the
    maximum fines policy the library has in place.
 
-Example: Your library has a $5 limit set for 'fines' (ie, after
+Example: Your library has a $5 limit set for 'fines' (i.e., after
 incurring $5 in fines, a patron can no longer check out items). A patron
 comes to the desk with 5 items to check out (4 books and a video) The
 patron has $4 in charges already on their account. One of the videos has
@@ -2621,7 +2621,7 @@ Description:
    longer than the number of days specified in the
    :ref:`ReservesMaxPickUpDelay` system
    preference. Holds will only be cancelled if the :ref:`Expire Holds cron
-   job <cron-expired-holds-label>` is runnning.
+   job <cron-expired-holds-label>` is running.
 
 .. _expirereservesmaxpickupdelaycharge-label:
 
@@ -3707,7 +3707,7 @@ Description:
 -  Koha can track the number of times and item is checked out and store
    that on the item record in the database. This information is not
    stored by default. Setting this preference to 'Do' will tell Koha to
-   track that info everytime the item is checked out in real time.
+   track that info every time the item is checked out in real time.
    Otherwise you could use the :ref:`cron job <cron-track-total-checkouts-label>` to have
    Koha update that field nightly.
 
@@ -3793,7 +3793,7 @@ Asks: \_\_\_ external sources for availability during the request process.
 
 Values:
 
--  Dont' check
+-  Don't check
 
 -  Check
 
