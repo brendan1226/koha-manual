@@ -679,7 +679,7 @@
 .. |placerecallform| image:: images/opac/placerecallform.png
 				:alt: The form to request a recall in the OPAC
 
-.. |recallshistory| image:: image/opac/recallshistory.png
+.. |recallshistory| image:: images/opac/recallshistory.png
 				:alt: The Recalls history page in a patron's account in the OPAC
 
 .. |relativecharges| image:: images/opac/relativecharges.png
