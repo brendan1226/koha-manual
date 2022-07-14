@@ -2935,7 +2935,7 @@ constraints and Other options.
 
       It is possible to map multiple MARC subfields to the same database
       column. The first existing mapped subfield will be saved into the 
-      database. Usage example: For a MARC21 installaton with both RDA and AACR2 
+      database. Usage example: For a MARC21 installation with both RDA and AACR2
       records where some records store the publication data 
       in 260 and others in 264 both fields can be mapped to the database
       columns for publisher, publication date and publication year.
@@ -3665,7 +3665,7 @@ source
 
     - batchimport
 
-    - zv39.50
+    - z39.50
 
     - intranet
 
@@ -3753,7 +3753,7 @@ Tag
     - A wildcard, "*", matching all tags
 
 When rules for a specific context are evaluated, the most specific match is selected.
-The tag expressions above are listed in order of speficicity.
+The tag expressions above are listed in order of specificity.
 
 Actions
   Each rule defines a set of actions to take depending on the type of update.
@@ -3878,7 +3878,7 @@ Given this rule:
 
   Module: source, filter: *, Tag: 650, Preset: Add
 
-And the following original and incomiung records:
+And the following original and incoming records:
 
 ::
 
@@ -3962,7 +3962,7 @@ The resulting record will be:
 Note that the "old" 650 field from the original record was not removed since we
 only allow adding or appending new values.
 
-If we insead used the "Overwrite" preset the resulting record would instead be:
+If we instead used the "Overwrite" preset the resulting record would instead be:
 
 ::
 
@@ -4035,15 +4035,15 @@ To work with custom presets, a more complete understanding of the update events
 is required:
 
 Added
-  For a mathing rule with a tag, the action configured for the "Added" event is
+  For a matching rule with a tag, the action configured for the "Added" event is
   applied for new fields in the incoming record if the original record has no
   fields with that tag.  If the action is "Add" they will be added to the
   original record, if "Skip" they will be thrown away.
 
 Appended
   If the two record have common fields with the rule tag, that is one or more
-  fields with identical subfield and identifier values, th action configured
-  for th for the "Appended" event is applied for fields found in incoming
+  fields with identical subfield and identifier values, the action configured
+  for the "Appended" event is applied for fields found in incoming
   record but not in original record. If the action is "Append" they will be
   added to the original record, if "Skip" they will be thrown away.
 
@@ -4922,7 +4922,7 @@ page. It will not affect any other user.
 | Administration      | - :ref:`Patron categories <patron-categories-label>` (patron\_categories)                        |
 |                     | - :ref:`Currencies <currencies-and-exchange-rates-label>` (currency)                             |
 |                     | - :ref:`Item types <item-types-label>` (table\_item\_type)                                       |
-|                     | - :ref:`Libraries <libraries-label>` (librairies)                                                |
+|                     | - :ref:`Libraries <libraries-label>` (libraries)                                                |
 +---------------------+--------------------------------------------------------------------------------------------------+
 | Authorities         | There aren't any tables that can be configured from the                                          |
 |                     | Authorities module.                                                                              |
