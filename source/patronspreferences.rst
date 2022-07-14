@@ -1038,7 +1038,7 @@ Description:
 
 .. _allowstafftosetfinesvisibilityforguarantor-label:
 
-AllowStaffToSetCFinesVisibilityForGuarantor
+AllowStaffToSetFinesVisibilityForGuarantor
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ staff to set the ability for a patron's fines to be
