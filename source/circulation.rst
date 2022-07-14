@@ -1036,8 +1036,10 @@ The possible statuses for recalls are the following:
       -  the 'Recalls' tab of the bibliographic record
 
       -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
 
-      -  the 'Recalls history' tab of a patron's file
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 -  Waiting
 
@@ -1049,42 +1051,79 @@ The possible statuses for recalls are the following:
 
       -  the :ref:`recalls queue<recalls-queue-label>`
 
-      -
+      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 -  In transit
 
    -  An item has been assigned to a recall and is in transit to the
       requester's chosen pickup branch
 
-   -  In transit recalls appear in the :ref:`recalls queue<recalls-queue-label>`
+   -  In transit recalls appear in
+
+      -  the :ref:`recalls queue<recalls-queue-label>`
+
+      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 -  Overdue
 
    -  A recalled item is overdue to be returned by the patron who currently has
       it
 
-   -  Overdue recalls appear in the
-      :ref:`overdue recalls list<recalls-overdue-label>` as
-      well as in the :ref:`recalls queue<recalls-queue-label>`
+   -  Overdue recalls appear in
+
+      -  the :ref:`overdue recalls list<recalls-overdue-label>`
+
+      -  the :ref:`recalls queue<recalls-queue-label>`
+
+      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 -  Fulfilled
 
    -  A recalled item has been checked out to the recall requester, and the
       recall is complete
 
-   -  Fulfilled recalls appear in the :ref:`old recalls list<recalls-old-label>`
+   -  Fulfilled recalls appear in
+
+      -  the :ref:`old recalls list<recalls-old-label>`
+
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 -  Expired
 
    -  The recall was not completed before a defined expiration date or the
       recall requester failed to pick up their waiting recall within the pickup
-      period
+      period defined in :ref:`RecallsMaxPickUpDelay`
+
+   -  Expired recalls appear in
+
+      -  the :ref:`old recalls list<recalls-old-label>`
+
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 -  Cancelled
 
    -  The recall request was cancelled.
 
-   -  Only requested or overdue recalls can be cancelled.
+   -  Cancelled recalls appear in
+
+      -  the :ref:`old recalls list<recalls-old-label>`
+
+      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
 
 .. _recalls-receive-label:
 
@@ -1242,8 +1281,8 @@ Overdue recalls appear in the :ref:`Overdue recalls list<recalls-overdue-label>`
 Expiring recalls
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If a recall as been awaiting pickup for longer than the allowed period, it
-should be expired automatically by the
+If a recall as been awaiting pickup for longer than the allowed period defined
+in :ref:`RecallsMaxPickUpDelay`, it should be expired automatically by the
 :ref:`expire\_recalls cronjob<cron-expire-recalls-label>`. However, it is
 possible to expire recalls manually.
 

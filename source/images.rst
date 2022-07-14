@@ -724,6 +724,12 @@
 .. |patronagelimit| image:: images/patrons/patronagelimit.png
 				:alt: Warning 'The following fields are wrong. Please fix them. Patron's age is incorrect for their category. Ages allowed are 5-17.'
 
+.. |patronrecalls| image:: images/patrons/patronrecalls.png
+				:alt: The Recalls tab in a patron's detail page shows all the recalls placed by this patron
+
+.. |patronrecallshistory| image:: images/patrons/patronrecallshistory.png
+				:alt: The Recalls history page in a patron's file
+
 .. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
 				:alt: Pop up window for patron search
 

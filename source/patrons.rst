@@ -1580,7 +1580,7 @@ cancel or suspend holds.
 Recalls
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If :ref:`recalls are enabled<recalls-label>`,
+If :ref:`recalls are enabled<recalls-label>`, currently active
 :ref:`recalls requested by the patron<request-recalls-opac-label>` will appear
 in this tab.
 
@@ -2401,6 +2401,20 @@ Fill out the information :
 |image1354|
 
 Choosers and Deliverers can be notified of planned deliveries via reports.  Example reports be found in the SQL Reports Library at https://wiki.koha-community.org/wiki/SQL_Reports_Patrons#Patron_Characteristics.
+
+.. _patron-recall-history-label:
+
+Recalls history
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If :ref:`recalls are enabled<recalls-label>`, active and past
+:ref:`recalls requested by the patron<request-recalls-opac-label>` will appear
+in this tab.
+
+|patronrecallshistory|
+
+From here staff members can see the status of each recall and
+:ref:`manage them<recalls-manage-label>`.
 
 .. _patron-search-label:
 
