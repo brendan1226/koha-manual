@@ -392,7 +392,7 @@ have Perl drivers) are:
 
 Alternatively you can configure Koha to send SMS via Email. In order
 to use this feature you need to set the :ref:`SMSSendDriver` system
-preference to 'Email' and confiugre the email gateways for the different
+preference to 'Email' and configure the email gateways for the different
 :ref:`SMS cellular providers <sms-cellular-providers-label>` of your patrons.
 
 In any case you might want to check if sending SMS to your patrons is
@@ -434,7 +434,7 @@ any of them are not defined.
   reason.
 
 There are parallels to all the above preferences at the per branch level which
-fall back in the same order as mentioned aboved before falling back to the system
+fall back in the same order as mentioned above before falling back to the system
 level preferences above when required.
 
 If you have the above configured correctly and your emails are still being
@@ -501,7 +501,7 @@ bib record?
 attach to a bibliographic record. For records with a big number of items
 exporting the MARC record as ISO 2709 might be problematic as this format
 has a size limit. Item numbers somewhere between 600 and 1000 items on a
-'normal' bibliographic record should be ok.
+'normal' bibliographic record should be OK.
 
 .. _faq-analytics-label:
 
