@@ -607,7 +607,7 @@ information in these notices. Here are some of what those notices do:
 
    -  ACQCLAIM is the code of the sample notice, but it's possible to define
       several notices choosing any code. Only the module 'Claim
-      aquisition' will be taken into account. All notices with this module
+      acquisition' will be taken into account. All notices with this module
       will appear in the pull down on the late orders page.
 
    -  *Get there:* More > Acquisitions > Late orders
@@ -929,7 +929,7 @@ information in these notices. Here are some of what those notices do:
 -  SERIAL_ALERT (New serial issue)
 
    -  Notice used in the serials module to notify patrons/staff
-      of new issues of a serial. SERIAL_ALERT (RLIST in older verisons)
+      of new issues of a serial. SERIAL_ALERT (RLIST in older versions)
       is provided as a sample notice, but the notice code can be chosen
       freely as only the module is taken into account. Multiple notices
       can also be managed.
@@ -1318,7 +1318,7 @@ top of your page and choose 'New profile'
 
 To add a new profile, you want to click on the 'New profile' button at
 the top of your page. Using the form that appears you can define the
-values to correct the card misalignments on your label sheet. You may
+values to correct the card misalignment on your label sheet. You may
 also choose 'Manage profiles' on the left side and select one of the
 currently available profiles for editing.
 
@@ -1946,7 +1946,7 @@ the page
 
 |image304|
 
-You will be brought to a page where you can edit exisitng rules or
+You will be brought to a page where you can edit existing rules or
 create a new rule
 
 |image305|
@@ -2523,7 +2523,7 @@ Using the form that appears you can decide what appears on your labels.
       |image1456|
 
    -  Barcode/Biblio: the barcode will appear at the top of the label and the
-      bibliographic information undeneath
+      bibliographic information underneath
 
       |image1455|
 
@@ -2568,7 +2568,7 @@ Using the form that appears you can decide what appears on your labels.
 
        **Note**
 
-       Call number spltting rules are managed under :ref:`Administration > 
+       Call number splitting rules are managed under :ref:`Administration >
        Classification sources <classification-sources-label>`.
 
 -  Choose your text settings such as alignment, font type and
@@ -2795,7 +2795,7 @@ collection, also letting them know where the item needs to be sent.
 Stock rotation
 ~~~~~~~~~~~~~~
 
-Stock rotation helps to spread resources more fairly amongst library branches
+Stock rotation helps to spread resources more fairly among library branches
 and allows patrons to see a wider range of titles.
 
 Items are popular whilst they are new at a particular branch. However, their
@@ -2810,7 +2810,7 @@ of time has passed at the current stage.
 
 Email notices may be used to provide the library branches with a list of
 items to be put in-transit to the next branch and if an item is found to be
-on loan at the time that it should be transfered then an alert will be
+on loan at the time that it should be transferred then an alert will be
 displayed when it is next returned.
 
 From the stock rotation tool page you can add new rotation plans and see a
@@ -2826,7 +2826,7 @@ rotation plan.
         :ref:`'Table settings'<column-settings-label>` section of the 
         Administration module (table id: stock_rotation).
 
-This tool utilises a cron job that must be configured to run on a daily basis.
+This tool utilizes a cron job that must be configured to run on a daily basis.
 
 Editing rota details
 ^^^^^^^^^^^^^^^^^^^^
@@ -2838,13 +2838,13 @@ Name: A clear name or code to identify the rota
 Cyclical: Denotes whether items remain (No) at the last library on the rotation
 plan upon reaching the end of the rota or whether they continue (Yes) to rotate,
 returning back to the first library on the rotation plan once they have
-completed their alloted time at the last library, indefinitely until manually
+completed their allotted time at the last library, indefinitely until manually
 removed from the rota.
 
 Active: Denotes whether a rota is active and as such whether items on it are
 rotating. It also governs whether items may be added to and removed from the
 rota.  A rota may be switched between active and inactive at any time allowing
-for rota maintanence.
+for rota maintenance.
 
 Description: One may optionally add an expanded description of the rota for
 display in summary views.
@@ -2899,7 +2899,7 @@ here too.
 Managing rota items - EDI
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Items can be automatically added to rotas at aquisition time by using the LRP
+Items can be automatically added to rotas at acquisition time by using the LRP
 (Library Rotation Plan) field in EDI.
 
 Managing rotation notices
@@ -2909,7 +2909,7 @@ Stock rotation can send email notices to branch libraries to aid in selecting
 the items due for rotation. Branch 'Reply-to' addresses will be used in
 preference to 'Email' addresses for the notice recipients.
 
-The contents of the notices can be customised in the normal manor through the
+The contents of the notices can be customized in the normal manor through the
 notices tool and the relevant notice has the code SR_SLIP.
 
 Permissions
@@ -2920,7 +2920,7 @@ The stock rotation tool uses two distinct permissions:
 manage_rotas:
   this governs a users ability to create, update and delete a rota.
 
-manate_rota_items:
+manage_rota_items:
   this governs a users ability to add, remove and progress
   items on a rota.
 
@@ -3220,7 +3220,7 @@ steps. The first is to stage records for import.
 
          .. Note::
 
-            Itemnumbers take precendence over barcodes
+            Itemnumbers take precedence over barcodes
 
       -  Ignore items: this will not add any items
       
@@ -3378,7 +3378,7 @@ Images can be uploaded in batches or individually.
     **Notes**
 
     Koha does not have a maximum file size limit for this tool, but
-    the webserver (such as Apache) may limit the maximum size of uploads
+    the web-server (such as Apache) may limit the maximum size of uploads
     (talk to your system administrator).
 
     Where there are multiple images for a record they will
@@ -4251,7 +4251,7 @@ From the 'Actions' column, you can
    status back to 'New'.
 
 You can also batch change statuses by checking the boxes next to the problem 
-reports you want to change and use the bottons at the top of the page.
+reports you want to change and use the button at the top of the page.
 
 .. _cash-management-label:
 
