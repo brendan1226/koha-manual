@@ -37,7 +37,7 @@ commonly-used cron jobs.
 Cron jobs
 -------------------------
 
-The locations below assume a dev install which puts the crons in misc/,
+The locations below assume a development install which puts the crons in misc/,
 if you have a standard install you may want to look in bin/ for these
 files if you cannot find them in misc/
 
@@ -234,7 +234,7 @@ Frequency suggestion: nightly
 
     -  -o|--out 
 
-       -  ouput directory for logs (defaults to env or /tmp if the directory does not exist)
+       -  output directory for logs (defaults to env or /tmp if the directory does not exist)
 
     -  -v|--verbose
 
@@ -544,7 +544,7 @@ for example), you can add it to your crontab.
 
     **DESCRIPTION**
 
-    If the :ref:`EnhancedMessagingPreferences` syspref is enabled after borrowers have
+    If the :ref:`EnhancedMessagingPreferences` system preference is enabled after borrowers have
     been created in the DB, those borrowers won't have messaging transport
     preferences default values as defined for their borrower category. So you would
     have to modify each borrower one by one if you would like to send them 'Hold
@@ -880,7 +880,7 @@ not.
     **PARAMETERS**
 
     -  --host=http://default.tld
-       Server host used when URL doesn't have one, ie doesn't begin with
+       Server host used when URL doesn't have one, i.e. doesn't begin with
        'http:'. For example, if --host=mylib.com, then when 856$u contains
        'img/image.jpg', the url checked is: http://www.mylib.com/image.jpg.
 
@@ -907,7 +907,7 @@ not.
        Timeout for fetching URLs. By default 10 seconds.
 
     -  --maxconn=1000
-       Number of simulaneous HTTP requests. By default 200 connexions.
+       Number of simultaneous HTTP requests. By default 200 connections.
 
 .. _cron-delete-records-via-leader-label:
 
@@ -1333,7 +1333,7 @@ Does: runs pre-existing saved reports
         Password to pass to the SMTP server for authentication
 
      -  --method
-        The type of authentication. Ie. LOGIN, DIGEST-MD5, etc.
+        The type of authentication, i.e. LOGIN, DIGEST-MD5, etc.
 
      -  --to=s
         E-mail address to send report to
@@ -1380,7 +1380,7 @@ Daemons
 -------------------------
 
 Daemons are continuously running tasks that help support Koha
-operation.  Your database and webserver are run as daemons.
+operation.  Your database and web-server are run as daemons.
 Newer versions of Koha start two different daemons for most koha instances:
 
   - zebra - this is the index server
