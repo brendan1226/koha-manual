@@ -522,6 +522,120 @@ Frequency suggestion: nightly
     (Processes all branches, shows all messages, and reports the patrons who would be
     affected. Takes no action on the database)
 
+.. _cron-borrowers-messaging-preferences-label:
+
+Update patrons' messaging preferences
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/maintenance/borrowers-force-messaging-defaults.pl
+
+Does: updates patrons' messaging preferences to the default values set in the 
+:ref:`patron categories<patron-categories-label>`.
+
+Messaging preferences defaults are automatically set when 
+:ref:`adding a new patron <add-a-new-patron-label>` or when 
+:ref:`importing patrons with the patron import tool<patron-import-label>`. 
+However, if you import patrons directly in the database, these messaging 
+preferences will not be set.
+
+There is no suggested frequency. This is a tool to be used when needed, although
+if you regularly import patrons directly in the database (through a third-party, 
+for example), you can add it to your crontab.
+
+    **DESCRIPTION**
+
+    If the :ref:`EnhancedMessagingPreferences` syspref is enabled after borrowers have
+    been created in the DB, those borrowers won't have messaging transport
+    preferences default values as defined for their borrower category. So you would
+    have to modify each borrower one by one if you would like to send them 'Hold
+    Filled' notice for example.
+
+    This script creates/overwrites messaging preferences for all borrowers and sets
+    them to default values defined for the category they belong to (unless you
+    use the options -not-expired or -no-overwrite to update a subset).
+
+    **PARAMETERS**
+
+    -  --doit
+    
+       Update the patrons. The script will not update patrons' messaging 
+       preferences without this option. It will only list the patrons who 
+       would have been updated.
+    
+    -  --not-expired
+    
+       Only update patrons who are still active (whose files are not yet
+       expired).
+       
+    -  --no-overwrite
+    
+       Only update patrons without any messaging preferences. This option will 
+       skip patrons who have already set their preferences.
+       
+    -  --category
+    
+       Only update patrons from the specified category.
+       
+       .. Warning::
+         
+          This option **cannot** be repeated.
+          
+          For example:: 
+                  
+            borrowers-force-messaging-defaults.pl --doit --category PT --category B
+          
+          will only update patrons from category B (the last category specified).
+       
+    -  --since
+    
+       Only update patrons enrolled since the specified date.
+       
+       .. Note::
+         
+          This option can use specific or relative dates. 
+          
+          For example::
+          
+            borrowers-force-messaging-defaults.pl --doit --since "2022-07-12"
+          
+          will only update patrons enrolled since July 12, 2022.
+          
+          And::
+ 
+            borrowers-force-messaging-defaults.pl --doit --since `date -d "1 day ago" '+%Y-%m-%d'
+          
+          will only update patrons enrolled since yesterday.
+
+    **USAGE EXAMPLES**
+
+    .. code-block::
+    
+      borrowers-force-messaging-defaults.pl --doit
+    
+    Updates all patrons to give them the default messaging preferences values 
+    from their respective category.
+    
+    .. code-block::
+      
+      borrowers-force-messaging-defaults.pl --doit --not-expired
+    
+    Updates all patrons whose memberships are not expired to give them the 
+    default messaging preferences values from their respective category.
+       
+    .. code-block::
+      
+      borrowers-force-messaging-defaults.pl --doit --category PT
+    
+    Updates all patrons in the PT category to give them the default messaging 
+    preferences for that category.
+    
+    .. code-block::
+      
+      borrowers-force-messaging-defaults.pl --doit --no-overwrite --since "2022-03-01"
+      
+    Updates patrons who do not have any messaging preferences set and who are 
+    enrolled since March 1st, 2022.
+
 .. _cron-notices-label:
 
 Notices
