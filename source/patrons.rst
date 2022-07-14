@@ -811,7 +811,7 @@ Patron permissions defined
       -  The ability to access the :ref:`OAI sets <oai-sets-configuration-label>`
          configuration in the administration module.
 
-   -  Manage extened patron attributes (manage\_patron\_attributes)
+   -  Manage extended patron attributes (manage\_patron\_attributes)
 
       -  The ability to access the :ref:`patron attribute types <patron-attribute-types-label>`
          configuration in the administration module.
@@ -823,7 +823,7 @@ Patron permissions defined
 
    -  Manage search engine configuration (manage\_search\_engine\_config)
 
-      -  The ability to access the Search engine configuraton in the
+      -  The ability to access the Search engine configuration in the
          administration module. Note: This area will only be visible when
          the :ref:`SearchEngine` system preference is set to 'Elasticsearch'.
 
@@ -866,7 +866,7 @@ Patron permissions defined
       -  The ability to access the Patrons module to view patron files,
          as well as adding new patrons and editing patron files
 
-   -  View patron infos from any libraries (view\_borrower\_infos\_from\_any\_libraries)
+   -  View patron information from any libraries (view\_borrower\_infos\_from\_any\_libraries)
 
    -  If not set the logged in user will only be able to access patron
       information from their own library or group of libraries.
@@ -948,7 +948,7 @@ Patron permissions defined
    -  Remaining permissions for managing fines and fees (remaining\_permissions)
 
       -  Grant the ability to manage fines and fees other than the actions
-         described in the other subpermissions (dicounts, payouts, refunds and 
+         described in the other sub-permissions (discounts, payouts, refunds and
          writeoffs)
 
    -  Write off fines and fees (writeoff)
@@ -1558,7 +1558,7 @@ title and the details will appear in the tab.
 
      The barcode and call number will only appear on item-level holds or
      holds that have been confirmed. Record-level holds that are not
-     waiting to be picked up will not have barocdes or call numbers.
+     waiting to be picked up will not have barcodes or call numbers.
 
 From here you can manage the patron's holds: change the pickup library,
 cancel or suspend holds.
@@ -1768,7 +1768,7 @@ the users available permissions and the account type and status.
     line it will reverse the payment process restoring the amountoutstanding
     for any debts/debits which the payment/credit may have previously been 
     used to offset. This action is most commonly used to correct cases where
-    a payment was recorded but never actually recieved. The credit line will be
+    a payment was recorded but never actually received. The credit line will be
     set to a zero amount and updated to `VOID`.
 
 - A button to cancel (remove) a charge/debit
@@ -1889,7 +1889,7 @@ the top of this tab if you are part way through a transaction.
    **Note**
 
    - If the :ref:`FinePaymentAutoPopup` system preference is enabled a print dialogue window
-     will display.  If change was given for this trancaction the details will be included when 
+     will display.  If change was given for this transaction the details will be included when
      using this system preference. 
 
    - In addition to printing receipts you can enable email receipts for payment and writeoff transactions
@@ -2215,7 +2215,7 @@ Patron discharges
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 A discharge is a certificate that says the patron has no current
-checkouts, no holds and owe no money. To enable this opti`on on the
+checkouts, no holds and owe no money. To enable this option on the
 patron record you need to set the :ref:`useDischarge`
 system preference to 'Allow'.
 
