@@ -762,6 +762,33 @@
 
 .. SEARCHING
 
+.. |advancedsearch-date| image:: images/searching/advancedsearch-date.png
+				:alt: Date and language limits section of the advanced search form in the staff interface
+
+.. |advancedsearchform| image:: images/searching/advancedsearchform.png
+				:alt: The advanced search form in the staff interface
+
+.. |advancedsearch-itypetabs| image:: images/searching/advancedsearch-itypetabs.png
+				:alt: Advanced search tabbed limits for item type, shelving location and collection
+
+.. |advancedsearch-location-availability| image:: images/searching/advancedsearch-location-availability.png
+				:alt: Location and availability limits section of the advanced search form in the staff interface
+
+.. |advancedsearch-searchfor| image:: images/searching/advancedsearch-searchfor.png
+				:alt: Search for section of the advanced search form in the staff interface
+
+.. |advancedsearch-searchfor-moreoptions| image:: images/searching/advancedsearch-searchfor-moreoptions.png
+				:alt: Search for section of the advanced search form in the staff interface when more options are enabled
+
+.. |advancedsearch-searchfor-moreoptions-example| image:: images/searching/advancedsearch-searchfor-moreoptions-example.png
+				:alt: Search for section of the advanced search form in the staff interface when more options are enabled with an example (Author Twain and Title Huckleberry Finn or Title Tom sawyer)
+
+.. |advancedsearch-sortby| image:: images/searching/advancedsearch-sortby.png
+				:alt: Sort by section of the advanced search form in the staff interface
+
+.. |advancedsearch-subtypes| image:: images/searching/advancedsearch-subtypes.png
+				:alt: Subtypes limits section of the advanced search form in the staff interface
+
 .. |noresults| image:: images/searching/noresults.png
 				:alt: No results match your search for 'king arthur camelot merlin'.
 
@@ -886,6 +913,11 @@
 
 .. |vendorwarning| image:: images/serials/vendorwarning.png
 				:alt: Warning pop up saying 'If you wish to claim late or missing issues you must link this subscription to a vendor. Click OK to ignore or Cancel to return and enter a vendor'
+
+.. STAFF INTERFACE
+
+.. |menusearchbar| image:: images/staffinterface/menusearchbar.png
+				:alt: Menu and search bar at the top of the page in the staff interface
 
 .. TOOLS
 
@@ -1111,7 +1143,6 @@
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
 .. |image107| image:: images/admin/globalprefs/displayFacetCount.png
-.. |image108| image:: images/admin/globalprefs/AdvancedSearchTypes.png
 .. |image113| image:: images/admin/globalprefs/Display856uAsImage.png
 .. |image122| image:: images/admin/basicparams/librarylist.png
 .. |image123| image:: images/admin/basicparams/grouplists.png
@@ -1864,13 +1895,6 @@
 .. |image1030| image:: images/opac/mylists.png
 .. |image1031| image:: images/opac/dischargeopac.png
 .. |image1032| image:: images/opac/dischargeopac-confirm.png
-.. |image1042| image:: images/searching/menubar.png
-.. |image1043| image:: images/searching/searchoptions.png
-.. |image1044| image:: images/searching/advsearch.png
-.. |image1045| image:: images/searching/numresults.png
-.. |image1046| image:: images/searching/feweropts.png
-.. |image1047| image:: images/searching/advoptions.png
-.. |image1048| image:: images/searching/advsortby.png
 .. |image1049| image:: images/searching/ex1.png
 .. |image1050| image:: images/searching/ex2.png
 .. |image1051| image:: images/searching/ex3.png

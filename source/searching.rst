@@ -50,6 +50,470 @@ Too many words in the search box will find very few matches.
 
 |noresults|
 
+.. _advanced-searching-label:
+
+Advanced searching
+-------------------------------------------------------------------------------
+
+Advanced search can help when the basic search returns too many results.
+
+-  *Get there:* Search or Advanced search
+
+The advanced search form offers many ways to limit the results of your
+search. You can search using the Boolean operators AND, OR, and NOT;
+limit by item type; limit by year and language; limit by subtypes
+audience, content, format, or additional content types; by location and
+by availability.
+
+You can use as many sections as you need, none are mandatory, as long as there
+is at least one search term or one limit selected.
+
+|advancedsearchform|
+
+.. _advanced-search-terms-label:
+
+Search terms
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In the first section in the advanced search form provides several search boxes
+to search different indexes at the same time.
+
+|advancedsearch-searchfor|
+
+If the :ref:`expandedSearchOption` system preference is set to 'show', options
+to choose Boolean operators will be automatically displayed. If the preference
+is set to 'don't show', clicking 'More options' will make those options appear.
+
+|advancedsearch-searchfor-moreoptions|
+
+In this section you can choose among the many indexes in the drop down menus.
+The text box that follows is where you enter your first search term or terms.
+On the second line, you can choose the Boolean operator you want to use in your
+search. The options are 'and', 'or', and 'not'. Then, you would again choose
+the index to search, followed by the second term or terms. If you have more
+concepts you want to include in your search, you can click the [+] to add
+another line for your search.
+
+For example, this is a search for records where the author is Twain and the
+title contains either 'Huckleberry Finn' or 'Tom Sawyer'.
+
+|advancedsearch-searchfor-moreoptions-example|
+
+Boolean operators broaden or narrow searches.
+
+-  AND: narrows results because the search will retrieve the records
+   that include all the search terms.
+
+-  OR: expands the results because the search will look for occurrences of all
+   the search terms, whether they are in the same record or not.
+
+-  NOT: excludes records that contain the search term.
+
+The indexes available in the advanced search form are the following (see more
+about indexes and which MARC fields are indexed in each in the
+:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+
++---------------------------+----------------------+--------------+
+| Index option              | Index searched       | Search type  |
++===========================+======================+==============+
+| Keyword                   | all                  | keyword      |
++---------------------------+----------------------+--------------+
+| Keyword as phrase         | all                  | exact phrase |
++---------------------------+----------------------+--------------+
+| Author                    | author               | keyword      |
++---------------------------+----------------------+--------------+
+| Author as phrase          | author               | exact phrase |
++---------------------------+----------------------+--------------+
+| Corporate name            | corporate-name       | keyword      |
++---------------------------+----------------------+--------------+
+| Conference name           | conference-name      | keyword      |
++---------------------------+----------------------+--------------+
+| Corporate name as phrase  | corporate-name       | exact phrase |
++---------------------------+----------------------+--------------+
+| Conference name as phrase | conference-name      | exact phrase |
++---------------------------+----------------------+--------------+
+| Personal name             | personal-name        | keyword      |
++---------------------------+----------------------+--------------+
+| Personal name as phrase   | personal-name        | exact phrase |
++---------------------------+----------------------+--------------+
+| Title                     | title                | keyword      |
++---------------------------+----------------------+--------------+
+| Title as phrase           | title                | exact phrase |
++---------------------------+----------------------+--------------+
+| Series title              | title-series         | keyword      |
++---------------------------+----------------------+--------------+
+| Subject                   | subject              | keyword      |
++---------------------------+----------------------+--------------+
+| Subject as phrase         | subject              | exact phrase |
++---------------------------+----------------------+--------------+
+| Barcode                   | barcode              | keyword      |
++---------------------------+----------------------+--------------+
+| Shelving location         | location (see note)  | keyword      |
++---------------------------+----------------------+--------------+
+| Standard number           | identifier-standard  | number       |
++---------------------------+----------------------+--------------+
+| ISBN                      | isbn                 | isbn         |
++---------------------------+----------------------+--------------+
+| ISSN                      | issn                 | number       |
++---------------------------+----------------------+--------------+
+| Call number               | local-classification | keyword      |
++---------------------------+----------------------+--------------+
+| Language                  | ln                   | keyword      |
++---------------------------+----------------------+--------------+
+| Notes/Comments            | note                 | keyword      |
++---------------------------+----------------------+--------------+
+| Curriculum                | curriculum           | keyword      |
++---------------------------+----------------------+--------------+
+| Publisher                 | publisher            | keyword      |
++---------------------------+----------------------+--------------+
+| Publisher location        | pl                   | keyword      |
++---------------------------+----------------------+--------------+
+| Publication date          | date-of-publication  | date         |
++---------------------------+----------------------+--------------+
+| Acquisition date          | date-of-acquisition  | date         |
++---------------------------+----------------------+--------------+
+
+.. Note::
+
+   If using :ref:`LOC authorized values<existing-values-label>` in the
+   :ref:`item location field<adding-items-label>`, the location indexed is the
+   authorized value code.
+
+..
+  Document 'scan indexes' check box
+
+..
+  Document 'Apply field weights to search'
+
+.. _advanced-search-limits-tabs-label:
+
+Item types, locations and collections limits
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Under the search boxes, there are tabs that allows you to limit your search
+by item type, shelving location or collection.
+
+|advancedsearch-itypetabs|
+
+The tabs shown here, as well as their order are controlled by the
+:ref:`AdvancedSearchTypes` system preference (or :ref:`OpacAdvancedSearchTypes`
+for the advanced search form in the OPAC).
+
+.. Note::
+
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
+   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the 'Item
+   types' option).
+
+   It is not possible to hide it in the staff interface.
+
+It is possible, when searching, to check multiple options in multiple tabs. In
+that case, options from the same tab are searched with the OR operator and the
+options for different tabs are searched with the AND operator. For example, if
+a user checks the 'Books' and 'Reference' item types as well as the 'Children's
+area' and 'General stacks' shelving locations, the options will be linked like
+this: (Books OR Reference) AND (Children's area OR General stacks).
+
+For each tab, the following indexes are searched (see more
+about indexes and which MARC fields are indexed in each in the
+:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+
++---------------------------+----------------------+
+| Tab                       | Index searched       |
++===========================+======================+
+| Item type                 | itype                |
++---------------------------+----------------------+
+| Shelving location         | location             |
++---------------------------+----------------------+
+| Collection                | ccode                |
++---------------------------+----------------------+
+
+.. _advanced-search-date-lang-limits-label:
+
+Date and language limits
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The next section only appears if you click 'More option' or if the
+:ref:`expandedSearchOption` system preference is set to 'show'. It allows you
+to limit your search based on publication date or language.
+
+|advancedsearch-date|
+
+.. Note::
+
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
+   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the
+   'Publication date' or the 'Language' option).
+
+   It is not possible to hide it in the staff interface.
+
+The 'Year' limit allows you to search for titles published in a
+specific year as well as a range of years.
+
+-  '2005' will search for titles published in 2005
+
+-  '2005-2010' will search for titles published between 2005 and 2010 (including
+   2005 and 2010)
+
+-  '-2010' will search for titles published in 2010 and before
+
+-  '<2010' will search for titles published before 2010 (excluding 2010)
+
+-  '2005-' will search for titles published in 2005 and after
+
+-  '>2005' will search for titles published after 2005 (excluding 2005)
+
+The 'Language' and 'Language of original' limits allow you to search for titles
+in specific languages or translated from specific languages.
+
+.. Note::
+
+   By default, the languages drop-down menus are populated by all languages. It
+   is possible to limit the list with the :ref:`AdvancedSearchLanguages` system
+   preference.
+
+For each search field, the following indexes are searched (see more
+about indexes and which MARC fields are indexed in each in the
+:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+
++---------------------------+----------------------+
+| Search field              | Index searched       |
++===========================+======================+
+| Year                      | date-of-publication  |
++---------------------------+----------------------+
+| Language                  | ln                   |
++---------------------------+----------------------+
+| Language of original      | language-original    |
++---------------------------+----------------------+
+
+.. _advanced-search-subtype-limits-label:
+
+Subtype limits
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The next section allows you to limit your search with coded values.
+
+|advancedsearch-subtypes|
+
+.. Note::
+
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
+   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the
+   'Subtypes' option).
+
+   It is not possible to hide it in the staff interface.
+
+The 'Audience' drop down menu can be used to limit the results to a specific
+target audience.
+
+-  Preschool
+
+-  Primary
+
+-  Pre-adolescent
+
+-  Adolescent
+
+-  Adult
+
+-  Specialized
+
+-  General
+
+-  Juvenile
+
+The 'Content' drop down menu can be used to limit the results to a specific
+type of content.
+
+-  Fiction
+
+-  Non-fiction
+
+-  Biography
+
+-  Musical recording
+
+-  Non-musical recording
+
+The 'Format' drop down menu can be used to limit the results to a specific
+type of format.
+
+-  Regular print
+
+-  Large print
+
+-  Braille
+
+-  CD audio
+
+-  Cassette recording
+
+-  VHS tape / Videocassette
+
+-  DVD video / Videodisc
+
+-  CD software
+
+-  Website
+
+The 'Additional content types' drop down menu can be used to further limit
+results to a specific type of content.
+
+-  Abstract / Summaries
+
+-  Bibliographies
+
+-  Catalogs
+
+-  Encyclopedias
+
+-  Handbooks
+
+-  Legal articles
+
+-  Indexes
+
+-  Patent documents
+
+-  Discographies
+
+-  Legislation
+
+-  Theses
+
+-  Surveys
+
+-  Reviews
+
+-  Programmed texts
+
+-  Filmographies
+
+-  Directories
+
+-  Statistics
+
+-  Technical reports
+
+-  Legal cases and case notes
+
+-  Law reports and digests
+
+-  Treaties
+
+For each search field, the following indexes are searched (see more
+about indexes and which MARC fields are indexed in each in the
+:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+
++---------------------------+----------------------+
+| Search field              | Index searched       |
++===========================+======================+
+| Audience                  | ta                   |
++---------------------------+----------------------+
+| Content                   | lf                   |
+|                           | bio                  |
+|                           | rtype                |
++---------------------------+----------------------+
+| Format                    | ff7-01-02            |
++---------------------------+----------------------+
+| Additional content types  | ctype                |
++---------------------------+----------------------+
+
+.. _advanced-search-location-availability-label:
+
+Location and availability
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The 'location and availability' section allows you to limit your search further.
+
+|advancedsearch-location-availability|
+
+.. Note::
+
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
+   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the 'Location
+   and availability' option).
+
+   It is not possible to hide it in the staff interface.
+
+The 'Limit to available items' box can be checked to show only available items
+in the results.
+
+.. Warning::
+
+   The 'Limit to available items' option only removes items that are currently
+   checked out. It does *not* remove items that are withdrawn, lost, or
+   otherwise not for loan.
+
+The 'Individual libraries' drop down menu can be used to limit the search to a
+specific library.
+
+If you have :ref:`library groups<library-groups-label>` that are selected to be
+search groups, they will appear under 'Groups of libraries'.
+
+.. Warning::
+
+   The location limit looks for the item's home library, not its current
+   library.
+
+For each search field, the following indexes are searched (see more
+about indexes and which MARC fields are indexed in each in the
+:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+
++---------------------------+----------------------+
+| Search field              | Index searched       |
++===========================+======================+
+| Available items           | onloan               |
++---------------------------+----------------------+
+| Individual libraries      | homebranch           |
+| or                        |                      |
+| groups of libraries       |                      |
++---------------------------+----------------------+
+
+.. _advanced-search-sort-label:
+
+Sorting
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Finally, you can choose how the results will be sorted.
+
+|advancedsearch-sortby|
+
+.. Note::
+
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
+   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the 'Sorting'
+   option).
+
+   It is not possible to hide it in the staff interface.
+
+The default sort is set in the
+:ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>`
+system preferences, but you can choose to sort by
+author, by title, by call number, by dates, or by popularity (which uses
+the information on total issues found in the items table).
+
+-  Relevance: when using ElasticSearch, the relevance is calculated with the
+   weight of fields and the number of occurrences of the search terms in each
+   field.
+
+-  Popularity: this sort uses the issues index, the number of issues for each
+   item on a record.
+
+-  Author: this sort uses the author index
+
+-  Call number: this sort uses the cn-sort index, which is built using the
+   classification scheme and the call number
+
+-  Publication/Copyright date: this sort uses the date-of-publication index
+
+-  Acquisition date: this sort uses the date-of-acquisition index
+
+-  Title: this sort uses the title index
+
+See more about indexes and which MARC fields are indexed in each in the
+:ref:`Koha search indexes<koha-search-indexes-label>` section below.
+
 .. _search-history-label:
 
 Search history
@@ -245,78 +709,6 @@ between Attribute 8822 and Attribute 8703. These attributes are most
 commonly used for limiting. The fixed field attributes currently
 represent the BK codes. Other format codes, if needed, could be defined.
 
-.. _advanced-searching-label:
-
-Advanced searching
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-When you can't find the most appropriate material with a general search,
-you can move to the Advanced Search page by clicking on the Search
-option on the persistent toolbar.
-
-|image1042|
-
-The Advanced Search page offers many ways to limit the results of your
-search. You can search using the Boolean operators AND, OR, and NOT;
-limit by item type; limit by year and language; limit by subtypes
-audience, content, format, or additional content types; by location and
-by availability.
-
-The first limiting section on the Advanced Search page provides a quick
-and simple way to use the Boolean operators in your search. Note that
-this display depends on a system preference setting. This option can be
-found on the Administration > System Preferences > Searching page. The
-option called :ref:`expandedSearchOption` must be
-set to 'show' to see the following display.
-
-|image1043|
-
-In this section you can choose among the many indexes by clicking on the
-arrow in the first box. The blank box that follows is where you enter
-your first search term or terms. On the second line, you can choose the
-Boolean operator you want to use in your search. The options are 'and',
-'or', and 'not'. Then, you would again choose the index to search,
-followed by the second term or terms. If you have more concepts you want
-to include in your search, you can click the [+] to add another line for
-your search.
-
-A sample search is shown next, followed by its results:
-
-|image1044|
-
-|image1045|
-
-When you use the Boolean operators to broaden or narrow a search,
-remember the action of each operator. The 'and' operator narrows the
-results you'll retrieve because the search will retrieve the records
-that include all your search terms. The 'or' operator expands the
-results because the search will look for occurrences of all of your
-search terms. The 'not' operator excludes records with the term that
-follows the operator.
-
-Note: If you leave this :ref:`expandedSearchOption`
-set to 'don't show', this is the display you will see:
-
-|image1046|
-
-The Advanced Search page then shows the multiple kinds of limits that
-can be applied to your search results. Either check a box or select from
-the drop down menus to narrow your search. You will type the year, year
-range, or a 'greater than (>)' or 'less than (<)' year.
-
-|image1047|
-
-Finally, you can choose how the results will be sorted. The pre-defined
-sort options are in the final area of the Advanced Search screen.
-
-|image1048|
-
-The default sort is by relevance, although you can choose to sort by
-author, by title, by call number, by dates, or by popularity (which uses
-the information on total issues found in the items table). If you would
-prefer a different default sort, you can set
-:ref:`defaultSortField <defaultsortfield-and-defaultsortorder-label>` to one of the other choices in
-Administration > System Preferences > Searching.
 
 .. _search-results-label:
 
