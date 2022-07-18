@@ -12,6 +12,38 @@ OPAC
 Advanced search options
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _opacadvancedsearchtypes-label:
+
+OpacAdvancedSearchTypes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Show tabs in the OPAC advanced search for limiting searches on the \_\_\_
+fields.
+
+Default: itemtypes
+
+Description:
+
+-  On the advanced search page in the OPAC, you can choose to allow filters on
+   one or all of the following: item types (itemtypes), collection codes
+   (ccode) and shelving location (loc).
+
+-  Separate multiple values with a pipe (\|). For example, enter itemtypes\|loc
+   to allow to limit searches on item type and shelving location.
+
+-  The order in which the options are entered in the system preference is the
+   order in which the tabs will appear. The first option in the system
+   preference is the selected tab.
+
+-  If left empty, "itemtypes" is used.
+
+-  Values within the search type are OR'ed together, while each different
+   search type is AND'ed together in the query limits.
+
+See also:
+
+-  :ref:`AdvancedSearchTypes`
+
 .. _opacadvsearchmoreoptions-label:
 
 OpacAdvSearchMoreOptions

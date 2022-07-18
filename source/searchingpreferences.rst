@@ -807,32 +807,41 @@ Description:
 .. _advancedsearchtypes-label:
 
 AdvancedSearchTypes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: itemtype
+Asks: Show tabs in the staff interface advanced search for limiting
+searches on the \_\_\_ fields.
 
-Asks: Show tabs in OPAC and staff-side advanced search for limiting
-searches on the \_\_\_ fields (separate values with \|).
+Default: itemtypes
 
 Description:
 
--  On the advanced search page you can choose to allow filters on one or
-   all of the following: Item types (itemtypes), Collection Codes
-   (ccode) and Shelving Location (loc). If you would like to be able to
-   limit searches on item type and shelving location for example you
-   would enter itemtypes\|loc in the preference input box. The order of
-   these fields will determine the order of the tabs in the OPAC and
-   staff client advanced search screens. Values within the search type
-   are OR'ed together, while each different search type is AND'ed
-   together in the query limits. The current stored values are supported
-   without any required modification.Each set of advanced search fields
-   are displayed in tabs in both the OPAC and staff client. The first
-   value in the AdvancedSearchTypes syspref is the selected tab; if no
-   values are present, "itemtypes" is used. For non-itemtype values, the
-   value in AdvancedSearchTypes must match the Authorised Value name,
-   and must be indexed with 'mc-^ prefixing that name.
+-  On the advanced search page in the staff interface, you can choose to allow
+   filters on one or all of the following: item types (itemtypes), collection
+   codes (ccode) and shelving location (loc).
 
-   |image108|
+|advancedsearch-itypetabs|
+
+-  Separate multiple values with a pipe (\|). For example, enter itemtypes\|loc
+   to allow to limit searches on item type and shelving location.
+
+-  The order in which the options are entered in the system preference is the
+   order in which the tabs will appear. The first option in the system
+   preference is the selected tab.
+
+-  If left empty, "itemtypes" is used.
+
+-  Values within the search type are OR'ed together, while each different
+   search type is AND'ed together in the query limits.
+
+See also:
+
+-  :ref:`OpacAdvancedSearchTypes`
+
+..
+  This text was here, I think it refers to adding custom options? I'm not sure... CCLR 2022-07-18
+  For non-itemtype values, the value in AdvancedSearchTypes must match the
+  Authorised Value name, and must be indexed with 'mc-^ prefixing that name.
 
 .. _expandedsearchoption-label:
 
