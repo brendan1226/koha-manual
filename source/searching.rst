@@ -5,6 +5,51 @@
 Searching
 =========
 
+.. _basic-searching-label:
+
+Basic searching
+-------------------------------------------------------------------------------
+
+The search box that library staff will see most often is the persistent search
+box at the top of the page in the staff interface.
+
+|searchboxintranet|
+
+In the OPAC, library patrons will see a search box at the top of most pages.
+
+|searchboxopac|
+
+To search, enter a word or multiple words in the search box.
+When no search index is specified, a keyword search is performed.
+
+.. Note::
+
+   You can verify this by typing one word into the form and note the number of
+   results. Then, repeat the search with a minor change: in front of the search
+   word, type 'kw=' followed by the same search term. The results will be
+   identical.
+
+When you have more than one word in the search box, Koha will still do a
+keyword search, but with the Boolean operator 'AND'. This will narrow your
+search to only records matching all the words.
+
+When searching, select the major terms of what you are looking for and enter
+them into the persistent search box.
+
+|searchterms|
+
+Koha will perform the search and return the results.
+
+|resultssummary|
+
+The order of the words does not affect the retrieval results.
+
+|resultssummary2|
+
+Too many words in the search box will find very few matches.
+
+|noresults|
+
 .. _search-history-label:
 
 Search history
@@ -72,9 +117,9 @@ searching guide. The indexing fields described in this document relate
 to the bibliographic data and does not address authority database
 indexing.
 
-.. _indexing-and-searching-description-label:
+.. _zebra-indexing-label:
 
-Indexing and searching description
+Zebra indexing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Koha's databases are indexed by the Zebra open-source software. The
@@ -199,50 +244,6 @@ Examples of fixed field elements indexing can be seen on the chart
 between Attribute 8822 and Attribute 8703. These attributes are most
 commonly used for limiting. The fixed field attributes currently
 represent the BK codes. Other format codes, if needed, could be defined.
-
-.. _basic-searching-label:
-
-Basic searching
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The search box that library staff and library patrons will see most
-often is the persistent search box at the top of the page. Koha
-interprets the searches as keyword searches.
-
-|image1037|
-
-To start a search, you enter a word or multiple words in the search box.
-When a single word is entered, a keyword search is performed. You can
-check this out by typing one word into the form and note the number of
-results located. Then, repeat the search with a minor change. In front
-of the search word, type 'kw=' followed by the same search term. The
-results will be identical.
-
-When you have more than one word in the search box, Koha will still do a
-keyword search, but a bit differently. Each word will be searched on its
-own, then the Boolean connector 'and' will narrow your search to those
-items with all words contained in matching records.
-
-Suppose you want to find material about how libraries are using mashups.
-You'll select the major words and enter them into the persistent search
-box.
-
-|image1038|
-
-The response to this search is:
-
-|image1039|
-
-The order of the words does not affect the retrieval results, so you
-could also enter the search as "mashups library". The response to this
-search is results
-
-|image1040|
-
-Too many words in the search box will find very few matches, as the
-following example illustrates:
-
-|image1041|
 
 .. _advanced-searching-label:
 

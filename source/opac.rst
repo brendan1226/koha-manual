@@ -14,7 +14,7 @@ To search the OPAC you can either choose to enter your search words in
 the box at the top of the OPAC or click on the 'Advanced search' link to
 perform a more detailed search.
 
-|image937|
+|searchboxopac|
 
 For more on searching check the '`Searching <#searching>`__' chapter in
 this manual.

@@ -697,6 +697,9 @@
 .. |resetpw| image:: images/opac/resetpw.png
 				:alt: The reset password form
 
+.. |searchboxopac| image:: images/opac/searchboxopac.png
+				:alt: Library catalog search box at the top of the page in the OPAC
+
 .. |suggestfrommyaccount| image:: images/opac/suggestfrommyaccount.png
 				:alt: There is a link 'New purchase suggestion' under the title of the page
 
@@ -758,6 +761,21 @@
 .. SEARCH HISTORY
 
 .. SEARCHING
+
+.. |noresults| image:: images/searching/noresults.png
+				:alt: No results match your search for 'king arthur camelot merlin'.
+
+.. |resultssummary| image:: images/searching/resultssummary.png
+				:alt: 4 results found for 'king arthur'
+
+.. |resultssummary2| image:: images/searching/resultssummary2.png
+				:alt: 4 results found for 'arthur king'
+
+.. |searchboxintranet| image:: images/searching/searchboxintranet.png
+				:alt: Search the catalog box at the top of the page in the staff interface
+
+.. |searchterms| image:: images/searching/searchterms.png
+				:alt: Search the catalog box at the top of the page in the staff interface with the words 'king arthur' typed inside
 
 .. SERIALS
 
@@ -1759,7 +1777,6 @@
 .. |image934| image:: images/reports/dictconfirm.png
 .. |image935| image:: images/reports/dictlist.png
 .. |image936| image:: images/reports/dictionarylimit.png
-.. |image937| image:: images/opac/searchbox.png
 .. |image938| image:: images/opac/totalresults-rss.png
 .. |image939| image:: images/opac/sortingresults.png
 .. |image940| image:: images/opac/leader.png
@@ -1847,11 +1864,6 @@
 .. |image1030| image:: images/opac/mylists.png
 .. |image1031| image:: images/opac/dischargeopac.png
 .. |image1032| image:: images/opac/dischargeopac-confirm.png
-.. |image1037| image:: images/searching/searchbox.png
-.. |image1038| image:: images/searching/searchterms.png
-.. |image1039| image:: images/searching/resultssummary.png
-.. |image1040| image:: images/searching/resultssummary2.png
-.. |image1041| image:: images/searching/noresults.png
 .. |image1042| image:: images/searching/menubar.png
 .. |image1043| image:: images/searching/searchoptions.png
 .. |image1044| image:: images/searching/advsearch.png
