@@ -1830,7 +1830,7 @@ Display
 -  Staff interface 
 
    -  :ref:`Search results<search-results-label>` (damaged items will be 
-      marked as unavailable)
+      marked as available)
  
    -  Holdings table in the record's detail page
  
