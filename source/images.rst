@@ -792,14 +792,14 @@
 .. |noresults| image:: images/searching/noresults.png
 				:alt: No results match your search for 'king arthur camelot merlin'.
 
-.. |resultssummary| image:: images/searching/resultssummary.png
-				:alt: 4 results found for 'king arthur'
-
 .. |resultssummary2| image:: images/searching/resultssummary2.png
 				:alt: 4 results found for 'arthur king'
 
 .. |searchboxintranet| image:: images/searching/searchboxintranet.png
 				:alt: Search the catalog box at the top of the page in the staff interface
+
+.. |searchresults| image:: images/searching/searchresults.png
+				:alt: Search results screen, 4 results found for 'king arthur'
 
 .. |searchterms| image:: images/searching/searchterms.png
 				:alt: Search the catalog box at the top of the page in the staff interface with the words 'king arthur' typed inside
@@ -2132,7 +2132,6 @@
 .. |image1326| image:: images/patrons/mergepatrons1.png
 .. |image1327| image:: images/patrons/mergepatrons2.png
 .. |image1328| image:: images/patrons/mergepatrons3.png
-.. |image1329| image:: images/searching/searchresults.png
 .. |image1330| image:: images/searching/searchresultssort.png
 .. |image1331| image:: images/circ/selfcheckin.png
 .. |image1332| image:: images/circ/selfcheckinaddbarcode.png

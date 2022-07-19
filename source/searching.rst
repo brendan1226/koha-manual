@@ -38,9 +38,9 @@ them into the persistent search box.
 
 |searchterms|
 
-Koha will perform the search and return the results.
+Koha will perform the search and :ref:`return the results<search-results-label>`.
 
-|resultssummary|
+|searchresults|
 
 The order of the words does not affect the retrieval results.
 
@@ -514,6 +514,239 @@ the information on total issues found in the items table).
 See more about indexes and which MARC fields are indexed in each in the
 :ref:`Koha search indexes<koha-search-indexes-label>` section below.
 
+.. _search-results-label:
+
+Search results
+-------------------------------------------------------------------------------
+
+After performing a search the number of results found for your search will
+appear above the results.
+
+There will also be a link to return to the advanced search screen to edit the
+search.
+
+|searchresults|
+
+If :ref:`StaffHighlightedWords` is set to 'highlight', the search term will be
+highlighted in yellow with red text in every record. You can remove the
+highlighting by clicking the 'Unhighlight' link at the top of the page.
+Inversely, if :ref:`StaffHighlightedWords` is set to 'Don't highlight', you can
+highlight the search term by clicking the 'Highlight' link.
+
+.. Note::
+
+   The highlighting does not represent where the search term was found in the
+   record, it's merely highlighting the string of characters everywhere it can
+   be found on the page.
+
+By default, search results will be sorted based on the
+:ref:`OPACdefaultSortField and OPACdefaultSortOrder <opacdefaultsortfield-and-opacdefaultsortorder-label>`
+system preference values. To change this you can choose another sorting
+method from the drop down menu on the right.
+
+Each search result is displayed in a table with bibliographic information in
+the left column and item information in the right column.
+
+Under each title in the list, a series of values from the record's leader will
+appear. It is important to note that this has nothing to do with the item types
+or collection codes assigned to the items, this data is all pulled from the
+record's fixed fields. This can be turned on or off with the
+:ref:`DisplayIconsXSLT` system preference.
+
+In the right column, the availability and information of the items attached to
+the record are displayed.
+
+.. Note::
+
+   Even if you filtered on one library, all libraries that hold the item will
+   appear on the search results.
+
+The availability of the items depends on their status. The following will
+appear as available:
+
+-  Available (not checked out, no particular status)
+
+-  :ref:`Restricted<9525-use-restrictions-label>`
+
+-  On hold
+
+   - An item's hold status doesn't not affect whether or not the item is
+     'available' until the item is in 'waiting' status. Items with on-shelf
+     holds will show as available until a staff member has pulled them from the
+     shelf and checked the item in to confirm the hold and put it aside as
+     awaiting pick up.
+
+The following will appear as unavailable:
+
+-  Checked out
+
+-  On hold, awaiting pick up
+
+-  In transit
+
+-  :ref:`Lost<9521-lost-status-label>`
+
+-  :ref:`Withdrawn<9520-withdrawn-status-label>`
+
+-  :ref:`Damaged<9524-damaged-status-label>`
+
+-  :ref:`Not for loan<9527-notforloan-status-label>`
+
+If cover image-related :ref:`Enhanced content system preferences <enhanced-content-system-preferences-label>`
+are enabled, cover images will appear next to the search results.
+
+.. _search-results-facets-label:
+
+Facets
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+To the left, there are filters, or facets, to refine your search. Currently
+available facets include:
+
+-  Availability
+
+-  Authors
+
+-  Item types
+
+-  Locations
+
+-  Places (geographic name headings)
+
+-  Series
+
+-  Topics (subject headings)
+
+-  Collections (collection codes)
+
+-  Home library, holding library or both
+
+   .. Note::
+
+      This depends on your setting for the :ref:`DisplayLibraryFacets` system
+      preference.
+
+-  Titles (uniform title headings) (zebra only)
+
+.. Note::
+
+   When using Elasticsearch, it is possible to remove facets and reorder them
+   from the :ref:`search engine configuration page<search-engine-configuration>`.
+
+By default, facets are constructed using the first twenty records. You can
+customize this with the :ref:`maxRecordsForFacets` system preference.
+
+If you want to show the number of records that correspond to each facet next to
+it, you can make it appear with the :ref:`displayFacetCount` system preference.
+Note that this number is dependent on the :ref:`maxRecordsForFacets` system
+preference.
+
+When there are more than five facets in a category, a 'Show more' link
+will appear. By default, this link will show up to twenty facets. You can
+change the maximum number of facets shown with the :ref:`FacetMaxCount` system
+preference.
+
+By default, when facets are longer than twenty characters, will be truncated.
+You can change the number of character after which a facet is truncated with the
+:ref:`FacetLabelTruncationLength` system preference.
+
+.. Note::
+
+   When using Elasticsearch, facets are never truncated. This is only for Zebra
+   users.
+
+By default, facets in each category are ordered alphabetically. You can change
+the order with the :ref:`FacetOrder` system preference.
+
+When using UNIMARC, the default separator for authors' last and first names in
+the facets is a comma, but you can change this using the
+:ref:`UNIMARCAuthorsFacetsSeparator` system preference, if necessary.
+
+.. _search-results-actions-labels:
+
+Actions on search results
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Along the top, under the number of results, there are buttons to do different
+actions on selected records.
+
+-  Select all: selects all the records on the page.
+
+-  Clear all: unselects all the records that were selected.
+
+-  Unhighlight: removes the red/yellow highlighting of the search term(s).
+
+   -  If :ref:` StaffHighlightedWords`
+
+-  'Add to cart': adds selected record(s) to the :ref:`cart <cart-label>`.
+
+    **Note**
+
+    The :ref:`intranetbookbag` system preference needs to be
+    set to 'Show' in order for that button to appear.
+
+-  'Add to list': adds selected record(s) to the chosen :ref:`list <lists-label>`.
+
+-  'Place hold': places a hold on the selected record(s).
+
+-  'Browse selected records': goes to the detailed record page of the selected record(s).
+   Clicking on 'Next' or 'Previous' from the detailed record will bring you to the next
+   selected record.
+
+    **Note**
+
+    The :ref:`BrowseResultSelection` system preference
+    needs to be enabled in order for that button to appear.
+
+-  'Z39.50/SRU search': opens the Z39.50/SRU search popup window with the fields
+   pre-filled with the search terms.
+
+-  'Sort': lets you choose a sorting field and order.
+
+    **Note**
+
+    By default your search results will be sorted based on your :ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>` system preferences values.
+
+|image1330|
+
+Under each title on your results list a series of values from your leader
+will appear. It is important to note that this has nothing to do with the
+item types or collection codes you have applied to your records, this data
+is all pulled from your fixed fields. This can be turned on or off with the
+:ref:`DisplayIconsXSLT` system preference.
+
+At the bottom, under each record, there are more action links:
+
+-  'Holds': brings you to that record's :ref:`'Holds' tab <placing-holds-in-staff-client-label>`.
+
+-  'Request article': brings you to that record's :ref:`'Article requests' tab <article-requests-label>`.
+
+-  'Edit record': brings you to that record's MARC framework for editing.
+
+-  'Edit items': brings you to that record's item list for editing.
+
+-  'OPAC view': brings you to that record's detail page in the OPAC.
+
+    **Note**
+
+    'OPAC view' needs the :ref:`OPACBaseURL` system preference to
+    be properly set.
+
+To the right of each record are the holdings information and availability.
+
+    **Note**
+
+    Even if you filtered on one library location all locations that hold the item
+    will appear on the search results.
+
+    **Important**
+
+    An item’s hold status doesn’t not affect whether or not the item is 'available'
+    until the item is in 'waiting' status. Items with on-shelf holds will show as
+    available until a librarian has pulled them from the shelf and checked the item
+    in make it show 'waiting'.
+
+
 .. _search-history-label:
 
 Search history
@@ -708,130 +941,6 @@ Examples of fixed field elements indexing can be seen on the chart
 between Attribute 8822 and Attribute 8703. These attributes are most
 commonly used for limiting. The fixed field attributes currently
 represent the BK codes. Other format codes, if needed, could be defined.
-
-
-.. _search-results-label:
-
-Search results
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-After performing a search the number of results found for your search will
-appear above the results.
-
-|image1329|
-
-To the left, you will find filters, or facets, to refine your search. Currently
-available facets include:
-
--  Availability
-
--  Authors
-
--  Collections
-
--  Home library, holding library or both
-
-    **Note**
-
-    This depends on your setting for the :ref:`DisplayLibraryFacets` system preference.
-
--  Item types
-
--  Locations
-
--  Series
-
--  Places (geographic name headings)
-
--  Topics (subject headings)
-
--  Titles (uniform title headings)
-
-When there are more than five facets in a category, a 'Show more' link
-will appear. You can control the display of the facets using the following
-systempreferences: :ref:`displayFacetCount`,
-:ref:`DisplayLibraryFacets`,
-:ref:`FacetLabelTruncationLength`,
-:ref:`FacetMaxCount`,
-:ref:`maxRecordsForFacets`,
-and :ref:`UNIMARCAuthorsFacetsSeparator`.
-
-Along the top, under the number of results, there are buttons to do different actions
-on selected records.
-
--  'Select all': selects all the records on the page.
-
--  'Clear all': unselects all the records that were selected.
-
--  'Unhighlight': removes the red/yellow highlighting of the search term(s).
-
--  'Add to cart': adds selected record(s) to the :ref:`cart <cart-label>`.
-
-    **Note**
-
-    The :ref:`intranetbookbag` system preference needs to be
-    set to 'Show' in order for that button to appear.
-
--  'Add to list': adds selected record(s) to the chosen :ref:`list <lists-label>`.
-
--  'Place hold': places a hold on the selected record(s).
-
--  'Browse selected records': goes to the detailed record page of the selected record(s).
-   Clicking on 'Next' or 'Previous' from the detailed record will bring you to the next
-   selected record.
-
-    **Note**
-
-    The :ref:`BrowseResultSelection` system preference
-    needs to be enabled in order for that button to appear.
-
--  'Z39.50/SRU search': opens the Z39.50/SRU search popup window with the fields
-   pre-filled with the search terms.
-
--  'Sort': lets you choose a sorting field and order.
-
-    **Note**
-
-    By default your search results will be sorted based on your :ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>` system preferences values.
-
-|image1330|
-
-Under each title on your results list a series of values from your leader
-will appear. It is important to note that this has nothing to do with the
-item types or collection codes you have applied to your records, this data
-is all pulled from your fixed fields. This can be turned on or off with the
-:ref:`DisplayIconsXSLT` system preference.
-
-At the bottom, under each record, there are more action links:
-
--  'Holds': brings you to that record's :ref:`'Holds' tab <placing-holds-in-staff-client-label>`.
-
--  'Request article': brings you to that record's :ref:`'Article requests' tab <article-requests-label>`.
-
--  'Edit record': brings you to that record's MARC framework for editing.
-
--  'Edit items': brings you to that record's item list for editing.
-
--  'OPAC view': brings you to that record's detail page in the OPAC.
-
-    **Note**
-
-    'OPAC view' needs the :ref:`OPACBaseURL` system preference to
-    be properly set.
-
-To the right of each record are the holdings information and availability.
-
-    **Note**
-
-    Even if you filtered on one library location all locations that hold the item
-    will appear on the search results.
-
-    **Important**
-
-    An item’s hold status doesn’t not affect whether or not the item is 'available'
-    until the item is in 'waiting' status. Items with on-shelf holds will show as
-    available until a librarian has pulled them from the shelf and checked the item
-    in make it show 'waiting'.
 
 .. _item-searching-label:
 
