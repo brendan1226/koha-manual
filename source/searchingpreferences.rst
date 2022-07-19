@@ -497,6 +497,30 @@ Description:
    under each heading (Author, Series, Topics, etc) on the facets in the
    OPAC.
 
+.. _facetorder-label:
+
+FacetOrder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Sort facets \_\_\_ for each category.
+
+Default: alphabetically
+
+Values:
+
+-  alphabetically
+
+-  by usage count
+
+Description:
+
+-  This preference allows you to control the order of facets in each category
+   (Authors, Series, Topics, etc.)
+
+-  By default, facets are ordered alphabetically. But it is possible to order
+   them by the one with the most occurrences to the one with the least
+   occurrences.
+
 .. _maxitemsinsearchresults-label:
 
 maxItemsInSearchResults
