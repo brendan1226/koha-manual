@@ -49,11 +49,11 @@ See also:
 .. _opacadvsearchmoreoptions-label:
 
 OpacAdvSearchMoreOptions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Select all
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show search options for the expanded view \_\_\_
+
+Default: Select all
 
 Values:
 
@@ -1452,8 +1452,6 @@ Description:
    allow you either use the default look that comes with Koha or design
    your own stylesheet.
 
-<<<<<<< HEAD
-=======
 -  This system preference controls the display of the records in the
    :ref:`search results <search-results-label>` in the OPAC.
 
@@ -1473,7 +1471,6 @@ See also:
 
 -  :ref:`PassItemMarcToXSLT`
 
->>>>>>> master
 .. _reference_nfl_statuses-label:
 
 Reference_NFL_Statuses
@@ -1503,12 +1500,8 @@ Description:
 
 -  The values for the not for loan statuses are found in the NOT\_LOAN 
    :ref:`authorized value category<existing-values-label>`.
-   
-<<<<<<< HEAD
--  Values must be separated by a pipe (|)
-=======
+
 -  Values must be separated by a pipe (|).
->>>>>>> master
 
 .. _opacfeatures-label:
 

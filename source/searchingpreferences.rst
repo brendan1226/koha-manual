@@ -46,16 +46,17 @@ Description:
 .. _searchingfeatures-label:
 
 Features
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _browseresultselection-label:
 
 BrowseResultSelection
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ browsing search results from the bibliographic record detail page
+in staff interface.
 
 Default: Disable
-
-Asks: \_\_\_ browsing search results fromt the bibliographic record detail page in staff client.
 
 Values:
 
@@ -65,8 +66,8 @@ Values:
 
 Description:
 
--  Enabling this system preference makes a button appear in the intranet search
-   results page to browse the selected records.
+-  Enabling this system preference makes a button appear in the staff interface
+   :ref:`search results page<search-results-label>` to browse the selected records.
 
 .. _enablesearchhistory-label:
 

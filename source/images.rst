@@ -664,6 +664,9 @@
 .. |newsuggestion| image:: images/opac/newsuggestion.png
 				:alt: New purchase suggestion form
 
+.. |opacadvancedsearch-itypetabs| image:: images/opac/opacadvancedsearch-itypetabs.png
+				:alt: Advanced search tabbed limits for item type, shelving location and collection
+
 .. |OPACFineNoRenewals| image:: images/opac/OPACFineNoRenewals.png
 				:alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
 
@@ -800,6 +803,9 @@
 
 .. |searchresults| image:: images/searching/searchresults.png
 				:alt: Search results screen, 4 results found for 'king arthur'
+
+.. |searchresultssort| image:: images/searching/searchresultssort.png
+				:alt: The sort options in the search results page
 
 .. |searchterms| image:: images/searching/searchterms.png
 				:alt: Search the catalog box at the top of the page in the staff interface with the words 'king arthur' typed inside
@@ -2132,7 +2138,6 @@
 .. |image1326| image:: images/patrons/mergepatrons1.png
 .. |image1327| image:: images/patrons/mergepatrons2.png
 .. |image1328| image:: images/patrons/mergepatrons3.png
-.. |image1330| image:: images/searching/searchresultssort.png
 .. |image1331| image:: images/circ/selfcheckin.png
 .. |image1332| image:: images/circ/selfcheckinaddbarcode.png
 .. |image1333| image:: images/circ/selfcheckincheckin.png

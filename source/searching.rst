@@ -527,11 +527,9 @@ search.
 
 |searchresults|
 
-If :ref:`StaffHighlightedWords` is set to 'highlight', the search term will be
+If :ref:`StaffHighlightedWords` is set to 'highlight', the search term(s) will be
 highlighted in yellow with red text in every record. You can remove the
 highlighting by clicking the 'Unhighlight' link at the top of the page.
-Inversely, if :ref:`StaffHighlightedWords` is set to 'Don't highlight', you can
-highlight the search term by clicking the 'Highlight' link.
 
 .. Note::
 
@@ -676,81 +674,79 @@ actions on selected records.
 
 -  Unhighlight: removes the red/yellow highlighting of the search term(s).
 
-   -  If :ref:` StaffHighlightedWords`
+   -  If :ref:`StaffHighlightedWords` is set to 'highlight', the search term(s)
+      will be highlighted in yellow with red text in every record. The
+      'Unhighlight' link removes the highlighting.
 
--  'Add to cart': adds selected record(s) to the :ref:`cart <cart-label>`.
+-  Add to cart: adds selected record(s) to the :ref:`cart <cart-label>`.
 
-    **Note**
+    .. Note::
 
-    The :ref:`intranetbookbag` system preference needs to be
-    set to 'Show' in order for that button to appear.
+       The :ref:`intranetbookbag` system preference needs to be set to 'Show'
+       in order for that button to appear.
 
--  'Add to list': adds selected record(s) to the chosen :ref:`list <lists-label>`.
+-  Add to list: adds selected record(s) to the chosen :ref:`list <lists-label>`.
 
--  'Place hold': places a hold on the selected record(s).
+-  Place hold: places a hold on the selected record(s).
 
--  'Browse selected records': goes to the detailed record page of the selected record(s).
-   Clicking on 'Next' or 'Previous' from the detailed record will bring you to the next
-   selected record.
+-  Browse selected records: goes to the detailed record page of the selected
+   record(s). Clicking on 'Next' or 'Previous' from the detailed record will
+   bring you to the next selected record.
 
-    **Note**
+   .. Note::
 
-    The :ref:`BrowseResultSelection` system preference
-    needs to be enabled in order for that button to appear.
+      The :ref:`BrowseResultSelection` system preference needs to be enabled in
+      order for that button to appear.
 
--  'Z39.50/SRU search': opens the Z39.50/SRU search popup window with the fields
+-  Z39.50/SRU search: opens the Z39.50/SRU search popup window with the fields
    pre-filled with the search terms.
 
--  'Sort': lets you choose a sorting field and order.
+-  Edit: batch edit, batch delete or merge selected records.
 
-    **Note**
+-  Sort: changes the sorting field and order. The options are the same as the
+   ones described in the :ref:`sorting section<advanced-search-sort-label>`
+   above.
 
-    By default your search results will be sorted based on your :ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>` system preferences values.
+   .. Note::
 
-|image1330|
+      By default, search results will be sorted based on the
+      :ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>`
+      system preferences values.
 
-Under each title on your results list a series of values from your leader
-will appear. It is important to note that this has nothing to do with the
-item types or collection codes you have applied to your records, this data
-is all pulled from your fixed fields. This can be turned on or off with the
-:ref:`DisplayIconsXSLT` system preference.
+   |searchresultssort|
 
-At the bottom, under each record, there are more action links:
+Under each record, at the bottom, there are more action links:
 
--  'Holds': brings you to that record's :ref:`'Holds' tab <placing-holds-in-staff-client-label>`.
+-  Holds: links to that record's
+   :ref:`'Holds' tab <placing-holds-in-staff-client-label>`.
 
--  'Request article': brings you to that record's :ref:`'Article requests' tab <article-requests-label>`.
+-  Recalls: links to that record's 'Recalls' tab.
 
--  'Edit record': brings you to that record's MARC framework for editing.
+-  Add to cart: adds this record to the :ref:`cart <cart-label>`.
 
--  'Edit items': brings you to that record's item list for editing.
+    .. Note::
 
--  'OPAC view': brings you to that record's detail page in the OPAC.
+       The :ref:`intranetbookbag` system preference needs to be set to 'Show'
+       in order for that link to appear.
 
-    **Note**
+-  Request article: links to that record's
+   :ref:`'Article requests' tab <article-requests-label>`.
 
-    'OPAC view' needs the :ref:`OPACBaseURL` system preference to
-    be properly set.
+-  Edit record: links to that record's MARC framework for editing.
 
-To the right of each record are the holdings information and availability.
+-  Edit items: links to that record's item list for editing.
 
-    **Note**
+-  OPAC view: links to that record's detail page in the OPAC.
 
-    Even if you filtered on one library location all locations that hold the item
-    will appear on the search results.
+   .. Note::
 
-    **Important**
-
-    An item’s hold status doesn’t not affect whether or not the item is 'available'
-    until the item is in 'waiting' status. Items with on-shelf holds will show as
-    available until a librarian has pulled them from the shelf and checked the item
-    in make it show 'waiting'.
-
+      The 'OPAC view' option needs the :ref:`OPACBaseURL` system preference to
+      be properly set.
 
 .. _search-history-label:
 
 Search history
----------------------------------------------
+-------------------------------------------------------------------------------
 
 If you have your :ref:`EnableSearchHistory`
 preference set to keep your search history then you can access this

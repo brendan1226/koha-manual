@@ -493,6 +493,31 @@ See also:
 
 -  :ref:`OPACBaseURL`
 
+.. _staffhighlightedwords-label:
+
+StaffHighlightedWords
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ words searched for in the staff interface search results pages.
+
+Default: Highlight
+
+Values:
+
+-  Don't highlight
+
+-  Highlight
+
+Description:
+
+-  When set to 'highlight', search terms will be highlighted in red and yellow
+   in the :ref:`search results<search-results-label>`. Staff can click
+   'Unhighlight' to remove the highlighting manually during each search.
+
+-  When set to "don't hightlight", search terms will not be highlighted, and
+   staff will not be able to turn on the highlighting manually during each
+   search.
+
 .. _stafflangselectormode-label:
 
 StaffLangSelectorMode
