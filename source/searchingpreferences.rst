@@ -69,6 +69,34 @@ Description:
 -  Enabling this system preference makes a button appear in the staff interface
    :ref:`search results page<search-results-label>` to browse the selected records.
 
+.. _elasticsearchcrossfields-label:
+
+ElasticsearchCrossFields
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the cross\_fields option for Elasticsearch searches.
+
+Default: Enable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+.. Note::
+
+   The cross\_fields option is supported in Elasticsearch 6.X and above.
+
+Description:
+
+-  This system preference controls whether or not Elasticsearch's cross\_fields
+   option is enabled. As this option only works with ES6 and above, this system
+   preference should be disabled if using an older version.
+
+-  Visit https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields
+   for more information on this option.
+
 .. _enablesearchhistory-label:
 
 EnableSearchHistory
