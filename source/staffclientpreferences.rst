@@ -13,6 +13,53 @@ interface
 Appearance
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _authorityxsltresultsdisplay-label:
+
+AuthorityXSLTResultsDisplay
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Display authority results in the staff interface using XSLT stylesheet
+at: \_\_\_
+
+Default: empty (uses the default non-XSLT display)
+
+Values:
+
+-  Enter a path to an XSLT file
+
+   -  For example, /path/to/koha/and/your/stylesheet.xsl
+
+   -  In a multi-language system you can enter {langcode} in the path
+      to tell Koha to look in the right language folder
+
+      -  For example,
+         /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/intranetDetail.xsl
+
+      -  For example, http://mykohaopac.org/{langcode}/stylesheet.xsl
+
+   -  If you have different stylesheets for different authority types, you can
+      use the {authtypecode} placeholder
+
+-  Enter an URL to an external stylesheet
+
+   -  For example, http://mykohaopac.org/stylesheet.xsl
+
+Description:
+
+-  XSLT stylesheets allow for the customization of the details shown on
+   the screen when viewing the authority search results. This preference will
+   allow you either use the default look that comes with Koha or design
+   your own stylesheet.
+
+-  This system preference controls the display of the records in the
+   authorities search results in the staff interface.
+
+See also:
+
+-  :ref:`OPACXSLTResultsDisplay`
+
+-  :ref:`XSLTResultsDisplay`
+
 .. _display856uasimage-label:
 
 Display856uAsImage
@@ -76,7 +123,7 @@ Description:
    (e.g., "jpg") or MIME image type (i.e. starting with "image/"), or the 
    generic indicator "img" entered in the field. 
 
-.. Note ::
+.. Note::
 
    **Common image MIME types**
 
@@ -137,12 +184,12 @@ Description:
 
    |DisplayIconsXSLT|
 
-.. Note ::
+.. Note::
 
    See the :ref:`XSLT material type icons <material-type-cataloging-guide-label>`
    for more information on these icons.
 
-.. Warning ::
+.. Warning::
 
    This is only used in XSLT displays, so :ref:`XSLTResultsDisplay` and/or 
    :ref:`XSLTDetailsDisplay` must be set to use an XSLT stylesheet for 
@@ -742,6 +789,8 @@ Description:
 See also:
 
 -  :ref:`OPACXSLTResultsDisplay`
+
+-  :ref:`AuthorityXSLTResultsDisplay`
 
 -  :ref:`XSLTDetailsDisplay`
 
