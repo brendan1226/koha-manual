@@ -100,11 +100,11 @@ Description:
 .. _enablesearchhistory-label:
 
 EnableSearchHistory
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patron search history in the staff interface.
 
 Default: Don't keep
-
-Asks: \_\_\_ patron search history in the staff client.
 
 Values:
 
@@ -112,13 +112,13 @@ Values:
 
 -  Keep
 
-    |image1197|
-
 Description:
 
--  This preference controls whether the staff client keeps search
+-  This preference controls whether the staff interface keeps search
    history for logged in users. Search history will be accessible under
-   the link to your account in the top right of the staff client.
+   the link to your account at the top right of the staff interface.
+
+|searchhistory|
 
 .. _includeseefrominsearches-label:
 

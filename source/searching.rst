@@ -748,20 +748,25 @@ Under each record, at the bottom, there are more action links:
 Search history
 -------------------------------------------------------------------------------
 
-If you have your :ref:`EnableSearchHistory`
-preference set to keep your search history then you can access this
-information by clicking on your username in the top right of the staff
-client and choosing 'Search history'.
+If the :ref:`EnableSearchHistory` system preference set to keep the search
+history, you can access this information by clicking on your username in the
+top right of the staff interface and choosing 'Search history'.
 
-|image1062|
+|searchhistory|
 
 From this page you will see your bibliographic search history
 
-|image1063|
+|searchhistory-bibsearch|
 
 And your authority search history.
 
-|image1064|
+|searchhistory-authsearch|
+
+From the search history page, it is possible to relaunch a search by clicking
+on the search terms.
+
+It is also possible to delete previous searches by selecting them and clicking
+on the 'Delete' link at the top of the table.
 
 .. _advanced-search-prefixes-label:
 

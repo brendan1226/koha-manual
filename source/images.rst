@@ -761,8 +761,6 @@
 .. |runtimeparameterex5| image:: images/reports/runtimeparameterex5.png
 				:alt: When running the report, the user is asked to enter a list of values
 
-.. SEARCH HISTORY
-
 .. SEARCHING
 
 .. |advancedsearch-date| image:: images/searching/advancedsearch-date.png
@@ -800,6 +798,15 @@
 
 .. |searchboxintranet| image:: images/searching/searchboxintranet.png
 				:alt: Search the catalog box at the top of the page in the staff interface
+
+.. |searchhistory| image:: images/searching/searchhistory.png
+				:alt: Search history option in the user menu at the top of the page
+
+.. |searchhistory-authsearch| image:: images/searching/searchhistory-authsearch.png
+				:alt: Authority search history
+
+.. |searchhistory-bibsearch| image:: images/searching/searchhistory-bibsearch.png
+				:alt: Bibliographic search history
 
 .. |searchresults| image:: images/searching/searchresults.png
 				:alt: Search results screen, 4 results found for 'king arthur'
@@ -1914,9 +1921,6 @@
 .. |image1059| image:: images/searching/ex11.png
 .. |image1060| image:: images/searching/ex12.png
 .. |image1061| image:: images/searching/ex13.png
-.. |image1062| image:: images/searchhistory/searchhistory.png
-.. |image1063| image:: images/searchhistory/bibsearch.png
-.. |image1064| image:: images/searchhistory/authsearch.png
 .. |image1065| image:: images/about/aboutserver.png
 .. |image1066| image:: images/about/aboutperlmodules.png
 .. |image1067| image:: images/about/systeminfo.jpg
@@ -2037,7 +2041,6 @@
 .. |image1194| image:: images/admin/globalprefs/OPACAcquisitionDetails.png
 .. |image1195| image:: images/admin/globalprefs/OpacResetPassword.png
 .. |image1196| image:: images/admin/globalprefs/AnonymousPatron.png
-.. |image1197| image:: images/admin/globalprefs/EnableSearchHistory.png
 .. |image1201| image:: images/admin/globalprefs/idref1.png
 .. |image1202| image:: images/admin/globalprefs/idref2.png
 .. |image1205| image:: images/admin/cataloging/itemsearchfields.png
