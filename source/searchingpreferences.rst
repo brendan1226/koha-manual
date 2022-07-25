@@ -114,21 +114,21 @@ Values:
 
 Description:
 
--  This preference controls whether the staff interface keeps search
-   history for logged in users. Search history will be accessible under
-   the link to your account at the top right of the staff interface.
+-  This preference controls whether the staff interface keeps
+   :ref:`search history<search-history-label>` for logged in users.
+   :ref:`Search history<search-history-label>` will be accessible under the
+   link to your account at the top right of the staff interface.
 
 |searchhistory|
 
 .. _includeseefrominsearches-label:
 
 IncludeSeeFromInSearches
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ *see from* (non-preferred form) headings in bibliographic searches.
 
 Default: Don't include
-
-Asks: \_\_\_ *see from* (non-preferred form) headings in bibliographic
-searches.
 
 Values:
 
@@ -138,27 +138,27 @@ Values:
 
 Description:
 
--  When this preference is set to include the search engine indexer will
+-  When this preference is set to 'include' the search engine indexer will
    insert *see from* headings from authority records into bibliographic
    records when indexing, so that a search on an obsolete term will turn
    up relevant records. For example when you search for cookery (the old
    term) you get titles with the heading of cooking (the new term).
 
-    **Important**
+.. Warning::
 
-    You will need to reindex your bibliographic database when changing
-    this preference.
+   You will need to reindex your bibliographic database when changing this
+   preference.
 
 .. _queryautotruncate-label:
 
 QueryAutoTruncate
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: automatically
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Perform wildcard searching (where, for example, Har would match
 Harry and harp) \_\_\_ (The \* character would be used like so: Har\* or
 \*logging.)
+
+Default: automatically
 
 Values:
 
@@ -173,22 +173,25 @@ Description:
    set to "automatically" the search string automatically ends with a
    wildcard function. For example, a search for the word "invent" with
    auto truncation enabled will also retrieve results for inventor,
-   invention, inventory, etc. If you don't want this to happen
-   automatically you can still be perform wildcard searches manually by
-   adding an asterisk (\*). Typing "invent\*" even with auto truncation
-   disabled will retrieve the same inventor, invention, inventory
-   results. Auto truncation bypasses the necessity to type long search
-   strings in their entirety.
+   invention, inventory, etc.
+
+-  If you don't want this to happen automatically you can still be perform
+   wildcard searches manually by adding an asterisk (\*). Typing "invent\*"
+   even with auto truncation disabled will retrieve the same inventor,
+   invention, inventory results.
+
+-  Auto truncation bypasses the necessity to type long search strings in their
+   entirety, but can return a lot of undesired results.
 
 .. _queryfuzzy-label:
 
 QueryFuzzy
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Try
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ to match similarly spelled words in a search (for example,
-a search for flang would also match flange and fang)
+a search for *flang* would also match *flange* and *fang*)
+
+Default: Try
 
 Values:
 
@@ -200,12 +203,18 @@ Description:
 
 -  This preference enables "fuzzy" searching, in which the search engine
    returns results that are similar to, but not exactly matching, the
-   word or words entered by the user. This preference enables the search
+   terms entered by the user. This preference enables the search
    function to compensate for slightly misspelled names or phrases.
 
-.. Warning ::
+.. Warning::
 
    This does not work if ICU is enabled in your system.
+
+.. Warning::
+
+   This system preference only works with Zebra. When using Elasticsearch,
+   a fuzzy search can be performed by adding a tilde (~) directly after the
+   term. For example, flang~.
 
 .. _queryregexescapeoptions-label:
 
@@ -224,11 +233,6 @@ Values:
 
 -  Unescaped escaped
 
-  **Important**
-
-  This system preference is used with Elasticsearch only. If you use Zebra as 
-  your :ref:`SearchEngine`, it will not change anything.
-
 Description:
 
 -  If 'Escape' is selected occurences of '/'' in search terms will be 
@@ -246,14 +250,19 @@ Description:
    search engine will be left unaltered. Several characters will be interpreted 
    as being part of a regular expression, such as the forward slash (/). 
 
+.. Warning::
+
+   This system preference is used with Elasticsearch only. If you use Zebra as
+   your :ref:`SearchEngine`, it will not change anything.
+
 .. _querystemming-label:
 
 QueryStemming
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Try
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ to match words of the same base in a search
+
+Default: Try
 
 Values:
 
@@ -261,22 +270,25 @@ Values:
 
 -  Try
 
-   -  A search for enabling would also match enable and enabled
-
 Description:
 
--  This preference enables word stemming. Stemming allows the search
-   function to return multiple versions of the same word, as well as
-   related terms (i.e., both fish and fishing would be returned).
+-  This preference enables word stemming. Stemming allows the search function
+   to return multiple versions of the same word, as well as related terms (for
+   example, a search for *enabling* will also return *enable* and *enabled*).
+
+.. Warning::
+
+   This system preference is used with Zebra only. Elasticsearch does stemming
+   searches automatically.
 
 .. _queryweightfields-label:
 
 QueryWeightFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Enable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ ranking of search results by relevance
+
+Default: Enable
 
 Values:
 
@@ -284,15 +296,24 @@ Values:
 
 -  Enable
 
+Description:
+
+-  This system preference is used to enable or disable the sorting of search
+   results by relevance.
+
+.. Warning::
+
+   This system preference is used with Zebra only.
+
 .. _tracecompletesubfields-label:
 
 TraceCompleteSubfields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ subject tracings in the OPAC and staff interface to search
+only for complete-subfield matches.
 
 Default: Force
-
-Asks: \_\_\_ subject tracings in the OPAC and Staff Client to search
-only for complete-subfield matches.
 
 Values:
 
@@ -308,25 +329,26 @@ Values:
 
 Description:
 
--  When TraceCompleteSubfields is set to "force," clicking on links in
+-  When TraceCompleteSubfields is set to 'force', clicking on links in
    non-authority controlled subject tracings will only find other
    records where the entire subfields match. Leaving it at "don't force"
    does a keyword search of the subject indexes.
 
-    **Important**
+.. Warning::
 
-    This preference assumes that you're using XSLT stylesheets as set in
-    the :ref:`OPACXSLTDetailsDisplay` preference.
+   This preference assumes that XSLT stylesheets are used, as set in the
+   :ref:`OPACXSLTDetailsDisplay` or :ref:`XSLTDetailsDisplay` system
+   preferences.
 
 .. _tracesubjectsubdivisions-label:
 
 TraceSubjectSubdivisions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Include
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ subdivisions for searches generated by clicking on subject
 tracings.
+
+Default: Include
 
 Values:
 
@@ -342,16 +364,17 @@ Values:
 
 Description:
 
--  When TraceSubjectSubdivisions is set to "Include," if you click on a
+-  When TraceSubjectSubdivisions is set to 'Include', if you click on a
    subject with subdivisions (subfields other than 'a') they will be
    searched along with the subject heading (subfield 'a'). To have only
    the subject heading (subfield 'a') searched, set this preference to
    "Don't include."
 
-    **Important**
+.. Warning::
 
-    This preference assumes that you're using XSLT stylesheets as set in
-    the :ref:`OPACXSLTDetailsDisplay` preference.
+   This preference assumes that XSLT stylesheets are used, as set in the
+   :ref:`OPACXSLTDetailsDisplay` or :ref:`XSLTDetailsDisplay` system
+   preferences.
 
 .. _useicustylequotes-label:
 
@@ -370,7 +393,7 @@ Values:
 
 Description:
 
--  This sytem preference lets you decide which style of quotes to use when 
+-  This system preference lets you decide which style of quotes to use when
    tracing subjects.
 
 -  If set to "Don't use", the regular double quotes ("") will be used 
@@ -380,88 +403,19 @@ Description:
 .. _results-display-label:
 
 Results Display
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _biblioitemtypeinfo-label:
 
 BiblioItemtypeInfo
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't display
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ Koha record level itemtype info on detail and result pages in the 
 OPAC and staff interface. This info also displays if the 
 :ref:`item-level\_itypes <item-level_itypes-label>` system preference is set 
 to bibliographic record.
 
-Description:
-
--  If enabled the icons for the record itemtype (942c) will be displayed on the record detail and 
-   search result pages in both the OPAC and staff interface.
-
-.. _defaultsortfield-and-defaultsortorder-label:
-
-defaultSortField and defaultSortOrder
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-defaultSortField Default: author
-
-defaultSortOrder Default: ascending
-
-Asks: By default, sort search results in the staff client by \_\_\_,
-\_\_\_
-
-Description:
-
--  These preferences set the default sort field and sort order for
-   searches on the staff side. Regardless of your choice, the other sort
-   options are still available in the drop down list on the advanced
-   search page.
-
-defaultSortField Values:
-
--  author
-
--  call number
-
--  date added
-
--  date of publication
-
--  relevance
-
--  title
-
--  total number of checkouts
-
-defaultSortOrder Values:
-
--  ascending
-
--  descending
-
--  from A to Z
-
--  from Z to A
-
-.. _displayfacetcount-label:
-
-displayFacetCount
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
 Default: Don't show
-
-Asks: \_\_\_ facet counts.
-
-Description:
-
--  This preference lets you decide if you show how many times a facet is
-   used in your search results in the OPAC and the staff client. The
-   relevance of these numbers highly depends on the value of the
-   :ref:`maxRecordsForFacets` preference. Showing
-   these numbers can potentially effect the performance of your
-   searching, so test your system with different values for this
-   preference to see what works best.
 
 Values:
 
@@ -469,16 +423,101 @@ Values:
 
 -  Show
 
-   |image107|
+Description:
+
+-  If enabled, the name and icon for the record item type (942c) will be
+   displayed on the record detail and search result pages in both the OPAC and
+   staff interface.
+
+.. _defaultsortfield-and-defaultsortorder-label:
+
+defaultSortField and defaultSortOrder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: By default, sort search results in the staff interface by \_\_\_,
+\_\_\_
+
+Default: relevance (defaultSortField), descending (defaultSortOrder)
+
+Values:
+
+defaultSortField
+
+-  date added
+
+-  author
+
+-  call number
+
+-  total number of checkouts
+
+-  date of publication
+
+-  relevance
+
+-  title
+
+defaultSortOrder
+
+-  ascending
+
+-  from A to Z
+
+-  descending
+
+-  from Z to A
+
+Description:
+
+-  These preferences set the default sort field and sort order for
+   searches in the staff interface.
+
+-  Regardless of this setting, the other sort options are still available in
+   the :ref:`advanced search form<advanced-search-sort-label>` and the
+   :ref:`search results page<search-results-actions-labels>`.
+
+See also:
+
+-  :ref:`OPACdefaultSortField and OPACdefaultSortOrder<opacdefaultsortfield-and-opacdefaultsortorder-label>`
+
+.. _displayfacetcount-label:
+
+displayFacetCount
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ facet counts.
+
+Default: Don't show
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Description:
+
+-  This preference lets you decide if you show how many times a
+   :ref:`facet<search-results-facets-label>` is used in your search results in
+   the OPAC and the staff interface.
+
+   |searchresults-facets|
+
+-  The relevance of these numbers highly depends on the value of the
+   :ref:`maxRecordsForFacets` preference.
+
+-  Showing these numbers can potentially affect the performance of your
+   searching, so test your system with different values for this preference to
+   see what works best.
 
 .. _displaylibraryfacets-label:
 
 DisplayLibraryFacets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: holding library
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show facets for \_\_\_
+
+Default: holding library
 
 Values:
 
@@ -490,9 +529,10 @@ Values:
 
 Description:
 
--  This preferenc controls the libraries facet that displays on search
-   results in the staff and opac. The value selected here will determine
-   which library(s) show in the facets when a search is run.
+-  This preference controls the libraries facet that displays on the
+   :ref:`search results page<search-results-facets-label>` in the staff
+   interface and the OPAC. The value selected here will determine
+   which libraries show in the facets when a search is run.
 
 .. _facetlabeltruncationlength-label:
 
@@ -514,17 +554,17 @@ Description:
 .. _facetmaxcount-label:
 
 FacetMaxCount
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: 20
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show up \_\_\_ to facets for each category.
+
+Default: 20
 
 Description:
 
 -  This preference allows you to control how many possible limits show
-   under each heading (Author, Series, Topics, etc) on the facets in the
-   OPAC.
+   under each heading (Author, Series, Topics, etc) in the
+   :ref:`facets<search-results-facets-label>` in the staff interface and OPAC.
 
 .. _facetorder-label:
 
@@ -553,64 +593,76 @@ Description:
 .. _maxitemsinsearchresults-label:
 
 maxItemsInSearchResults
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Show up to \_\_\_ items per bibliographic record in the search results.
 
 Default: 20
 
-Asks: Show up to \_\_\_ items per biblio in the search results
-
 Description:
 
--  This preference will let you set how many results display by default
-   when a search is run on the Staff Client.
+-  This preference will let you set how many items are displayed for each
+   record in the :ref:`search results<search-results-label>` in the staff
+   interface.
 
 .. _maxrecordsforfacets-label:
 
 maxRecordsForFacets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: 20
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Build facets based on \_\_\_ records from the search results.
 
+Default: 20
+
 Description:
 
--  By default Koha only bases facets on the first page of results
-   (usually 20 results). This preference lets you tell Koha to based the
-   facet descriptions and numbers on any number of search results
-   returned. The higher this number the longer it will take for your
-   search results to return, so test with various different values to
-   find the best balance for your library.
+-  By default, Koha only bases :ref:`facets<search-results-facets-label>` on the
+   first twenty :ref:`search results<search-results-label>`. This preference
+   lets you tell Koha to base the facet descriptions and numbers on any number
+   of search results returned.
+
+.. Warning::
+
+   The higher this number the longer it will take for your search results to
+   return, so test with various different values to find the best balance
+   according to your resources.
 
 .. _maxsearchresultsitemsperrecordstatuscheck-label:
 
 MaxSearchResultsItemsPerRecordStatusCheck
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: 20
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: For records with many items, only check the availability status
 for the first \_\_\_ items.
 
+Default: 20
+
 Description:
 
--  Availability statuses may show incorrectly in search results if a
-   record has more items than the limit set. Statuses will display
-   correctly in the record details. Leave empty for no limit.
+-  Availability statuses may show incorrectly in
+   :ref:`search results<search-results-label>` if a record has more items than
+   the limit set.
+
+.. Note::
+
+   Statuses will display correctly in the record details.
+
+-  Leave empty for no limit.
 
 .. _numsearchresults-label:
 
 numSearchResults
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: By default, show \_\_\_ results per page in the staff client.
+Asks: By default, show \_\_\_ results per page in the staff interface.
 
 Default: 20
 
 Description: 
 
 -  This system preference allows you to choose the default number of results 
-   per page in search results in the staff interface.
+   per page in :ref:`search results<search-results-label>` in the staff
+   interface.
 
 -  If you want users to be able to change that number, enable the 
    :ref:`numSearchResultsDropdown` system preference.
@@ -623,7 +675,7 @@ Description:
 numSearchResultsDropdown
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ results per page dropdown on staff client search results.
+Asks: \_\_\_ results per page dropdown on staff interface search results.
 
 Default: Don't show
 
@@ -636,8 +688,8 @@ Values:
 Description:
 
 -  If set to 'Show' this system preference will make a drop down menu appear in 
-   the search results allowing the user to choose how many results they want to 
-   see per page.
+   the :ref:`search results<search-results-label>` allowing the user to choose
+   how many results they want to see per page.
 
 -  Use :ref:`numSearchResults` to determine what is the default value.
 
@@ -647,13 +699,39 @@ Description:
 .. _opacdefaultsortfield-and-opacdefaultsortorder-label:
 
 OPACdefaultSortField and OPACdefaultSortOrder
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-OPACdefaultSortField Default: relevance
-
-OPACdefaultSortOrder Default: ascending
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: By default, sort search results in the OPAC by \_\_\_, \_\_\_
+
+Default: relevance (OPACdefaultSortField), descending (OPACdefaultSortOrder)
+
+Values:
+
+OPACdefaultSortField
+
+-  date added
+
+-  author
+
+-  call number
+
+-  total number of checkouts
+
+-  date of publication
+
+-  relevance
+
+-  title
+
+OPACdefaultSortOrder
+
+-  ascending
+
+-  from A to Z
+
+-  descending
+
+-  from Z to A
 
 Description:
 
@@ -662,56 +740,9 @@ Description:
    options are still available in the drop down list on the advanced
    search page.
 
-OPACdefaultSortField Values:
+See also:
 
--  author
-
--  call number
-
--  date added
-
--  date of publication
-
--  relevance
-
--  title
-
--  total number of checkouts
-
-OPACdefaultSortOrder Values:
-
--  ascending
-
--  descending
-
--  from A to Z
-
--  from Z to A
-
-.. _opacitemsresultsdisplay-label:
-
-OPACItemsResultsDisplay
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't show
-
-Asks: \_\_\_ an item's library, location and call number in OPAC search results.
-results.
-
-Values:
-
--  Don't show
-
--  Show
-
-Description:
-
--  This setting selects the information about an item that will display
-   in the search results page of the OPAC. The results can display the
-   status of an item and/or full details including branch, location, and
-   call number. While the 'Show' option allows for more information to
-   be displayed on the search results page, the information can be
-   overwhelming for large collections with multiple branches.
+-  :ref:`defaultSortField and defaultSortOrder<defaultsortfield-and-defaultsortorder-label>`
 
 .. _opacnumsearchresults-label:
 
@@ -802,15 +833,38 @@ Description:
 -  If this system preference is disabled, records are displayed faster when
    using the default XSLT stylesheets.
 
+.. _searchlimitlibrary-label:
+
+SearchLimitLibrary
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When limiting search results with a library or library group, limit by
+the item's \_\_\_.
+
+Default: home library
+
+Values:
+
+-  home library and holding library
+
+-  holding library
+
+-  home library
+
+Description:
+
+-  This system preference lets you decide which library is used when
+   :ref:`limiting by library<advanced-search-location-availability-label>`
+
 .. _searchwithisbnvariations-label:
 
 SearchWithISBNVariations
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: don't search
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When searching on the ISBN index, \_\_\_ on all variations of the
 ISBN.
+
+Default: don't search
 
 Values:
 
@@ -820,41 +874,50 @@ Values:
 
 Descriptions:
 
--  With this preference set to search you'll be able to search for ISBNs
-   even if there are dashes or spaces in the field. So if you search for
-   9781843345855 but the ISBN was cataloged as 978-1843345855 you'll
+-  With this preference set to 'search' you'll be able to search for ISBNs
+   even if there are dashes or spaces in the field. For example, if you search
+   for 9781843345855 but the ISBN was catalogued as 978-1843345855, you'll
    still be able to find it if this preference is set to 'search'.
 
 .. _unimarcauthorsfacetsseparator-label:
 
 UNIMARCAuthorsFacetsSeparator
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: , (comma)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Use the following text as separator for UNIMARC authors facets \_\_\_
 
+Default: , (comma, space)
+
+Description:
+
+-  When using UNIMARC, the default separator for authors' last and first names
+   in the :ref:`facets<search-results-facets-label>` is a comma followed by a
+   space.
+
 .. _search-form-label:
 
-Search Form
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Search form
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _advancedsearchlanguages-label:
 
 AdvancedSearchLanguages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Limit the languages listed in the advanced search drop-down to the
 \_\_\_ ISO 639-2 language codes (separate values with \| or ,).
 
 Description:
 
--  This preference will allow you to decide what languages show in the
-   pull down menu on the advanced search page in the OPAC and the staff
-   client. If this preference is left blank, all languages will show. To
+-  This preference will allow you to decide which languages show in the
+   drop down menu on the
+   :ref:`advanced search page<advanced-search-date-lang-limits-label>` in the
+   OPAC and the staff interface.
+
+-  If this preference is left blank, all languages will show. To
    limit the languages that are shown enter their `ISO 639-2 language
    codes <http://www.loc.gov/standards/iso639-2/php/code_list.php>`__
-   separated by comma ( , ) or bar ( \| ). For example to limit listing
+   separated by comma ( , ) or pipe ( \| ). For example to limit listing
    to French and Italian, enter ita\|fre.
 
 .. _advancedsearchtypes-label:
@@ -899,12 +962,12 @@ See also:
 .. _expandedsearchoption-label:
 
 expandedSearchOption
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: By default, \_\_\_ "More options" on the OPAC and staff interface advanced
+search pages.
 
 Default: don't show
-
-Asks: By default, \_\_\_ "More options" on the OPAC and staff advanced
-search pages.
 
 Values:
 
@@ -912,15 +975,22 @@ Values:
 
 -  show
 
+Description:
+
+-  This system preference lets you decide if the 'More options' search options
+   (such as :ref:`date and language limits<advanced-search-date-lang-limits-label>`)
+   are displayed by default of if the user has to click 'More options' to access
+   them.
+
 .. _intranetnumberspreferphrase-label:
 
 IntranetNumbersPreferPhrase
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: By default, \_\_\_ the operator "phr" in the callnumber and standard
+number staff interface searches.
 
 Default: don't use
-
-Asks: By default, \_\_\_ the operator "phr" in the callnumber and
-standard number staff client searches
 
 Values:
 
@@ -931,34 +1001,45 @@ Values:
 Description:
 
 -  When searching by call number and standard number (biblionumber) in
-   Koha Staff Client you can choose to force the search to be a phrase
-   search by setting this preference to 'use.^ This will allow for more
+   the staff interface, you can choose to force the search to be a phrase
+   search by setting this preference to 'use'. This will allow for more
    accurate results over doing a general keyword field search.
+
+See also:
+
+-  :ref:`OPACNumbersPreferPhrase`
 
 .. _loadsearchhistorytothefirstloggeduser-label:
 
 LoadSearchHistoryToTheFirstLoggedUser
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Load
+Asks: \_\_\_ search history of the unlogged user to the next patron logging in.
 
-Asks: Load the unlogged history to the next user. \_\_\_ history to the next client.
+Default: Add
 
 Values:
 
--  Don't load
+-  Don't add
 
--  Load
+-  Add
+
+Description:
+
+-  In the OPAC, if a patron is not logged in, the searches they do will not be
+   added to their search history. This system preference determines if the
+   searches done while not logged in are added to the search history of the
+   next patron who logs in.
 
 .. _opacnumberspreferphrase-label:
 
 OPACNumbersPreferPhrase
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: don't use
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: By default, \_\_\_ the operator "phr" in the callnumber and
 standard number OPAC searches
+
+Default: don't use
 
 Values:
 
@@ -969,8 +1050,11 @@ Values:
 Description:
 
 -  When searching by call number and standard number (biblionumber) in
-   the Koha OPAC you can choose to force the search to be a phrase
-   search by setting this preference to 'use.^ This will allow for more
+   the OPAC you can choose to force the search to be a phrase
+   search by setting this preference to 'use'. This will allow for more
    accurate results over doing a general keyword field search.
 
+See also:
+
+-  :ref:`IntranetNumbersPreferPhrase`
 

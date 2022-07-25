@@ -451,10 +451,10 @@ specific library.
 If you have :ref:`library groups<library-groups-label>` that are selected to be
 search groups, they will appear under 'Groups of libraries'.
 
-.. Warning::
+.. Note::
 
-   The location limit looks for the item's home library, not its current
-   library.
+   By default, the location limit looks for the item's home library. This can
+   be changed with the :ref:`SearchLimitLibrary` system preference.
 
 For each search field, the following indexes are searched (see more
 about indexes and which MARC fields are indexed in each in the
@@ -466,7 +466,7 @@ about indexes and which MARC fields are indexed in each in the
 | Available items           | onloan               |
 +---------------------------+----------------------+
 | Individual libraries      | homebranch           |
-| or                        |                      |
+| or                        | holdingbranch        |
 | groups of libraries       |                      |
 +---------------------------+----------------------+
 
@@ -590,6 +590,14 @@ The following will appear as unavailable:
 
 -  :ref:`Not for loan<9527-notforloan-status-label>`
 
+The availability of items is displayed only for the first twenty items in the
+record. This number can be changed with the
+:ref:`MaxSearchResultsItemsPerRecordStatusCheck` system preference.
+
+If records have a lot of items, only twenty items will be displayed in the
+search results by default. This number can be changed with the
+:ref:`maxItemsInSearchResults` system preference.
+
 If cover image-related :ref:`Enhanced content system preferences <enhanced-content-system-preferences-label>`
 are enabled, cover images will appear next to the search results.
 
@@ -598,8 +606,11 @@ are enabled, cover images will appear next to the search results.
 Facets
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To the left, there are filters, or facets, to refine your search. Currently
-available facets include:
+To the left, there are filters, or facets, to refine your search.
+
+|searchresults-facets|
+
+Currently available facets include:
 
 -  Availability
 

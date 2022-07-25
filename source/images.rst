@@ -811,6 +811,9 @@
 .. |searchresults| image:: images/searching/searchresults.png
 				:alt: Search results screen, 4 results found for 'king arthur'
 
+.. |searchresults-facets| image:: images/searching/searchresults-facets.png
+				:alt: Facets on the search results page
+
 .. |searchresultssort| image:: images/searching/searchresultssort.png
 				:alt: The sort options in the search results page
 
@@ -1155,7 +1158,6 @@
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
-.. |image107| image:: images/admin/globalprefs/displayFacetCount.png
 .. |image113| image:: images/admin/globalprefs/Display856uAsImage.png
 .. |image122| image:: images/admin/basicparams/librarylist.png
 .. |image123| image:: images/admin/basicparams/grouplists.png
