@@ -235,7 +235,7 @@ Values:
 
 Description:
 
--  If 'Escape' is selected occurences of '/'' in search terms will be 
+-  If 'Escape' is selected occurrences of '/'' in search terms will be
    automatically escaped, and regular expressions interpreted as regular 
    strings. In other words, regular expressions are disabled and search 
    terms are search as-is (for example, 'an essential grammar / William Z. 
@@ -876,7 +876,7 @@ Descriptions:
 
 -  With this preference set to 'search' you'll be able to search for ISBNs
    even if there are dashes or spaces in the field. For example, if you search
-   for 9781843345855 but the ISBN was catalogued as 978-1843345855, you'll
+   for 9781843345855 but the ISBN was cataloged as 978-1843345855, you'll
    still be able to find it if this preference is set to 'search'.
 
 .. _unimarcauthorsfacetsseparator-label:
