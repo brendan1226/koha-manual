@@ -537,19 +537,23 @@ Description:
 .. _facetlabeltruncationlength-label:
 
 FacetLabelTruncationLength
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Truncate facets length to \_\_\_ characters, in OPAC/staff interface.
 
 Default: 20
 
-Asks: Truncate facets length to \_\_\_ characters, in OPAC/staff
-interface.
-
 Description:
 
--  In the OPAC and the staff client your facets are cut off at 20
-   characters by default. Depending on your layout this may be too many
-   or two few letters, this preference lets you decide what number is
-   best for your library's design.
+-  In the OPAC and the staff interface, facets are cut off at 20 characters by 
+   default. Depending on the layout this may be too many or too few letters. 
+   This preference lets you decide what number is best for your library's 
+   design.
+
+.. Warning::
+
+   This preference only works with Zebra. When using ElasticSearch, facets 
+   cannot be truncated, they will be displayed in full.
 
 .. _facetmaxcount-label:
 
