@@ -3,14 +3,14 @@
 .. _opac-system-preferences-label:
 
 OPAC
----------------------
+-------------------------------------------------------------------------------
 
 *Get there:* More > Administration > Global system preferences > OPAC
 
 .. _advanced-search-options-label:
 
 Advanced search options
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _opacadvancedsearchtypes-label:
 
@@ -24,9 +24,11 @@ Default: itemtypes
 
 Description:
 
--  On the advanced search page in the OPAC, you can choose to allow filters on
-   one or all of the following: item types (itemtypes), collection codes
-   (ccode) and shelving location (loc).
+-  On the advanced search page in the OPAC, you can choose to allow
+   filters on one or all of the following: item types (itemtypes), collection
+   codes (ccode) and shelving location (loc).
+
+|opacadvancedsearch-itypetabs|
 
 -  Separate multiple values with a pipe (\|). For example, enter itemtypes\|loc
    to allow to limit searches on item type and shelving location.
@@ -1450,6 +1452,8 @@ Description:
    allow you either use the default look that comes with Koha or design
    your own stylesheet.
 
+<<<<<<< HEAD
+=======
 -  This system preference controls the display of the records in the
    :ref:`search results <search-results-label>` in the OPAC.
 
@@ -1469,6 +1473,7 @@ See also:
 
 -  :ref:`PassItemMarcToXSLT`
 
+>>>>>>> master
 .. _reference_nfl_statuses-label:
 
 Reference_NFL_Statuses
@@ -1499,7 +1504,11 @@ Description:
 -  The values for the not for loan statuses are found in the NOT\_LOAN 
    :ref:`authorized value category<existing-values-label>`.
    
+<<<<<<< HEAD
+-  Values must be separated by a pipe (|)
+=======
 -  Values must be separated by a pipe (|).
+>>>>>>> master
 
 .. _opacfeatures-label:
 
