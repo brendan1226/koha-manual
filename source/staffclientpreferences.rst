@@ -71,25 +71,25 @@ Values:
 
 -  Both results and details pages
 
-.. Note ::
+   .. Note::
 
-   Both :ref:`XSLTDetailsDisplay` and :ref:`XSLTResultsDisplay` need to have 
-   values in order for this option to work.
+      Both :ref:`XSLTDetailsDisplay` and :ref:`XSLTResultsDisplay` need to have
+      values in order for this option to work.
 
-.. Warning ::
+   .. Warning::
 
-   This option is only implemented for MARC21.
+      This option is only implemented for MARC21.
 
 -  Detail page only
 
-.. Note ::
+   .. Note::
 
-   :ref:`XSLTDetailsDisplay` needs to have a value in it for this option to 
-   work.
+      :ref:`XSLTDetailsDisplay` needs to have a value in it for this option to
+      work.
 
-.. Warning ::
+   .. Warning::
   
-   This is only implemented for MARC21 and UNIMARC.
+      This is only implemented for MARC21 and UNIMARC.
 
 |image113|
 
