@@ -162,7 +162,6 @@ See also
 
 -  :ref:`XSLTResultsDisplay`
 
-
 .. _displayiconsxslt-label:
 
 DisplayIconsXSLT
@@ -171,13 +170,13 @@ DisplayIconsXSLT
 Asks: \_\_\_ the format, audience, and material type icons and descriptions in 
 XSLT MARC21 results and detail pages in the staff interface.
 
+Default: Show
+
 Values:
 
 -  Don't show
 
 -  Show
-
-Default: Show
 
 Description:
 

@@ -413,7 +413,10 @@
 				:alt: Search results in the staff interface, one of the 856 field is displayed as an image in the listing
 
 .. |DisplayIconsXSLT| image:: images/admin/globalprefs/DisplayIconsXSLT.png
-				:alt: Screenshot of the XSLT icons
+				:alt: Screenshot of the XSLT icons in the search results in the staff interface
+
+.. |DisplayOPACiconsXSLT| image:: images/admin/globalprefs/DisplayOPACiconsXSLT.png
+				:alt: Screenshot of the XSLT icons in the search results in the OPAC
 
 .. |CircConfirmItemParts-dontrequire| image:: images/admin/globalprefs/CircConfirmItemParts-dontrequire.png
 				:alt: Message in a blue box 'Note about the accompanying materials: 2 DVD'
@@ -1136,7 +1139,6 @@
 .. |image59| image:: images/admin/globalprefs/TagsInputOnDetail.png
 .. |image60| image:: images/admin/globalprefs/alphabet.png
 .. |image61| image:: images/admin/globalprefs/opaclanguagesdisplay.png
-.. |image62| image:: images/admin/globalprefs/DisplayOPACiconsXSLT.png
 .. |image63| image:: images/admin/globalprefs/hidelostitems.png
 .. |image64| image:: images/admin/globalprefs/LibraryName.png
 .. |image65| image:: images/admin/globalprefs/OpacAddMastheadLibraryPulldown-add.png

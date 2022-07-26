@@ -214,18 +214,26 @@ Description:
    material type information pulled from the control fields of the MARC 21 
    bibliographic record.
 
-   |image62|
+   |DisplayOPACiconsXSLT|
 
-    **Note**
+.. Note::
 
-    See the :ref:`XSLT material type icons <material-type-cataloging-guide-label>`
-    for more information on these icons.
+   See the :ref:`XSLT material type icons <material-type-cataloging-guide-label>`
+   for more information on these icons.
   
-    **Important**
+.. Warning::
 
-    This is only used in XSLT displays, so :ref:`OPACXSLTResultsDisplay` and/or 
-    :ref:`OPACXSLTDetailsDisplay` must be set to use an XSLT stylesheet for 
-    this to show (default or custom)
+   This is only used in XSLT displays, so :ref:`OPACXSLTResultsDisplay` and/or
+   :ref:`OPACXSLTDetailsDisplay` must be set to use an XSLT stylesheet for
+   this to show (default or custom)
+
+See also:
+
+-  :ref:`OPACXSLTResultsDisplay`
+
+-  :ref:`OPACXSLTDetailsDisplay`
+
+-  :ref:`DisplayIconsXSLT`
 
 .. _hidelostitems-label:
 
