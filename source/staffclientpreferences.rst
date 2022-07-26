@@ -270,7 +270,7 @@ Description:
 
 -  Leave this field blank to disable.
 
-.. Note ::
+.. Note::
 
    The stylesheet entered here will be used **in addition to** the default 
    staff interface CSS stylesheet.
@@ -288,11 +288,11 @@ IntranetFavicon
 
 Asks: Use the image at \_\_\_ for the staff interface's favicon.
 
-.. Note ::
+.. Note::
 
-   This should be a complete URL, starting with http://
+   This should be a complete URL, starting with http:// or https://
 
-.. Note ::
+.. Note::
 
    Turn your logo into a favicon with the 
    `Favicon Generator <http://antifavicon.com/>`__.
@@ -375,7 +375,7 @@ Description:
    :ref:`reports home page <reports-label>`. You can add links, memos 
    or any other content.
 
-    |IntranetReportsHomeHTML|
+   |IntranetReportsHomeHTML|
 
 See also:
 
@@ -396,8 +396,11 @@ Asks: Use the following JavaScript for printing slips.
 
 Description:
 
--  The most logical use of this preference is in conjunction with the
-   `jsPrintSetup <http://jsprintsetup.mozdev.org/>`__ Firefox add-on.
+..
+  This link doesn't work anymore. I don't know enough about this feature to
+  find with what it should be replaced CCLR 2022-07-26
+  -  The most logical use of this preference is in conjunction with the
+     `jsPrintSetup <http://jsprintsetup.mozdev.org/>`__ Firefox add-on.
 
 -  Learn more about this preference and the add-on setup on the Koha
    wiki at
@@ -430,7 +433,7 @@ Description:
 
 -  Leave this field blank to disable.
 
-.. Warning ::
+.. Warning::
 
    The stylesheet entered here will be used **instead of** the default staff 
    interface CSS stylesheet.
@@ -459,7 +462,7 @@ Description:
 -  The value is CSS code. If you have a .css file ready, use 
    :ref:`intranetcolorstylesheet` or :ref:`intranetstylesheet` instead.
 
-.. Note ::
+.. Note::
 
    The CSS code entered here will be used **in addition to** the default staff 
    interface CSS stylesheet.
@@ -533,7 +536,7 @@ Description:
 -  This should be a complete URL, starting with http:// or https://.
    Do not include a trailing slash in the URL.
 
-.. Warning ::
+.. Warning::
 
    This must be filled in correctly for CAS, svc, and load_testing to work.
 
@@ -573,6 +576,8 @@ StaffLangSelectorMode
 
 Asks: Display language selector on \_\_\_
 
+Default: only footer
+
 Values:
 
 -  both top and footer
@@ -581,12 +586,10 @@ Values:
 
 -  top
 
-Default: only footer
-
 Description:
 
 -  If your staff interface is available in more than one language, you can 
-   choose where the laguage switch is located
+   choose where the language switch is located
 
 See also:
 
@@ -604,7 +607,7 @@ Description:
 -  HTML entered in this field will appear above the login form
    of your staff client
 
-  |stafflogininstructions|
+   |stafflogininstructions|
 
 See also:
 
@@ -623,11 +626,11 @@ template
 
 Asks: Use the \_\_\_ theme on the staff interface.
 
+Default: prog
+
 Values:
 
 -  prog
-
-Default: prog
 
 Description:
 
@@ -813,13 +816,13 @@ staffShibOnly
 
 Asks: \_\_\_ staff to login by means other than shibboleth.
 
+Default: Allow
+
 Values:
 
 -  Allow
 
 -  Don't allow
-
-Default: Allow
 
 Description:
 
