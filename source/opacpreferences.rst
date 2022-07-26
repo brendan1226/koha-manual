@@ -401,66 +401,101 @@ Description:
 .. _opacdisplay856uasimage-label:
 
 OPACDisplay856uAsImage
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Neither details or results page
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Display the URI in the 856u field as an image on: \_\_\_
+
+Default: Neither details or results page
 
 Values:
 
 -  Both results and details pages
 
-   -  **Important**
+   .. Note::
 
-          Both :ref:`OPACXSLTDetailsDisplay` and
-          :ref:`OPACXSLTResultsDisplay` need to
-          have values in order for this preference to work.
+      Both :ref:`OPACXSLTDetailsDisplay` and :ref:`OPACXSLTResultsDisplay` need
+      to have values in order for this preference to work.
 
-   -  **Important**
+   .. Warning::
 
-          This is only implemented for MARC21 and NORMARC.
+      This is only implemented for MARC21.
 
 -  Detail page only
 
-   -  **Important**
+   |OPACDisplay856uAsImage-detail|
 
-          :ref:`OPACXSLTDetailsDisplay` needs to
-          have a value in it for this preference to work.
+   .. Note::
 
-   -  **Important**
+      :ref:`OPACXSLTDetailsDisplay` needs to have a value in it for this
+      preference to work.
 
-          This is only implemented for MARC21 and NORMARC.
+   .. Warning::
 
-   |image70|
+      This is only implemented for MARC21.
 
 -  Neither details or results page
 
 -  Results page only
 
-   -  **Important**
+   |OPACDisplay856uAsImage-results|
 
-          :ref:`OPACXSLTResultsDisplay` needs to
-          have a value in it for this preference to work.
+   .. Note::
 
-   -  **Important**
+      :ref:`OPACXSLTResultsDisplay` needs to have a value in it for this
+      preference to work.
 
-          This is only implemented for MARC21 and NORMARC.
+   .. Warning::
+
+      This is only implemented for MARC21.
 
 Description:
 
 -  In addition to this option being set, the corresponding XSLT option
-   must be turned on. Also, the corresponding 856q field must have a
-   valid MIME image extension (e.g., "jpg") or MIME image type (i.e.
-   starting with "image/"), or the generic indicator "img" entered in
-   the field. When all of the requirements are met, an image file will
-   be displayed instead of the standard link text. Clicking on the image
-   will open it in the same way as clicking on the link text. When you
-   click on the image it should open to full size, in the current window
-   or in a new window depending on the value in the system pref
-   :ref:`OPACURLOpenInNewWindow`.
+   must be turned on.
 
-   |image71|
+-  Also, the corresponding 856q field must have a valid MIME image extension
+   (e.g., "jpg") or MIME image type (i.e. starting with "image/"), or the
+   generic indicator "img" entered in the field.
+
+   |856imagemarc|
+
+   .. Note::
+
+      **Common image MIME types**
+
+      +----------------------------------+-----------------+----------------+
+      | File type                        | Image MIME type | File extension |
+      +==================================+=================+================+
+      | Bitmap                           | image/bmp       | bmp            |
+      +----------------------------------+-----------------+----------------+
+      | Graphic interchange format (gif) | image/gif       | gif            |
+      +----------------------------------+-----------------+----------------+
+      | JPEG image                       | image/jpeg      | jpg            |
+      +----------------------------------+-----------------+----------------+
+      | JPEG image                       | image/jpeg      | jpeg           |
+      +----------------------------------+-----------------+----------------+
+      | Scalable vector graphic          | image/svg+xml   | svg            |
+      +----------------------------------+-----------------+----------------+
+      | TIF image                        | image/tiff      | tiff           |
+      +----------------------------------+-----------------+----------------+
+      | TIF image                        | image/tiff      | tif            |
+      +----------------------------------+-----------------+----------------+
+
+-  When all of the requirements are met, an image file will be displayed
+   instead of the standard link text. Clicking on the image will open it in the
+   same way as clicking on the link text. When you click on the image it should
+   open to full size, in the current window or in a new window depending on the
+   value in the system pref :ref:`OPACURLOpenInNewWindow`.
+
+See also:
+
+-  :ref:`Display856uAsImage`
+
+-  :ref:`OPACXSLTDetailsDisplay`
+
+-  :ref:`OPACXSLTResultsDisplay`
+
+-  :ref:`OPACURLOpenInNewWindow`
 
 .. _opacexportoptions-label:
 

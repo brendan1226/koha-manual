@@ -67,6 +67,8 @@ Display856uAsImage
 
 Asks: Display the URI in the 856u field as an image on: \_\_\_
 
+Default: Neither details or results page
+
 Values:
 
 -  Both results and details pages
@@ -82,6 +84,8 @@ Values:
 
 -  Detail page only
 
+   |Display856uAsImage-detail|
+
    .. Note::
 
       :ref:`XSLTDetailsDisplay` needs to have a value in it for this option to
@@ -91,22 +95,20 @@ Values:
   
       This is only implemented for MARC21 and UNIMARC.
 
-|image113|
-
 -  Neither details or results page
 
 -  Results page only
 
-.. Note ::
+   |Display856uAsImage-results|
 
-   :ref:`XSLTResultsDisplay` needs to have a value in it for this option to 
-   work.
+   .. Note::
 
-.. Warning ::
+      :ref:`XSLTResultsDisplay` needs to have a value in it for this option to
+      work.
 
-   This is only implemented for MARC21 and NORMARC.
+   .. Warning::
 
-Default: Neither details or results page
+      This is only implemented for MARC21.
 
 Description:
 
@@ -123,34 +125,34 @@ Description:
    (e.g., "jpg") or MIME image type (i.e. starting with "image/"), or the 
    generic indicator "img" entered in the field. 
 
-.. Note::
+   |856imagemarc|
 
-   **Common image MIME types**
+   .. Note::
 
-   +----------------------------------+-----------------+----------------+
-   | File type                        | Image MIME type | File extension |
-   +==================================+=================+================+
-   | Bitmap                           | image/bmp       | bmp            |
-   +----------------------------------+-----------------+----------------+
-   | Graphic interchange format (gif) | image/gif       | gif            |
-   +----------------------------------+-----------------+----------------+
-   | JPEG image                       | image/jpeg      | jpg            |
-   +----------------------------------+-----------------+----------------+
-   | JPEG image                       | image/jpeg      | jpeg           |
-   +----------------------------------+-----------------+----------------+
-   | Scalable vector graphic          | image/svg+xml   | svg            |
-   +----------------------------------+-----------------+----------------+
-   | TIF image                        | image/tiff      | tiff           |
-   +----------------------------------+-----------------+----------------+
-   | TIF image                        | image/tiff      | tif            |
-   +----------------------------------+-----------------+----------------+
+      **Common image MIME types**
+
+      +----------------------------------+-----------------+----------------+
+      | File type                        | Image MIME type | File extension |
+      +==================================+=================+================+
+      | Bitmap                           | image/bmp       | bmp            |
+      +----------------------------------+-----------------+----------------+
+      | Graphic interchange format (gif) | image/gif       | gif            |
+      +----------------------------------+-----------------+----------------+
+      | JPEG image                       | image/jpeg      | jpg            |
+      +----------------------------------+-----------------+----------------+
+      | JPEG image                       | image/jpeg      | jpeg           |
+      +----------------------------------+-----------------+----------------+
+      | Scalable vector graphic          | image/svg+xml   | svg            |
+      +----------------------------------+-----------------+----------------+
+      | TIF image                        | image/tiff      | tiff           |
+      +----------------------------------+-----------------+----------------+
+      | TIF image                        | image/tiff      | tif            |
+      +----------------------------------+-----------------+----------------+
 
 -  When all of the requirements are met, an image file will
    be displayed instead of the standard link text. Clicking on the image
    will open it in the same way as clicking on the link text. When you
    click on the image it should open to full size, in the current window.
-
-   |856imagemarc|
 
 See also
 

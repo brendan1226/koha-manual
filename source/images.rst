@@ -406,6 +406,12 @@
 .. |acqwarnonduplicateinvoice| image:: images/admin/globalprefs/acqwarnonduplicateinvoice.png
 				:alt: Screenshot of a warning message that says 'This invoice number has already been used. Would you like to receive on an existing invoice?' with an option to receive on the existing invoice or 'Create new invoice anyway'.
 
+.. |Display856uAsImage-detail| image:: images/admin/globalprefs/Display856uAsImage-detail.png
+				:alt: Detailed record page in the staff interface, one of the 856 field is displayed as an image in the record
+
+.. |Display856uAsImage-results| image:: images/admin/globalprefs/Display856uAsImage-results.png
+				:alt: Search results in the staff interface, one of the 856 field is displayed as an image in the listing
+
 .. |DisplayIconsXSLT| image:: images/admin/globalprefs/DisplayIconsXSLT.png
 				:alt: Screenshot of the XSLT icons
 
@@ -444,6 +450,12 @@
 
 .. |lastpatron| image:: images/admin/globalprefs/lastpatron.png
 				:alt: A small 'Last patron' button appears on the right side of the screen
+
+.. |OPACDisplay856uAsImage-detail| image:: images/admin/globalprefs/OPACDisplay856uAsImage-detail.png
+				:alt: Detailed record page in the OPAC, one of the 856 field is displayed as an image in the record
+
+.. |OPACDisplay856uAsImage-results| image:: images/admin/globalprefs/OPACDisplay856uAsImage-results.png
+				:alt: Search results in the OPAC, one of the 856 field is displayed as an image in the listing
 
 .. |OpacFavicon| image:: images/admin/globalprefs/OpacFavicon.png
 				:alt: A browser tab opened to the OPAC's main page, there is the little 'K' favicon followed by the page title 'Koha online catalog'
@@ -1130,8 +1142,6 @@
 .. |image65| image:: images/admin/globalprefs/OpacAddMastheadLibraryPulldown-add.png
 .. |image66| image:: images/admin/globalprefs/OpacAddMastheadLibraryPulldown-dontadd.png
 .. |image67| image:: images/admin/globalprefs/OPACBaseURL.png
-.. |image70| image:: images/admin/globalprefs/OPACDisplay856uAsImage.png
-.. |image71| image:: images/admin/globalprefs/856imagemarc.png
 .. |image75| image:: images/admin/globalprefs/OpacKohaUrl.png
 .. |image76| image:: images/admin/globalprefs/opacmaintenance.png
 .. |image78| image:: images/admin/globalprefs/OPACMySummaryHTML.png
@@ -1158,7 +1168,6 @@
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
-.. |image113| image:: images/admin/globalprefs/Display856uAsImage.png
 .. |image122| image:: images/admin/basicparams/librarylist.png
 .. |image123| image:: images/admin/basicparams/grouplists.png
 .. |image124| image:: images/admin/basicparams/newlibrary.png
