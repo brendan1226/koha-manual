@@ -1440,7 +1440,15 @@ Defining circulation rules
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Using the issuing rules matrix you can define rules that depend on
-patron category/item type combos. To set your rules, choose a library from the
+patron category/item type combos. 
+
+.. Note:: 
+  
+   The matrix being very wide, you can export the existing rules in Microsoft 
+   Excel or CSV format, to look at them, using the 'Export' button at the top 
+   of the table.
+
+To set your rules, choose a library from the
 pull down (or 'Standard rules for all libraries' if you want to apply these rules 
 to all branches):
 
