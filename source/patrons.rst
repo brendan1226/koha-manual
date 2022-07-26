@@ -1476,12 +1476,12 @@ checkouts'
 Details
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-     **Note**
+.. Note::
 
-     Staff members can access their own account details by clicking their
-     username in the top right of the staff client and choosing 'My account'
+   Staff members can access their own account details by clicking their
+   username in the top right of the staff client and choosing 'My account'
 
-     |image442|
+   |myaccount|
 
 All patron information will appear in the Details tab. This includes all
 the contact information, notes, custom patron attributes, messaging
@@ -2415,6 +2415,70 @@ in this tab.
 
 From here staff members can see the status of each recall and
 :ref:`manage them<recalls-manage-label>`.
+
+.. _two-factor-authentication-staff-label:
+
+Two factor authentication in the staff interface
+-------------------------------------------------------------------------------
+
+Koha offers two-factor authentication (2FA) for logging into the staff interface.
+
+This two-factor authentication uses a time-based one-time password (TOTP). A
+TOTP is a password can only be used once and is only valid for a limited time.
+
+Users wanting to use the two-factor authentication must have an app to generate
+these TOTPs. Any authenticator app, such as Google Authenticator, andOTP,
+FreeOTP and many others can be used. Applications that enable backup of their
+2FA accounts (either cloud-based or automatic) are recommended.
+
+Turn on the two-factor authentication with the :ref:`TwoFactorAuthentication`
+system preference.
+
+Once this is done, the staff user must go to their account by clicking their
+username at the top of the page and clicking 'My account'.
+
+|myaccount|
+
+The user must then go to More > Manage two-factor authentication.
+
+|manage2fa|
+
+The status should be 'Disabled' when first going to this page.
+
+|manage2fa-disabled|
+
+Click on 'Enable two-factor authentication'.
+
+A QR code will be presented. This code must be scanned with an authenticator
+app (see above for suggestions).
+
+|manage2fa-qrcode|
+
+.. Note::
+
+   If the app doesn't allow to scan QR codes, the page gives the credentials
+   that can be entered manually (account, key, time-based).
+
+Once the QR code is scanned, the app will return a time-based PIN code. The user
+must enter this PIN code in the PIN code field and click 'Register with
+two-factor app'.
+
+The status of the two-factor authentication will now be enabled.
+
+When this user tries to log in to the staff interface, they will have to enter
+their username and password, like always, but also a two-factor authentication
+code.
+
+|2falogincode|
+
+The user must then open their authenticator app, generate a time-based
+one-time password and enter it in the field in order to log in.
+
+Should the user wish to disable their two-factor authentication, they can go to
+their account in the staff interface, click More > Manage two-factor
+authentication and click 'Disable two-factor authentication'.
+
+|manage2fa-enabled|
 
 .. _patron-search-label:
 

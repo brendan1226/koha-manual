@@ -829,6 +829,42 @@ Description:
 -  This system preference allows you to limit the login to the staff interface 
    to login through shibboleth.
 
+.. _twofactorauthentication-label:
+
+TwoFactorAuthentication
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ two-factor authentication (2FA).
+
+Default: Don't enable
+
+Values:
+
+-  Don't enable
+
+-  Enable
+
+Description:
+
+-  This system preference can be used to turn on two-factor authentication
+   (2FA) to improve security when logging into the staff interface.
+
+-  The two-factor authentication uses a time-based, one-time password (TOTP) as
+   the second factor.
+
+-  Once this system preference is enabled, staff members must
+   :ref:`enable the two-factor authentication in their account<two-factor-authentication-staff-label>`
+   using a third-party authenticator app.
+
+-  After they have
+   :ref:`enabled the two-factor authentication in their account<two-factor-authentication-staff-label>`,
+   staff members will need to generate a time-based, one-time password every
+   time they need to log into the staff interface.
+
+-  See the section
+   :ref:`Two factor authentication in the staff interface<two-factor-authentication-staff-label>`
+   for more information.
+
 .. _staff-client-options-preferences-label:
 
 Options

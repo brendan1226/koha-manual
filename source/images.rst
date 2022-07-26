@@ -736,11 +736,32 @@
 
 .. PATRONS
 
+.. |2falogincode| image:: images/patrons/2falogincode.png
+				:alt: When two-factor authentication is enabled and a user has enabled it in their account, a two-factor authentication code field will appear after they have entered their username and password to log into the staff interface
+
 .. |cancelcharge| image:: images/patrons/cancelcharge.png
 				:alt: A line in the patron's accounts for a manual fee, still unpaid. At the end of the line, there are buttons 'Print', 'Detail', 'Pay', 'Cancel charge', and 'Apply discount'
 
 .. |cancelledcharge| image:: images/patrons/cancelledcharge.png
 				:alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
+
+.. |manage2fa| image:: images/patrons/manage2fa.png
+				:alt: When two-factor authentication is enabled, the current logged in user has access to a 'manage two-factor authentication' option from the 'More' menu
+
+.. |manage2fa-disabled| image:: images/patrons/manage2fa-disabled.png
+				:alt: The manage two-factor authentication page; the status is currently disabled; there is a button that says 'Enable two-factor authentication'
+
+.. |manage2fa-enabled| image:: images/patrons/manage2fa-enabled.png
+				:alt: The manage two-factor authentication page; the status is currently enabled; there is a button that says 'Disable two-factor authentication'
+
+.. |manage2fa-qrcode| image:: images/patrons/manage2fa-qrcode.png
+				:alt: The manage two-factor authentication page; a QR code is presented with a field for a pin code underneath
+
+.. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
+				:alt: The compare screen shows both patron files next to each other with differences highlighted
+
+.. |myaccount| image:: images/patrons/myaccount.png
+				:alt: The user menu at the top of the page in the staff interface, the cursor is on the 'My account' option.
 
 .. |patronagelimit| image:: images/patrons/patronagelimit.png
 				:alt: Warning 'The following fields are wrong. Please fix them. Patron's age is incorrect for their category. Ages allowed are 5-17.'
@@ -753,9 +774,6 @@
 
 .. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
 				:alt: Pop up window for patron search
-
-.. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
-				:alt: The compare screen shows both patron files next to each other with differences highlighted
 
 .. POINT OF SALE
 
@@ -1471,7 +1489,6 @@
 .. |image439| image:: images/patrons/managepatronupdates.png
 .. |image440| image:: images/patrons/editpatronpermissions.png
 .. |image441| image:: images/patrons/patronpermissions.png
-.. |image442| image:: images/patrons/myaccount.png
 .. |image443| image:: images/patrons/child.png
 .. |image444| image:: images/patrons/parent.png
 .. |image445| image:: images/patrons/checkoutsummary.png
