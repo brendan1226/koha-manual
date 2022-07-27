@@ -209,17 +209,17 @@ Description:
 
 .. _batch-checkout-label:
 
-Batch Checkout
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Batch checkout
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _batchcheckouts-label:
 
 BatchCheckouts
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ batch checkouts
+
+Default: Don't allow
 
 Values:
 
@@ -227,13 +227,38 @@ Values:
 
 -  Don't allow
 
+Description:
+
+-  This system preference is the main switch for the
+   :ref:`batch checkout<batch-checkouts-label>` functionality
+
+-  Make sure to add the patron categories allowed to have batch checkouts in
+   :ref:`BatchCheckoutsValidCategories`
+
+See also:
+
+-  :ref:`BatchCheckoutsValidCategories`
+
 .. _batchcheckoutsvalidcategories-label:
 
 BatchCheckoutsValidCategories
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Patron categories allowed to checkout in a batch \_\_\_ (list of
-patron categories separated with a pipe ^\|^)
+Asks: Patron categories allowed to checkout in a batch: \_\_\_
+
+Default: none
+
+Values: :ref:`patron categories<patron-categories-label>`
+
+Description:
+
+-  Check the patron categories for which batch checkouts are allowed
+
+-  :ref:`BatchCheckouts` must be enabled for this preference to have any effect
+
+See also:
+
+-  :ref:`BatchCheckouts`
 
 .. _checkin-policy-label:
 

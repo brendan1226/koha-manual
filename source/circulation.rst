@@ -262,30 +262,31 @@ patron.
 .. _batch-checkouts-label:
 
 Batch checkouts
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you would like to perform a batch check out you can do so by turning
-on the :ref:`BatchCheckouts` system preference and
-assigning the proper patron categories via the
-:ref:`BatchCheckoutsValidCategories`
-preference. This will allow you to use an RFID pad that reads multiple
-barcodes or perform a batch check out for training internal use.
+on the :ref:`BatchCheckouts` system preference and assigning the proper patron
+categories via the :ref:`BatchCheckoutsValidCategories` system preference. This
+will allow you to use an RFID pad that reads multiple barcodes or perform a
+batch check out for training internal use.
 
-|image1257|
+|batchcheckoutscan|
 
 From this screen you can scan several barcodes or load a file of
-barcodes. If those items cannot be checked out they will provide a
-warning on the following screen.
+barcodes.
 
 If you have the :ref:`SpecifyDueDate` system preference enabled you will
 have the option to set a due date for the checkouts. 
 
-|image496|
+If the items cannot be checked out, a warning will be provided on the following
+screen, with the option to uncheck the items that are not to be checked out.
+
+|batchcheckoutwarn|
 
 If you are using a statistical patron type then you'll see that local
 use was recorded for each item you scanned.
 
-|image497|
+|batchlocaluse|
 
 .. _check-out-messages-label:
 

@@ -576,6 +576,15 @@
 .. |articlerequeststaffinterfacenotification| image:: images/circ/articlerequests/articlerequeststaffinterfacenotification.png
 				:alt: Pending article request notification at the bottom of the main page of the staff interface
 
+.. |batchcheckoutscan| image:: images/circ/batchcheckoutscan.png
+				:alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
+
+.. |batchcheckoutwarn| image:: images/circ/batchcheckoutwarn.png
+				:alt: Warning messages when performing a batch of checkouts
+
+.. |batchlocaluse| image:: images/circ/batchlocaluse.png
+				:alt: Batch checkout to a statistical patron, all checkouts were recorded as local use
+
 .. |canceloverduerecalls| image:: images/circ/recalls/canceloverduerecalls.png
 				:alt: Screenshot of the overdue recalls, the Actions button is clicked and the mouse cursor is on the Cancel option.
 
@@ -590,6 +599,7 @@
 
 .. |canceltransferrecallsqueue| image:: images/circ/recalls/canceltransferrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel recall and return to option.
+
 .. |circsummary| image:: images/circ/circsummary.png
 				:alt: Issues table (circulation summary) in the patron file
 
@@ -1574,8 +1584,6 @@
 				:alt: Item table in a record detail page showing which items are checked out and to whom
 .. |image494| image:: images/circ/printslip.png
 .. |image495| image:: images/admin/globalprefs/DisplayClearScreenButton.png
-.. |image496| image:: images/circ/batchcheckoutwarn.png
-.. |image497| image:: images/circ/batchlocaluse.png
 .. |image499| image:: images/circ/fineswarning.png
 .. |image500| image:: images/circ/debarwarning.png
 .. |image501| image:: images/circ/overridetemporarily.png
@@ -2149,7 +2157,6 @@
 				:alt: Checkout box with checkout settings section opened
 .. |image1256| image:: images/circ/allowonsitecheckout.png
 				:alt: Checkout box with checkout settings section opened and 'Automatic renewal' option selected
-.. |image1257| image:: images/circ/batchcheckoutscan.png
 .. |image1258| image:: images/circ/SpecifyReturnDate.png
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png
 .. |image1260| image:: images/circ/pendingonsite.png
