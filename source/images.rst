@@ -555,11 +555,26 @@
 .. |actionsmenu| image:: images/circ/articlerequests/actionsmenu.png
 				:alt: The actions menu next to a new article request has the following options, 'Set request as pending', 'Process request', 'Complete request', 'Cancel request', and 'Print slip'
 
+.. |articlerequestbatchprocess| image:: images/circ/articlerequests/articlerequestbatchprocess.png
+				:alt: The actions button gives access to the option to complete the selected requests, cancel the selected requests or print the slip
+
 .. |articlerequestfeewarningopac| image:: images/circ/articlerequests/articlerequestfeewarningopac.png
 				:alt: Warning message in the OPAC indicating the patron will be charged 3.00 for every article request
 
 .. |articlerequestfeewarningstaff| image:: images/circ/articlerequests/articlerequestfeewarningstaff.png
 				:alt: Warning message in the staff interface indicating the patron will be charged 2.00 for every article request
+
+.. |articlerequestform| image:: images/circ/articlerequests/articlerequestform.png
+				:alt: Article request form in the staff interface
+
+.. |articlerequestopacform| image:: images/circ/articlerequests/articlerequestopacform.png
+				:alt: Article request form in the OPAC
+
+.. |articlerequest-patronsearch| image:: images/circ/articlerequests/articlerequest-patronsearch.png
+				:alt: Patron search screen for an article request
+
+.. |articlerequeststaffinterfacenotification| image:: images/circ/articlerequests/articlerequeststaffinterfacenotification.png
+				:alt: Pending article request notification at the bottom of the main page of the staff interface
 
 .. |canceloverduerecalls| image:: images/circ/recalls/canceloverduerecalls.png
 				:alt: Screenshot of the overdue recalls, the Actions button is clicked and the mouse cursor is on the Cancel option.
@@ -575,7 +590,6 @@
 
 .. |canceltransferrecallsqueue| image:: images/circ/recalls/canceltransferrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel recall and return to option.
-
 .. |circsummary| image:: images/circ/circsummary.png
 				:alt: Issues table (circulation summary) in the patron file
 
@@ -682,6 +696,9 @@
 .. |opacadvancedsearch-itypetabs| image:: images/opac/opacadvancedsearch-itypetabs.png
 				:alt: Advanced search tabbed limits for item type, shelving location and collection
 
+.. |opacdetails| image:: images/opac/opacdetails.png
+				:alt: Detailed record in the OPAC
+
 .. |OPACFineNoRenewals| image:: images/opac/OPACFineNoRenewals.png
 				:alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
 
@@ -690,6 +707,9 @@
 
 .. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
 				:alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
+
+.. |opacresults| image:: images/opac/opacresults.png
+				:alt: Results list in the OPAC
 
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
 				:alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
@@ -967,6 +987,9 @@
 
 .. |menusearchbar| image:: images/staffinterface/menusearchbar.png
 				:alt: Menu and search bar at the top of the page in the staff interface
+
+.. |recorddetail| image:: images/staffinterface/recorddetail.png
+				:alt: Detailed record in the staff interface
 
 .. TOOLS
 
@@ -2224,14 +2247,6 @@
 .. |image1391| image:: images/opac/checkoutnote.png
 .. |image1392| image:: images/patrons/account_renewal_date.png
 .. |image1393| image:: images/patrons/renew_account.png
-.. |image1394| image:: images/circ/articlerequests/placingrequest1.png
-.. |image1395| image:: images/circ/articlerequests/placingrequest2.png
-.. |image1396| image:: images/circ/articlerequests/placingrequest3.png
-.. |image1397| image:: images/circ/articlerequests/opacresults.png
-.. |image1398| image:: images/circ/articlerequests/opacdetails.png
-.. |image1399| image:: images/circ/articlerequests/opacform.png
-.. |image1402| image:: images/circ/articlerequests/staffinterfacenotification.png
-.. |image1405| image:: images/circ/articlerequests/batchprocess.png
 .. |image1426| image:: images/admin/additional/manaconfiguration.png
 .. |image1427| image:: images/admin/additional/manatoken.png
 .. |image1428| image:: images/reports/sqlfrommana.png

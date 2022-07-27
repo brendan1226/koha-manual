@@ -3,43 +3,45 @@
 .. _circulation-system-preferences-label:
 
 Circulation
-----------------------------
+-------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global System Preferences >
-Circulation
+*Get there:* More > Administration > Global System Preferences > Circulation
 
 .. _article-requests-sysprefs-label:
 
 Article Requests
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _articlerequests-label:
 
 ArticleRequests
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't enable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ patrons to place article requests.
 
-Values:
+Default: Don't enable
 
--  Enable
+Values:
 
 -  Don't enable
 
+-  Enable
+
 Description:
 
--  This preference controls whether or not article requests are allowed to be placed by patrons in the OPAC.
+-  This preference controls whether or not patrons can request articles.
+
+-  This is the main switch for the
+   :ref:`article request<article-requests-circulation-label>` functionality.
 
 .. _articlerequestslinkcontrol-label:
 
 ArticleRequestsLinkControl
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Use algorithm to show or hide
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ article request link on search results.
+
+Default: Use algorithm to show or hide
 
 Values:
 
@@ -57,11 +59,12 @@ Description:
 .. _articlerequestsmandatoryfields-label:
 
 ArticleRequestsMandatoryFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: For records that are record level or item level requestable, make the
+following fields mandatory: \_\_\_
 
 Default: None selected
-
-Asks: For records that are record level or item level requestable, make the following fields mandatory \_\_\_
 
 Values:
 
@@ -83,19 +86,21 @@ Values:
 
 Description:
 
--  This preference controls what fields must be filled in before an article request can be placed
-   for either a record level or item level request. Choosing [Select all] indicates that all fields
-   listed (Author, Chapters, Date, Issue, Pages, Title, Volume) must be completed before the article
+-  This preference controls what fields must be filled in before an article
+   request can be placed for either a record level or item level request.
+   Choosing [Select all] indicates that all fields listed (Author, Chapters,
+   Date, Issue, Pages, Title, Volume) must be completed before the article
    request can be placed.
 
 .. _articlerequestsmandatoryfieldsitemsonly-label:
 
 ArticleRequestsMandatoryFieldsItemsOnly
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: For records that are only item level requestable, make the following
+fields mandatory: \_\_\_
 
 Default: None selected
-
-Asks: For records that are only item level requestable, make the following fields mandatory \_\_\_
 
 Values:
 
@@ -117,19 +122,20 @@ Values:
 
 Description:
 
--  This preference controls what fields must be filled in before an article request can be placed
-   for an item level request only. Choosing [Select all] indicates that all fields
-   listed (Author, Chapters, Date, Issue, Pages, Title, Volume) must be completed before the article
-   request can be placed.
+-  This preference controls what fields must be filled in before an article
+   request can be placed for an item level request only. Choosing [Select all]
+   indicates that all fields listed (Author, Chapters, Date, Issue, Pages,
+   Title, Volume) must be completed before the article request can be placed.
 
 .. _articlerequestsmandatoryfieldsrecordonly-label:
 
 ArticleRequestsMandatoryFieldsRecordOnly
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: For records that are only record level requestable, make the following
+fields mandatory: \_\_\_
 
 Default: None selected
-
-Asks: For records that are only record level requestable, make the following fields mandatory \_\_\_
 
 Values:
 
@@ -151,10 +157,55 @@ Values:
 
 Description:
 
--  This preference controls what fields must be filled in before an article request can be placed
-   for a record level request only. Choosing [Select all] indicates that all fields
-   listed (Author, Chapters, Date, Issue, Pages, Title, Volume) must be completed before the article
-   request can be placed.
+-  This preference controls what fields must be filled in before an article
+   request can be placed for a record level request only. Choosing [Select all]
+   indicates that all fields listed (Author, Chapters, Date, Issue, Pages,
+   Title, Volume) must be completed before the article request can be placed.
+
+.. _articlerequestsopachostredirection-label:
+
+ArticleRequestsOpacHostRedirection
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ redirection from child to host based on MARC21 773$w when the
+child has no items when requesting articles on the OPAC.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  When enabled, if a patron attempts to place an article request from an
+   analytic record the system will automatically populate some details in the
+   request from using data from the host record.
+
+.. _articlerequestssupportedformats-label:
+
+ArticleRequestsSupportedFormats
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: The following article request formats are supported: \_\_\_
+
+Default: PHOTOCOPY
+
+Values: Valid choices are currently PHOTOCOPY and SCAN
+
+Description:
+
+-  This system preference controls the choices available in the 'Format' drop-
+   down menu when placing an article request.
+
+-  The valid choices are PHOTOCOPY and SCAN.
+
+-  Separate choices with a pipe (\|), for example PHOTOCOPY\|SCAN
+
+-  The first choice in the list will be the default choice in the article
+   request form.
 
 .. _batch-checkout-label:
 

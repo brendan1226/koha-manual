@@ -1695,7 +1695,7 @@ message stating how late your items are.
 .. _article-requests-circulation-label:
 
 Article requests
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Article requests are somewhat similar to holds, but are not requests
 for an item to check out. Instead, article requests are requests for a
@@ -1706,7 +1706,7 @@ request a copy of a single article found in a journal.
 .. _setting-up-article-requests-label:
 
 Setting up article requests
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 First, enable your system preference for :ref:`ArticleRequests`.
 
@@ -1728,6 +1728,14 @@ in depending on how your records are requested.
     following fields mandatory for records that are only record level
     requestable
 
+The :ref:`ArticleRequestsOpacHostRedirection` system preference is used if you
+create analytical records. If enabled, it will redirect the patron from the
+child record to the host record in the OPAC.
+
+The :ref:`ArticleRequestsSupportedFormats` system preference determines the
+various formats patrons can request their articles in (either photocopy or
+scan).
+
 Next you will want to go into your :ref:`circulation and fines rules
 matrix <circulation-and-fines-rules-label>` and select each rule for which
 you want to allow requests.
@@ -1748,7 +1756,7 @@ of the circulation rules page.
 .. _placing-article-requests-label:
 
 Placing article requests
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Now you can place requests on both the staff client and OPAC.
 
@@ -1756,27 +1764,57 @@ In the staff client, on the record details page, you will see a
 'Request article' button at the top and an 'Article requests' tab
 to the left. The two options lead to the same page.
 
-|image1394|
+|recorddetail|
 
 Just like a hold, you will be prompted to enter the patron's card
 number or name.
 
-|image1395|
-
-Fill in the form.
-
-|image1396|
-
-       **Note**
-
-       Remember, the mandatory fields are set through the three system
-       preferences :ref:`ArticleRequestsMandatoryFields`,
-       :ref:`ArticleRequestsMandatoryFieldsItemsOnly`, and
-       :ref:`ArticleRequestsMandatoryFieldsRecordOnly`.
+|articlerequest-patronsearch|
 
 If there is a fee, a message will appear to inform the staff member.
 
 |articlerequestfeewarningstaff|
+
+Fill in the form.
+
+|articlerequestform|
+
+.. Note::
+
+   The mandatory fields are set through the three system preferences
+   :ref:`ArticleRequestsMandatoryFields`,
+   :ref:`ArticleRequestsMandatoryFieldsItemsOnly`, and
+   :ref:`ArticleRequestsMandatoryFieldsRecordOnly`.
+
+-  Title: enter the title of the requested article or chapter
+
+-  Author: enter the author of the requested article or chapter
+
+-  Volume: enter the volume in which this article or chapter is found
+
+-  Issue: enter the issue in which this article is found
+
+-  Date: enter the date of the issue in which this article is found
+
+-  Table of contents: check to indicate the patron wants a copy of the table
+   of contents
+
+-  Pages: enter the pages to photocopy or scan
+
+-  Chapters: enter the chapters to photocopy or scan
+
+-  Patron notes: enter any relevant notes
+
+-  Format: choose the format in which the patron wishes to receive this article
+   or chapter
+
+   .. Note::
+
+      The possible formats are defined in the
+      :ref:`ArticleRequestsSupportedFormats` system preference.
+
+-  Pickup library: choose the library at which the patron wishes to pick up
+   their photocopy
 
 If allowed, choose the specific item to request.
 
@@ -1785,18 +1823,17 @@ Then, click on 'Place request'.
 From the OPAC, patrons can place requests themselves either from the
 results list
 
-|image1397|
+|opacresults|
 
 or by going to the detailed record.
 
-|image1398|
+|opacdetails|
 
-As with a hold, if the patron is not logged in, they will be
-asked to do so.
+As with a hold, if the patron is not logged in, they will be asked to do so.
 
 The form is the same as the one in the staff interface.
 
-|image1399|
+|articlerequestopacform|
 
 If there is a fee, a message will appear to inform the patron.
 
@@ -1825,14 +1862,16 @@ and the article request will no longer appear in their account.
 
 Email notifications can be customized in :ref:`notices and slips <notices-and-slips-label>`.
 
+.. _managing-article-requests-label:
+
 Managing article requests
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Once the article request has been placed, staff will see new requests at
 the bottom of the home page on the staff client. (In the same location
 as tags, comments and modifications).
 
-|image1402|
+|articlerequeststaffinterfacenotification|
 
 From there staff will be able to select requests to process.
 
@@ -1865,13 +1904,13 @@ letting them know the request is ready for pickup.
 
 This removes the article request from the processing tab.
 
-     **Note**
+.. Note::
 
-     Actions can also be made in bulk by checking the boxes next to the
-     requests to process or by clicking 'Select all', and choosing the new
-     status from the actions menu on top of the table.
+   Actions can also be made in bulk by checking the boxes next to the
+   requests to process or by clicking 'Select all', and choosing the new
+   status from the actions menu on top of the table.
 
-     |image1405|
+   |articlerequestbatchprocess|
 
 .. _overdues-report-label:
 
