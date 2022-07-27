@@ -5,11 +5,11 @@
 Circulation
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global System Preferences > Circulation
+*Get there:* More > Administration > Global system preferences > Circulation
 
 .. _article-requests-sysprefs-label:
 
-Article Requests
+Article requests
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _articlerequests-label:
