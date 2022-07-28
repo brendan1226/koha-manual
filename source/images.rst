@@ -406,6 +406,9 @@
 .. |acqwarnonduplicateinvoice| image:: images/admin/globalprefs/acqwarnonduplicateinvoice.png
 				:alt: Screenshot of a warning message that says 'This invoice number has already been used. Would you like to receive on an existing invoice?' with an option to receive on the existing invoice or 'Create new invoice anyway'.
 
+.. |decreaseLoanHighHoldsDuration| image:: images/admin/globalprefs/decreaseLoanHighHoldsDuration.png
+				:alt: Alert message upon checkout that says "Please confirm checkout High demand item Loan period shortened to 7 days (due 08/04/2022). Check out anyway?"
+
 .. |Display856uAsImage-detail| image:: images/admin/globalprefs/Display856uAsImage-detail.png
 				:alt: Detailed record page in the staff interface, one of the 856 field is displayed as an image in the record
 
@@ -576,7 +579,7 @@
 .. |articlerequeststaffinterfacenotification| image:: images/circ/articlerequests/articlerequeststaffinterfacenotification.png
 				:alt: Pending article request notification at the bottom of the main page of the staff interface
 
-.. |batchcheckoutscan| image:: images/circ/batchcheckoutscan.png
+.. |batchcheckout| image:: images/circ/batchcheckout.png
 				:alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
 
 .. |batchcheckoutwarn| image:: images/circ/batchcheckoutwarn.png
@@ -600,20 +603,56 @@
 .. |canceltransferrecallsqueue| image:: images/circ/recalls/canceltransferrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel recall and return to option.
 
+.. |checkoutpatron| image:: images/circ/checkoutpatron.png
+				:alt: Check out tab of a patron file, current checkouts are hidden
+
+.. |checkoutpatron-alwaysshow| image:: images/circ/checkoutpatron-alwaysshow.png
+				:alt: Check out tab of a patron file, current checkouts are displayed
+
+.. |checkoutsettings| image:: images/circ/checkoutsettings.png
+				:alt: Checkout box with checkout settings section opened
+
+.. |circonholdings| image:: images/circ/circonholdings.png
+				:alt: Item table in a record detail page showing which items are checked out and to whom
+
 .. |circsummary| image:: images/circ/circsummary.png
 				:alt: Issues table (circulation summary) in the patron file
+
+.. |circulationsearchbar| image:: images/circ/circulationsearchbar.png
+				:alt: The search bar at the top of the circulation module main page; the selected tab is Check out
 
 .. |existingrecallsbibliorecord| image:: images/circ/recalls/existingrecallsbibliorecord.png
 				:alt: Recalls tab of a bibliographic record show all the existing recalls on this record, the Actions button is clicked and the mouse cursor is on the Cancel option.
 
+.. |exportcheckouts| image:: images/circ/exportcheckouts.png
+				:alt: Export checkouts options (Excel, CSV, copy or print)
+
+.. |holdconfirm| image:: images/circ/holdconfirm.png
+				:alt: Hold found pop up message. The options are 'Confirm hold', 'Print slip and confirm' or 'Ignore'
+
+.. |holdconfirmtransfer| image:: images/circ/holdconfirmtransfer.png
+				:alt: Hold found pop up message indicating the item should be transferred to Centerville, the pickup library. The options are 'Confirm hold and transfer', 'Print slip, transfer, and confirm' or 'Ignore'
+
+.. |holditem| image:: images/circ/holditem.png
+				:alt: Holdings table in a bibliographic record in the staff interface, the item's status indicates that it is Waiting at Centerville since 07/28/2022. Hold for Mary Burton.
+
+.. |HoldsAutoFill| image:: images/circ/HoldsAutoFill.png
+				:alt: Hold found and confirmed message. The only option is to print the slip
+
 .. |holdwaitingcheckinwarn| image:: images/circ/holdwaitingcheckinwarn.png
 				:alt: Hold found item is already waiting checkin message
+
+.. |holdwaitingwarn| image:: images/circ/holdwaitingwarn.png
+				:alt: Warning message when attempting to checkout an item that is currently on hold and awaiting pickup to another patron. There are two options: Cancel hold and Revert waiting status. And three buttons: Yes, checkout, Don't checkout and print slip, or No, don't checkout.
 
 .. |markoverduerecallsqueue| image:: images/circ/recalls/markoverduerecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Mark as overdue option.
 
 .. |oldrecalls| image:: images/circ/recalls/oldrecalls.png
 				:alt: Old recalls list
+
+.. |onsitecheckout| image:: images/circ/onsitecheckout.png
+				:alt: Section of the patron's current checkouts table showing only onsite checkouts
 
 .. |opacarticlerequestnew| image:: images/circ/articlerequests/opacarticlerequestnew.png
 				:alt: The view of an article request in the patron's account in the OPAC, the status is set to new
@@ -632,6 +671,9 @@
 
 .. |overriderenew| image:: images/circ/overriderenew.png
 				:alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
+
+.. |patronnotes| image:: images/circ/patronnotes.png
+				:alt: Checkout box with notes and messages next to it
 
 .. |recallsawaitingpickup| image:: images/circ/recalls/recallsawaitingpickup.png
 				:alt: Recalls awaiting pickup list
@@ -684,6 +726,9 @@
 
 .. |forgotpwlink| image:: images/opac/forgotpwlink.png
 				:alt: Under the login fields, there is a 'Forgot your password' link
+
+.. |frozenaccount| image:: images/opac/frozenaccount.png
+				:alt: Message in the patron's account that says 'Please note: Your account has been frozen. Comment: Vandalism in study room 3 End date: 08/15/2022 Usually the reason for freezing an account is old overdues or damage fees. If your account shows to be clear, please contact the library. Go to your account page'
 
 .. |maxoutstanding| image:: images/opac/maxoutstanding.png
 				:alt: Warning message saying Please note Your account has outstanding fees & charges of 12.50. Holds are blocked because your fine balance is over the limit.
@@ -769,11 +814,17 @@
 .. |2falogincode| image:: images/patrons/2falogincode.png
 				:alt: When two-factor authentication is enabled and a user has enabled it in their account, a two-factor authentication code field will appear after they have entered their username and password to log into the staff interface
 
+.. |addrestriction| image:: images/patrons/addrestriction.png
+				:alt: Form to add a restriction on the patron's file
+
 .. |cancelcharge| image:: images/patrons/cancelcharge.png
 				:alt: A line in the patron's accounts for a manual fee, still unpaid. At the end of the line, there are buttons 'Print', 'Detail', 'Pay', 'Cancel charge', and 'Apply discount'
 
 .. |cancelledcharge| image:: images/patrons/cancelledcharge.png
 				:alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
+
+.. |holdssummary| image:: images/patrons/holdssummary.png
+				:alt: Table of patron's current holds
 
 .. |manage2fa| image:: images/patrons/manage2fa.png
 				:alt: When two-factor authentication is enabled, the current logged in user has access to a 'manage two-factor authentication' option from the 'More' menu
@@ -802,8 +853,23 @@
 .. |patronrecallshistory| image:: images/patrons/patronrecallshistory.png
 				:alt: The Recalls history page in a patron's file
 
+.. |patronrestrictions| image:: images/patrons/patronrestrictions.png
+				:alt: List of restrictions currently on the patron's file, with the type of restriction, the comment, the expiration date and the date it was added
+
+.. |patronrestrictions-checkout| image:: images/patrons/patronrestrictions-checkout.png
+				:alt: Checkout is blocked for this patron because the patron is restricted
+
+.. |patronrestrictions-none| image:: images/patrons/patronrestrictions-none.png
+				:alt: Restrictions tab of the patron's file says "Patron is currently unrestricted" and there is an option to add a manual restriction
+
 .. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
 				:alt: Pop up window for patron search
+
+.. |patronsearchresults| image:: images/patrons/patronsearchresults.png
+				:alt: Patron search results table
+
+.. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
+				:alt: The compare screen shows both patron files next to each other with differences highlighted
 
 .. POINT OF SALE
 
@@ -998,6 +1064,8 @@
 .. |menusearchbar| image:: images/staffinterface/menusearchbar.png
 				:alt: Menu and search bar at the top of the page in the staff interface
 
+.. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
+
 .. |recorddetail| image:: images/staffinterface/recorddetail.png
 				:alt: Detailed record in the staff interface
 
@@ -1163,7 +1231,6 @@
 .. |image29| image:: images/admin/globalprefs/IssueLostItem-msg.png
 .. |image30| image:: images/admin/globalprefs/IssueLostItem-confirm.png
 .. |image31| image:: images/admin/globalprefs/OnSiteCheckoutsForce.png
-.. |image32| image:: images/admin/globalprefs/decreaseLoanHighHoldsDuration.png
 .. |image33| image:: images/admin/globalprefs/CircAutocompl.png
 .. |image34| image:: images/admin/globalprefs/FilterBeforeOverdueReport.png
 .. |image35| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
@@ -1172,8 +1239,6 @@
 .. |image38| image:: images/admin/globalprefs/ExportRemoveFields.png
 .. |image39| image:: images/admin/globalprefs/ExportWithCsvProfile.png
 .. |image40| image:: images/admin/globalprefs/itemBarcodeFallbackSearch.png
-.. |image41| image:: images/admin/globalprefs/SpecifyDueDate.png
-.. |image42| image:: images/admin/globalprefs/SpecifyDueDate-no.png
 .. |image43| image:: images/admin/globalprefs/WaitingNotifyAtCheckin.png
 .. |image44| image:: images/circ/selfcheckout.png
 .. |image45| image:: images/circ/SelfCheckoutByLogin.png
@@ -1526,9 +1591,6 @@
 .. |image444| image:: images/patrons/parent.png
 .. |image445| image:: images/patrons/checkoutsummary.png
 .. |image446| image:: images/patrons/relativecheckouts.png
-.. |image447| image:: images/patrons/patronrestrictions-none.png
-.. |image448| image:: images/patrons/patronrestrictions.png
-.. |image449| image:: images/patrons/addrestriction.png
 .. |image450| image:: images/patrons/patronaccount.png
 .. |image451| image:: images/patrons/makepayment.png
 .. |image452| image:: images/patrons/payfine.png
@@ -1561,27 +1623,6 @@
 .. |image479| image:: images/patrons/patronfieldsearch.png
 .. |image480| image:: images/patrons/patronsearchcontains.png
 .. |image481| image:: images/patrons/patronbrowse.png
-.. |image482| image:: images/circ/checkoutmain.png
-.. |image483| image:: images/circ/checkoutpatron.png
-.. |image484| image:: images/circ/circquickbox.png
-.. |image485| image:: images/circ/checkingout-noshow.png
-				:alt: Checkout screen with checkouts hidden
-.. |image486| image:: images/circ/checkingout.png
-				:alt: Checkout screen with checkouts displayed
-.. |image487| image:: images/circ/checkoutsummary.png
-				:alt: Table of patron's current checkouts
-.. |image488| image:: images/circ/onsitecheckout.png
-				:alt: Section of the patron's current checkouts table showing only onsite checkouts
-.. |image489| image:: images/circ/exportcheckouts.png
-				:alt: Export checkouts options (Excel, CSV, copy or print)
-.. |image490| image:: images/circ/holdssummary.png
-				:alt: Table of patron's current holds
-.. |image491| image:: images/circ/patronnotes.png
-				:alt: Checkout box with notes and messages next to it
-.. |image492| image:: images/circ/holdwaiting.png
-				:alt: Checkout screen with a hold waiting message next to the checkout box
-.. |image493| image:: images/circ/circonholdings.png
-				:alt: Item table in a record detail page showing which items are checked out and to whom
 .. |image494| image:: images/circ/printslip.png
 .. |image495| image:: images/admin/globalprefs/DisplayClearScreenButton.png
 .. |image499| image:: images/circ/fineswarning.png
@@ -1618,7 +1659,6 @@
 .. |image533| image:: images/circ/transfercheckin.png
 .. |image535| image:: images/circ/holdfound.png
 .. |image536| image:: images/circ/waitingstatus.png
-.. |image537| image:: images/circ/holdconfirmtransfer.png
 .. |image538| image:: images/circ/intransithold.png
 .. |image539| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
 .. |image540| image:: images/circ/bor_notes.png
@@ -1641,10 +1681,6 @@
 .. |image557| image:: images/circ/lowestpriority.png
 .. |image558| image:: images/circ/suspendholds.png
 .. |image559| image:: images/circ/cancelholds.png
-.. |image560| image:: images/circ/holdconfirmtransfer.png
-.. |image561| image:: images/circ/holdconfirm.png
-.. |image563| image:: images/circ/holditem.png
-.. |image564| image:: images/circ/holdwaitingwarn.png
 .. |image565| image:: images/circ/transfer.png
 .. |image566| image:: images/circ/itemtransferred.png
 .. |image567| image:: images/circ/itemintransit.png
@@ -2152,11 +2188,6 @@
 .. |image1251| image:: images/patrons/dischargerestrict.png
 .. |image1252| image:: images/patrons/dischargehistory.png
 .. |image1253| image:: images/patrons/patronsearchfilters.png
-.. |image1254| image:: images/circ/batchcheckout.png
-.. |image1255| image:: images/circ/checkoutsettings.png
-				:alt: Checkout box with checkout settings section opened
-.. |image1256| image:: images/circ/allowonsitecheckout.png
-				:alt: Checkout box with checkout settings section opened and 'Automatic renewal' option selected
 .. |image1258| image:: images/circ/SpecifyReturnDate.png
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png
 .. |image1260| image:: images/circ/pendingonsite.png
@@ -2230,7 +2261,6 @@
 .. |image1360| image:: images/patrons/finescharges.png
 .. |image1361| image:: images/patrons/articlerequests.png
 .. |image1362| image:: images/patrons/clubstab.png
-.. |image1363| image:: images/patrons/patronrestrictions-checkout.png
 .. |image1364| image:: images/tools/patronclubs/newclubtemplate.png
 .. |image1365| image:: images/tools/patronclubs/newclubtemplate-clubfields.png
 .. |image1366| image:: images/tools/patronclubs/newclubtemplate-enrollmentfields.png
@@ -2318,8 +2348,6 @@
 .. |image1490| image:: images/tools/labelcreator/layouts.png
 .. |image1491| image:: images/tools/labelcreator/newbarcoderange.png
 .. |image1492| image:: images/tools/labelcreator/barcoderange.png
-.. |image1494| image:: images/circ/patronsearchcirc.png
-.. |image1495| image:: images/patrons/patronsearchresults.png
 .. |image1496| image:: images/patrons/holdshistory.png
 .. |image1497| image:: images/pointofsale/pointofsale.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png

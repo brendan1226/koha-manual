@@ -354,11 +354,11 @@ Description:
    loans. If this preference is set to "Don't" then fines will only be
    accrued if the fines cron job is running.
 
-    **Important**
+.. Warning::
 
-    If you are doing hourly loans then you should have this set to 'Do'.
+    If you are doing hourly loans, this should be set to 'Do'.
 
-    **Important**
+.. Warning::
 
     The :ref:`finesMode` system preference must be set to 'Calculate and charge' 
     in order for this system preference to have any effect.
@@ -380,14 +380,15 @@ Values:
 
 Description:
 
--  This system preference controls whether or not restriction periods should be 
-   served concurrently or consecutively.
+-  This system preference controls whether or not
+   :ref:`restriction<patron-restrictions-label>` periods should be served
+   concurrently or consecutively.
 
--  If set to 'Don't cumulate', the patron will be restricted only for the 
+-  If set to "Don't cumulate", the patron will be restricted only for the
    longest period. (For example, if a patron has a restriction of 10 days and
    another restriction of 15 days, they will be restricted for 15 days.)
 
--  If set to 'Cumulate', the patron will be restricted for the sum of all the 
+-  If set to "Cumulate", the patron will be restricted for the sum of all the
    restriction period. (For example, if a patron has a restriction of 10 days 
    and another restriction of 15 days, they will be restricted for 25 days.)
 
@@ -411,9 +412,10 @@ Description:
 
 -  This preference controls the display of the patron's phone number,
    email address, and physical address from the left side of the screen
-   (under their picture, if they have one).
+   (under their picture, if they have one) on the
+   :ref:`circulation page<_checking-items-out-label>`.
 
--  Set to 'Do' these informations will only be visible on the patron's
+-  When set to 'Do', this information will only be visible on the patron's
    detail page.
 
 .. _holdsautofill-label:
@@ -515,11 +517,10 @@ Description:
    even if the patron has chosen to have their reading history
    anonymized.
 
-    **Note**
+.. Note::
 
-    This setting is independent of
-    :ref:`opacreadinghistory` and/or
-    :ref:`AnonymousPatron`.
+   This setting is independent of :ref:`opacreadinghistory` and
+   :ref:`AnonymousPatron`.
 
 .. _transfersblockcirc-label:
 
@@ -605,17 +606,17 @@ Description:
    -  \_ALL\_: Used on the left as a first value, it will affect all items and
       override all other rules.
 
-.. Warning ::
+.. Warning::
 
    Requires YAML syntax to work
 
    This means
 
-  -  Make sure there is NO space between the first value and the colon
+   -  Make sure there is NO space between the first value and the colon
 
-  -  Make sure there IS a space between the colon and the second value
+   -  Make sure there IS a space between the colon and the second value
 
-  -  Make sure each pair is on its own line
+   -  Make sure each pair is on its own line
 
 -  If using PROC or CART, use the 
    :ref:`cart\_to\_shelf cron job <cron-in-processing/book-cart-label>` to 
@@ -645,7 +646,7 @@ Description:
 -  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be 
    available for loan
 
-.. Warning ::
+.. Warning::
 
    Requires YAML syntax to work
 
@@ -2549,31 +2550,35 @@ Description:
 .. _decreaseloanhighholds-preferences-label:
 
 decreaseLoanHighHolds, decreaseLoanHighHoldsDuration, decreaseLoanHighHoldsValue, decreaseLoanHighHoldsControl, and decreaseLoanHighHoldsIgnoreStatuses
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the reduction of loan period \_\_\_ to days for items with
-more than \_\_\_ holds \_\_\_ . Ignore items with the following statuses
+Asks: \_\_\_ the reduction of loan period \_\_\_ to days for high demand items
+with more than \_\_\_ holds \_\_\_ . Ignore items with the following statuses
 when counting items \_\_\_
 
 decreaseLoanHighHolds default: Don't enable
 
 decreaseLoanHighHoldsControl default: on the record
 
-decreaseLoanHighHolds values:
+Values:
+
+decreaseLoanHighHolds
+
+-  Don't enable
 
 -  Enable
 
-decreaseLoanHighHoldsControl values:
+decreaseLoanHighHoldsControl
 
 -  over the number of holdable items on the records
 
 -  on the record
 
-decreaseLoanHighHoldsIgnoreStatuses values:
+decreaseLoanHighHoldsIgnoreStatuses
 
 -  [Select All]
 
--  Damages
+-  Damaged
 
 -  Lost
 
@@ -2584,13 +2589,13 @@ decreaseLoanHighHoldsIgnoreStatuses values:
 Description:
 
 -  These preferences let you change the loan length for items that have
-   many holds on them. This will not effect items that are already
+   many holds on them. This will not affect items that are already
    checked out, but items that are checked out after the
    decreaseLoanHighHoldsValue is met will only be checked out for the
    number of days entered in the decreaseLoanHighHoldsDuration
    preference.
 
-   |image32|
+   |decreaseLoanHighHoldsDuration|
 
 .. _displaymultiplacehold-label:
 
@@ -3621,7 +3626,7 @@ Values:
 Description:
 
 -  This system preference controls how you want the previous checkouts to appear 
-   in the patron's :ref:`Checkout tab. <checking-items-out-label>`
+   in the patron's :ref:`checkout tab <checking-items-out-label>`.
 
 -  If you choose 'earliest to latest', the oldest checkout will be at the top.
 
@@ -3676,35 +3681,27 @@ Description:
 .. _specifyduedate-label:
 
 SpecifyDueDate
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ staff to specify a due date for a checkout.
 
-Due dates are calculated using your circulation and fines rules, but
-staff can override that if you allow them to specify a due date at
-checkout.
+Default: Allow
+
+Values:
+
+-  Don't allow
+
+-  Allow
 
 Description:
 
 -  This preference allows for circulation staff to change a due date
-   from the automatic due date to another calendar date. This option
-   would be used for circumstances in which the due date may need to be
-   decreased or extended in a specific circumstance. The "Allow" setting
-   would allow for this option to be utilized by staff, the "Don't
-   allow" setting would bar staff from changing the due date on
-   materials.
+   from the automatic due date, defined by
+   :ref:`circulation and fines rules<circulation-and-fines-rules-label>`,
+   to another calendar date during :ref:`checkout<checking-items-out-label>`.
 
-Values:
-
--  Allow
-
-   |image41|
-
--  Don't allow
-
-   |image42|
+-  This option would be used for circumstances in which the due date may need
+   to be decreased or extended for any reason.
 
 .. _specifyreturndate-label:
 

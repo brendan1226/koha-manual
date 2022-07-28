@@ -35,42 +35,44 @@ box at the top of the screen by using the following hot keys:
 .. _check-out-(issuing)-label:
 
 Check out (issuing)
---------------------------------------
+-------------------------------------------------------------------------------
 
 To begin the checkout process you must enter the patron barcode or part
 of their name. The checkout option appears in three main places:
 
--  Check out option on the top of the main staff client
+-  Check out option in the search bar at the top of the staff interface's main
+   page
 
-   |image482|
+   |searchbar-checkout|
 
--  Check out option on the quick search bar on the circulation page
+-  Check out option in the search bar at the top of the main circulation page
 
-   |image484|
+   |circulationsearchbar|
 
-Those two options allow you to search for a patron either by card number, name, 
-user ID, email, etc. If you only have one result, Koha will automatically go 
-to the patron's file. If your search gives you more than one result, it will 
-ask you to choose which patron you want to check out to.
+Those two options are essentially a :ref:`patron search<patron-search-label>`.
+If you only have one result, Koha will automatically go to the patron's file,
+in the 'Check out' tab.
 
-|image1494|
+|checkoutpatron|
 
-     **Note**
+If your search gives you more than one result, it will ask you to choose which
+patron to check out to.
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module- Under Circulation Tab (table id: table_borrowers).
+|patronsearchresults|
 
--  Check out option on the patron record
+.. Note::
 
-   |image483|
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module, under the patrons tab (table id: memberresultst).
 
--  If you have enabled :ref:`batch checkouts <batch-checkout-label>` then
-   click the batch check out option on the patron record
+Clicking on a patron search result will bring you to the patron's file, on the
+'Details' tab. Click the 'Check out' tab to access the check out screen.
 
-   |image1254|
+If you have enabled :ref:`batch checkouts <batch-checkouts-label>`, click the
+batch check out tab on the patron record
 
-
+|batchcheckout|
 
 .. _checking-items-out-label:
 
@@ -81,131 +83,141 @@ To check an item out to a patron, first search for that patron using one
 of the many options listed above. You will then be presented with the
 checkout screen.
 
-|image485|
+|checkoutpatron|
 
-If you have chosen to 'Always show checkouts immediately' then you will
-see the list of checkouts below the check out box.
+If 'Always show checkouts immediately' is checked, you will see the list of
+current checkouts below the check out box.
 
-|image486|
+|checkoutpatron-alwaysshow|
 
-     **Note**
+.. Note::
 
-     The :ref:`previousIssuesDefaultSortOrder` system preference controls 
-     in which order these previous checkouts appear (earliest to latest, 
-     or latest to earliest).
+   The :ref:`previousIssuesDefaultSortOrder` system preference controls
+   in which order these previous checkouts appear (earliest to latest,
+   or latest to earliest).
 
-     **Note**
+.. Note::
 
-     You can customize the columns of this table in the 
-     :ref:`'Table settings'<column-settings-label>` section of the 
-     Administration module (table id: issues-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module, under the circulation tab (table id: issues-table).
 
-At the top of the check out screen is a box for you to type or scan the
-item's barcode into.
+At the top of the check out screen is a field to type or scan the item's
+barcode into.
 
-  **Important**
+.. Note::
 
-  Many modern barcode scanners will send a 'return' to the browser,
-  making it so that the 'Check out' button is automatically clicked
+   Many modern barcode scanners will send a 'return' to the browser,
+   making it so that the 'Check out' button is automatically clicked.
 
 -  If the barcode is not found you will be prompted to use fast
    cataloging to add the item. Learn more about :ref:`fast
    cataloging <fast-add-cataloging-label>` later in this manual.
 
--  If you have :ref:`itemBarcodeFallbackSearch` set to
-   'Enable', then you can enter a keyword search in this box instead of
+-  If the :ref:`itemBarcodeFallbackSearch` system preference is set to
+   'Enable', you can enter a keyword search in this box instead of
    just a barcode (this will make it possible to check out using title
    and/or call number).
 
--  If you have :ref:`AutoSwitchPatron` set to 'Enable',
+-  If the :ref:`AutoSwitchPatron` system preference is set to 'Enable',
    scanning a patron barcode here will take you to that patron's file.
 
 To see more checkout options click the 'Checkout settings' link to
 expand the checkout area.
 
-|image1255|
+|checkoutsettings|
 
-Below the box for the barcode there may be options for you to override
-the default due date for the item.
+-  Specify due date: this option can be used to override the default due date
+   for the item, as defined in the
+   :ref:`circulation and fines rules<circulation-and-fines-rules-label>`.
 
--  This option will only appear if you have set the
-   :ref:`SpecifyDueDate` system preference to allow staff
-   to override the due date
+   .. Note::
 
-Below the box for the barcode you will see a checkbox for 'Automatic
-renewal'. This will allow this item to automatically renew if the
-:ref:`appropriate cron job <cron-automatic-renewal-label>` is running and there 
-are no holds on the item.
+      This option will only appear if the :ref:`SpecifyDueDate` system
+      preference is set to allow staff to override the due date.
 
-Next is an option to not decrease the loan length based on holds. This
-overrides the :ref:`decreaseLoanHighHolds <decreaseloanhighholds-preferences-label>` system preference.
+   -  The red 'X' is used to clear the date. If the 'specify due date' field is
+      empty, the default due date, as defined in the
+      :ref:`circulation and fines rules<circulation-and-fines-rules-label>` is
+      used.
 
-If you're allowing the :ref:`checkout of items on site <onsitecheckouts-label>`
-to patrons (these are usually items that are not for loan that you would
-like to check for in library use) then you will see the 'On-site
-checkout' checkbox after clicking the 'Checkout settings' link to expand
-your circulation options.
+   -  Remember for this session: check this box to use the same date for all
+      checkouts. This will not only keep the specified due date for this patron
+      but for all patrons, until you log out of the staff interface.
 
-|image1256|
+-  Automatic renewal: this option will allow this item to automatically be
+   renewed
+
+   -  To use automatic renewals,
+
+      -  the :ref:`automatic\_renewals cron job <cron-automatic-renewal-label>`
+         must be running
+
+      -  the :ref:`circulation and fines rules<circulation-and-fines-rules-label>`
+         regarding automatic renewals must be defined
+
+   -  Just like regular renewals, the checkouts will not be automatically
+      renewed if there is a hold on the item.
+
+-  Don't decrease checkout length based on holds: this option overrides the
+   :ref:`decreaseLoanHighHolds <decreaseloanhighholds-preferences-label>` system
+   preference.
+
+   .. Note::
+
+      This option will only appear if the
+      :ref:`decreaseLoanHighHolds <decreaseloanhighholds-preferences-label>`
+      system preference is enabled.
+
+-  On-site checkout: this option indicates that this checkout is an on-site
+   checkout.
+
+   .. Note::
+
+      This option will only appear if the
+      :ref:`checkout of items on site <onsitecheckouts-label>` to patrons is
+      allowed. These are usually items that are not for loan that you would
+      like to check out for in-library use.
 
 At the bottom of the page there is a summary of the patron's current
 checked out items along with the due date (and time if the item is an
-hourly loan). Items checked out today will appear at the top.
+hourly loan). Items checked out today will appear at the top, previously
+checked out items will be underneath.
 
-    **Note**
+.. Note::
 
-    Items that are hourly loan items will include the time with the due
-    date.
+   The :ref:`todaysIssuesDefaultSortOrder` system preference controls in
+   which order these new checkouts appear (earliest to latest, or latest
+   to earliest).
 
-|image487|
+.. Note::
 
-If you checked out an item for on site use you will see that highlighted
+   Items that are hourly loan items will include the time with the due date.
+
+If an item is checked out for on-site use, that information will be highlighted
 in red in the checkout summary.
 
-|image488|
+|onsitecheckout|
 
-     **Note**
-
-     The :ref:`todaysIssuesDefaultSortOrder` system preference controls in 
-     which order these new checkouts appear (earliest to latest, or latest 
-     to earliest).
-
-The 'Export' button at the top of the table allows you to export the patron's 
-current checkouts in either Microsoft Excel or CSV format, or even copy or print 
+The 'Export' button at the top of the table allows you to export the patron's
+current checkouts in either Microsoft Excel or CSV format, or even copy or print
 their checkouts.
 
-|image489|
-
-Also at the bottom of the page is the list of items the patron has on
-hold.
-
-|image490|
-
-If you have the :ref:`SuspendHoldsIntranet` system preference set to
-'allow', you can suspend or resume patrons holds using the options at the 
-bottom of the holds list .
-
-    **Note**
-
-    If you have your :ref:`AutoResumeSuspendedHolds` system preference
-    set to "Don't allow", you will not have the option to put an end
-    date on the hold suspension
+|exportcheckouts|
 
 If there are notes on the patron record these will appear to the right
 of the checkout box
 
-|image491|
+|patronnotes|
 
 If the patron has a hold waiting at the library, that too will appear to
 the right of the check out box making it easy for the circulation
 staff to see that there is another item to give to the patron.
 
-|image492|
-
 The details of the checkouts will appear on the record detail page in the
-staff client as well.
+staff interface as well.
 
-|image493|
+|circonholdings|
 
 .. _printing-receipts-label:
 
@@ -270,7 +282,7 @@ categories via the :ref:`BatchCheckoutsValidCategories` system preference. This
 will allow you to use an RFID pad that reads multiple barcodes or perform a
 batch check out for training internal use.
 
-|batchcheckoutscan|
+|batchcheckout|
 
 From this screen you can scan several barcodes or load a file of
 barcodes.
@@ -620,7 +632,7 @@ There are several messages that can appear when checking items in:
 -  If you're checking in an item that has a hold on it at another branch
    you will be prompted to confirm and transfer the item
 
-   |image537|
+   |holdconfirmtransfer|
 
    -  Clicking the 'Confirm hold and transfer' button will mark the item
       as in transit to the library where the hold was placed
@@ -902,59 +914,111 @@ If your library uses the :ref:`patron clubs feature <patron-clubs-label>`, use t
 .. _receiving-holds-label:
 
 Receiving holds
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 When items that are on hold are :ref:`checked in <check-in-(returning)-label>` or
-:ref:`out <check-out-(issuing)-label>` the system will remind the circulation librarian
-that the item is on hold and offer them options for managing the hold.
+:ref:`out <check-out-(issuing)-label>` the system will remind the circulation
+staff that the item is on hold and offer them options for managing the hold.
 
 When you check in an item that has a hold on it the system will ask you
 to either confirm and transfer the item
 
-|image560|
+|holdconfirmtransfer|
 
 or just confirm the hold
 
-|image561|
+|holdconfirm|
 
-Clicking the 'Confirm' button will mark the item as on hold for the
-patron. If the item needs to be transferred the item will also be marked
-as in transit to the proper branch. Clicking 'Ignore' will retain the
-hold, but allow you to check the item out to another patron. Choosing to
-confirm and print will present you with a printable page that you can
-slip inside the book with the necessary hold and/or transfer
-information.
+If the item needs to be transferred, clicking 'Confirm and transfer' or 'Print
+slip, transfer, and confirm' will mark the item as in transit to the proper
+library.
 
-Once confirmed the hold will show on the patron record and on the
-checkout screen under the 'Hold' tab.
+If the item is already at the pickup library, clicking the 'Confirm' or the
+'Print slip and confirm' button will mark the item as ready for pickup by the
+patron.
 
-|image490|
+Clicking 'Ignore' will retain the hold, but allow the item to be checked out to
+another patron or change the status of the item (if it was returned damaged,
+for example).
 
-From here if the patron would like you suspend their holds you can do so
-one by one or in bulk.
+The 'Print slip and confirm' or 'Print slip, transfer, and confirm' options
+will open a printable page that you can attach to the item with the necessary
+hold or transfer information.
+
+.. Note::
+
+   The slip that is printed is the HOLD\_SLIP notice. It can be modified with
+   the :ref:`Notices & slips tool <notices-and-slips-label>`.
+
+When the hold is confirmed, if
+:ref:`the patron is notified<advance-notices-and-hold-notices-label>`, the
+'hold filled' notice will be sent to them.
+
+.. Note::
+
+   The notice that is sent is the HOLD notice. It can be modified with the
+  :ref:`Notices & slips tool <notices-and-slips-label>`.
+
+.. Note::
+
+   If the :ref:`HoldsAutoFill` system preference is enabled, the circulation
+   staff will not have to confirm the hold, but they will have the option to
+   print the hold or transfer slip.
+
+   |HoldsAutoFill|
+
+   If the :ref:`HoldsAutoFillPrintSlip` system preference is enabled, the print
+   window to print the hold or transfer slip will open automatically.
+
+Once confirmed, the hold will show as 'waiting' on the patron record and on the
+checkout screen under the :ref:`'Holds' tab<holds-summary-label>`.
+
+|holdssummary|
 
 The item record will also show that the item is on hold.
 
-|image563|
+|holditem|
 
-In some cases a patron may come in to pick up a hold on behalf of someone else.
-In this case you want to make sure that the hold is cancelled when you check the item 
-out to someone else. Alternatively a check out might be attempted in error for an item that 
-is already waiting for someone else.  In this case you will be presented with a warning message.
+In some cases, a patron may come in to pick up a hold on behalf of someone else.
+In this case, make sure that the hold is cancelled when you check the item
+out to someone else. Alternatively, a check out might be attempted in error for
+an item that is already waiting for someone else. In this case you will be
+presented with a warning message.
 
-|image564|
+|holdwaitingwarn|
 
-From here you can check the item out to the patron at the desk and
-cancel the hold for the patron.  If the hold should remain in place you can choose not to check out.
+-  Cancel hold: in combination with 'Yes, check out', this option will cancel
+   the current hold and check the item out to the new patron.
 
-If you try to check in an item that already waiting on the hold shelf you will be presented with the 
-following message.
+-  Revert waiting status: in combination with 'Yes, check out', this option will
+   revert the waiting status of the hold (the patron who placed the hold will
+   be back in first position in the queue) and check the item out to the new
+   patron.
+
+-  Yes, check out: this option will check the item out to the current patron.
+
+-  Don't check out and print slip: this option will open the print window to
+   print the hold slip, the check out will be cancelled and the hold will
+   remain.
+
+-  No, don't check out: this option will cancel the check out, the hold will
+   remain.
+
+If you try to :ref:`check in<check-in-(returning)-label>` an item that is
+already waiting to be picked up, a pop up indicating that a hold was found and
+the item is already waiting will appear.
 
 |holdwaitingcheckinwarn|
 
-From here you can click on 'Confirm hold' to keep the existing hold or use the 'Cancel hold' option 
-to remove the hold.  If you cancel the hold and further holds exist for the item you will be 
-presented with a new option to confirm the hold for the next patron.
+-  Confirm hold: this option will keep the existing hold.
+
+-  Print slip and confirm: this option will open the print window to
+   print the hold slip and keep the existing hold.
+
+-  Cancel hold: this option will remove the hold.
+
+   -  If you cancel the hold and further holds exist for the item you will be
+      presented with a new option to confirm the hold for the next patron.
 
 .. _recalls-label:
 
