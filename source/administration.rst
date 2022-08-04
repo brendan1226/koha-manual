@@ -519,6 +519,11 @@ Existing authorized values categories
 Koha installs with pre-defined authorized values categories that your library 
 is likely to use or that are used by the system.
 
+-  AR\_CANCELLATION
+
+   -  Reasons why an :ref:`article request<article-requests-circulation-label>`
+      might have been cancelled
+
 -  Asort1
 
    -  Used for acquisitions statistical purposes. You can use this as 
