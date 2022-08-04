@@ -3944,7 +3944,7 @@ To add content to the OPAC:
       -  OpacSuggestionInstructions: content will replace the text at the top 
          of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
 
-      -  ArticleRequestDisclaimerText: content will appear and patron will have
+      -  ArticleRequestsDisclaimerText: content will appear and patron will have
          to accept before they can continue to the article request form; use 
          for any copyright/disclaimer patrons need to be aware of regarding 
          photocopies or scans of articles or chapters
