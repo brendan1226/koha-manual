@@ -372,13 +372,9 @@ Description:
 
 -  If enabled, the OAuth2 client credentials flow is enabled for the REST API.
 
-    **Note**
+.. Note::
 
-    Requires Net::OAuth2::AuthorizationServer installed.
-
-    **Important**
-
-    This system preference is experimental.
+   Requires that Net::OAuth2::AuthorizationServer be installed.
 
 .. _restpublicanonymousrequests-label:
 
