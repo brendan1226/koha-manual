@@ -233,6 +233,27 @@ Values:
     in or out it can be very resource intensive - slowing down your
     system.
 
+.. _claimslog-label:
+
+ClaimsLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\ when an acquisitions claim or a serials claim notice is sent.
+
+Default: Log
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when a notice
+   is sent for a :ref:`late order<claims-and-late-orders-label>` or a
+   :ref:`late serial issue<claim-late-serials-label>`.
+
 .. _cronjoblog-label:
 
 CronjobLog
