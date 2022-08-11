@@ -192,17 +192,36 @@ Description:
 .. _authoritieslog-label:
 
 AuthoritiesLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ changes to authority records.
+
+Default: Don't log
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when an
+   :ref:`authority record<authorities-label>` is created, modified or deleted.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'AUTHORITIES'.
+
+   -  Possible actions are
+
+      -  ADD: authority record was created
+
+      -  DELETE: authority record was deleted
+
+      -  MODIFY: authority record was modified
 
 .. _authsuccesslog-label:
 
