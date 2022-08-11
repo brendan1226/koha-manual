@@ -160,6 +160,8 @@ Description:
 
 -  These logs are kept in the action\_logs table in the database.
 
+   -  The module is 'ACQUISITIONS'.
+
 .. _authfailurelog-label:
 
 AuthFailureLog
