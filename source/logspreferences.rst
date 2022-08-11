@@ -414,17 +414,30 @@ Description:
 .. _cronjoblog-label:
 
 CronjobLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ information from cron jobs.
+
+Default: Don't log
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when a
+   :ref:`cron job<cron-jobs-label>` is run.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'CRONJOBS'.
+
+   -  The action is 'Run'.
 
 .. _fineslog-label:
 
