@@ -165,7 +165,7 @@ Description:
 AuthFailureLog
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ authentication failures
+Asks: \_\_\_ authentication failures.
 
 Default: Don't log
 
@@ -178,8 +178,14 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when a patron 
-   fails to successfully authenticate on the OPAC (or a staff member in the 
+   fails to successfully authenticate on the OPAC (or a staff member in the
    staff interface).
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'AUTH'.
 
 .. _authoritieslog-label:
 
