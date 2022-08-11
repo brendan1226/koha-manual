@@ -101,7 +101,7 @@ See also:
 .. _logging-label:
 
 Logging
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _acquisitionlog-label:
 
@@ -161,6 +161,45 @@ Description:
 -  These logs are kept in the action\_logs table in the database.
 
    -  The module is 'ACQUISITIONS'.
+
+   -  Possible actions are
+
+      -  ADD\_BASKET: a :ref:`new basket was created<create-a-basket-label>`
+
+      -  APPROVE\_BASKET: an EDI basket was approved
+
+      -  CANCEL\_ORDER: an order was cancelled
+
+      -  CLOSE\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`
+
+      -  CREATE\_FUND: a :ref:`fund was created<add-a-fund-label>`
+
+      -  CREATE\_INVOICE\_ADJUSTMENT: an adjustment was added to an invoice
+
+      -  CREATE\_ORDER: an :ref:`order was added to a basket<add-to-basket-label>`
+
+      -  DELETE\_FUND: a fund was deleted
+
+      -  DELETE\_INVOICE\_ADJUSTMENT: an adjustment was deleted from an invoice
+
+      -  MODIFY\_BASKET: a :ref:`basket was edited<edit-basket-label>` (adding or modifying orders)
+
+      -  MODIFY\_BASKET\_HEADER: a basket's information (such as the basket
+         name or billing place) was edited
+
+      -  MODIFY\_BASKET\_USERS: a basket's users were edited
+
+      -  MODIFY\_BUDGET: a budget was edited (this does not include clo)
+
+      -  MODIFY\_FUND: a fund was edited
+
+      -  MODIFY\_ORDER: an order was edited
+
+      -  RECEIVE\_ORDER: an :ref:`order was received<receiving-orders-label>`
+
+      -  REOPEN\_BASKET: a closed basket was reopened
+
+      -  UPDATE\_INVOICE\_ADJUSTMENT: an adjustment to an invoice was edited
 
 .. _authfailurelog-label:
 
