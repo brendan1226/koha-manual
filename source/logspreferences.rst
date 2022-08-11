@@ -480,17 +480,46 @@ Description:
 .. _holdslog-label:
 
 HoldsLog
-^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ any actions on holds (create, cancel, suspend, resume, etc.).
+
+Default: Don't log
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log actions done
+   on :ref:`holds<holds-circulation-label>`.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'HOLDS'.
+
+   -  Possible actions are
+
+      -  CANCEL: a hold was cancelled
+
+      -  CREATE: a hold was placed
+
+      -  DELETE: a hold was deleted, an item on hold was checked out by the
+         patron
+
+      -  FILL: a hold was :ref:`confirmed and put aside to await pickup<receiving-holds-label>`
+
+      -  MODIFY: a hold was modified (the priority was changed, the expiration
+         date changed, etc.)
+
+      -  RESUME: a suspended hold was resumed
+
+      -  SUSPEND: a hold was suspended
 
 .. _issuelog-label:
 
