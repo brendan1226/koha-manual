@@ -691,17 +691,30 @@ Description:
 .. _renewallog-label:
 
 RenewalLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default:  Don't log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ when items are renewed.
+
+Default:  Don't log
 
 Values:
 
 - Don't log
 
 - Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when a
+   :ref:`checkout is renewed<renewing-label>`.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'CIRCULATION'.
+
+   -  The action is 'RENEWAL'
 
 .. _reportslog-label:
 
