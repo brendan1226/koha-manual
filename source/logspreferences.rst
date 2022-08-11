@@ -521,6 +521,38 @@ Description:
 
       -  SUSPEND: a hold was suspended
 
+.. _illlog-label:
+
+IllLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ when changes to ILL requests take place.
+
+Default: Don't log
+
+Values:
+
+-  Don't log
+
+- Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log changes on
+   :ref:`ILL requests<ill-requests-label>`
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'ILL'.
+
+   -  Possible actions are
+
+      -  PATRON\_NOTICE: a notice was sent to a patron regarding their ILL request
+
+      -  STATUS\_CHANGE: the status of an ILL request was modified
+
 .. _issuelog-label:
 
 IssueLog
