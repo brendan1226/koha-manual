@@ -1084,7 +1084,7 @@ Frequency suggestion: nightly
 .. _cron-clean-up-database-label:
 
 Clean up database
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Script path: misc/cronjobs/cleanup\_database.pl
 
@@ -1153,9 +1153,27 @@ See http://schema.koha-community.org/ for the Koha database schema.
 
     -  --logs DAYS
        
-       -  Purge entries from the action_logs table older than DAYS days.
-       
-       -  Defaults to 180 days if no days specified.
+       -  Purge entries from the action\_logs table older than DAYS days.
+
+       -  Defaults to 180 days if no number of days specified.
+
+    -  --log-modules
+
+       -  Specify which action\_log modules to purge.
+
+       -  This option is repeatable.
+
+       -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
+          for the module names
+
+    -  --preserve-logs
+
+       -  Specify which action\_log modules to exclude.
+
+       -  This option is repeatable.
+
+       -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
+          for the module names
 
     -  -m|--mail DAYS
        
