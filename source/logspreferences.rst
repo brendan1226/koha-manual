@@ -618,6 +618,40 @@ Description:
 
       -  MODIFY: a news item or HTML customization was edited
 
+.. _noticeslog-label:
+
+NoticesLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ changes to notice templates.
+
+Default: Don't log
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log changes to
+   :ref:`notice or slip templates<notices-and-slips-label>`.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'NOTICES'.
+
+   -  Possible actions are
+
+      -  CREATE: a :ref:`new notice or slip template was created<adding-notices-and-slips-label>`
+
+      -  DELETE: a notice or slip template was deleted
+
+      -  MODIFY: a notice or slip template was edited
+
 .. _renewallog-label:
 
 RenewalLog
