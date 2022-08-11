@@ -337,50 +337,6 @@ Description:
    :ref:`HTML customization<html-customizations-label>` is created, modified or
    deleted.
 
-.. _letterlog-label:
-
-LetterLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Log
-
-Asks: \_\_\_ when an automatic claim notice is sent.
-
-Values:
-
--  Don't log
-
--  Log
-
-    **Note**
-
-    This log tracks all notices that go to patrons including the overdue
-    notices.
-
-.. _recallslog-label:
-
-RecallsLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: \_\_\_ any actions on recalls (create, cancel, expire, fulfill)
-
-Default: Log
-
-Values:
-
--  Don't log
-
--  Log
-
-Description:
-
--  This system preference determines if the actions done on recalls are logged
-   into the action\_logs table of the database.
-
--  Logged actions can be reported on through
-   :ref:`SQL reports<report-from-sql-label>` and viewed through the
-   :ref:`Log viewer tool<log-viewer-label>`
-
 .. _renewallog-label:
 
 RenewalLog
