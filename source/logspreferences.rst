@@ -652,6 +652,42 @@ Description:
 
       -  MODIFY: a notice or slip template was edited
 
+.. _recallslog-label:
+
+RecallsLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ any actions on recalls (create, cancel, expire, fulfill).
+
+Default: Log
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log actions
+   related to recalls.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'RECALLS'.
+
+   -  Possible actions are
+
+      -  CANCEL: a recall was cancelled
+
+      -  EXPIRE: a recall expired
+
+      -  FULFILL: a recall was filled (confirmed and set aside to wait for pickup)
+
+      -  OVERDUE: the status of a recall was set to 'overdue'
+
 .. _renewallog-label:
 
 RenewalLog
