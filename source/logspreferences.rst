@@ -556,17 +556,30 @@ Description:
 .. _issuelog-label:
 
 IssueLog
-^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ when items are checked out.
+
+Default: Log
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when
+   :ref:`an item is checked out<check-out-(issuing)-label>`.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'CIRCULATION'.
+
+   -  The action is 'ISSUE'.
 
 .. _newslog-label:
 
