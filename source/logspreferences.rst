@@ -344,11 +344,11 @@ Description:
 .. _cataloguinglog-label:
 
 CataloguingLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ any changes to bibliographic or item records.
+
+Default: Log
 
 Values:
 
@@ -356,11 +356,31 @@ Values:
 
 -  Log
 
-    **Important**
+Description:
 
-    Since this occurs whenever a book is cataloged, edited, or checked
-    in or out it can be very resource intensive - slowing down your
-    system.
+-  This system preference controls whether or not Koha should log when a
+   bibliographic record or an item is created, modified or deleted.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'CATALOGUING'.
+
+   -  Possible actions are
+
+      -  ADD: bibliographic record or item was created
+
+      -  DELETE: bibliographic record or item was deleted
+
+      -  MODIFY: bibliographic record or item was modified, or a cover image
+         was added to the record
+
+.. Warning::
+
+   Since this occurs whenever a title is catalogued or edited, and the whole
+   record is saved in the action\_logs table, it can be very resource intensive,
+   thus slowing down your system or taking a lot of space.
 
 .. _claimslog-label:
 
