@@ -457,7 +457,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log actions done
-   on charges in patron's accounts.
+   on :ref:`charges<fines-label>` in patron's accounts.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
