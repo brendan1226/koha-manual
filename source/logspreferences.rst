@@ -269,7 +269,7 @@ Description:
 AuthSuccessLog
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ successful authentications 
+Asks: \_\_\_ successful authentications.
 
 Default: Don't log
 
@@ -284,6 +284,14 @@ Description:
 -  This system preference controls whether or not Koha should log when a patron 
    successfully authenticates on the OPAC (or a staff member in the staff 
    interface)
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'AUTH'
+
+   -  The action is 'SUCCESS'
 
 .. _borrowerslog-label:
 
