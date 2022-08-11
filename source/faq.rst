@@ -856,6 +856,330 @@ recalls table?
 
    -  Only requested or overdue recalls can be cancelled.
 
+.. _faq-action-logs-modules:
+
+Action logs modules and actions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**Question**: What are the possible modules in the action\_logs table and what
+are the possible actions for each?
+
+**Answer**:
+
+-  ACQUISITIONS
+
+   -  Records changes to orders and baskets in
+      :ref:`acquisitions<acquisitions-label>` as well as
+      :ref:`budget adminitration<budgets-label>`
+
+   -  Possible actions
+
+      -  ADD\_BASKET: a :ref:`new basket was created<create-a-basket-label>`
+
+      -  APPROVE\_BASKET: an EDI basket was approved
+
+      -  CANCEL\_ORDER: an order was cancelled
+
+      -  CLOSE\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`
+
+      -  CREATE\_FUND: a :ref:`fund was created<add-a-fund-label>`
+
+      -  CREATE\_INVOICE\_ADJUSTMENT: an adjustment was added to an invoice
+
+      -  CREATE\_ORDER: an :ref:`order was added to a basket<add-to-basket-label>`
+
+      -  DELETE\_FUND: a fund was deleted
+
+      -  DELETE\_INVOICE\_ADJUSTMENT: an adjustment was deleted from an invoice
+
+      -  MODIFY\_BASKET: a :ref:`basket was edited<edit-basket-label>` (adding
+         or modifying orders)
+
+      -  MODIFY\_BASKET\_HEADER: a basket's information (such as the basket
+         name or billing place) was edited
+
+      -  MODIFY\_BASKET\_USERS: a basket's users were edited
+
+      -  MODIFY\_BUDGET: a budget was edited (this does not include clo)
+
+      -  MODIFY\_FUND: a fund was edited
+
+      -  MODIFY\_ORDER: an order was edited
+
+      -  RECEIVE\_ORDER: an :ref:`order was received<receiving-orders-label>`
+
+      -  REOPEN\_BASKET: a closed basket was reopened
+
+      -  UPDATE\_INVOICE\_ADJUSTMENT: an adjustment to an invoice was edited
+
+   -  Enabled by the :ref:`AcquisitionLog` system preference
+
+-  AUTH
+
+   -  Records when patrons or staff log in to the OPAC or the staff interface
+
+   -  Possible actions
+
+      -  FAILURE: a patron or staff member tried to log in with the wrong
+         credentials
+
+      -  SUCCESS: a patron or staff member logged in successfully
+
+   -  Enabled by the :ref:`AuthFailureLog` and :ref:`AuthSuccessLog` system
+      preferences
+
+-  AUTHORITIES
+
+   -  Records changes to :ref:`authority records<authorities-label>`
+
+   -  Possible actions
+
+      -  ADD: authority record was created
+
+      -  DELETE: authority record was deleted
+
+      -  MODIFY: authority record was modified
+
+   -  Enabled by the :ref:`AuthoritiesLog` system preference
+
+-  CATALOGUING
+
+   -  Records changes to
+      :ref:`bibliographic records and items<bibliographic-records-label>`
+
+   -  Possible actions
+
+      -  ADD: bibliographic record or item was created
+
+      -  DELETE: bibliographic record or item was deleted
+
+      -  MODIFY: bibliographic record or item was modified, or a cover image
+         was added to the record
+
+   -  Enabled by the :ref:`CataloguingLog` system preference
+
+-  CIRCULATION
+
+   -  Records :ref:`checkouts<check-out-(issuing)-label>`,
+      :ref:`checkins<check-in-(returning)-label>` and
+      :ref:`renewals<renewing-label>`
+
+   -  Possible actions
+
+      -  ISSUE: an :ref:`item was checked out<check-out-(issuing)-label>`
+
+      -  RETURN: an :ref:`item was checked in<check-in-(returning)-label>`
+
+      -  RENEWAL: a :ref:`checkout was renewed<renewing-label>`
+
+   -  Enabled by the :ref:`IssueLog`, :ref:`RenewalLog`, and :ref:`ReturnLog`
+      system preferences
+
+-  CLAIMS
+
+   -  Records when :ref:`late orders are claimed<claims-and-late-orders-label>`
+
+   -  Possible actions
+
+      -  ACQUISITION CLAIM: a
+         :ref:`late order was claimed<claims-and-late-orders-label>`
+
+   -  Enabled by the :ref:`ClaimsLog` system preference
+
+-  CRONJOBS
+
+   -  Records when a :ref:`cronjob<cron-jobs-label>` is run
+
+   -  Possible actions
+
+      -  Run: a cron job was executed
+
+-  FINES
+
+   -  Records changes to :ref:`charges<fines-label>`
+
+   -  Possible actions
+
+      -  CREATE: a charge was added to a patron's account (manually or
+         automatically)
+
+      -  MODIFY: a charge was modified (forgiven)
+
+      -  UPDATE: a charge was updated (only in the case of fines that are still
+         accruing)
+
+      -  VOID: a :ref:`payment was voided<void-payments-label>`
+
+   -  Enabled by the :ref:`FinesLog` system preference
+
+-  HOLDS
+
+   -  Records changes to :ref:`holds<holds-circulation-label>`
+
+   -  Possible actions
+
+      -  CANCEL: a hold was cancelled
+
+      -  CREATE: a hold was placed
+
+      -  DELETE: a hold was deleted, an item on hold was checked out by the
+         patron
+
+      -  FILL: a hold was
+         :ref:`confirmed and put aside to await pickup<receiving-holds-label>`
+
+      -  MODIFY: a hold was modified (the priority was changed, the expiration
+         date changed, etc.)
+
+      -  RESUME: a suspended hold was resumed
+
+      -  SUSPEND: a hold was suspended
+
+   -  Enabled by the :ref:`HoldsLog` system preference
+
+-  ILL
+
+   -  Records changes to :ref:`ILL requests<ill-requests-label>`.
+
+   -  Possible actions
+
+      -  PATRON\_NOTICE: a notice was sent to a patron regarding their ILL
+         request
+
+      -  STATUS\_CHANGE: the status of an ILL request was modified
+
+   -  Enabled by the :ref:`IllLog` system preference.
+
+-  MEMBERS
+
+   -  Records changes to the :ref:`patron files<patrons-label>`
+
+   -  Possible actions
+
+      -  ADDCIRCMESSAGE: an internal message or OPAC message was added to the
+         patron's account
+
+      -  CHANGE PASS: a patron's password was changed
+
+      -  CREATE: a :ref:`new patron was added<add-a-new-patron-label>`
+
+      -  DELCIRCMESSAGE: an internal message or OPAC message was deleted
+
+      -  DELETE: a
+         :ref:`patron's account was deleted<delete-patron-account-label>`
+
+      -  MODIFY: a :ref:`patron's account was edited<editing-patrons-label>`
+
+      -  RENEW: a
+         :ref:`patron's membership was renewed<renew-patron-account-label>`
+
+   -  Enabled by the :ref:`BorrowersLog` system preference
+
+-  NEWS
+
+   -  Records changes to :ref:`news<news-label>` and
+      :ref:`HTML customizations<html-customizations-label>`.
+
+   -  Possible actions
+
+      -  ADD: a new news item or HTML customization was created
+
+      -  DELETE: a news item or HTML customization was deleted
+
+      -  MODIFY: a news item or HTML customization was edited
+
+   -  Enabled by the :ref:`NewsLog` system preference.
+
+- NOTICES
+
+   -  Records changes to
+      :ref:`notice and slips templates<notices-and-slips-label>`.
+
+   -  Possible actions
+
+      -  CREATE: a
+         :ref:`new notice or slip template was created<adding-notices-and-slips-label>`
+
+      -  DELETE: a notice or slip template was deleted
+
+      -  MODIFY: a notice or slip template was edited
+
+   -  Enabled by the :ref:`NoticesLog` system preference.
+
+-  RECALLS
+
+   -  Records changed to recalls
+
+   -  Possible actions
+
+      -  CANCEL: a recall was cancelled
+
+      -  EXPIRE: a recall expired
+
+      -  FULFILL: a recall was filled (confirmed and set aside to wait for
+         pickup)
+
+      -  OVERDUE: the status of a recall was set to 'overdue'
+
+   -  Enabled by the :ref:`RecallsLog` system preference
+
+-  REPORTS
+
+   -  Records changes to :ref:`reports<reports-label>`
+
+   -  Possible actions
+
+      -  ADD: a new report was created
+
+      -  DELETE: a report was deleted
+
+      -  MODIFY: a report was edited
+
+   -  Enabled by the :ref:`ReportsLog` system preference
+
+-  SEARCH\_ENGINE
+
+   -  Records changes to mappings
+
+   -  Possible actions
+
+      -  EDIT\_MAPPINGS: mappings were modified (edited, deleted)
+
+      -  RESET\_MAPPINGS: mappings were reset to the original configuration
+
+-  SERIAL
+
+   -  Records changes to serial subscriptions
+
+   -  Possible actions
+
+      -  ADD: a new
+         :ref:`serial subscription was created<add-a-subscription-label>`
+
+      -  DELETE: a serial subscription was deleted
+
+      -  MODIFY: a :ref:`serial subscription was edited<edit-subscription-label>`
+
+      -  RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`
+
+   -  Enabled by the :ref:`SubscriptionLog` system preference
+
+-  SYSTEMPREFERENCE
+
+   -  Records changes to the
+      :ref:`system preferences<global-system-preferences-label>`
+
+   -  Possible actions
+
+      -  ADD: a new configuration was added
+
+      -  DELETE:
+
+      -  MODIFY: a system preference was edited, a configuration was added (in
+         the case of
+         :ref:`Automatic item modifications by age<automatic-item-modifications-by-age-label>`
+         for example), records were reindexed
+
 .. _faq-runtime-parameters-label:
 
 Runtime parameters
