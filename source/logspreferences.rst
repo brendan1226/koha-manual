@@ -3,13 +3,13 @@
 .. _logs-label:
 
 Logs
-----------------
+-------------------------------------------------------------------------------
 
-Logs keep track of transaction on the system. You can decide which
+Logs keep track of transactions in the system. You can decide which
 actions you want to log and which you don't using these preferences.
-Logs can then be viewed in the :ref:`Log Viewer` under Tools.
+Logs can then be viewed in the :ref:`Log viewer tool<log-viewer-label>`.
 
-*Get there:* More > Administration > Global System Preferences > Logs
+*Get there:* More > Administration > Global system preferences > Logs
 
 .. _debugging-label:
 
@@ -33,7 +33,7 @@ Value:
 
 Description:
 
--  This enhancement allows you to view the search query used by Zebra or 
+-  This system preference allows you to view the search query used by Zebra or
    Elasticsearch, to help with troubleshooting.
 
 -  Make sure to enable :ref:`DumpTemplateVarsIntranet` and/or 
@@ -45,34 +45,58 @@ Description:
 .. _dumptemplatevarsintranet-label:
 
 DumpTemplateVarsIntranet
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ dump all Template Toolkit variable to a comment in the HTML
-source for the staff intranet.
+source for the staff interface.
+
+Default: Don't
 
 Value:
 
 -  Don't
 
 -  Do
+
+Description:
+
+-  This system preference allows you to view the Template Toolkit variables
+   used on a staff interface page, to help with troubleshooting.
+
+-  The dumped information will be in the page source, in a comment at the
+   beginning of the file.
+
+See also:
+
+-  :ref:`DumpTemplateVarsOpac`
 
 .. _dumptemplatevarsopac-label:
 
 DumpTemplateVarsOpac
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ dump all Template Toolkit variable to a comment in the HTML
 source for the OPAC.
+
+Default: Don't
 
 Value:
 
 -  Don't
 
 -  Do
+
+Description:
+
+-  This system preference allows you to view the Template Toolkit variables
+   used on an OPAC page, to help with troubleshooting.
+
+-  The dumped information will be in the page source, in a comment at the
+   beginning of the file.
+
+See also:
+
+-  :ref:`DumpTemplateVarsIntranet`
 
 .. _logging-label:
 
