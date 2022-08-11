@@ -314,6 +314,29 @@ Values:
 
 -  Log
 
+.. _newslog-label:
+
+NewsLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ changes to news entries and other contents managed in the news
+tool.
+
+Default: Don't log
+
+Values:
+
+-  Don't log
+
+- Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when a
+   :ref:`news item<news-label>` or
+   :ref:`HTML customization<html-customizations-label>` is created, modified or
+   deleted.
+
 .. _letterlog-label:
 
 LetterLog
