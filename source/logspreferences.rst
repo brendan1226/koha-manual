@@ -781,11 +781,11 @@ Description:
 .. _subscriptionlog-label:
 
 SubscriptionLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ when serials are added, deleted or changed.
+
+Default: Log
 
 Values:
 
@@ -793,4 +793,23 @@ Values:
 
 -  Log
 
+Description:
 
+-  This system preference controls whether or not Koha should log changes to
+   :ref:`serial subscriptions<serials-label>`.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'SERIAL'.
+
+   -  Possible actions are
+
+      -  ADD: a new :ref:`serial subscription was created<add-a-subscription-label>`
+
+      -  DELETE: a serial subscription was deleted
+
+      -  MODIFY: a :ref:`serial subscription was edited<edit-subscription-label>`
+
+      -  RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`
