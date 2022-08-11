@@ -604,6 +604,20 @@ Description:
    :ref:`HTML customization<html-customizations-label>` is created, modified or
    deleted.
 
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'NEWS'.
+
+   -  Possible actions are
+
+      -  ADD: a new news item or HTML customization was created
+
+      -  DELETE: a news item or HTML customization was deleted
+
+      -  MODIFY: a news item or HTML customization was edited
+
 .. _renewallog-label:
 
 RenewalLog
