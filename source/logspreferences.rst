@@ -719,17 +719,36 @@ Description:
 .. _reportslog-label:
 
 ReportsLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ when reports are added, deleted or changed.
+
+Default: Don't log
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log changes to
+   :ref:`reports<reports-label>`.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'REPORTS'.
+
+   -  Possible actions are
+
+      -  ADD: a new report was created
+
+      -  DELETE: a report was deleted
+
+      -  MODIFY: a report was edited
 
 .. _returnlog-label:
 
