@@ -403,6 +403,14 @@ Description:
    is sent for a :ref:`late order<claims-and-late-orders-label>` or a
    :ref:`late serial issue<claim-late-serials-label>`.
 
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'CLAIMS'.
+
+   -  The action is 'ACQUISITION CLAIM'.
+
 .. _cronjoblog-label:
 
 CronjobLog
