@@ -226,7 +226,9 @@ Description:
 
 -  These logs are kept in the action\_logs table in the database.
 
-   -  The module is 'AUTH'.
+   -  The module is 'AUTH'
+
+   -  The action is 'FAILURE'
 
 .. _authoritieslog-label:
 
