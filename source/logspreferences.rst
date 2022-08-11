@@ -753,17 +753,30 @@ Description:
 .. _returnlog-label:
 
 ReturnLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ when items are checked in.
 
 Default: Log
-
-Asks: \_\_\_ when items are returned.
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when an
+   :ref:`item is checked in<check-in-(returning)-label>`
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'CIRCULATION'.
+
+   -  The action is 'RETURN'
 
 .. _subscriptionlog-label:
 
