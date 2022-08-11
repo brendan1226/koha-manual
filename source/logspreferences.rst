@@ -237,7 +237,7 @@ AuthoritiesLog
 
 Asks: \_\_\_ changes to authority records.
 
-Default: Don't log
+Default: Log
 
 Values:
 
