@@ -442,17 +442,40 @@ Description:
 .. _fineslog-label:
 
 FinesLog
-^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ when fines are charged, paid or forgiven.
 
 Default: Log
-
-Asks: \_\_\_ when overdue fines are charged or automatically forgiven.
 
 Values:
 
 -  Don't log
 
 -  Log
+
+Description:
+
+-  This system preference controls whether or not Koha should log actions done
+   on charges in patron's accounts.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'FINES'.
+
+   -  Possible actions are
+
+      -  CREATE: a charge was added to a patron's account (manually or
+         automatically)
+
+      -  MODIFY: a charge was modified (forgiven)
+
+      -  UPDATE: a charge was updated (only in the case of fines that are still
+         accruing)
+
+      -  VOID: a :ref:`payment was voided<void-payments-label>`
 
 .. _holdslog-label:
 
