@@ -296,11 +296,11 @@ Description:
 .. _borrowerslog-label:
 
 BorrowersLog
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Log
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ changes to patron records.
+
+Default: Log
 
 Values:
 
@@ -308,9 +308,38 @@ Values:
 
 -  Log
 
-       **Note**
+Description:
 
-       Enabling this preference allows the tracking of cardnumber changes for patrons
+-  This system preference controls whether or not Koha should log when a
+   patron's account is edited.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'MEMBERS'.
+
+   -  Possible actions are
+
+      -  ADDCIRCMESSAGE: an internal message or OPAC message was added to the
+         patron's account
+
+      -  CHANGE PASS: a patron's password was changed
+
+      -  CREATE: a :ref:`new patron was added<add-a-new-patron-label>`
+
+      -  DELCIRCMESSAGE: an internal message or OPAC message was deleted
+
+      -  DELETE: a :ref:`patron's account was deleted<delete-patron-account-label>`
+
+      -  MODIFY: a :ref:`patron's account was edited<editing-patrons-label>`
+
+      -  RENEW: a :ref:`patron's membership was renewed<renew-patron-account-label>`
+
+.. Note::
+
+   Enabling this system preference allows the tracking of cardnumber changes
+   for patrons.
 
 .. _cataloguinglog-label:
 
