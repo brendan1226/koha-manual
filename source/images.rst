@@ -760,11 +760,17 @@
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
 				:alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
-.. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
-				:alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
+.. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
+				:alt: Bibliographic record details page in the OPAC
 
 .. |opacresults| image:: images/opac/opacresults.png
 				:alt: Results list in the OPAC
+
+.. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
+				:alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
+
+.. |opacsearchresults| image:: images/opac/opacsearchresults.png
+				:alt: Search results list in the OPAC, facets are on the left
 
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
 				:alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
@@ -804,6 +810,9 @@
 
 .. |suspenduntil| image:: images/opac/suspenduntil.png
 				:alt: Suspend hold pop up modal asking until which date to suspend the hold (clear date to suspend indefinitely) and to confirm the suspension
+
+.. |yourcheckouthistory| image:: images/opac/yourcheckouthistory.png
+				:alt: View of the patron's checkout history on the OPAC
 
 .. |yoursummary| image:: images/opac/yoursummary.png
 				:alt: View of the account summary on the OPAC
@@ -1268,8 +1277,6 @@
 .. |image82| image:: images/admin/globalprefs/OPACNoResultsFound.png
 .. |image83| image:: images/admin/globalprefs/OpacSeparateHoldings.png
 .. |image88| image:: images/admin/globalprefs/OpacShowRecentComments.png
-.. |image89| image:: images/admin/globalprefs/OpacStarRatings-details.png
-.. |image90| image:: images/admin/globalprefs/OpacStarRatings-results.png
 .. |image91| image:: images/admin/globalprefs/opacuserjs-before.png
 .. |image92| image:: images/admin/globalprefs/opacuserjs.png
 .. |image93| image:: images/admin/globalprefs/opacuserjs-after.png
@@ -1995,7 +2002,6 @@
 .. |image1020| image:: images/opac/mypassword.png
 .. |image1021| image:: images/opac/mysearchhistory.png
 .. |image1022| image:: images/opac/searchistory.png
-.. |image1023| image:: images/opac/myhistory.png
 .. |image1024| image:: images/opac/myprivacy.png
 .. |image1025| image:: images/opac/deletecirchistory.png
 .. |image1026| image:: images/opac/mysuggestions.png

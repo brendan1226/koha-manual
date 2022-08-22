@@ -1207,31 +1207,55 @@ Description:
 .. _opacstarratings-label:
 
 OpacStarRatings
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: no
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show star-ratings on \_\_\_ pages.
 
+Default: no
+
 Values:
 
--  no
+-  results, details and patron
+
+   -  star ratings appear in
+
+      -  the results list
+
+         |opacsearchresults|
+
+      -  the bibliographic record details page
+
+         |opacrecorddetails|
+
+      -  the patron's checkouts list
+
+         |yoursummary|
+
+      -  the patron's checkout history list
+
+         |yourcheckouthistory|
 
 -  only details
 
-   |image89|
+   -  star ratings appear in the bibliographic record details page
 
--  results and details
+-  no
 
-   |image90|
+   -  star ratings are deactivated
 
 Description:
 
 -  Star ratings are a way for your patrons to leave ratings without
-   having to leave a full review. Patrons who are not logged in will
-   only be able to see the stars, once logged in patrons can click on
-   the stars on the details page to leave their own rating. Clicking on
-   the stars on the search results will not submit a rating.
+   having to leave a full review.
+
+-  Patrons who are not logged in will only be able to see the stars, and the
+   average rating.
+
+-  Logged in patrons can click on the stars on the bibliographic record details
+   page, in their current checkouts list or checkout history list to leave
+   their own rating.
+
+-  Clicking on the stars in the search results will not submit a rating.
 
 .. _opacsuggestionmanagedby-label:
 

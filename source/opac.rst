@@ -1126,7 +1126,7 @@ borrowing history unless they have asked the library to not keep that
 information via the 'your privacy' tab which will appear if you have the
 :ref:`OPACPrivacy` preference set to 'Allow.'
 
-|image1023|
+|yourcheckouthistory|
 
 .. _your-privacy-label:
 
