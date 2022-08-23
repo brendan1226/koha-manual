@@ -1177,6 +1177,9 @@ To add a new patron category click 'New category' at the top of the page
    You cannot enter both a month limit and a date until for one category. 
    Choose to enter either one or the other.
 
+-  Password expiration: enter the number of days after which a patron has to
+   change their password.
+
 -  Age required: minimum age (in years) requirement associated with the 
    category. For example, an 'Adult' patron category could have a minimum age 
    of 18 years; this means patrons must be at least 18 to be in the patron 
