@@ -775,6 +775,12 @@
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
 				:alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
 
+.. |passwordrecover| image:: images/opac/passwordrecover.png
+				:alt: The password recovery form
+
+.. |passwordreset| image:: images/opac/passwordreset.png
+				:alt: The reset password form
+
 .. |placerecallform| image:: images/opac/placerecallform.png
 				:alt: The form to request a recall in the OPAC
 

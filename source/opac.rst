@@ -841,9 +841,9 @@ link found under the login box.
 Once clicked, they will be presented with a form asking for their
 username and their email address.
 
-|resetpw|
+|passwordrecover|
 
-.. Warning ::
+.. Warning::
 
    Patrons **must** have an email address on file to reset their password.
    If they don't have an email address already in their file, they will get 

@@ -1200,6 +1200,32 @@ Description:
 Security
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _enableexpiredpasswordreset-label:
+
+EnableExpiredPasswordReset
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_  the ability for patrons to directly reset their password when it
+is expired.
+
+Default: Don't enable
+
+Values:
+
+-  Don't enable
+
+-  Enable
+
+Description:
+
+-  When using the password expiry functionality, patrons must reset their
+   password once it is expired. By default, this is done through email, similarly
+   to the "Forgot your password?" functionality.
+
+-  This system preference lets patrons reset their password directly.
+
+   |passwordreset|
+
 .. _failedloginattempts-label:
 
 FailedLoginAttempts
