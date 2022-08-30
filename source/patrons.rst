@@ -402,6 +402,14 @@ Patrons in Koha can be edited using one of many edit buttons.
       click the link labeled "Click to fill with a randomly generated
       suggestion. Passwords will be displayed as text."
 
+   -  Changing the password through this form will also update the password
+      expiry date, as set in the :ref:`patron category<patron-categories-label>`.
+
+-  Only staff members with 'superlibrarian' permissions can see and change the
+   password expiry date manually. This date can be changed by clicking the 'Edit'
+   button at the top of the patron's record, or the 'Edit' button next to the
+   'Library use' section.
+
 -  To edit a specific section of the patron record (for example the
    'Library use' section) click the 'Edit' button beside the section.
 
