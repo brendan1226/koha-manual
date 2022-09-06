@@ -1567,6 +1567,46 @@ Values:
    -  Notices take holidays into account, so they will not be sent if
       holidays mean the item is not actually overdue yet
 
+.. _overduenoticefrom-label:
+
+OverdueNoticeFrom
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Organize and send overdue notices using the \_\_\_.
+
+Default: command-line option 
+
+Values:
+
+-  command-line option
+
+-  item home library
+
+-  checkout library
+
+Description:
+
+-  This system preference determines which library's information will be used 
+   in the overdue notices (if there is information in the 
+   :ref:`notice template<notices-and-slips-label>` such as 
+   \<\<branches.branchname\>\> or \<\<branches.branchphone\>\>, or, in the new 
+   syntax, \[\% branch.branchname \%\] or \[\% branch.branchphone \%\]) and 
+   which email address will be used to send the notices.
+
+-  This system preference overrides the --frombranch parameter in the 
+   :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>`.
+
+-  When set to "command-line option", the library information will be that of 
+   the --frombranch parameter in the 
+   :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>` or the 
+   checkout library if the parameter is absent.
+
+-  When set to "item home library", the library information will be that of the 
+   overdue item's home library.
+
+-  When set to "checkout library", the library information will be that of the 
+   library at which the overdue item was checked out.
+
 .. _overduesblockcirc-label:
 
 OverduesBlockCirc
