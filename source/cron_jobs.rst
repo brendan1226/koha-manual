@@ -719,7 +719,7 @@ Frequency suggestion: nightly
 .. _cron-overdue-notice-label:
 
 Overdue notice
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Script path: misc/cronjobs/overdue\_notices.pl
 
@@ -728,17 +728,187 @@ email and print)
 
 Frequency suggestion: nightly
 
-    **Note**
+    **DESCRIPTION**
 
-    This script does not actually send the notices. It queues them in
-    the :ref:`message queue <cron-message-queue-label>` for later or generates the
-    HTML for later printing
+    This script creates and queues the overdue notices according to the 
+    parameters set in the 
+    :ref:`overdue notice/status triggers tool<overdue-notice/status-triggers-label>`.
 
-    **See also**
+    **PARAMETERS**
 
-    The misc/cronjobs/advance\_notices.pl program allows you to send
-    messages to patrons in advance of their items becoming due, or to alert
-    them of items that have just become due.
+    -  -n | --nomail
+
+       -  Do not send any email. Overdue notices that would have been sent to
+          the patrons or to the admin are printed to standard out. CSV data (if
+          the --csv flag is set) is written to standard out or to any CSV
+          filename given.
+
+    -  --max <days>
+
+       -  Maximum days overdue to deal with.
+
+       -  Items overdue since longer than max days are assumed to be handled 
+          somewhere else, probably the :ref:`longoverdues<cron-long-overdues-label>` 
+          script. They are therefore ignored by this script. No notices are 
+          sent for them, and they are not added to any CSV files. 
+
+       -  Defaults to 90 days.
+
+    -  --library <branchcode>
+
+       -  Only deal with overdues from this library.
+
+       -  Use the value in the branches.branchcode table.
+
+       -  This parameter is repeatable, to process overdues for a group of 
+          libraries.
+
+    -  --csv <filename>
+
+       -  Produces a CSV file. 
+
+       -  If the -n (no mail) flag is set, this CSV data is sent to standard 
+          out or to a filename if provided. Otherwise, only overdues that could 
+          not be emailed are sent in CSV format to the admin.
+
+    -  --html <directory>
+
+       -  Output html to a file in the given directory.
+
+       -  If a patron does not have an email address or if the -n (no mail) flag 
+          is set, an HTML file is generated in the specified directory. This 
+          can be downloaded or further processed by library staff.
+
+       -  The file will be called notices-YYYY-MM-DD.html and placed in the 
+          directory specified.
+
+    -  --text <directory>
+
+       -  Output plain text to a file in the given directory.
+
+       -  If a patron does not have an email address or if the -n (no mail) flag 
+          is set, a text file is generated in the specified directory. This can 
+          be downloaded or further processed by library staff.
+
+       -  The file will be called notices-YYYY-MM-DD.txt and placed in the 
+          directory specified.
+
+    -  --itemscontent <list of fields> 
+
+       -  Item information in templates.
+
+       -  Takes a comma separated list of fields that get substituted into 
+          templates in places of the \<\<items.content\>\> placeholder. 
+
+       -  Defaults to due date,title,barcode,author
+
+       -  Other possible values come from fields in the biblio, items and issues 
+          tables.
+
+    -  --borcat <categorycode>
+
+       -  Prepare only overdue notices for specified patron categories.
+
+       -  This parameter is repeatable, to include several patron categories.
+
+       -  Use the value in categories.categorycode.
+
+    -  --borcatout <categorycode>
+
+       -  Do not prepare overdue notices for specified patron categories.
+
+       -  This parameter is repeatable, to exclude several patron categories.
+
+       -  Use the value in categories.categorycode.
+
+    -  - t | --triggered
+
+       -  This option causes a notice to be generated if and only if an item is 
+          overdue by the number of days defined in the 
+          :ref:`overdue notice trigger<overdue-notice/status-triggers-label>`.
+
+       -  By default, a notice is sent each time the script runs, which is 
+          suitable for less frequent run cron script, but requires syncing 
+          notice triggers with the cron schedule to ensure proper behavior.
+
+       -  Add the --triggered option for daily cron, at the risk of no notice
+          being generated if the cron fails to run on time.
+
+    -  --test
+
+       -  This option makes the script run in test mode.
+
+       -  In test mode, the script won't make any changes on the DB. This is 
+          useful for debugging configuration.
+
+    -  --list-all
+
+       -  By default, \<\<items.content\>\> lists only those items that fall in 
+          the range of the currently processing notice.
+
+       -  Choose --list-all to include all overdue items in the list 
+          (limited by the --max setting).
+
+    -  --date <yyyy-mm-dd>
+
+       -  Emulate overdues run for this date.
+
+    -  --email <email_type>
+
+       -  Specify the type of email that will be used.
+
+       -  Can be 'email', 'emailpro' or 'B_email'. 
+
+       -  This parameter is repeatable.
+
+    -  --frombranch
+
+       -  Organize and send overdue notices by home library (item-homebranch) or 
+          checkout library (item-issuebranch).
+
+       -  Defaults to item-issuebranch.
+
+       .. Note::
+
+          This option is only used if the :ref:`OverdueNoticeFrom` system 
+          preference is set to 'command-line option'.
+
+    **USAGE EXAMPLES**
+
+    "overdue\_notices.pl"
+
+    (All libraries are processed individually, and notices are
+    prepared for all patrons with overdue items for whom we have email
+    addresses. Messages for those patrons for whom we have no email
+    address are sent in a single attachment to the library administrator's
+    email address, or to the address in the :ref:`KohaAdminEmailAddress` system
+    preference.)
+
+    "overdue\_notices.pl -n --csv \/tmp\/overdues.csv"
+
+    (Sends no email and populates \/tmp\/overdues.csv with information about 
+    all overdue items.)
+
+    "overdue\_notices.pl --library MAIN max 14
+
+    (Prepares notices of overdues in the last 2 weeks for the MAIN library.)
+
+.. Note::
+
+   This script does not actually send the notices. It queues them in
+   the :ref:`message queue <cron-message-queue-label>` to be sent later or 
+   generates the HTML for printing.
+
+.. Note::
+
+   See also:
+
+   The :ref:`misc/cronjobs/advance\_notices.pl<cron-advanced-notice-label>` 
+   script allows you to send messages to patrons in advance of their items 
+   becoming due, or to alert them of items that have just become due.
+
+   The :ref:`misc/cronjobs/process\_message\_queue.pl<cron-message-queue-label>`
+   script sends the emails.
 
 .. _cron-printoverdues-label:
 
