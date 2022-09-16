@@ -30,7 +30,7 @@ production:
     - pip3 install sphinx_rtd_theme
     - make all_epub # build/LANG/epub
     - make all_html # build/LANG/html
-    - rsync -c -u -r -e "ssh" --progress build/* chrisc@www.koha-community.org:/var/www/manual/20.05/
+    - rsync -c -u -r -e "ssh" --del --progress build/* chrisc@www.koha-community.org:/var/www/manual/20.05/
     only:
         - manual20.05.x@koha-community/koha-manual
     environment: production
