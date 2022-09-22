@@ -323,6 +323,158 @@ Description:
 -  If you chose to show an explanatory page when a patron tries to access a 
    suppressed bibliographic record, you can customize the message with HTML.
 
+.. _showcomponentrecords-preferences-label:
+
+ShowComponentRecords, MaxComponentRecords, ComponentSortField, and ComponentSortOrder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+These preferences determine whether or not children records, or component
+records, are displayed in the host record's detail page.
+
+This is especially useful for cataloging music, but it can be used in any
+situation where there is a host record, such a cataloging serials or kits.
+
+ShowComponentRecords
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Asks: Show a list of component records, as linked via field 773, in \_\_\_
+record detail pages.
+
+Default: no
+
+Values:
+
+-  both staff interface and OPAC
+
+-  no
+
+-  OPAC
+
+-  staff interface
+
+Description:
+
+-  This is the main switch for the display of component records.
+
+-  If set to 'no', the display is disabled.
+
+-  If set to 'staff interface' (or 'both staff interface and OPAC'), the
+   component records will appear in the host record's detail page in the
+   staff interface, under the 'Components' tab.
+
+   |ShowComponentRecordsStaffInterface|
+
+-  If set to 'OPAC' (or 'both staff interface and OPAC'), the component records
+   will appear in the host record's detail page in the OPAC, under the
+   'Components' tab.
+
+   |ShowComponentRecordsOPAC|
+
+-  Components to be displayed are found using the host record's control number
+   (001) in the child record's 773$w subfield, regardless of the
+   :ref:`UseControlNumber` system preference.
+
+   For example, the host record is
+
+   ::
+     001 4379599
+     003 FI-BTJ
+     245 00 ‡aEasy piano pieces for children.
+
+   The component record is
+
+   ::
+     001 4401194
+     003 FI-BTJ
+     100 1/ ‡aVivaldi, Antonio.
+     245 10 ‡aAutumn :
+            ‡bfrom The four seasons.
+     773 0/ ‡w4379599
+            ‡tEasy piano pieces for children
+
+   773$w must contain the control number of the host record, with or without
+   the control number identifier.
+
+   Both of these will work
+
+   ::
+     773 0/ ‡w4379599
+
+   or
+
+   ::
+     773 0/ ‡w(FI-BTJ)4379599
+
+.. Warning::
+
+   This feature only works with MARC21. UNIMARC is not supported at this time.
+
+.. Warning::
+
+   This system preference does not work with :ref:`EasyAnalyticalRecords`.
+
+.. Warning::
+
+   This system preference does not work with :ref:`UseControlNumber`.
+
+MaxComponentRecords
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Asks: A maximum of \_\_\_ records will be displayed.
+
+Default: 300
+
+Description:
+
+-  This system preference determines how many component records are displayed
+   in the 'Components' tab, both in the staff interface and in the OPAC.
+
+-  If the host record has more components than the system preference dictates,
+   there will be a link at the end to display the remaining records.
+
+ComponentSortField
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Asks: By default, sort component results in the staff interface by \_\_\_,
+(:ref:`ComponentSortOrder`).
+
+Default: title
+
+Values:
+
+-  date added
+
+-  author
+
+-  call number
+
+-  date of publication
+
+-  title
+
+Description:
+
+-  This system preference, along with :ref:`ComponentSortOrder`, determines how
+   the component records are sorted in the 'Components' tab.
+
+ComponentSortOrder
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Asks: By default, sort component results in the staff interface by
+(:ref:`ComponentSortField`), \_\_\_.
+
+Default: ascending
+
+Values:
+
+-  ascending
+
+-  descending
+
+Description:
+
+-  This system preference, along with :ref:`ComponentSortField`, determines how
+   the component records are sorted in the 'Components' tab.
+
 .. _separateholdings-and-separateholdingsbranch-label:
 
 SeparateHoldings and SeparateHoldingsBranch
