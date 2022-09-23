@@ -197,7 +197,7 @@ Description:
    OpenID Connect.
    
 -  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch` and 
-   :ref:`GoogleOpenIDConnectDefaultCategory` to set the default branch and 
+   :ref:`GoogleOpenIDConnectDefaultCategory` to set the default library and
    category code for those patrons created automatically.
 
 .. _googleopenidconnectdefaultbranch-label:
@@ -211,7 +211,7 @@ patron: \_\_\_
 Description:
 
 -  When :ref:`GoogleOpenIDConnect` and :ref:`GoogleOpenIDConnectAutoRegister` 
-   are enabled, this system preference determines the default home branch for 
+   are enabled, this system preference determines the default home library for
    those patrons created automatically.
 
 -  Enter a branchcode. Branchcodes can be found in the :ref:`libraries<libraries-label>` 
@@ -233,7 +233,7 @@ Description:
    are enabled, this system preference determines the default patron category for 
    those patrons created automatically.
 
--  Enter a category code. Cateogry codes can be found in the 
+-  Enter a category code. Category codes can be found in the
    :ref:`patron categories<patron-categories-label>` section of the 
    administration module.
    
@@ -275,7 +275,7 @@ Library Email, ReplytoDefault and KohaAdminEmailAddress.
 
 Description:
 
--  This preference controls where the summarized overdue email for patrons without 
+-  This system preference controls where the summarized overdue email for patrons without
    email addresses is sent to.
 
 .. _debuglevel-label:
@@ -298,7 +298,7 @@ Values:
 
 Description:
 
--  This preference determines how much information will be sent to the
+-  This system preference determines how much information will be sent to the
    user's screen when the system encounters an error. The most detail
    will be sent when the value level is set at 2, some detail will be
    sent when the value is set at 1, and only a basic error message will
@@ -324,7 +324,7 @@ Values:
 
 Description:
 
--  This preference controls the default value in the branch pull down
+-  This system preference controls the default value in the library pull down
    found at the top of the :ref:`Circulation and fines rules`.
 
 .. _defaulttologgedinlibrarynoticesslips-label:
@@ -345,7 +345,7 @@ Values:
 
 Description:
 
--  This preference controls the default value in the branch pull down
+-  This system preference controls the default value in the library pull down
    found at the top of the :ref:`Notices & slips` tool.
 
 .. _defaulttologgedinlibraryoverduetriggers-label:
@@ -366,7 +366,7 @@ Values:
 
 Description:
 
--  This preference controls the default value in the branch pull down
+-  This system preference controls the default value in the library pull down
    found at the top of the :ref:`Overdue Notice/Status Triggers`.
 
 .. _csvdelimiter-label:
@@ -394,7 +394,7 @@ Values:
 
 Description:
 
--  This preference determines how reports exported from Koha will
+-  This system preference determines how reports exported from Koha will
    separate data. In many cases you will be able to change this option
    when exporting if you'd like.
 
@@ -404,14 +404,14 @@ KohaAdminEmailAddress
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 This is the default 'From' address for emails unless there is one for
-the particular branch, and is referred to when an internal error occurs.
+the particular library, and is referred to when an internal error occurs.
 
 Asks: Use \_\_\_ as the email address for the administrator of Koha.
 
 Description:
 
--  This preference allows one email address to be used in warning
-   messages set to the OPAC. If no email address is set for the branch
+-  This system preference allows one email address to be used in warning
+   messages set to the OPAC. If no email address is set for the library
    this address will receive messages from patrons regarding
    modification requests, purchase suggestions, and questions or
    information regarding overdue notices. It is recommended that a email
@@ -424,19 +424,19 @@ Description:
 noItemTypeImages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Show itemtype icons in the staff interface: \_\_\_
+Asks: \_\_\_ itemtype icons in the staff interface.
 
-Default: Yes
+Default: Show
 
 Values:
 
--  Yes
+-  Don't show
 
--  No
+-  Show
 
 Description:
 
--  This preference allows the system administrator to determine if users will 
+-  This system preference allows the system administrator to determine if users will
    be able to set and see an item type icon in the catalog in the staff interface. 
 
 -  If images of item types are disabled, text labels for item types will still 
@@ -472,7 +472,7 @@ Description:
 -  The return path is the email address that bounces will be delivered
    to. By default bounced notices will go to the `library email
    address <#libraries-groups>`__, if you would like to specify a default
-   email address for bounces to go to then fill in this preference.
+   email address for bounces to go to then fill in this system preference.
 
 .. _sendallemailsto-label:
 
@@ -510,8 +510,8 @@ Values:
 
 Description:
 
--  This preference controls whether the lists functionality will be
-   available in the staff client and OPAC. If this is set to "Don't
+-  This system preference controls whether the lists functionality will be
+   available in the staff interface and OPAC. If this is set to "Don't
    allow" then no one will be able to save items to public or private
    lists.
 
@@ -544,13 +544,13 @@ Values:
 
 Description:
 
--  This preference protects the system by blocking unauthorized users
-   from accessing the staff client program and settings. Authorized and
+-  This system preference protects the system by blocking unauthorized users
+   from accessing the staff interface program and settings. Authorized and
    unauthorized users are determined by their computer's IP addresses.
    When the preference is set to 'Require', IP authorization is in
    effect and unauthorized IP addresses will be blocked. This means that
    staff cannot work from home unless their IP address has been
-   authorized. When set to 'Don't require', anyone with a staff client
+   authorized. When set to 'Don't require', anyone with a staff interface
    login will have access no matter which IP address they are using.
 
 .. _independentbranches-label:
@@ -571,23 +571,23 @@ Values:
 
 Description:
 
--  This preference should only be used by library systems which are
+-  This system preference should only be used by library systems which are
    sharing a single Koha installation among multiple branches but are
    considered independent organizations, meaning they do not share
    material or patrons with other branches and do not plan to change
    that in the future. If set to 'Yes' it increases the security
    between library branches by: 
 
-   -  prohibiting staff users from logging into another branch from within the 
+   -  prohibiting staff users from logging into another library from within the
       staff interface, 
 
    -  filtering out patrons from patron searches who are not a part of the 
-      login branch conducting the search, 
+      login library conducting the search,
 
-   -  limiting the location choices to the login branch when adding or 
+   -  limiting the location choices to the login library when adding or
       modifying an item record, 
 
-   -  preventing users from other branch locations from placing holds or 
+   -  preventing users from other library locations from placing holds or
       checking out materials from library branches other than their own, and 
 
    -  preventing staff from editing item records which belong to other library 
@@ -636,18 +636,18 @@ Values:
 
 Description:
 
--  When this preference is set to 'Enable' Koha will log you out of the
-   staff client if your IP address changes as a security measure. For
+-  When this system preference is set to 'Enable' Koha will log you out of the
+   staff interface if your IP address changes as a security measure. For
    some systems the IP address changes frequently so you'll want to set
-   this preference to 'Disable' to prevent Koha from logging you out of
-   the staff client every time that happens.
+   this system preference to 'Disable' to prevent Koha from logging you out of
+   the staff interface every time that happens.
 
     **Important**
 
     This is meant to help those whose IP address changes several times
-    during the day, setting this preference to 'Disable' is not
+    during the day, setting this system preference to 'Disable' is not
     recommended otherwise because it is removing important security
-    features from your staff client.
+    features from your staff interface.
 
 .. _sessionstorage-label:
 
@@ -672,7 +672,7 @@ Values:
 
 Description:
 
--  This preference allows administrators to choose what format session
+-  This system preference allows administrators to choose what format session
    data is stored in during web sessions.
 
 .. _timeout-label:
@@ -686,9 +686,9 @@ Asks: Automatically log out users after \_\_\_ seconds of inactivity.
 
 Description:
 
--  This preference sets the length of time the Staff Client or OPAC
+-  This system preference sets the length of time the staff interface or OPAC
    accounts can be left inactive before re-logging in is necessary. The
-   value of this preference is in seconds. At this time, the amount of
+   value of this system preference is in seconds. At this time, the amount of
    time before a session times out must be the same for both the Staff
    Client and the OPAC.
 
@@ -789,7 +789,7 @@ Description:
 
     **Important**
 
-    This preference depends on the `UsageStats <#usagestats>`__
+    This system preference depends on the `UsageStats <#usagestats>`__
     preference. Set that to 'Share' to share your information.
 
 .. _usagestatsgeolocation-label:
@@ -843,7 +843,7 @@ Description:
 
     **Important**
 
-    This preference depends on the `UsageStats <#usagestats>`__
+    This system preference depends on the `UsageStats <#usagestats>`__
     preference. Set that to 'Share' to share your information. If this
     field is empty data will be sent anonymously if you choose 'Share'
     for the `UsageStats <#usagestats>`__ preference.
@@ -889,7 +889,7 @@ Description:
 
     **Important**
 
-    This preference depends on the `UsageStats <#usagestats>`__
+    This system preference depends on the `UsageStats <#usagestats>`__
     preference. Set that to 'Share' to share your information.
 
 .. _usagestatslibraryurl-label:
@@ -909,7 +909,7 @@ Description:
 
     **Important**
 
-    This preference depends on the `UsageStats <#usagestats>`__
+    This system preference depends on the `UsageStats <#usagestats>`__
     preference. Set that to 'Share' to share your information.
 
 

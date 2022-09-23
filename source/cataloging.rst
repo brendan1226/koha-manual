@@ -110,7 +110,7 @@ In the basic editor once you've opened a blank framework or imported a
 record via Z39.50 you will be presented with the form to continue
 cataloging
 
-|image1452|
+|catalogingform|
 
 -  If you would rather not see the MARC tag numbers you can change the
    value in your :ref:`hide\_marc <hide-marc-label>` system preference or each
@@ -421,7 +421,7 @@ Easy analytics
 The easy analytics feature makes linking analytic records together
 easier. The first thing you need to do is set the
 :ref:`EasyAnalyticalRecords` preference to
-'Display' and the :ref:`UseControlNumber` preference to
+'Show' and the :ref:`UseControlNumber` preference to
 'Don't use.'
 
 After cataloging your analytic record (see :ref:`adding
@@ -475,7 +475,7 @@ Analytics enhanced workflow
 To use the enhanced workflow method of adding analytics, the first thing
 you need to do is set the
 :ref:`EasyAnalyticalRecords` preference to 'Don't
-display' and the :ref:`UseControlNumber` preference to
+show' and the :ref:`UseControlNumber` preference to
 'Use.'
 
 After cataloging your original record (see :ref:`adding
@@ -549,13 +549,13 @@ at the top left of the editor.
 
 You can also use the edit menu to add your own custom cover image if you
 have either :ref:`OPACLocalCoverImages` and/or
-:ref:`LocalCoverImages` set to 'Display' by choosing
+:ref:`LocalCoverImages` set to 'Show' by choosing
 'Upload image' from the menu.
 
-|image663|
+|uploadimage|
 
-Choosing 'Upload image' will take you to the :ref:`Upload Local Cover
-Image Tool <upload-local-cover-image-label>`.
+Choosing 'Upload image' will take you to the :ref:`Upload local cover
+image tool <upload-local-cover-image-label>`.
 
 .. _duplicating-records-label:
 
@@ -819,10 +819,10 @@ record display.
 
 |image680|
 
-If you have :ref:`SpineLabelShowPrintOnBibDetails` set to 'Display' then there
-will also be a link to print a quick spine label next to each item.
+If the :ref:`SpineLabelShowPrintOnBibDetails` system preference is set to
+'Show', there will be a button to print a quick spine label next to each item.
 
-|image681|
+|SpineLabelShowPrintOnBibDetails|
 
 You can also filter the contents of your holdings table by clicking the
 'Activate filters' links. This will show a row at the top where you can
@@ -951,9 +951,9 @@ the acquisitions information for that item.
 Adding cover images for items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have either OPACLocalCoverImages and/or LocalCoverImages set to ‘Display’ you can upload 
-cover images for individual item records from the 'Upload image' option from the Edit button on 
-the right of the Holdings table.
+If you have either :ref:`OPACLocalCoverImages` or :ref:`LocalCoverImages` set
+to 'Show', you can upload cover images for individual item records from the
+'Upload image' option from the Edit button on the right of the Holdings table.
 
 |uploaditemcoverimage|
 

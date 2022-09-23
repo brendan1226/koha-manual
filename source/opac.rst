@@ -677,13 +677,12 @@ see that there are no comments on the item.
 |image993|
 
 Once the comment is approved the patron will see the number of comments
-on the 'Comments' tab and their comment labeled among the other
-comments. If you have set your
-:ref:`ShowReviewerPhoto` preference to 'Show' then
-you'll see the patron's photo pulled from the
-`Libravatar <https://www.libravatar.org>`__ library.
+on the 'Comments' tab and their comment labeled amongst the other
+comments. If the :ref:`ShowReviewerPhoto` system preference is set to 'Show',
+the patron's photo pulled from the `Libravatar <https://www.libravatar.org>`_
+library will be displayed next to their comment.
 
-|image994|
+|yourcomment|
 
 Other patrons will see the comment with the name of the patron who left
 the comment (unless you have set the :ref:`ShowReviewer`
@@ -781,9 +780,12 @@ Once the patron has confirmed submitted their registration they will
 either be sent an email to confirm their account (if you have the
 :ref:`PatronSelfRegistrationVerifyByEmail`
 preference to require this) or presented with their new username and
-password.
+password. If the :ref:`PatronSelfRegistrationPrefillForm` system preference is
+set to 'Show and prefill', they will be presented with the prefilled login form.
 
 |image1001|
+
+
 
 Patrons registered in this way will not have a cardnumber until assigned
 one by the library, but will have access to all OPAC functionality

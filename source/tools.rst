@@ -3370,7 +3370,7 @@ To access this tool staff need the
 
 For images to show in the staff client and OPAC you need to set
 :ref:`LocalCoverImages` and :ref:`OPACLocalCoverImages` preferences to
-'Display'.
+'Show'.
 
 Images can be uploaded in batches or individually.
 

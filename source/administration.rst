@@ -340,16 +340,15 @@ top of the Item types page.
 
    -  Or you can just have no image associated with the item type
 
-      **Important**
+      .. Warning::
 
-      If this option is not enabled, you can change the setting of the 
-      :ref:`noItemTypeImages` or :ref:`OPACNoItemTypeImages`.
+         If this option is not enabled, you can change the setting of the
+         :ref:`noItemTypeImages` or :ref:`OPACNoItemTypeImages`.
 
-      To have your item type images appear in the OPAC you need to
-      set :ref:`OPACnoItemTypeImages` to 'Yes'
+      .. Note::
 
-      -  *Get there:* More > Administration > Global system preferences
-         > :ref:`OPAC <opac-system-preferences-label>`
+         To have your item type images appear in the OPAC you need to
+         set :ref:`OPACnoItemTypeImages` to 'Show'.
 
 -  For items that you are suppressing from the OPAC you can hide their
    item type from being searched in the OPAC

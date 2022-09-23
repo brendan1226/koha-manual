@@ -729,15 +729,15 @@ Description:
 CustomCoverImages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't display
+Asks: \_\_\_ custom remote URL images in the staff interface.
 
-Asks: \_\_\_ custom remote url images in the staff client.
+Default: Don't show
 
 Values:
 
--  Display
+-  Don't show
 
--  Don't display
+-  Show
 
 Description:
 
@@ -752,15 +752,15 @@ Description:
 OPACCustomCoverImages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't display
+Asks: \_\_\_ custom remote URL images at the OPAC.
 
-Asks: \_\_\_ custom remote url images at the OPAC.
+Default: Don't show
 
 Values:
 
--  Display
+-  Don't show
 
--  Don't display
+-  Show
 
 Description:
 
@@ -798,46 +798,60 @@ Description:
 .. _localcoverimages-label:
 
 LocalCoverImages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't display
+Asks: \_\_\_ local cover images on staff interface search and details pages.
 
-Asks: \_\_\_ local cover images on intranet search and details pages.
+Default: Don't show
 
 Values:
 
--  Display
+-  Don't show
 
--  Don't display
+-  Show
 
 Description:
 
--  Setting this preference to 'Display' allows you to upload your own
-   cover images to bib records and display them on the detail page in
-   the staff client. At this time the cover will only show under the
-   'Images' tab on the holdings table on the detail display, not next to
-   the title at the top left or on the search results.
+-  Setting this preference to 'Show' allows you to upload your own
+   cover images to bibliographic records and display them on the detail page in
+   the staff interface.
+
+See also:
+
+-  :ref:`OPACLocalCoverImages`
+
+-  :ref:`CustomCoverImages`
+
+-  :ref:`AllowMultipleCovers`
 
 .. _opaclocalcoverimages-label:
 
 OPACLocalCoverImages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't display
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ local cover images on OPAC search and details pages.
 
+Default: Don't show
+
 Values:
 
--  Display
+-  Don't show
 
--  Don't display
+-  Show
 
 Description:
 
--  Setting this preference to 'Display' allows you to upload your own
-   cover images to bib records and display them on the detail page and
+-  Setting this preference to 'Show' allows you to upload your own
+   cover images to bibliographic records and display them on the detail page and
    search results in the OPAC.
+
+See also:
+
+-  :ref:`LocalCoverImages`
+
+-  :ref:`OPACCustomCoverImages`
+
+-  :ref:`AllowMultipleCovers`
 
 .. _manual-sysprefs-label:
 

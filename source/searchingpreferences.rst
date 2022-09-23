@@ -114,7 +114,7 @@ Values:
 
 Description:
 
--  This preference controls whether the staff interface keeps
+-  This system preference controls whether the staff interface keeps
    :ref:`search history<search-history-label>` for logged in users.
    :ref:`Search history<search-history-label>` will be accessible under the
    link to your account at the top right of the staff interface.
@@ -138,16 +138,16 @@ Values:
 
 Description:
 
--  When this preference is set to 'include' the search engine indexer will
-   insert *see from* headings from authority records into bibliographic
+-  When this system preference is set to 'include', the search engine indexer
+   will insert *see from* headings from authority records into bibliographic
    records when indexing, so that a search on an obsolete term will turn
    up relevant records. For example when you search for cookery (the old
    term) you get titles with the heading of cooking (the new term).
 
 .. Warning::
 
-   You will need to reindex your bibliographic database when changing this
-   preference.
+    You will need to reindex your bibliographic database when changing
+    this system preference.
 
 .. _queryautotruncate-label:
 
@@ -201,9 +201,9 @@ Values:
 
 Description:
 
--  This preference enables "fuzzy" searching, in which the search engine
+-  This system preference enables "fuzzy" searching, in which the search engine
    returns results that are similar to, but not exactly matching, the
-   terms entered by the user. This preference enables the search
+   word or words entered by the user. This system preference enables the search
    function to compensate for slightly misspelled names or phrases.
 
 .. Warning::
@@ -272,9 +272,9 @@ Values:
 
 Description:
 
--  This preference enables word stemming. Stemming allows the search function
-   to return multiple versions of the same word, as well as related terms (for
-   example, a search for *enabling* will also return *enable* and *enabled*).
+-  This system preference enables word stemming. Stemming allows the search
+   function to return multiple versions of the same word, as well as
+   related terms (i.e., both fish and fishing would be returned).
 
 .. Warning::
 
@@ -336,7 +336,7 @@ Description:
 
 .. Warning::
 
-   This preference assumes that XSLT stylesheets are used, as set in the
+   This system preference assumes that XSLT stylesheets are used, as set in the
    :ref:`OPACXSLTDetailsDisplay` or :ref:`XSLTDetailsDisplay` system
    preferences.
 
@@ -367,12 +367,12 @@ Description:
 -  When TraceSubjectSubdivisions is set to 'Include', if you click on a
    subject with subdivisions (subfields other than 'a') they will be
    searched along with the subject heading (subfield 'a'). To have only
-   the subject heading (subfield 'a') searched, set this preference to
+   the subject heading (subfield 'a') searched, set this system preference to
    "Don't include."
 
 .. Warning::
 
-   This preference assumes that XSLT stylesheets are used, as set in the
+   This system preference assumes that XSLT stylesheets are used, as set in the
    :ref:`OPACXSLTDetailsDisplay` or :ref:`XSLTDetailsDisplay` system
    preferences.
 
@@ -410,10 +410,8 @@ Results Display
 BiblioItemtypeInfo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ Koha record level itemtype info on detail and result pages in the 
-OPAC and staff interface. This info also displays if the 
-:ref:`item-level\_itypes <item-level_itypes-label>` system preference is set 
-to bibliographic record.
+Asks: \_\_\_ Koha record-level itemtype info on detail and result pages in the
+OPAC and staff interface.
 
 Default: Don't show
 
@@ -425,9 +423,12 @@ Values:
 
 Description:
 
--  If enabled, the name and icon for the record item type (942c) will be
-   displayed on the record detail and search result pages in both the OPAC and
-   staff interface.
+-  If enabled, the icons for the record item type (942$c) will be displayed on
+   the record detail and search result pages in both the OPAC and staff interface.
+
+-  This information also displays if the
+   :ref:`item-level\_itypes <item-level_itypes-label>` system preference is set
+   to bibliographic record.
 
 .. _defaultsortfield-and-defaultsortorder-label:
 
@@ -497,7 +498,7 @@ Values:
 
 Description:
 
--  This preference lets you decide if you show how many times a
+-  This system preference lets you decide if you show how many times a
    :ref:`facet<search-results-facets-label>` is used in your search results in
    the OPAC and the staff interface.
 
@@ -529,7 +530,7 @@ Values:
 
 Description:
 
--  This preference controls the libraries facet that displays on the
+-  This system preference controls the 'libraries' facet that displays on the
    :ref:`search results page<search-results-facets-label>` in the staff
    interface and the OPAC. The value selected here will determine
    which libraries show in the facets when a search is run.
@@ -547,7 +548,7 @@ Description:
 
 -  In the OPAC and the staff interface, facets are cut off at 20 characters by 
    default. Depending on the layout this may be too many or too few letters. 
-   This preference lets you decide what number is best for your library's 
+   This system preference lets you decide what number is best for your library's
    design.
 
 .. Warning::
@@ -566,7 +567,7 @@ Default: 20
 
 Description:
 
--  This preference allows you to control how many possible limits show
+-  This system preference allows you to control how many possible limits show
    under each heading (Author, Series, Topics, etc) in the
    :ref:`facets<search-results-facets-label>` in the staff interface and OPAC.
 
@@ -605,7 +606,7 @@ Default: 20
 
 Description:
 
--  This preference will let you set how many items are displayed for each
+-  This system preference will let you set how many items are displayed for each
    record in the :ref:`search results<search-results-label>` in the staff
    interface.
 
@@ -621,9 +622,9 @@ Default: 20
 Description:
 
 -  By default, Koha only bases :ref:`facets<search-results-facets-label>` on the
-   first twenty :ref:`search results<search-results-label>`. This preference
-   lets you tell Koha to base the facet descriptions and numbers on any number
-   of search results returned.
+   first twenty :ref:`search results<search-results-label>`. This system
+   preference lets you tell Koha to base the facet descriptions and numbers on
+   any number of search results returned.
 
 .. Warning::
 
@@ -739,7 +740,7 @@ OPACdefaultSortOrder
 
 Description:
 
--  These preferences set the default sort field and sort order for
+-  These system preferences set the default sort field and sort order for
    searches on the OPAC. Regardless of your choice, the other sort
    options are still available in the drop down list on the advanced
    search page.
@@ -878,10 +879,10 @@ Values:
 
 Descriptions:
 
--  With this preference set to 'search' you'll be able to search for ISBNs
-   even if there are dashes or spaces in the field. For example, if you search
-   for 9781843345855 but the ISBN was cataloged as 978-1843345855, you'll
-   still be able to find it if this preference is set to 'search'.
+-  With this system preference set to search you'll be able to search for ISBNs
+   even if there are dashes or spaces in the field. So if you search for
+   9781843345855 but the ISBN was cataloged as 978-1843345855 you'll
+   still be able to find it if this system preference is set to 'search'.
 
 .. _unimarcauthorsfacetsseparator-label:
 
@@ -913,7 +914,7 @@ Asks: Limit the languages listed in the advanced search drop-down to the
 
 Description:
 
--  This preference will allow you to decide which languages show in the
+-  This system preference will allow you to decide which languages show in the
    drop down menu on the
    :ref:`advanced search page<advanced-search-date-lang-limits-label>` in the
    OPAC and the staff interface.
@@ -940,7 +941,7 @@ Description:
    filters on one or all of the following: item types (itemtypes), collection
    codes (ccode) and shelving location (loc).
 
-|advancedsearch-itypetabs|
+   |advancedsearch-itypetabs|
 
 -  Separate multiple values with a pipe (\|). For example, enter itemtypes\|loc
    to allow to limit searches on item type and shelving location.

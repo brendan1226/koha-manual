@@ -1,4 +1,4 @@
-.. include:: images.rst
+bibliographic recordstaff interface.. include:: images.rst
 
 .. _opac-system-preferences-label:
 
@@ -142,7 +142,7 @@ BiblioDefaultView
 
 Default: in simple form
 
-Asks: By default, show bib records \_\_\_
+Asks: By default, show bibliographic records \_\_\_
 
 Values:
 
@@ -156,7 +156,7 @@ Values:
 
 Description:
 
--  This preference determines the level of bibliographic detail that the
+-  This system preference determines the level of bibliographic detail that the
    patron will see on the OPAC detail page. The simple form displays the
    graphical interface; MARC format displays the MARC21 cataloging view;
    ISBD displays the ISBD (International Standard Bibliographic
@@ -280,7 +280,7 @@ HighlightOwnItemsOnOPAC Values:
 
 HighlightOwnItemsOnOPACWhich Values:
 
--  OPAC's branch based via the URL
+-  OPAC's library based via the URL
 
    -  The library is chosen based on the Apache environment variable
       BRANCHCODE. For example, this could be added to the OPAC section
@@ -294,7 +294,7 @@ HighlightOwnItemsOnOPACWhich Values:
 
     **Important**
 
-    This preference will only effect sites that are not using an XSLT
+    This system preference will only effect sites that are not using an XSLT
     stylesheet. XSLT stylesheets are defined in the
     :ref:`OPACXSLTResultsDisplay` and
     :ref:`OPACXSLTDetailsDisplay` preferences.
@@ -380,12 +380,12 @@ Asks: The OPAC is located at \_\_\_
 
 Description:
 
--  This preference is looking for the URL of your public catalog (OPAC)
+-  This system preference is looking for the URL of your public catalog (OPAC)
    with the http:// in front of it (enter http://www.mycatalog.com
    instead of www.mycatalog.com). Once it is filled in Koha will use it
    to generate permanent links in your RSS feeds, for your social
-   network share buttons and in your staff client when generating links
-   to bib records in the OPAC.
+   network share buttons and in your staff interface when generating links
+   to bibliographic records in the OPAC.
 
     **Important**
 
@@ -401,7 +401,7 @@ Description:
     **Important**
 
     This must be filled in with the URL of your public catalog to show
-    'OPAC View' links from bib records in the staff client:
+    'OPAC View' links from bibliographic records in the staff interface:
 
 |image67|
 
@@ -519,7 +519,7 @@ page: \_\_\_
 
 Description:
 
--  In the OPAC on the right of each bib record there is a menu that
+-  In the OPAC on the right of each bibliographic record there is a menu that
    allows for saving the record in various formats. This patch will
    allow you to define which options are in the pull down menu.
    Available options are: BIBTEX (bibtex), Dublin Core (dc), MARCXML
@@ -640,7 +640,7 @@ Values:
 Description:
 
 -  If you have the :ref:`opaclanguagesdisplay`
-   preference set to display language options in the public catlaog,
+   preference set to display language options in the public catalog,
    then this preference will allow you to control where the language
    selector shows. You can choose to show it only on the top or bottom
    or in both places.
@@ -739,7 +739,7 @@ the OPAC itself.
 
 Description:
 
--  This preference allows the system administrator to turn off the OPAC
+-  This system preference allows the system administrator to turn off the OPAC
    during maintenance and display a message to users. When this
    preference is switched to "Show" the OPAC is not usable. The text of
    this message is not editable at this time.
@@ -766,7 +766,7 @@ Asks: Show the following HTML when OpacMaintenance is enabled
 
 Descritpion:
 
--  This preference will allow you to set the text the OPAC displays when
+-  This system preference will allow you to set the text the OPAC displays when
    the :ref:`OpacMaintenance` preference is set to
    'Show.^
 
@@ -777,13 +777,13 @@ OpacMaxItemsToDisplay
 
 Default: 50
 
-Asks: Display up to \_\_\_ items on the biblio detail page
+Asks: Display up to \_\_\_ items on the bibliographic record detail page
 
 Description:
 
--  This preference will help with slow load times on the bibliographic
+-  This system preference will help with slow load times on the bibliographic
    detail pages by limiting the number of items to display by default.
-   If the biblio has more items than this, a link is displayed instead
+   If the bibliographic record has more items than this, a link is displayed instead
    that allows the user to choose to display all items.
 
 .. _opacmetadescription-label:
@@ -795,7 +795,7 @@ Asks: This description will show in search engine results (160 characters).
 
 Description:
 
--  This preference adds functionality to add a meta description tag with content (up to 160 characters). 
+-  This system preference adds functionality to add a meta description tag with content (up to 160 characters).
    This is used by search engines to add a description to the library in search results.
 
 .. _opacMoreSearches-label:
@@ -808,12 +808,12 @@ with the following HTML (leave blank to disable)
 
 Description:
 
--  This preference allows you to add more links/searches under the search box at the
+-  This system preference allows you to add more links/searches under the search box at the
    top of the OPAC.  By default (and depending on system preferences) there is a link for Advanced Search, 
    Course reserves, Authority search, and Tag cloud.  Any new searches will be added to the left of the already 
    present links.
 
-An example of the HTML that ould be added to this system preference:
+An example of the HTML that would be added to this system preference:
 
 -   <a href="Koha-community.org">Koha Community</a>
 
@@ -857,7 +857,7 @@ Asks: Note to display on the patron summary page.
 
 Description:
 
--  This preference will display text above the patron's summary and
+-  This system preference will display text above the patron's summary and
    below the welcome message when the patron logs in to the OPAC and
    view their 'your summary' tab.
 
@@ -901,23 +901,23 @@ Description:
 OpacNoItemTypeImages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Show itemtype icons in the OPAC: \_\_\_
+Asks: \_\_\_ itemtype icons in the OPAC.
 
-Default: Yes
+Default: Show
 
 Values:
 
--  Yes
+-  Don't show
 
--  No
+-  Show
 
 Description: 
 
--  This preference allows the system administrator to determine if users will 
-   be able to set and see an item type icon in the catalog in the staff interface. 
+-  This system preference allows the system administrator to determine if users will
+   be able to set and see an item type icon in the catalog in the OPAC.
 
 -  If images of item types are disabled, text labels for item types will still 
-   appear in the staff interface.
+   appear in the OPAC.
 
 -  The :ref:`noItemTypeImages` system preference is used to show or hide the 
    itemtype images in the staff interface.
@@ -960,8 +960,8 @@ Values:
 
 Description:
 
--  This preference controls whether a short audio clip is available to play 
-   when musical incipits are added to the detailed view of a bibliographic 
+-  This system preference controls whether a short audio clip is available to play
+   when musical inscripts are added to the detailed view of a bibliographic
    record.
    
     **Note**
@@ -987,7 +987,7 @@ Values:
 
 Description:
 
--  This preference determines if your OPAC is accessible and searchable
+-  This system preference determines if your OPAC is accessible and searchable
    by anyone or only by members of the library. If set to 'Don't enable'
    only members who are logged into the OPAC can search. Most libraries
    will leave this setting at its default of 'Enable' to allow their
@@ -1070,7 +1070,7 @@ OpacSeparateHoldingsBranch values:
 
 Description:
 
--  This preference lets you decide if you would like to have the holding
+-  This system preference lets you decide if you would like to have the holding
    information on the bibliographic detail page in the OPAC split in to
    multiple tabs. The default is to show all holdings on one tab.
 
@@ -1094,7 +1094,7 @@ Values:
 
 Description:
 
--  This preference allows all patrons to see who has the item checked
+-  This system preference allows all patrons to see who has the item checked
    out if it is checked out. In small corporate libraries (where the
    OPAC is behind a firewall and not publicly available) this can be
    helpful so coworkers can just contact the patron with the book
@@ -1122,7 +1122,7 @@ Values:
 
 Description:
 
--  This preference allows you to choose the type of hold information to
+-  This system preference allows you to choose the type of hold information to
    make available to patrons when logged in to their account on the OPAC.  If
    you select to include hold priority information the list of holds will
    initially be sorted by priority.
@@ -1144,8 +1144,8 @@ Values:
 
 Description:
 
--  This preference allows musical incipits to be displayed in the detailed 
-   view of a bibliographic record on the OPAC.  MARC data for the incipit is 
+-  This system preference allows musical inscripts to be displayed in the detailed
+   view of a bibliographic record on the OPAC.  MARC data for the inscripts is
    added to the 031 MARC21 tag of the record.  Audio clips can also be displayed 
    if the :ref:`OPACPlayMusicalInscripts` preference set to 'Play'.
 
@@ -1197,10 +1197,10 @@ Description:
 
 -  When patrons search your authority file via the OPAC they will see
    all authorities in your system even if you don't have them linked to
-   any bibliographic records. This preference lets you determine what
+   any bibliographic records. This system preference lets you determine what
    the default behavior is when searching authorities via the OPAC. If
    you choose 'Do not show' it will only show patrons authority records
-   that are linked to bib records in the search results. Otherwise the
+   that are linked to bibliographic records in the search results. Otherwise the
    system will show all authority records even if they aren't linked to
    records.
 
@@ -1316,7 +1316,7 @@ Values:
 
 Description:
 
--  This preference determines if URLs in the OPAC will open in a new
+-  This system preference determines if URLs in the OPAC will open in a new
    window or not. When clicking on a link in the OPAC, a patron does not
    need to worry about navigating away from their search results.
 
@@ -1354,7 +1354,7 @@ Asks: Include the following JavaScript on all pages in the OPAC
 
 Description:
 
--  This preference allows the administrator to enter JavaScript or
+-  This system preference allows the administrator to enter JavaScript or
    JQuery that will be embedded across all pages of the OPAC.
    Administrators may use this preference to customize some of the
    interactive sections of Koha, customizing the text for the login
@@ -1407,7 +1407,7 @@ Values:
 Description:
 
 -  XSLT stylesheets allow for the customization of the details shows on
-   the screen when viewing a bibliographic record. This preference will allow you
+   the screen when viewing a bibliographic record. This system preference will allow you
    either use the default look that comes with Koha or design your own
    stylesheet.
 
@@ -1462,7 +1462,7 @@ Values:
 Description:
 
 -  XSLT stylesheets allow for the customization of the details shows on
-   the screen when viewing lists. This preference will
+   the screen when viewing lists. This system preference will
    allow you either use the default look that comes with Koha or design
    your own stylesheet.
 
@@ -1515,7 +1515,7 @@ Values:
 Description:
 
 -  XSLT stylesheets allow for the customization of the details shows on
-   the screen when viewing the search results. This preference will
+   the screen when viewing the search results. This system preference will
    allow you either use the default look that comes with Koha or design
    your own stylesheet.
 
@@ -1589,31 +1589,39 @@ Description:
 -  By default the RSS feed that is automatically generated for every
    search results page will list 50 items. This can sometimes be too
    much for some RSS feed readers and for some people this isn't enough.
-   This preference allows you to adjust this number to show the best
+   This system preference allows you to adjust this number to show the best
    number of results for your patrons.
 
 .. _opacacquisitiondetails-label:
 
 OPACAcquisitionDetails
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't display
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the acquisition details on OPAC detail pages.
 
+Default: Don't show
+
 Values:
 
--  Display
+-  Don't show
 
-    |image1194|
-
--  Don't display
+-  Show
 
 Description:
 
--  This preference shows the patrons how many items are on order in the
-   Holdings tab if you have the :ref:`AcqCreateItem` set
-   to 'cataloging the record'
+-  If set to 'Show' this preference shows patrons how many items are on order
+   in the Holdings tab if the basket is set to create items when 'cataloging
+   the record'.
+
+   |OPACAcquisitionDetails|
+
+   .. Note::
+
+      This does not work if items are created when 'receiving the order'. In
+      that case, it will only show that there are no physical items.
+
+-  If set to "Don't show", the holdings tab will only say "No physical items for
+   this record".
 
 .. _opacauthorities-label:
 
@@ -1626,7 +1634,7 @@ Asks: \_\_\_ patrons to search your authority records.
 
 Description:
 
--  This preference displays the link on the OPAC for the authority
+-  This system preference displays the link on the OPAC for the authority
    search. By setting the preference to "Allow" patrons can use this
    search link of the OPAC.
 
@@ -1658,7 +1666,7 @@ Values:
 
 Description:
 
--  This preference allows the user to temporarily save a list of items
+-  This system preference allows the user to temporarily save a list of items
    found on the catalog. By using the book bag, or cart, the user can
    print out or email a list of items found. The user does not need to
    be logged in. This list is temporary and will be emptied, or cleared,
@@ -1671,7 +1679,7 @@ OpacBrowser
 
     **Important**
 
-    This preference only applies to installations using UNIMARC at this time.
+    This system preference only applies to installations using UNIMARC at this time.
 
 Default: Don't allow
 
@@ -1708,7 +1716,7 @@ Values:
 
 Description:
 
--  This preference will control the option to return to your results
+-  This system preference will control the option to return to your results
    and/or browse them from the detail page in the OPAC.
 
 .. _opaccloud-label:
@@ -1718,7 +1726,7 @@ OpacCloud
 
     **Important**
 
-    This preference only applies to French systems at this time.
+    This system preference only applies to French systems at this time.
 
 Default: Don't show
 
@@ -1841,17 +1849,28 @@ Description:
 .. _opacnewslibraryselect-label:
 
 OpacNewsLibrarySelect
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't display
+Asks: \_\_\_ a library selection list for news items in the OPAC.
 
-Asks: \_\_\_ a branch selection list for news items in the OPAC.
+Default: Don't show
 
 Values:
 
--  Don't display
+-  Don't show
 
--  Display
+-  Show
+
+Description:
+
+-  If set to 'Show' a dropdown menu will be displayed above the news in the
+   OPAC so that patrons can choose which library they want to see the news from.
+
+   |OpacNewsLibrarySelect|
+
+-  If set to "Don't show", unlogged OPAC users will only see system-wide news
+   (news set to 'All libraries') and logged in users will see news for their
+   home library and system-wide news.
 
 .. _opacpasswordchange-label:
 
@@ -1892,46 +1911,38 @@ Values:
 Description:
 
 -  If :ref:`patronimages` is set to allow the upload of
-   patron images via the staff client, then setting this preference to
+   patron images via the staff interface, then setting this preference to
    'show' will show the patron what image you have on file for them when
    they view their personal information on their account in the OPAC.
 
 .. _opacpopupauthorssearch-label:
 
 OPACPopupAuthorsSearch
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't display
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the list of authors/subjects in a popup for a combined
 search on OPAC detail pages.
 
+Default: Don't show
+
 Values:
 
--  Display
+-  Don't show
 
-   Subject search pop up
-
-   -  **Important**
-
-          This will only display the pop up if you are not using an XSLT
-          stylesheet. Review your
-          :ref:`OPACXSLTDetailsDisplay` to find
-          out what stylesheet you're using.
-
--  Don't display
-
-   -  Authors and subjects will display as search links instead of pop
-      up menus.
+-  Show
 
 Description:
 
--  If this preference is set to 'Display' then clicking a subject or
-   author from the details page in the OPAC will present the searcher
-   with a pop up box. From this box you can check off any of the
+-  If this preference is set to 'Show', clicking a subject or
+   author from the details page in the OPAC will present the patron
+   with a pop up box. From this box they can check any of the
    subjects or authors listed and search them all at once by clicking
-   'Search' at the bottom of the pop up. The default behavior is for
-   Koha to search just the clicked author or subject.
+   'Search' at the bottom of the pop up.
+
+   |OPACPopupAuthorsSearch|
+
+-  If this preference is set to "Don't show", the default behavior, Koha will
+   search just the clicked author or subject.
 
 .. _opacreportproblem-label:
 
@@ -1984,7 +1995,7 @@ Values:
 
 Description:
 
--  This preference controls whether you present users of the public
+-  This system preference controls whether you present users of the public
    catalog with a 'Forgot your password' link or not. Learn more in the
    :ref:`OPAC section <resetting-your-password-label>` of this manual.
 
@@ -2010,7 +2021,7 @@ Values:
 
 Description:
 
--  This preference allows the administrator to choose to show the "Most
+-  This system preference allows the administrator to choose to show the "Most
    Popular" link at the top of the OPAC under the search box. The "Most
    Popular" page shows the top circulated items in the library, as
    determined by the number of times a title has been circulated. This
@@ -2145,39 +2156,43 @@ Description:
 
 -  If you would like to protect your patron's privacy in the OPAC you
    can choose to hide their names or parts of their names from any of
-   the comments they leave on bib records in your system.
-   :ref:`OPACComments` needs to be set to 'Allow' for this to
-   preference to come in to play
+   the comments they leave on bibliographic records in your system.
+   :ref:`OPACComments` needs to be set to 'Allow' for this system preference
+   to come in to play
 
 .. _showreviewerphoto-label:
 
 ShowReviewerPhoto
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ reviewer's avatar beside comments in OPAC.
 
 Default: Show
 
-Asks: \_\_\_ reviewer's photo beside comments in OPAC.
-
 Values:
 
--  Hide
+-  Don't show
 
 -  Show
-
-   -  :ref:`OPACComments` needs to be set to 'Allow' and
-      :ref:`ShowReviewer` needs to be set to 'Show' for
-      this to preference to come in to play
-
-      |image101|
 
 Description:
 
 -  This system preference allows libraries to show avatars next to
-   patron's comments in the OPAC. These avatars are pulled from the
-   `Libravatar <https://www.libravatar.org>`__ library, an open source
-   powered product that allows Internet users to choose a small icon to
-   display next to their name on various different websites. The library
-   has no control over the images the patron chooses to display.
+   patron's comments in the OPAC.
+
+   |ShowReviewerPhoto|
+
+-  These avatars are pulled from the `Libravatar <https://www.libravatar.org>`_
+   library, an open source powered product that allows Internet users to choose
+   a small icon to display next to their name on various different websites.
+
+-  The library itself has no control over the images the patron chooses to
+   display.
+
+.. Note::
+
+   This system preference requires that :ref:`OPACComments` be set to 'Allow' and
+   :ref:`ShowReviewer` be set to 'Show' to have any effect.
 
 .. _socialnetworks-label:
 
@@ -2202,7 +2217,7 @@ Options:
 
 Description:
 
--  This preference will enable a line of social network share buttons
+-  This system preference will enable a line of social network share buttons
    below the right hand column on the detail pages of records in the
    OPAC.
 
@@ -2269,7 +2284,7 @@ PayPalSandboxMode values:
 
 Description:
 
--  This preference will allow you to accept credit card payments via the
+-  This system preference will allow you to accept credit card payments via the
    OPAC for fines via PayPal. You will need to set up your PayPal
    account and it is recommended that you run tests before using this in
    production.
@@ -2291,7 +2306,7 @@ Asks: The patron should see the charge description as \_\_\_
 
 Description
 
--  This preference controls what the patron will see on their PayPal
+-  This system preference controls what the patron will see on their PayPal
    account/bank account for this charge.
 
 .. _paypalpwd-label:
@@ -2359,8 +2374,8 @@ Values:
 
 Description:
 
--  This preference lets you set a default value for how Koha handles
-   permissions for patrons who are expired. This preference can be
+-  This system preference lets you set a default value for how Koha handles
+   permissions for patrons who are expired. This system preference can be
    overwritten by the setting on :ref:`individual patron
    categories <patron-categories-label>`.
 
@@ -2416,7 +2431,7 @@ Description:
 
     **Important**
 
-    This preference will only be taken in to account if you have
+    This system preference will only be taken in to account if you have
     :ref:`virtualshelves` set to 'Allow'
 
 .. _opacallowsharingprivatelists-label:
@@ -2479,7 +2494,7 @@ Values:
 
 Description:
 
--  This preference controls whether the :ref:`OPACFineNoRenewals` function uses
+-  This system preference controls whether the :ref:`OPACFineNoRenewals` function uses
    the account balance (which combines outstanding credits and debits) or
    account amount outstanding (which excludes any credits) to make the calculation.
 
@@ -2513,7 +2528,7 @@ Description:
    Will block items with an itype code of 07 or 10 as well as items that
    have a shelving location of STAFF or ISO.
 
-.. Warning ::
+.. Warning::
 
    Requires YAML syntax to work
 
@@ -2524,7 +2539,7 @@ Description:
    -  Make sure there IS a space between the colon and the value
 
    -  If there are more than one values for the same field, put them in
-      square brakets, separated by comma and space
+      square brackets, separated by comma and space
 
    -  Make sure each pair is on its own line
 
@@ -2560,11 +2575,11 @@ Values:
 -  Don't allow
 
    -  Staff will still be able to renew items for patrons via the staff
-      client
+      interface
 
 Description:
 
--  This preference allows the administration to choose if patrons can
+-  This system preference allows the administration to choose if patrons can
    renew their checked out materials via their checked out history in
    the OPAC. It allows patrons to renew their materials without having
    to contact the library or having to return to the library.
@@ -2574,7 +2589,7 @@ Description:
 OpacRenewalBranch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: the branch the item was checked out from
+Default: the library the item was checked out from
 
 Asks: Use \_\_\_ as branchcode to store in the statistics table
 
@@ -2584,17 +2599,17 @@ Values:
 
 -  'OPACRenew'
 
--  the item's home branch
+-  the item's home library
 
--  the patron's home branch
+-  the patron's home library
 
--  the branch the item was checked out from
+-  the library the item was checked out from
 
 Description:
 
 -  This value is used in the statistics table to help with reporting.
    The statistics table in Koha keeps track of all checkouts and
-   renewals, this preference defines which branch is entered in to the
+   renewals, this preference defines which library is entered in to the
    table when a patron renews an item for themselves via the OPAC.
 
 .. _opacsuggestionmandatoryfields-label:
@@ -2622,7 +2637,7 @@ Values:
 
 -  Item type
 
--  Library or branch
+-  Library
 
 -  Note
 
@@ -2678,7 +2693,7 @@ Values:
 
    -  Searching the OPAC will show results from all libraries
 
-   -  If you're a one branch system, choose 'Don't limit'
+   -  If you're a one library system, choose 'Don't limit'
 
 -  Limit
 
@@ -2712,9 +2727,9 @@ Values:
 Description:
 
 -  By default staff can see checkouts to family members via the staff
-   client. This preference will allow guarantees (children) to grant
+   interface. This system preference will allow guarantees (children) to grant
    permission to guarantors (guardians) to view their current checkouts
-   via the public catalog. This preference requires that you allow
+   via the public catalog. This system preference requires that you allow
    patrons to choose their own privacy with the
    :ref:`OPACPrivacy` preference.
 
@@ -2958,8 +2973,8 @@ Description:
 
 -  If patrons are allowed to notify the library of changes to their
    account then staff will need to approve the changes via the staff
-   înterface. Notification of patron account requests will appear on the
-   dashaboard below the list of modules with other pending actions.
+   interface. Notification of patron account requests will appear on the
+   dashboard below the list of modules with other pending actions.
 
    |image97|
 
@@ -2988,7 +3003,7 @@ not appear on the patron self-modification screen: \_\_\_
 
 Description:
 
--  This preference allows you to define which fields patrons can edit if
+-  This system preference allows you to define which fields patrons can edit if
    you're allowing them to update their personal information via the
    public catalog with the :ref:`OPACPatronDetails`
    preference.
@@ -3042,7 +3057,7 @@ register via the OPAC ( HTML is allowed ):
 
 Description:
 
--  This preference takes any HTML you'd like to display on the page the
+-  This system preference takes any HTML you'd like to display on the page the
    patron sees after successfully registering for their library card.
 
 .. _patronselfregistrationborrowermandatoryfield-label:
@@ -3057,7 +3072,7 @@ Default: surname\|firstname
 
 Description:
 
--  This preference allows you to define what fields patrons must fill in
+-  This system preference allows you to define what fields patrons must fill in
    on their self registration form. If any of the required fields are
    blank Koha will not let the patron register.
 
@@ -3139,7 +3154,7 @@ Description:
 -  Enter in the patron :ref:`category code <patron-categories-label>` for the 
    category that all new patrons registered via the OPAC will be put in to.
 
-.. Warning ::
+.. Warning::
 
     Do not use a regular :ref:`patron category <patron-categories-label>` for 
     this, as any patron who has not completed the registration verification 
@@ -3149,7 +3164,7 @@ Description:
     :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay`, including regular 
     patrons who have not registered online.
 
-.. Warning ::
+.. Warning::
 
     Patrons registering via the OPAC will not need to be approved by a
     librarian. For this reason it is recommended that you set up a
@@ -3157,10 +3172,10 @@ Description:
     :ref:`circulation rights <circulation-and-fines-rules-label>`. That way, 
     patrons will have to come in to the library to verify their identity 
     before being given circulation rights at the library. Once the patron 
-    confirms their identiy, the library staff can change the category to one 
+    confirms their identity, the library staff can change the category to one
     with permissions to check items out and place holds.
 
-.. Warning ::
+.. Warning::
 
     If you leave this blank or enter in an invalid code, your patrons
     will still be able to register but will not be given a username.
@@ -3202,13 +3217,13 @@ Default: 0
 
 Description:
 
--  This preference links to the 
+-  This system preference links to the
    :ref:`cleanup\_database cron job <cron-clean-up-database-label>`. If that 
    cron is set to run nightly with the --del-exp-selfreg parameter, it will clean 
    up any registrations that have not been verified via email in the number of 
    days entered on this preference.
 
--  This preference is dependent on the :ref:`PatronSelfRegistrationVerifyByEmail`
+-  This system preference is dependent on the :ref:`PatronSelfRegistrationVerifyByEmail`
    system preference.
 
 .. _patronselfregistrationlibrarylist-label:
@@ -3221,7 +3236,7 @@ Asks: Enable the self registration for the following libraries: \_\_\_
 
 Description:
 
--  If only some libraries in your system are accepting self-registrated patrons, 
+-  If only some libraries in your system are accepting self-registered patrons,
    enter the list of :ref:`codes <libraries-label>` here and separate each with 
    a pipe (\|).
 
@@ -3234,19 +3249,19 @@ PatronSelfRegistrationPrefillForm
 
 Asks: \_\_\_ password and login form after a patron has self registered.
 
-Default: Display and prefill
+Default: Show and prefill
 
 Values:
 
--  Do not display and prefill
+-  Don't show and prefill
 
--  Display and prefill
+-  Show and prefill
 
 Description:
 
 -  This system preference is used to prefill (or not) the login form on the 
-   OPAC after self registration, so the patron doesn't have to type in the 
-   information.
+   OPAC after :ref:`self registration<opac-self-registration-label>`, so the
+   patron doesn't have to type in the information.
 
 .. _patronselfregistrationverifybyemail-label:
 
@@ -3310,7 +3325,7 @@ Values:
 
 Description:
 
--  This preference allows patrons to view what is located on the shelf
+-  This system preference allows patrons to view what is located on the shelf
    near the item they looked up. The shelf browser option appears on the
    details page to the right of each items' call number. Clicking the
    'Browse Shelf' link allows for a virtual shelf browsing experience
@@ -3352,7 +3367,7 @@ ShelfBrowserUsesHomeBranch
 
 Default: Use
 
-Asks: \_\_\_ the item home branch when finding items for the shelf
+Asks: \_\_\_ the item home library when finding items for the shelf
 browser.
 
 Values:
@@ -3363,8 +3378,8 @@ Values:
 
 Description:
 
--  If you have a multiple branch system you may want to make sure that
-   Koha takes into consideration what branch owns the books when
+-  If you have a multiple library system you may want to make sure that
+   Koha takes into consideration what library owns the books when
    populating the virtual shelf browser for accuracy.
 
 .. _shelfbrowseruseslocation-label:

@@ -397,7 +397,6 @@
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
 				:alt: The example above shown in the interface
 
-
 .. SYSTEM PREFERENCES
 
 .. |856imagemarc| image:: images/admin/globalprefs/856imagemarc.png
@@ -405,6 +404,21 @@
 
 .. |acqwarnonduplicateinvoice| image:: images/admin/globalprefs/acqwarnonduplicateinvoice.png
 				:alt: Screenshot of a warning message that says 'This invoice number has already been used. Would you like to receive on an existing invoice?' with an option to receive on the existing invoice or 'Create new invoice anyway'.
+
+.. |advancedMARCeditor-dontshow| image:: images/admin/globalprefs/advancedMARCeditor-dontshow.png
+				:alt: The basic editor in cataloging, only the field numbers and subfield codes are shown next to the fields and subfields.
+
+.. |AuthDisplayHierarchy| image:: images/admin/globalprefs/AuthDisplayHierarchy.png
+				:alt: In the authority record detail page in the staff interface, the broader and narrower terms are displayed in a tree
+
+.. |CircConfirmItemParts-dontrequire| image:: images/admin/globalprefs/CircConfirmItemParts-dontrequire.png
+				:alt: Message in a blue box 'Note about the accompanying materials: 2 DVD'
+
+.. |CircConfirmItemParts-require-checkout| image:: images/admin/globalprefs/CircConfirmItemParts-require-checkout.png
+				:alt: Alert in a yellow box asking to confirm checkout 'Please confirm checkout Please confirm that the accompanying materials are present: 2 DVD Yes, check out (Y) No, don't check out (N)'
+
+.. |CircConfirmItemParts-require-checkin| image:: images/admin/globalprefs/CircConfirmItemParts-require-checkin.png
+				:alt: Alert modal asking to confirm checkin 'Please confirm checkin Please confirm that the accompanying materials are present: 2 DVD Yes, check in (Y) No, don't check in (N)'
 
 .. |decreaseLoanHighHoldsDuration| image:: images/admin/globalprefs/decreaseLoanHighHoldsDuration.png
 				:alt: Alert message upon checkout that says "Please confirm checkout High demand item Loan period shortened to 7 days (due 08/04/2022). Check out anyway?"
@@ -421,14 +435,17 @@
 .. |DisplayOPACiconsXSLT| image:: images/admin/globalprefs/DisplayOPACiconsXSLT.png
 				:alt: Screenshot of the XSLT icons in the search results in the OPAC
 
-.. |CircConfirmItemParts-dontrequire| image:: images/admin/globalprefs/CircConfirmItemParts-dontrequire.png
-				:alt: Message in a blue box 'Note about the accompanying materials: 2 DVD'
+.. |hide_marc-dontshow-opac| image:: images/admin/globalprefs/hide_marc-dontshow-opac.png
+				:alt: The MARC view of a record in the OPAC, the MARC field numbers and indicator values are not displayed.
 
-.. |CircConfirmItemParts-require-checkout| image:: images/admin/globalprefs/CircConfirmItemParts-require-checkout.png
-				:alt: Alert in a yellow box asking to confirm checkout 'Please confirm checkout Please confirm that the accompanying materials are present: 2 DVD Yes, check out (Y) No, don't check out (N)'
+.. |hide_marc-dontshow-staff| image:: images/admin/globalprefs/hide_marc-dontshow-staff.png
+				:alt: The MARC view of a record in the staff interface, the MARC field numbers and indicator values are not displayed.
 
-.. |CircConfirmItemParts-require-checkin| image:: images/admin/globalprefs/CircConfirmItemParts-require-checkin.png
-				:alt: Alert modal asking to confirm checkin 'Please confirm checkin Please confirm that the accompanying materials are present: 2 DVD Yes, check in (Y) No, don't check in (N)'
+.. |hide_marc-show-opac| image:: images/admin/globalprefs/hide_marc-dontshow-opac.png
+				:alt: The MARC view of a record in the OPAC, the MARC field numbers and indicator values are displayed.
+
+.. |hide_marc-show-staff| image:: images/admin/globalprefs/hide_marc-dontshow-staff.png
+				:alt: The MARC view of a record in the staff interface, the MARC field numbers and indicator values are displayed.
 
 .. |IntranetCatalogSearchPulldown-hide| image:: images/admin/globalprefs/IntranetCatalogSearchPulldown-hide.png
 				:alt: The default look of the Search the catalog tab, without the index drop-down list
@@ -457,6 +474,9 @@
 .. |lastpatron| image:: images/admin/globalprefs/lastpatron.png
 				:alt: A small 'Last patron' button appears on the right side of the screen
 
+.. |OPACAcquisitionDetails| image:: images/admin/globalprefs/OPACAcquisitionDetails.png
+				:alt: The holdings tab in the OPAC only says 1 item is on order.
+
 .. |OPACDisplay856uAsImage-detail| image:: images/admin/globalprefs/OPACDisplay856uAsImage-detail.png
 				:alt: Detailed record page in the OPAC, one of the 856 field is displayed as an image in the record
 
@@ -465,6 +485,12 @@
 
 .. |OpacFavicon| image:: images/admin/globalprefs/OpacFavicon.png
 				:alt: A browser tab opened to the OPAC's main page, there is the little 'K' favicon followed by the page title 'Koha online catalog'
+
+.. |OpacNewsLibrarySelect| image:: images/admin/globalprefs/OpacNewsLibrarySelect.png
+				:alt: A dropdown menu labeled 'Display news for' allows the OPAC user to choose which library for which to see news
+
+.. |OPACPopupAuthorsSearch| image:: images/admin/globalprefs/OPACPopupAuthorsSearch.png
+				:alt: A pop up window with all the authors of a record in a list with checkboxes
 
 .. |opacSerialDefaultTab-colltab| image:: images/admin/globalprefs/opacSerialDefaultTab-colltab.png
 				:alt: Example of a Serial collection tab in the OPAC
@@ -477,7 +503,12 @@
 				
 .. |Reference_NFL_Statuses-Not-available| image:: images/admin/globalprefs/Reference_NFL_Statuses-Not-available.png
 				:alt: When the not for loan status is NOT in the Reference_NFL_Statuses list, it will appear as 'Not available' in the OPAC. The image shows a search result in the OPAC with one item 'Not available' (in red text)
-	
+
+.. |ShowReviewerPhoto| image:: images/admin/globalprefs/ShowReviewerPhoto.png
+				:alt: A comment in the 'Recent comments' section, showing the title and bibliographic information, the comment, the date of the comment, the reviewer's name and their picture
+
+.. |SpineLabelShowPrintOnBibDetails| image:: images/admin/globalprefs/SpineLabelShowPrintOnBibDetails.png
+				:alt: A holdings table in the catalog in the staff interface, the next to last column on the right is titled 'Spine label' and there is a 'Print button' label for each item in the table
 
 .. |StaffDetailItemSelection| image:: images/admin/globalprefs/StaffDetailItemSelection.png
 				:alt: Checkboxes are displayed next to every item in the holdings tab of a detailed bibliographic record
@@ -515,6 +546,9 @@
 .. CASH MANAGEMENT
 
 .. CATALOGING
+
+.. |catalogingform| image:: images/cataloging/catalogingform.png
+				:alt: Basic cataloging form
 
 .. |editauthority| image:: images/cataloging/editauthority.png
 				:alt: Authority editing form
@@ -554,6 +588,9 @@
 
 .. |ShowComponentRecordsStaffInterface| image:: images/cataloging/ShowComponentRecordsStaffInterface.png
 				:alt: Record with component records shown in the 'Component' tab, in the staff interface
+
+.. |uploadimage| image:: images/cataloging/uploadimage.png
+				:alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
 
 .. CIRCULATION
 
@@ -825,9 +862,11 @@
 .. |yourcheckouthistory| image:: images/opac/yourcheckouthistory.png
 				:alt: View of the patron's checkout history on the OPAC
 
+.. |yourcomment| image:: images/opac/yourcomment.png
+				:alt: The 'Comment' tab in the OPAC, show Your comment, the date of the comment, the comment itself, with an 'Edit' link and the patron's avatar
+
 .. |yoursummary| image:: images/opac/yoursummary.png
 				:alt: View of the account summary on the OPAC
-
 
 .. PATRONS
 
@@ -1233,17 +1272,11 @@
 .. |image10| image:: images/admin/globalprefs/Google/7creds.png
 .. |image11| image:: images/admin/globalprefs/Google/8oauth.png
 .. |image12| image:: images/admin/globalprefs/Google/7creds.png
-.. |image14| image:: images/admin/globalprefs/AuthDisplayHierarchy.png
-.. |image15| image:: images/admin/globalprefs/hide_marc-display.png
-.. |image16| image:: images/admin/globalprefs/hide_marc-dont.png
 .. |image17| image:: images/admin/globalprefs/LabelMARCView-do.png
 .. |image18| image:: images/admin/globalprefs/LabelMARCView-dont.png
 .. |image19| image:: images/admin/globalprefs/SeparateHoldings.png
-.. |image20| image:: images/admin/globalprefs/advancedMARCeditor-display.png
-.. |image21| image:: images/admin/globalprefs/advancedMARCeditor-dontdisplay.png
 .. |image22| image:: images/admin/globalprefs/AlternateHoldingsField.png
 .. |image23| image:: images/admin/globalprefs/item-level_itypes.png
-.. |image24| image:: images/admin/globalprefs/SpineLabelShowPrintOnBibDetails.png
 .. |image25| image:: images/admin/globalprefs/AgeRestrictionOverride.png
 .. |image26| image:: images/admin/globalprefs/AgeRestrictionMarker.png
 .. |image27| image:: images/admin/globalprefs/AllowTooManyOverride-yes.png
@@ -1298,7 +1331,6 @@
 .. |image98| image:: images/admin/globalprefs/OPACPatronDetails-approve.png
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
 .. |image100| image:: images/admin/globalprefs/topissues.png
-.. |image101| image:: images/admin/globalprefs/ShowReviewerPhoto.png
 .. |image102| image:: images/admin/globalprefs/SocialNetworks.png
 .. |image103| image:: images/admin/globalprefs/PatronSelfRegistration.png
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
@@ -1795,7 +1827,6 @@
 .. |image660| image:: images/cataloging/editrecord.png
 .. |image661| image:: images/cataloging/editingrecord.png
 .. |image662| image:: images/cataloging/replaceviaz39.png
-.. |image663| image:: images/cataloging/uploadimage.png
 .. |image664| image:: images/cataloging/createduplicate.png
 .. |image665| image:: images/cataloging/newduprecord.png
 .. |image666| image:: images/lists/mergeprimary.png
@@ -1813,7 +1844,6 @@
 .. |image678| image:: images/cataloging/additembuttons.png
 .. |image679| image:: images/cataloging/items.png
 .. |image680| image:: images/cataloging/items-withoutlabelprint.png
-.. |image681| image:: images/cataloging/items-withlabelprint.png
 .. |image682| image:: images/cataloging/items-activatefilters.png
 .. |image683| image:: images/cataloging/edititem.png
 .. |image684| image:: images/cataloging/edititemlink.png
@@ -1990,7 +2020,6 @@
 .. |image991| image:: images/opac/commentstab.png
 .. |image992| image:: images/opac/addcomment.png
 .. |image993| image:: images/opac/commentpending.png
-.. |image994| image:: images/opac/yourcomment.png
 .. |image995| image:: images/opac/commentby.png
 .. |image996| image:: images/opac/recentcomments.png
 .. |image997| image:: images/opac/zoteroaddressbar.png
@@ -2144,7 +2173,6 @@
 .. |image1177| image:: images/installer/redirect.png
 .. |image1178| image:: images/patrons/mycheckouts.png
 .. |image1179| image:: images/admin/globalprefs/Google/1project.png
-.. |image1180| image:: images/admin/globalprefs/AcquisitionDetails.png
 .. |image1183| image:: images/admin/globalprefs/RentalFeesCheckoutConfirmation.png
 .. |image1184| image:: images/admin/globalprefs/OnSiteCheckouts.png
 .. |image1185| image:: images/admin/globalprefs/SpecifyReturnDate.png
@@ -2152,7 +2180,6 @@
 .. |image1187| image:: images/admin/globalprefs/OpenLibrarySearch.png
 .. |image1192| image:: images/admin/globalprefs/OpacExportOptions.png
 .. |image1193| image:: images/admin/globalprefs/OPACMySummaryNote.png
-.. |image1194| image:: images/admin/globalprefs/OPACAcquisitionDetails.png
 .. |image1195| image:: images/admin/globalprefs/OpacResetPassword.png
 .. |image1196| image:: images/admin/globalprefs/AnonymousPatron.png
 .. |image1201| image:: images/admin/globalprefs/idref1.png
@@ -2322,7 +2349,6 @@
 .. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1449| image:: images/admin/accounting/addcashregister.png
 .. |image1450| image:: images/admin/accounting/cashregisters.png
-.. |image1452| image:: images/cataloging/catalogingform.png
 .. |image1453| image:: images/tools/labelcreator/layoutalt.png
 .. |image1454| image:: images/tools/labelcreator/layoutbar.png
 .. |image1455| image:: images/tools/labelcreator/layoutbarbib.png

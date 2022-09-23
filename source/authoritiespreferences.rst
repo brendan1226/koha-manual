@@ -16,26 +16,70 @@ General
 .. _authdisplayhierarchy-label:
 
 AuthDisplayHierarchy
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't display
+Asks: \_\_\_ broader term/narrower term hierarchies when viewing authorities.
 
-Asks: \_\_\_ broader term/narrower term hierarchies when viewing
-authorities.
+Default: Don't show
 
 Values:
 
--  Display
+-  Don't show
 
-   |image14|
-
--  Don't display
+-  Show
 
 Description:
 
--  If your authority records includes 5xx fields with linked references
-   to broader and/or narrower see also references this preference will
-   turn on a display of those authorities at the top of the record.
+-  When set to 'Show' broader and narrower 'See also' references will be
+   displayed in a tree at the top of the record in both the staff interface
+   and the OPAC.
+
+   |AuthDisplayHierarchy|
+
+-  For MARC21, in order for this display to appear, the records must have 5XX
+   with the relationship code in $w and the authority number (authid) in $9.
+
+   .. Note::
+
+      The relationship codes in $w can be found on the Library of Congress
+      website under `Tracings and references-General information <https://www.loc.gov/marc/authority/adtracing.html>`_
+
+      g - Broader term
+
+      h - Narrower term
+
+   For example, the records in the above screenshot have the following
+   information::
+
+     Authority #3
+     001  3
+     151  $a Germany
+     551  $w h
+          $a Baden-Württemberg (Germany)
+          $9 4
+
+     Authority #4
+     001  4
+     151  $a Baden-Württemberg (Germany)
+     551  $w g
+          $a Germany
+          $9 3
+     551  $w h
+          $a Konstanz (Germany)
+          $9 5
+
+     Authority #5
+     001  5
+     151  $a Konstanz (Germany)
+     551  $w g
+          $a Baden-Württemberg (Germany)
+          $9 4
+
+   .. Warning::
+
+     The relationships must be bidirectional, meaning the broader term must
+     reference the narrower term and the narrower term must reference the
+     broader term.
 
 .. _authoritycontrolledindicators-label:
 

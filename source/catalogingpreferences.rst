@@ -16,26 +16,26 @@ Display
 .. _acquisitiondetails-label:
 
 AcquisitionDetails
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Display
+Asks: \_\_\_ acquisition details on the bibliographic record detail page.
 
-Asks: \_\_\_ acquisition details on the biblio detail page.
+Default: Show
 
 Values:
 
--  Display
+-  Don't show
 
--  Don't display
+-  Show
 
 Description:
 
--  This preference controls whether a tab will show on the detail page
-   in the staff client that includes detailed acquisitions information
+-  This system preference controls whether a tab will show on the detail page
+   in the staff interface that includes detailed acquisitions information
    for the title. This tab will include links to order information
    stored in the acquisitions module.
 
-   |image1180|
+   |AcquisitionDetails|
 
 .. _authorityseparator-label:
 
@@ -73,22 +73,53 @@ Description:
 .. _hide-marc-label:
 
 hide\_marc
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Display
+Asks: \_\_\_ MARC tag numbers, subfield codes and indicators in MARC views.
 
-Asks: \_\_\_ MARC tag numbers, subfield codes and indicators in MARC
-views.
+Default: Show
 
 Values:
 
--  Display -- shows the tag numbers on the cataloging interface
+-  Don't show
 
-   |image15|
+-  Show
 
--  Don't display -- shows just descriptive text when cataloging
+Description:
 
-   |image16|
+-  This system preference can be used to hide the MARC tag numbers and
+   indicators in the staff interface and OPAC MARC views.
+
+-  When set to 'Show', the MARC view of a bibliographic record will display the
+   MARC field numbers and indicators.
+
+   In the MARC view of the staff interface:
+
+   |hide_marc-show-staff|
+
+   In the MARC view of the OPAC:
+
+   |hide_marc-show-opac|
+
+-  When set to "Don't show", the MARC view of a bibliographic record will only
+   display the field name.
+
+   In the MARC view of the staff interface:
+
+   |hide_marc-dontshow-staff|
+
+   In the MARC view of the OPAC:
+
+   |hide_marc-dontshow-opac|
+
+.. Note::
+
+   Contrary to the description, the subfield codes are not affected by this
+   system preference.
+
+.. Note::
+
+   This system preference only affects the bibliographic record display.
 
 .. _intranetbibliodefaultview-label:
 
@@ -97,27 +128,27 @@ IntranetBiblioDefaultView
 
 Default: ISBD form
 
-Asks: By default, display biblio records in \_\_\_
+Asks: By default, display bibliographic records in \_\_\_
 
 Values:
 
--  ISBD form -- displays records in the staff client in the old card
+-  ISBD form -- displays records in the staff interface in the old card
    catalog format
 
    -  See :ref:`ISBD` preference for more information
 
--  Labelled MARC form -- displays records in the staff client in MARC
+-  Labelled MARC form -- displays records in the staff interface in MARC
    with text labels to explain the different fields
 
--  MARC form -- displays records in the staff client in MARC
+-  MARC form -- displays records in the staff interface in MARC
 
--  normal form -- visual display in the staff client (for the average
+-  normal form -- visual display in the staff interface (for the average
    person)
 
 Description:
 
 -  This setting determines the bibliographic record display when
-   searching the catalog on the staff client. This setting does not
+   searching the catalog on the staff interface. This setting does not
    affect the display in the OPAC which is changed using the
    :ref:`BiblioDefaultView` preference under the OPAC
    preference tab. This setting changes the look of the record when
@@ -177,7 +208,7 @@ Asks: Use \_\_\_ as the URL for MARC field documentation. Possible substitutions
 
 Description:
 
--  This preference lets you choose the source of the MARC documentation available through the "?" next to MARC fields.
+-  This system preference lets you choose the source of the MARC documentation available through the "?" next to MARC fields.
 
 .. _mergereportfields-label:
 
@@ -211,7 +242,7 @@ details).
 
 Description:
 
--  This preference lets you define which of your note fields are hidden
+-  This system preference lets you define which of your note fields are hidden
    from the title notes (OPAC) and descriptions (Staff) tabs. Enter the
    values as a comma separated list. For example to hide the local note
    and the bibliography note in MARC21 enter 504, 590.
@@ -241,7 +272,7 @@ Values:
 
 Description:
 
--  This preference controls hiding of bibliographic records in the OPAC. Enter 
+-  This system preference controls hiding of bibliographic records in the OPAC. Enter
    "1" in the field mapped to the suppress index (942$n in MARC21, no official 
    field in UNIMARC) in each bibliographic record you want to hide from
    the OPAC. The indexer then hides it from display in OPAC but will still 
@@ -307,7 +338,7 @@ Default: an explanatory page ('This record is blocked')
 
 Description:
 
--  This preference lets you decide what the patrons will see in the OPAC when 
+-  This system preference lets you decide what the patrons will see in the OPAC when
    a record is suppressed. You can either show the patron a 404 error page or 
    an explanatory page when they try to see a suppressed record. You can change 
    the message of the explanatory page with the 
@@ -502,8 +533,8 @@ SeparateHoldingsBranch values:
 
 Description:
 
--  This preference lets you decide if you would like to have the holding
-   information on the bibliographic detail page in the staff client
+-  This system preference lets you decide if you would like to have the holding
+   information on the bibliographic detail page in the staff interface
    split in to multiple tabs. The default is to show all holdings on one
    tab.
 
@@ -676,7 +707,7 @@ Asks: Display the MARC field/subfields \_\_\_ in the 'Additional fields' column 
 
 Description:
 
--  This preference lets you define additional fields and subfields to display on the Z39.50 result list.
+-  This system preference lets you define additional fields and subfields to display on the Z39.50 result list.
 
 .. _aggressivematchonisbn-label:
 
@@ -698,7 +729,7 @@ Values:
 
 Description:
 
--  This preference allows you to choose to alter the ISBN matching rule
+-  This system preference allows you to choose to alter the ISBN matching rule
    used when staging records for import to be more aggressive. This
    means that all text will be stripped from the ISBN field so that a
    pure number match is possible. If this preference is set to "Don't"
@@ -723,26 +754,32 @@ Interface
 .. _advancedmarceditor-label:
 
 advancedMARCeditor
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't display
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ descriptions of fields and subfields in the MARC editor.
 
-Description:
-
--  This preference determines whether or not MARC field names will be
-   present when editing or creating MARC records.
+Default: Show
 
 Values:
 
--  Display
+-  Don't show
 
-   |image20|
+-  Show
 
--  Don't display
+Description:
 
-   |image21|
+-  This system preference determines whether or not MARC field names will be
+   present when editing or creating MARC records.
+
+-  When set to 'Show', the field and subfield names appear next to the field
+   and subfield numbers and codes.
+
+   |catalogingform|
+
+-  When set to "Don't show", only the field numbers and subfield codes are
+   displayed.
+
+   |advancedMARCeditor-dontshow|
 
 .. _defaultclassificationsource-label:
 
@@ -791,7 +828,7 @@ Values:
 
 Description:
 
--  This preference determines what is the default file name that is used when
+-  This system preference determines what is the default file name that is used when
    downloading a MARC record.
 
 -  Choosing 'bibliographic record number' will result in a file name like
@@ -803,24 +840,17 @@ Description:
 .. _easyanalyticalrecords-label:
 
 EasyAnalyticalRecords
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't Display
+Asks: \_\_\_ easy ways to create analytical record relationships.
 
-Asks: \_\_\_ easy ways to create analytical record relationships
+Default: Don't show
 
 Values:
 
--  Display
+-  Don't show
 
--  Don't Display
-
-    **Important**
-
-    If you decide to use this feature you'll want to make sure that your
-    :ref:`UseControlNumber` preference is set to "Don't
-    use" or else the "Show analytics" links in the staff client and the
-    OPAC will be broken.
+-  Show
 
 Description:
 
@@ -829,10 +859,16 @@ Description:
    cataloging, analytic entries may be made for chapters in books or
    special issues of articles in periodicals. In archival cataloging,
    analytic entries may be made for series or items within a collection.
-   This feature in Koha allows for an easy way of linking analytic
-   entries to the host records, and this system preference adds several
-   new menu options to the staff cataloging detail pages to allow that
-   to happen.
+   This feature in Koha allows for an :ref:`easy way of linking analytic
+   entries to the host records<easy-analytics-label>`, and this system
+   preference adds several new menu options to the staff cataloging detail
+   pages to allow that to happen.
+
+.. Warning::
+
+   If you decide to use this feature, make sure that the :ref:`UseControlNumber`
+   system preference is set to "Don't use". Otherwise, the "Show analytics"
+   links in the staff interface and the OPAC will be broken.
 
 .. _enableadvancedcatalogingeditor-label:
 
@@ -845,7 +881,7 @@ Asks: \_\_\_ the advanced cataloging editor.
 
 Description:
 
--  This preference will allow you to choose between a basic editor and a
+-  This system preference will allow you to choose between a basic editor and a
    advanced editor for cataloging.
 
     **Note**
@@ -933,7 +969,7 @@ Place of publication, production, or execution. \_\_\_.
 
 Description:
 
--  This preference will allow you to set the country code for your MARC21
+-  This system preference will allow you to set the country code for your MARC21
    008 field by default. If this is left empty it will default to
    United States (xxu). See the `MARC Code List for
    Countries <http://www.loc.gov/marc/countries/countries_code.html>`__
@@ -941,7 +977,7 @@ Description:
 
     **Note**
 
-    This preference won't have any effect if your records are in
+    This system preference won't have any effect if your records are in
     UNIMARC.
 
 .. _defaultlanguagefield008-label:
@@ -956,7 +992,7 @@ records \_\_\_.
 
 Description:
 
--  This preference will allow you to set the language for your MARC21
+-  This system preference will allow you to set the language for your MARC21
    008 field by default. If this is left empty it will default to
    English (eng). See the `MARC Code List for
    Languages <http://www.loc.gov/marc/languages/language_code.html>`__
@@ -964,7 +1000,7 @@ Description:
 
     **Note**
 
-    This preference won't have any effect if your records are in
+    This system preference won't have any effect if your records are in
     UNIMARC.
 
 .. _item-level_itypes-label:
@@ -979,17 +1015,17 @@ Asks: Use the item type of the \_\_\_ as the authoritative item type
 
 Values:
 
--  biblio record
+-  bibliographic record
 
 -  specific item
 
 Description:
 
--  This preference determines whether the item type Koha uses for
+-  This system preference determines whether the item type Koha uses for
    issuing rules will be an attribute of the bibliographic record or the
    item record. Most libraries refer to the item record for item types.
    It also determines if the item type icon appears on the OPAC search
-   results. If you have the preference set to 'biblio record' then Koha
+   results. If you have the preference set to 'bibliographic record' then Koha
    displays the item type icon on the search results to the left of the
    result info.
 
@@ -1042,7 +1078,7 @@ subfield \_\_\_ NOTE: Use a dollar sign between field and subfield like 123$a.
 
 Description:
 
--  This preference allows you to define which MARC subfields to use to
+-  This system preference allows you to define which MARC subfields to use to
    automatically save the details of the logged in user.  You can save details
    for the record creator and the most recent modifier.
 
@@ -1073,7 +1109,7 @@ Values:
 
 Description:
 
--  This preference defines global MARC style (MARC21, UNIMARC or
+-  This system preference defines global MARC style (MARC21, UNIMARC or
    NORMARC) used for encoding.
 
     **Important**
@@ -1104,7 +1140,7 @@ Directory <http://www.collectionscanada.gc.ca/illcandir-bin/illsear/l=0/c=1>`__.
 
     **Note**
 
-    This preference won't have any effect if your records are in
+    This system preference won't have any effect if your records are in
     UNIMARC.
 
 .. _newitemsdefaultlocation-label:
@@ -1142,7 +1178,7 @@ Values:
 
 Description:
 
--  This preference controls the behavior used when adding new items.
+-  This system preference controls the behavior used when adding new items.
    Using the options here you can choose to have your next new item
    prefill with the values used in the last item was added to save time
    typing values or to have the item form appear completely blank. Using
@@ -1166,7 +1202,7 @@ Examples:
 
 Description:
 
--  This preference lets you define what fields can be edited via the
+-  This system preference lets you define what fields can be edited via the
    :ref:`batch item modification tool <batch-item-modification-label>` if the
    items\_batchmod\_restricted permission is enabled.
 
@@ -1192,7 +1228,7 @@ Examples:
 
 Description:
 
--  This preference lets you define what fields can be edited via
+-  This system preference lets you define what fields can be edited via
    cataloging if the
    `edit\_items\_restricted <#edit_items_restricted>`__ permission is
    enabled
@@ -1243,8 +1279,8 @@ to the correct author tags when importing a record using Z39.50.
 
 Description for z3950NormalizeAuthor:
 
--  This preference allows for 'Personal Name Authorities' to replace
-   authors as the bibliographic authority. This preference should only
+-  This system preference allows for 'Personal Name Authorities' to replace
+   authors as the bibliographic authority. This system preference should only
    be considered by libraries using UNIMARC.
 
 Values for z3950NormalizeAuthor:
@@ -1255,9 +1291,9 @@ Values for z3950NormalizeAuthor:
 
 Description for z3950AuthorAuthFields:
 
--  This preference defines which MARC fields will be used for 'Personal
+-  This system preference defines which MARC fields will be used for 'Personal
    Name Authorities' to replace authors as the bibliographic
-   authorities. This preference only applies to those using UNIMARC
+   authorities. This system preference only applies to those using UNIMARC
    encoding. The MARC fields selected here will only be used if
    'z3950NormalizeAuthor' is set to "Copy". The default field are 700,
    701, and 702.
@@ -1291,24 +1327,32 @@ SpineLabelFormat
 Default: <itemcallnumber><copynumber>
 
 Asks: Include the following fields on a quick-printed spine label:
-(Enter in columns from the biblio, biblioitems or items tables,
+(Enter in columns from the bibliographic, biblioitems or items tables,
 surrounded by < and >.)
 
 .. _spinelabelshowprintonbibdetails-label:
 
 SpineLabelShowPrintOnBibDetails
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't display
+Asks: \_\_\_ buttons on the bibliographic details page to print item spine
+labels.
 
-Asks: \_\_\_ buttons on the bib details page to print item spine labels.
+Default: Don't show
 
 Values:
 
--  Display
+-  Don't show
 
-   |image24|
+-  Show
 
--  Don't display
+Description:
 
+-  If set to 'Show', there will be a 'Print label' button in the holdings
+   table in the staff interface for each item.
+
+   |SpineLabelShowPrintOnBibDetails|
+
+-  This button opens the
+   :ref:`Quick spine label creator tool<quick-spine-label-creator-label>`.
 
