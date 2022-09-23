@@ -962,6 +962,11 @@ is likely to use or that are used by the system.
       :ref:`suggestions <managing-purchase-suggestions-label>` that can be used 
       in addition to the default values. 
 
+      .. Warning::
+
+         The suggestion status is limited to 10 characters. Make sure your 
+         authorized value does not have more than 10 characters.
+
 -  TERM
 
    -  Terms to be used in `Course Reserves <#coursereserves>`__ module.
