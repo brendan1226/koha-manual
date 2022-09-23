@@ -464,12 +464,12 @@ Description:
 Notices and notifications
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _autoemailopacuser-label:
+.. _autoemailnewuser-label:
 
-AutoEmailOpacUser
+AutoEmailNewUser
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ an email to newly created patrons with their account details.
+Asks: \_\_\_ an email to newly created patrons.
 
 Default: Don't send
 
@@ -481,13 +481,13 @@ Values:
 
 Description:
 
--  AutoEmailOpacUser allows library users to be notified by email of
-   their account details when a new account is opened at the email
-   address specified in the
+-  This system preference determines if library users are sent a welcome email 
+
+-  The notice used is the WELCOME, it can be edited in the 
+   :ref:`notices and slips<notices-and-slips-label>`
+
+-  The welcome notice is sent to the email address specified in the
    :ref:`AutoEmailPrimaryAddress` preference.
-   The email contains the username and password given to or chosen by
-   the patron when signing up for their account and can be customized by
-   editing the `ACCTDETAILS <#ACCTDETAILS>`__ notice.
 
 .. _autoemailprimaryaddress-label:
 

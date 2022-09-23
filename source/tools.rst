@@ -589,18 +589,6 @@ information in these notices. Here are some of what those notices do:
       account if the :ref:`UseEmailReceipts` system preference is set
       to 'Send'.
 
--  ACCTDETAILS
-
-   -  Sent to patrons when their account is set up if the
-      :ref:`AutoEmailOPACUser` preference is set to
-      'Send'
-
-   -  *Important:* The notice will only be sent correctly if a username,
-      password and email address is added to the patron record before
-      saving it for the first time.
-      The notice can't be resend or triggered again after the patron account
-      has been created.
-
 -  ACQCLAIM (Acquisition claim)
 
    -  Used for claiming orders in the aquisitions module
@@ -976,6 +964,17 @@ information in these notices. Here are some of what those notices do:
 
    -  Requires the
       :ref:`notice\_unprocessed\_suggestions <cron-email-suggestions-to-process-label>` cron job
+
+-  WELCOME
+
+   -  Sent to patrons when their account is set up if the
+      :ref:`AutoEmailNewUser` preference is set to
+      'Send'
+
+   .. Note::
+
+      For security reasons, it is not possible to send the patron's password in 
+      a notice. 
 
 There are also a set of predefined slips (or receipts) listed on this
 page. All of these slips can be customized by altering their text via
