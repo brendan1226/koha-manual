@@ -869,7 +869,7 @@ screen: \_\_\_
 
 Description:
 
--  This preference enables the system administrator to choose which
+-  This system preference enables the system administrator to choose which
    fields staff doesn't need to see on the patron entry form.
 
 .. Note::
