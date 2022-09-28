@@ -812,33 +812,29 @@ BorrowerMandatoryField
 Asks: The following database columns must be filled in on the patron
 entry screen: \_\_\_
 
-Default: surname\|cardnumber\|
+Default: surname\|cardnumber
 
 Description:
 
--  This preference enables the system administrator to choose which
-   fields your library would like required for patron accounts. Enter
-   field names separated by \| (bar). This ensures that basic
-   information is included in each patron record. If a patron leaves one
-   of the required fields blank an error message will issue and the
-   account will not be created.
+-  This system preference enables the system administrator to choose which
+   fields staff is required to fill in when creating or editing patron accounts.
 
-    **Important**
+-  This ensures that basic information is included in each patron record. If a
+   staff member leaves one of the required fields blank, an error message will
+   appear and the account will not be created or saved.
 
-    Separate columns with \|
+.. Note::
 
-    **Note**
+   For help with field names, ask your system administrator or `view the
+   database structure <http://schema.koha-community.org/>`__
+   associated with the borrowers table.
 
-    For help with field names, ask your system administrator or `view
-    the database
-    structure <http://schema.koha-community.org/master/tables/borrowers.html>`__
-    associated with the borrowers table.
+.. Note::
 
-    **Note**
-
-    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
+    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or 
+    :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
     (or both) is set, a button labeled "Quick add new patron" will be displayed
-    in the "Patrons" toolbar.
+    in the :ref:`patrons toolbar <patrons-label>`.
 
 .. _borrowerstitles-label:
 
