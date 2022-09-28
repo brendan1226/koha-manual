@@ -870,19 +870,13 @@ screen: \_\_\_
 Description:
 
 -  This preference enables the system administrator to choose which
-   fields your library doesn't need to see on the patron entry form.
-   Enter field names separated by \| (bar).
+   fields staff doesn't need to see on the patron entry form.
 
-    **Important**
+.. Note::
 
-    Separate columns with \|
-
-    **Note**
-
-    For help with field names, ask your system administrator or `view
-    the database
-    structure <http://schema.koha-community.org/master/tables/borrowers.html>`__
-    associated with the borrowers table.
+   For help with field names, ask your system administrator or `view the
+   database structure <http://schema.koha-community.org/>`__
+   associated with the borrowers table.
 
 .. _cardnumberlength-label:
 
