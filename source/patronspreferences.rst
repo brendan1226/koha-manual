@@ -957,31 +957,33 @@ Description:
 PatronQuickAddFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ (separate columns with \|) add these fields to the patron
+Asks: The following database columns \_\_\_ will be added to the patron
 quick add form when entering a new patron. Displays only mandatory fields
 and fields specified here. If applicable, the guarantor form will be shown
 as well, individual fields in that form will be ignored.
 
 Default: blank
 
-    **Note**
+Description:
 
-    See the `database schema (borrowers table) <http://schema.koha-community.org/>`__
-    to know the field names.
+-  This system preference can be used to add fields to the
+   :ref:`"Quick add new patron" form<quick-add-patron-label>`.
 
-    **Note**
-    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
-    (or both) is set, a button labeled "Quick add new patron" will be displayed
-    in the "Patrons" toolbar.
+-  The :ref:`"Quick add new patron" form<quick-add-patron-label>` only shows
+   fields specified in this system preference and in :ref:`BorrowerMandatoryField`
 
-    **Note**
+.. Note::
 
-    It is possible to add custom :ref:`patron attributes <patron-attribute-types-label>`
-    in the quick add form with the following syntax: patron_attr_N
-    (for example patron_attr_2). The N refers to the id of the attribute and
-    requires a bit of guesswork (normally it will be the order in which you
-    entered them in the :ref:`patron attribute types section of the administration
-    module <patron-attribute-types-label>`).
+   For help with field names, ask your system administrator or `view the
+   database structure <http://schema.koha-community.org/>`__
+   associated with the borrowers table.
+
+.. Note::
+
+   If either :ref:`PatronQuickAddFields` or :ref:`BorrowerMandatoryField`
+   (or both) is set, a button labeled
+   :ref:`"Quick add new patron"<quick-add-patron-label>` will be displayed
+   in the :ref:`patrons toolbar<patrons-label>`.
 
 .. _uppercasesurnames-label:
 
