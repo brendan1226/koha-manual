@@ -957,7 +957,7 @@ When the hold is confirmed, if
 .. Note::
 
    The notice that is sent is the HOLD notice. It can be modified with the
-  :ref:`Notices and slips tool <notices-and-slips-label>`.
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. Note::
 
