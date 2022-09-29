@@ -4941,7 +4941,7 @@ page. It will not affect any other user.
 | Administration      | - :ref:`Patron categories <patron-categories-label>` (patron\_categories)                        |
 |                     | - :ref:`Currencies <currencies-and-exchange-rates-label>` (currency)                             |
 |                     | - :ref:`Item types <item-types-label>` (table\_item\_type)                                       |
-|                     | - :ref:`Libraries <libraries-label>` (libraries)                                                |
+|                     | - :ref:`Libraries <libraries-label>` (libraries)                                                 |
 +---------------------+--------------------------------------------------------------------------------------------------+
 | Authorities         | There aren't any tables that can be configured from the                                          |
 |                     | Authorities module.                                                                              |
