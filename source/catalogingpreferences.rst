@@ -416,14 +416,16 @@ Description:
 
    For example, the host record is
 
-   ::
+   .. code-block::
+
      001 4379599
      003 FI-BTJ
      245 00 ‡aEasy piano pieces for children.
 
    The component record is
 
-   ::
+   .. code-block::
+
      001 4401194
      003 FI-BTJ
      100 1/ ‡aVivaldi, Antonio.
@@ -437,12 +439,14 @@ Description:
 
    Both of these will work
 
-   ::
+   .. code-block::
+
      773 0/ ‡w4379599
 
    or
 
-   ::
+   .. code-block::
+
      773 0/ ‡w(FI-BTJ)4379599
 
 .. Warning::
