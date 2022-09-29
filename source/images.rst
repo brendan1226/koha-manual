@@ -841,9 +841,6 @@
 .. |reseterror| image:: images/opac/reseterror.png
 				:alt: An error message says No account was found with the provided information. Please contact the library if you need further assistance.
 
-.. |resetpw| image:: images/opac/resetpw.png
-				:alt: The reset password form
-
 .. |searchboxopac| image:: images/opac/searchboxopac.png
 				:alt: Library catalog search box at the top of the page in the OPAC
 
