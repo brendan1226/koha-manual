@@ -1114,10 +1114,8 @@
 
 .. STAFF INTERFACE
 
-.. |menusearchbar| image:: images/staffinterface/menusearchbar.png
-				:alt: Menu and search bar at the top of the page in the staff interface
-
 .. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
+				:alt: Menu and search bar at the top of the page in the staff interface
 
 .. |recorddetail| image:: images/staffinterface/recorddetail.png
 				:alt: Detailed record in the staff interface
