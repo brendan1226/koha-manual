@@ -1,4 +1,4 @@
-bibliographic recordstaff interface.. include:: images.rst
+.. include:: images.rst
 
 .. _opac-system-preferences-label:
 
