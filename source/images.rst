@@ -927,9 +927,6 @@
 .. |patronsearchresults| image:: images/patrons/patronsearchresults.png
 				:alt: Patron search results table
 
-.. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
-				:alt: The compare screen shows both patron files next to each other with differences highlighted
-
 .. POINT OF SALE
 
 .. REPORTS
