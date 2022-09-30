@@ -325,7 +325,7 @@ Values:
 Description:
 
 -  This system preference controls the default value in the library pull down
-   found at the top of the :ref:`Circulation and fines rules`.
+   found at the top of the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
 
 .. _defaulttologgedinlibrarynoticesslips-label:
 
@@ -346,7 +346,7 @@ Values:
 Description:
 
 -  This system preference controls the default value in the library pull down
-   found at the top of the :ref:`Notices & slips` tool.
+   found at the top of the :ref:`notices and slips <notices-and-slips-label>` tool.
 
 .. _defaulttologgedinlibraryoverduetriggers-label:
 
@@ -367,7 +367,7 @@ Values:
 Description:
 
 -  This system preference controls the default value in the library pull down
-   found at the top of the :ref:`Overdue Notice/Status Triggers`.
+   found at the top of the :ref:`overdue notice/status triggers <overdue-notice/status-triggers-label>`.
 
 .. _csvdelimiter-label:
 
@@ -748,7 +748,7 @@ preference will help us keep more accurate statistics on where Koha is
 being used. If you choose to share your information, it will be
 published on the `Hea Koha community
 website <http://hea.koha-community.org>`__. You will need to enable the
-:ref:`Share Usage Stats` cronjob to send this information at regular
+:ref:`share usage stats <cron-share-usage-stats-label>` cronjob to send this information at regular
 intervals to the community.
 
 .. _usagestats-label:
@@ -771,7 +771,7 @@ Description:
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
    `Hea Koha community website <http://hea.koha-community.org>`__. This
-   information is sent using the :ref:`Share Usage Stats` cronjob.
+   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
 .. _usagestatscountry-label:
 
@@ -785,7 +785,7 @@ Description:
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
    `Hea Koha community website <http://hea.koha-community.org>`__. This
-   information is sent using the :ref:`Share Usage Stats` cronjob.
+   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
     **Important**
 
@@ -839,7 +839,7 @@ Description:
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
    `Hea Koha community website <http://hea.koha-community.org>`__. This
-   information is sent using the :ref:`Share Usage Stats` cron job.
+   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron job.
 
     **Important**
 
@@ -885,7 +885,7 @@ Description:
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
    `Hea Koha community website <http://hea.koha-community.org>`__. This
-   information is sent using the :ref:`Share Usage Stats` cronjob.
+   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
     **Important**
 
@@ -905,7 +905,7 @@ Description:
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
    `Hea Koha community website <http://hea.koha-community.org>`__. This
-   information is sent using the :ref:`Share Usage Stats` cronjob.
+   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
     **Important**
 

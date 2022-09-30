@@ -65,7 +65,7 @@ Description:
 
   **Important**
 
-  If you enable this system preference, make sure to enable :ref:`UseCashRegisters` 
+  If you enable this system preference, make sure to enable :ref:`UseCashRegisters <UseCashRegisters-label>` 
   as well.
 
 .. _usecashregisters-label:

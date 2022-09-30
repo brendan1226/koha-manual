@@ -3194,7 +3194,7 @@ because of that they follow the same editing rules found in the :ref:`MARC
 bibliographic frameworks <marc-bibliographic-frameworks-label>` section of this manual.
 Koha comes with many of the necessary authority frameworks already
 installed. To learn how to add and edit authority types, simply review
-the :ref:`MARC bibliographic frameworks` section of this manual.
+the :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>` section of this manual.
 
 -  *Get there:* More > Administration > Catalog > Authority types
 
@@ -3567,7 +3567,7 @@ To create a new matching rule :
    -  'Search index' can be found by looking at the index configuration
       on your system. For Zebra you might find the right index names
       in your ccl.properties file. You can also find useful information in
-      the :ref:`Koha Search Indexes` chapter of this manual.
+      the :ref:`Koha search indexes <koha-search-indexes-label>` chapter of this manual.
 
    -  'Score' - The number of 'points' a match on this field is worth.
       If the sum of each score is equal or greater than the match threshold, the
