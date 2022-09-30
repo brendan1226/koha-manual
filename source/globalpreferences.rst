@@ -35,8 +35,8 @@ column
 |image4|
 
 If the preference refers to monetary values (like
-:ref:`maxoutstanding`) the currency displayed will be the
-default you set in your :ref:`Currencies and Exchange Rates`
+:ref:`maxoutstanding <maxoutstanding-label>`) the currency displayed will be the
+default you set in your :ref:`currencies and exchange rates <currencies-and-exchange-rates-label>`
 administration area. In the examples to
 follow they will all read USD for U.S. Dollars.
 

@@ -33,7 +33,7 @@ bit for importing into Koha.
 -  Enter any additional patron information fields you use in your
    library in the :ref:`patron attributes <patron-attribute-types-label>`
 
-   -  This requires that you first enable the :ref:`ExtendedPatronAttributes` 
+   -  This requires that you first enable the :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>` 
       system preference if you have custom fields
 
 -  Define all of your :ref:`authorized values <authorized-values-label>`
@@ -108,23 +108,23 @@ system, but there are a few that you might want to customize.
 
 -  Administration system preferences
 
-   -  :ref:`KohaAdminEmailAddress` : This is the
+   -  :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` : This is the
       email address that will be used by the system in 'from' lines and
       to send errors to if there is no email set for the branch
 
-   -  :ref:`noItemTypeImages` : Decide if you want to
+   -  :ref:`noItemTypeImages <noItemTypeImages-label>` : Decide if you want to
       show item type icons in the staff client and opac
 
-   -  :ref:`csvdelimiter` : This value will be put in between
+   -  :ref:`csvdelimiter <csvdelimiter-label>` : This value will be put in between
       fields when exporting data from Koha
 
-   -  :ref:`virtualshelves` : Decide if you want the
+   -  :ref:`virtualshelves <virtualshelves-label>` : Decide if you want the
       staff and/or patrons to use lists in Koha
 
-   -  :ref:`AutoLocation` : Require staff to log in to the
+   -  :ref:`AutoLocation <AutoLocation-label>` : Require staff to log in to the
       staff client from a specific IP range
 
-   -  :ref:`IndependentBranches` : Prevent
+   -  :ref:`IndependentBranches <IndependentBranches-label>` : Prevent
       librarians from editing content that belongs to other branches
 
 -  Go through the :ref:`log system preferences <logs-label>` and decide which
@@ -137,7 +137,7 @@ system, but there are a few that you might want to customize.
 -  Decide what :ref:`cron jobs <cron-jobs-label>` you need to run and when.
 
    -  If you're using the :ref:`long overdue cron job <cron-long-overdues-label>` 
-      be sure to set your :ref:`DefaultLongOverdueChargeValue`,
+      be sure to set your :ref:`DefaultLongOverdueChargeValue <DefaultLongOverdueChargeValue-label>`,
       :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>` and
       :ref:`DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
       preferences.
@@ -153,17 +153,17 @@ for your location/language.
 
 -  Localization/internationalization system preferences
 
-   -  :ref:`dateformat` : Decide how dates are displayed throughout Koha
+   -  :ref:`dateformat <dateformat-label>` : Decide how dates are displayed throughout Koha
 
-   -  :ref:`opaclanguagesdisplay` : Decide if patrons can choose what language 
+   -  :ref:`opaclanguagesdisplay <opaclanguagesdisplay-label>` : Decide if patrons can choose what language 
       the OPAC appears in
 
-      -  :ref:`OPACLanguages` : Decide which languages the patrons can choose 
+      -  :ref:`OPACLanguages <OPACLanguages-label>` : Decide which languages the patrons can choose 
          from
 
-   -  :ref:`language` : Decide which languages appear in the staff interface
+   -  :ref:`language <language-label>` : Decide which languages appear in the staff interface
 
-   -  :ref:`CalendarFirstDayOfWeek` : Define your first day of the week
+   -  :ref:`CalendarFirstDayOfWeek <CalendarFirstDayOfWeek-label>` : Define your first day of the week
 
 .. _circulation-configuration-label:
 
@@ -180,124 +180,124 @@ rules and preferences for circulation.
 
 -  Circulation system preferences
 
-   -  :ref:`CircControl` : Define whether circ rules are based on item's 
+   -  :ref:`CircControl <CircControl-label>` : Define whether circ rules are based on item's 
       location, patron's location or transaction location
 
-   -  :ref:`useDaysMode` : Define how due dates are calculated
+   -  :ref:`useDaysMode <useDaysMode-label>` : Define how due dates are calculated
 
-   -  :ref:`finesCalendar` : Define how fines are calculated (for every late 
+   -  :ref:`finesCalendar <finesCalendar-label>` : Define how fines are calculated (for every late 
       date or only for days the library is open)
 
-   -  :ref:`SpecifyDueDate` : Decide if staff are allowed to override due dates 
+   -  :ref:`SpecifyDueDate <SpecifyDueDate-label>` : Decide if staff are allowed to override due dates 
       on checkout
 
-   -  :ref:`SpecifyReturnDate` : Decide if you want to let the staff specify 
+   -  :ref:`SpecifyReturnDate <SpecifyReturnDate-label>` : Decide if you want to let the staff specify 
       an arbitrary return date on checkin
 
-   -  :ref:`itemBarcodeFallbackSearch` :
+   -  :ref:`itemBarcodeFallbackSearch <itemBarcodeFallbackSearch-label>` :
       Decide if you want staff to be able to checkout using a keyword
       search (title, call number, etc)
 
-   -  :ref:`AutomaticItemReturn` : Decide if items are sent back to the owning 
+   -  :ref:`AutomaticItemReturn <AutomaticItemReturn-label>` : Decide if items are sent back to the owning 
       branch when checked in
 
-   -  :ref:`todaysIssuesDefaultSortOrder` :
+   -  :ref:`todaysIssuesDefaultSortOrder <todaysIssuesDefaultSortOrder-label>` :
       Decide how items checked out today display on the patron record
 
-   -  :ref:`previousIssuesDefaultSortOrder` : Decide how items checked out 
+   -  :ref:`previousIssuesDefaultSortOrder <previousIssuesDefaultSortOrder-label>` : Decide how items checked out 
       prior to today display on the patron record
 
-   -  :ref:`noissuescharge` : Define the maximum amount a patron can owe 
+   -  :ref:`noissuescharge <noissuescharge-label>` : Define the maximum amount a patron can owe 
       before checkouts are blocked
 
-   -  :ref:`ReturnBeforeExpiry` : Decide if patrons need to return items 
+   -  :ref:`ReturnBeforeExpiry <ReturnBeforeExpiry-label>` : Decide if patrons need to return items 
       before their accounts expire
 
-   -  :ref:`AllowHoldsOnDamagedItems` : Decide
+   -  :ref:`AllowHoldsOnDamagedItems <AllowHoldsOnDamagedItems-label>` : Decide
       if patrons can place holds on items that are marked as damaged
 
-      -  :ref:`AllowHoldPolicyOverride` : Decide if you want the staff to be 
+      -  :ref:`AllowHoldPolicyOverride <AllowHoldPolicyOverride-label>` : Decide if you want the staff to be 
          able to override this setting
 
-   -  :ref:`maxreserves` : Decide how many items a patron
+   -  :ref:`maxreserves <maxreserves-label>` : Decide how many items a patron
       can have on hold at once
 
-      -  :ref:`AllowHoldPolicyOverride` : Decide if you want the staff to be 
+      -  :ref:`AllowHoldPolicyOverride <AllowHoldPolicyOverride-label>` : Decide if you want the staff to be 
          able to override this setting
 
-   -  :ref:`maxoutstanding` : Define the maximum amount a
+   -  :ref:`maxoutstanding <maxoutstanding-label>` : Define the maximum amount a
       patron can owe before holds are blocked
 
-      -  :ref:`AllowHoldPolicyOverride` : Decide if you want the staff to be 
+      -  :ref:`AllowHoldPolicyOverride <AllowHoldPolicyOverride-label>` : Decide if you want the staff to be 
          able to override this setting
 
-   -  :ref:`ReservesMaxPickUpDelay` : Define the number of days before a hold 
+   -  :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>` : Define the number of days before a hold 
       expires
 
-   -  :ref:`WebBasedSelfCheck` : Decide if you want to use the built in 
+   -  :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` : Decide if you want to use the built in 
       web-based self-checkout system
 
       -  :ref:`AutoSelfCheckAllowed <autoselfcheck-preferences-label>` : Decide 
          if the self-checkout system requires login
 
-      -  :ref:`ShowPatronImageInWebBasedSelfCheck`: Decide if you want patron 
+      -  :ref:`ShowPatronImageInWebBasedSelfCheck <ShowPatronImageInWebBasedSelfCheck-label>`: Decide if you want patron 
          images to show on the self checkout screen
 
-   -  :ref:`AllowNotForLoanOverride` : Decide if you want the staff to be able 
+   -  :ref:`AllowNotForLoanOverride <AllowNotForLoanOverride-label>` : Decide if you want the staff to be able 
       to checkout items marked as 'not for loan'
 
-   -  :ref:`AllowRenewalLimitOverride` : Decide if you want staff to override 
+   -  :ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` : Decide if you want staff to override 
       the limit put on renewals
 
-   -  :ref:`AllowFineOverride` : Decide if you want staff to be able to 
+   -  :ref:`AllowFineOverride <AllowFineOverride-label>` : Decide if you want staff to be able to 
       override fine limits
 
-   -  :ref:`AllowTooManyOverride` : Descide if you want staff to be able to 
+   -  :ref:`AllowTooManyOverride <AllowTooManyOverride-label>` : Descide if you want staff to be able to 
       check out more than the limit to a patron
 
-   -  :ref:`RenewalPeriodBase` : Decide what date renewals are based on
+   -  :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` : Decide what date renewals are based on
 
-   -  :ref:`finesMode` : Switch to 'Calculate and Charge' before you go live if 
+   -  :ref:`finesMode <finesMode-label>` : Switch to 'Calculate and Charge' before you go live if 
       you charge fines
 
-   -  :ref:`NoticeBcc`: If you want to receive a copy of every notice, enter your 
+   -  :ref:`NoticeBcc <NoticeBcc-label>`: If you want to receive a copy of every notice, enter your 
       email address
 
-   -  :ref:`emailLibrarianWhenHoldIsPlaced`: Decide if you want an email every 
+   -  :ref:`emailLibrarianWhenHoldIsPlaced <emailLibrarianWhenHoldIsPlaced-label>`: Decide if you want an email every 
       time a hold is placed
 
-   -  :ref:`ReservesControlBranch` : Decide which branch's hold rules are 
+   -  :ref:`ReservesControlBranch <ReservesControlBranch-label>` : Decide which branch's hold rules are 
       considered first
 
-   -  :ref:`AudioAlerts`: Decide if you want to have sounds for circulation 
+   -  :ref:`AudioAlerts <AudioAlerts-label>`: Decide if you want to have sounds for circulation 
       actions
 
       -  Set the sounds and actions in the :ref:`audio alerts <audio-alerts-label>` 
          section of the administration module
 
-   -  :ref:`FilterBeforeOverdueReport` : If you have a large amount of 
+   -  :ref:`FilterBeforeOverdueReport <FilterBeforeOverdueReport-label>` : If you have a large amount of 
       overdues, you might want to turn this preference on so as to allow you to 
       filter before results appear
 
-   -  :ref:`DisplayClearScreenButton` : If you have a lot of staff members 
+   -  :ref:`DisplayClearScreenButton <DisplayClearScreenButton-label>` : If you have a lot of staff members 
       sharing one circulation computer you might want to enable this so that 
       staff can clear the screen in between checkouts to protect patrons' 
       privacy
 
-   -  :ref:`CircAutoPrintQuickSlip` : Decide how you want Koha to react if you 
+   -  :ref:`CircAutoPrintQuickSlip <CircAutoPrintQuickSlip-label>` : Decide how you want Koha to react if you 
       scan in a blank barcode on the checkout screen
 
-   -  :ref:`SuspendHoldsIntranet` and/or :ref:`SuspendHoldsOpac` : Decide if 
+   -  :ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>` and/or :ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>` : Decide if 
       you want patrons and/or staff to be able to suspend holds
 
-      -  :ref:`AutoResumeSuspendedHolds` : If you allow holds to be suspended 
+      -  :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` : If you allow holds to be suspended 
          decide if you want them to automatically resume on the date entered 
          by the staff and/or patron
 
-   -  :ref:`OnSiteCheckouts` : Decide if you want to allow items to be checked 
+   -  :ref:`OnSiteCheckouts <OnSiteCheckouts-label>` : Decide if you want to allow items to be checked 
        out for use within the library
 
-   -  :ref:`RecordLocalUseOnReturn` : Set this to record local use of items 
+   -  :ref:`RecordLocalUseOnReturn <RecordLocalUseOnReturn-label>` : Set this to record local use of items 
       when you check them in
 
 -  Customize your :ref:`Notices and slips <notices-and-slips-label>`
@@ -350,44 +350,44 @@ accounts.
 
 -  Patron system preferences
 
-   -  :ref:`autoMemberNum` : Decide if the patron barcodes are auto-generated 
+   -  :ref:`autoMemberNum <autoMemberNum-label>` : Decide if the patron barcodes are auto-generated 
       or if you enter them yourself
 
-   -  :ref:`MaxFine` : Determine the maximum amount that people can owe in fines
+   -  :ref:`MaxFine <MaxFine-label>` : Determine the maximum amount that people can owe in fines
 
-   -  :ref:`NotifyBorrowerDeparture` : Decide when to warn staff that the 
+   -  :ref:`NotifyBorrowerDeparture <NotifyBorrowerDeparture-label>` : Decide when to warn staff that the 
       patron account is about to expire
 
-   -  :ref:`intranetreadinghistory` : Decide if the staff can see the patron's 
+   -  :ref:`intranetreadinghistory <intranetreadinghistory-label>` : Decide if the staff can see the patron's 
       reading/checkout history
 
-   -  :ref:`BorrowerMandatoryField` : List fields that you want to appear as 
+   -  :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>` : List fields that you want to appear as 
       mandatory on the patron add/edit form
 
-   -  :ref:`BorrowersTitles` : Add or change the titles for your patrons
+   -  :ref:`BorrowersTitles <BorrowersTitles-label>` : Add or change the titles for your patrons
 
-   -  :ref:`borrowerRelationship` : Add or change borrower relationships 
+   -  :ref:`borrowerRelationship <borrowerRelationship-label>` : Add or change borrower relationships 
       (child to adult and professional to organization)
 
-   -  :ref:`AutoEmailPrimaryAddress` : Determine if the patrons get an email 
+   -  :ref:`AutoEmailPrimaryAddress <AutoEmailPrimaryAddress-label>` : Determine if the patrons get an email 
       confirming the creation of their account
 
-   -  :ref:`EnhancedMessagingPreferences` : Decide if staff can choose from a 
+   -  :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` : Decide if staff can choose from a 
       series of notices (other than overdues) for patrons
 
-   -  :ref:`EnhancedMessagingPreferencesOPAC`: Decide if patrons can choose 
+   -  :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`: Decide if patrons can choose 
       from a series of notices (other than ovedues) for themselves
 
-   -  :ref:`patronimages` : Decide if you want to save patron pictures in your 
+   -  :ref:`patronimages <patronimages-label>` : Decide if you want to save patron pictures in your 
       system
 
-   -  :ref:`ExtendedPatronAttributes` : Decide if you want to enable custom 
+   -  :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>` : Decide if you want to enable custom 
       patron fields
 
-   -  :ref:`minPasswordLength` : Enter the minimum number of characters you 
+   -  :ref:`minPasswordLength <minPasswordLength-label>` : Enter the minimum number of characters you 
       want passwords to have
 
-   -  :ref:`BorrowerUnwantedField` : Decide what fields your library doesn't 
+   -  :ref:`BorrowerUnwantedField <BorrowerUnwantedField-label>` : Decide what fields your library doesn't 
       need to see on the patron entry form
 
 -  Set up your :ref:`cron jobs <cron-jobs-label>`
@@ -423,30 +423,30 @@ preferences and other rules.
 
 -  Cataloging system preferences
 
-   -  :ref:`URLLinkText` : Enter text to display when 856 fields do not have 
+   -  :ref:`URLLinkText <URLLinkText-label>` : Enter text to display when 856 fields do not have 
       pre-defined labels
 
    -  :ref:`hide\_marc <hide-marc-label>` : If you are unfamiliar with MARC you
       can have the MARC fields number hidden
 
-   -  :ref:`LabelMARCView` : Choose how you want duplicate fields to appear on 
+   -  :ref:`LabelMARCView <LabelMARCView-label>` : Choose how you want duplicate fields to appear on 
       the editor
 
-   -  :ref:`DefaultClassificationSource` : Choose which classification source 
+   -  :ref:`DefaultClassificationSource <DefaultClassificationSource-label>` : Choose which classification source 
       is the default in your library
 
-   -  :ref:`advancedMARCeditor` : Decide if you want to use the advanced MARC 
+   -  :ref:`advancedMARCeditor <advancedMARCeditor-label>` : Decide if you want to use the advanced MARC 
       editor
 
-   -  :ref:`marcflavour` : Choose your MARC format
+   -  :ref:`marcflavour <marcflavour-label>` : Choose your MARC format
 
-   -  :ref:`itemcallnumber` : Enter which field and subfields to look into for 
+   -  :ref:`itemcallnumber <itemcallnumber-label>` : Enter which field and subfields to look into for 
       the call number
 
-   -  :ref:`MARCOrgCode` : Enter your MARC organizational code (not the same as 
+   -  :ref:`MARCOrgCode <MARCOrgCode-label>` : Enter your MARC organizational code (not the same as 
       your OCLC number)
 
-   -  :ref:`autoBarcode` : Decide if Koha generates item barcodes for you
+   -  :ref:`autoBarcode <autoBarcode-label>` : Decide if Koha generates item barcodes for you
 
    -  :ref:`OpacSuppression <opacsuppression-preferences-label>` : Decide if 
       you want to hide records marked as suppressed from the OPAC search results
@@ -469,20 +469,20 @@ you should configure several preferences.
 
 -  Authority system preferences
 
-   -  :ref:`BiblioAddsAuthorities` : Decide if Koha creates authorities when 
+   -  :ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` : Decide if Koha creates authorities when 
       cataloging
 
-   -  :ref:`AuthorityMergeLimit`: Decide if updates to authorities trigger 
+   -  :ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>`: Decide if updates to authorities trigger 
       updates to the bibliographic records that link to them
 
-   -  :ref:`AutoCreateAuthorities` : Decide when authorities are created
+   -  :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>` : Decide when authorities are created
 
-   -  :ref:`LinkerModule` : Decide which match the authority linker should use
+   -  :ref:`LinkerModule <LinkerModule-label>` : Decide which match the authority linker should use
 
-   -  :ref:`LinkerOptions` : Decide if you want authority linking to be broader 
+   -  :ref:`LinkerOptions <LinkerOptions-label>` : Decide if you want authority linking to be broader 
       or more specific
 
-   -  :ref:`CatalogModuleRelink` : Decide if you want to enable authority 
+   -  :ref:`CatalogModuleRelink <CatalogModuleRelink-label>` : Decide if you want to enable authority 
       linking while cataloging
 
 -  Set up your :ref:`cron jobs <cron-jobs-label>`
@@ -505,22 +505,22 @@ change the default way that Koha handles searching, view the
 
 -  Searching system preferences
 
-   -  :ref:`AdvancedSearchTypes` : Decide which authorized value fields you 
+   -  :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` : Decide which authorized value fields you 
       want patrons and staff to be able to limit their advanced searches by
 
-   -  :ref:`AdvancedSearchLanguages` : Decide which languages you want people 
+   -  :ref:`AdvancedSearchLanguages <AdvancedSearchLanguages-label>` : Decide which languages you want people 
       to be able to limit to via the search engine
 
-   -  :ref:`UseAuthoritiesForTracings` : Decide how you want Koha to handle 
+   -  :ref:`UseAuthoritiesForTracings <UseAuthoritiesForTracings-label>` : Decide how you want Koha to handle 
       subject searches in the OPAC
 
-      -  :ref:`TraceCompleteSubfields` : Decide how you want Koha to handle 
+      -  :ref:`TraceCompleteSubfields <TraceCompleteSubfields-label>` : Decide how you want Koha to handle 
          subject searches in the OPAC
 
-      -  :ref:`TraceSubjectSubdivisions` : Decide how you want Koha to handle 
+      -  :ref:`TraceSubjectSubdivisions <TraceSubjectSubdivisions-label>` : Decide how you want Koha to handle 
           subject searches in the OPAC
 
-   -  :ref:`displayFacetCount` : Decide whether to show facet counts on search 
+   -  :ref:`displayFacetCount <displayFacetCount-label>` : Decide whether to show facet counts on search 
       results
 
 .. _opac-configuration-label:
@@ -545,106 +545,106 @@ There are a lot of ways you can customize your OPAC in Koha.
 
 -  OPAC system preferences
 
-   -  :ref:`OPACBaseURL` : Enter your library's URL
+   -  :ref:`OPACBaseURL <OPACBaseURL-label>` : Enter your library's URL
 
-   -  :ref:`opacuserlogin` : Decide if you want to allow patrons to login to 
+   -  :ref:`opacuserlogin <opacuserlogin-label>` : Decide if you want to allow patrons to login to 
       the OPAC to access customized functionality (searching will be allowed 
       without logging in)
 
-      -  :ref:`OPACHoldRequests` : Decide if patrons can place holds via the OPAC
+      -  :ref:`OPACHoldRequests <OPACHoldRequests-label>` : Decide if patrons can place holds via the OPAC
 
-      -  :ref:`OpacPasswordChange` : Decide if patrons can change their 
+      -  :ref:`OpacPasswordChange <OpacPasswordChange-label>` : Decide if patrons can change their 
          password (don't allow this if you're using LDAP)
 
-      -  :ref:`OpacRenewalAllowed` : Decide if patrons can renew their checked 
+      -  :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` : Decide if patrons can renew their checked 
          out items via the OPAC
 
-      -  :ref:`opacreadinghistory` : Decide if patrons can view their reading/
+      -  :ref:`opacreadinghistory <opacreadinghistory-label>` : Decide if patrons can view their reading/
          checkout history via the OPAC
 
-      -  :ref:`OPACComments` : Decide if you want to allow patrons to comment on 
+      -  :ref:`OPACComments <OPACComments-label>` : Decide if you want to allow patrons to comment on 
          bibliographic records via the OPAC
 
-      -  :ref:`OpacStarRatings` : Decide if patrons can leave star ratings
+      -  :ref:`OpacStarRatings <OpacStarRatings-label>` : Decide if patrons can leave star ratings
 
-      -  :ref:`virtualshelves` : Decide if you want patrons to be able to 
+      -  :ref:`virtualshelves <virtualshelves-label>` : Decide if you want patrons to be able to 
          create lists
 
-      -  :ref:`OpacAllowPublicListCreation`: If patrons can create lists then 
+      -  :ref:`OpacAllowPublicListCreation <OpacAllowPublicListCreation-label>`: If patrons can create lists then 
          decide if they are allowed to create public lists
 
-      -  :ref:`suggestion` : Decide if you want patrons to be able to submit 
+      -  :ref:`suggestion <suggestion-label>` : Decide if you want patrons to be able to submit 
          purchase suggestions
 
-      -  :ref:`OPACViewOthersSuggestions` : Decide if you want patrons to be 
+      -  :ref:`OPACViewOthersSuggestions <OPACViewOthersSuggestions-label>` : Decide if you want patrons to be 
          able to see purchase suggestions made by other patrons
 
-   -  :ref:`opacbookbag` : Decide if patrons can save items into their cart
+   -  :ref:`opacbookbag <opacbookbag-label>` : Decide if patrons can save items into their cart
 
-   -  :ref:`AnonSuggestions` : Decide if you want non logged in users to be 
+   -  :ref:`AnonSuggestions <AnonSuggestions-label>` : Decide if you want non logged in users to be 
       able to make purchase suggestions
 
-   -  :ref:`LibraryName` : Enter your library name for display in the <title> 
+   -  :ref:`LibraryName <LibraryName-label>` : Enter your library name for display in the <title> 
       tag and on the top of the OPAC
 
-   -  :ref:`OpacNav` : Enter HTML that will appear to the left on the main OPAC 
+   -  :ref:`OpacNav <OpacNav-label>` : Enter HTML that will appear to the left on the main OPAC 
       page
 
-   -  :ref:`OpacNavBottom` : Enter HTML that will appear below OpacNav
+   -  :ref:`OpacNavBottom <OpacNavBottom-label>` : Enter HTML that will appear below OpacNav
 
-   -  :ref:`OPACNoResultsFound` : Enter the HTML that will appear when no 
+   -  :ref:`OPACNoResultsFound <OPACNoResultsFound-label>` : Enter the HTML that will appear when no 
       results are found
 
-   -  :ref:`OPACResultsSidebar` : Enter the HTML that will appear below the 
+   -  :ref:`OPACResultsSidebar <OPACResultsSidebar-label>` : Enter the HTML that will appear below the 
       facets on your search results
 
-   -  :ref:`OPACMySummaryHTML` : Enter the HTML that will appear in the far 
+   -  :ref:`OPACMySummaryHTML <OPACMySummaryHTML-label>` : Enter the HTML that will appear in the far 
       right of the circulation summary in the OPAC
 
    -  Customize your stylesheets:
 
-      -  :ref:`OPACUserCSS` : Enter any additional fields you want to define 
+      -  :ref:`OPACUserCSS <OPACUserCSS-label>` : Enter any additional fields you want to define 
          styles for
 
-      -  :ref:`opaclayoutstylesheet` : Point to a CSS file on your Koha server
+      -  :ref:`opaclayoutstylesheet <opaclayoutstylesheet-label>` : Point to a CSS file on your Koha server
 
    -  :ref:`OpacHighlightedWords <opachighlightedwords-and-nothighlightedwords-label>` : 
       Decide if you want search terms to be highlighted on the search results
 
-   -  :ref:`hidelostitems` : Decide if you want to show patrons items you have 
+   -  :ref:`hidelostitems <hidelostitems-label>` : Decide if you want to show patrons items you have 
       marked as lost
 
-   -  :ref:`BiblioDefaultView` : Decide what view is the default for 
+   -  :ref:`BiblioDefaultView <BiblioDefaultView-label>` : Decide what view is the default for 
       bibliographic records on the OPAC
 
-   -  :ref:`OPACShelfBrowser` : Decide if you want to enable the shelf browse 
+   -  :ref:`OPACShelfBrowser <OPACShelfBrowser-label>` : Decide if you want to enable the shelf browse 
       functionality
 
-   -  :ref:`OPACURLOpenInNewWindow` : Decide if URLs clicked in the OPAC are 
+   -  :ref:`OPACURLOpenInNewWindow <OPACURLOpenInNewWindow-label>` : Decide if URLs clicked in the OPAC are 
       opened in a new window
 
-   -  :ref:`SearchMyLibraryFirst` : If you have a multi-branch system decide if 
+   -  :ref:`SearchMyLibraryFirst <SearchMyLibraryFirst-label>` : If you have a multi-branch system decide if 
       you want patrons to search their library first
 
-   -  :ref:`OpacAuthorities` : Decide if you want patrons to be able to search 
+   -  :ref:`OpacAuthorities <OpacAuthorities-label>` : Decide if you want patrons to be able to search 
       your authority file
 
-   -  :ref:`OpacBrowser` : Decide if you want patrons to browse your authority 
+   -  :ref:`OpacBrowser <OpacBrowser-label>` : Decide if you want patrons to browse your authority 
       file (French libraries only)
 
-   -  :ref:`OPACSearchForTitleIn` : Choose which libraries you want patrons to 
+   -  :ref:`OPACSearchForTitleIn <OPACSearchForTitleIn-label>` : Choose which libraries you want patrons to 
       be able to re-run their search in
 
-   -  :ref:`OpacAddMastheadLibraryPulldown` : If you're a multi-branch system 
+   -  :ref:`OpacAddMastheadLibraryPulldown <OpacAddMastheadLibraryPulldown-label>` : If you're a multi-branch system 
       you can add a pull down to the search bar for patrons to search which 
       library to search
 
-   -  :ref:`EnableOpacSearchHistory` : Decide if you want the system to keep a 
+   -  :ref:`EnableOpacSearchHistory <EnableOpacSearchHistory-label>` : Decide if you want the system to keep a 
       search history
 
 -  Set up your :ref:`cron jobs <cron-jobs-label>`
 
-   -  If you have the :ref:`OpacBrowser` preference set decide 
+   -  If you have the :ref:`OpacBrowser <OpacBrowser-label>` preference set decide 
       :ref:`when you want the contents to rebuild <cron-authorities-browser-label>` 
       (French libraries only)
 
@@ -666,9 +666,9 @@ Bootstrap theme.
 
 Some of the regions are system preferences:
 
--  :ref:`OpacNav`
+-  :ref:`OpacNav <OpacNav-label>`
 
--  :ref:`OpacNavBottom`
+-  :ref:`OpacNavBottom <OpacNavBottom-label>`
 
 And 'quotes of the day' are managed in the 
 :ref:`Quote of the day editor <quote-of-the-day-(qotd)-editor-label>`
@@ -686,7 +686,7 @@ bibliographic records. All of this content can be toggled on and off using the
 
    -  If you would like to have your OPAC and/or staff interdace show an
       'Editions' tab on the bibliographic record, you want to enable one or the
-      other FRBR preferences and then the ISBN service :ref:`ThingISBN`.
+      other FRBR preferences and then the ISBN service :ref:`ThingISBN <ThingISBN-label>`.
 
 -  :ref:`Amazon <amazon-system-preferences-label>` : This service is free and 
    just requires that you visit http://aws.amazon.com to sign up
@@ -711,14 +711,14 @@ bibliographic records. All of this content can be toggled on and off using the
 -  :ref:`Google <googlejackets-label>`
 
    -  This service is free and does not require registration, simply
-      enable :ref:`GoogleJackets` and you're set to go.
+      enable :ref:`GoogleJackets <GoogleJackets-label>` and you're set to go.
 
 -  :ref:`LibraryThing <librarything-label>`
 
-   -  With the exception of :ref:`ThingISBN`, you will need to contact
+   -  With the exception of :ref:`ThingISBN <ThingISBN-label>`, you will need to contact
       LibraryThing for the information to enter into these preferences
 
-   -  Enabling :ref:`ThingISBN` will help to populate the editions tab on the
+   -  Enabling :ref:`ThingISBN <ThingISBN-label>` will help to populate the editions tab on the
       bibliographic record display if you have enabled FRBR.
 
 -  :ref:`Novelist Select <novelist-select-label>`
@@ -767,14 +767,14 @@ When using acquisitions in Koha you first need to define some defaults.
 
 -  Acquisitions system preferences
 
-   -  :ref:`AcqCreateItem` : Decide if an item record is created during 
+   -  :ref:`AcqCreateItem <AcqCreateItem-label>` : Decide if an item record is created during 
       acquisition
 
-   -  :ref:`CurrencyFormat` : Decide how you want monetary amounts to display
+   -  :ref:`CurrencyFormat <CurrencyFormat-label>` : Decide how you want monetary amounts to display
 
-   -  :ref:`TaxRates` : Enter your sales tax (if you are billed for tax)
+   -  :ref:`TaxRates <TaxRates-label>` : Enter your sales tax (if you are billed for tax)
 
-   -  :ref:`OrderPdfFormat` : Decide what format you want your print orders to 
+   -  :ref:`OrderPdfFormat <OrderPdfFormat-label>` : Decide what format you want your print orders to 
       use
 
 .. _serials-configuration-label:
@@ -786,24 +786,24 @@ When you use serials there are a few options you can set before hand.
 
 -  Serials system preferences
 
-   -  :ref:`RenewSerialAddsSuggestion` : Decide if you want renewing serials 
+   -  :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` : Decide if you want renewing serials 
       to add a suggestion for easy purchasing
 
-   -  :ref:`RoutingSerials` : Decide if you want to route serials around your 
+   -  :ref:`RoutingSerials <RoutingSerials-label>` : Decide if you want to route serials around your 
       library
 
-   -  :ref:`RoutingListAddReserves` : Decide if holds are placed on serials 
+   -  :ref:`RoutingListAddReserves <RoutingListAddReserves-label>` : Decide if holds are placed on serials 
       when there is a routing list in place
 
 -  Cataloging system references
 
-   -  :ref:`StaffSerialIssueDisplayCount` : Decide how many of the most recent 
+   -  :ref:`StaffSerialIssueDisplayCount <StaffSerialIssueDisplayCount-label>` : Decide how many of the most recent 
       issues to display in the staff interface
 
-   -  :ref:`OPACSerialIssueDisplayCount` : Decide how many of the most recent 
+   -  :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` : Decide how many of the most recent 
       issues to display in the OPAC
 
-   -  :ref:`SubscriptionHistory` : Decide how you want the subscription 
+   -  :ref:`SubscriptionHistory <SubscriptionHistory-label>` : Decide how you want the subscription 
       information to display in the OPAC
 
 .. _planning-for-go-live-label:

@@ -186,7 +186,7 @@ Values:
 
 Description:
 
--  Using the :ref:`OpacLangSelectorMode` preference
+-  Using the :ref:`OpacLangSelectorMode <OpacLangSelectorMode-label>` preference
    you can decide where these language options will appear in the public
    catalog.
 

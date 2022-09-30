@@ -28,7 +28,7 @@ ILL email notifications
 -------------------------------------------------------------------------------
 
 Email notifications can be sent to ILL staff when a patron makes a request to modify or cancel an existing request.  The notice templates are 
-ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address can be configured per library.  If this is not set the :ref:`ILLDefaultStaffEmail` system preference will be used.
+ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address can be configured per library.  If this is not set the :ref:`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will be used.
 
 Notifications can also be sent to patrons for requests that are either available for pick-up or are unavailable and have been canceled.  The notice templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications are enabled from the :ref:`patron categories <patron-categories-label>` default patron messaging preferences.  You can customize the notice text for these notices in :ref:`Notices & slips <notices-and-slips-label>` in the Tools module.
 
@@ -62,7 +62,7 @@ Create ILL requests
 Click on ‘Create’ and you will be shown a Request details summary page. 
 
 .. Note::
-   If you have enabled the :ref:`ILLCheckAvailability` system preference and installed plugins for the staff interface you will be presented 
+   If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-label>` system preference and installed plugins for the staff interface you will be presented 
    with search results.  The user can click on a link to a relevant resource if found or proceed with the ILL request.  If no results are found 
    the ILL is completed in the usual way.
 
@@ -74,7 +74,7 @@ You can now process your request as explained in Managing ILL requests section o
 Viewing ILL requests
 ------------------------
 
-From the main ILL requests screen you can view, filter and sort your ILL requests.  You can use the :ref:`ILLHiddenRequestStatuses` 
+From the main ILL requests screen you can view, filter and sort your ILL requests.  You can use the :ref:`ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` 
 preference to hide completed statuses by default.  You can also click on the ‘List requests’ button at any time to return to this list.
 
 |image1435|
@@ -145,7 +145,7 @@ status of the request you may see some or all of the following options:
       requests view.
 -  Checkout 
 
-   -  This option is only available if you have the :ref:`CirculateILL` preference enabled.  See the  
+   -  This option is only available if you have the :ref:`CirculateILL <CirculateILL-label>` preference enabled.  See the  
       :ref:`Circulating ILL materials <circulating-ILL-material-label>` section.
 
 
@@ -181,7 +181,7 @@ If you have a network of partner libraries which permit ILL requests you can man
 You can now use the 'Place request with partners' option when processing requests.
 
 .. Note::
-   If you have enabled the :ref:`ILLCheckAvailability` preference enabled you can use plugins to search the catalogs of your partner libraries using Z39.50 prior to confirming the request with a partner.
+   If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-label>` preference enabled you can use plugins to search the catalogs of your partner libraries using Z39.50 prior to confirming the request with a partner.
 
 
 .. _circulating-ILL-material-label:
@@ -189,7 +189,7 @@ You can now use the 'Place request with partners' option when processing request
 Circulating ILL materials
 -----------------------------
 
-If you have enabled the :ref:`CirculateILL` preference you can checkout ILL items directly from the ILL request.
+If you have enabled the :ref:`CirculateILL <CirculateILL-label>` preference you can checkout ILL items directly from the ILL request.
 
 When you create a *Book* type request a brief catalog record is created automatically based on the Fast Add MARC framework. 
 Once a request has a suitable status, a Checkout button is displayed on the Manage request toolbar. Clicking this will enable the user to check out the item either to the user who made the request or an in-house statistical patron. 
