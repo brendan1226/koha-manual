@@ -56,9 +56,9 @@ Description:
 
 See also:
 
--  :ref:`OPACXSLTResultsDisplay`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
--  :ref:`XSLTResultsDisplay`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
 .. _display856uasimage-label:
 
@@ -75,7 +75,7 @@ Values:
 
    .. Note::
 
-      Both :ref:`XSLTDetailsDisplay` and :ref:`XSLTResultsDisplay` need to have
+      Both :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` and :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>` need to have
       values in order for this option to work.
 
    .. Warning::
@@ -88,7 +88,7 @@ Values:
 
    .. Note::
 
-      :ref:`XSLTDetailsDisplay` needs to have a value in it for this option to
+      :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` needs to have a value in it for this option to
       work.
 
    .. Warning::
@@ -103,7 +103,7 @@ Values:
 
    .. Note::
 
-      :ref:`XSLTResultsDisplay` needs to have a value in it for this option to
+      :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>` needs to have a value in it for this option to
       work.
 
    .. Warning::
@@ -117,9 +117,9 @@ Description:
 
    See
 
-   -  :ref:`XSLTDetailsDisplay`
+   -  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
-   -  :ref:`XSLTResultsDisplay`
+   -  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
 -  Also, the corresponding 856q field must have a valid MIME image extension 
    (e.g., "jpg") or MIME image type (i.e. starting with "image/"), or the 
@@ -156,11 +156,11 @@ Description:
 
 See also
 
--  :ref:`OPACDisplay856uAsImage`
+-  :ref:`OPACDisplay856uAsImage <OPACDisplay856uAsImage-label>`
 
--  :ref:`XSLTDetailsDisplay`
+-  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
--  :ref:`XSLTResultsDisplay`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
 .. _displayiconsxslt-label:
 
@@ -192,17 +192,17 @@ Description:
 
 .. Warning::
 
-   This is only used in XSLT displays, so :ref:`XSLTResultsDisplay` and/or 
-   :ref:`XSLTDetailsDisplay` must be set to use an XSLT stylesheet for 
+   This is only used in XSLT displays, so :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>` and/or 
+   :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` must be set to use an XSLT stylesheet for 
    this to show (default or custom)
 
 See also:
 
--  :ref:`DisplayOPACiconsXSLT`
+-  :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`
 
--  :ref:`XSLTResultsDisplay`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
--  :ref:`XSLTDetailsDisplay`
+-  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
 .. _intranet-includes-label:
 
@@ -239,13 +239,13 @@ Description:
 
 See also:
 
--  :ref:`IntranetmainUserblock`
+-  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
--  :ref:`IntranetNav`
+-  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`IntranetReportsHomeHTML`
+-  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
 
--  :ref:`StaffLoginInstructions`
+-  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetcolorstylesheet-label:
 
@@ -260,7 +260,7 @@ Description:
 -  This preference is used to set custom CSS settings to the staff interface. 
 
 -  The value is a .css file. If you only need to add some directives, not 
-   necessarily a whole file, use :ref:`IntranetUserCSS`
+   necessarily a whole file, use :ref:`IntranetUserCSS <IntranetUserCSS-label>`
 
 -  Enter just a filename, a full local path or a complete URL starting with 
    http:// (if the file lives on a remote server). Please note that if you 
@@ -277,9 +277,9 @@ Description:
 
 See also:
 
--  :ref:`intranetstylesheet`
+-  :ref:`intranetstylesheet <intranetstylesheet-label>`
 
--  :ref:`IntranetUserCSS`
+-  :ref:`IntranetUserCSS <IntranetUserCSS-label>`
 
 .. _intranetfavicon-label:
 
@@ -307,7 +307,7 @@ Description:
 
 See also:
 
--  :ref:`OpacFavicon`
+-  :ref:`OpacFavicon <OpacFavicon-label>`
 
 .. _intranetmainuserblock-label:
 
@@ -328,13 +328,13 @@ Description:
 
 See also:
 
--  :ref:`IntranetCirculationHomeHTML`
+-  :ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`
 
--  :ref:`IntranetNav`
+-  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`IntranetReportsHomeHTML`
+-  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
 
--  :ref:`StaffLoginInstructions`
+-  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetnav-label:
 
@@ -353,13 +353,13 @@ Description:
 
 See also:
 
--  :ref:`IntranetCirculationHomeHTML`
+-  :ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`
 
--  :ref:`IntranetmainUserblock`
+-  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
--  :ref:`IntranetReportsHomeHTML`
+-  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
 
--  :ref:`StaffLoginInstructions`
+-  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetreportshomehtml-label:
 
@@ -379,13 +379,13 @@ Description:
 
 See also:
 
--  :ref:`IntranetCirculationHomeHTML`
+-  :ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`
 
--  :ref:`IntranetmainUserblock`
+-  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
--  :ref:`IntranetNav`
+-  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`StaffLoginInstructions`
+-  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetslipprinterjs-label:
 
@@ -408,7 +408,7 @@ Description:
 
 See also:
 
--  :ref:`SlipCSS`
+-  :ref:`SlipCSS <SlipCSS-label>`
 
 .. _intranetstylesheet-label:
 
@@ -439,13 +439,13 @@ Description:
    interface CSS stylesheet.
 
    If you'd rather use the default staff interface CSS, but add your own 
-   personal touch, see :ref:`intranetcolorstylesheet`.
+   personal touch, see :ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>`.
 
 See also:
 
--  :ref:`intranetcolorstylesheet`
+-  :ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>`
 
--  :ref:`IntranetUserCSS`
+-  :ref:`IntranetUserCSS <IntranetUserCSS-label>`
 
 .. _intranetusercss-label:
 
@@ -460,7 +460,7 @@ Description:
    appearance of the staff interface.
 
 -  The value is CSS code. If you have a .css file ready, use 
-   :ref:`intranetcolorstylesheet` or :ref:`intranetstylesheet` instead.
+   :ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>` or :ref:`intranetstylesheet <intranetstylesheet-label>` instead.
 
 .. Note::
 
@@ -469,13 +469,13 @@ Description:
 
 See also:
 
--  :ref:`intranetcolorstylesheet`
+-  :ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>`
 
--  :ref:`intranetstylesheet`
+-  :ref:`intranetstylesheet <intranetstylesheet-label>`
 
--  :ref:`IntranetUserJS`
+-  :ref:`IntranetUserJS <IntranetUserJS-label>`
 
--  :ref:`OPACUserCSS`
+-  :ref:`OPACUserCSS <OPACUserCSS-label>`
 
 .. _intranetuserjs-label:
 
@@ -499,9 +499,9 @@ Description:
 
 See also:
 
--  :ref:`IntranetUserCSS`
+-  :ref:`IntranetUserCSS <IntranetUserCSS-label>`
 
--  :ref:`OPACUserJS`
+-  :ref:`OPACUserJS <OPACUserJS-label>`
 
 .. _slipcss-label:
 
@@ -520,7 +520,7 @@ Description:
 
 See also:
 
--  :ref:`IntranetSlipPrinterJS`
+-  :ref:`IntranetSlipPrinterJS <IntranetSlipPrinterJS-label>`
 
 .. _staffclientbaseurl-label:
 
@@ -542,7 +542,7 @@ Description:
 
 See also:
 
--  :ref:`OPACBaseURL`
+-  :ref:`OPACBaseURL <OPACBaseURL-label>`
 
 .. _staffhighlightedwords-label:
 
@@ -593,7 +593,7 @@ Description:
 
 See also:
 
--  :ref:`language`
+-  :ref:`language <language-label>`
 
 .. _stafflogininstructions-label:
 
@@ -611,13 +611,13 @@ Description:
 
 See also:
 
--  :ref:`IntranetCirculationHomeHTML`
+-  :ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`
 
--  :ref:`IntranetmainUserblock`
+-  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
--  :ref:`IntranetNav`
+-  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`IntranetReportsHomeHTML`
+-  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
 
 .. _template-label:
 
@@ -679,20 +679,20 @@ Description:
    record in the staff interface.
 
 -  If using a custom stylesheet that uses item MARC fields, enable the
-   :ref:`PassItemMarcToXSLT` system preference. Otherwise, item fields are
+   :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. Otherwise, item fields are
    not available for use in XSLT stylesheets.
 
 See also:
 
--  :ref:`OPACXSLTDetailsDisplay`
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
--  :ref:`XSLTListsDisplay`
+-  :ref:`XSLTListsDisplay <XSLTListsDisplay-label>`
 
--  :ref:`XSLTResultsDisplay`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
--  :ref:`DisplayIconsXSLT`
+-  :ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>`
 
--  :ref:`PassItemMarcToXSLT`
+-  :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`
 
 .. _xsltlistsdisplay-label:
 
@@ -734,18 +734,18 @@ Description:
    :ref:`list <lists-label>` in the staff interface.
 
 -  If using a custom stylesheet that uses item MARC fields, enable the
-   :ref:`PassItemMarcToXSLT` system preference. Otherwise, item fields are
+   :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. Otherwise, item fields are
    not available for use in XSLT stylesheets.
 
 See also:
 
--  :ref:`OPACXSLTListsDisplay`
+-  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
 
--  :ref:`XSLTDetailsDisplay`
+-  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
--  :ref:`XSLTResultsDisplay`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
--  :ref:`PassItemMarcToXSLT`
+-  :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`
 
 .. _xsltresultsdisplay-label:
 
@@ -787,22 +787,22 @@ Description:
    :ref:`search results <search-results-label>` in the staff interface.
 
 -  If using a custom stylesheet that uses item MARC fields, enable the
-   :ref:`PassItemMarcToXSLT` system preference. Otherwise, item fields are
+   :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. Otherwise, item fields are
    not available for use in XSLT stylesheets.
 
 See also:
 
--  :ref:`OPACXSLTResultsDisplay`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
--  :ref:`AuthorityXSLTResultsDisplay`
+-  :ref:`AuthorityXSLTResultsDisplay <AuthorityXSLTResultsDisplay-label>`
 
--  :ref:`XSLTDetailsDisplay`
+-  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
--  :ref:`XSLTListsDisplay`
+-  :ref:`XSLTListsDisplay <XSLTListsDisplay-label>`
 
--  :ref:`DisplayIconsXSLT`
+-  :ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>`
 
--  :ref:`PassItemMarcToXSLT`
+-  :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`
 
 .. _staff-client-authentication-preferences-label:
 
@@ -919,7 +919,7 @@ Description:
 
 See also:
 
--  :ref:`OPACShowCheckoutName`
+-  :ref:`OPACShowCheckoutName <OPACShowCheckoutName-label>`
 
 .. _intranetbookbag-label:
 
@@ -943,7 +943,7 @@ Description:
 
 See also:
 
--  :ref:`opacbookbag`
+-  :ref:`opacbookbag <opacbookbag-label>`
 
 .. _intranetcatalogsearchpulldown-label:
 
@@ -1063,9 +1063,9 @@ Description:
 
 See also:
 
--  :ref:`viewLabeledMARC`
+-  :ref:`viewLabeledMARC <viewLabeledMARC-label>`
 
--  :ref:`viewMARC`
+-  :ref:`viewMARC <viewMARC-label>`
 
 .. _viewlabeledmarc-label:
 
@@ -1091,9 +1091,9 @@ Description:
 
 See also:
 
--  :ref:`viewISBD`
+-  :ref:`viewISBD <viewISBD-label>`
 
--  :ref:`viewMARC`
+-  :ref:`viewMARC <viewMARC-label>`
 
 .. _viewmarc-label:
 
@@ -1119,6 +1119,6 @@ Description:
 
 See also:
 
--  :ref:`viewISBD`
+-  :ref:`viewISBD <viewISBD-label>`
 
--  :ref:`viewLabeledMARC`
+-  :ref:`viewLabeledMARC <viewLabeledMARC-label>`

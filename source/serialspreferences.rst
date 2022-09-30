@@ -73,7 +73,7 @@ Description:
    when viewing a bibliographic record with a subscription attached in the OPAC.
 
 -  When using the subscription tab, you can choose how many issues to show with 
-   the :ref:`OPACSerialIssueDisplayCount` system preference.
+   the :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` system preference.
 
 .. _opacserialissuedisplaycount-label:
 
@@ -97,7 +97,7 @@ Description:
     you create items for issues. It only affects the number of issues
     displayed in the 'Subscriptions' tab.
 
--  You can choose which tab users see first with the :ref:`opacSerialDefaultTab` 
+-  You can choose which tab users see first with the :ref:`opacSerialDefaultTab <opacSerialDefaultTab-label>` 
    system preference.
 
 -  The number of issues shown can also be set for individual subscriptions when 

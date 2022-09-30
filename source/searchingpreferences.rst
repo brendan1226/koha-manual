@@ -253,7 +253,7 @@ Description:
 .. Warning::
 
    This system preference is used with Elasticsearch only. If you use Zebra as
-   your :ref:`SearchEngine`, it will not change anything.
+   your :ref:`SearchEngine <SearchEngine-label>`, it will not change anything.
 
 .. _querystemming-label:
 
@@ -337,7 +337,7 @@ Description:
 .. Warning::
 
    This system preference assumes that XSLT stylesheets are used, as set in the
-   :ref:`OPACXSLTDetailsDisplay` or :ref:`XSLTDetailsDisplay` system
+   :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` or :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` system
    preferences.
 
 .. _tracesubjectsubdivisions-label:
@@ -373,7 +373,7 @@ Description:
 .. Warning::
 
    This system preference assumes that XSLT stylesheets are used, as set in the
-   :ref:`OPACXSLTDetailsDisplay` or :ref:`XSLTDetailsDisplay` system
+   :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` or :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` system
    preferences.
 
 .. _useicustylequotes-label:
@@ -505,7 +505,7 @@ Description:
    |searchresults-facets|
 
 -  The relevance of these numbers highly depends on the value of the
-   :ref:`maxRecordsForFacets` preference.
+   :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` preference.
 
 -  Showing these numbers can potentially affect the performance of your
    searching, so test your system with different values for this preference to
@@ -670,9 +670,9 @@ Description:
    interface.
 
 -  If you want users to be able to change that number, enable the 
-   :ref:`numSearchResultsDropdown` system preference.
+   :ref:`numSearchResultsDropdown <numSearchResultsDropdown-label>` system preference.
 
--  Use :ref:`OPACnumSearchResults` to define the default number of results per 
+-  Use :ref:`OPACnumSearchResults <OPACnumSearchResults-label>` to define the default number of results per 
    page in the OPAC.
 
 .. _numsearchresultsdropdown-label:
@@ -696,9 +696,9 @@ Description:
    the :ref:`search results<search-results-label>` allowing the user to choose
    how many results they want to see per page.
 
--  Use :ref:`numSearchResults` to determine what is the default value.
+-  Use :ref:`numSearchResults <numSearchResults-label>` to determine what is the default value.
 
--  Use :ref:`OPACnumSearchResultsDropdown` to define if the dropdown appears in 
+-  Use :ref:`OPACnumSearchResultsDropdown <OPACnumSearchResultsDropdown-label>` to define if the dropdown appears in 
    the OPAC.
 
 .. _opacdefaultsortfield-and-opacdefaultsortorder-label:
@@ -764,9 +764,9 @@ Description:
    per page in search results in the OPAC.
 
 -  If you want users to be able to change that number, enable the 
-   :ref:`OPACnumSearchResultsDropdown` system preference.  
+   :ref:`OPACnumSearchResultsDropdown <OPACnumSearchResultsDropdown-label>` system preference.  
 
--  Use :ref:`numSearchResults` to define the default number of results per 
+-  Use :ref:`numSearchResults <numSearchResults-label>` to define the default number of results per 
    page in the staff interface.
 
 .. _opacnumsearchresultsdropdown-label:
@@ -790,9 +790,9 @@ Description:
    the search results allowing the user to choose how many results they want to 
    see per page.
 
--  Use :ref:`OPACnumSearchResults` to determine what is the default value.
+-  Use :ref:`OPACnumSearchResults <OPACnumSearchResults-label>` to determine what is the default value.
 
--  Use :ref:`numSearchResultsDropdown` to define if the dropdown appears in 
+-  Use :ref:`numSearchResultsDropdown <numSearchResultsDropdown-label>` to define if the dropdown appears in 
    the staff interface.
 
 .. _passitemmarctoxslt-label:
@@ -823,17 +823,17 @@ Description:
 
    -  Use the following system preferences for custom stylesheets:
 
-      -  :ref:`OPACXSLTDetailsDisplay`
+      -  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
-      -  :ref:`OPACXSLTListsDisplay`
+      -  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
 
-      -  :ref:`OPACXSLTResultsDisplay`
+      -  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
-      -  :ref:`XSLTDetailsDisplay`
+      -  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
-      -  :ref:`XSLTListsDisplay`
+      -  :ref:`XSLTListsDisplay <XSLTListsDisplay-label>`
 
-      -  :ref:`XSLTResultsDisplay`
+      -  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
 -  If this system preference is disabled, records are displayed faster when
    using the default XSLT stylesheets.
@@ -957,7 +957,7 @@ Description:
 
 See also:
 
--  :ref:`OpacAdvancedSearchTypes`
+-  :ref:`OpacAdvancedSearchTypes <OpacAdvancedSearchTypes-label>`
 
 ..
   This text was here, I think it refers to adding custom options? I'm not sure... CCLR 2022-07-18
@@ -1012,7 +1012,7 @@ Description:
 
 See also:
 
--  :ref:`OPACNumbersPreferPhrase`
+-  :ref:`OPACNumbersPreferPhrase <OPACNumbersPreferPhrase-label>`
 
 .. _loadsearchhistorytothefirstloggeduser-label:
 
@@ -1061,5 +1061,5 @@ Description:
 
 See also:
 
--  :ref:`IntranetNumbersPreferPhrase`
+-  :ref:`IntranetNumbersPreferPhrase <IntranetNumbersPreferPhrase-label>`
 

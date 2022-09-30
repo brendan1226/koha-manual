@@ -80,7 +80,7 @@ to search different indexes at the same time.
 
 |advancedsearch-searchfor|
 
-If the :ref:`expandedSearchOption` system preference is set to 'show', options
+If the :ref:`expandedSearchOption <expandedSearchOption-label>` system preference is set to 'show', options
 to choose Boolean operators will be automatically displayed. If the preference
 is set to 'don't show', clicking 'More options' will make those options appear.
 
@@ -196,13 +196,13 @@ by item type, shelving location or collection.
 |advancedsearch-itypetabs|
 
 The tabs shown here, as well as their order are controlled by the
-:ref:`AdvancedSearchTypes` system preference (or :ref:`OpacAdvancedSearchTypes`
+:ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference (or :ref:`OpacAdvancedSearchTypes <OpacAdvancedSearchTypes-label>`
 for the advanced search form in the OPAC).
 
 .. Note::
 
-   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
-   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the 'Item
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>`
+   or the :ref:`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences (uncheck the 'Item
    types' option).
 
    It is not possible to hide it in the staff interface.
@@ -234,15 +234,15 @@ Date and language limits
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The next section only appears if you click 'More option' or if the
-:ref:`expandedSearchOption` system preference is set to 'show'. It allows you
+:ref:`expandedSearchOption <expandedSearchOption-label>` system preference is set to 'show'. It allows you
 to limit your search based on publication date or language.
 
 |advancedsearch-date|
 
 .. Note::
 
-   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
-   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>`
+   or the :ref:`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences (uncheck the
    'Publication date' or the 'Language' option).
 
    It is not possible to hide it in the staff interface.
@@ -269,7 +269,7 @@ in specific languages or translated from specific languages.
 .. Note::
 
    By default, the languages drop-down menus are populated by all languages. It
-   is possible to limit the list with the :ref:`AdvancedSearchLanguages` system
+   is possible to limit the list with the :ref:`AdvancedSearchLanguages <AdvancedSearchLanguages-label>` system
    preference.
 
 For each search field, the following indexes are searched (see more
@@ -297,8 +297,8 @@ The next section allows you to limit your search with coded values.
 
 .. Note::
 
-   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
-   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>`
+   or the :ref:`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences (uncheck the
    'Subtypes' option).
 
    It is not possible to hide it in the staff interface.
@@ -430,8 +430,8 @@ The 'location and availability' section allows you to limit your search further.
 
 .. Note::
 
-   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
-   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the 'Location
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>`
+   or the :ref:`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences (uncheck the 'Location
    and availability' option).
 
    It is not possible to hide it in the staff interface.
@@ -454,7 +454,7 @@ search groups, they will appear under 'Groups of libraries'.
 .. Note::
 
    By default, the location limit looks for the item's home library. This can
-   be changed with the :ref:`SearchLimitLibrary` system preference.
+   be changed with the :ref:`SearchLimitLibrary <SearchLimitLibrary-label>` system preference.
 
 For each search field, the following indexes are searched (see more
 about indexes and which MARC fields are indexed in each in the
@@ -481,8 +481,8 @@ Finally, you can choose how the results will be sorted.
 
 .. Note::
 
-   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions`
-   or the :ref:`OpacAdvSearchOptions` system preferences (uncheck the 'Sorting'
+   In the OPAC, this section can be hidden with the :ref:`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>`
+   or the :ref:`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences (uncheck the 'Sorting'
    option).
 
    It is not possible to hide it in the staff interface.
@@ -527,7 +527,7 @@ search.
 
 |searchresults|
 
-If :ref:`StaffHighlightedWords` is set to 'highlight', the search term(s) will be
+If :ref:`StaffHighlightedWords <StaffHighlightedWords-label>` is set to 'highlight', the search term(s) will be
 highlighted in yellow with red text in every record. You can remove the
 highlighting by clicking the 'Unhighlight' link at the top of the page.
 
@@ -549,7 +549,7 @@ Under each title in the list, a series of values from the record's leader will
 appear. It is important to note that this has nothing to do with the item types
 or collection codes assigned to the items, this data is all pulled from the
 record's fixed fields. This can be turned on or off with the
-:ref:`DisplayIconsXSLT` system preference.
+:ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>` system preference.
 
 In the right column, the availability and information of the items attached to
 the record are displayed.
@@ -592,11 +592,11 @@ The following will appear as unavailable:
 
 The availability of items is displayed only for the first twenty items in the
 record. This number can be changed with the
-:ref:`MaxSearchResultsItemsPerRecordStatusCheck` system preference.
+:ref:`MaxSearchResultsItemsPerRecordStatusCheck <MaxSearchResultsItemsPerRecordStatusCheck-label>` system preference.
 
 If records have a lot of items, only twenty items will be displayed in the
 search results by default. This number can be changed with the
-:ref:`maxItemsInSearchResults` system preference.
+:ref:`maxItemsInSearchResults <maxItemsInSearchResults-label>` system preference.
 
 If cover image-related :ref:`Enhanced content system preferences <enhanced-content-system-preferences-label>`
 are enabled, cover images will appear next to the search results.
@@ -632,7 +632,7 @@ Currently available facets include:
 
    .. Note::
 
-      This depends on your setting for the :ref:`DisplayLibraryFacets` system
+      This depends on your setting for the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system
       preference.
 
 -  Titles (uniform title headings) (zebra only)
@@ -643,21 +643,21 @@ Currently available facets include:
    from the :ref:`search engine configuration page<search-engine-configuration>`.
 
 By default, facets are constructed using the first twenty records. You can
-customize this with the :ref:`maxRecordsForFacets` system preference.
+customize this with the :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` system preference.
 
 If you want to show the number of records that correspond to each facet next to
-it, you can make it appear with the :ref:`displayFacetCount` system preference.
-Note that this number is dependent on the :ref:`maxRecordsForFacets` system
+it, you can make it appear with the :ref:`displayFacetCount <displayFacetCount-label>` system preference.
+Note that this number is dependent on the :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` system
 preference.
 
 When there are more than five facets in a category, a 'Show more' link
 will appear. By default, this link will show up to twenty facets. You can
-change the maximum number of facets shown with the :ref:`FacetMaxCount` system
+change the maximum number of facets shown with the :ref:`FacetMaxCount <FacetMaxCount-label>` system
 preference.
 
 By default, when facets are longer than twenty characters, will be truncated.
 You can change the number of character after which a facet is truncated with the
-:ref:`FacetLabelTruncationLength` system preference.
+:ref:`FacetLabelTruncationLength <FacetLabelTruncationLength-label>` system preference.
 
 .. Note::
 
@@ -665,11 +665,11 @@ You can change the number of character after which a facet is truncated with the
    users.
 
 By default, facets in each category are ordered alphabetically. You can change
-the order with the :ref:`FacetOrder` system preference.
+the order with the :ref:`FacetOrder <FacetOrder-label>` system preference.
 
 When using UNIMARC, the default separator for authors' last and first names in
 the facets is a comma, but you can change this using the
-:ref:`UNIMARCAuthorsFacetsSeparator` system preference, if necessary.
+:ref:`UNIMARCAuthorsFacetsSeparator <UNIMARCAuthorsFacetsSeparator-label>` system preference, if necessary.
 
 .. _search-results-actions-labels:
 
@@ -685,7 +685,7 @@ actions on selected records.
 
 -  Unhighlight: removes the red/yellow highlighting of the search term(s).
 
-   -  If :ref:`StaffHighlightedWords` is set to 'highlight', the search term(s)
+   -  If :ref:`StaffHighlightedWords <StaffHighlightedWords-label>` is set to 'highlight', the search term(s)
       will be highlighted in yellow with red text in every record. The
       'Unhighlight' link removes the highlighting.
 
@@ -693,7 +693,7 @@ actions on selected records.
 
     .. Note::
 
-       The :ref:`intranetbookbag` system preference needs to be set to 'Show'
+       The :ref:`intranetbookbag <intranetbookbag-label>` system preference needs to be set to 'Show'
        in order for that button to appear.
 
 -  Add to list: adds selected record(s) to the chosen :ref:`list <lists-label>`.
@@ -706,7 +706,7 @@ actions on selected records.
 
    .. Note::
 
-      The :ref:`BrowseResultSelection` system preference needs to be enabled in
+      The :ref:`BrowseResultSelection <BrowseResultSelection-label>` system preference needs to be enabled in
       order for that button to appear.
 
 -  Z39.50/SRU search: opens the Z39.50/SRU search popup window with the fields
@@ -737,7 +737,7 @@ Under each record, at the bottom, there are more action links:
 
     .. Note::
 
-       The :ref:`intranetbookbag` system preference needs to be set to 'Show'
+       The :ref:`intranetbookbag <intranetbookbag-label>` system preference needs to be set to 'Show'
        in order for that link to appear.
 
 -  Request article: links to that record's
@@ -751,7 +751,7 @@ Under each record, at the bottom, there are more action links:
 
    .. Note::
 
-      The 'OPAC view' option needs the :ref:`OPACBaseURL` system preference to
+      The 'OPAC view' option needs the :ref:`OPACBaseURL <OPACBaseURL-label>` system preference to
       be properly set.
 
 .. _search-history-label:
@@ -759,7 +759,7 @@ Under each record, at the bottom, there are more action links:
 Search history
 -------------------------------------------------------------------------------
 
-If the :ref:`EnableSearchHistory` system preference set to keep the search
+If the :ref:`EnableSearchHistory <EnableSearchHistory-label>` system preference set to keep the search
 history, you can access this information by clicking on your username in the
 top right of the staff interface and choosing 'Search history'.
 

@@ -475,7 +475,7 @@ record the form will include the record number info).
 
 -  Item type for older issues: if creating items upon reception, choose the
    item type that will be assigned to previous issues when receiving new issues.
-   This will only appear only if the :ref:`makePreviousSerialAvailable` is
+   This will only appear only if the :ref:`makePreviousSerialAvailable <makePreviousSerialAvailable-label>` is
    enabled.
 
 -  Grace period: the number of days before an issue is automatically moved
@@ -487,7 +487,7 @@ record the form will include the record number info).
    issues appear by default in the staff interface catalog, in the
    'Subscriptions' tab of the bibliographic record.
 
-   -  If this is left empty, the value of the :ref:`StaffSerialIssueDisplayCount`
+   -  If this is left empty, the value of the :ref:`StaffSerialIssueDisplayCount <StaffSerialIssueDisplayCount-label>`
       system preference will be used.
 
    .. Note::
@@ -500,7 +500,7 @@ record the form will include the record number info).
    issues appear by default in the OPAC, in the 'Subscriptions' tab in
    bibliographic records
 
-   -  If this is left empty, the value of the :ref:`OPACSerialIssueDisplayCount`
+   -  If this is left empty, the value of the :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>`
       system preference will be used.
 
    .. Note::
@@ -710,7 +710,7 @@ Creating a routing list
 -------------------------------------------------------------------------------
 
 A routing list is a list of people who receive the serial before it goes
-to the shelf. To enable routing lists, set your :ref:`RoutingSerials` preference 
+to the shelf. To enable routing lists, set your :ref:`RoutingSerials <RoutingSerials-label>` preference 
 to 'Use'.
 
 When on the subscription page you will see a link to the left that reads
@@ -736,7 +736,7 @@ list. When you have chosen all of the people for the list, click the
 
 From this form, you can play with the order of the users and add notes. 
 If you always add the same note, you can enter it in the 
-:ref:`RoutingListNote` system preference.
+:ref:`RoutingListNote <RoutingListNote-label>` system preference.
 
 If the list looks the way you expect it to, click 'Save'. 
 
@@ -746,7 +746,7 @@ version of the list.
 
 |previewroutinglist|
 
-If :ref:`RoutingListAddReserves` is enabled, patrons listed in the routing list 
+If :ref:`RoutingListAddReserves <RoutingListAddReserves-label>` is enabled, patrons listed in the routing list 
 will automatically be added to the holds list for the issue.
 
 To see a list of all of the routing lists for a specific patron is visit
@@ -787,7 +787,7 @@ Subscriptions in the OPAC
 -------------------------------------------------------------------------------
 
 When viewing the subscription in the OPAC there will be several options. You 
-can choose which tab appears by default with the :ref:`opacSerialDefaultTab` 
+can choose which tab appears by default with the :ref:`opacSerialDefaultTab <opacSerialDefaultTab-label>` 
 system preference.
 
 Like in the staff interface, there will be a Subscriptions tab on the
@@ -797,10 +797,10 @@ bibliographic record.
 
 Under this tab will appear the number of issues you chose when 
 :ref:`setting up the subscription <add-a-subscription-label>` or in your
-:ref:`OPACSerialIssueDisplayCount` system preference. Clicking the 'More 
+:ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` system preference. Clicking the 'More 
 details' link will provide you with additional information about the serial 
 history. You can set the default view of the serial history in the OPAC with 
-the :ref:`SubscriptionHistory` system preference.
+the :ref:`SubscriptionHistory <SubscriptionHistory-label>` system preference.
 
 There are two views, brief and full. The brief serial subscription history
 will show basic information regarding the subscription.
@@ -911,15 +911,15 @@ renewal options.
    subscription lasts
 
 -  Library: enter the library for which this subscription is, this will only
-   appear if :ref:`RenewSerialAddsSuggestion` is set to 'Add'
+   appear if :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` is set to 'Add'
 
 -  Note for the librarian that will manage your renewal request: enter any 
    notes you might have about this renewal. This will only appear if
-   :ref:`RenewSerialAddsSuggestion` is set to 'Add'
+   :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` is set to 'Add'
 
 Click 'Submit'.
 
-If your :ref:`RenewSerialAddsSuggestion` system preference is enabled, renewing 
+If your :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` system preference is enabled, renewing 
 a subscription will create a purchase suggestion in the 
 :ref:`acquisitions module<acquisitions-label>` so that your acquisitions staff 
 can manage it.
