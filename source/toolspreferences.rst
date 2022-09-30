@@ -92,7 +92,7 @@ Description:
 -  In the :ref:`batch item modification tool <batch-item-modification-label>`
    this will prevent the display of more than the items you entered in this
    preference, but you will be able to modify more than the number you
-   enter here (see :ref:`MaxItemsToProcessForBatchMod`).
+   enter here (see :ref:`MaxItemsToProcessForBatchMod<maxitemsforbatchmod-label>`).
 
 .. Note::
 
@@ -150,7 +150,8 @@ Description:
 .. Note::
 
    You can use CSS id's and classes in your HTML and format them with the 
-   :ref:`OPACUserCSS` or :ref:`IntranetUserCSS` system preferences.
+   :ref:`OPACUserCSS <opacusercss-label>` or
+   :ref:`IntranetUserCSS <intranetusercss-label>` system preferences.
 
 -  A WYSIWYG (what you see is what you get) editor is a user-friendly editor 
    with functions similar to word processing software. Use this if you are 

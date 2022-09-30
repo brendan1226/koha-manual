@@ -1946,7 +1946,7 @@ Description:
 
 .. _opacreportproblem-label:
 
-OpacReportProblem
+OPACReportProblem
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ patrons to submit problem reports for OPAC pages to the library 

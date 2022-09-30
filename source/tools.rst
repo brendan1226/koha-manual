@@ -264,7 +264,7 @@ is removed.
  **Important**
 
     cardnumber, surname, and all fields you have
-    defined in the :ref:`BorrowerMandatoryField`
+    defined in the :ref:`BorrowerMandatoryField <borrowermandatoryfield-label>`
     preference are required and must match valid entries in your
     database.
 
@@ -278,7 +278,7 @@ is removed.
 
     **Important**
 
-    Date formats should match your :ref:`system preference <dateformat-label>`,
+    Date formats should match your :ref:`dateformat system preference <dateformat-label>`,
     and must be zero-padded, e.g. '01/02/2008'. Alternatively you can supply
     dates in ISO format (e.g. '2008-12-01').
 
@@ -380,8 +380,8 @@ Each notice and slip can be edited on a per library basis, by default
 you will see the notices for all libraries.
 
 If you have a style you'd like applied to all slips you can point the
-:ref:`SlipCSS` preference to a stylesheet. The same is true for
-notices, using the :ref:`NoticeCSS` preference to define a
+:ref:`SlipCSS <slipcss-label>` preference to a stylesheet. The same is true for
+notices, using the :ref:`NoticeCSS <noticecss-label>` preference to define a
 stylesheet.
 
 You will also want to review the `Customising notices and slips
@@ -426,7 +426,7 @@ To add a new notice or slip
       |image1220|
 
    -  If you're using the
-      :ref:`TalkingTechItivaPhoneNotification`
+      :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotification-label>`
       service you can set up a Phone notification
 
       |image1221|
@@ -437,7 +437,7 @@ To add a new notice or slip
       |image1222|
 
    -  If you have enabled SMS notices with the
-      :ref:`SMSSendDriver` preference you can set the text
+      :ref:`SMSSendDriver <smssenddriver-label>` preference you can set the text
       for your SMS notices next
 
       |image1223|
@@ -497,7 +497,7 @@ To add a new notice or slip
              slips or notice you can enter data in the Other name or
              Initials field for each patron and use that value instead.
 
-   -  The system preference :ref:`TranslateNotices` will add tabs for each
+   -  The system preference :ref:`TranslateNotices <translatenotices-label>` will add tabs for each
       installed language to the notices editor. The notice defined in the
       'Default' tab will be used if there is no preferred language set
       for a patron.
@@ -565,7 +565,7 @@ Existing notices and slips
 Among the default notices are notices for several common actions within
 Koha. All of these notices can be customized by altering their text via
 the Notices & slips tool and their style using the
-:ref:`NoticeCSS` preference to define a stylesheet. You will
+:ref:`NoticeCSS <noticecss-label>` preference to define a stylesheet. You will
 also want to review the `Customising notices and slips
 <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
 wiki page for information on formatting item
@@ -580,13 +580,13 @@ information in these notices. Here are some of what those notices do:
 -  ACCOUNT\_PAYMENT
 
    -  This notice is sent for each payment transaction in a patron's
-      account if the :ref:`UseEmailReceipts` system preference is set
+      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system preference is set
       to 'Send'.
 
 -  ACCOUNT\_WRITEOFF
 
    -  This notice is sent for each writeoff transaction in a patron's
-      account if the :ref:`UseEmailReceipts` system preference is set
+      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system preference is set
       to 'Send'.
 
 -  ACQCLAIM (Acquisition claim)
@@ -657,7 +657,7 @@ information in these notices. Here are some of what those notices do:
       and the patron has chosen to receive it in their 
       :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
-   -  In order to send this notice, you must set the :ref:`AutoRenewalNotices` 
+   -  In order to send this notice, you must set the :ref:`AutoRenewalNotices <autorenewalnotices-label>`
       system preference to "according to patron messaging preferences".
 
    -  This notice is set so that, depending on the result of the renewal, 
@@ -669,7 +669,7 @@ information in these notices. Here are some of what those notices do:
       and the patron has chosen to receive the digest in their 
       :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
-   -  In order to send this notice, you must set the :ref:`AutoRenewalNotices` 
+   -  In order to send this notice, you must set the :ref:`AutoRenewalNotices <autorenewalnotices-label>`
       system preference to "according to patron messaging preferences".
 
    -  This notice is set so that, depending on the result of the renewal, 
@@ -690,7 +690,7 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice
@@ -698,7 +698,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  CHECKINSLIP
 
@@ -717,7 +717,7 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice
@@ -725,7 +725,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  DISCHARGE
 
@@ -735,7 +735,7 @@ information in these notices. Here are some of what those notices do:
   -  The PDF can either be downloaded by the patron from their patron
      account or from the staff interface when discharging a patron
 
-  -  The discharge feature is controlled by the :ref:`useDischarge`
+  -  The discharge feature is controlled by the :ref:`useDischarge <usedischarge-label>`
      system preference.
 
 -  DUE
@@ -745,7 +745,7 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice
@@ -753,7 +753,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  DUEDGST
 
@@ -762,7 +762,7 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice as a digest
@@ -770,14 +770,14 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  HOLD (Hold available for pickup)
 
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice
@@ -785,7 +785,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
    -  When this notice references the branches table it is referring to
       the pickup branch information.
@@ -794,7 +794,7 @@ information in these notices. Here are some of what those notices do:
    placed)
 
    -  This notice requires the
-      :ref:`emailLibrarianWhenHoldIsPlaced`
+      :ref:`emailLibrarianWhenHoldIsPlaced <emaillibrarianwhenholdisplaced-label>`
       system preference to be set to 'Enable'
 
    -  When this notice references the branches table it is referring to
@@ -806,7 +806,7 @@ information in these notices. Here are some of what those notices do:
       are expiring soon.
 
    -  Requires that you have the
-      :ref:`MembershipExpiryDaysNotice` set
+      :ref:`MembershipExpiryDaysNotice <membershipexpirydaysnotice-label>` set
       and the :ref:`related cron job <cron-notify-patrons-of-expiration-label>` set.
 
 -  NOTIFY\_MANAGER
@@ -838,7 +838,7 @@ information in these notices. Here are some of what those notices do:
       :ref:`a patron requests a new password from the OPAC <resetting-your-password-label>` 
       in order to validate the email address.
 
-   -  The password reset feature is controlled by the :ref:`OpacResetPassword`
+   -  The password reset feature is controlled by the :ref:`OpacResetPassword <opacresetpassword-label>`
       system preference.
 
 -  PICKUP\_RECALLED\_ITEM
@@ -853,7 +853,7 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice
@@ -861,7 +861,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  PREDUEDGST
 
@@ -871,7 +871,7 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if two criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
       2. The patron has requested to receive this notice as a digest
@@ -879,7 +879,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  REJECTED
 
@@ -895,10 +895,10 @@ information in these notices. Here are some of what those notices do:
    -  This notice is used if three criteria are met:
 
       1. The
-         :ref:`EnhancedMessagingPreferences`
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
-      2. The :ref:`RenewalSendNotice` preference is
+      2. The :ref:`RenewalSendNotice <renewalsendnotice-label>` preference is
          set to 'Send'
 
       3. The patron has requested to receive the checkout notice
@@ -906,7 +906,7 @@ information in these notices. Here are some of what those notices do:
          -  *Get there:*\ OPAC > Login > your messaging
 
          -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices`
+            :ref:`Notices <notices-label>`
 
 -  RETURN\_RECALLED\_ITEM
 
@@ -945,7 +945,7 @@ information in these notices. Here are some of what those notices do:
       shared list.
 
    -  Requires that you set
-      :ref:`OpacAllowSharingPrivateLists`
+      :ref:`OpacAllowSharingPrivateLists <opacallowsharingprivatelists-label>`
       to 'Allow'
 
 -  SHARE\_INVITE
@@ -954,7 +954,7 @@ information in these notices. Here are some of what those notices do:
       list with them.
 
    -  Requires that you set
-      :ref:`OpacAllowSharingPrivateLists`
+      :ref:`OpacAllowSharingPrivateLists <opacallowsharingprivatelists-label>`
       to 'Allow'
 
 -  TO\_PROCESS
@@ -968,7 +968,7 @@ information in these notices. Here are some of what those notices do:
 -  WELCOME
 
    -  Sent to patrons when their account is set up if the
-      :ref:`AutoEmailNewUser` preference is set to
+      :ref:`AutoEmailNewUser <autoemailnewuser-label>` preference is set to
       'Send'
 
    .. Note::
@@ -979,7 +979,7 @@ information in these notices. Here are some of what those notices do:
 There are also a set of predefined slips (or receipts) listed on this
 page. All of these slips can be customized by altering their text via
 the Notices & slips tool and their style using the
-:ref:`SlipCSS` preference to define a stylesheet. Here is what
+:ref:`SlipCSS <slipcss-label>` preference to define a stylesheet. Here is what
 those slips are used for:
 
 -  AR\_SLIP
@@ -1051,7 +1051,7 @@ these messages.
     **Important**
 
     Depending on the value of your
-    :ref:`OverdueNoticeCalendar` preference the
+    :ref:`OverdueNoticeCalendar <overduenoticecalendar-label>` preference the
     delay may or may not include days the library is closed based on the
     :ref:`holiday calendar <calendar-label>`.
 
@@ -1079,13 +1079,13 @@ items
 
    -  If you choose to restrict a patron in this way you can also have
       Koha automatically remove that restriction with the
-      :ref:`AutoRemoveOverduesRestrictions`
+      :ref:`AutoRemoveOverduesRestrictions <autoremoveoverduesrestrictions-label>`
       preference.
 
 -  Next you can choose the delivery method for the overdue notice. You
    can choose from Email, Phone (if you are using the :ref:`iTiva Talking
    Tech service <talkingtechitivaphonenotification-label>`), Print and SMS
-   (if you have set your :ref:`SMSSendDriver`).
+   (if you have set your :ref:`SMSSendDriver <smssenddriver-label>`).
 
 .. _patron-card-creator-label:
 
@@ -1463,7 +1463,7 @@ Manage images
 Images uploaded using this tool will appear on the menu when creating
 :ref:`patron card layouts <patron-card-layouts-label>`. You are limited in how many
 images you can upload (not counting patron images) by the
-:ref:`ImageLimit` system preference.
+:ref:`ImageLimit <imagelimit-label>` system preference.
 
     **Important**
 
@@ -1520,7 +1520,7 @@ them from the system completely).
     **Important**
 
     The anonymization will fail quietly if
-    :ref:`AnonymousPatron` preference does not contain a
+    :ref:`AnonymousPatron <anonymouspatron-label>` preference does not contain a
     valid value.
 
 |image277|
@@ -2236,7 +2236,7 @@ Choose the filters (library, shelving location, callnumbers, statuses or item
 types) to generate a list with which to compare your barcodes. Click on 
 'Submit'.
 
-.. Note ::
+.. Note::
 
    Depending on the number of barcodes you are comparing, this may take a few
    minutes. It is not recommended to compare lists of more than 1000 barcodes 
@@ -2245,7 +2245,7 @@ types) to generate a list with which to compare your barcodes. Click on
 Once Koha has finished comparing the barcodes file to the generated list, it
 will return the number of items updated and a list of problematic items.
 
-.. Note ::
+.. Note::
 
    Unlike when :ref:`creating a shelf list <creating-a-shelf-list-label>`, the 
    list that will be presented here will only contain the items that Koha has 
@@ -2693,7 +2693,7 @@ Quick spine label creator
     prints a spine label in the first spot on the label sheet.
 
     -  Define the fields you want to print on the spine label in the
-       :ref:`SpineLabelFormat` system preference
+       :ref:`SpineLabelFormat <spinelabelformat-label>` system preference
 
     -  Format your label printing by editing spinelabel.css found in
        koha-tmpl/intranet-tmpl/prog/en/css/
@@ -2721,7 +2721,7 @@ it should be sent to if it is not at the correct one.
 
     **Important**
 
-    The :ref:`AutomaticItemReturn` system preference
+    The :ref:`AutomaticItemReturn <automaticitemreturn-label>` system preference
     must be set to "Don't automatically transfer items to their home
     library when they are returned" for rotating collections to function
     properly.
@@ -3173,7 +3173,7 @@ steps. The first is to stage records for import.
          -  When using the ISBN matching rule Koha will find only exact
             matches. If you find that the ISBN match is not working to
             your satisfaction you can change the
-            :ref:`AggressiveMatchOnISBN`
+            :ref:`AggressiveMatchOnISBN <aggressivematchonisbn-label>`
             preference to 'Do' and then run your import again.
 
       -  Action if matching record found: choose what to do with matching 
@@ -3369,7 +3369,8 @@ To access this tool staff need the
 :ref:`upload\_local\_cover\_images permission <patron-permissions-defined-label>`.
 
 For images to show in the staff client and OPAC you need to set
-:ref:`LocalCoverImages` and :ref:`OPACLocalCoverImages` preferences to
+:ref:`LocalCoverImages <localcoverimages-label>` and
+:ref:`OPACLocalCoverImages <opaclocalcoverimages-label>` preferences to
 'Show'.
 
 Images can be uploaded in batches or individually.
@@ -3490,10 +3491,10 @@ Libraries can define library closings and holidays to be used when
 calculating due dates. You can make use of the calendar by turning on
 the proper system preferences:
 
--  :ref:`useDaysMode`: Choose the method for calculating due date - either 
+-  :ref:`useDaysMode <usedaysmode-label>`: Choose the method for calculating due date - either
    include days the library is closed in the calculation or don't include them
 
--  :ref:`finescalendar`: This will check the holiday calendar before charging 
+-  :ref:`finescalendar <finescalendar-label>`: This will check the holiday calendar before charging
    fines
 
 |image369|
@@ -3832,7 +3833,7 @@ receipt:
             |newsrss|
 
          -  You can allow your users to choose to see branch-specific news 
-            with the :ref:`OpacNewsLibrarySelect` system preference
+            with the :ref:`OpacNewsLibrarySelect <opacnewslibraryselect-label>` system preference
 
       -  Slip: content will appear on the circulation receipts
 
@@ -3880,11 +3881,11 @@ receipt:
 
       You can choose which type of editor to use here (either a text editor or 
       a WYSIWYG (what you see is what you get) editor) with the 
-      :ref:`AdditionalContentsEditor` system preference.
+      :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
 -  After filling in all of the fields, click 'Submit'
 
-Depending on your choice for the :ref:`NewsAuthorDisplay` system preference,
+Depending on your choice for the :ref:`NewsAuthorDisplay <newsauthordisplay-label>` system preference,
 you will also see the person who created the news item (this uses the logged in
 person).
 
@@ -3919,7 +3920,7 @@ To add content to the OPAC:
 
          .. Note::
 
-            :ref:`OpacNav` and :ref:`OpacNavBottom` are system preferences and the 
+            :ref:`OpacNav <opacnav-label>` and :ref:`OpacNavBottom <opacnavbottom-label>` are system preferences and the
             :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>` feature 
             is found in the tools module. The rest of the customizable blocks are 
             managed in the HTML customizations tool.
@@ -3993,7 +3994,7 @@ To add content to the OPAC:
 
       You can choose which type of editor to use here (either a text editor or 
       a WYSIWYG (what you see is what you get) editor) with the 
-      :ref:`AdditionalContentsEditor` system preference.
+      :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
 -  After filling in all of the fields, click 'Submit'
 
@@ -4060,7 +4061,7 @@ staff interface.
 
 |qotdeditor|
 
-To turn this feature on set the :ref:`QuoteOfTheDay` system preference to 
+To turn this feature on set the :ref:`QuoteOfTheDay <quoteoftheday-label>` system preference to
 either 'OPAC', 'staff interface', or both, and add at least one quote using this 
 tool. 
 
@@ -4237,7 +4238,7 @@ This tool is used to manage the problem reports sent by patrons via the OPAC.
 
      **Note**
 
-     This tool only appears if you have enabled the :ref:`OPACReportProblem` 
+     This tool only appears if you have enabled the :ref:`OPACReportProblem <opacreportproblem-label>`
      system preference.
 
 From this tool, you will see all the problems that were reported by patrons on 
@@ -4281,7 +4282,7 @@ bank.
 Setup
 ^^^^^
 
-To enable the use of cash registers, you must turn on the :ref:`UseCashRegisters` 
+To enable the use of cash registers, you must turn on the :ref:`UseCashRegisters <usecashregisters-label>`
 system preference. 
 
 You can then configure cash registers for your library from the 
