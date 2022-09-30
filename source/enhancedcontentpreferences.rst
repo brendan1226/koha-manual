@@ -59,14 +59,14 @@ Description:
    is set to "Show", the OPAC will query one or more ISBN web services
    for associated ISBNs and display an Editions tab on the details
    pages. Once this preference is enabled, the library must select one
-   of the ISBN options (such as :ref:`ThingISBN`). This option is only for the Staff
-   Client - the :ref:`OPACFRBRizeEditions` option must be enabled
+   of the ISBN options (such as :ref:`ThingISBN <ThingISBN-label>`). This option is only for the Staff
+   Client - the :ref:`OPACFRBRizeEditions <OPACFRBRizeEditions-label>` option must be enabled
    to have the Editions tab appear on the OPAC.
 
     **Important**
 
     Requires that you turn on one or more of the ISBN services
-    (such as :ref:`ThingISBN`).
+    (such as :ref:`ThingISBN <ThingISBN-label>`).
 
 .. _opacfrbrizeeditions-label:
 
@@ -93,8 +93,8 @@ Description:
    is set to "Show", the OPAC will query one or more ISBN web services
    for associated ISBNs and display an Editions tab on the details
    pages. Once this preference is enabled, the library must select one
-   of the ISBN options (such as :ref:`ThingISBN`). This option is only for the OPAC - the
-   :ref:`FRBRizeEditions` option must be turned "On" to
+   of the ISBN options (such as :ref:`ThingISBN <ThingISBN-label>`). This option is only for the OPAC - the
+   :ref:`FRBRizeEditions <FRBRizeEditions-label>` option must be turned "On" to
    have the Editions tab appear on the Staff Client.
 
 Values:
@@ -112,7 +112,7 @@ collection regardless of material type. Items will appear under an
     **Important**
 
     Requires that you turn on one or more of the ISBN services
-    (such as :ref:`ThingISBN`).
+    (such as :ref:`ThingISBN <ThingISBN-label>`).
 
 .. _amazon-system-preferences-label:
 
@@ -376,8 +376,8 @@ Descriptions:
    subscription to the external Content CafÃ© service from Baker &
    Taylor. Use the box provided to enter in the library's Content CafÃ©
    username and password. Also, ensure that the
-   :ref:`BakerTaylorBookstoreURL` and
-   :ref:`BakerTaylorEnabled` settings are properly
+   :ref:`BakerTaylorBookstoreURL <BakerTaylorBookstoreURL-label>` and
+   :ref:`BakerTaylorEnabled <BakerTaylorEnabled-label>` settings are properly
    set. The Content CafÃ© service is a feed of enhanced content such as
    cover art, professional reviews, and summaries that is displayed
    along with Staff Client/OPAC search results. For more information on
@@ -557,7 +557,7 @@ Default: Don't embed
     **Important**
 
     To turn this on first enable
-    :ref:`HTML5MediaEnabled`
+    :ref:`HTML5MediaEnabled <HTML5MediaEnabled-label>`
 
 Asks: \_\_\_ YouTube links as videos.
 
@@ -571,7 +571,7 @@ Description:
 
 -  This preference will allow MARC21 856$u that points to YouTube to
    appear as a playable video on the pages defined in
-   :ref:`HTML5MediaEnabled`.
+   :ref:`HTML5MediaEnabled <HTML5MediaEnabled-label>`.
 
 .. _librarything-label:
 
@@ -612,7 +612,7 @@ Description:
     **Important**
 
     If this is set to 'show' you will need to enter a value in the
-    :ref:`LibraryThingForLibrariesID` system preference.
+    :ref:`LibraryThingForLibrariesID <LibraryThingForLibrariesID-label>` system preference.
 
 .. _librarythingforlibrariesid-label:
 
@@ -683,8 +683,8 @@ Description:
 
     **Important**
 
-    Requires :ref:`FRBRizeEditions` and/or
-    :ref:`OPACFRBRizeEditions` set to 'show'
+    Requires :ref:`FRBRizeEditions <FRBRizeEditions-label>` and/or
+    :ref:`OPACFRBRizeEditions <OPACFRBRizeEditions-label>` set to 'show'
 
     **Important**
 
@@ -717,8 +717,8 @@ Description:
 -  If this preference is set to 'Allow' then you can upload multiple
    images that will appear in the images tab on the bib record in the
    OPAC and the staff client. This preference requires that either one
-   or both :ref:`LocalCoverImages` and
-   :ref:`OPACLocalCoverImages` are set to
+   or both :ref:`LocalCoverImages <LocalCoverImages-label>` and
+   :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` are set to
    'Display.^
 
    |image54|
@@ -741,10 +741,10 @@ Values:
 
 Description:
 
--  If you use :ref:`CustomCoverImagesURL`, this preference indicates if you
+-  If you use :ref:`CustomCoverImagesURL <CustomCoverImagesURL-label>`, this preference indicates if you
    want these cover images to appear in the staff interface.
 
--  Use :ref:`OPACCustomCoverImages` if you want those images to appear in the
+-  Use :ref:`OPACCustomCoverImages <OPACCustomCoverImages-label>` if you want those images to appear in the
    OPAC.
 
 .. _opaccustomcoverimages-label:
@@ -764,10 +764,10 @@ Values:
 
 Description:
 
--  If you use :ref:`CustomCoverImagesURL`, this preference indicates if you
+-  If you use :ref:`CustomCoverImagesURL <CustomCoverImagesURL-label>`, this preference indicates if you
    want these cover images to appear in the OPAC.
 
--  Use :ref:`CustomCoverImages` if you want those images to appear in the
+-  Use :ref:`CustomCoverImages <CustomCoverImages-label>` if you want those images to appear in the
    staff interface.
 
 .. _customcoverimagesurl-label:
@@ -791,8 +791,8 @@ Description:
    For example:
    http://www.mylibrarysite.com/covers/{024$a}.png
 
--  Make sure to enable :ref:`CustomCoverImages` if you want those images to
-   appear in the staff interface and :ref:`OPACCustomCoverImages` if you want
+-  Make sure to enable :ref:`CustomCoverImages <CustomCoverImages-label>` if you want those images to
+   appear in the staff interface and :ref:`OPACCustomCoverImages <OPACCustomCoverImages-label>` if you want
    those images to appear in the OPAC.
 
 .. _localcoverimages-label:
@@ -818,11 +818,11 @@ Description:
 
 See also:
 
--  :ref:`OPACLocalCoverImages`
+-  :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>`
 
--  :ref:`CustomCoverImages`
+-  :ref:`CustomCoverImages <CustomCoverImages-label>`
 
--  :ref:`AllowMultipleCovers`
+-  :ref:`AllowMultipleCovers <AllowMultipleCovers-label>`
 
 .. _opaclocalcoverimages-label:
 
@@ -847,11 +847,11 @@ Description:
 
 See also:
 
--  :ref:`LocalCoverImages`
+-  :ref:`LocalCoverImages <LocalCoverImages-label>`
 
--  :ref:`OPACCustomCoverImages`
+-  :ref:`OPACCustomCoverImages <OPACCustomCoverImages-label>`
 
--  :ref:`AllowMultipleCovers`
+-  :ref:`AllowMultipleCovers <AllowMultipleCovers-label>`
 
 .. _manual-sysprefs-label:
 
@@ -876,7 +876,7 @@ Description:
 -  By default, the Koha manual is used, but you can use this system
    preference to substitute for your own help pages.
 
--  If the URL starts with '/', the value of :ref:`staffClientBaseURL`
+-  If the URL starts with '/', the value of :ref:`staffClientBaseURL <staffClientBaseURL-label>`
    will be used as a prefix.
 
 -  Note that it will be suffixed by the version / the language / the
@@ -932,7 +932,7 @@ Values:
     **Important**
 
     Enabling this requires that you have entered in a user profile and
-    password in the :ref:`NovelistSelectProfile and NovelistSelectPassword` preferences
+    password in the :ref:`NovelistSelectProfile and NovelistSelectPassword <novelistselectprofile-and-novelistselectpassword-label>` preferences
 
 Description:
 
@@ -1132,7 +1132,7 @@ Description:
    `OverDrive Developer
    Portal <https://developer.overdrive.com/docs/getting-started>`__ and
    following the instructions found there to apply as an API developer.
-   Once this data and the :ref:`OverDriveLibraryID`
+   Once this data and the :ref:`OverDriveLibraryID <OverDriveLibraryID-label>`
    are populated you will see OverDrive results on your OPAC searches.
 
 .. _overdrivelibraryid-label:
@@ -1226,8 +1226,8 @@ Description:
    Syndetics Author Notes on the OPAC. According to the Syndetics
    Solutions website (http://www.bowker.com/syndetics/), Author Notes
    include lists of contributors for many multi-author texts and
-   compilations. The :ref:`SyndeticsClientCode` must
-   be entered and the :ref:`SyndeticsEnabled` option
+   compilations. The :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must
+   be entered and the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option
    must be activated before this service can be used.
 
 .. _syndeticsawards-label:
@@ -1258,8 +1258,8 @@ Description:
    the user clicks on any title in the list, they will see holdings
    information about that title in their region. This option is a paid
    subscription service. The
-   :ref:`SyndeticsClientCode` must be entered and
-   the :ref:`SyndeticsEnabled` option must be activated
+   :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must be entered and
+   the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option must be activated
    before this service can be used.
 
 .. _syndeticsclientcode-label:
@@ -1277,7 +1277,7 @@ Description:
    This is the code that must be entered to access Syndetics'
    subscription services. Syndetics is a paid subscription service. This
    value must be entered before
-   :ref:`SyndeticsEditions` can be enabled. If the
+   :ref:`SyndeticsEditions <SyndeticsEditions-label>` can be enabled. If the
    code is lost, corrupted, or forgotten, a new one can be obtained from
    http://www.bowker.com/syndetics/.
 
@@ -1308,8 +1308,8 @@ Descriptions:
    after SyndeticsCoverImages are enabled. Syndetics cover images come
    in two sizes: mid-size (187 x 187 pixels), and large (400 x 400
    pixels). Syndetics is a paid subscription service. The
-   :ref:`SyndeticsClientCode` must be entered and
-   the :ref:`SyndeticsEnabled` option must be activated
+   :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must be entered and
+   the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option must be activated
    before this service can be used. Other cover image preferences should
    also be disabled to avoid interference.
 
@@ -1340,8 +1340,8 @@ Description:
 -  When enabled this option shows information on other editions of a
    title from Syndetics on the item detail pages of the OPAC. Syndetics
    is a paid subscription service. The
-   :ref:`SyndeticsClientCode` must be entered and
-   the :ref:`SyndeticsEnabled` option must be activated
+   :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must be entered and
+   the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option must be activated
    before this service can be used.
 
 Values:
@@ -1352,7 +1352,7 @@ Values:
 
     **Important**
 
-    Requires :ref:`OPACFRBRizeEditions` set to
+    Requires :ref:`OPACFRBRizeEditions <OPACFRBRizeEditions-label>` set to
     'show'
 
 .. _syndeticsenabled-label:
@@ -1377,7 +1377,7 @@ Description:
     **Important**
 
     Requires that you enter your
-    :ref:`SyndeticsClientCode` before this content
+    :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` before this content
     will appear.
 
 .. _syndeticsexcerpt-label:

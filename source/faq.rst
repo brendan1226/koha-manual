@@ -98,13 +98,13 @@ Koha?
 **Answer**: The XSLT preference must be set as follows for the following
 fields to show
 
--  :ref:`OPACXSLTResultsDisplay` = using XSLT
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` = using XSLT
    stylesheets
 
--  :ref:`OPACXSLTDetailsDisplay` = using XSLT
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` = using XSLT
    stylesheets
 
--  :ref:`DisplayOPACiconsXSLT` = show
+-  :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` = show
 
 The OPAC results page shows:
 
@@ -235,7 +235,7 @@ no real way to know what day the books were dropped into the box during
 the 4 closed days.
 
 If you need to set a different checkin date, you can use
-the :ref:`SpecifyReturnDate` system preference. This will allow you to
+the :ref:`SpecifyReturnDate <SpecifyReturnDate-label>` system preference. This will allow you to
 set an arbitrary date and any overdue fines will be recalculated
 accordingly.
 
@@ -299,7 +299,7 @@ notice itself can be formatted to fit a Z-mailer. Within the notice
 file, the text is spaced down or over to where it will print properly on
 the form. The script has code that wraps around the notice file to tell
 the HTML to obey the formatting, and to do a page break between notices.
-The system preference :ref:`PrintNoticesMaxLines` can be used to specify
+The system preference :ref:`PrintNoticesMaxLines <PrintNoticesMaxLines-label>` can be used to specify
 the page length for libraries that allow a lot of checkouts which can lead
 to some notices running onto multiple pages. That system preference
 says to truncate the print notice at that page length and put in a
@@ -391,7 +391,7 @@ have Perl drivers) are:
 -  Clickatell
 
 Alternatively you can configure Koha to send SMS via Email. In order
-to use this feature you need to set the :ref:`SMSSendDriver` system
+to use this feature you need to set the :ref:`SMSSendDriver <SMSSendDriver-label>` system
 preference to 'Email' and configure the email gateways for the different
 :ref:`SMS cellular providers <sms-cellular-providers-label>` of your patrons.
 
@@ -455,11 +455,11 @@ Authorities
 record?
 
 **Answer:** These fields are authority controlled and you probably have
-the :ref:`BiblioAddsAuthorities` set to "Don't
+the :ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` set to "Don't
 allow". When it is set to "Don't allow" these fields will be locked and
 require you to search for an existing authority record to populate the
 field with. To allow typing in these authority fields set
-:ref:`BiblioAddsAuthorities` to 'Allow'.
+:ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` to 'Allow'.
 
     **Note**
 
@@ -509,12 +509,12 @@ Analytics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Question**: I am using the
-:ref:`EasyAnalyticalRecords` feature, but my links
+:ref:`EasyAnalyticalRecords <EasyAnalyticalRecords-label>` feature, but my links
 in the OPAC and Staff client to 'Show analytics' are not working.
 
 **Answer**: If you plan on using
-:ref:`EasyAnalyticalRecords` you will want to make
-sure to set your :ref:`UseControlNumber` preference to
+:ref:`EasyAnalyticalRecords <EasyAnalyticalRecords-label>` you will want to make
+sure to set your :ref:`UseControlNumber <UseControlNumber-label>` preference to
 "Don't use," this will prevent broken links.
 
 .. _faq-acquisitions-label:
@@ -912,7 +912,7 @@ are the possible actions for each?
 
       -  UPDATE\_INVOICE\_ADJUSTMENT: an adjustment to an invoice was edited
 
-   -  Enabled by the :ref:`AcquisitionLog` system preference
+   -  Enabled by the :ref:`AcquisitionLog <AcquisitionLog-label>` system preference
 
 -  AUTH
 
@@ -925,7 +925,7 @@ are the possible actions for each?
 
       -  SUCCESS: a patron or staff member logged in successfully
 
-   -  Enabled by the :ref:`AuthFailureLog` and :ref:`AuthSuccessLog` system
+   -  Enabled by the :ref:`AuthFailureLog <AuthFailureLog-label>` and :ref:`AuthSuccessLog <AuthSuccessLog-label>` system
       preferences
 
 -  AUTHORITIES
@@ -940,7 +940,7 @@ are the possible actions for each?
 
       -  MODIFY: authority record was modified
 
-   -  Enabled by the :ref:`AuthoritiesLog` system preference
+   -  Enabled by the :ref:`AuthoritiesLog <AuthoritiesLog-label>` system preference
 
 -  CATALOGUING
 
@@ -956,7 +956,7 @@ are the possible actions for each?
       -  MODIFY: bibliographic record or item was modified, or a cover image
          was added to the record
 
-   -  Enabled by the :ref:`CataloguingLog` system preference
+   -  Enabled by the :ref:`CataloguingLog <CataloguingLog-label>` system preference
 
 -  CIRCULATION
 
@@ -972,7 +972,7 @@ are the possible actions for each?
 
       -  RENEWAL: a :ref:`checkout was renewed<renewing-label>`
 
-   -  Enabled by the :ref:`IssueLog`, :ref:`RenewalLog`, and :ref:`ReturnLog`
+   -  Enabled by the :ref:`IssueLog <IssueLog-label>`, :ref:`RenewalLog <RenewalLog-label>`, and :ref:`ReturnLog <ReturnLog-label>`
       system preferences
 
 -  CLAIMS
@@ -984,7 +984,7 @@ are the possible actions for each?
       -  ACQUISITION CLAIM: a
          :ref:`late order was claimed<claims-and-late-orders-label>`
 
-   -  Enabled by the :ref:`ClaimsLog` system preference
+   -  Enabled by the :ref:`ClaimsLog <ClaimsLog-label>` system preference
 
 -  CRONJOBS
 
@@ -1010,7 +1010,7 @@ are the possible actions for each?
 
       -  VOID: a :ref:`payment was voided<void-payments-label>`
 
-   -  Enabled by the :ref:`FinesLog` system preference
+   -  Enabled by the :ref:`FinesLog <FinesLog-label>` system preference
 
 -  HOLDS
 
@@ -1035,7 +1035,7 @@ are the possible actions for each?
 
       -  SUSPEND: a hold was suspended
 
-   -  Enabled by the :ref:`HoldsLog` system preference
+   -  Enabled by the :ref:`HoldsLog <HoldsLog-label>` system preference
 
 -  ILL
 
@@ -1048,7 +1048,7 @@ are the possible actions for each?
 
       -  STATUS\_CHANGE: the status of an ILL request was modified
 
-   -  Enabled by the :ref:`IllLog` system preference.
+   -  Enabled by the :ref:`IllLog <IllLog-label>` system preference.
 
 -  MEMBERS
 
@@ -1073,7 +1073,7 @@ are the possible actions for each?
       -  RENEW: a
          :ref:`patron's membership was renewed<renew-patron-account-label>`
 
-   -  Enabled by the :ref:`BorrowersLog` system preference
+   -  Enabled by the :ref:`BorrowersLog <BorrowersLog-label>` system preference
 
 -  NEWS
 
@@ -1088,7 +1088,7 @@ are the possible actions for each?
 
       -  MODIFY: a news item or HTML customization was edited
 
-   -  Enabled by the :ref:`NewsLog` system preference.
+   -  Enabled by the :ref:`NewsLog <NewsLog-label>` system preference.
 
 - NOTICES
 
@@ -1104,7 +1104,7 @@ are the possible actions for each?
 
       -  MODIFY: a notice or slip template was edited
 
-   -  Enabled by the :ref:`NoticesLog` system preference.
+   -  Enabled by the :ref:`NoticesLog <NoticesLog-label>` system preference.
 
 -  RECALLS
 
@@ -1121,7 +1121,7 @@ are the possible actions for each?
 
       -  OVERDUE: the status of a recall was set to 'overdue'
 
-   -  Enabled by the :ref:`RecallsLog` system preference
+   -  Enabled by the :ref:`RecallsLog <RecallsLog-label>` system preference
 
 -  REPORTS
 
@@ -1135,7 +1135,7 @@ are the possible actions for each?
 
       -  MODIFY: a report was edited
 
-   -  Enabled by the :ref:`ReportsLog` system preference
+   -  Enabled by the :ref:`ReportsLog <ReportsLog-label>` system preference
 
 -  SEARCH\_ENGINE
 
@@ -1162,7 +1162,7 @@ are the possible actions for each?
 
       -  RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`
 
-   -  Enabled by the :ref:`SubscriptionLog` system preference
+   -  Enabled by the :ref:`SubscriptionLog <SubscriptionLog-label>` system preference
 
 -  SYSTEMPREFERENCE
 
@@ -1280,7 +1280,7 @@ means that these terms have to appear in this sequence and with no other
 terms in between.
 
 Some system preferences are known to affect relevancy ranking negatively.
-These are :ref:`QueryAutoTruncate` and :ref:`UseICUStyleQuotes`.
+These are :ref:`QueryAutoTruncate <QueryAutoTruncate-label>` and :ref:`UseICUStyleQuotes <UseICUStyleQuotes-label>`.
 
 Note: If multiple results have the same relevancy score, they will be
 sorted by biblionumber as second criteria.

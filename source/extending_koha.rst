@@ -308,7 +308,7 @@ category:
          lib_opac, imageurl) values ('CCODE','ffffff','White','','colors/ffffff.png');
 
 If you would like to choose the colors manually you can do that via the
-:ref:`Authorized Values` administration area.
+:ref:`Authorized values <authorized-values-label>` administration area.
 
 |image1118|
 
@@ -320,7 +320,7 @@ Once you have that in place you can start to catalog items by color.
 Finally you'll want to add the following JQuery to your preferences so
 that it will relabel 'Collection' to 'Color'
 
-:ref:`IntranetUserJS`
+:ref:`IntranetUserJS <IntranetUserJS-label>`
 
 ::
 
@@ -329,7 +329,7 @@ that it will relabel 'Collection' to 'Color'
         $("#holdings th:contains('Collection')").text("Color");
         });
 
-:ref:`OPACUserJS`
+:ref:`OPACUserJS <OPACUserJS-label>`
 
 ::
 
