@@ -660,7 +660,7 @@ Description:
 
 .. _checkout-policy-label:
 
-Checkout Policy
+Checkout policy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _agerestrictionmarker-label:
@@ -2069,7 +2069,7 @@ Description:
 
 .. _course-reserves-system-preferences-label:
 
-Course Reserves
+Course reserves
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _usecoursereserves-label:
@@ -2096,7 +2096,7 @@ Description:
 
 .. _fines-policy-label:
 
-Fines Policy
+Fines policy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _finescalendar-label:
@@ -2345,7 +2345,7 @@ Description:
 
 .. _holds-policy-label:
 
-Holds Policy
+Holds policy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _allowholddateinfuture-label:
@@ -3872,7 +3872,7 @@ Description:
 
 .. _interlibrary-loans-label:
 
-Interlibrary Loans
+Interlibrary loans
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _circulateill-label:

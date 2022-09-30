@@ -391,7 +391,7 @@ Descriptions:
 
 .. _coce-cover-images-cache-label:
 
-Coce Cover images cache
+Coce cover images cache
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Coce is a remote image URL cache. With this option, cover images are not

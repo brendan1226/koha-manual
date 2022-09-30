@@ -427,7 +427,7 @@ http://www.talkingtech.com/solutions/library.
 
 .. _installation-and-setup-instructions-label:
 
-Installation and Setup Instructions
+Installation and setup instructions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Be sure you've run
@@ -451,7 +451,7 @@ branch-specific triggers or the default level triggers may be used
 
 .. _sending-notices-file-label:
 
-Sending Notices File
+Sending notices file
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Add the :ref:`TalkingTech\_itiva\_outbound.pl <cron-sending-notices-file-label>`
@@ -467,7 +467,7 @@ Run TalkingTech\_itiva\_outbound.pl --help for more information
 
 .. _receiving-results-file-label:
 
-Receiving Results File
+Receiving results file
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1. Add an FTP/SFTP or other transport method to send the Results file to

@@ -12,7 +12,7 @@ orders placed with vendors and manage purchase budgets.
 
 .. _setup-acquisitions-label:
 
-Setting up the Acquisitions module
+Setting up the acquisitions module
 -------------------------------------------------------------------------------
 
 Before using the Acquisitions module you will want to make sure that you

@@ -7,7 +7,7 @@ Administration
 
 These preferences are general settings for your system.
 
-*Get there:* More > Administration > Global System Preferences >
+*Get there:* More > Administration > Global system preferences >
 Administration
 
 OrderPriceRounding
@@ -16,7 +16,7 @@ OrderPriceRounding
 
 .. _cas-authentication-label:
 
-CAS Authentication
+CAS authentication
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The Central Authentication Service (CAS) is a single sign-on protocol
@@ -716,7 +716,7 @@ Values:
 
 .. _search-engine-label:
 
-System Preferences
+System preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 UnsubscribeReflectionDelay, PatronAnonymizeDelay & Patron Removal Delay

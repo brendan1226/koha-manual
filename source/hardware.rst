@@ -2,7 +2,7 @@
 
 .. _configuring-receipt-printers-label:
 
-Configuring Receipt Printers
+Configuring receipt printers
 ============================
 
 The following instructions are for specific receipt printers, but can
@@ -15,7 +15,7 @@ For Epson TM-T88III (3) and TM-T88IV (4) Printers
 
 .. _in-the-print-driver-label:
 
-In the Print Driver
+In the print driver
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 For these instructions, we are using version 5,0,3,0 of the Epson
@@ -102,7 +102,7 @@ dialog:
 
 .. _for-epson-tm-t88ii-(2)-printers-label:
 
-For Epson TM-T88II (2) Printers
+For Epson TM-T88II (2) printers
 ---------------------------------------------
 
 Register at the `EpsonExpert Technical Resource Center
@@ -162,12 +162,12 @@ dialog:
 
 .. _for-star-sp542-printers-label:
 
-For Star SP542 Printers
+For Star SP542 printers
 ------------------------------------------
 
 .. _installing-the-printer-label:
 
-Installing the Printer
+Installing the printer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 While the following comments are based on the Star SP542 receipt
@@ -201,7 +201,7 @@ http://www.starmicronics.com/supports/win7.aspx.
 
 .. _configuring-firefox-to-print-to-receipt-printer-label:
 
-Configuring Firefox to Print to Receipt Printer
+Configuring Firefox to print to receipt printer
 ---------------------------------------------------------------------
 
 -  Open File > Page Setup

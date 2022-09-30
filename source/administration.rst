@@ -4402,7 +4402,7 @@ Funds
 
 .. _add-a-fund-label:
 
-Add a Fund
+Add a fund
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 A fund is added to a budget.
@@ -4730,7 +4730,7 @@ libraries (in the Americas):
 
 .. _suggested-authority-z39.50-targets-label:
 
-Suggested Authority Z39.50 Targets
+Suggested authority Z39.50 targets
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The following targets have been used successfully by other Koha
@@ -5062,7 +5062,7 @@ SMS notices to your patrons using the email protocol.
 Some examples in the US are:
 
 +---------------------+-----------------------------+
-| Mobile Carrier      | SMS Gateway Domain          |
+| Mobile carrier      | SMS gateway domain          |
 +=====================+=============================+
 | Alltel              | sms.alltelwireless.com      |
 +---------------------+-----------------------------+

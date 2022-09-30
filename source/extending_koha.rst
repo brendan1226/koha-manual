@@ -400,8 +400,8 @@ easily add pages, and do not want to support a complete CMS.
 
                $chmod 755 pages.pl
 
--  In the browser go to Home > Administration > System Preferences >
-   Local Use and add a New Preference called "page\_test"
+-  In the browser go to Home > Administration > Global system preferences >
+   Local Use and add a new preference called "page\_test"
 
 -  Fill it out as so
 

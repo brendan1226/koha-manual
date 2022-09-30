@@ -2,7 +2,7 @@
 
 .. _plugin-system-label:
 
-Plugin System
+Plugin system
 =============
 
 Koha's Plugin System allows for you to add additional tools and reports

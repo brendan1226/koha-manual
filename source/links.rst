@@ -2,12 +2,12 @@
 
 .. _important-links-label:
 
-Important Links
+Important links
 ===============
 
 .. _koha-related-label:
 
-Koha Related
+Koha related
 ------------------------------------
 
 -  Report Koha Bugs - http://bugs.koha-community.org
@@ -26,7 +26,7 @@ Koha Related
 
 .. _circulation-related-label:
 
-Circulation Related
+Circulation related
 -------------------------------------------
 
 -  Koha Desktop Offline Circulation:
@@ -37,7 +37,7 @@ Circulation Related
 
 .. _cataloging-related-label:
 
-Cataloging Related
+Cataloging related
 ---------------------------------------------
 
 -  Koha MARC Tutorials - http://www.pakban.net/brooke/
@@ -65,7 +65,7 @@ Cataloging Related
 
 .. _enhanced-content-related-label:
 
-Enhanced Content Related
+Enhanced content related
 ----------------------------------------------------
 
 -  Amazon Associates -
@@ -80,7 +80,7 @@ Enhanced Content Related
 
 .. _design-related-label:
 
-Design Related
+Design related
 -------------------------------
 
 -  JQuery Library - http://wiki.koha-community.org/wiki/JQuery_Library
@@ -92,7 +92,7 @@ Design Related
 
 .. _reports-related-label:
 
-Reports Related
+Reports related
 ----------------------------------
 
 -  SQL Reports Library -
@@ -105,7 +105,7 @@ Reports Related
 
 .. _installation-guides-label:
 
-Installation Guides
+Installation guides
 ---------------------------------------
 
 -  Installing Koha on Debian -

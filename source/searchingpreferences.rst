@@ -5,7 +5,7 @@
 Searching
 -------------------------------
 
-*Get there:* More > Administration > Global System Preferences >
+*Get there:* More > Administration > Global system preferences >
 Searching
 
 .. _didyoumean-spellchecking-prefs-label:
@@ -402,7 +402,7 @@ Description:
 
 .. _results-display-label:
 
-Results Display
+Results display
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _biblioitemtypeinfo-label:

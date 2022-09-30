@@ -2905,7 +2905,7 @@ Description:
 
 .. _restricted-page-label:
 
-Restricted Page
+Restricted page
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Using the following preference you can create a page within your Koha
@@ -3302,7 +3302,7 @@ Description:
 
 .. _shelf-browser-label:
 
-Shelf Browser
+Shelf browser
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _opacshelfbrowser-label:

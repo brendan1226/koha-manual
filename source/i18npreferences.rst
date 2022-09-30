@@ -8,7 +8,7 @@ I18N/L10N
 These preferences control your Internationalization and Localization
 settings.
 
-*Get there:* More > Administration > Global System Preferences >
+*Get there:* More > Administration > Global system preferences >
 I18N/L10N
 
 .. _addressformat-label:

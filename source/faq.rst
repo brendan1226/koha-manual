@@ -196,7 +196,7 @@ Clicking on the 'Overdue' tab will show only the items that are overdue.
 
 .. _faq-circulation-notices-label:
 
-Circulation/Notices
+Circulation/notices
 ----------------------------------
 
 .. _faq-fees-and-fines-label:

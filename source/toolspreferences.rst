@@ -5,7 +5,7 @@
 Tools
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global System Preferences > Tools
+*Get there:* More > Administration > Global system preferences > Tools
 
 .. _barcodes-label:
 
@@ -182,7 +182,7 @@ Description:
 
 .. _patron-cards-label:
 
-Patron Cards
+Patron cards
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 These preferences are in reference to the 

@@ -8,7 +8,7 @@ Global system preferences
 Global system preferences control the way your Koha system works in
 general. Set these preferences before anything else in Koha.
 
--  *Get there:* More > Administration > Global System Preferences
+-  *Get there:* More > Administration > Global system preferences
 
 |image0|
 

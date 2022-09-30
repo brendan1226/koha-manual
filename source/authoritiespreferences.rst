@@ -5,7 +5,7 @@
 Authorities
 ----------------------------
 
-*Get there:* More > Administration > Global System Preferences >
+*Get there:* More > Administration > Global system preferences >
 Authorities
 
 .. _authoritiesgeneral-label:

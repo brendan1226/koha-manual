@@ -2,12 +2,12 @@
 
 .. _local-use-label:
 
-Local Use
+Local use
 ---------------------------
 
 These preferences are defined locally.
 
-*Get there:* More > Administration > Global System Preferences > Local
+*Get there:* More > Administration > Global system preferences > Local
 Use
 
     **Note**

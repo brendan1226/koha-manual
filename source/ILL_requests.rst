@@ -161,7 +161,7 @@ The full list of installed ILL statuses are:
 -  Cancellation requested – a patron has requested cancellation from the OPAC.
 -  Completed
 -  Checked out
--  Returned to Library
+-  Returned to library
 
 
 .. _place-request-with-partners-label:

@@ -154,8 +154,8 @@ of the club. Once the club expires, enrollment will not be possible.
 The library drop down gives you the flexibility to enroll patrons from specific
 branches. If you let it set to blank, patrons from any branch will be able to enroll.
 
-Enrolling a patron in a club from the staff client
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Enrolling a patron in a club from the staff interface
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To enroll a patron in a club from the staff client, go to the patron's account.
 
@@ -2859,7 +2859,7 @@ Library: The library the item will be at during this stage
 
 Duration: The amount of time the item should stage at this stage
 
-Managing rota items - Tool view
+Managing rota items - tool view
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 |image1384|
@@ -2882,7 +2882,7 @@ stay at it's current stage will be doubled compared to what is set in the
 rota. This is often used for items that are found to be unexpectedly popular at
 a particular library.
 
-Managing rota items - Catalog view
+Managing rota items - catalog view
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 |image1385|
@@ -3476,7 +3476,7 @@ permission <patron-permissions-defined-label>`.
 
 .. _additional-tools-label:
 
-Additional Tools
+Additional tools
 ---------------------------------------
 
 .. _calendar-label:
@@ -4179,7 +4179,7 @@ selection from the :ref:`Cataloging form <attaching-files-to-records-label>`.
 
 .. _upload-files-label:
 
-Upload Files
+Upload files
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 When you first visit the Upload tool you might see a warning about

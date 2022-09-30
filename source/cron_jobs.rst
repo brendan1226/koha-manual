@@ -316,7 +316,7 @@ Frequency suggestion: nightly
     **Note**
 
     This cronjob can be used if there is a performance concern. Otherwise,
-    use the UpdateTotalIssuesOnCirc System Preference.
+    use the UpdateTotalIssuesOnCirc System preference.
 
 .. _cron-generate-patron-file-for-offline-circulation-label:
 

@@ -5,7 +5,7 @@
 Cataloging
 --------------------------
 
-*Get there:* More > Administration > Global System Preferences >
+*Get there:* More > Administration > Global system preferences >
 Cataloging
 
 .. _display-label:
@@ -891,7 +891,7 @@ Description:
 
 .. _record-structure-label:
 
-Record Structure
+Record structure
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _alternateholdingsfield-and-alternateholdingsseparator-label:
@@ -1300,7 +1300,7 @@ Description for z3950AuthorAuthFields:
 
 .. _spine-labels-label:
 
-Spine Labels
+Spine labels
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _spinelabelautoprint-label:

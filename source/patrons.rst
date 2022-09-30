@@ -1864,7 +1864,7 @@ in if the :ref:`CalculateFinesOnReturn` system preference is enabled.
 
 .. _pay-and-writeoff-fines-label:
 
-Pay and Writeoff fines
+Pay and writeoff fines
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Each line item can be paid in full (or written off) using the 'Pay charges' 

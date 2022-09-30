@@ -706,7 +706,7 @@ Description:
 
 .. _smssenduserdetails-label:
 
-SMSSendUsername, SMSSendPassword and EmailSMSSendDriverFromAddress
+SMSSendUsername, SMSSendPassword, and EmailSMSSendDriverFromAddress
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Define a username/login \_\_\_ and a password \_\_\_.  Override

@@ -2,7 +2,7 @@
 
 .. _webservices-label:
 
-Web Services
+Web services
 ============
 
 Koha provides a number of APIs allowing access to it's data and functions.
@@ -42,7 +42,7 @@ see your file.
 
 .. _sample-oai-conf-file-label:
 
-Sample OAI Conf File
+Sample OAI conf file
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ::
@@ -335,7 +335,7 @@ There are also some additional parameters available:
 
 .. _api-rest-label:
 
-Versioned RESTful API Effort
+Versioned RESTful API effort
 ----------------------------
 
 There is an ongoing effort to converge the APIs above into a single versioned
