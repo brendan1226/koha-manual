@@ -26,9 +26,7 @@ OAI-PMH.
 Koha at present can only act as a Data Provider. It can not harvest from
 other repositories. The biggest stumbling block to having Koha harvest
 from other repositories is that MARC is the only metadata format that
-Koha indexes natively. Visit
-http://www.oaforum.org/tutorial/english/page3.htm for diagrams of how
-OAI-PMH works.
+Koha indexes natively.
 
 By default Koha won't include item information in OAI-PMH result sets,
 but they can be added by using the include_items option in the a
@@ -164,10 +162,6 @@ maximumRecords indicating the maximum number of records to be returned
 by the server. So
 http://myserver.com:9999/biblios?version=1.1&operation=searchRetrieve&query=reefs&maximumRecords=5
 will only get the first 5 results results from the server.
-
-http://www.loc.gov/standards/sru/sru1-1archive/search-retrieve-operation.html
-gives more details about the search operations and in particular the
-list of optional parameters for searching.
 
 The "operation" key can take two values: scan or searchRetrieve.
 

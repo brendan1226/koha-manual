@@ -220,9 +220,7 @@ Description:
    can only act as a Data Provider. It can not harvest from other
    repositories. The biggest stumbling block to having Koha harvest from
    other repositories is that MARC is the only metadata format that Koha
-   indexes natively. Visit
-   http://www.oaforum.org/tutorial/english/page3.htm for diagrams of how
-   OAI-PMH works.
+   indexes natively.
 
 Learn more about OAI-PMH at: http://www.openarchives.org/pmh/
 
