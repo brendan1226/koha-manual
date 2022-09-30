@@ -233,11 +233,11 @@ Description:
    :ref:`batch checkout<batch-checkouts-label>` functionality
 
 -  Make sure to add the patron categories allowed to have batch checkouts in
-   :ref:`BatchCheckoutsValidCategories`
+   :ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>`
 
 See also:
 
--  :ref:`BatchCheckoutsValidCategories`
+-  :ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>`
 
 .. _batchcheckoutsvalidcategories-label:
 
@@ -254,11 +254,11 @@ Description:
 
 -  Check the patron categories for which batch checkouts are allowed
 
--  :ref:`BatchCheckouts` must be enabled for this preference to have any effect
+-  :ref:`BatchCheckouts <BatchCheckouts-label>` must be enabled for this preference to have any effect
 
 See also:
 
--  :ref:`BatchCheckouts`
+-  :ref:`BatchCheckouts <BatchCheckouts-label>`
 
 .. _checkin-policy-label:
 
@@ -323,9 +323,9 @@ Values:
 
 Description:
 
--  This system preference is similar to :ref:`CalculateFinesOnReturn` but is 
+-  This system preference is similar to :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` but is 
    used when checkins are backdated either through the book drop mode or the 
-   specified return date (see :ref:`SpecifyReturnDate`).
+   specified return date (see :ref:`SpecifyReturnDate <SpecifyReturnDate-label>`).
 
 .. _calculatefinesonreturn-label:
 
@@ -360,7 +360,7 @@ Description:
 
 .. Warning::
 
-    The :ref:`finesMode` system preference must be set to 'Calculate and charge' 
+    The :ref:`finesMode <finesMode-label>` system preference must be set to 'Calculate and charge' 
     in order for this system preference to have any effect.
 
 .. _cumulativerestrictionperiods-label:
@@ -413,7 +413,7 @@ Description:
 -  This preference controls the display of the patron's phone number,
    email address, and physical address from the left side of the screen
    (under their picture, if they have one) on the
-   :ref:`circulation page<_checking-items-out-label>`.
+   :ref:`circulation page <checking-items-out-label>`.
 
 -  When set to 'Do', this information will only be visible on the patron's
    detail page.
@@ -458,7 +458,7 @@ Description:
 -  If set to 'Do', the holds slip print pop-up will appear automatically
    upon checking in a reserved item.
 
--  :ref:`HoldsAutoFill` must be set to 'do' for this preference to have any
+-  :ref:`HoldsAutoFill <HoldsAutoFill-label>` must be set to 'do' for this preference to have any
    effect.
 
 .. _holdsneedprocessingsip-label:
@@ -519,8 +519,8 @@ Description:
 
 .. Note::
 
-   This setting is independent of :ref:`opacreadinghistory` and
-   :ref:`AnonymousPatron`.
+   This setting is independent of :ref:`opacreadinghistory <opacreadinghistory-label>` and
+   :ref:`AnonymousPatron <AnonymousPatron-label>`.
 
 .. _transfersblockcirc-label:
 
@@ -566,7 +566,7 @@ Description:
    (which means that the item can be put on hold, but not checked out), should 
    be used to fill holds.
 
-.. _updateitemlocationincheckin-label:
+.. _updateitemlocationoncheckin-label:
 
 UpdateItemLocationOnCheckin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -675,7 +675,7 @@ Description:
 
 -  This preference defines certain keywords that will trigger Koha to
    restrict checkout based on age. These restrictions can be overridden
-   by the :ref:`AgeRestrictionOverride`
+   by the :ref:`AgeRestrictionOverride <AgeRestrictionOverride-label>`
    preference. Enter in this field a series of keywords separated by bar
    (\|) with no spaces. For example PG\|R\|E\|EC\|Age\| will look for PG
    followed by an age number, R folllowed by an age number, Age followed
@@ -715,7 +715,7 @@ Values:
 
 Description:
 
--  When the :ref:`AgeRestrictionMarker` preference
+-  When the :ref:`AgeRestrictionMarker <AgeRestrictionMarker-label>` preference
    is set, Koha will try to warn circulation librarians before checking
    out an item that might have an age restriction listed in the MARC
    record. This preference asks if you would like the staff to be able
@@ -729,7 +729,7 @@ AllFinesNeedOverride
 Default: Require
 
 Asks: \_\_\_ staff to manually override all fines, even fines less than
-:ref:`noissuescharge`.
+:ref:`noissuescharge <noissuescharge-label>`.
 
 Values:
 
@@ -752,7 +752,7 @@ AllowFineOverride
 Default: Don't allow
 
 Asks: \_\_\_ staff to manually override and check out items to patrons
-who have more than :ref:`noissuescharge` in fines.
+who have more than :ref:`noissuescharge <noissuescharge-label>` in fines.
 
 Values:
 
@@ -985,7 +985,7 @@ Description:
 
 -  If this preference is set to "Allow" then staff all will be presented
    with an option to checkout more items to a patron than are normally
-   allowed in the :ref:`Circulation and fines rules`. If
+   allowed in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`. If
    this preference is set to "Don't allow" then no staff member will be
    able to check out more than the circulation limit.
 
@@ -1034,7 +1034,7 @@ Values:
 
 Description:
 
--  Using the :ref:`Overdue Notice/Status Triggers` you
+-  Using the :ref:`Overdue Notice/Status Triggers <overdue-notice/status-triggers-label>` you
    can restrict patrons after they receive an overdue notice. This
    preference lets you define whether Koha will automatically remove
    that restriction once the overdue items in question are returned or
@@ -1084,7 +1084,7 @@ Values:
 -  the library the item is from
 
    -  The :ref:`circulation and fines policies <circulation-and-fines-rules-label>`
-      will be determined by the item's library where :ref:`HomeOrHoldingBranch`
+      will be determined by the item's library where :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>`
       chooses if item's home library is used or holding library is used.
 
 -  the library the patron is from
@@ -1192,13 +1192,13 @@ Description:
 
 -  This preference does several things.
 
-   -  If :ref:`CircControl` is set to 'the library the item
+   -  If :ref:`CircControl <CircControl-label>` is set to 'the library the item
       is from' then the :ref:`circulation and fines
       policies <circulation-and-fines-rules-label>` will be determined by the item's
       library where HomeOrHoldingBranch chooses if item's home library
       is used or holding library is used.
 
-   -  If :ref:`IndependentBranches` is set to
+   -  If :ref:`IndependentBranches <IndependentBranches-label>` is set to
       'Prevent' then the value of this preference is used in figuring
       out if the item can be checked out. If the item's home library
       does not match the logged in library, the item cannot be checked
@@ -1319,7 +1319,7 @@ Description:
 
 -  This preference lets you decide if charges entered as manual invoices
    are included when calculating the
-   :ref:`noissuescharge`. If this is set to 'Include' then
+   :ref:`noissuescharge <noissuescharge-label>`. If this is set to 'Include' then
    Koha will include all manual invoices when deciding if the patron
    owes too much money to check anything else out of the library. If
    it's set to 'Don't include' then Koha will ignore all manual invoice
@@ -1382,10 +1382,10 @@ Description:
 
 -  This preference is the maximum amount of money owed to the library
    before the user is banned from borrowing more items. Using the
-   :ref:`ManInvInNoissuesCharge` and
-   :ref:`RentalsInNoissuesCharge` preferences
+   :ref:`ManInvInNoissuesCharge <ManInvInNoissuesCharge-label>` and
+   :ref:`RentalsInNoissuesCharge <RentalsInNoissuesCharge-label>` preferences
    you can control which types of charges are considered in this total.
-   This also coincides with :ref:`maxoutstanding` that
+   This also coincides with :ref:`maxoutstanding <maxoutstanding-label>` that
    limits patrons from placing holds when the maximum amount is owed to
    the library.
 
@@ -1441,7 +1441,7 @@ Values:
 Description:
 
 -  This preference allows you to control how the 'No renewal before"
-   option in the :ref:`Circulation and fines rules`
+   option in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`
    administration area.
 
 .. _noticebcc-label:
@@ -1527,7 +1527,7 @@ Description:
 
 -  This preference lets the staff override any restrictions a patron
    might have and check out items for use within the library. The
-   :ref:`OnSiteCheckouts` preference must first be set
+   :ref:`OnSiteCheckouts <OnSiteCheckouts-label>` preference must first be set
    to 'Enable' for this preference to be considered.
 
 .. _opacfinenorenewalsblockautorenew-label:
@@ -1537,7 +1537,7 @@ OPACFineNoRenewalsBlockAutoRenew
 
 Default: Allow
 
-Asks: If a patron owes more than the value of :ref:`OPACFineNoRenewals`,
+Asks: If a patron owes more than the value of :ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`,
 \_\_\_ his/her auto renewals.
 
 Values:
@@ -1695,7 +1695,7 @@ Description:
 
      **Note**
 
-     If the :ref:`RenewalPeriodBase` system preference is set to 'due date', 
+     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date', 
      renewed items may still be overdue even after renewal.
 
 .. _renewaccruingitemwhenpaid-label:
@@ -1721,7 +1721,7 @@ Description:
 
      **Note**
 
-     If the :ref:`RenewalPeriodBase` system preference is set to 'due date', 
+     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date', 
      renewed items may still be overdue even after renewal.
 
 .. _renewalperiodbase-label:
@@ -1767,7 +1767,7 @@ Description:
        **Important**
 
        This preference requires that you have
-       :ref:`EnhancedMessagingPreferences`
+       :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
        set to 'Allow'
 
 .. _rentalfeescheckoutconfirmation-label:
@@ -1812,7 +1812,7 @@ Values:
 Description:
 
 -  This preference lets you decide if rental charges are included when
-   calculating the :ref:`noissuescharge`. If this is set
+   calculating the :ref:`noissuescharge <noissuescharge-label>`. If this is set
    to include then Koha will include all rental charges when deciding if
    the patron owes too much money to check anything else out of the
    library. If it's set to Don't include then Koha will ignore all
@@ -2179,7 +2179,7 @@ Values:
 
     If this system preference is set to 'Calculate and charge', you must either 
     add the :ref:`fines cron job <cron-fines-label>` to your crontab, or enable 
-    :ref:`CalculateFinesOnReturn`
+    :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>`
 
     If the cronjobs/fines.pl cronjob is being run, accruing and final fines will 
     be calculated when the cron runs and accruing fines will be finalized when 
@@ -2253,7 +2253,7 @@ Description:
 **Note** 
 
 You can limit the number of days after which a lost item is not refunded using 
-the :ref:`NoRefundOnLostReturnedItemsAge` system preference.
+the :ref:`NoRefundOnLostReturnedItemsAge <NoRefundOnLostReturnedItemsAge-label>` system preference.
 
 .. _suspensionscalendar-label:
 
@@ -2497,7 +2497,7 @@ Description:
 -  If this preference is set to 'Allow' then all suspended holds will be
    able to have a date at after which they automatically become
    unsuspended. If you have this preference set to 'Allow' you will also
-   need the :ref:`Unsuspend Holds` cron job running.
+   need the :ref:`Unsuspend Holds <cron-unsuspend-holds-label>` cron job running.
 
     **Important**
 
@@ -2528,7 +2528,7 @@ Description:
    find the item on the shelf.
 
 -  The actual lost value that will be assigned to the item is defined in the 
-   :ref:`UpdateItemWhenLostFromHoldList` system preference.
+   :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>` system preference.
 
 .. _canreservefromotherbranches-label:
 
@@ -2556,7 +2556,7 @@ Values:
 
 -  Allow
 
--  Don't allow (with :ref:`IndependentBranches`)
+-  Don't allow (with :ref:`IndependentBranches <IndependentBranches-label>`)
 
 .. _confirmfutureholds-label:
 
@@ -2584,8 +2584,8 @@ Description:
     **Important**
 
     This preference is only looked at if you're allowing hold dates in
-    the future with :ref:`AllowHoldDateInFuture`
-    or :ref:`OPACAllowHoldDateInFuture`
+    the future with :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>`
+    or :ref:`OPACAllowHoldDateInFuture <OPACAllowHoldDateInFuture-label>`
 
 .. _decreaseloanhighholds-preferences-label:
 
@@ -2711,7 +2711,7 @@ Description:
 -  This system preference determines whether or not closed days in the 
    :ref:`calendar<calendar-label>` are taken into account when calculating the 
    time period for patrons to pick up their holds (see 
-   :ref:`ReservesMaxPickUpDelay`).
+   :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`).
 
 -  If set to 'Ignore the calendar', the pickup delay will be calculated 
    directly.
@@ -2728,7 +2728,7 @@ Default: Don't allow
 
 Asks: \_\_\_ holds to expire automatically if they have not been picked
 by within the time period specified in
-:ref:`ReservesMaxPickUpDelay`
+:ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`
 
 Values:
 
@@ -2740,7 +2740,7 @@ Description:
 
 -  If set to 'allow' this will cancel holds that have been waiting for
    longer than the number of days specified in the
-   :ref:`ReservesMaxPickUpDelay` system
+   :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>` system
    preference. Holds will only be cancelled if the :ref:`Expire Holds cron
    job <cron-expired-holds-label>` is running.
 
@@ -2752,7 +2752,7 @@ ExpireReservesMaxPickUpDelayCharge
 Default: 0
 
 Asks: If using
-:ref:`ExpireReservesMaxPickUpDelay`, charge
+:ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>`, charge
 a borrower who allows his or her waiting hold to expire a fee of \_\_\_
 USD
 
@@ -2772,7 +2772,7 @@ ExpireReservesOnHolidays
 
 Default: Allow
 
-Asks: If using :ref:`ExpireReservesMaxPickUpDelay`, \_\_\_ expired holds to be canceled on 
+Asks: If using :ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>`, \_\_\_ expired holds to be canceled on 
 days the library is closed per the calendar.
 
 Values:
@@ -2826,7 +2826,7 @@ Values:
 
 Description:
 
--  This system preference is only effective if :ref:`HoldsSplitQueue` is set to
+-  This system preference is only effective if :ref:`HoldsSplitQueue <HoldsSplitQueue-label>` is set to
    any value except 'nothing'.
 
 -  This system preference controls the priority numbering on the holds page
@@ -2887,7 +2887,7 @@ Values:
 
 -  Allow
 
-   -  :ref:`AllowHoldDateInFuture` must also be
+   -  :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` must also be
       enabled for this to work
 
 -  Don't allow
@@ -2944,13 +2944,13 @@ OPACHoldsIfAvailableAtPickupExceptions
 
 Default: blank
 
-Asks: Patron categories not affected by :ref:`OPACHoldsIfAvailableAtPickup`
+Asks: Patron categories not affected by :ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`
 \_\_\_ (list of patron categories separated with a pipe ^|^)
 
 Description:
 
 -  Patron category codes listed here separated by a pipe ^|^ are unaffected by
-   :ref:`OPACHoldsIfAvailableAtPickup`.
+   :ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`.
 
 .. _reservescontrolbranch-label:
 
@@ -3090,7 +3090,7 @@ Descriptions:
     precedence in controlling where holds are filled from, if the matrix
     is not used then Koha checks the StaticHoldsQueueWeight. To use the
     Transport Cost Matrix simply set your
-    :ref:`UseTransportCostMatrix` preference to
+    :ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to
     'Use'
 
 .. _suspendholdsintranet-label:
@@ -3113,7 +3113,7 @@ Description:
 -  The holds suspension feature can be turned on and off in the staff
    client by altering this system preference. If this is set to 'allow'
    you will want to set the
-   :ref:`AutoResumeSuspendedHolds` system
+   :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` system
    preference.
 
 .. _suspendholdsopac-label:
@@ -3136,7 +3136,7 @@ Description:
 -  The holds suspension feature can be turned on and off in the OPAC by
    altering this system preference. If this is set to 'allow' you will
    want to set the
-   :ref:`AutoResumeSuspendedHolds` system
+   :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` system
    preference.
 
 .. _transferwhencancelallwaitingholds-label:
@@ -3198,7 +3198,7 @@ Description:
    -  ccode: collection code, uses the 
       :ref:`CCODE authorized values list<existing-values-label>`
 
--  This preference requires that the :ref:`CanMarkHoldsToPullAsLost` system
+-  This preference requires that the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>` system
    preference be set to either 'Allow' option
 
 
@@ -3737,8 +3737,8 @@ Description:
 
 -  This preference allows for circulation staff to change a due date
    from the automatic due date, defined by
-   :ref:`circulation and fines rules<circulation-and-fines-rules-label>`,
-   to another calendar date during :ref:`checkout<checking-items-out-label>`.
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>`,
+   to another calendar date during :ref:`checkout <checking-items-out-label>`.
 
 -  This option would be used for circumstances in which the due date may need
    to be decreased or extended for any reason.
@@ -4069,7 +4069,7 @@ Description:
 -  This is the main switch for the recalls feature.
 
 -  Make sure you configure
-   :ref:`circulation and fines rules<circulation-and-fines-rules-label>` for
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>` for
    recalls once enabled.
 
 .. _returnclaims-label:

@@ -17,7 +17,7 @@ Course reserves setup
 Before using course reserves you will need to do some set up.
 
 First you will need to enable course reserves by setting the
-:ref:`UseCourseReserves` preference to 'Use'.
+:ref:`UseCourseReserves <UseCourseReserves-label>` preference to 'Use'.
 
 Next you will need to have all of your course instructors :ref:`added as
 patrons <add-a-new-patron-label>`.

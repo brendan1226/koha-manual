@@ -58,17 +58,17 @@ Description:
 -  This is used for non-XSLT views only. Whether or not you use XSLT views is 
    determined by the following system preferences:
 
-   -  :ref:`OPACXSLTDetailsDisplay`
+   -  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
-   -  :ref:`OPACXSLTListsDisplay`
+   -  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
 
-   -  :ref:`OPACXSLTResultsDisplay`
+   -  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
-   -  :ref:`XSLTDetailsDisplay`
+   -  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
-   -  :ref:`XSLTListsDisplay`
+   -  :ref:`XSLTListsDisplay <XSLTListsDisplay-label>`
 
-   -  :ref:`XSLTResultsDisplay`
+   -  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
 .. _hide-marc-label:
 
@@ -135,7 +135,7 @@ Values:
 -  ISBD form -- displays records in the staff interface in the old card
    catalog format
 
-   -  See :ref:`ISBD` preference for more information
+   -  See :ref:`ISBD <ISBD-label>` preference for more information
 
 -  Labelled MARC form -- displays records in the staff interface in MARC
    with text labels to explain the different fields
@@ -150,7 +150,7 @@ Description:
 -  This setting determines the bibliographic record display when
    searching the catalog on the staff interface. This setting does not
    affect the display in the OPAC which is changed using the
-   :ref:`BiblioDefaultView` preference under the OPAC
+   :ref:`BiblioDefaultView <BiblioDefaultView-label>` preference under the OPAC
    preference tab. This setting changes the look of the record when
    first displayed. The MARC and ISBD views can still be seen by
    clicking in the sidebar.
@@ -252,6 +252,8 @@ Description:
 OpacSuppression, OpacSuppressionByIPRange, OpacSuppressionRedirect, and OpacSuppressionMessage
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. _opacsuppression-label:
+
 OpacSuppression 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 Asks: \_\_\_ bibliographic records marked as suppressed from OPAC search results.
@@ -298,13 +300,13 @@ Description:
 
    |suppressedstaff|
 
-   This note can be styled by using the :ref:`IntranetUserCSS` preference to 
+   This note can be styled by using the :ref:`IntranetUserCSS <IntranetUserCSS-label>` preference to 
    stand out more if you'd like.
 
    |suppressedstyled|
 
    Fot the example above, the following snippet was added to 
-   :ref:`IntranetUserCSS`
+   :ref:`IntranetUserCSS <IntranetUserCSS-label>`
 
    .. code-block:: css
 
@@ -312,6 +314,8 @@ Description:
        font-size: larger;
        color: red;
      }
+
+.. _opacsuppressionbyiprange-label:
 
 OpacSuppressionByIPRange
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -323,6 +327,8 @@ Description:
 -  If you want to further control suppression you can set an IP address range 
    to still show suppressed items to. Define a range like 192.168.. If you 
    don't want to limit suppression in this way, leave the IP field blank. 
+
+.. _opacsuppressionredirect-label:
 
 OpacSuppressionRedirect 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -342,7 +348,9 @@ Description:
    a record is suppressed. You can either show the patron a 404 error page or 
    an explanatory page when they try to see a suppressed record. You can change 
    the message of the explanatory page with the 
-   :ref:`OpacSuppressionMessage` system preference.
+   :ref:`OpacSuppressionMessage <OpacSuppressionMessage-label>` system preference.
+
+.. _opacsuppressionmessage-label:
 
 OpacSuppressionMessage
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -363,6 +371,8 @@ records, are displayed in the host record's detail page.
 
 This is especially useful for cataloging music, but it can be used in any
 situation where there is a host record, such a cataloging serials or kits.
+
+.. _showcomponentrecords-label:
 
 ShowComponentRecords
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -402,7 +412,7 @@ Description:
 
 -  Components to be displayed are found using the host record's control number
    (001) in the child record's 773$w subfield, regardless of the
-   :ref:`UseControlNumber` system preference.
+   :ref:`UseControlNumber <UseControlNumber-label>` system preference.
 
    For example, the host record is
 
@@ -441,11 +451,13 @@ Description:
 
 .. Warning::
 
-   This system preference does not work with :ref:`EasyAnalyticalRecords`.
+   This system preference does not work with :ref:`EasyAnalyticalRecords <EasyAnalyticalRecords-label>`.
 
 .. Warning::
 
-   This system preference does not work with :ref:`UseControlNumber`.
+   This system preference does not work with :ref:`UseControlNumber <UseControlNumber-label>`.
+
+.. _maxcomponentrecords-label:
 
 MaxComponentRecords
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -462,11 +474,13 @@ Description:
 -  If the host record has more components than the system preference dictates,
    there will be a link at the end to display the remaining records.
 
+.. _componentsortfield-label:
+
 ComponentSortField
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 Asks: By default, sort component results in the staff interface by \_\_\_,
-(:ref:`ComponentSortOrder`).
+(:ref:`ComponentSortOrder <ComponentSortOrder-label>`).
 
 Default: title
 
@@ -484,14 +498,16 @@ Values:
 
 Description:
 
--  This system preference, along with :ref:`ComponentSortOrder`, determines how
+-  This system preference, along with :ref:`ComponentSortOrder <ComponentSortOrder-label>`, determines how
    the component records are sorted in the 'Components' tab.
+
+.. _componentsortorder-label:
 
 ComponentSortOrder
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 Asks: By default, sort component results in the staff interface by
-(:ref:`ComponentSortField`), \_\_\_.
+(:ref:`ComponentSortField <ComponentSortField-label>`), \_\_\_.
 
 Default: ascending
 
@@ -503,7 +519,7 @@ Values:
 
 Description:
 
--  This system preference, along with :ref:`ComponentSortField`, determines how
+-  This system preference, along with :ref:`ComponentSortField <ComponentSortField-label>`, determines how
    the component records are sorted in the 'Components' tab.
 
 .. _separateholdings-and-separateholdingsbranch-label:
@@ -584,7 +600,7 @@ Values:
     Unless you are going in and manually changing 773$w to match your
     rigorously-defined bibliographic relationships, you should set this
     preference to "Don't use" and instead set
-    :ref:`EasyAnalyticalRecords` to "Display"
+    :ref:`EasyAnalyticalRecords <EasyAnalyticalRecords-label>` to "Display"
 
 Description:
 
@@ -866,7 +882,7 @@ Description:
 
 .. Warning::
 
-   If you decide to use this feature, make sure that the :ref:`UseControlNumber`
+   If you decide to use this feature, make sure that the :ref:`UseControlNumber <UseControlNumber-label>`
    system preference is set to "Don't use". Otherwise, the "Show analytics"
    links in the staff interface and the OPAC will be broken.
 
@@ -1158,7 +1174,7 @@ Description:
 -  Make sure to use location codes, from the 
    :ref:`LOC authorized values list<existing-values-label>`
 
--  You can use the :ref:`UpdateItemLocationOnCheckin` system preference along 
+-  You can use the :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preference along 
    with this one to update the location upon checkin
 
 .. _prefillitem-label:
@@ -1182,7 +1198,7 @@ Description:
    Using the options here you can choose to have your next new item
    prefill with the values used in the last item was added to save time
    typing values or to have the item form appear completely blank. Using
-   :ref:`SubfieldsToUseWhenPrefill` you can
+   :ref:`SubfieldsToUseWhenPrefill <SubfieldsToUseWhenPrefill-label>` you can
    control specifically which fields are prefilled.
 
 .. _subfieldstoallowforrestrictedbatchmod-label:
@@ -1251,7 +1267,7 @@ Asks: Define a list of subfields to use when prefilling items \_\_\_
 
 Description:
 
--  When the :ref:`PrefillItem` preference is set to prefill
+-  When the :ref:`PrefillItem <PrefillItem-label>` preference is set to prefill
    item values with those from the last added item, this preference can
    control which fields are prefilled (and which are not). Enter a space
    separated list of fields that you would like to prefill when adding a

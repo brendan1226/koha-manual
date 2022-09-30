@@ -92,7 +92,7 @@ current checkouts below the check out box.
 
 .. Note::
 
-   The :ref:`previousIssuesDefaultSortOrder` system preference controls
+   The :ref:`previousIssuesDefaultSortOrder <previousIssuesDefaultSortOrder-label>` system preference controls
    in which order these previous checkouts appear (earliest to latest,
    or latest to earliest).
 
@@ -114,12 +114,12 @@ barcode into.
    cataloging to add the item. Learn more about :ref:`fast
    cataloging <fast-add-cataloging-label>` later in this manual.
 
--  If the :ref:`itemBarcodeFallbackSearch` system preference is set to
+-  If the :ref:`itemBarcodeFallbackSearch <itemBarcodeFallbackSearch-label>` system preference is set to
    'Enable', you can enter a keyword search in this box instead of
    just a barcode (this will make it possible to check out using title
    and/or call number).
 
--  If the :ref:`AutoSwitchPatron` system preference is set to 'Enable',
+-  If the :ref:`AutoSwitchPatron <AutoSwitchPatron-label>` system preference is set to 'Enable',
    scanning a patron barcode here will take you to that patron's file.
 
 To see more checkout options click the 'Checkout settings' link to
@@ -133,7 +133,7 @@ expand the checkout area.
 
    .. Note::
 
-      This option will only appear if the :ref:`SpecifyDueDate` system
+      This option will only appear if the :ref:`SpecifyDueDate <SpecifyDueDate-label>` system
       preference is set to allow staff to override the due date.
 
    -  The red 'X' is used to clear the date. If the 'specify due date' field is
@@ -186,7 +186,7 @@ checked out items will be underneath.
 
 .. Note::
 
-   The :ref:`todaysIssuesDefaultSortOrder` system preference controls in
+   The :ref:`todaysIssuesDefaultSortOrder <todaysIssuesDefaultSortOrder-label>` system preference controls in
    which order these new checkouts appear (earliest to latest, or latest
    to earliest).
 
@@ -227,7 +227,7 @@ Printing receipts
 Once you have checked out all of the items for the patron you can print
 them a receipt by choosing one of two methods.
 
-If you have the :ref:`CircAutoPrintQuickSlip`
+If you have the :ref:`CircAutoPrintQuickSlip <CircAutoPrintQuickSlip-label>`
 preference set to 'open a print quick slip window' you can simply hit
 enter on your keyboard or scan a blank piece of paper with your barcode
 scanner. The idea being that you're "checking out" a blank barcode which
@@ -251,7 +251,7 @@ lists all items that are overdue.
 checked in today.
 
 What prints on the slips can be customized by altering the slip
-templates under the :ref:`Notices & slips` tool.
+templates under the :ref:`Notices and slips <notices-and-slips-label>` tool.
 
 .. _clear-patron-information-label:
 
@@ -259,14 +259,14 @@ Clear patron information
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 When you're done checking an item out if you have the
-:ref:`DisplayClearScreenButton` preference set
+:ref:`DisplayClearScreenButton <DisplayClearScreenButton-label>` preference set
 to 'Show' you can clear the current patron by clicking the X in the top
 right of the patron's info to remove the current patron from the screen
 and start over.
 
 |image495|
 
-If you have the :ref:`CircAutoPrintQuickSlip`
+If you have the :ref:`CircAutoPrintQuickSlip <CircAutoPrintQuickSlip-label>`
 preference set to 'clear the screen' then you simply need to hit enter
 or scan a blank barcode and the screen will be cleared of the current
 patron.
@@ -277,8 +277,8 @@ Batch checkouts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you would like to perform a batch check out you can do so by turning
-on the :ref:`BatchCheckouts` system preference and assigning the proper patron
-categories via the :ref:`BatchCheckoutsValidCategories` system preference. This
+on the :ref:`BatchCheckouts <BatchCheckouts-label>` system preference and assigning the proper patron
+categories via the :ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>` system preference. This
 will allow you to use an RFID pad that reads multiple barcodes or perform a
 batch check out for training internal use.
 
@@ -287,7 +287,7 @@ batch check out for training internal use.
 From this screen you can scan several barcodes or load a file of
 barcodes.
 
-If you have the :ref:`SpecifyDueDate` system preference enabled you will
+If you have the :ref:`SpecifyDueDate <SpecifyDueDate-label>` system preference enabled you will
 have the option to set a due date for the checkouts. 
 
 If the items cannot be checked out, a warning will be provided on the following
@@ -321,7 +321,7 @@ notifying the librarian of why the patron cannot check items out.
    |image499|
 
    -  You can set the amount at which patron checkouts are blocked with
-      the :ref:`noissuescharge` system preference
+      the :ref:`noissuescharge <noissuescharge-label>` system preference
 
 -  Patron has a restriction on their account
 
@@ -387,12 +387,12 @@ acknowledged before you will be able to continue checking items out.
    |image509|
 
 -  Patron has too many things checked out and
-   :ref:`AllowTooManyOverride` is set to 'Allow'
+   :ref:`AllowTooManyOverride <AllowTooManyOverride-label>` is set to 'Allow'
 
    |image510|
 
 -  Patron has too many things checked out and
-   :ref:`AllowTooManyOverride` is set to "Don't
+   :ref:`AllowTooManyOverride <AllowTooManyOverride-label>` is set to "Don't
    allow"
 
    |image511|
@@ -402,7 +402,7 @@ acknowledged before you will be able to continue checking items out.
    |image512|
 
    -  This can be overridden with the
-      :ref:`AllowRenewalLimitOverride` system
+      :ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` system
       preference
 
 -  Barcode not found
@@ -414,7 +414,7 @@ acknowledged before you will be able to continue checking items out.
 
 -  Item being checked out is marked as 'lost'
 
-   -  Depending on the value in your :ref:`IssueLostItem`
+   -  Depending on the value in your :ref:`IssueLostItem <IssueLostItem-label>`
       preference, you may just see a warning
 
       |image514|
@@ -437,7 +437,7 @@ acknowledged before you will be able to continue checking items out.
 
    |CircConfirmItemParts-dontrequire|
 
-   -  If :ref:`CircConfirmItemParts` is set to 'Require', the staff member will have to 
+   -  If :ref:`CircConfirmItemParts <CircConfirmItemParts-label>` is set to 'Require', the staff member will have to 
       confirm the checkout
 
       |CircConfirmItemParts-require-checkout|
@@ -472,7 +472,7 @@ simply click the 'Renew all' button.
 
 Sometimes renewals will be blocked based on your circulation rules, to
 override this block you must have your
-:ref:`AllowRenewalLimitOverride` preference
+:ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` preference
 set to 'Allow'. If you allow renewal limit overrides, you will see a
 checkbox at the bottom left of the circulation summary. Check that box
 and then choose the items you would like to renew.
@@ -485,7 +485,7 @@ before the item was not renewable.
 You can also mark a renewal as 'unseen', to differentiate between renewals
 where staff has actually seen the item, versus renewals where they didn't see 
 it (over the phone, for example). To do this, you must first enable 
-the :ref:`UnseenRenewals` system preference. Once enabled, a checkbox will 
+the :ref:`UnseenRenewals <UnseenRenewals-label>` system preference. Once enabled, a checkbox will 
 appear at the bottom left of the circulation summary. Check that box to mark 
 the renewals as 'unseen'. Then click either 'Renew or check in selected items' 
 or 'Renew all'.
@@ -567,7 +567,7 @@ You can also choose to forgive all overdue charges for items you are
 checking in by checking the 'Forgive overdue charges' box before
 scanning items.
 
-If you have the :ref:`SpecifyReturnDate` preference
+If you have the :ref:`SpecifyReturnDate <SpecifyReturnDate-label>` preference
 set to 'Allow' you will be able to arbitrarily set the return date from
 below the check in box.
 
@@ -606,7 +606,7 @@ There are several messages that can appear when checking items in:
 
    |CircConfirmItemParts-dontrequire|
 
-   -  If :ref:`CircConfirmItemParts` is set to 'Require', the staff member will have to 
+   -  If :ref:`CircConfirmItemParts <CircConfirmItemParts-label>` is set to 'Require', the staff member will have to 
       confirm the checkin
 
       |CircConfirmItemParts-require-checkin|
@@ -648,7 +648,7 @@ There are several messages that can appear when checking items in:
       status as Available (it will not cancel the hold)
 
 -  If you have the system showing you fines at the time of checkin
-   (:ref:`FineNotifyAtCheckin`) you will see a
+   (:ref:`FineNotifyAtCheckin <FineNotifyAtCheckin-label>`) you will see a
    message telling you about the fine and providing you a link to the
    payment page for that patron
 
@@ -785,7 +785,7 @@ place a hold on.
 -  Choose the library where the patron will pick up the item
 
 -  If you have the
-   :ref:`AllowHoldItemTypeSelection`
+   :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-label>`
    preference set to 'Allow' and the record had more than one item type
    attached you will see an option to choose to limit the hold to a
    specific item type
@@ -796,7 +796,7 @@ place a hold on.
    enter that in the 'Hold starts on date' field
 
    -  This option will only appear if the
-      :ref:`AllowHoldDateInFuture` system
+      :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` system
       preference is set to 'Allow'
 
 -  If the patron has specified that they don't want the item after a
@@ -804,7 +804,7 @@ place a hold on.
    expiration date for the hold in the 'Hold expires on date'
 
    -  To have expired holds cancelled automatically you will need to have
-      the :ref:`Expired holds` cron job set to run on a
+      the :ref:`expired holds <cron-expired-holds-label>` cron job set to run on a
       regular basis.
 
 -  Next choose if you want to place a hold on the next available item or
@@ -847,26 +847,26 @@ location, suspend and/or cancel the hold.
     **Note**
 
     If you have your
-    :ref:`AutoResumeSuspendedHolds` preference
+    :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` preference
     set to "Don't allow" then you will not have the option to put an end
     date on the hold suspension.
 
     **Note**
 
     If you have your
-    :ref:`AllowHoldDateInFuture` preference
+    :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` preference
     set to "Don't allow" you will not have the option to edit the date the
     hold was placed (the column labelled Date).
 
     **Note**
 
-    If you have the :ref:`HoldsSplitQueue` system preference
+    If you have the :ref:`HoldsSplitQueue <HoldsSplitQueue-label>` system preference
     set you will see the holds list split across different tables by either
     pickup library, itemtype or both.
 
     **Note**
 
-    Depending on how you have your :ref:`HidePatronName`
+    Depending on how you have your :ref:`HidePatronName <HidePatronName-label>`
     system preference set the list may show card numbers instead of
     names in the patron column like in the image above.
 
@@ -892,7 +892,7 @@ wanted to read that book has already done so.
 |image557|
 
 If a patron asks to have their hold suspended and you have the
-:ref:`SuspendHoldsIntranet` system preference set
+:ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>` system preference set
 to 'allow' you can do so by clicking the 'Suspend' button to far right. If
 the patron gives you a date for the items to become unsuspended you can
 enter that in the date box and click the 'Update hold(s)' button to save
@@ -948,26 +948,26 @@ hold or transfer information.
 .. Note::
 
    The slip that is printed is the HOLD\_SLIP notice. It can be modified with
-   the :ref:`Notices & slips tool <notices-and-slips-label>`.
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 When the hold is confirmed, if
-:ref:`the patron is notified<advance-notices-and-hold-notices-label>`, the
+:ref:`the patron is notified <advance-notices-and-hold-notices-label>`, the
 'hold filled' notice will be sent to them.
 
 .. Note::
 
    The notice that is sent is the HOLD notice. It can be modified with the
-  :ref:`Notices & slips tool <notices-and-slips-label>`.
+  :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. Note::
 
-   If the :ref:`HoldsAutoFill` system preference is enabled, the circulation
+   If the :ref:`HoldsAutoFill <HoldsAutoFill-label>` system preference is enabled, the circulation
    staff will not have to confirm the hold, but they will have the option to
    print the hold or transfer slip.
 
    |HoldsAutoFill|
 
-   If the :ref:`HoldsAutoFillPrintSlip` system preference is enabled, the print
+   If the :ref:`HoldsAutoFillPrintSlip <HoldsAutoFillPrintSlip-label>` system preference is enabled, the print
    window to print the hold or transfer slip will open automatically.
 
 Once confirmed, the hold will show as 'waiting' on the patron record and on the
@@ -1042,11 +1042,11 @@ Setting up recalls in Koha
 
 To use this feature:
 
--  Enable the :ref:`UseRecalls` system preference
+-  Enable the :ref:`UseRecalls <UseRecalls-label>` system preference
 
--  Set the :ref:`RecallsMaxPickUpDelay` system preference
+-  Set the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>` system preference
 
--  Optionally, enable the :ref:`RecallsLog` system preference
+-  Optionally, enable the :ref:`RecallsLog <RecallsLog-label>` system preference
 
 -  Modify the following sections in the relevant
    :ref:`circulation rules<defining-circulation-rules-label>`
@@ -1170,7 +1170,7 @@ The possible statuses for recalls are the following:
 
    -  The recall was not completed before a defined expiration date or the
       recall requester failed to pick up their waiting recall within the pickup
-      period defined in :ref:`RecallsMaxPickUpDelay`
+      period defined in :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`
 
    -  Expired recalls appear in
 
@@ -1347,7 +1347,7 @@ Expiring recalls
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If a recall as been awaiting pickup for longer than the allowed period defined
-in :ref:`RecallsMaxPickUpDelay`, it should be expired automatically by the
+in :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`, it should be expired automatically by the
 :ref:`expire\_recalls cronjob<cron-expire-recalls-label>`. However, it is
 possible to expire recalls manually.
 
@@ -1459,7 +1459,7 @@ This list is divided in two tabs:
 -  Recalls waiting: shows all the recalls currently awaiting pickup.
 
 -  Recalls waiting over x days: shows the recalls that have been waiting for
-   more than the number of days specified in the :ref:`RecallsMaxPickUpDelay`
+   more than the number of days specified in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`
    system preference.
 
 From this list, staff can
@@ -1621,7 +1621,7 @@ for fulfilling a given hold request.
 It's behavior is controlled by the system preferences
 :ref:`StaticHoldsQueueWeight <holds-queue-system-preferences-label>`,
 :ref:`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>` and
-:ref:`UseTransportCostMatrix`.
+:ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>`.
 
 If you do not want all of your libraries to participate in the on-shelf
 holds fulfillment process, you should list the libraries that \*do\*
@@ -1653,7 +1653,7 @@ An alternative to static and randomized is using the
 :ref:`Tansport cost matrix <transport-cost-matrix-label>`.
 It takes precedence in controlling where holds are filled from and allows you
 to define the 'cost' of transport between any two libraries.
-To use the Transport cost matrix simply set your :ref:`UseTransportCostMatrix` preference to 'Use'.
+To use the Transport cost matrix simply set your :ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to 'Use'.
 
 .. _holds-to-pull-label:
 
@@ -1666,7 +1666,7 @@ multiple libraries then all libraries with that item available will see
 the hold to pull until one library triggers the hold.
 
 If enabled, clicking the *Mark item as lost* button will mark item as lost and notify
-the requesting patron depending on the value of the :ref:`CanMarkHoldsToPullAsLost`
+the requesting patron depending on the value of the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>`
 system preference.
 
 |image578|
@@ -1678,7 +1678,7 @@ system preference.
         Administration module (table id: holds-to-pull).
 
 You can choose which :ref:`LOST value<existing-values-label>` to set the 
-item to with the :ref:`UpdateItemWhenLostFromHoldList` system preference.
+item to with the :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>` system preference.
 
 You can limit the results you see by using the Refine box on the left
 side of the page:
@@ -1702,7 +1702,7 @@ pick them up.
         Administration module (table id: holdst).
 
 Items that have been on the hold shelf longer than you normally allow
-(based on the :ref:`ReservesMaxPickUpDelay`
+(based on the :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`
 preference value) will appear on the 'Holds over' tab, they will not
 automatically be cancelled unless you have set the :ref:`cron
 job <cron-expired-holds-label>` to do that for you, but you can cancel all
@@ -1754,7 +1754,7 @@ message stating how late your items are.
 
     An item is considered late based on the number of days you have
     entered in the
-    :ref:`TransfersMaxDaysWarning` system
+    :ref:`TransfersMaxDaysWarning <TransfersMaxDaysWarning-label>` system
     preference.
 
 .. _article-requests-circulation-label:
@@ -1773,7 +1773,7 @@ request a copy of a single article found in a journal.
 Setting up article requests
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-First, enable your system preference for :ref:`ArticleRequests`.
+First, enable your system preference for :ref:`ArticleRequests <ArticleRequests-label>`.
 
 Set to 'Enable' patrons to place article requests.
 
@@ -1783,21 +1783,21 @@ either record only, item only, or both record and item level.
 You can set 3 different system preferences for mandatory fields to be filled
 in depending on how your records are requested.
 
-  - :ref:`ArticleRequestsMandatoryFields`: make the following fields
+  - :ref:`ArticleRequestsMandatoryFields <ArticleRequestsMandatoryFields-label>`: make the following fields
     mandatory for records that are record level or item level requestable
 
-  - :ref:`ArticleRequestsMandatoryFieldsItemsOnly` make the following
+  - :ref:`ArticleRequestsMandatoryFieldsItemsOnly <ArticleRequestsMandatoryFieldsItemsOnly-label>` make the following
     fields mandatory for records that are only item level requestable
 
-  - :ref:`ArticleRequestsMandatoryFieldsRecordOnly` make the
+  - :ref:`ArticleRequestsMandatoryFieldsRecordOnly <ArticleRequestsMandatoryFieldsRecordOnly-label>` make the
     following fields mandatory for records that are only record level
     requestable
 
-The :ref:`ArticleRequestsOpacHostRedirection` system preference is used if you
+The :ref:`ArticleRequestsOpacHostRedirection <ArticleRequestsOpacHostRedirection-label>` system preference is used if you
 create analytical records. If enabled, it will redirect the patron from the
 child record to the host record in the OPAC.
 
-The :ref:`ArticleRequestsSupportedFormats` system preference determines the
+The :ref:`ArticleRequestsSupportedFormats <ArticleRequestsSupportedFormats-label>` system preference determines the
 various formats patrons can request their articles in (either photocopy or
 scan).
 
@@ -1847,9 +1847,9 @@ Fill in the form.
 .. Note::
 
    The mandatory fields are set through the three system preferences
-   :ref:`ArticleRequestsMandatoryFields`,
-   :ref:`ArticleRequestsMandatoryFieldsItemsOnly`, and
-   :ref:`ArticleRequestsMandatoryFieldsRecordOnly`.
+   :ref:`ArticleRequestsMandatoryFields <ArticleRequestsMandatoryFields-label>`,
+   :ref:`ArticleRequestsMandatoryFieldsItemsOnly <ArticleRequestsMandatoryFieldsItemsOnly-label>`, and
+   :ref:`ArticleRequestsMandatoryFieldsRecordOnly <ArticleRequestsMandatoryFieldsRecordOnly-label>`.
 
 -  Title: enter the title of the requested article or chapter
 
@@ -1876,7 +1876,7 @@ Fill in the form.
    .. Note::
 
       The possible formats are defined in the
-      :ref:`ArticleRequestsSupportedFormats` system preference.
+      :ref:`ArticleRequestsSupportedFormats <ArticleRequestsSupportedFormats-label>` system preference.
 
 -  Pickup library: choose the library at which the patron wishes to pick up
    their photocopy
@@ -1990,7 +1990,7 @@ This report will list all items that are overdue at your library.
    significant amount of time to run.
 
    Large libraries can choose to filter the report before it runs by
-   setting the :ref:`FilterBeforeOverdueReport` system preference to 'Require'.
+   setting the :ref:`FilterBeforeOverdueReport <FilterBeforeOverdueReport-label>` system preference to 'Require'.
 
 |overdues|
 
@@ -2038,7 +2038,7 @@ Pending on-site checkouts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you are using the on site checkouts functionality
-(:ref:`OnSiteCheckouts`) then you'll have a report to
+(:ref:`OnSiteCheckouts <OnSiteCheckouts-label>`) then you'll have a report to
 view all items that are currently checked out on site.
 
 |image1260|
@@ -2059,7 +2059,7 @@ Many libraries track the use of items within the library.
     use of items in the library by patrons without them having to check
     them out. On-site use is the use of items on site that must first be
     checked out. To learn more about on site usage please review the
-    :ref:`OnSiteCheckouts` preference.
+    :ref:`OnSiteCheckouts <OnSiteCheckouts-label>` preference.
 
 Tracking the use of items in the library without checking them out can
 be done in Koha one of two ways. The first is to create one or more
@@ -2078,7 +2078,7 @@ Repeat these steps for all items that have been used within the library
 to keep accurate statistics for item use.
 
 The other way to record local use of items is to set your
-:ref:`RecordLocalUseOnReturn` preference to
+:ref:`RecordLocalUseOnReturn <RecordLocalUseOnReturn-label>` preference to
 'Record.' Then whenever you check an item in that is not checked out and
 not on hold a local use will be recorded.
 
@@ -2086,7 +2086,7 @@ not on hold a local use will be recorded.
 
     **Note**
 
-    If you have :ref:`RecordLocalUseOnReturn` set
+    If you have :ref:`RecordLocalUseOnReturn <RecordLocalUseOnReturn-label>` set
     to 'Record' you can still use your statistical patrons to record
     local use as well.
 
@@ -2096,7 +2096,7 @@ Self checkout
 ---------------------------------
 
 Koha comes with a very basic self checkout module. To enable this module
-you need to set the :ref:`WebBasedSelfCheck` system
+you need to set the :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` system
 preference to 'Enable.' To use this module you have to log in as a
 :ref:`staff member <add-a-staff-patron-label>` with :ref:`self\_check
 permissions <patron-permissions-label>`.
@@ -2108,7 +2108,7 @@ permissions <patron-permissions-label>`.
     computer all day
 
 There is no link to the Self checkout module, but a simple addition to
-the :ref:`OPACUserJS` system preference can add one.
+the :ref:`OPACUserJS <OPACUserJS-label>` system preference can add one.
 
 ::
 
@@ -2222,7 +2222,7 @@ They can then click 'Finish' to return to the main self check-in page.
     **Note**
 
     If the patron doesn't click 'Finish', the screen will refresh after the
-    timeout period specified in the :ref:`SelfCheckInTimeout` system preference.
+    timeout period specified in the :ref:`SelfCheckInTimeout <SelfCheckInTimeout-label>` system preference.
 
     **Note**
 
@@ -2230,11 +2230,11 @@ They can then click 'Finish' to return to the main self check-in page.
     in from their account.
 
 You can customize the look of your self check-in screens by using the
-:ref:`SelfCheckInUserCSS` system preference or
-the :ref:`SelfCheckInUserJS` system preference.
+:ref:`SelfCheckInUserCSS <SelfCheckInUserCSS-label>` system preference or
+the :ref:`SelfCheckInUserJS <SelfCheckInUserJS-label>` system preference.
 
 You can add content, like instructions on how to use the self check-in system
-for example, by using the :ref:`SelfCheckInMainUserBlock` system preference.
+for example, by using the :ref:`SelfCheckInMainUserBlock <SelfCheckInMainUserBlock-label>` system preference.
 
 Statistics about the transactions made through the self check-in module
 are logged into the action\_logs table in the Koha database. You can therefore
@@ -2254,7 +2254,7 @@ using any one of three utilities.
 Offline circulation in Koha
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If the :ref:`AllowOfflineCirculation` preference
+If the :ref:`AllowOfflineCirculation <AllowOfflineCirculation-label>` preference
 is set to 'Enable' the library staff can continue to perform circulation
 actions within Koha when the system is offline. You will want to visit
 http://your-koha-staff-client-url/cgi-bin/koha/circ/offline.pl at least

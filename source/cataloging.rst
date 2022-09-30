@@ -14,7 +14,7 @@ able to add or remove fields and subfields so your frameworks must be
 ready before you start cataloging.
 
 You can also use OCLC Connexion to send records directly in to Koha. For
-more information on that please review the :ref:`OCLC Connexion Gateway`
+more information on that please review the :ref:`OCLC Connexion Gateway <oclc-connexion-gateway-label>`
 setup Appendix.
 
 -  *Get there:* More > Cataloging
@@ -56,7 +56,7 @@ basic editor
 If you would like to catalog a record using a blank template in the
 advanced editor
 
--  Enable the :ref:`EnableAdvancedCatalogingEditor` preference
+-  Enable the :ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>` preference
 
 -  Click the 'Advanced editor' button
 
@@ -82,7 +82,7 @@ library in the basic or advanced editor
 -  Search targets can be altered by using the :ref:`Z39.50 admin <z39.50/sru-servers-label>` area.
 
 -  The display of extra MARC fields and subfields can be configured via
-   the :ref:`AdditionalFieldsInZ3950ResultSearch` preference.
+   the :ref:`AdditionalFieldsInZ3950ResultSearch <AdditionalFieldsInZ3950ResultSearch-label>` preference.
 
 -  From the results' 'Actions' button you can view the MARC or Card
    view for the record or choose to import it into Koha.
@@ -124,14 +124,14 @@ cataloging
    question mark (?) to the right of each field number
 
    -  It is possible to change the source of the MARC documentation using the
-      :ref:`MARCFieldDocURL` system preference
+      :ref:`MARCFieldDocURL <MARCFieldDocURL-label>` system preference
 
    -  If you feel that this clutters the screen you can hide the
       question marks by unchecking the box next to the 'Show MARC tag
       documentation links' note found under 'Settings'
 
 -  Sometimes fields may not be editable due to the value in your
-   :ref:`BiblioAddsAuthorities` system preference.
+   :ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` system preference.
    If you have this preference set to not allow catalogers to type in
    fields controlled by authorities you may see a lock symbol to the
    left of the field.
@@ -207,7 +207,7 @@ Advanced editor cataloging
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 In order to use the Advanced cataloging editor you need to enable the
-:ref:`EnableAdvancedCatalogingEditor`
+:ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>`
 preference.
 
     **Note**
@@ -410,7 +410,7 @@ title, it is not physically separated from the host item.  Learn more
 about Analytics in Chapter 13 of AACR2.
 
 If you would like to catalog analytic records there are two options. One
-is to use the :ref:`Easy Analytics` function; the
+is to use the :ref:`Easy Analytics <easy-analytics-label>` function; the
 other is the :ref:`Analytics enhanced workflow <analytics-enhanced-workflow-label>`.
 
 .. _easy-analytics-label:
@@ -420,8 +420,8 @@ Easy analytics
 
 The easy analytics feature makes linking analytic records together
 easier. The first thing you need to do is set the
-:ref:`EasyAnalyticalRecords` preference to
-'Show' and the :ref:`UseControlNumber` preference to
+:ref:`EasyAnalyticalRecords <EasyAnalyticalRecords-label>` preference to
+'Show' and the :ref:`UseControlNumber <UseControlNumber-label>` preference to
 'Don't use.'
 
 After cataloging your analytic record (see :ref:`adding
@@ -474,8 +474,8 @@ Analytics enhanced workflow
 
 To use the enhanced workflow method of adding analytics, the first thing
 you need to do is set the
-:ref:`EasyAnalyticalRecords` preference to 'Don't
-show' and the :ref:`UseControlNumber` preference to
+:ref:`EasyAnalyticalRecords <EasyAnalyticalRecords-label>` preference to 'Don't
+show' and the :ref:`UseControlNumber <UseControlNumber-label>` preference to
 'Use.'
 
 After cataloging your original record (see :ref:`adding
@@ -548,8 +548,8 @@ Once you have made your edits (via either method) you can click 'Save'
 at the top left of the editor.
 
 You can also use the edit menu to add your own custom cover image if you
-have either :ref:`OPACLocalCoverImages` and/or
-:ref:`LocalCoverImages` set to 'Show' by choosing
+have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` and/or
+:ref:`LocalCoverImages <LocalCoverImages-label>` set to 'Show' by choosing
 'Upload image' from the menu.
 
 |uploadimage|
@@ -593,7 +593,7 @@ settings.
 
       |image1264|
 
--  You will want to be sure that your :ref:`OPACBaseURL`
+-  You will want to be sure that your :ref:`OPACBaseURL <OPACBaseURL-label>`
    system preference is set appropriately
 
 -  You will want to add the upload.pl plugin to the 856$u subfield in
@@ -670,7 +670,7 @@ biblionumbers only
 |image670|
 
 If you enter fields you will see those on the confirmation page (you can
-set defaults with the :ref:`MergeReportFields`
+set defaults with the :ref:`MergeReportFields <MergeReportFields-label>`
 preference)
 
 |image671|
@@ -819,7 +819,7 @@ record display.
 
 |image680|
 
-If the :ref:`SpineLabelShowPrintOnBibDetails` system preference is set to
+If the :ref:`SpineLabelShowPrintOnBibDetails <SpineLabelShowPrintOnBibDetails-label>` system preference is set to
 'Show', there will be a button to print a quick spine label next to each item.
 
 |SpineLabelShowPrintOnBibDetails|
@@ -863,7 +863,7 @@ Items can be edited in several ways.
    tool <batch-item-modification-label>` where you can edit all of the items on
    this record as a batch.
 
--  You can also enable :ref:`StaffDetailItemSelection` to have
+-  You can also enable :ref:`StaffDetailItemSelection <StaffDetailItemSelection-label>` to have
    checkboxes appear to the left of each item on the detail display. You
    can then check off the items you would like to edit and click 'Modify
    selected items' at the top of the list.
@@ -951,7 +951,7 @@ the acquisitions information for that item.
 Adding cover images for items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have either :ref:`OPACLocalCoverImages` or :ref:`LocalCoverImages` set
+If you have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` or :ref:`LocalCoverImages <LocalCoverImages-label>` set
 to 'Show', you can upload cover images for individual item records from the
 'Upload image' option from the Edit button on the right of the Holdings table.
 
@@ -1019,7 +1019,7 @@ If you know that all of the items attached to your record are not
 currently checked out you can use the 'Delete all items' option under
 the 'Edit menu' and it will remove all items from the record.
 
-You can also enable :ref:`StaffDetailItemSelection` to have
+You can also enable :ref:`StaffDetailItemSelection <StaffDetailItemSelection-label>` to have
 checkboxes appear to the left of each item on the detail display. You
 can then check off the items you would like to delete and click 'Delete
 selected items' at the top of the list.
@@ -1150,11 +1150,11 @@ Once you've made the necessary edits, simply click 'Save'.
 
 Depending on the number of bibliographic records this authority record is
 linked to, the bibliographic records may be updated right away. This depends 
-on the value in the :ref:`AuthorityMergeLimit` system preference (the default 
+on the value in the :ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>` system preference (the default 
 is 50). If the number of bibliographic records is under the value of 
-:ref:`AuthorityMergeLimit`, the bibliographic records will be changed right 
+:ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>`, the bibliographic records will be changed right 
 away. If the number of bibliographic records exceeds the value of 
-:ref:`AuthorityMergeLimit`, they will only be updated when the 
+:ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>`, they will only be updated when the 
 :ref:`merge\_authorities.pl script <cron-update-authorities-label>` is run.
 
 To delete an authority record you first must make sure it's not linked
@@ -1261,7 +1261,7 @@ Bibliographic record cataloging cheat sheet
 +-------+-------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | 001   | CONTROL NUMBER                      | Accession number.                                                                                                                                    | Enter the accession number written inside the item here. For articles and items which do not have accession numbers, leave blank.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 +-------+-------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| 003   | CONTROL NUMBER IDENTIFIER           | Your MARC organizational code                                                                                                                        | Click in this field to fill it in (will auto fill if you have your :ref:`MARCOrgCode` preference set).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| 003   | CONTROL NUMBER IDENTIFIER           | Your MARC organizational code                                                                                                                        | Click in this field to fill it in (will auto fill if you have your :ref:`MARCOrgCode <MARCOrgCode-label>` preference set).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 +-------+-------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | 005   | D & T LATEST TRANSACTION            | Current date and time.                                                                                                                               | Click in this field to fill it in.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 +-------+-------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -1406,7 +1406,7 @@ number (:ref:`942$h<942h-call-number-classification-part-label>` and
 
 There is a choice of :ref:`classification sources <classification-sources-label>` 
 as they are defined in administration. If no classification scheme is entered, 
-the system will use the value entered in the :ref:`DefaultClassificationSource` 
+the system will use the value entered in the :ref:`DefaultClassificationSource <DefaultClassificationSource-label>` 
 preference.
 
 The source of classification will be used, along with the call number itself 
@@ -1456,7 +1456,7 @@ The record-level item type is used in various places in Koha.
 
 -  The record-level item type is :ref:`indexed<koha-search-indexes-label>` and 
    used in the :ref:`search<advanced-searching-label>` (see also the 
-   :ref:`AdvancedSearchTypes` system preference) as well as the 
+   :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
    :ref:`facets<search-results-label>` (this is useful to find records that 
    don't have items, like records for online resources, ebooks, pdf files, etc.)
 
@@ -1539,7 +1539,7 @@ Indexed in: cn-suffix
 942$n - Suppress in OPAC
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If the :ref:`OpacSuppression` system preference is set to 'hide', this field 
+If the :ref:`OpacSuppression <OpacSuppression-label>` system preference is set to 'hide', this field 
 indicates if the record should be hidden from the OPAC.
 
 In this field, '1' means the record will be hidden in the OPAC, and '0' (or 
@@ -1590,7 +1590,7 @@ Effects on circulation
 -  A withdrawn item will not be able to be checked out.
 
 -  A withdrawn item will not be able to be checked in unless the 
-   :ref:`BlockReturnOfWithdrawnItems` system preference allows it.
+   :ref:`BlockReturnOfWithdrawnItems <BlockReturnOfWithdrawnItems-label>` system preference allows it.
 
 Values 
 
@@ -1623,7 +1623,7 @@ Display
 
    -  Holdings table in the record's detail page
 
-   -  To hide withdrawn items from the OPAC, use the :ref:`OpacHiddenItems` system 
+   -  To hide withdrawn items from the OPAC, use the :ref:`OpacHiddenItems <OpacHiddenItems-label>` system 
       preference.   
 
 Mapped to: items.withdrawn
@@ -1646,7 +1646,7 @@ Uses
 
 -  Marking an item lost while it is checked out can charge the replacement cost 
    (:ref:`952$v<952v-replacement-cost-label>`) to the patron (see 
-   :ref:`WhenLostChargeReplacementFee`), as well as a processing fee (the 
+   :ref:`WhenLostChargeReplacementFee <WhenLostChargeReplacementFee-label>`), as well as a processing fee (the 
    processing fee is set at the :ref:`item type<item-types-label>` level)
    
 -  The lost status can be changed automatically after a number of days overdue 
@@ -1654,10 +1654,10 @@ Uses
 
 Effects on circulation 
 
--  The ability to check out a lost item depends on the :ref:`IssueLostItem` 
+-  The ability to check out a lost item depends on the :ref:`IssueLostItem <IssueLostItem-label>` 
    system preference.
 
--  The ability to check in a lost item depends on the :ref:`BlockReturnOfLostItems` 
+-  The ability to check in a lost item depends on the :ref:`BlockReturnOfLostItems <BlockReturnOfLostItems-label>` 
    system preference.
 
 Values 
@@ -1697,7 +1697,7 @@ Display
    -  Holdings table in the record's detail page
 
    -  It's possible to configure Koha so that lost items don't display in the 
-      OPAC with the :ref:`hidelostitems` system preference. 
+      OPAC with the :ref:`hidelostitems <hidelostitems-label>` system preference. 
 
 Mapped to: items.itemlost
 
@@ -1724,7 +1724,7 @@ Values
    as they are defined in administration. 
    
 -  If no classification scheme is entered, the system will use the value 
-   entered in the :ref:`DefaultClassificationSource` preference.
+   entered in the :ref:`DefaultClassificationSource <DefaultClassificationSource-label>` preference.
 
 Display 
 
@@ -1810,7 +1810,7 @@ Effects on circulation
 
 -  The damaged status does not affect the ability to check out or check in an item.
 
--  The :ref:`AllowHoldsOnDamagedItems` system preference indicates whether or not 
+-  The :ref:`AllowHoldsOnDamagedItems <AllowHoldsOnDamagedItems-label>` system preference indicates whether or not 
    damaged items can be put on hold.
 
 Values 
@@ -1844,7 +1844,7 @@ Display
 
    -  Holdings table in the record's detail page
 
-   -  To hide damaged items from the OPAC, use the :ref:`OpacHiddenItems` system 
+   -  To hide damaged items from the OPAC, use the :ref:`OpacHiddenItems <OpacHiddenItems-label>` system 
       preference.
 
 Mapped to: items.damaged
@@ -1941,19 +1941,19 @@ Uses
 
 -  In the :ref:`search results<search-results-label>`, the not for loan item 
    will be marked as unavailable or for reference use only (see 
-   :ref:`Reference_NFL_Statuses`)
+   :ref:`Reference_NFL_Statuses <Reference_NFL_Statuses-label>`)
 
 Effects on circulation 
 
 -  Items with a not for loan status cannot be checked out 
-   (unless :ref:`AllowNotForLoanOverride` allows it)
+   (unless :ref:`AllowNotForLoanOverride <AllowNotForLoanOverride-label>` allows it)
 
 -  Depending on the value, items may or may not be put on hold (see below)
 
--  Depending on :ref:`TrapHoldsOnOrder` and :ref:`SkipHoldTrapOnNotForLoanValue` 
+-  Depending on :ref:`TrapHoldsOnOrder <TrapHoldsOnOrder-label>` and :ref:`SkipHoldTrapOnNotForLoanValue <SkipHoldTrapOnNotForLoanValue-label>` 
    not for loan items may be used to fill holds
    
--  The :ref:`UpdateNotForLoanStatusOnCheckin` system preference can be used to 
+-  The :ref:`UpdateNotForLoanStatusOnCheckin <UpdateNotForLoanStatusOnCheckin-label>` system preference can be used to 
    automatically change not for loan values upon checkin
 
 Values
@@ -1983,7 +1983,7 @@ Display
 
    -  :ref:`Search results<search-results-label>` (not for loan item will be 
       marked as unavailable or for reference use only (see 
-      :ref:`Reference_NFL_Statuses`))
+      :ref:`Reference_NFL_Statuses <Reference_NFL_Statuses-label>`))
    
    -  Holdings table in the record's detail page
    
@@ -1994,11 +1994,11 @@ Display
 
    -  :ref:`Search results<search-results-label>` (not for loan item will be 
       marked as unavailable or for reference use only (see 
-      :ref:`Reference_NFL_Statuses`))
+      :ref:`Reference_NFL_Statuses <Reference_NFL_Statuses-label>`))
 
    -  Holdings table in the record's detail page
 
-   -  To hide not for loan items from the OPAC, use the :ref:`OpacHiddenItems` 
+   -  To hide not for loan items from the OPAC, use the :ref:`OpacHiddenItems <OpacHiddenItems-label>` 
       system preference. 
 
 Mapped to: items.notforloan
@@ -2024,7 +2024,7 @@ Uses
    code'
 
 -  The collection of an item is used in the :ref:`search<advanced-searching-label>` 
-   (see the :ref:`AdvancedSearchTypes` system preference) as well as the 
+   (see the :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
    :ref:`facets<search-results-label>`.
    
 Values 
@@ -2072,7 +2072,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>`, if :ref:`OpacItemLocation` 
+   -  :ref:`Search results<search-results-label>`, if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it
    
    -  The collections will be part of the 
@@ -2137,13 +2137,13 @@ Uses
    
 -  The home library of an item is used in the :ref:`search<advanced-searching-label>` 
    as well as the :ref:`facets<search-results-label>` (see the 
-   :ref:`DisplayLibraryFacets` system preference)
+   :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference)
 
 Effects on circulation 
 
 -  As previously stated, the 
    :ref:`circulation rules <circulation-and-fines-rules-label>` are based on 
-   the item's library (see the :ref:`HomeOrHoldingBranch` system preference)
+   the item's library (see the :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` system preference)
 
 Values 
 
@@ -2156,7 +2156,7 @@ Display
 
    -  :ref:`Search results<search-results-label>`
    
-   -  Depending on the :ref:`DisplayLibraryFacets` system preference, the home 
+   -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the home 
       library may be part of the 
       :ref:`facets in the search results <search-results-label>`
    
@@ -2187,15 +2187,15 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation` 
+   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it)
    
-   -  Depending on the :ref:`DisplayLibraryFacets` system preference, the home 
+   -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the home 
       library may be part of the 
       :ref:`facets in the search results <search-results-label>`
 
    -  Holdings table in the record's detail page, if 
-      :ref:`OpacLocationBranchToDisplay` allows it
+      :ref:`OpacLocationBranchToDisplay <OpacLocationBranchToDisplay-label>` allows it
       
       .. Note::
         
@@ -2230,13 +2230,13 @@ Uses
    
 -  The current library of an item is used in the :ref:`search<advanced-searching-label>` 
    as well as the :ref:`facets<search-results-label>` (see the 
-   :ref:`DisplayLibraryFacets` system preference)
+   :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference)
 
 Effects on circulation 
 
 -  As previously stated, the 
    :ref:`circulation rules <circulation-and-fines-rules-label>` are based on 
-   the item's library (see the :ref:`HomeOrHoldingBranch` system preference)
+   the item's library (see the :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` system preference)
 
 Values 
 
@@ -2249,7 +2249,7 @@ Display
 
    -  :ref:`Search results<search-results-label>`
    
-   -  Depending on the :ref:`DisplayLibraryFacets` system preference, the holding 
+   -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the holding 
       library may be part of the 
       :ref:`facets in the search results <search-results-label>`
    
@@ -2270,15 +2270,15 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation` 
+   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it)
    
-   -  Depending on the :ref:`DisplayLibraryFacets` system preference, the holding 
+   -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the holding 
       library may be part of the 
       :ref:`facets in the search results <search-results-label>`
 
    -  Holdings table in the record's detail page, if 
-      :ref:`OpacLocationBranchToDisplay` allows it
+      :ref:`OpacLocationBranchToDisplay <OpacLocationBranchToDisplay-label>` allows it
       
       .. Note::
          
@@ -2307,10 +2307,10 @@ Uses
    a shelving location could be 'Children's section'.
 
 -  The location of an item is used in the :ref:`search<advanced-searching-label>` 
-   (see the :ref:`AdvancedSearchTypes` system preference) as well as the 
+   (see the :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
    :ref:`facets<search-results-label>`.
 
--  The :ref:`UpdateItemLocationOnCheckin` system preference can be used to 
+-  The :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preference can be used to 
    automatically change location values upon checkin
    
 Values 
@@ -2340,7 +2340,7 @@ Values
    -  PROC: Processing Center 
    
 -  The default value for new items can be set using the 
-   :ref:`NewItemsDefaultLocation` system preference 
+   :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>` system preference 
 
 Display 
 
@@ -2370,14 +2370,14 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation` 
+   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it)
    
    -  The locations will be part of the 
       :ref:`facets in the search results <search-results-label>`
 
    -  Holdings table in the record's detail page, the 
-      :ref:`OpacLocationOnDetail` system preference indicates in which column 
+      :ref:`OpacLocationOnDetail <OpacLocationOnDetail-label>` system preference indicates in which column 
       this information is located
       
       .. Note::
@@ -2388,7 +2388,7 @@ Display
          
          -  Table id: holdingst
          
-         -  Column: item\_shelving\_location (if :ref:`OpacLocationOnDetail` is 
+         -  Column: item\_shelving\_location (if :ref:`OpacLocationOnDetail <OpacLocationOnDetail-label>` is 
             set to 'separate column')
 
    -  Many other places throughout the OPAC
@@ -2725,7 +2725,7 @@ Uses
 Values 
 
 -  The records call number can be copied into the item's call number, the 
-   :ref:`itemcallnumber` system preference indicates which record field to use 
+   :ref:`itemcallnumber <itemcallnumber-label>` system preference indicates which record field to use 
    as the source
 
 Display 
@@ -2761,7 +2761,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>`, if :ref:`OpacItemLocation` 
+   -  :ref:`Search results<search-results-label>`, if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it
 
    -  Holdings table in the record's detail page
@@ -3145,7 +3145,7 @@ Uses
 
    -  The item-level item type is :ref:`indexed<koha-search-indexes-label>` and 
       used in the :ref:`search<advanced-searching-label>` (see also the 
-      :ref:`AdvancedSearchTypes` system preference) as well as the 
+      :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
       :ref:`facets<search-results-label>` 
 
 Effects on circulation
@@ -3318,19 +3318,19 @@ Koha XSLT material type icons
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 When you have any of the XSLT system preferences
-(:ref:`OPACXSLTDetailsDisplay`,
-:ref:`OPACXSLTResultsDisplay`,
-:ref:`XSLTDetailsDisplay`, and/or
-:ref:`XSLTResultsDisplay`) along with the
-:ref:`DisplayOPACiconsXSLT` and
-:ref:`DisplayIconsXSLT` preferences turned on you will
+(:ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`,
+:ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`,
+:ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`, and/or
+:ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`) along with the
+:ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` and
+:ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>` preferences turned on you will
 see material type icons on the related screen.
 
     **Important**
 
     These images are coming from values found in your leader, if your
     leader is not cataloged properly it might be best to turn off the
-    :ref:`DisplayOPACiconsXSLT` preference (which
+    :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` preference (which
     can be done while leaving the other XSLT preferences turned on).
 
 |image1081|

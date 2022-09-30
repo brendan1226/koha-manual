@@ -22,10 +22,10 @@ new card fee), use :ref:`manual invoicing <creating-manual-invoices-label>`.
 Setup
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To enable the point of sale module, you must turn on the :ref:`EnablePointOfSale` 
+To enable the point of sale module, you must turn on the :ref:`EnablePointOfSale <EnablePointOfSale-label>` 
 system preference. 
 
-If it's not already done, you must also enable the :ref:`UseCashRegisters` 
+If it's not already done, you must also enable the :ref:`UseCashRegisters <UseCashRegisters-label>` 
 system preference.
 
 Make sure you :ref:`configure your cash registers <cashregisters-label>` in the 

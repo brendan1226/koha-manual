@@ -192,6 +192,8 @@ You can even undo the Import operation.
 
 And within few minutes, we have imported around 10,000 records in Koha
 
+.. _oclc-connexion-gateway-label:
+
 OCLC Connexion Gateway
 --------------------------------------------
 

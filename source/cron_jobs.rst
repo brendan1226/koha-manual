@@ -173,8 +173,8 @@ Script path: misc/cronjobs/holds/cancel\_expired\_holds.pl
 
 Does: cancels holds
 where the user has set an expiration date. If the library is using the
-:ref:`ExpireReservesMaxPickUpDelay` and
-:ref:`ExpireReservesMaxPickUpDelayCharge`
+:ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>` and
+:ref:`ExpireReservesMaxPickUpDelayCharge <ExpireReservesMaxPickUpDelayCharge-label>`
 preferences then this script will also cancel holds that have been
 sitting on the hold shelf for too long and will (if the library does)
 charge the patron for not picking up the hold.
@@ -194,7 +194,7 @@ Script path: misc/cronjobs/holds/auto\_unsuspend\_holds.pl
 
 Does: checks to find holds that should no longer be
 suspended and removes the suspension if the
-:ref:`AutoResumeSuspendedHolds` preference is
+:ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` preference is
 set to 'allow'. This puts the patron back in to the queue where they
 were when the hold was suspended.
 
@@ -211,7 +211,7 @@ Does: calculates and charges (or increments) overdue fines per item to patron
 accounts. The fine calculation is done using the grace period, fine interval,
 fine amount and other parameters from the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
 
-Required by: :ref:`finesMode` system preference
+Required by: :ref:`finesMode <finesMode-label>` system preference
 
 Frequency suggestion: nightly
 
@@ -291,7 +291,7 @@ Frequency suggestion: nightly
     Staff can control some of the parameters for the longoverdue cron
     job with the
     :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>` and
-    :ref:`DefaultLongOverdueChargeValue`
+    :ref:`DefaultLongOverdueChargeValue <DefaultLongOverdueChargeValue-label>`
     preferences.
 
 .. _cron-track-total-checkouts-label:
@@ -399,7 +399,7 @@ Does: automatically marks as expired recalls that
 
    -  recalls that have been awaiting pickup longer than the pickup period in
       the :ref:`circulation rules<defining-circulation-rules-label>` or the
-      period set in the :ref:`RecallsMaxPickUpDelay` system preference
+      period set in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>` system preference
 
 Frequency suggestion: nightly
 
@@ -451,7 +451,7 @@ expired before, last seen, category code, or library branch.
 
      -  --last_seen
         Delete patrons who have not been connected since this date.
-        The system preference :ref:`TrackLastPatronActivity` must be
+        The system preference :ref:`TrackLastPatronActivity <TrackLastPatronActivity-label>` must be
         enabled to use this option.
 
      -  --category_code
@@ -579,7 +579,7 @@ for example), you can add it to your crontab.
 
     **DESCRIPTION**
 
-    If the :ref:`EnhancedMessagingPreferences` system preference is enabled after borrowers have
+    If the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system preference is enabled after borrowers have
     been created in the DB, those borrowers won't have messaging transport
     preferences default values as defined for their borrower category. So you would
     have to modify each borrower one by one if you would like to send them 'Hold
@@ -686,7 +686,7 @@ Script path: misc/cronjobs/process\_message\_queue.pl
 Does: processes the message queue to send the check out, check in and
 hold filled emails and SMS message to users and sends outgoing emails to
 patrons. requires
-:ref:`EnhancedMessagingPreferences` to be
+:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` to be
 on
 
 Frequency suggestion: 1-4 hours
@@ -706,7 +706,7 @@ Script path: misc/cronjobs/advance\_notices.pl
 Does: prepares "pre-due" notices and "item due" notices for patrons who
 request them prepares notices for patrons for items just due or coming
 due soon. requires
-:ref:`EnhancedMessagingPreferences` to be
+:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` to be
 on
 
 Frequency suggestion: nightly
@@ -870,7 +870,7 @@ Frequency suggestion: nightly
 
        .. Note::
 
-          This option is only used if the :ref:`OverdueNoticeFrom` system 
+          This option is only used if the :ref:`OverdueNoticeFrom <OverdueNoticeFrom-label>` system 
           preference is set to 'command-line option'.
 
     **USAGE EXAMPLES**
@@ -881,7 +881,7 @@ Frequency suggestion: nightly
     prepared for all patrons with overdue items for whom we have email
     addresses. Messages for those patrons for whom we have no email
     address are sent in a single attachment to the library administrator's
-    email address, or to the address in the :ref:`KohaAdminEmailAddress` system
+    email address, or to the address in the :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` system
     preference.)
 
     "overdue\_notices.pl -n --csv \/tmp\/overdues.csv"
@@ -951,7 +951,7 @@ Does: generates Spec C outbound notifications file for Talking
 Tech i-tiva phone notification system.
 
 Required by:
-:ref:`TalkingTechItivaPhoneNotification`
+:ref:`TalkingTechItivaPhoneNotification <TalkingTechItivaPhoneNotification-label>`
 
 Frequency suggestion: nightly
 
@@ -966,7 +966,7 @@ Does: processes received results files for Talking Tech i-tiva
 phone notification system.
 
 Required by:
-:ref:`TalkingTechItivaPhoneNotification`
+:ref:`TalkingTechItivaPhoneNotification <TalkingTechItivaPhoneNotification-label>`
 
 Frequency suggestion: nightly
 
@@ -980,7 +980,7 @@ Script path: misc/cronjobs/membership\_expiry.pl
 Does: sends messages to warn patrons of their card expiration to the
 :ref:`message queue <cron-message-queue-label>` cron.
 
-Requires: :ref:`MembershipExpiryDaysNotice`
+Requires: :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
 
 Frequency: nightly
 
@@ -994,8 +994,8 @@ Script path: misc/cronjobs/cart\_to\_shelf.pl
 Does: updates all items with a location of CART to the item's permanent
 location.
 
-Required by: :ref:`NewItemsDefaultLocation`, and
-:ref:`UpdateItemLocationOnCheckin` system preferences
+Required by: :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>`, and
+:ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preferences
 
 Frequency suggestion: hourly
 
@@ -1157,7 +1157,7 @@ Does: updates biblio data with changes to authorities records
     bibliographic records that use that authority when this script is
     run.
 
-Required by: :ref:`AuthorityMergeLimit`
+Required by: :ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>`
 system preference
 
 Frequency suggestion: nightly
@@ -1183,9 +1183,9 @@ Automatic item update
 Script path: misc/cronjobs/automatic\_item\_modification\_by\_age.pl
 
 Does: updates items based on the list of rules set forth in the
-:ref:`Automatic item modifications by age` tool
+:ref:`Automatic item modifications by age <automatic-item-modifications-by-age-label>` tool
 
-Required by: :ref:`Automatic item modifications by age`
+Required by: :ref:`Automatic item modifications by age <automatic-item-modifications-by-age-label>`
 
 Frequency suggestions: nightly
 
@@ -1215,7 +1215,7 @@ Script path: misc/cronjobs/build\_browser\_and\_cloud.pl
 
 Does: generates content for authorities browse in OPAC
 
-Required by: :ref:`OpacBrowser` system preference
+Required by: :ref:`OpacBrowser <OpacBrowser-label>` system preference
 
     **Important**
 
@@ -1270,11 +1270,11 @@ See http://schema.koha-community.org/ for the Koha database schema.
           upgraded from the 'temporary' category) from the borrowers table.
        
        -  The number of days for expiry is set in the 
-          :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay` system 
+          :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system 
           preference.
 
        -  The temporary patron category is set in the 
-          :ref:`PatronSelfRegistrationDefaultCategory` system preference.
+          :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` system preference.
 
     -  --del-unv-selfreg DAYS 
 
@@ -1403,12 +1403,12 @@ See http://schema.koha-community.org/ for the Koha database schema.
     -  --temp-uploads
        
        -  Delete temporary uploads from the uploaded_files table older than the 
-          number of days specified in the :ref:`UploadPurgeTemporaryFilesDays` 
+          number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
           system preference.
 
     -  --temp-uploads-days DAYS
        
-       -  Override the :ref:`UploadPurgeTemporaryFilesDays` system preference value.
+       -  Override the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` system preference value.
 
     -  --transfers DAYS
        
@@ -1448,7 +1448,7 @@ Script path: misc/cronjobs/share\_usage\_with\_koha\_community.pl
 
 Does: sends your info to the `Hea
 website <http://hea.koha-community.org/>`__
-if you're sharing information via the :ref:`UsageStats`
+if you're sharing information via the :ref:`UsageStats <UsageStats-label>`
 feature
 
 Frequency: monthly
@@ -1479,7 +1479,7 @@ Does: removes old suggestions from the suggestion management area.
 
    .. Note::
 
-      The system preference :ref:`PurgeSuggestionsOlderThan` can also be used to
+      The system preference :ref:`PurgeSuggestionsOlderThan <PurgeSuggestionsOlderThan-label>` can also be used to
       define the number of days used in the script. If using the system preference,
       don't use the 'days' parameter.
 
