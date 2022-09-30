@@ -109,7 +109,7 @@ contacts and ordering information.
    
       .. Note::
         
-         Tax rates are set in the :ref:`TaxRates` system preferences
+         Tax rates are set in the :ref:`TaxRates <TaxRates-label>` system preferences
 
    -  If the vendor offers a consistent blank discount, enter that in
       the 'Discount' field
@@ -251,7 +251,7 @@ Managing purchase suggestions
 
 You can create purchase suggestions via the staff interface either for the 
 library or :ref:`on the patron's behalf <purchase-suggestions-label>` from 
-their record. Depending on your settings in the :ref:`suggestion` system 
+their record. Depending on your settings in the :ref:`suggestion <suggestion-label>` system 
 preference, patrons may also be able to 
 :ref:`make purchase suggestions via the OPAC<purchase-suggestions-opac-label>`.
 
@@ -749,7 +749,7 @@ new (empty) record' option.
    .. Note::
 
       If the default form does not have the necessary bibliographic fields to
-      place an order, enable the :ref:`UseACQFrameworkForBiblioRecords` preference
+      place an order, enable the :ref:`UseACQFrameworkForBiblioRecords <UseACQFrameworkForBiblioRecords-label>` preference
       which will allow the ACQ :ref:`MARC framework <marc-bibliographic-frameworks-label>`
       to customize the display of fields when ordering.
 
@@ -836,7 +836,7 @@ orders using the records in that file. Choose the 'From a new file' option.
 
 -  Next to each title is a checkbox, check the items you would like to order, 
    or choose 'Select all' at the top. Depending on your settings in the 
-   :ref:`MarcFieldsToOrder` system preference, Koha will populate the next 
+   :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference, Koha will populate the next 
    screen with with the relevant quantity, price, fund, statistic 1, and 
    statistic 2 found within the staged file.
 
@@ -849,7 +849,7 @@ orders using the records in that file. Choose the 'From a new file' option.
    |itemfromstaged|
 
 -  If no information is imported in the fund information from the MARC with the 
-   :ref:`MarcFieldsToOrder` system preference, the 'Default accounting details' 
+   :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference, the 'Default accounting details' 
    tab can be used to apply values related to the accounting.
 
    |stagedaccounting|
@@ -878,7 +878,7 @@ your acquisitions workflow or your :ref:`permissions <patron-permissions-label>`
 
 -  Next to each title is a checkbox, check the items you would like to order, 
    or choose 'Select all' at the top. Depending on your settings in the 
-   :ref:`MarcFieldsToOrder` system preference, Koha will populate the next 
+   :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference, Koha will populate the next 
    screen with with the relevant quantity, price, fund, statistic 1, and 
    statistic 2 found within the staged file.
 
@@ -891,7 +891,7 @@ your acquisitions workflow or your :ref:`permissions <patron-permissions-label>`
    |itemfromstaged|
 
 -  If no information is imported in the fund information from the MARC with the 
-   :ref:`MarcFieldsToOrder` system preference, the 'Default accounting details' 
+   :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference, the 'Default accounting details' 
    tab can be used to apply values related to the accounting.
 
    |stagedaccounting|
@@ -943,7 +943,7 @@ Adding items to orders
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 After bringing in the record information (for all order methods except for
-the staged files), if your :ref:`AcqCreateItem` system
+the staged files), if your :ref:`AcqCreateItem <AcqCreateItem-label>` system
 preference is set to add an item when ordering you will enter the item
 information next. You need to fill out at least one item record and then click
 the 'Add item' button at the bottom left of the item form.
@@ -1007,7 +1007,7 @@ Accounting information.
 
 -  Tax rate: ff you are charged sales tax, choose the rate.
    
-   -  This field is populated by the :ref:`TaxRates` system preference.
+   -  This field is populated by the :ref:`TaxRates <TaxRates-label>` system preference.
 
 -  Discount: enter the percentage discount you're receiving on this order. Once
    you enter this, hit tab and Koha will populate the rest of the cost
@@ -1018,7 +1018,7 @@ Accounting information.
 
 -  Replacement cost: enter the cost to replace the item. This is the
    price charged to the user when an item is declared lost (if the 
-   :ref:`WhenLostChargeReplacementFee` system preference is set to 'Charge').
+   :ref:`WhenLostChargeReplacementFee <WhenLostChargeReplacementFee-label>` system preference is set to 'Charge').
 
 -  Budgeted cost is the amount that will be removed from the 'spent' budget.
    Whether this number includes or excludes taxes will depend on the 'List price'
@@ -1051,9 +1051,9 @@ you so choose.
 
 Once your order is entered you can search for it through acquisitions or
 view the information on the bibliographic record detail page in the staff 
-interface, if the :ref:`AcquisitionDetails` system preference is set to 
+interface, if the :ref:`AcquisitionDetails <AcquisitionDetails-label>` system preference is set to 
 'Display', or view the information on the bibliographic record detail page in 
-the OPAC, if the :ref:`OPACAcquisitionDetails` system preference is set to 
+the OPAC, if the :ref:`OPACAcquisitionDetails <OPACAcquisitionDetails-label>` system preference is set to 
 'Display'.
 
 |AcquisitionDetails|
@@ -1150,7 +1150,7 @@ sent to the vendor.
    :ref:`receive items <receiving-orders-label>` when they arrive. Only items 
    in closed baskets will show as ready to receive.
 
-If you have your :ref:`BasketConfirmations` system preference set to show a 
+If you have your :ref:`BasketConfirmations <BasketConfirmations-label>` system preference set to show a 
 confirmation, you will be asked if you are sure about closing the basket.
 
 |closebasket|
@@ -1241,7 +1241,7 @@ From there, you can export your order as a PDF file to send to your vendor.
 .. Note::
    
    The content of the PDF file is not editable, but it is possible to change its 
-   language and formatting with the :ref:`OrderPdfFormat` system preference.
+   language and formatting with the :ref:`OrderPdfFormat <OrderPdfFormat-label>` system preference.
 
 .. _searching-orders-label:
 
@@ -1400,7 +1400,7 @@ Once you have made any changes necessary (to the order and/or items, click
 
 .. Note::
 
-   If you have your :ref:`AcqItemSetSubfieldsWhenReceived` system 
+   If you have your :ref:`AcqItemSetSubfieldsWhenReceived <AcqItemSetSubfieldsWhenReceived-label>` system 
    preference set to add or change values on received items those
    changes will take place after you hit 'Save'.
 
@@ -1596,7 +1596,7 @@ Attaching files to invoices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you're allowing the uploading of acquisitions files with the
-:ref:`AcqEnableFiles` system preference you will see the option
+:ref:`AcqEnableFiles <AcqEnableFiles-label>` system preference you will see the option
 to manage invoice files next to the link to 'Go to receipt
 page'
 
@@ -1736,7 +1736,7 @@ against them.
 .. Note::
 
    If the total line is confusing for the funds you have set up you can
-   hide it by adding this code to the :ref:`IntranetUserCSS` preference.
+   hide it by adding this code to the :ref:`IntranetUserCSS <IntranetUserCSS-label>` preference.
 
     ::
 
@@ -1813,7 +1813,7 @@ Before you begin ordering using EDI you will need to take the following steps:
 -  Review your 
    :ref:`Acquisitions system preferences <acquisitions-system-preferences-label>`
 
-   -  Be sure to fill in the :ref:`MarcFieldsToOrder` system preference with 
+   -  Be sure to fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference with 
       values for order files (see the 
       :ref:`MARC order fields<marc-order-fields-edi-label>` section below)
 
@@ -1942,7 +1942,7 @@ EAN. This will fill in the :ref:`Library EANs <library-eans-label>` setting.
 MARC order fields or grid ordering
 *******************************************************************************
 
-These values will fill in the :ref:`MarcFieldsToOrder` system preference.
+These values will fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference.
 
 -  price: MARC21 field that contains the item price
 
@@ -1976,7 +1976,7 @@ file <order-from-a-new-file-label>`.
 From the confirmation screen you will see all of the data in the MARC
 file related to your order. If you are not seeing fields such as fund
 and quantity filled in then be sure to confirm that your
-:ref:`MarcFieldsToOrder` preference is set right.
+:ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` preference is set right.
 
 Once you have added all of the items to the basket you can click the
 'Create EDIFACT order' button.
@@ -2018,7 +2018,7 @@ invoice via EDI as well. The :ref:`EDI cron job <cron-edi-message-processing-lab
 invoices and mark items found in the invoice as received and update your
 funds without any need for manual intervention.
 
-If you set the :ref:`EdifactInvoiceImport` preference to 'Don't' you can load 
+If you set the :ref:`EdifactInvoiceImport <EdifactInvoiceImport-label>` preference to 'Don't' you can load 
 invoice files manually.
 
 .. _edifact-messages-label:

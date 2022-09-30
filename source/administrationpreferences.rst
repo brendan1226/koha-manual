@@ -125,8 +125,8 @@ Description:
 -  Enter the client ID provided when setting up the Google API (see 
    :ref:`Google OpenID Connect<google-openid-connect-label>` above)
    
--  You will also need to enter the client secret in :ref:`GoogleOAuth2ClientSecret` 
-   and enable :ref:`GoogleOpenIDConnect` to use Google Open ID in the OPAC.
+-  You will also need to enter the client secret in :ref:`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>` 
+   and enable :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` to use Google Open ID in the OPAC.
 
 .. _googleoauth2clientsecret-label:
 
@@ -140,8 +140,8 @@ Description:
 -  Enter the client ID provided when setting up the Google API (see 
    :ref:`Google OpenID Connect<google-openid-connect-label>` above)
    
--  You will also need to enter the client secret in :ref:`GoogleOAuth2ClientID` 
-   and enable :ref:`GoogleOpenIDConnect` to use Google Open ID in the OPAC.
+-  You will also need to enter the client secret in :ref:`GoogleOAuth2ClientID <GoogleOAuth2ClientID-label>` 
+   and enable :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` to use Google Open ID in the OPAC.
 
 .. _googleopenidconnect-label:
 
@@ -172,8 +172,8 @@ Description:
 -  This system preference enables the ability to connect to the OPAC using 
    Google OpenID Connect.
    
--  Make sure to also configure :ref:`GoogleOAuth2ClientID` and 
-   :ref:`GoogleOAuth2ClientSecret`
+-  Make sure to also configure :ref:`GoogleOAuth2ClientID <GoogleOAuth2ClientID-label>` and 
+   :ref:`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>`
 
 .. _googleopenidconnectautoregister-label:
 
@@ -192,12 +192,12 @@ Values:
 
 Description:
 
--  When :ref:`GoogleOpenIDConnect` is enabled, this system preference enables 
+-  When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` is enabled, this system preference enables 
    the automatic creation of patrons in Koha when they log in using Google 
    OpenID Connect.
    
--  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch` and 
-   :ref:`GoogleOpenIDConnectDefaultCategory` to set the default library and
+-  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch <GoogleOpenIDConnectDefaultBranch-label>` and 
+   :ref:`GoogleOpenIDConnectDefaultCategory <GoogleOpenIDConnectDefaultCategory-label>` to set the default library and
    category code for those patrons created automatically.
 
 .. _googleopenidconnectdefaultbranch-label:
@@ -210,14 +210,14 @@ patron: \_\_\_
 
 Description:
 
--  When :ref:`GoogleOpenIDConnect` and :ref:`GoogleOpenIDConnectAutoRegister` 
+-  When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` 
    are enabled, this system preference determines the default home library for
    those patrons created automatically.
 
 -  Enter a branchcode. Branchcodes can be found in the :ref:`libraries<libraries-label>` 
    section of the administration module.
    
--  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultCategory` also.
+-  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultCategory <GoogleOpenIDConnectDefaultCategory-label>` also.
 
 .. _googleopenidconnectdefaultcategory-label:
 
@@ -229,7 +229,7 @@ patron: \_\_\_
 
 Description:
 
--  When :ref:`GoogleOpenIDConnect` and :ref:`GoogleOpenIDConnectAutoRegister` 
+-  When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` 
    are enabled, this system preference determines the default patron category for 
    those patrons created automatically.
 
@@ -237,7 +237,7 @@ Description:
    :ref:`patron categories<patron-categories-label>` section of the 
    administration module.
    
--  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch` also.
+-  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch <GoogleOpenIDConnectDefaultBranch-label>` also.
 
 .. _googleopenidconnectdomain-label:
 
@@ -442,7 +442,7 @@ Description:
 -  If images of item types are disabled, text labels for item types will still 
    appear in the staff interface.
 
--  The :ref:`OpacNoItemTypeImages` system preference is used to show or hide the 
+-  The :ref:`OpacNoItemTypeImages <OpacNoItemTypeImages-label>` system preference is used to show or hide the 
    itemtype images in the OPAC.
 
 .. _replytodefault-label:
@@ -803,7 +803,7 @@ Default: blank
 
 Description:
 
--  Note that this value has no effect if the :ref:`UsageStats` system 
+-  Note that this value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
    preference is set to 'Don't share'.
 
 -  The information in this system preference is populated by the geolocation 
@@ -817,7 +817,7 @@ UsageStatsLibrariesInfo
 Default: Do not Share
 
 Asks: \_\_\_ libraries information (name, url, country) Note that this value
-has no effect if the :ref:`UsageStats` system preference is set to
+has no effect if the :ref:`UsageStats <UsageStats-label>` system preference is set to
 "Don't share"
 
 Values:

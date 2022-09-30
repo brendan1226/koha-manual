@@ -79,7 +79,7 @@ To add a new library:
       -  **Note**
 
              If you do not fill in this value Koha will use the address
-             in the :ref:`ReplytoDefault` preference
+             in the :ref:`ReplytoDefault <ReplytoDefault-label>` preference
 
    -  If you'd like you can also enter a different 'Return-Path' email
       address. This is the email address that all bounced messages will
@@ -88,7 +88,7 @@ To add a new library:
       -  **Note**
 
              If you do not fill in this value Koha will use the address
-             in the :ref:`ReturnpathDefault`
+             in the :ref:`ReturnpathDefault <ReturnpathDefault-label>`
              preference
 
    -  If the URL field is populated then the library name will be linked
@@ -108,9 +108,9 @@ To add a new library:
       -  **Important**
 
              An IP address is required if you have enabled
-             :ref:`AutoLocation`
+             :ref:`AutoLocation <AutoLocation-label>`
 
-   -  If this library has a specific `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_, you can enter it   here. If left blank, the code entered in the :ref:`MARCOrgCode` preference will be used for this library.
+   -  If this library has a specific `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_, you can enter it   here. If left blank, the code entered in the :ref:`MARCOrgCode <MARCOrgCode-label>` preference will be used for this library.
 
    -  If you have any notes you can put them here. These will
       not show in the OPAC
@@ -176,7 +176,7 @@ Click the 'Add Group' button at the top of the screen
     from_any_libraries <patron-permissions-defined-label>`.
 
 - If you want the group to show up in the library pulldown menu at the
-  top of the OPAC (with :ref:`OpacAddMastheadLibraryPulldown` set to 'Add')
+  top of the OPAC (with :ref:`OpacAddMastheadLibraryPulldown <OpacAddMastheadLibraryPulldown-label>` set to 'Add')
   and on the advanced search page you can check the 'Use for OPAC search
   groups' box.
 
@@ -232,7 +232,7 @@ Koha allows you to define several circulation desks within a single library.
 For example, if you have an adult circulation desk and a children's circulation 
 desk, or if you have a different desk for each floor or each department.
 
-Make sure to enable the :ref:`UseCirculationDesks` system preference to use this 
+Make sure to enable the :ref:`UseCirculationDesks <UseCirculationDesks-label>` system preference to use this 
 functionality.
 
 -  *Get there:* More > Administration > Basic parameters > Desks
@@ -343,12 +343,12 @@ top of the Item types page.
       .. Warning::
 
          If this option is not enabled, you can change the setting of the
-         :ref:`noItemTypeImages` or :ref:`OPACNoItemTypeImages`.
+         :ref:`noItemTypeImages <noItemTypeImages-label>` or :ref:`OPACNoItemTypeImages <OPACNoItemTypeImages-label>`.
 
       .. Note::
 
          To have your item type images appear in the OPAC you need to
-         set :ref:`OPACnoItemTypeImages` to 'Show'.
+         set :ref:`OPACnoItemTypeImages <OPACnoItemTypeImages-label>` to 'Show'.
 
 -  For items that you are suppressing from the OPAC you can hide their
    item type from being searched in the OPAC
@@ -360,7 +360,7 @@ top of the Item types page.
       If you want to completely hide items from a certain item type, let's
       say that you have a professional library with books reserved for staff
       and you don't want those to appear in the OPAC, use the
-      :ref:`OpacHiddenItems` system preference.
+      :ref:`OpacHiddenItems <OpacHiddenItems-label>` system preference.
 
 -  For items that do not circulate, check the 'Not for loan' options
 
@@ -703,7 +703,7 @@ is likely to use or that are used by the system.
 
       -  Book cart (CART)
 
-         -  CART is used by :ref:`UpdateItemLocationOnCheckin`
+         -  CART is used by :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`
 
       -  Children's area (CHILD)
 
@@ -717,8 +717,8 @@ is likely to use or that are used by the system.
 
       -  Processing center (PROC)
 
-         -  PROC can be used with :ref:`NewItemsDefaultLocation` and
-            :ref:`UpdateItemLocationOnCheckin`.
+         -  PROC can be used with :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>` and
+            :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`.
 
       -  Reference (REF)
 
@@ -1051,7 +1051,7 @@ that is entered into the system. To add a new category:
 
    -  If you have
       `StaffAuthorisedValueImages <#StaffAuthorisedValueImages>`__
-      and/or :ref:`AuthorisedValueImages` set to
+      and/or :ref:`AuthorisedValueImages <AuthorisedValueImages-label>` set to
       show images for authorized values you can choose the image under
       'Choose an icon'
 
@@ -1094,7 +1094,7 @@ add a value:
 
 -  If you have
    `StaffAuthorisedValueImages <#StaffAuthorisedValueImages>`__ and/or
-   :ref:`AuthorisedValueImages` set to show images
+   :ref:`AuthorisedValueImages <AuthorisedValueImages-label>` set to show images
    for authorized values you can choose the image under 'Choose an icon'
 
 -  Click 'Save'
@@ -1220,7 +1220,7 @@ To add a new patron category click 'New category' at the top of the page
 
 .. Note::
 
-   Depending on your value for the :ref:`FeeOnChangePatronCategory` system 
+   Depending on your value for the :ref:`FeeOnChangePatronCategory <FeeOnChangePatronCategory-label>` system 
    preference, this fee will be charged on patron renewal as well as when they 
    are first enrolled.
 
@@ -1280,62 +1280,62 @@ To add a new patron category click 'New category' at the top of the page
 
 -  Password reset in OPAC: decide whether patrons of this category are allowed 
    to reset their password through the OPAC's 'Forgotten password' function. By
-   default, it will follow the rule set in the :ref:`OpacResetPassword`
+   default, it will follow the rule set in the :ref:`OpacResetPassword <OpacResetPassword-label>`
    system preference.
 
-   -  Follow system preference :ref:`OpacResetPassword`.
+   -  Follow system preference :ref:`OpacResetPassword <OpacResetPassword-label>`.
 
    -  Allowed: patrons of this category will be able to reset their password 
-      through the OPAC regardless of the setting in :ref:`OpacResetPassword`.
+      through the OPAC regardless of the setting in :ref:`OpacResetPassword <OpacResetPassword-label>`.
 
    -  Not allowed: patrons of this category will *not* be able to reset their 
       password through the OPAC regardless of the setting in 
-      :ref:`OpacResetPassword`.
+      :ref:`OpacResetPassword <OpacResetPassword-label>`.
 
 -  Password change in OPAC: decide whether patrons of this category are allowed 
    to change their password through the OPAC. By default, it will follow the 
-   rule set in the :ref:`OpacPasswordChange` system preference.
+   rule set in the :ref:`OpacPasswordChange <OpacPasswordChange-label>` system preference.
 
-   -  Follow system preference :ref:`OpacPasswordChange`.
+   -  Follow system preference :ref:`OpacPasswordChange <OpacPasswordChange-label>`.
 
    -  Allowed: patrons of this category will be able to change their password 
-      through the OPAC regardless of the setting in :ref:`OpacPasswordChange`.
+      through the OPAC regardless of the setting in :ref:`OpacPasswordChange <OpacPasswordChange-label>`.
 
    -  Not allowed: patrons of this category will be *not* able to change their 
       password through the OPAC regardless of the setting in 
-      :ref:`OpacPasswordChange`.
+      :ref:`OpacPasswordChange <OpacPasswordChange-label>`.
 
 -  Minimum password length: enter the minimum password length for patrons of 
    this category. Leave blank to use the default length set in the 
-   :ref:`minPasswordLength` system preference.
+   :ref:`minPasswordLength <minPasswordLength-label>` system preference.
 
 -  Require strong password: decide whether to enforce a strong password policy 
    (at least one uppercase letter, one lowercase letter and one digit) for 
    patrons of this category. By default, it will follow the rule set in the 
-   :ref:`RequireStrongPassword` system preference.
+   :ref:`RequireStrongPassword <RequireStrongPassword-label>` system preference.
 
-   -  Follow the system preference :ref:`RequireStrongPassword`.
+   -  Follow the system preference :ref:`RequireStrongPassword <RequireStrongPassword-label>`.
 
    -  Yes: patrons of this category will be required to have a strong password 
-      regardless of the setting in :ref:`RequireStrongPassword`.
+      regardless of the setting in :ref:`RequireStrongPassword <RequireStrongPassword-label>`.
 
    -  No: patrons of this category will *not* be required to have a strong 
-      password regardless of the setting in :ref:`RequireStrongPassword`.
+      password regardless of the setting in :ref:`RequireStrongPassword <RequireStrongPassword-label>`.
 
 -  Block expired patrons: decide if this patrons from this category are blocked 
    from performing actions in the OPAC if their card is expired. By default it 
-   will follow the rule set in the :ref:`BlockExpiredPatronOpacActions` 
+   will follow the rule set in the :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>` 
    preference.
 
-   -  Follow the system preference :ref:`BlockExpiredPatronOpacActions`.
+   -  Follow the system preference :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
 
    -  Block: patrons of this category whose membership has expired will be 
       blocked from renewing and placing holds in the OPAC, regardless of the 
-      setting in :ref:`BlockExpiredPatronOpacActions`.
+      setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
 
    -  Don't block: patrons of this category whose membership has expired will 
       *not* be blocked from renewing and placing holds in the OPAC, regardless 
-      of the setting in :ref:`BlockExpiredPatronOpacActions`.
+      of the setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
 
 -  Default privacy: choose the default privacy settings for patrons of this
    category. 
@@ -1353,7 +1353,7 @@ To add a new patron category click 'New category' at the top of the page
       category, regardless of the cron job or manual anonymization.
 
    -  This setting can be edited by the patron via the OPAC if you allow it 
-      with the :ref:`OPACPrivacy` system preference.
+      with the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference.
 
 -  Exclude from local holds priority: choose whether holds for patrons of this 
    category are given a priority.
@@ -1374,7 +1374,7 @@ To add a new patron category click 'New category' at the top of the page
 
 .. Note::
 
-   This requires that you have :ref:`EnhancedMessagingPreferences` system 
+   This requires that you have :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system 
    preference set to 'Allow'.
 
 .. Warning::
@@ -1417,22 +1417,22 @@ first found in this order:
 
 -  default (all libraries), all patron categories, all item types
 
-The :ref:`CircControl` and :ref:`HomeOrHoldingBranch` also come in to play when
+The :ref:`CircControl <CircControl-label>` and :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` also come in to play when
 figuring out which circulation rule to follow.
 
--  If :ref:`CircControl` is set to "the library you are logged in at" circulation
+-  If :ref:`CircControl <CircControl-label>` is set to "the library you are logged in at" circulation
    rules will be selected based on the library you are logged in at
 
--  If :ref:`CircControl` is set to "the library the patron is from" circulation rules
+-  If :ref:`CircControl <CircControl-label>` is set to "the library the patron is from" circulation rules
    will be selected based on the patron's library
 
--  If :ref:`CircControl` is set to "the library the item is from" circulation rules
+-  If :ref:`CircControl <CircControl-label>` is set to "the library the item is from" circulation rules
    will be selected based on the item's library where
-   :ref:`HomeOrHoldingBranch` chooses if the item's home library  or its holding
+   :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` chooses if the item's home library  or its holding
    library is used.
 
--  If :ref:`IndependentBranches` is set to 'Prevent'
-   then the value of :ref:`HomeOrHoldingBranch` is used in figuring out if the
+-  If :ref:`IndependentBranches <IndependentBranches-label>` is set to 'Prevent'
+   then the value of :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` is used in figuring out if the
    item can be checked out. If the item's home library does not match
    the logged in library, the item cannot be checked out unless you are
    a :ref:`superlibrarian <patron-permissions-defined-label>`.
@@ -1509,7 +1509,7 @@ item types to apply the rules to
    -  **Note**
 
           This setting also depends on the
-          :ref:`ConsiderOnSiteCheckoutsAsNormalCheckouts`
+          :ref:`ConsiderOnSiteCheckoutsAsNormalCheckouts <ConsiderOnSiteCheckoutsAsNormalCheckouts-label>`
           preference
 
 -  Define the period of time an item of this type can be checked out to a 
@@ -1517,11 +1517,11 @@ item types to apply the rules to
    the 'Loan period' box.
 
 -  Define if the loan period should include closed days or not in the 'Days 
-   mode' column. The option chosen here will override the :ref:`useDaysMode` 
+   mode' column. The option chosen here will override the :ref:`useDaysMode <useDaysMode-label>` 
    system preference for this particular rule.
 
    -  The 'Default' option will take the option defined in the 
-      :ref:`useDaysMode` system preference
+      :ref:`useDaysMode <useDaysMode-label>` system preference
 
    -  Choose the 'Calendar' option if you want to use the calendar to skip the 
       days when the library is closed
@@ -1561,7 +1561,7 @@ item types to apply the rules to
    Enter only numbers and decimal points (no currency symbols).
 
 -  Enter the 'Fine charging interval' in the unit you set (ex. charge
-   fines every 1 day, or every 2 hours). The :ref:`finesCalendar` system
+   fines every 1 day, or every 2 hours). The :ref:`finesCalendar <finesCalendar-label>` system
    preference controls whether the days the library is closed will be taken
    into account or not.
 
@@ -1577,7 +1577,7 @@ item types to apply the rules to
       second fine 7 days after the due date.
 
 -  The 'Fine grace period' is the period of time an item can be overdue
-   before you start charging fines. The :ref:`FinesIncludeGracePeriod`
+   before you start charging fines. The :ref:`FinesIncludeGracePeriod <FinesIncludeGracePeriod-label>`
    system preference controls if the grace period will be included when
    calculating the fine or not.
 
@@ -1592,7 +1592,7 @@ item types to apply the rules to
 
    If this field is left blank then Koha will not put a limit on the fines 
    this item will accrue. A maximum fine amount for all overdues can be
-   set using the :ref:`MaxFine` system preference.
+   set using the :ref:`MaxFine <MaxFine-label>` system preference.
 
 -  If you would like to prevent overcharging patrons for a lost items,
    you can check the box under 'Cap fine at replacement price.' This
@@ -1623,7 +1623,7 @@ item types to apply the rules to
 -  Next decide if the patron can renew this item type and if so, enter
    how many times they can renew it in the 'Renewals allowed' box.
 
--  If you allow unseen renewals (see :ref:`UnseenRenewals`), enter how many
+-  If you allow unseen renewals (see :ref:`UnseenRenewals <UnseenRenewals-label>`), enter how many
    'unseen' renewals patrons can make. This is *not* in addition to the regular 
    renewals, but rather how many 'unseen' renewals can be made *among* the 
    total number of renewals.
@@ -1641,7 +1641,7 @@ item types to apply the rules to
       number in units (days/hours) entered in this box.
 
    -  To control this value on a more granular level please set the
-      :ref:`NoRenewalBeforePrecision` preference.
+      :ref:`NoRenewalBeforePrecision <NoRenewalBeforePrecision-label>` preference.
 
 -  You can enable automatic renewals for certain items/patrons if you'd
    like. This will renew automatically following your circulation rules
@@ -1683,7 +1683,7 @@ item types to apply the rules to
       section below.
 
    -  If you want to have a hard hold limit, independent of patron category, 
-      item type, and across all libraries, see the :ref:`maxreserves` system 
+      item type, and across all libraries, see the :ref:`maxreserves <maxreserves-label>` system 
       preference.
 
 -  You can also set a daily limit on the number of holds a patron can place.
@@ -1741,7 +1741,7 @@ item types to apply the rules to
    **Important**
 
    If you want to use the article request functionality you need to enable it 
-   using the :ref:`ArticleRequests` system preference and configure the form 
+   using the :ref:`ArticleRequests <ArticleRequests-label>` system preference and configure the form 
    using the other related preferences.
 
 -  If you :ref:`charge a rental fee for the item type <adding-item-types-label>`
@@ -1749,7 +1749,7 @@ item types to apply the rules to
    enter the percentage discount (without the % symbol) in the 'Rental
    discount' field
 
--  If the :ref:`UseRecalls` system preference is enabled, you will have several
+-  If the :ref:`UseRecalls <UseRecalls-label>` system preference is enabled, you will have several
    options to control recalls.
 
    -  Recalls allowed (total): enter the number of current recalls a patron of
@@ -1779,7 +1779,7 @@ item types to apply the rules to
 
       .. Note::
 
-         This value supercedes the value in the :ref:`RecallsMaxPickUpDelay`
+         This value supercedes the value in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`
          system preference.
 
 When finished, click 'Save' to save your changes. To modify a rule,
@@ -1833,7 +1833,7 @@ patrons in the library if no other option is set in the forms below.
 
 -  In 'Total current on-site checkouts allowed' enter the total number
    of items patrons can have checked out on site at a time
-   (:ref:`OnSiteCheckouts` needs to be set to 'Enable')
+   (:ref:`OnSiteCheckouts <OnSiteCheckouts-label>` needs to be set to 'Enable')
 
 -  In 'Maximum total holds allowed (count)' enter the total number
    of pending holds patrons can have at the same time.
@@ -1908,14 +1908,14 @@ allowed 2 DVDs to equal the 12 total they're allowed.
 Default open article requests limit
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If :ref:`ArticleRequests` is enabled, you can set a maximum number of open
+If :ref:`ArticleRequests <ArticleRequests-label>` is enabled, you can set a maximum number of open
 article requests a patron of a category can have at one time.
 
 |defaultopenarticlerequestslimit|
 
 .. Note::
 
-   This will only appear if the :ref:`ArticleRequests` system preference is
+   This will only appear if the :ref:`ArticleRequests <ArticleRequests-label>` system preference is
    enabled.
 
 -  Choose the patron category you want to limit.
@@ -1930,14 +1930,14 @@ article requests a patron of a category can have at one time.
 Default article request fees
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If :ref:`ArticleRequests` is enabled, you can set the fee a patron from a given
+If :ref:`ArticleRequests <ArticleRequests-label>` is enabled, you can set the fee a patron from a given
 category (or any category) needs to pay in order to request the article.
 
 |defaultarticlerequestfee|
 
 .. Note::
 
-   This will only appear if the :ref:`ArticleRequests` system preference is
+   This will only appear if the :ref:`ArticleRequests <ArticleRequests-label>` system preference is
    enabled.
 
 -  Choose the patron category for which you want to add a fee, or choose 'All'
@@ -1970,10 +1970,10 @@ Default lost item fee refund on return policy
 
 Here, you can specify the default policy for lost item fees on return.
 This policy will apply to this library. This rule is to be used with the
-:ref:`RefundLostOnReturnControl` system preference.
+:ref:`RefundLostOnReturnControl <RefundLostOnReturnControl-label>` system preference.
 
 You can limit the number of days during which a lost item is refundable using 
-the :ref:`NoRefundOnLostReturnedItemsAge` system preference.
+the :ref:`NoRefundOnLostReturnedItemsAge <NoRefundOnLostReturnedItemsAge-label>` system preference.
 
 .. _item-hold-policies-label:
 
@@ -2001,7 +2001,7 @@ The various hold policies have the following effects:
     **Important**
 
     Note that if the system preference
-    :ref:`AllowHoldPolicyOverride` set to
+    :ref:`AllowHoldPolicyOverride <AllowHoldPolicyOverride-label>` set to
     'allow', these policies can be overridden by your circulation staff.
 
     **Important**
@@ -2029,7 +2029,7 @@ The various return policies have the following effects:
 
    -  **Important**
 
-          If the :ref:`AutomaticItemReturn`
+          If the :ref:`AutomaticItemReturn <AutomaticItemReturn-label>`
           preference is set to automatically transfer the items home,
           then a prompt will not appear
 
@@ -2038,7 +2038,7 @@ The various return policies have the following effects:
 
    -  **Important**
 
-          If the :ref:`AutomaticItemReturn`
+          If the :ref:`AutomaticItemReturn <AutomaticItemReturn-label>`
           preference is set to automatically transfer the items home,
           then a prompt will not appear
 
@@ -2061,7 +2061,7 @@ Patron attribute types
 
 Patron attributes can be used to define custom fields to associate with
 your patron records. In order to enable the use of custom fields you
-need to set the :ref:`ExtendedPatronAttributes`
+need to set the :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>`
 system preference.
 
 -  *Get there:* More > Administration > Patrons and circulation > Patron
@@ -2245,7 +2245,7 @@ Transport cost matrix
 The transport cost matrix lets a library system define relative costs to
 transport books to one another. In order for the system to use this
 matrix you must first set the
-:ref:`UseTransportCostMatrix` preference to
+:ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to
 'Use'.
 
     **Important**
@@ -2462,8 +2462,8 @@ elsewhere in Koha.
 
 -  RESERVE\_EXPIRED (Hold waiting too long): this is charged automatically 
    to the patron's account if they haven't picked up their hold after the 
-   number of days defined in the :ref:`ExpireReservesMaxPickUpDelay` 
-   system preference. The amount is set in the :ref:`ExpireReservesMaxPickUpDelayCharge` 
+   number of days defined in the :ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>` 
+   system preference. The amount is set in the :ref:`ExpireReservesMaxPickUpDelayCharge <ExpireReservesMaxPickUpDelayCharge-label>` 
    system preference.
 
 .. _add-debit-type-label:
@@ -2638,7 +2638,7 @@ To add a new credit type:
 
    -  If you need this credit type to be sequentially numbered, check the 
       'Enable credit number'. The format of the number is defined in the 
-      :ref:`AutoCreditNumber` system preference.
+      :ref:`AutoCreditNumber <AutoCreditNumber-label>` system preference.
 
    -  If this credit type is only to be used in specific branches, you can 
       select the libraries in 'Libraries limitation'
@@ -2697,7 +2697,7 @@ Cash registers
 
 -  *Get there:* More > Administration > Accounting > Cash registers
 
-This feature is enabled through the :ref:`UseCashRegisters` system preference.
+This feature is enabled through the :ref:`UseCashRegisters <UseCashRegisters-label>` system preference.
 
 If you have no cash registers already defined, you will be invited to create 
 one.
@@ -2827,7 +2827,7 @@ The next screen shows details of the tag.
 -  Each field has a tag (which is the MARC tag) that is uneditable
 
 -  The 'Label for lib' is what will show in the staff interface if you have 
-   :ref:`advancedMARCeditor` set to display labels
+   :ref:`advancedMARCeditor <advancedMARCeditor-label>` set to display labels
 
 -  The 'Label for OPAC' is what will show on the MARC view in the OPAC
 
@@ -4251,7 +4251,7 @@ Budgets
 
 Budgets are used for tracking accounting values related to acquisitions.
 For example you could create a budget for the current year (ex. 2015)
-and then break that into :ref:`Funds` for different areas of the
+and then break that into :ref:`Funds <Funds-label>` for different areas of the
 library (ex. Books, Audio, etc).
 
 -  *Get there:* More > Administration > Acquisitions > Budgets
@@ -5012,7 +5012,7 @@ page. It will not affect any other user.
 Audio alerts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have your :ref:`AudioAlerts` preference set to
+If you have your :ref:`AudioAlerts <AudioAlerts-label>` preference set to
 'Enable' you will be able to control the various alert sounds that Koha
 uses from this area.
 
@@ -5094,7 +5094,7 @@ to save.
 
 These options will appear in the OPAC for patrons to choose from on the
 :ref:`messaging tab <your-messaging-label>` if you have
-:ref:`EnhancedMessagingPreferences`
+:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
 enabled.
 
     |image1217|

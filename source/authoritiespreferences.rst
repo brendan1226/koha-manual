@@ -340,7 +340,7 @@ Description:
 
 -  When set to 'Do', the linker will never remove a link to an authority
    record, though, depending on the value of
-   :ref:`LinkerRelink`, it may change the link.
+   :ref:`LinkerRelink <LinkerRelink-label>`, it may change the link.
 
 .. _linkermodule-label:
 
@@ -358,7 +358,7 @@ Values:
 
    -  Retains Koha's previous behavior of only creating links when there
       is an exact match to one and only one authority record; if the
-      :ref:`LinkerOptions` preference is set to
+      :ref:`LinkerOptions <LinkerOptions-label>` preference is set to
       'broader\_headings', it will try to link headings to authority
       records for broader headings by removing subfields from the end of
       the heading

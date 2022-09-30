@@ -157,7 +157,7 @@ were created when placing an order (e.g. o=5\|a="bar foo""). \_\_\_
 Description:
 
 -  This preference is used in conjunction with the
-   :ref:`AcqItemSetSubfieldsWhenReceived`
+   :ref:`AcqItemSetSubfieldsWhenReceived <AcqItemSetSubfieldsWhenReceived-label>`
    preference. If you have the system set to enter default values when
    you receive you will want to have those values revert back if the
    receipt is canceled. This preference allows you to do that.
@@ -338,7 +338,7 @@ Description:
       input field
 
    -  if you choose KohaAdminEmailAddress, the email will be sent to the main
-      email address, as entered in :ref:`KohaAdminEmailAddress`
+      email address, as entered in :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>`
 
 -  You can customize the message that is sent with the 
    :ref:`Notices and slips tool <notices-and-slips-label>`, the letter code is 
