@@ -476,7 +476,7 @@ Statistics reports
 
 Statistic reports will show you counts and sums. These reports are all
 about numbers and statistics, for reports that return more detailed
-data, use the :ref:`guided report wizard`. These
+data, use the :ref:`guided report wizard <guided-report-wizard-label>`. These
 reports are limited in what data they can look at, so it's often
 recommended to use :ref:`custom reports <custom-reports-label>` for official end
 of the year statistics.

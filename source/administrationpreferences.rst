@@ -714,7 +714,6 @@ Values:
 
 -  the email address
 
-.. _search-engine-label:
 
 System preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -723,7 +722,7 @@ UnsubscribeReflectionDelay, PatronAnonymizeDelay & Patron Removal Delay
 
 - This is a new feature that allows you to set a certain amount of days after a patron has submitted an unsubscribe request(refused consent), anonymize accounts that are locked/expired and remove anonymized patrons.
 
-
+.. _searchengine-label:
 
 SearchEngine
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

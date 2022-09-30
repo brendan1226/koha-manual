@@ -44,7 +44,7 @@ Description:
 
 See also:
 
--  :ref:`AdvancedSearchTypes`
+-  :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>`
 
 .. _opacadvsearchmoreoptions-label:
 
@@ -148,7 +148,7 @@ Values:
 
 -  as specified in the ISBD template.
 
-   -  See :ref:`ISBD` preference for more information
+   -  See :ref:`ISBD <ISBD-label>` preference for more information
 
 -  in simple form.
 
@@ -223,17 +223,17 @@ Description:
   
 .. Warning::
 
-   This is only used in XSLT displays, so :ref:`OPACXSLTResultsDisplay` and/or
-   :ref:`OPACXSLTDetailsDisplay` must be set to use an XSLT stylesheet for
+   This is only used in XSLT displays, so :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` and/or
+   :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` must be set to use an XSLT stylesheet for
    this to show (default or custom)
 
 See also:
 
--  :ref:`OPACXSLTResultsDisplay`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
--  :ref:`OPACXSLTDetailsDisplay`
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
--  :ref:`DisplayIconsXSLT`
+-  :ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>`
 
 .. _hidelostitems-label:
 
@@ -296,8 +296,8 @@ HighlightOwnItemsOnOPACWhich Values:
 
     This system preference will only effect sites that are not using an XSLT
     stylesheet. XSLT stylesheets are defined in the
-    :ref:`OPACXSLTResultsDisplay` and
-    :ref:`OPACXSLTDetailsDisplay` preferences.
+    :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` and
+    :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` preferences.
 
 .. _libraryname-label:
 
@@ -421,7 +421,7 @@ Values:
 
    .. Note::
 
-      Both :ref:`OPACXSLTDetailsDisplay` and :ref:`OPACXSLTResultsDisplay` need
+      Both :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` and :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` need
       to have values in order for this preference to work.
 
    .. Warning::
@@ -434,7 +434,7 @@ Values:
 
    .. Note::
 
-      :ref:`OPACXSLTDetailsDisplay` needs to have a value in it for this
+      :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` needs to have a value in it for this
       preference to work.
 
    .. Warning::
@@ -449,7 +449,7 @@ Values:
 
    .. Note::
 
-      :ref:`OPACXSLTResultsDisplay` needs to have a value in it for this
+      :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` needs to have a value in it for this
       preference to work.
 
    .. Warning::
@@ -493,17 +493,17 @@ Description:
    instead of the standard link text. Clicking on the image will open it in the
    same way as clicking on the link text. When you click on the image it should
    open to full size, in the current window or in a new window depending on the
-   value in the system pref :ref:`OPACURLOpenInNewWindow`.
+   value in the system pref :ref:`OPACURLOpenInNewWindow <OPACURLOpenInNewWindow-label>`.
 
 See also:
 
--  :ref:`Display856uAsImage`
+-  :ref:`Display856uAsImage <Display856uAsImage-label>`
 
--  :ref:`OPACXSLTDetailsDisplay`
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
--  :ref:`OPACXSLTResultsDisplay`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
--  :ref:`OPACURLOpenInNewWindow`
+-  :ref:`OPACURLOpenInNewWindow <OPACURLOpenInNewWindow-label>`
 
 .. _opacexportoptions-label:
 
@@ -639,7 +639,7 @@ Values:
 
 Description:
 
--  If you have the :ref:`opaclanguagesdisplay`
+-  If you have the :ref:`opaclanguagesdisplay <opaclanguagesdisplay-label>`
    preference set to display language options in the public catalog,
    then this preference will allow you to control where the language
    selector shows. You can choose to show it only on the top or bottom
@@ -753,7 +753,7 @@ Values:
    -  When this preference is set to show the maintenance message the
       ability to search the OPAC is disabled and a message appears. The
       default message can be altered by using the
-      :ref:`OpacMaintenanceNotice` preference.
+      :ref:`OpacMaintenanceNotice <OpacMaintenanceNotice-label>` preference.
 
       |image76|
 
@@ -767,7 +767,7 @@ Asks: Show the following HTML when OpacMaintenance is enabled
 Descritpion:
 
 -  This system preference will allow you to set the text the OPAC displays when
-   the :ref:`OpacMaintenance` preference is set to
+   the :ref:`OpacMaintenance <OpacMaintenance-label>` preference is set to
    'Show.^
 
 .. _opacmaxitemstodisplay-label:
@@ -883,16 +883,16 @@ OpacNavBottom
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show the following HTML on the left hand column of the main page
-and patron account on the OPAC, after :ref:`OpacNav`, and before
+and patron account on the OPAC, after :ref:`OpacNav <OpacNav-label>`, and before
 patron account links if available:
 
 Description:
 
 -  When a patron is logged in to their account they see a
    series of tabs to access their account information.
-   :ref:`OpacNav` appears above this list of tabs and OpacNavBottom
+   :ref:`OpacNav <OpacNav-label>` appears above this list of tabs and OpacNavBottom
    will appear below them. When not on the patron account pages the HTML in
-   OpacNavBottom will just appear right below :ref:`OpacNav`.
+   OpacNavBottom will just appear right below :ref:`OpacNav <OpacNav-label>`.
 
 |image80|
 
@@ -919,7 +919,7 @@ Description:
 -  If images of item types are disabled, text labels for item types will still 
    appear in the OPAC.
 
--  The :ref:`noItemTypeImages` system preference is used to show or hide the 
+-  The :ref:`noItemTypeImages <noItemTypeImages-label>` system preference is used to show or hide the 
    itemtype images in the staff interface.
 
 .. _opacnoresultsfound-label:
@@ -966,7 +966,7 @@ Description:
    
     **Note**
 
-    The :ref:`OPACShowMusicalInscripts` preference must be set to 'Show' 
+    The :ref:`OPACShowMusicalInscripts <OPACShowMusicalInscripts-label>` preference must be set to 'Show' 
     for these clips to display.   
 
 .. _opacpublic-label:
@@ -1147,7 +1147,7 @@ Description:
 -  This system preference allows musical inscripts to be displayed in the detailed
    view of a bibliographic record on the OPAC.  MARC data for the inscripts is
    added to the 031 MARC21 tag of the record.  Audio clips can also be displayed 
-   if the :ref:`OPACPlayMusicalInscripts` preference set to 'Play'.
+   if the :ref:`OPACPlayMusicalInscripts <OPACPlayMusicalInscripts-label>` preference set to 'Play'.
 
 .. _opacshowrecentcomments-label:
 
@@ -1167,7 +1167,7 @@ Values:
 Description:
 
 -  If you have chosen to allow comments in your OPAC by setting
-   :ref:`OPACComments` to 'Allow' you can include a link to the
+   :ref:`OPACComments <OPACComments-label>` to 'Allow' you can include a link to the
    recent comments under the search box at the top of your OPAC with
    this preference.
 
@@ -1190,7 +1190,7 @@ Values:
 
    -  **Important**
 
-          Requires that the :ref:`OpacAuthorities`
+          Requires that the :ref:`OpacAuthorities <OpacAuthorities-label>`
           preference is set to 'Allow'
 
 Description:
@@ -1335,8 +1335,8 @@ Description:
    found in the default style sheet. The default stylesheet will likely
    be found at
    http://your\_koha\_address/opac-tmpl/bootstrap/css/opac.css. Unlike
-   :ref:`OpacAdditionalStylesheet` and
-   :ref:`opaclayoutstylesheet` this preference will
+   :ref:`OpacAdditionalStylesheet <OpacAdditionalStylesheet-label>` and
+   :ref:`opaclayoutstylesheet <opaclayoutstylesheet-label>` this preference will
    embed the CSS directly on your OPAC pages.
 
 .. _opacuserjs-label:
@@ -1415,20 +1415,20 @@ Description:
    record in the OPAC.
 
 -  If using a custom stylesheet that uses item MARC fields, enable the
-   :ref:`PassItemMarcToXSLT` system preference. Otherwise, item fields are
+   :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. Otherwise, item fields are
    not available for use in XSLT stylesheets.
 
 See also:
 
--  :ref:`OPACXSLTListsDisplay`
+-  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
 
--  :ref:`OPACXSLTResultsDisplay`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
--  :ref:`XSLTDetailsDisplay`
+-  :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`
 
--  :ref:`DisplayOPACiconsXSLT`
+-  :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`
 
--  :ref:`PassItemMarcToXSLT`
+-  :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`
 
 .. _opacxsltlistsdisplay-label:
 
@@ -1470,18 +1470,18 @@ Description:
    :ref:`list <lists-label>` in the OPAC.
 
 -  If using a custom stylesheet that uses item MARC fields, enable the
-   :ref:`PassItemMarcToXSLT` system preference. Otherwise, item fields are
+   :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. Otherwise, item fields are
    not available for use in XSLT stylesheets.
 
 See also:
 
--  :ref:`OPACXSLTDetailsDisplay`
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
--  :ref:`OPACXSLTResultsDisplay`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
 
--  :ref:`XSLTListsDisplay`
+-  :ref:`XSLTListsDisplay <XSLTListsDisplay-label>`
 
--  :ref:`PassItemMarcToXSLT`
+-  :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`
 
 .. _opacxsltresultsdisplay-label:
 
@@ -1523,20 +1523,20 @@ Description:
    :ref:`search results <search-results-label>` in the OPAC.
 
 -  If using a custom stylesheet that uses item MARC fields, enable the
-   :ref:`PassItemMarcToXSLT` system preference. Otherwise, item fields are
+   :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. Otherwise, item fields are
    not available for use in XSLT stylesheets.
 
 See also:
 
--  :ref:`OPACXSLTDetailsDisplay`
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
 
--  :ref:`OPACXSLTListsDisplay`
+-  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
 
--  :ref:`XSLTResultsDisplay`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
 
--  :ref:`DisplayOPACiconsXSLT`
+-  :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`
 
--  :ref:`PassItemMarcToXSLT`
+-  :ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`
 
 .. _reference_nfl_statuses-label:
 
@@ -1780,7 +1780,7 @@ Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 -  Don't allow
 
@@ -1885,7 +1885,7 @@ Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 -  Don't allow
 
@@ -1910,7 +1910,7 @@ Values:
 
 Description:
 
--  If :ref:`patronimages` is set to allow the upload of
+-  If :ref:`patronimages <patronimages-label>` is set to allow the upload of
    patron images via the staff interface, then setting this preference to
    'show' will show the patron what image you have on file for them when
    they view their personal information on their account in the OPAC.
@@ -1971,7 +1971,7 @@ Description:
 
       **Note**
 
-      This system preference requires that :ref:`KohaAdminEmailAddress` have a 
+      This system preference requires that :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` have a 
       value.
 
 
@@ -2087,7 +2087,7 @@ Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 -  Don't allow
 
@@ -2107,7 +2107,7 @@ Values:
    -  Patrons comments/reviews all require moderation before they appear
       in the OPAC
 
-   -  :ref:`opacuserlogin` needs to be set to 'Allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'Allow'
 
 -  Don't allow
 
@@ -2123,11 +2123,11 @@ Description:
 
 See also :
 
--  :ref:`ShowReviewer`
+-  :ref:`ShowReviewer <ShowReviewer-label>`
 
--  :ref:`ShowReviewerPhoto`
+-  :ref:`ShowReviewerPhoto <ShowReviewerPhoto-label>`
 
--  :ref:`OpacShowRecentComments`
+-  :ref:`OpacShowRecentComments <OpacShowRecentComments-label>`
 
 .. _showreviewer-label:
 
@@ -2157,7 +2157,7 @@ Description:
 -  If you would like to protect your patron's privacy in the OPAC you
    can choose to hide their names or parts of their names from any of
    the comments they leave on bibliographic records in your system.
-   :ref:`OPACComments` needs to be set to 'Allow' for this system preference
+   :ref:`OPACComments <OPACComments-label>` needs to be set to 'Allow' for this system preference
    to come in to play
 
 .. _showreviewerphoto-label:
@@ -2191,8 +2191,8 @@ Description:
 
 .. Note::
 
-   This system preference requires that :ref:`OPACComments` be set to 'Allow' and
-   :ref:`ShowReviewer` be set to 'Show' to have any effect.
+   This system preference requires that :ref:`OPACComments <OPACComments-label>` be set to 'Allow' and
+   :ref:`ShowReviewer <ShowReviewer-label>` be set to 'Show' to have any effect.
 
 .. _socialnetworks-label:
 
@@ -2224,7 +2224,7 @@ Description:
     **Important**
 
     In order for these share buttons to work when clicked you must have
-    filled in your :ref:`OPACBaseURL` preference.
+    filled in your :ref:`OPACBaseURL <OPACBaseURL-label>` preference.
 
 .. _suggestion-label:
 
@@ -2239,8 +2239,8 @@ Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
-      unless :ref:`AnonSuggestions` is set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
+      unless :ref:`AnonSuggestions <AnonSuggestions-label>` is set to 'allow'
 
 -  Don't allow
 
@@ -2323,18 +2323,18 @@ PayPalReturnURL
 
 Asks: After payment or cancellation, PayPal should return to the \_\_\_
 
-Default: :ref:`OPACBaseURL`
+Default: :ref:`OPACBaseURL <OPACBaseURL-label>`
 
 Values:
 
--  :ref:`OPACBaseURL`
+-  :ref:`OPACBaseURL <OPACBaseURL-label>`
 
 -  configured return URL
 
 Description:
 
 -  This system preference lets you decide where a patron is redirected after
-   they are done with their transaction, either the :ref:`OPACBaseURL` or
+   they are done with their transaction, either the :ref:`OPACBaseURL <OPACBaseURL-label>` or
    the URL specified in the PayPal configuration
 
 .. _paypalsignature-label:
@@ -2432,7 +2432,7 @@ Description:
     **Important**
 
     This system preference will only be taken in to account if you have
-    :ref:`virtualshelves` set to 'Allow'
+    :ref:`virtualshelves <virtualshelves-label>` set to 'Allow'
 
 .. _opacallowsharingprivatelists-label:
 
@@ -2473,7 +2473,7 @@ have less than \_\_\_ USD in fines
 
     **Important**
 
-    To allow renewals in the OPAC, :ref:`opacuserlogin`
+    To allow renewals in the OPAC, :ref:`opacuserlogin <opacuserlogin-label>`
     needs to be set to 'allow'
 
 .. _opacfinenorenewalsincludecredits-label:
@@ -2494,14 +2494,14 @@ Values:
 
 Description:
 
--  This system preference controls whether the :ref:`OPACFineNoRenewals` function uses
+-  This system preference controls whether the :ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>` function uses
    the account balance (which combines outstanding credits and debits) or
    account amount outstanding (which excludes any credits) to make the calculation.
 
     **Note**
 
     Generally you would set this system preference to align with
-    the :ref:`AccountAutoReconcile` system preference.  If you have
+    the :ref:`AccountAutoReconcile <AccountAutoReconcile-label>` system preference.  If you have
     AccountAutoReconcile set to ‘Do’ you should leave this system preference as
     ‘Include’.  If you have AccountAutoReconcile set to ‘Do not’ it would make
     sense to have this set as ‘Don’t include’.
@@ -2570,7 +2570,7 @@ Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 -  Don't allow
 
@@ -2659,7 +2659,7 @@ Default: Blank
 Asks: Fields that should be hidden for patron purchase suggestions:
 \_\_\_ Note: Do not make OPACSuggestionMandatoryFields unwanted fields.
 
-Values: As for :ref:`OPACSuggestionMandatoryFields` shown above.
+Values: As for :ref:`OPACSuggestionMandatoryFields <OPACSuggestionMandatoryFields-label>` shown above.
 
 .. _opacviewotherssuggestions-label:
 
@@ -2676,7 +2676,7 @@ Values:
 
 -  Show
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 .. _searchmylibraryfirst-label:
 
@@ -2701,7 +2701,7 @@ Values:
       Advanced search page - but will be limited to searches for their
       library only from the basic search box
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 .. _privacy-label:
 
@@ -2731,7 +2731,7 @@ Description:
    permission to guarantors (guardians) to view their current checkouts
    via the public catalog. This system preference requires that you allow
    patrons to choose their own privacy with the
-   :ref:`OPACPrivacy` preference.
+   :ref:`OPACPrivacy <OPACPrivacy-label>` preference.
 
 .. _anonsuggestions-label:
 
@@ -2745,7 +2745,7 @@ Asks: \_\_\_ patrons that aren't logged in to make purchase suggestions.
     **Important**
 
     If set to 'Allow', suggestions are connected to the
-    :ref:`AnonymousPatron`
+    :ref:`AnonymousPatron <AnonymousPatron-label>`
 
 Values:
 
@@ -2793,7 +2793,7 @@ Values:
 
 -  Keep
 
-.. _ opacholdshistory-label:
+.. _opacholdshistory-label:
 
 OPACHoldsHistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -2825,8 +2825,8 @@ reading history.
 
     **Important**
 
-    This requires :ref:`opacreadinghistory` set to
-    'Allow' and :ref:`AnonymousPatron` to be set to your
+    This requires :ref:`opacreadinghistory <opacreadinghistory-label>` set to
+    'Allow' and :ref:`AnonymousPatron <AnonymousPatron-label>` to be set to your
     anonymous patron's borrowernumber.
 
 Values:
@@ -2845,7 +2845,7 @@ Description:
     **Important**
 
     If patron has chosen to have their reading history anonymized and
-    you have :ref:`StoreLastBorrower` set to "Don't
+    you have :ref:`StoreLastBorrower <StoreLastBorrower-label>` set to "Don't
     store" then as soon as the item is checked in the last borrower will
     be anonymized.
 
@@ -2863,7 +2863,7 @@ past.
 
     Enabling this will make it so that patrons can view their
     circulation history in the OPAC unless you have
-    :ref:`OPACPrivacy` set to 'Allow'.
+    :ref:`OPACPrivacy <OPACPrivacy-label>` set to 'Allow'.
 
     **Important**
 
@@ -2965,7 +2965,7 @@ Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin` needs to be set to 'allow'
+   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 -  Don't allow
 
@@ -2988,8 +2988,8 @@ Description:
 
        You can control which fields patrons see and can modify via the
        OPAC by setting the
-       :ref:`PatronSelfRegistrationBorrowerMandatoryField` and
-       :ref:`PatronSelfRegistrationBorrowerUnwantedField`
+       :ref:`PatronSelfRegistrationBorrowerMandatoryField <PatronSelfRegistrationBorrowerMandatoryField-label>` and
+       :ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
        preferences.
 
 .. _patronselfmodificationborrowerunwantedfield-label:
@@ -3005,7 +3005,7 @@ Description:
 
 -  This system preference allows you to define which fields patrons can edit if
    you're allowing them to update their personal information via the
-   public catalog with the :ref:`OPACPatronDetails`
+   public catalog with the :ref:`OPACPatronDetails <OPACPatronDetails-label>`
    preference.
 
     **Important**
@@ -3091,7 +3091,7 @@ Description:
 
     If you're going to require that patrons verify their accounts via
     email with the
-    :ref:`PatronSelfRegistrationVerifyByEmail`
+    :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>`
     preference the email field will automatically be marked as required.
 
 .. _patronselfregistrationborrowerunwantedfield-label:
@@ -3139,7 +3139,7 @@ Description:
    address twice.
 
 -  Make sure to enable this system preference if 
-   :ref:`PatronSelfRegistrationVerifyByEmail` is enabled.
+   :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>` is enabled.
 
 .. _patronselfregistrationdefaultcategory-label:
 
@@ -3161,7 +3161,7 @@ Description:
     process will be deleted by the 
     :ref:`cleanup\_database.pl script <cron-clean-up-database-label>` after the 
     number of days indicated in 
-    :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay`, including regular 
+    :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>`, including regular 
     patrons who have not registered online.
 
 .. Warning::
@@ -3182,7 +3182,7 @@ Description:
     There will be no errors on the page to explain this, so be sure to
     enter a valid patron category code.
 
--  This system preference is required by :ref:`PatronSelfRegistration`.
+-  This system preference is required by :ref:`PatronSelfRegistration <PatronSelfRegistration-label>`.
 
 .. _patronselfregistrationemailmustbeunique-label:
 
@@ -3211,7 +3211,7 @@ PatronSelfRegistrationExpireTemporaryAccountsDelay
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Delete patrons still in the category indicated by 
-:ref:`PatronSelfRegistrationDefaultCategory` \_\_\_ days after account creation.
+:ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` \_\_\_ days after account creation.
 
 Default: 0
 
@@ -3223,7 +3223,7 @@ Description:
    up any registrations that have not been verified via email in the number of 
    days entered on this preference.
 
--  This system preference is dependent on the :ref:`PatronSelfRegistrationVerifyByEmail`
+-  This system preference is dependent on the :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>`
    system preference.
 
 .. _patronselfregistrationlibrarylist-label:
@@ -3284,7 +3284,7 @@ Description:
    not be able to log in to the OPAC until they acknowledge the email
    sent by Koha. If you don't require this then patrons will be able to
    log in as soon as they fill in the registration form. You can set the
-   :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay`
+   :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>`
    preference to delete the un-verified self registrations after a
    certain number of days.
 
@@ -3296,7 +3296,7 @@ Description:
     **Important**
 
     If you require email verification, also set 
-    :ref:`PatronSelfRegistrationConfirmEmail` to 'Require' to prevent patrons
+    :ref:`PatronSelfRegistrationConfirmEmail <PatronSelfRegistrationConfirmEmail-label>` to 'Require' to prevent patrons
     from entering an erroneous email address and never being able to confirm 
     their account.
 

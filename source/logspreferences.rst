@@ -36,8 +36,8 @@ Description:
 -  This system preference allows you to view the search query used by Zebra or
    Elasticsearch, to help with troubleshooting.
 
--  Make sure to enable :ref:`DumpTemplateVarsIntranet` and/or 
-   :ref:`DumpTemplateVarsOpac` otherwise this system preference will have no 
+-  Make sure to enable :ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-label>` and/or 
+   :ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>` otherwise this system preference will have no 
    effect.
 
 -  The dumped query will be in the page source under 'search_query'.
@@ -68,7 +68,7 @@ Description:
 
 See also:
 
--  :ref:`DumpTemplateVarsOpac`
+-  :ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>`
 
 .. _dumptemplatevarsopac-label:
 
@@ -96,7 +96,7 @@ Description:
 
 See also:
 
--  :ref:`DumpTemplateVarsIntranet`
+-  :ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-label>`
 
 .. _logging-label:
 

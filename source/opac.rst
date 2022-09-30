@@ -41,7 +41,7 @@ leader will appear. It is important to note that this has nothing to do
 with the item types or collection codes you have applied to your
 records, this data is all pulled from your fixed fields. This can be
 turned on or off with the
-:ref:`DisplayOPACiconsXSLT` system preference.
+:ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` system preference.
 
 |image940|
 
@@ -89,7 +89,7 @@ menu on the left of your screen
 |image944|
 
 Depending on your setting for the
-:ref:`DisplayLibraryFacets` system preference you
+:ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference you
 will see filters for your home, holding or both libraries.
 
 |image1296|
@@ -139,7 +139,7 @@ will take you directly to the authority record.
 
 |image948|
 
-If you have your :ref:`DisplayOPACiconsXSLT`
+If you have your :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`
 preference set to 'show' you will see a material type that is determined
 by values in your fixed fields (learn more in the :ref:`XSLT material
 type icons <material-type-cataloging-guide-label>` cataloging guide.
@@ -224,7 +224,7 @@ the record, save the record to your lists, add it to your cart or send to a
 device (using a QR code).
 
 Another option that will appear on this right hand side bar, if a library is
-allowing purchase suggestions (see the :ref:`suggestion` system preference),
+allowing purchase suggestions (see the :ref:`suggestion <suggestion-label>` system preference),
 is the ability to 'Suggest for Purchase'. Clicking this link will bring the
 user to the :ref:`purchase suggestion form<purchase-suggestions-opac-label>` to
 fill out.
@@ -232,13 +232,13 @@ fill out.
 |biboptions|
 
 Clicking 'More searches' will show the list of libraries you entered in
-your :ref:`OPACSearchForTitleIn` preference
+your :ref:`OPACSearchForTitleIn <OPACSearchForTitleIn-label>` preference
 
 |image962|
 
 Under the 'Save record' label you will find a series of file formats you
 can save the record as. This list can be customized by altering the
-:ref:`OpacExportOptions` system preference.
+:ref:`OpacExportOptions <OpacExportOptions-label>` system preference.
 
 |image963|
 
@@ -297,7 +297,7 @@ private.
     **Important**
 
     If you aren't allowing patrons to create public lists with the
-    :ref:`OpacAllowPublicListCreation`
+    :ref:`OpacAllowPublicListCreation <OpacAllowPublicListCreation-label>`
     preference then patrons will only be able to create private lists.
 
     |image968|
@@ -394,7 +394,7 @@ The list will not be deleted until the 'Confirm' button is clicked to
 the right of the list you'd like to delete.
 
 If the library is allowing you to share private lists with the
-:ref:`OpacAllowSharingPrivateLists`
+:ref:`OpacAllowSharingPrivateLists <OpacAllowSharingPrivateLists-label>`
 preference then you will see the 'Share' link on your list of lists and
 the 'Share list' link at the top of each individual list. Clicking this
 will ask you to enter the email address of a patron.
@@ -492,7 +492,7 @@ Placing holds
 ----------------------------------
 
 Patrons can place holds on items via the OPAC if they're logged in and
-you have the :ref:`OPACHoldRequests` preference set to
+you have the :ref:`OPACHoldRequests <OPACHoldRequests-label>` preference set to
 'Allow'. If the item can be placed on hold the option to place it on
 hold will appear in several different places.
 
@@ -524,7 +524,7 @@ be brought to the same hold screen.
 -  The priority shows where in the holds queue this hold will fall
 
 -  If allowed by your
-   :ref:`OPACAllowUserToChooseBranch`
+   :ref:`OPACAllowUserToChooseBranch <OPACAllowUserToChooseBranch-label>`
    preference the patron can choose where they'd like to pick up their
    hold. The list of available pickup locations will include all libraries that
    have 'Pickup location' set to 'Yes' on the library configuration page.
@@ -535,7 +535,7 @@ be brought to the same hold screen.
    Place hold form with more options
 
    -  If you have the
-      :ref:`AllowHoldItemTypeSelection`
+      :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-label>`
       preference set to 'Allow' and the record had more than one item
       type attached you will see an option to choose to limit the hold
       to a specific item type
@@ -543,7 +543,7 @@ be brought to the same hold screen.
       |image1301|
 
 -  If allowed by your
-   :ref:`OPACAllowHoldDateInFuture`
+   :ref:`OPACAllowHoldDateInFuture <OPACAllowHoldDateInFuture-label>`
    preference, the 'Hold starts on date' column will show. This field
    allows the patron to have their hold start on a future date.
 
@@ -557,7 +557,7 @@ be brought to the same hold screen.
           job <cron-expired-holds-label>`, this is not an automatic process
           and must be set up by your system administrator
 
--  If allowed by the :ref:`OpacHoldNotes` preference then
+-  If allowed by the :ref:`OpacHoldNotes <OpacHoldNotes-label>` preference then
    patrons can leave notes about their holds for the library by clicking
    the 'Edit notes' button
 
@@ -625,9 +625,9 @@ Enhanced content
 Tagging
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Depending on your settings for the :ref:`TagsEnabled`,
-:ref:`TagsInputOnList` and
-:ref:`TagsInputOnDetail` preferences you may be able
+Depending on your settings for the :ref:`TagsEnabled <TagsEnabled-label>`,
+:ref:`TagsInputOnList <TagsInputOnList-label>` and
+:ref:`TagsInputOnDetail <TagsInputOnDetail-label>` preferences you may be able
 to add tags to bibliographic records from the search results and/or
 bibliographic records. If you are allowing patrons to add tags from the
 search results screen you will see an input box below each result and a
@@ -658,7 +658,7 @@ Comments
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Patrons can leave comments in the OPAC if you have the
-:ref:`OPACComments` preference set to allow this. Each
+:ref:`OPACComments <OPACComments-label>` preference set to allow this. Each
 bibliographic record has a comments tab below the bibliographic
 information.
 
@@ -678,19 +678,19 @@ see that there are no comments on the item.
 
 Once the comment is approved the patron will see the number of comments
 on the 'Comments' tab and their comment labeled amongst the other
-comments. If the :ref:`ShowReviewerPhoto` system preference is set to 'Show',
+comments. If the :ref:`ShowReviewerPhoto <ShowReviewerPhoto-label>` system preference is set to 'Show',
 the patron's photo pulled from the `Libravatar <https://www.libravatar.org>`_
 library will be displayed next to their comment.
 
 |yourcomment|
 
 Other patrons will see the comment with the name of the patron who left
-the comment (unless you have set the :ref:`ShowReviewer`
+the comment (unless you have set the :ref:`ShowReviewer <ShowReviewer-label>`
 preference to not show patron names).
 
 |image995|
 
-If you have your :ref:`OpacShowRecentComments`
+If you have your :ref:`OpacShowRecentComments <OpacShowRecentComments-label>`
 set to show then you'll see the approved comments on that page.
 
 |image996|
@@ -760,7 +760,7 @@ OPAC self registration
 
 If you allow it, patrons can register for their own accounts via the
 OPAC. If you have the
-:ref:`PatronSelfRegistration` preference set to
+:ref:`PatronSelfRegistration <PatronSelfRegistration-label>` preference set to
 'Allow' then patrons will see a link to register below the log in box on
 the right of the main OPAC page.
 
@@ -769,18 +769,18 @@ the right of the main OPAC page.
 When the patron clicks the 'Register here' link they will be brought to a
 registration page. The options on the registration page can be controlled
 by editing the
-:ref:`PatronSelfRegistrationBorrowerMandatoryField`
+:ref:`PatronSelfRegistrationBorrowerMandatoryField <PatronSelfRegistrationBorrowerMandatoryField-label>`
 and the
-:ref:`PatronSelfRegistrationBorrowerUnwantedField`
+:ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
 preferences.
 
 |image1000|
 
 Once the patron has confirmed submitted their registration they will
 either be sent an email to confirm their account (if you have the
-:ref:`PatronSelfRegistrationVerifyByEmail`
+:ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>`
 preference to require this) or presented with their new username and
-password. If the :ref:`PatronSelfRegistrationPrefillForm` system preference is
+password. If the :ref:`PatronSelfRegistrationPrefillForm <PatronSelfRegistrationPrefillForm-label>` system preference is
 set to 'Show and prefill', they will be presented with the prefilled login form.
 
 |image1001|
@@ -794,11 +794,11 @@ immediately. For this reason it is recommended that you:
 -  set up a provisional :ref:`patron category <adding-a-patron-category-label>` for self
    registered patrons (such as 'Self Registered) instead of using an
    existing patron category and set that value in the
-   :ref:`PatronSelfRegistrationDefaultCategory`
+   :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>`
    preference
 
 -  give this patron category minimal circulation privileges in the
-   :ref:`Circulation and fines rules` (such as allowing a
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>` (such as allowing a
    couple holds, but no check outs)
 
 That way patrons will either have to come in to the library to verify
@@ -814,13 +814,13 @@ and add a cardnumber/barcode.
 Your account
 -------------------------------------------------------------------------------
 
-If the :ref:`opacuserlogin` system preference is set to 'Allow', patrons can
+If the :ref:`opacuserlogin <opacuserlogin-label>` system preference is set to 'Allow', patrons can
 log in and access their account.
 
 Once logged in patrons are brought to their 
 :ref:`account summary <your-summary-label>`. 
 
-If patrons access the home page while logged in, and :ref:`OPACUserSummary` is 
+If patrons access the home page while logged in, and :ref:`OPACUserSummary <OPACUserSummary-label>` is 
 set to 'Show', they will see a small summary of their account instead of the 
 login fields.
 
@@ -834,7 +834,7 @@ will bring a patron back to their account.
 Resetting your password
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have the :ref:`OpacResetPassword` system preference set to 'Allow',
+If you have the :ref:`OpacResetPassword <OpacResetPassword-label>` system preference set to 'Allow',
 patrons can reset their password by clicking the 'Forgot your password?'
 link found under the login box.
 
@@ -872,27 +872,27 @@ checked out with the overdue items highlighted in red.
 
 |yoursummary|
 
-If :ref:`OpacRenewalAllowed` set to 'Allow', patrons will be able to renew 
+If :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` set to 'Allow', patrons will be able to renew 
 their checkouts from the OPAC.
 
 If the patron has pending charges exceeding the value set in 
-:ref:`OPACFineNoRenewals`, a note will display explaining that renewals cannot 
+:ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`, a note will display explaining that renewals cannot 
 be made.
 
 |OPACFineNoRenewals|
 
 A note will display if the patron cannot place holds due to their charges 
-exceeding the value set in the :ref:`maxoutstanding` system preference.
+exceeding the value set in the :ref:`maxoutstanding <maxoutstanding-label>` system preference.
 
 |maxoutstanding|
 
-If :ref:`AllowPatronToControlAutoRenewal` is set to 'Allow patrons', patrons 
+If :ref:`AllowPatronToControlAutoRenewal <AllowPatronToControlAutoRenewal-label>` is set to 'Allow patrons', patrons 
 will be able to choose whether or not they want their checkouts to be 
 renewed automatically. If they choose ‘Yes’, items for which automatic renewal is enabled in the circulation rules will renew as expected. If they choose ‘No’, the automatic renewals that would have applied to this patron’s checkouts will not take place.
 
 |allowautorenewal|
 
-If you have HTML entered in the :ref:`OPACMySummaryHTML`
+If you have HTML entered in the :ref:`OPACMySummaryHTML <OPACMySummaryHTML-label>`
 preference then you will see that to the right of the 'Fines' column.
 
 If your patrons would like to see the items barcodes on their list of
@@ -913,7 +913,7 @@ the patrons the barcodes of the items they have checked out.
 |image1007|
 
 If you would like your patrons to leave a note on an item they have checked out
-:ref:`allowcheckoutnotes` preference must be set to allow.
+:ref:`allowcheckoutnotes <allowcheckoutnotes-label>` preference must be set to allow.
 
 In the patron's summary of checkouts, there will be an added column
 to allow the patron to leave a note (for example:  missing first page, or DVD is
@@ -924,7 +924,7 @@ at the bottom of the staff interface's home page, and also when the item is chec
 
 If their guarantee has allowed it via :ref:`their privacy <your-privacy-label>`,
 or alternatively, if the staff is allowed to change this privacy setting in the
-staff interface with the :ref:`AllowStaffToSetCheckoutsVisibilityForGuarantor`
+staff interface with the :ref:`AllowStaffToSetCheckoutsVisibilityForGuarantor <AllowStaffToSetCheckoutsVisibilityForGuarantor-label>`
 system preference and this setting is turned on, when the guarantor logs in
 they will see a tab labeled "Relatives' checkouts" on their summary tab.
 
@@ -938,13 +938,13 @@ The 'Fines' tab will show just a total of what the patron owes. Clicking
 on the total will take them to the 'your fines' tab where they will see a
 complete breakdown of their fines and bills. If you don't charge fines
 at your library you can turn the display of these tabs off by setting
-the :ref:`OPACFinesTab` preference to 'Don't allow.'
+the :ref:`OPACFinesTab <OPACFinesTab-label>` preference to 'Don't allow.'
 
 |mycharges|
 
 If their guarantee has allowed it via :ref:`their privacy <your-privacy-label>`,
 or alternatively, if the staff is allowed to change this privacy setting in the
-staff interface with the :ref:`AllowStaffToSetFinesVisibilityForGuarantor`
+staff interface with the :ref:`AllowStaffToSetFinesVisibilityForGuarantor <AllowStaffToSetFinesVisibilityForGuarantor-label>`
 system preference and this setting is turned on, when the guarantor logs in
 they will see a tab labeled "Relatives' charges" on their summary tab.
 
@@ -956,7 +956,7 @@ all of the items they have on hold.
 |myholds|
 
 Patrons can cancel or suspend (depending on the value of your
-:ref:`SuspendHoldsOpac` system preference) their own
+:ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>` system preference) their own
 holds if they are not in transit or already waiting for them. When they
 click 'Suspend' they will be presented with the option to choose a date
 for their hold to resume.
@@ -970,7 +970,7 @@ bottom of the page.
     **Note**
 
     If you have your
-    :ref:`AutoResumeSuspendedHolds` preference
+    :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` preference
     set to "Don't allow" then you will not have the option to put an end
     date on the hold suspension
 
@@ -1001,7 +1001,7 @@ see one of the following error messages at the top of their account.
    -  **Note**
 
           this error message will not include a link to the update form
-          if you have :ref:`OPACPatronDetails` set to
+          if you have :ref:`OPACPatronDetails <OPACPatronDetails-label>` set to
           'Don't allow'
 
 -  Patron marked restricted
@@ -1045,13 +1045,13 @@ side.
 Your personal details
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have your :ref:`OPACPatronDetails` preference
+If you have your :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference
 set to 'Allow', your patrons will see a form filled in with their
 contacting information by clicking on the 'Your personal details' tab. You
 can control what fields patrons see and can modify via the OPAC by
 setting the
-:ref:`PatronSelfRegistrationBorrowerMandatoryField`
-:ref:`PatronSelfRegistrationBorrowerUnwantedField`
+:ref:`PatronSelfRegistrationBorrowerMandatoryField <PatronSelfRegistrationBorrowerMandatoryField-label>`
+:ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
 preferences.
 
 |image1016|
@@ -1064,7 +1064,7 @@ anything else awaiting library attention.
 
 |image1017|
 
-If the :ref:`OPACPatronDetails` preference is set to
+If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set to
 'Don't allow' then patrons will simply see their details and a message
 stating that they should contact the library for changes.
 
@@ -1075,7 +1075,7 @@ stating that they should contact the library for changes.
 Your tags
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If your library has :ref:`TagsEnabled` set to 'Allowed' then
+If your library has :ref:`TagsEnabled <TagsEnabled-label>` set to 'Allowed' then
 the next tab on the left will be 'your tags'. This tab will show patrons
 all of the tags in the system as a cloud and then all of the tags they
 have applied in a list format. From here patrons have the ability to
@@ -1088,7 +1088,7 @@ remove tags that they have added if they want.
 Change your password
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Next, if you have :ref:`OpacPasswordChange` set to
+Next, if you have :ref:`OpacPasswordChange <OpacPasswordChange-label>` set to
 'Allow' the next tab will be 'change your password,' where patrons can
 change their password for logging into the OPAC. Patrons will be
 presented with a standard form asking them to enter their old password
@@ -1101,7 +1101,7 @@ and then their new password twice.
 Your search history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have your :ref:`EnableOpacSearchHistory`
+If you have your :ref:`EnableOpacSearchHistory <EnableOpacSearchHistory-label>`
 preference set to 'Allow' then your patrons can access their search
 history via the 'your search history' tab.
 
@@ -1122,11 +1122,11 @@ Your checkout history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Depending on your library's setting for
-:ref:`opacreadinghistory` your patrons may see the
+:ref:`opacreadinghistory <opacreadinghistory-label>` your patrons may see the
 'your checkout history' tab next. This will show the patron their entire
 borrowing history unless they have asked the library to not keep that
 information via the 'your privacy' tab which will appear if you have the
-:ref:`OPACPrivacy` preference set to 'Allow.'
+:ref:`OPACPrivacy <OPACPrivacy-label>` preference set to 'Allow.'
 
 |yourcheckouthistory|
 
@@ -1136,8 +1136,8 @@ Your privacy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The 'your privacy' tab will appear if you have both the
-:ref:`opacreadinghistory` and the
-:ref:`OPACPrivacy` preferences set to 'Allow.' This tab will
+:ref:`opacreadinghistory <opacreadinghistory-label>` and the
+:ref:`OPACPrivacy <OPACPrivacy-label>` preferences set to 'Allow.' This tab will
 allow the patrons to decide how the library keeps their circulation
 history data.
 
@@ -1170,12 +1170,12 @@ out, but will clear the patron's past reading history.
     **Important**
 
     In order for the patron to be able to delete their reading history
-    you must have the :ref:`AnonymousPatron` preference
+    you must have the :ref:`AnonymousPatron <AnonymousPatron-label>` preference
     set.
 
 If you're allowing guarantees to grand permission to their guarantors to
 view their current checkouts with the
-:ref:`AllowPatronToSetCheckoutsVisibilityForGuarantor`
+:ref:`AllowPatronToSetCheckoutsVisibilityForGuarantor <AllowPatronToSetCheckoutsVisibilityForGuarantor-label>`
 preference they will see that option on this
 screen.
 
@@ -1191,7 +1191,7 @@ checkouts" on their summary tab.
 Your holds history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If the :ref:`OPACHoldsHistory` system preference is set to 'Allow', patrons
+If the :ref:`OPACHoldsHistory <OPACHoldsHistory-label>` system preference is set to 'Allow', patrons
 will be able to see all their current and past holds.
 
 |opacholdshistory|
@@ -1204,11 +1204,11 @@ Your purchase suggestions
 If your library allows patrons to make purchase suggestions the next tab
 will show all suggestions that the patron made to the library and their
 statuses. To disable this tab and the suggestion functionality set the
-:ref:`suggestion` preference to 'Don't allow.'
+:ref:`suggestion <suggestion-label>` preference to 'Don't allow.'
 
 |image1026|
 
-If you have :ref:`OPACViewOthersSuggestions`
+If you have :ref:`OPACViewOthersSuggestions <OPACViewOthersSuggestions-label>`
 set to 'Show' then patrons will be able to search suggestions from the
 top of this list.
 
@@ -1218,8 +1218,8 @@ Your messaging
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If your library has the
-:ref:`EnhancedMessagingPreferences` and the
-:ref:`EnhancedMessagingPreferencesOPAC`
+:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` and the
+:ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`
 preferences set to 'Allow' then your patrons will be able to choose
 which messages they receive from the library (with the exception of
 overdue notices which the library controls).
@@ -1227,14 +1227,14 @@ overdue notices which the library controls).
 |image1027|
 
 If you use an outside driver for sending text messages set with the
-:ref:`SMSSendDriver` preference, you will see an
+:ref:`SMSSendDriver <SMSSendDriver-label>` preference, you will see an
 additional column to receive these messages as SMS (or text messages)
 and a field for a cell (or SMS) number.
 
 |image1028|
 
 If you are using the Email protocol for sending text messages set with
-the :ref:`SMSSendDriver` preference, you will see an
+the :ref:`SMSSendDriver <SMSSendDriver-label>` preference, you will see an
 additional column to receive these messages as SMS (or text messages), a
 field for a cell (or SMS) number, and a pull down listing :ref:`cellular
 providers entered in administration <sms-cellular-providers-label>`.
@@ -1269,7 +1269,7 @@ Patrons can choose to receive their notices as a digest by checking the
 combination of all the messages of that type (so all items due in 3 days
 in one email) in to one email instead of multiple emails for each alert.
 
-If the :ref:`TranslateNotices` preference is set to Allow the patron will also see 
+If the :ref:`TranslateNotices <TranslateNotices-label>` preference is set to Allow the patron will also see 
 an option to choose 'Preferred language for notices' with a dropdown list of available languages.   
 
     **Important**
@@ -1283,7 +1283,7 @@ an option to choose 'Preferred language for notices' with a dropdown list of ava
 Your lists
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If your library has the :ref:`virtualshelves`
+If your library has the :ref:`virtualshelves <virtualshelves-label>`
 set to 'Allow' they will see the 'your lists' tab. From here your
 patrons can review public lists and create or edit their own private
 lists.
@@ -1295,7 +1295,7 @@ lists.
 Ask for a discharge
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have enabled the :ref:`useDischarge` preference then
+If you have enabled the :ref:`useDischarge <useDischarge-label>` preference then
 patrons will be able to request a discharge via the OPAC.
 
 |image1312|
@@ -1324,7 +1324,7 @@ please contact the library".
 Your interlibrary loan requests
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If your library has the :ref:`ILLModule` preference set to ‘Enable’ patrons
+If your library has the :ref:`ILLModule <ILLModule-label>` preference set to ‘Enable’ patrons
 will have the option to make ILL requests when logged in to their OPAC
 account.  From here they can view their existing requests and place new ones.
 
@@ -1343,7 +1343,7 @@ choose a request form.
 
     **Note**
 
-    If you have entered copyright text in the :ref:`ILLModuleCopyrightClearance`
+    If you have entered copyright text in the :ref:`ILLModuleCopyrightClearance <ILLModuleCopyrightClearance-label>`
     preference the text displays here and you need to click ‘Yes’ to accept
     before continuing.
 
@@ -1388,11 +1388,11 @@ it is not already awaiting pickup.
 Purchase suggestions
 -------------------------------------------------------------------------------
 
-If your library has the :ref:`suggestion` preference set to 'Allow', patrons
+If your library has the :ref:`suggestion <suggestion-label>` preference set to 'Allow', patrons
 will have the option to make purchase suggestions in several areas in the OPAC.
 
 If you are allowing everyone to see the purchase suggestions made by
-others with the :ref:`OPACViewOthersSuggestions` preference, there will be a
+others with the :ref:`OPACViewOthersSuggestions <OPACViewOthersSuggestions-label>` preference, there will be a
 link at the top of your OPAC under the search box.
 
 |suggestfromsearch|
@@ -1422,10 +1422,10 @@ Clicking any one of these links will open the purchase suggestion form.
 
 -  From the form only the 'Title' is required by default.
 
-   -  Mandatory fields can be set using the :ref:`OPACSuggestionMandatoryFields`
+   -  Mandatory fields can be set using the :ref:`OPACSuggestionMandatoryFields <OPACSuggestionMandatoryFields-label>`
       system preference.
 
--  The :ref:`OPACSuggestionUnwantedFields` system preference can be used to
+-  The :ref:`OPACSuggestionUnwantedFields <OPACSuggestionUnwantedFields-label>` system preference can be used to
    hide unnecessary fields.
 
 -  The item type list can be edited by editing the SUGGEST\_FORMAT

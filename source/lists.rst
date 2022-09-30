@@ -114,7 +114,7 @@ From this list of items you can perform several actions
    this list, or delete this list
 
 -  'Download list' will allow you to download the cart using one of 3
-   default formats or your :ref:`CSV Profiles`
+   default formats or your :ref:`CSV profiles <csv-profiles-label>`
 
 -  'Send list' will send the list to the email address you enter
 
@@ -147,7 +147,7 @@ operations (holds, printing, emailing) or for getting a list of items to
 be printed or emailed to yourself or a patron.
 
 If you would like to enable the cart in the staff client, you need to
-set the :ref:`intranetbookbag` system preference to
+set the :ref:`intranetbookbag <intranetbookbag-label>` system preference to
 'Show.' To add things to the cart, search the catalog and select the
 items you would like added to your cart and click on the 'Add to cart'
 button.
@@ -170,7 +170,7 @@ From this list of items you can perform several actions
 -  'Send' will send the list to the email address you enter
 
 -  'Download' will allow you to download the cart using one of 3 default
-   formats or your :ref:`CSV Profiles`
+   formats or your :ref:`CSV profiles <csv-profiles-label>`
 
 -  'Print' will present you with a printable version of the cart
 

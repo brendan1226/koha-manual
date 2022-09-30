@@ -24,16 +24,16 @@ Once there you can add a new patron.
    |image407|
 
 -  The fields that appear on the patron add form can be controlled by
-   editing the :ref:`BorrowerUnwantedField` system preference.
+   editing the :ref:`BorrowerUnwantedField <BorrowerUnwantedField-label>` system preference.
 
--  Required fields are defined in the :ref:`BorrowerMandatoryField` system
+-  Required fields are defined in the :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>` system
    preference
 
 -  First, enter the identifying information regarding your patron
 
    |image408|
 
-   -  'Salutation' is populated by the :ref:`BorrowersTitles` system preference
+   -  'Salutation' is populated by the :ref:`BorrowersTitles <BorrowersTitles-label>` system preference
 
    -  **Note**
 
@@ -83,7 +83,7 @@ Once there you can add a new patron.
 
       |image1464|
 
-   -  The relationships are set using the :ref:`borrowerRelationship` system 
+   -  The relationships are set using the :ref:`borrowerRelationship <borrowerRelationship-label>` system 
       preference
 
       |image1465|
@@ -129,7 +129,7 @@ Once there you can add a new patron.
    |image413|
 
    -  The card number field is automatically calculated if you have the
-      :ref:`autoMemberNum` system preference set that way
+      :ref:`autoMemberNum <autoMemberNum-label>` system preference set that way
 
       -  **Note**
 
@@ -155,7 +155,7 @@ Once there you can add a new patron.
       preference regarding checking their circulation history to see if they 
       have borrowed This item in the past. This overrides the setting of the 
       :ref:`patron category <adding-a-patron-category-label>` and of the 
-      :ref:`CheckPrevCheckout` system preference.
+      :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` system preference.
 
 -  Next, the library set-up section includes additional library settings
 
@@ -190,7 +190,7 @@ Once there you can add a new patron.
       the staff interface if they have at least the 
       :ref:`catalogue permission <patron-permissions-label>`.
 
--  If you have enabled the housebound module (with the :ref:`HouseboundModule` 
+-  If you have enabled the housebound module (with the :ref:`HouseboundModule <HouseboundModule-label>` 
    system preference), you will be able to choose a 
    :ref:`housebound role <housebound-patrons-label>` for this patron.
 
@@ -201,7 +201,7 @@ Once there you can add a new patron.
 
    |image416|
 
--  Finally, if you have the :ref:`EnhancedMessagingPreferences` system 
+-  Finally, if you have the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system 
    preference set to 'allow,' you can choose the messaging preferences for 
    this patron.
 
@@ -219,7 +219,7 @@ Once there you can add a new patron.
    -  **Important**
 
           These preference can be altered by the patron via the OPAC if the 
-          :ref:`EnhancedMessagingPreferencesOPAC` system preference is set to 
+          :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>` system preference is set to 
           'show'
 
 -  Once finished, click 'Save'
@@ -231,7 +231,7 @@ warn you.
 
     **Note**
 
-    See the :ref:`PatronDuplicateMatchingAddFIelds` system preference to see 
+    See the :ref:`PatronDuplicateMatchingAddFIelds <PatronDuplicateMatchingAddFIelds-label>` system preference to see 
     or change which fields are used to detect duplicate patrons. The default is 
     the surname, the firstname and the date of birth.
 
@@ -255,8 +255,8 @@ If your circulation desk is very busy and you want to register patron quickly,
 you can use the 'quick add' feature. It's a shortened version of the add
 patron form with only a couple of necessary fields to fill out.
 
-This feature uses two system preferences: :ref:`BorrowerMandatoryField`
-and :ref:`PatronQuickAddFields`. These are the two system preferences that
+This feature uses two system preferences: :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
+and :ref:`PatronQuickAddFields <PatronQuickAddFields-label>`. These are the two system preferences that
 control which fields are in the quick add form.
 
 To quick add a patron, go to the Patrons module
@@ -356,7 +356,7 @@ Add patron images
 
 If you would like you can add patron images to help identify patrons. To
 enable this feature you must first set the
-:ref:`patronimages` preference to 'Allow'.
+:ref:`patronimages <patronimages-label>` preference to 'Allow'.
 
 If the preference is set to 'Allow' you will see a placeholder image
 under the patron's name and box to upload a patron image below the basic
@@ -421,7 +421,7 @@ Patrons in Koha can be edited using one of many edit buttons.
    |image430|
 
    -  This form will not appear if you have the
-      :ref:`patronimages` system preference to not allow
+      :ref:`patronimages <patronimages-label>` system preference to not allow
       patron images.
 
    -  To add patron images in bulk, use the :ref:`Upload patron
@@ -484,7 +484,7 @@ More menu in the toolbar at the top.
 
 Using the latter the new expiry date will be calculated using the
 enrollment period configured for the patron category of the user.
-The system preference :ref:`BorrowerRenewalPeriodBase` determines if
+The system preference :ref:`BorrowerRenewalPeriodBase <BorrowerRenewalPeriodBase-label>` determines if
 the new expiry date will be calculated from the current date or from the
 old expiry date.
 
@@ -537,7 +537,7 @@ Managing patron self edits
 --------------------------------------------------
 
 If you are allowing patrons to edit their accounts via the OPAC with the
-:ref:`OPACPatronDetails` preference then you will need
+:ref:`OPACPatronDetails <OPACPatronDetails-label>` preference then you will need
 to approve all changes via the staff client before they're applied. If
 there are patron edits awaiting action they will appear on the staff
 client dashboard below the modules list (along with other items awaiting
@@ -833,7 +833,7 @@ Patron permissions defined
 
       -  The ability to access the Search engine configuration in the
          administration module. Note: This area will only be visible when
-         the :ref:`SearchEngine` system preference is set to 'Elasticsearch'.
+         the :ref:`SearchEngine <SearchEngine-label>` system preference is set to 'Elasticsearch'.
 
    -  Manage Z39.50 and SRU server configuration (manage\_search\_targets)
 
@@ -845,7 +845,7 @@ Patron permissions defined
       -  The ability to access the :ref:`SMS cellular providers
          <sms-cellular-providers-label>` configuration in the administration
          module. Note: This area will only be visible when the
-         :ref:`SMSSendDriver` system preference is set to 'Email'.
+         :ref:`SMSSendDriver <SMSSendDriver-label>` system preference is set to 'Email'.
 
    -  Manage global system preferences (manage\_sysprefs)
 
@@ -922,7 +922,7 @@ Patron permissions defined
          records <editing-items-label>`, but not bibliographic records
 
    -  Limit item modification to subfields defined in the
-      :ref:`SubfieldsToAllowForRestrictedEditing` system preference
+      :ref:`SubfieldsToAllowForRestrictedEditing <SubfieldsToAllowForRestrictedEditing-label>` system preference
       (edit\_items\_restricted)
 
       -  If checked, the staff member will only be able to modify some
@@ -1167,7 +1167,7 @@ Patron permissions defined
 
       -  Restricts the :ref:`batch item modification <batch-item-modification-label>` tool
          to modify only the subfields defined in the
-         :ref:`SubfieldsToAllowForRestrictedBatchmod` preference
+         :ref:`SubfieldsToAllowForRestrictedBatchmod <SubfieldsToAllowForRestrictedBatchmod-label>` preference
 
       -  Please note that items\_batchmod permission is still required
 
@@ -1295,7 +1295,7 @@ Patron permissions defined
 
    -  Manage subscriptions from any branch (superserials)
 
-      -  This permission is only useful if the :ref:`IndependentBranches`
+      -  This permission is only useful if the :ref:`IndependentBranches <IndependentBranches-label>`
          system preference is used
 
 -  Allow access to the reports module (reports)
@@ -1332,7 +1332,7 @@ Patron permissions defined
 
    -  Allow access to the :ref:`course reserves module <course-reserves-label>`
 
-   -  Note that if the :ref:`UseCourseReserves` system preference is not enabled,
+   -  Note that if the :ref:`UseCourseReserves <UseCourseReserves-label>` system preference is not enabled,
       these permissions will not have any effect
 
    -  Add course reserves (add\_reserves)
@@ -1575,13 +1575,13 @@ cancel or suspend holds.
 
      **Note**
 
-     You will only be able to suspend holds if the :ref:`SuspendHoldsIntranet`
+     You will only be able to suspend holds if the :ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>`
      system preference is set to "Allow".
 
      **Note**
 
      If, when suspending a hold, you want to be able to set a date at which to
-     automatically resume the hold, set the :ref:`AutoResumeSuspendedHolds`
+     automatically resume the hold, set the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
      system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
      job <cron-unsuspend-holds-label>` is activated.
 
@@ -1604,7 +1604,7 @@ From here staff members can see the status of each recall and
 Article requests
 '''''''''''''''''''''''''''''''''''''''''''''
 
-If the :ref:`ArticleRequests` system preference is enabled, and the circulation
+If the :ref:`ArticleRequests <ArticleRequests-label>` system preference is enabled, and the circulation
 rules allow it, the patrons will be able to request articles, either through the
 OPAC or in the staff interface.
 
@@ -1652,7 +1652,7 @@ if you specified you wanted the patron restricted in the
 :ref:`overdue notice/status triggers tool <overdue-notice/status-triggers-label>`.
 
 This restriction will not be removed automatically when the overdue items are
-returned unless the :ref:`AutoRemoveOverduesRestrictions` system preference
+returned unless the :ref:`AutoRemoveOverduesRestrictions <AutoRemoveOverduesRestrictions-label>` system preference
 is set to 'Do'.
 
 In the :ref:`circulation rules <circulation-and-fines-rules-label>`, you can choose
@@ -1668,7 +1668,7 @@ a message will appear in red when going to the checkout page.
 
 |patronrestrictions-checkout|
 
-Restrictions may also prevent renewing items if the :ref:`RestrictionBlockRenewing`
+Restrictions may also prevent renewing items if the :ref:`RestrictionBlockRenewing <RestrictionBlockRenewing-label>`
 system preference is set to 'block'.
 
 On the OPAC, patrons will get a message saying their account is frozen. They will
@@ -1678,27 +1678,27 @@ not be able to place holds from the OPAC.
 
 If you have patrons that have more than one restriction, you can choose to
 cumulate their restriction periods or not through the
-:ref:`CumulativeRestrictionPeriods` system preference.
+:ref:`CumulativeRestrictionPeriods <CumulativeRestrictionPeriods-label>` system preference.
 
 .. Note::
 
    If you want to restrict patrons from doing various actions if their record
    is not pristine, check the following system preferences:
 
-   - Set the :ref:`OverduesBlockCirc` system preference to 'Block' to prevent
+   - Set the :ref:`OverduesBlockCirc <OverduesBlockCirc-label>` system preference to 'Block' to prevent
      patrons who have overdue materials from checking out other materials.
-   - Set the :ref:`OverduesBlockRenewing` system preference to 'block renewing
+   - Set the :ref:`OverduesBlockRenewing <OverduesBlockRenewing-label>` system preference to 'block renewing
      for all the patron's items' or 'block renewing only for this item' to prevent
      patrons who have overdue materials from renewing their loans.
-   - Enter values in the :ref:`noissuescharge` and :ref:`NoIssuesChargeGuarantees`
+   - Enter values in the :ref:`noissuescharge <noissuescharge-label>` and :ref:`NoIssuesChargeGuarantees <NoIssuesChargeGuarantees-label>`
      system preferences in order to block checking out to patrons who have more
      than a certain amount in fines or to patrons whose guarantees owe more than
      a certain amount.
-   - Enter a value in the :ref:`maxoutstanding` system preference to prevent
+   - Enter a value in the :ref:`maxoutstanding <maxoutstanding-label>` system preference to prevent
      patron from placing holds on the OPAC if they owe more than a certain amount.
-   - Enter a value in the :ref:`OPACFineNoRenewals` system preference to prevent
+   - Enter a value in the :ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>` system preference to prevent
      patron who owe more than a certain amount to renew their loans from the OPAC.
-   - Set the :ref:`BlockExpiredPatronOpacActions` system preference to 'Block' if
+   - Set the :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>` system preference to 'Block' if
      you want to prevent patron whose membership has expired to place hold or
      renew their loans from the OPAC.
 
@@ -1838,7 +1838,7 @@ Charging fines/fees
 
 Most fees and fines will be charged automatically if the :ref:`fines cron
 job <cron-fines-label>` is running.  Fines will also be charged when an overdue item is checked
-in if the :ref:`CalculateFinesOnReturn` system preference is enabled. 
+in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system preference is enabled. 
 
 -  Fines will be charged based on your :ref:`circulation and fines
    rules <circulation-and-fines-rules-label>`
@@ -1901,7 +1901,7 @@ the top of this tab if you are part way through a transaction.
       category a dropdown selection box will be displayed to specify a custom
       payment type.
 
-   -  If the :ref:`UseCashRegisters` system preference is enabled, you will
+   -  If the :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is enabled, you will
       have a choice of cash register in which to enter the transaction
 
    -  Click "Confirm"
@@ -1911,12 +1911,12 @@ the top of this tab if you are part way through a transaction.
  
    **Note**
 
-   - If the :ref:`FinePaymentAutoPopup` system preference is enabled a print dialogue window
+   - If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system preference is enabled a print dialogue window
      will display.  If change was given for this transaction the details will be included when
      using this system preference. 
 
    - In addition to printing receipts you can enable email receipts for payment and writeoff transactions
-     with the :ref:`UseEmailReceipts` system preference.
+     with the :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
 
 
 -  Pay a partial fine
@@ -2102,8 +2102,8 @@ Circulation history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The circulation history tab will appear if you have set the
-:ref:`intranetreadinghistory` preference to allow
-it to appear. If you have the :ref:`OPACPrivacy` system
+:ref:`intranetreadinghistory <intranetreadinghistory-label>` preference to allow
+it to appear. If you have the :ref:`OPACPrivacy <OPACPrivacy-label>` system
 preference set to 'Allow' and the patron has decided that the library
 cannot keep this information this tab will only show currently checked
 out items.
@@ -2144,10 +2144,10 @@ The holds history tab shows all the holds the patron has made, with their status
 Modification log
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have set your :ref:`BorrowersLog` to track changes
+If you have set your :ref:`BorrowersLog <BorrowersLog-label>` to track changes
 to patron records, then this tab will appear. The Modification log will
 show when changes were made to the patron record. If you also have
-turned on the :ref:`IssueLog` and :ref:`ReturnLog`
+turned on the :ref:`IssueLog <IssueLog-label>` and :ref:`ReturnLog <ReturnLog-label>`
 you will see checkins and outs on this screen as well.
 
 |image466|
@@ -2191,7 +2191,7 @@ Statistics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Depending on what you set for the values of your
-:ref:`StatisticsFields` system preference, you can see
+:ref:`StatisticsFields <StatisticsFields-label>` system preference, you can see
 statistics for one patron's circulation actions.
 
 |image470|
@@ -2201,7 +2201,7 @@ statistics for one patron's circulation actions.
 Files
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you set the :ref:`EnableBorrowerFiles` preference
+If you set the :ref:`EnableBorrowerFiles <EnableBorrowerFiles-label>` preference
 to 'Do' the Files tab will be visible on the patron information page.
 
 |image471|
@@ -2239,7 +2239,7 @@ Patron discharges
 
 A discharge is a certificate that says the patron has no current
 checkouts, no holds and owe no money. To enable this option on the
-patron record you need to set the :ref:`useDischarge`
+patron record you need to set the :ref:`useDischarge <useDischarge-label>`
 system preference to 'Allow'.
 
     **Note**
@@ -2284,7 +2284,7 @@ Once the letter is generated you will have a PDF to download
 
     **Note**
 
-    You can style the PDF using the :ref:`NoticeCSS`
+    You can style the PDF using the :ref:`NoticeCSS <NoticeCSS-label>`
     preference.
 
 The patron will have a restriction added to their account
@@ -2306,8 +2306,8 @@ circulation: borrower, chooser or deliverer.
 
     **Important**
 
-    In order to use the housebound module, the :ref:`HouseboundModule`
-    and :ref:`ExtendedPatronAttributes` system preferences must be
+    In order to use the housebound module, the :ref:`HouseboundModule <HouseboundModule-label>`
+    and :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>` system preferences must be
     enabled.
 
 .. _housebound-chooser-label:
@@ -2316,7 +2316,7 @@ Chooser
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If you have enabled the housebound module, with the
-:ref:`HouseboundModule` system preference, you will see that
+:ref:`HouseboundModule <HouseboundModule-label>` system preference, you will see that
 patrons now have a new section in their record called 'Housebound
 roles'.
 
@@ -2454,7 +2454,7 @@ these TOTPs. Any authenticator app, such as Google Authenticator, andOTP,
 FreeOTP and many others can be used. Applications that enable backup of their
 2FA accounts (either cloud-based or automatic) are recommended.
 
-Turn on the two-factor authentication with the :ref:`TwoFactorAuthentication`
+Turn on the two-factor authentication with the :ref:`TwoFactorAuthentication <TwoFactorAuthentication-label>`
 system preference.
 
 Once this is done, the staff user must go to their account by clicking their
@@ -2560,7 +2560,7 @@ for patrons in various different ways.
 -  Date of birth
 
    -  Birth dates should be entered using the format set forth in the
-      :ref:`dateformat` preference.
+      :ref:`dateformat <dateformat-label>` preference.
 
 -  Sort field 1
 
@@ -2666,12 +2666,12 @@ It will also appear on the checkout page, to the right of the checkout box.
 Advance notices and hold notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have enabled the :ref:`EnhancedMessagingPreferences` system preference, 
+If you have enabled the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system preference, 
 you cat set advance notices as well as hold notices when 
 :ref:`adding a new patron <add-a-new-patron-label>` or 
 :ref:`editing a patron <editing-patrons-label>`.
 
-If the :ref:`EnhancedMessagingPreferencesOPAC` system preference is set to 
+If the :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>` system preference is set to 
 'show', patrons will be able to modify their messaging preferences in their 
 online account.
 
@@ -2714,7 +2714,7 @@ online account.
    -  Customize this notice by editing the AUTO\_RENEWAL or AUTO\_RENEWAL\_DGST 
       notice in the :ref:`Notices & slips tool <notices-and-slips-label>`
 
-   -  This option will only appear if the :ref:`AutoRenewalNotices` is set to 
+   -  This option will only appear if the :ref:`AutoRenewalNotices <AutoRenewalNotices-label>` is set to 
       "according to patrons messaging preferences"
 
 Patrons can choose to receive their notices as a digest by checking the 

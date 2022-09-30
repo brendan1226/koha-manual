@@ -95,12 +95,12 @@ Default: 0
 
 Description:
 
--  This system preference limits the behavior of :ref:`CheckPrevCheckout` to 
+-  This system preference limits the behavior of :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` to 
    a number of days. If an item has been borrowed by a patron longer than the 
    number of days, there will be no warning, as if the patron had never 
    borrowed it.
 
--  Requires :ref:`CheckPrevCheckout` to be enabled.
+-  Requires :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` to be enabled.
 
 -  There is no time limit if this is set to 0 or is empty. 
 
@@ -208,7 +208,7 @@ Default: Allow
 
     **Important**
 
-    If you have the :ref:`OPACPrivacy` preference set to
+    If you have the :ref:`OPACPrivacy <OPACPrivacy-label>` preference set to
     'Allow' and the patron has decided to not have their history kept,
     staff will only see currently checked out items.
 
@@ -287,9 +287,9 @@ Description:
    images of patrons either :ref:`one by one <add-patron-images-label>` or :ref:`in
    bulk <upload-patron-images-label>`. Patrons images will show on the detail
    page to the left of the patron information. They can also show in the
-   OPAC if you set the :ref:`OPACpatronimages` preference
+   OPAC if you set the :ref:`OPACpatronimages <OPACpatronimages-label>` preference
    or in the self check out module if you set the
-   :ref:`ShowPatronImageInWebBasedSelfCheck`
+   :ref:`ShowPatronImageInWebBasedSelfCheck <ShowPatronImageInWebBasedSelfCheck-label>`
    preference.
 
 .. _patronsperpage-label:
@@ -487,7 +487,7 @@ Description:
    :ref:`notices and slips<notices-and-slips-label>`
 
 -  The welcome notice is sent to the email address specified in the
-   :ref:`AutoEmailPrimaryAddress` preference.
+   :ref:`AutoEmailPrimaryAddress <AutoEmailPrimaryAddress-label>` preference.
 
 .. _autoemailprimaryaddress-label:
 
@@ -563,7 +563,7 @@ Values:
     **Note**
 
     To manage if patrons have also access to these settings, use
-    :ref:`EnhancedMessagingPreferencesOPAC`.
+    :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`.
 
 Description:
 
@@ -605,7 +605,7 @@ Values:
 
     **Important**
 
-    :ref:`EnhancedMessagingPreferences`
+    :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
     must be enabled for messaging options to show in the OPAC
 
 Description:
@@ -701,7 +701,7 @@ Description:
     **Important**
 
     You must allow
-    :ref:`EnhancedMessagingPreferences` for
+    :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` for
     this to work.
 
 .. _smssenduserdetails-label:
@@ -743,7 +743,7 @@ Description:
     **Important**
 
     Requires that you have
-    :ref:`EnhancedMessagingPreferences` set
+    :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` set
     to Allow to use.
 
 .. _useemailreceipts-label:
@@ -836,7 +836,7 @@ Description:
 
     **Note**
 
-    If either :ref:`PatronQuickAddFields` or :ref:`BorrowerMandatoryField`
+    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
     (or both) is set, a button labeled "Quick add new patron" will be displayed
     in the "Patrons" toolbar.
 
@@ -896,7 +896,7 @@ Description:
 -  The length can be a single number to specify an exact length, a range
    separated by a comma (i.e., 'Min,Max'), or a maximum with no minimum
    (i.e., ^,Max'). If 'cardnumber' is included in the
-   :ref:`BorrowerMandatoryField` list, the
+   :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>` list, the
    minimum length, if not specified here, defaults to one.
 
 .. _collapsefieldspatronaddform-label:
@@ -944,7 +944,7 @@ Description:
    and staff will be able to expand them if needed.
 
 -  If you would rather completely hide sections, without the possibility of 
-   expanding them, enter the field names in :ref:`BorrowerUnwantedField`.
+   expanding them, enter the field names in :ref:`BorrowerUnwantedField <BorrowerUnwantedField-label>`.
 
 .. _patronduplicatematchingaddfields-label:
 
@@ -980,7 +980,7 @@ Default: blank
     to know the field names.
 
     **Note**
-    If either :ref:`PatronQuickAddFields` or :ref:`BorrowerMandatoryField`
+    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
     (or both) is set, a button labeled "Quick add new patron" will be displayed
     in the "Patrons" toolbar.
 
