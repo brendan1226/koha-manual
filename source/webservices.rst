@@ -32,11 +32,11 @@ OAI-PMH works.
 
 By default Koha won't include item information in OAI-PMH result sets,
 but they can be added by using the include_items option in the a
-configuration file linked from :ref:`OAI-PMH:ConfFile`.
+configuration file linked from :ref:`OAI-PMH:ConfFile <oai-pmh-conffile-label>`.
 
 Learn more about OAI-PMH at: http://www.openarchives.org/pmh/
 
-To enable OAI-PMH in Koha edit the :ref:`OAI-PMH` preference.
+To enable OAI-PMH in Koha edit the :ref:`OAI-PMH <oai-pmh-pref-label>` preference.
 Once enabled you can visit http://YOURKOHACATALOG/cgi-bin/koha/oai.pl to
 see your file.
 
@@ -292,8 +292,9 @@ ILS-DI
 ------
 
 As of writing, the self documenting ILS-DI is the most complete interface and
-after it has been enabled as described in the :ref:`webservices-ils-di-system-preferences-label` system
-preferences section the documentation should be available at
+after it has been enabled as described in the
+:ref:`ILS-DI system preferences <webservices-ils-di-system-preferences-label>`
+section. The documentation should be available at
 https://YOURKOHACATALOG/cgi-bin/koha/ilsdi.pl
 
 .. _json-reports-services-label:
@@ -302,7 +303,7 @@ JSON reports services
 ----------------------------------
 
 Koha implements a JSON reports service for every report saved
-using the :ref:`Guided Reports Wizard <guided-report-wizard-label>`
+using the :ref:`Guided reports wizard <guided-report-wizard-label>`
 or :ref:`Report from SQL <report-from-sql-label>` features.
 
 By default reports will be non-public and only accessible by authenticated
@@ -356,8 +357,8 @@ API key management interface for patrons
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In order for API keys to be create for patrons, the system preference
-:ref:`RESTOAuth2ClientCredentials` **must** be enabled for the option to appear
-in a patron record.
+:ref:`RESTOAuth2ClientCredentials <restoauth2clientcredentials-label>`
+**must** be enabled for the option to appear in a patron record.
 
 1. Navigate to a patron record and select *More > Manage API keys*
 

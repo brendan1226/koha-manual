@@ -259,7 +259,8 @@ OAI-PMH:AutoUpdateSetsEmbedItemData
 Default: Disable
 
 Asks: \_\_\_ embedding of item data when automatically updating OAI-PMH sets.
-NOTE: This needs :ref:`OAI-PMH:AutoUpdateSets` system preference to be enabled.
+NOTE: This needs :ref:`OAI-PMH:AutoUpdateSets <oai-pmh-autoupdatesets-label>`
+system preference to be enabled.
 
 Values:
 
