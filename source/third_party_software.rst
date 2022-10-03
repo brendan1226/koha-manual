@@ -149,7 +149,8 @@ Import .mrc into Koha
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 More information on importing records into Koha can be found in the
-':ref:`Stage MARC Records for Import`' section of this manual.
+:ref:`Stage MARC records for import <stage-marc-records-for-import-label>` 
+section of this manual.
 
 Finally we will import above created .mrc file into Koha.
 
@@ -438,11 +439,11 @@ to install the required data pack (new syspref, notice placeholders and
 messaging transport preferences)
 
 To use,
-:ref:`TalkingTechItivaPhoneNotification`
-syspref must be turned on.
+:ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotification-label>`
+system preference must be turned on.
 
 If you wish to process PREOVERDUE or RESERVES messages, you'll need the
-:ref:`EnhancedMessagingPreferences` system
+:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system
 preference turned on, and patrons to have filled in a preference for
 receiving these notices by phone.
 
