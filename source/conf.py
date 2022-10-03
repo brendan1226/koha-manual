@@ -38,7 +38,6 @@ extensions = [
     'sphinx.ext.intersphinx',
     'sphinx.ext.coverage',
     'sphinxcontrib.spelling',
-    'sphinx.ext.autosectionlabel',
     'sphinx_rtd_theme',
 ]
 
