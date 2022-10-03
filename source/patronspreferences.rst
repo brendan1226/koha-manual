@@ -831,10 +831,11 @@ Description:
 
 .. Note::
 
-    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or 
-    :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
-    (or both) is set, a button labeled "Quick add new patron" will be displayed
-    in the :ref:`patrons toolbar <patrons-label>`.
+   If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or 
+   :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
+   (or both) is set, a button labeled 
+   :ref:`"Quick add new patron"<quick-add-patron-label>` will be displayed
+   in the :ref:`patrons toolbar <patrons-label>`.
 
 .. _borrowerstitles-label:
 
@@ -970,7 +971,8 @@ Description:
    :ref:`"Quick add new patron" form<quick-add-patron-label>`.
 
 -  The :ref:`"Quick add new patron" form<quick-add-patron-label>` only shows
-   fields specified in this system preference and in :ref:`BorrowerMandatoryField`
+   fields specified in this system preference and in 
+   :ref:`BorrowerMandatoryField <borrowermandatoryfield-label>`
 
 .. Note::
 
@@ -980,10 +982,11 @@ Description:
 
 .. Note::
 
-   If either :ref:`PatronQuickAddFields` or :ref:`BorrowerMandatoryField`
-   (or both) is set, a button labeled
+   If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or 
+   :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
+   (or both) is set, a button labeled 
    :ref:`"Quick add new patron"<quick-add-patron-label>` will be displayed
-   in the :ref:`patrons toolbar<patrons-label>`.
+   in the :ref:`patrons toolbar <patrons-label>`.
 
 .. _uppercasesurnames-label:
 
