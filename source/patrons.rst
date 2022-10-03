@@ -1029,7 +1029,8 @@ Patron permissions defined
       -  Grants the ability to access the :ref:`EDI account <edi-accounts-label>`
          administration page, the :ref:`library EANs <library-eans-label>`
          administration page and access sent :ref:`EDI messages <edifact-messages-label>`
-      ..
+
+    ..
        This sentence was left unfinished, but I'm not sure what other permission
        is needed (CCLR 2022-06-20)
        In order to be able to send orders via EDI, your staff member also needs the 
