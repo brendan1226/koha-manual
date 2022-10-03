@@ -29,6 +29,7 @@ Author: The Koha Community
    ILL_requests
    implementation_checklist
    cron_jobs
+   valuebuilder
    webservices
    apis_protocols
    extending_koha
