@@ -583,6 +583,9 @@
 .. |MergeAutsDiffFrameworksScreenshot7| image:: images/cataloging/MergeAutsDiffFrameworksScreenshot7.png 
 				:alt: Screenshot of one bibliographic record's linked subject heading for Ahab, Captain, now updated from a 650 Topic field to a 600 Personal Name field
 
+.. |newfromframework| image:: images/cataloging/newfromframework.png
+				:alt: A choice of bibliographic frameworks opens when the arrow next to the 'New record' button is clicked
+
 .. |ShowComponentRecordsOPAC| image:: images/cataloging/ShowComponentRecordsOPAC.png
 				:alt: Record with component records shown in the 'Component' tab, in the OPAC
 
@@ -1784,7 +1787,6 @@
 .. |image624| image:: images/circ/offlinesummary.png
 .. |image625| image:: images/circ/offlinecirclog.png
 .. |image626| image:: images/circ/offlinecircsuccess.png
-.. |image627| image:: images/cataloging/newfromframework.png
 .. |image628| image:: images/cataloging/zsearch.png
 .. |image629| image:: images/cataloging/zsearchresults.png
 .. |image631| image:: images/cataloging/tryanotherzsearch.png

@@ -44,11 +44,16 @@ basic editor
 
 -  Click 'New record'
 
-   |image627|
+   .. Note::
 
-   -  Choose the framework you would like to base your record on
+      The 'New record' button will open the default 
+      :ref:`bibliographic framework <marc-bibliographic-frameworks-label>`. If 
+      you want to use a different framework, click the small arrow to the right 
+      of the 'New record' button and choose the framework.
 
-      **Note**
+      |newfromframework|
+
+   .. Note::
 
       You can create or modify frameworks in the :ref:`Administration
       module <marc-bibliographic-frameworks-label>`.
