@@ -3297,7 +3297,7 @@ you can complete the import using this tool.
       that your matching rule worked and that the records appear as you
       expect them to
 
-   -  Matches will appear with info under the 'Match details column'
+   -  Matches will appear with info under the 'Match details' column
 
       |matchfound|
 
@@ -3305,6 +3305,34 @@ you can complete the import using this tool.
       difference between versions.
 
       |stagediff|
+
+      For each match, you can choose to ignore the match by selecting the 
+      'Ignore matches' radio button. If more than one matching record was found, 
+      they will all be listed and you can choose with which to match your 
+      incoming record.
+
+      |multiplematches|
+
+      If 'Ignore matches' is selected, the action chosen in 'Action if no match 
+      is found' from the :ref:`staging step<stage-marc-records-for-import-label>` 
+      will be applied.
+
+      .. Note::
+
+         Here are the different behaviors depending on the 'Action if matching 
+         record found' choice from the 
+         :ref:`staging step<stage-marc-records-for-import-label>` and if a match 
+         is selected or if 'Ignore matches' is selected.
+
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+         | Action if matching record found              | Match selected                                    | 'Ignore matches' selected                |
+         +==============================================+===================================================+==========================================+
+         | Replace existing record with incoming record | Incoming record replaces selected matching record | 'Action if no match is found' is applied |
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+         | Add incoming record                          | Incoming record is added                          | Incoming record is added                 |
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+         | Ignore incoming record                       | Incoming record is ignored                        | 'Action if no match is found' is applied |
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
 
 -  Click 'Import this batch into the catalog' to complete the import
 

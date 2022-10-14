@@ -1200,6 +1200,9 @@
 .. |matches| image:: images/tools/marcimport/matches.png
 				:alt: The 'Look for existing records in catalog' section of the record staging form
 
+.. |multiplematches| image:: images/tools/marcimport/multiplematches.png
+				:alt: A staged record with two matches, each has it's radio button and it's diff view link
+
 .. |newquote| image:: images/tools/qotd/newquote.png 
 				:alt: New quote form
 
