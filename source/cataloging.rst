@@ -206,6 +206,23 @@ cataloging
       if there is not ISBN, it searches for the same combination of title 
       and author.
 
+-  If mandatory or important fields or subfields are not filled, the system 
+   will give a warning. Click 'Go to field' to go to the problematic field and 
+   correct it.
+
+   |missingmandatoryimportantfields|
+
+   If you scrolled down and need to see the warning again, click the 'Errors' 
+   button at the right of the toolbar.
+
+   |catalogingtoolbar-witherrors|
+
+   .. Note::
+
+      Important fields or subfields will not prevent from saving the record. 
+
+      Only mandatory fields or subfields will block saving.
+
 .. _advanced-editor-cataloging-label:
 
 Advanced editor cataloging

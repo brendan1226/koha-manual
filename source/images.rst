@@ -550,6 +550,9 @@
 .. |catalogingform| image:: images/cataloging/catalogingform.png
 				:alt: Basic cataloging form
 
+.. |catalogingtoolbar-witherrors| image:: images/cataloging/catalogingtoolbar-witherrors.png
+				:alt: Toolbar at the top of the cataloging form, the buttons are Save (with down arrow for more save options), Z39.50/SRU search, Link authorities automatically, Settings, Cancel and Errors. Also shown are the tabs of the form, tab 2 is selected and the field numbers in that tab are also displayed.
+
 .. |editauthority| image:: images/cataloging/editauthority.png
 				:alt: Authority editing form
 
@@ -582,6 +585,9 @@
 
 .. |MergeAutsDiffFrameworksScreenshot7| image:: images/cataloging/MergeAutsDiffFrameworksScreenshot7.png 
 				:alt: Screenshot of one bibliographic record's linked subject heading for Ahab, Captain, now updated from a 650 Topic field to a 600 Personal Name field
+
+.. |missingmandatoryimportantfields| image:: images/cataloging/missingmandatoryimportantfields.png
+				:alt: Warnings about mandatory or important fields or subfields that aren't filled
 
 .. |newfromframework| image:: images/cataloging/newfromframework.png
 				:alt: A choice of bibliographic frameworks opens when the arrow next to the 'New record' button is clicked
