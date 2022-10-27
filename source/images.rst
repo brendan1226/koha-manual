@@ -1143,6 +1143,9 @@
 .. |addnews| image:: images/tools/news/addnews.png
 				:alt: New news entry form
 
+.. |addpage| image:: images/tools/news/addpage.png
+				:alt: New page entry form
+
 .. |cleanbatch| image:: images/tools/marcimport/cleanbatch.png
 				:alt: Dialog message saying 'Clear all reservoir records staged in this batch? This cannot be undone.'
 
@@ -1217,6 +1220,9 @@
 
 .. |newsrss| image:: images/tools/news/newsrss.png
 				:alt: View of a news item on the OPAC with an RSS icon next to the text 'RSS feed for system-wide library news'
+
+.. |pages| image:: images/tools/news/pages.png
+				:alt: Pages tool main page, with table of current pages
 
 .. |recordtype| image:: images/tools/marcimport/recordtype.png
 				:alt: Record type dropdown list: Bibliographic or Authority

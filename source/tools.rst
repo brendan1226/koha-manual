@@ -4026,6 +4026,86 @@ To add content to the OPAC:
 
 -  After filling in all of the fields, click 'Submit'
 
+.. _additional-content-pages-label:
+
+Pages
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Tools > Additional tools > Pages
+
+The pages tool is a tool to create custom additional pages in the OPAC and in 
+the staff interface. It is based on the same tool as the 
+:ref:`news <news-label>` and the 
+:ref:`HTML customizations<html-customizations-label>`, therefore it works in the 
+same way.
+
+|pages|
+
+To add a new page:
+
+-  Click 'New entry'
+
+   |addpage|
+
+   -  Display location: choose the interface from which this page should be
+      accessed
+
+      -  Librarian and OPAC interfaces: two links will be created, one for the 
+         OPAC and one for the staff interface
+
+      -  Librarian interface: a link for the staff interface will be created
+
+      -  OPAC: a link for the OPAC will be created
+
+   -  Library: choose the library for which this page will be available
+
+      - If an OPAC page is limited to a library, only logged in users whose 
+        home library matches the page library will be able to access the page.
+        
+      - Pages limited to a library will not be accessible to OPAC users who are 
+        not logged in, unless your system administrator has configured an 
+        'OPAC_BRANCH_DEFAULT' override in virtual host configuration.
+        
+      - If a staff interface page is limited to a library, only staff logged 
+        into that library will be able to access the page.
+
+   -  Publication date: use the publication date field to control from which 
+      date your page is accessible, if it should only be accessed at a future 
+      date.
+      
+      .. -  If the publication date is set to today, before today or is left blank, 
+         the page will be immediately accessible.
+         
+      .. -  If the publication date is set in the future, the page will only be 
+         accessible at that date or later.
+         This currently doesn't work. See bug 32020.
+
+   -  Expiration date: use the expiration date field to remove the page after a 
+      specific date.
+
+      -  If this field is empty the page will be available until you remove it 
+         manually
+
+         .. This currently doesn't work. See bug 32020.
+
+   -  Appear in position: this field does not affect pages, it is only used 
+      by other additional content
+
+   -  You can enter the page title and content for each language installed 
+
+.. Note::
+
+      You can choose which type of editor to use here (either a text editor or 
+      a WYSIWYG (what you see is what you get) editor) with the 
+      :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
+
+-  After filling in all of the fields, click 'Submit'
+
+-  In the table, a link will be generated for the OPAC or the staff interface 
+   or both. Use this link in HTML customizations, news or system preferences 
+   such as :ref:`IntranetNav<intranetnav-label>` or 
+   :ref:`IntranetmainUserBlock<intranetmainuserblock-label>` so that the 
+   patrons or staff members can access the new page.
 
 .. _task-scheduler-label:
 
