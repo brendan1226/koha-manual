@@ -2080,11 +2080,6 @@
 				:alt: View of the main page of the OPAC with each customizable section highlighted
 .. |image1069| image:: images/appendix-opac/opacregionsbootstrap-customized.png
 				:alt: View of the main page of the OPAC, customized, and with each section highlighted and labeled
-.. |image1076| image:: images/appendix-cms/newpreference.png
-.. |image1077| image:: images/appendix-cms/newpref-settings.png
-.. |image1078| image:: images/appendix-cms/recommendedreading.png
-.. |image1079| image:: images/appendix-cms/class101-pref.png
-.. |image1080| image:: images/appendix-cms/editrecommendpref.png
 .. |image1081| image:: images/appendix-xslt/book.png
 .. |image1082| image:: images/appendix-xslt/comp.png
 .. |image1083| image:: images/appendix-xslt/cr.png
