@@ -1772,62 +1772,7 @@ a confirmation of your deletion.
 
 |image302|
 
-.. _batch-item-modification-label:
 
-Batch item modification
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
--  *Get there:* More > Tools > Catalog > Batch item modification
-
-This tool will allow you to modify a batch of item records in Koha.
-
-|image1431|
-
-From the tool you can choose to upload a file of barcodes or item ids,
-or you can scan items one by one into the box below the upload tool. You
-can also decide the items edited should be populated with the default
-values you have defined in your :ref:`default
-framework <marc-bibliographic-frameworks-label>`.
-
-Once you have your file uploaded or the barcodes listed you can click
-'Continue.'
-
-|image1432|
-
-You will be presented with a summary of the items you want to modify.
-From here you can uncheck the items you don't want to modify before
-making changes in the form below. You can also hide columns you don't
-need to see to prevent having to scroll from left to right to see the
-entire item form.  The holds column displays a count of the current holds
-for the item.
-
-    **Note**
-
-    To uncheck all items that are currently checked out you can click
-    the 'Clear on loan' link at the top of the form.
-
-Using the edit form you can choose which fields to make edits to. By
-checking the checkbox to the right of each field you can clear the
-values in that field for the records you are modifying.
-
-|image295|
-
-You can also click the 'RegEx' link to change the text field to a regular 
-expression substitution. This is used to change only a part of a text string.
-
-|image1481|
-
-Once you have made you changes you will be presented with the resulting
-items.
-
-|image296|
-
-    **Note**
-
-    You can also edit items on one bibliographic record in a batch by going to the
-    bibliographic record and clicking Edit > Edit items in batch
-
-|image297|
 
 .. _batch-record-deletion-label:
 

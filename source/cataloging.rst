@@ -417,18 +417,32 @@ The basic syntax of the macro language:
 
    -  Deletes the first ‡b subfield on the first 245 to ‡b
 
+.. _importing-records-label:
+
+Importing records
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is possible to import both bibliographic and authority MARC record files in 
+Koha. The files to import can be either in MARC or MARCXML format.
+
+Importing records into Koha includes two steps. 
+
+1. The first is to 
+   :ref:`stage records for import<stage-marc-records-for-import-label>`, which 
+   prepares the records, and imports them in the reservoir.
+
+2. The second step is to 
+   :ref:`import the prepared, or "staged", files<staged-marc-record-management-label>` 
+   from the reservoir into the catalog.
+
 .. _stage-marc-records-for-import-label:
 
 Staging records for import
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 -  *Get there:* More > Cataloging > Stage records for import
 
-This tool can be used to import both bibliographic and authority records
-that are saved in MARC or MARCXML format. Importing records into Koha includes
-two steps. The first is to stage records for import.
-
--  First find the MARC file on your computer
+-  First, find the MARC file on your computer
 
    |stagemarc-pt1|
 
@@ -577,7 +591,7 @@ two steps. The first is to stage records for import.
 .. _staged-marc-record-management-label:
 
 Managing staged records
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 -  *Get there:* More > Cataloging > Manage staged records
 
@@ -1292,7 +1306,7 @@ Items can be edited in several ways.
 
 -  Clicking 'Edit' and then 'Edit items in batch'
 
-   |image687|
+   |editinbatch|
 
    This will open up the :ref:`batch item modification
    tool <batch-item-modification-label>` where you can edit all of the items on
@@ -1353,6 +1367,64 @@ left of each item on the edit items screen
 
 From here you can choose to 'Duplicate' the item and this will populate
 the form with the values from the item you chose.
+
+.. _batch-item-modification-label:
+
+Batch editing items
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Batch item modification
+
+This tool will allow you to modify a batch of item records in Koha.
+
+|batchitem|
+
+From the tool, choose to either upload a file of barcodes or itemnumbers,
+or scan item barcodes one by one into the box below the upload tool. You
+can also decide the items edited should be populated with the default
+values defined in the :ref:`default framework <marc-bibliographic-frameworks-label>`.
+
+Once the file is uploaded or the barcodes listed, click 'Continue.'
+
+|batchitemcolumns|
+
+You will be presented with a summary of the items you want to modify.
+From here, you can uncheck the items you don't want to modify before
+making changes in the form below. You can also hide columns you don't
+need to see to prevent having to scroll from left to right to see the
+entire item table. The holds column displays a count of the current holds
+for the item.
+
+.. Note::
+
+   To uncheck all items that are currently checked out you can click
+   the 'Clear on loan' link at the top of the form.
+
+Using the edit form, choose which fields to make edits to. By
+checking the checkbox to the right of each field you can clear the
+values in that field for the items you are modifying.
+
+|batchmodform|
+
+You can also click the 'RegEx' link to change the text field to a regular 
+expression substitution. This is used to change only a part of a text string.
+
+|batchmod_regex|
+
+Once the changes are made, the job will be enqueued in the background jobs.
+
+|batchmodenqueued|
+
+To see the edited items, click on 'View detail of the enqueued job'.
+
+|batchmodresults|
+
+.. Note::
+
+   You can also edit items on one bibliographic record in a batch by going to the
+   bibliographic record and clicking Edit > Edit items in batch
+
+   |editinbatch|
 
 .. _item-information-label:
 
@@ -1680,7 +1752,7 @@ The MARC tag of the linked headings will have been updated accordingly.
 .. _export-data-(marc-and-authorities)-label:
 
 Exporting data
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------
 
 -  *Get there:* More > Cataloging > Export catalog data
 
@@ -1692,7 +1764,7 @@ backup purposes.
 .. _export-bibliographic-records-label:
 
 Exporting bibliographic records
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 At the top of the screen you need to pick what data you're exporting. If
 you're exporting bibliographic records with or without the item
@@ -1761,7 +1833,7 @@ information, click the 'Export bibliographic records' tab.
 .. _export-authority-records-label:
 
 Exporting authority records
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 At the top of the screen you need to pick what data you're exporting. If
 you're exporting authority records, click the 'Export authority records' tab.
@@ -1799,7 +1871,7 @@ you're exporting authority records, click the 'Export authority records' tab.
 .. _inventory-tool-label:
 
 Inventory
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------
 
 -  *Get there:* More > Cataloging > Inventory
 
@@ -1815,7 +1887,7 @@ Koha's inventory tool can be used in one of three ways:
 .. _creating-a-shelf-list-label:
 
 Creating a shelf list
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you do not have the ability to use your barcode scanner on the floor of the 
 library, the option available to you is to generate a shelf list based on 
@@ -1882,7 +1954,7 @@ the three buttons to continue:
 .. _uploading-barcodes-with-a-scanner-label:
 
 Uploading barcodes with a scanner
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you have a portable scanner (or a laptop and USB scanner) you can
 walk through the library with the scanner in hand and scan barcodes as
@@ -1919,7 +1991,7 @@ the LOST status of these items). There are sample reports you can use on the
 .. _comparing-scanned-barcodes-to-a-shelf-list-label:
 
 Comparing scanned barcodes to a shelf list
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Alternatively, you can combine the two methods to automatically compare a list
 of scanned barcodes with a generated list. 

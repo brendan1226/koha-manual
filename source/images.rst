@@ -562,6 +562,21 @@
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
 				:alt: Form to export authority records
 
+.. |batchitem| image:: images/cataloging/batchmod/batchitem.png
+				:alt: Form to edit items in batches
+
+.. |batchmod_regex| image:: images/cataloging/batchmod/batchmod_regex.png
+				:alt: Call number item subfield being edited with a regex substitution
+
+.. |batchmodform| image:: images/cataloging/batchmod/batchmodform.png
+				:alt: Form to edit item subfields in a batch
+
+.. |batchmodenqueued| image:: images/cataloging/batchmod/batchmodenqueued.png
+				:alt: Message saying the job has been enqueued, with links to view the enqueued job or make a new batch item modification
+
+.. |batchmodresults| image:: images/cataloging/batchmod/batchmodresults.png
+				:alt: Details of the batch item modification, with the details of the modified items
+
 .. |catalogingform| image:: images/cataloging/catalogingform.png
 				:alt: Basic cataloging form
 
@@ -580,6 +595,9 @@
 .. |editauthority| image:: images/cataloging/editauthority.png
 				:alt: Authority editing form
 
+.. |editinbatch| image:: images/cataloging/editinbatch.png
+				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Edit items in batch' option
+
 .. |encoding| image:: images/cataloging/marcimport/encoding.png
 				:alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
 
@@ -591,6 +609,9 @@
 
 .. |generateshelflist| image:: images/cataloging/inventory/generateshelflist.png
 				:alt: The inventory form, the sections Item location filters, Optional filters for inventory lists or comparing barcodes, and Additional options
+
+.. |batchitemcolumns| image:: images/cataloging/batchmod/batchitemcolumns.png
+				:alt: Table of items to be edited in a batch
 
 .. |importbarcodes| image:: images/cataloging/inventory/importbarcodes.png
 				:alt: The inventory form, the sections Use a barcode file, Or scan items one by one, and Parameters
@@ -1565,11 +1586,6 @@
 .. |image290| image:: images/tools/patronphotos/uploadimagetool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
-.. |image293| image:: images/tools/batchmod/batchmod.png
-.. |image294| image:: images/tools/batchmod/batchmodsummary.png
-.. |image295| image:: images/tools/batchmod/batchmodform.png
-.. |image296| image:: images/tools/batchmod/batchmodresults.png
-.. |image297| image:: images/tools/batchmod/editinbatch.png
 .. |image298| image:: images/tools/batchdelete/batchdel.png
 .. |image299| image:: images/tools/batchdelete/confirmbatchdel.png
 .. |image300| image:: images/tools/batchdelete/toomanytodelete.png
@@ -1897,7 +1913,6 @@
 .. |image684| image:: images/cataloging/edititemlink.png
 .. |image685| image:: images/cataloging/itemstab.png
 .. |image686| image:: images/cataloging/edititemlinkfromtab.png
-.. |image687| image:: images/cataloging/editinbatch.png
 .. |image688| image:: images/cataloging/editwithitemchecks.png
 .. |image689| image:: images/cataloging/quickitemedit.png
 .. |image690| image:: images/cataloging/editloststatus.png
@@ -2370,8 +2385,6 @@
 .. |image1428| image:: images/reports/sqlfrommana.png
 .. |image1429| image:: images/reports/searchmana.png
 .. |image1430| image:: images/reports/manasearchresults.png
-.. |image1431| image:: images/tools/batchmod/batchitem.png
-.. |image1432| image:: images/tools/batchmod/Holds_column.png
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1435| image:: images/illrequests/viewillrequests1.png
@@ -2416,7 +2429,6 @@
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
 .. |image1480| image:: images/admin/basicparams/deleteauthvaluecategory.png
-.. |image1481| image:: images/tools/batchmod/batchmod_regex.png
 .. |image1482| image:: images/tools/labelcreator/gapbetweencolumns.png
 .. |image1483| image:: images/tools/labelcreator/gapbetweenrows.png
 .. |image1484| image:: images/tools/labelcreator/labelheight.png
