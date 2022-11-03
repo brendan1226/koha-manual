@@ -417,6 +417,302 @@ The basic syntax of the macro language:
 
    -  Deletes the first ‡b subfield on the first 245 to ‡b
 
+.. _stage-marc-records-for-import-label:
+
+Staging records for import
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Cataloging > Stage records for import
+
+This tool can be used to import both bibliographic and authority records
+that are saved in MARC or MARCXML format. Importing records into Koha includes
+two steps. The first is to stage records for import.
+
+-  First find the MARC file on your computer
+
+   |stagemarc-pt1|
+
+-  Next, you will be presented with options for record matching and item
+      imports
+
+   |stagemarc-pt2|
+
+   -  Pre-fill values with profile: if you already have staging profiles set up, 
+      you can choose the appropriate profile from the dropdown list
+
+      -  Profiles are used to pre-fill the rest of the staging settings form.
+
+      -  You can create a profile by choosing the various settings in the 
+         sections below and enter a profile name at the end of the form. 
+         Next time you stage records, the profile will be available. 
+
+   -  Comments about this file: enter comments to identify your upload when
+      going to the 
+      ':ref:`Manage staged records <staged-marc-record-management-label>`' tool
+
+   -  Record type: choose which type of records are in this file, bibliographic 
+      or authority
+
+      |recordtype|
+
+   -  Character encoding: choose the character encoding of your file
+
+      |encoding|
+
+   -  Format: choose the MARC format of your file 
+
+      |format|
+
+   -  Modify record using a MARC modification template: choose if you would like 
+      to use a :ref:`MARC modification template <marc-modification-templates-label>` 
+      to alter the data you're about to import
+
+      |templatechoice|
+
+   -  Choose whether or not you want to look for matching records
+
+      |matches|
+
+   -  Record matching rule: choose which rules to use to check your 
+      catalog if these records already exist.
+
+      |matchrule|
+
+      .. Note::
+
+         You can set up :ref:`record matching rules <record-matching-rules-label>` 
+         in the administration area
+
+      .. Note::
+
+         When using the ISBN matching rule Koha will find only exact
+         matches. If you find that the ISBN match is not working to
+         your satisfaction you can change the
+         :ref:`AggressiveMatchOnISBN <aggressivematchonisbn-label>`
+         preference to 'Do' and then run your import again.
+
+      -  Action if matching record found: choose what to do with matching 
+         records if they are found
+
+         -  Replace existing record with incoming record: choose this if you are 
+            importing more complete records than the ones you currently have, or 
+            if you made some changes using an external tool (MarcEdit for example)
+
+         -  Add incoming record: this will keep the existing record and add the 
+            incoming record, so you may end up with duplicates
+
+         -  Ignore incoming record (its items may still be processed): choose this 
+            if you do not want to replace existing records
+
+       -  Action if no match is found: choose what to do with records that are 
+          unique
+
+          -  Add incoming record: choose this if you wish to import records that 
+             are not already in your catalog (new titles for example)
+
+          -  Ignore incoming record: choose this if you don't want to import 
+             records that are not already in your catalogue (for example, if you're 
+             only replacing existing records and don't want to add anything)
+
+   -  Check for embedded item record data?: choose whether or not to import 
+      the item data (field 952) found in the MARC records (if the file you're 
+      loading is a bibliographic file)
+
+      |checkitems|
+
+      -  Always add items: always add items regardless of matching status
+
+      -  Add items only if matching bib was found: this will only add items to 
+         existing records in your catalog
+
+      -  Add items only if no matching bib was found: this will only add items 
+         to the new records you're importing, not the ones that already exist
+
+      -  Replace items if a matching bib was found: the match will look at the
+         itemnumbers and barcodes to match on for items and will only replace 
+         existing items.
+
+         .. Note::
+
+            Itemnumbers take precedence over barcodes
+
+      -  Ignore items: this will not add any items
+
+   -  Save profile: you can choose to save the chosen settings under a profile 
+      to use again later
+
+      |saveprofile|
+
+-  Click 'Stage for import'
+
+-  The record staging will be treated as a background job. A progress bar will 
+   let you know how the job is progressing.
+
+   |stageenqueued|
+
+-  Click 'View detail of the enqueued job' to see the summary of the staging
+
+-  You will be presented with a confirmation of your MARC import
+
+   |detailsstagingjob|
+
+      -  Number of records in file 
+
+      -  Number of records with MARC errors 
+
+      -  Number of records staged 
+
+      -  Number of records matching existing records in the catalog
+
+      -  Number of items staged 
+
+-  To complete the process, continue to the :ref:`Manage staged records
+   tool <staged-marc-record-management-label>` by clicking on the 'View batch' 
+   link.
+
+   -  If these records are to be used in acquisitions, you can stop here 
+      and add these records to a basket by 
+      :ref:`ordering from a staged file<order-from-a-staged-file-label>`
+
+.. _staged-marc-record-management-label:
+
+Managing staged records
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Cataloging > Manage staged records
+
+Once you have :ref:`staged your records for import<stage-marc-records-for-import-label>` 
+you can complete the import using this tool.
+
+   |managestaged|
+
+-  From the list of staged files, click on the file name that you want
+   to finish importing
+
+-  Note that records that have already been imported will
+   say so under 'Status'
+
+   .. Note::
+
+      If you're coming directly from the 
+      :ref:`Stage records for import tool<stage-marc-records-for-import-label>`
+      you will not see this list of staged files, you will be taken automatically 
+      to the right file summary
+
+-  A summary of your staged file will appear along with the option to change
+   your matching rules
+
+   |managestagedrecords|
+
+-  Below the summary is the option to import the batch of records
+   using a specific framework
+
+   |importframework|
+
+   -  Choosing a framework other than 'Default' isn't necessary, but
+      it's helpful for running reports.
+
+-  Below the framework selection there will be a list of the records
+   that will be imported
+
+   |stagedrecords|
+
+   -  Review your summary before completing your import to make sure
+      that your matching rule worked and that the records appear as you
+      expect them to
+
+   -  Matches will appear with info under the 'Match details' column
+
+      |matchfound|
+
+      and when clicking the 'View' link under 'Diff' you can see the
+      difference between versions.
+
+      |stagediff|
+
+      For each match, you can choose to ignore the match by selecting the 
+      'Ignore matches' radio button. If more than one matching record was found, 
+      they will all be listed and you can choose with which to match your 
+      incoming record.
+
+      |multiplematches|
+
+      If 'Ignore matches' is selected, the action chosen in 'Action if no match 
+      is found' from the :ref:`staging step<stage-marc-records-for-import-label>` 
+      will be applied.
+
+      .. Note::
+
+         Here are the different behaviors depending on the 'Action if matching 
+         record found' choice from the 
+         :ref:`staging step<stage-marc-records-for-import-label>` and if a match 
+         is selected or if 'Ignore matches' is selected.
+
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+         | Action if matching record found              | Match selected                                    | 'Ignore matches' selected                |
+         +==============================================+===================================================+==========================================+
+         | Replace existing record with incoming record | Incoming record replaces selected matching record | 'Action if no match is found' is applied |
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+         | Add incoming record                          | Incoming record is added                          | Incoming record is added                 |
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+         | Ignore incoming record                       | Incoming record is ignored                        | 'Action if no match is found' is applied |
+         +----------------------------------------------+---------------------------------------------------+------------------------------------------+
+
+-  Click 'Import this batch into the catalog' to complete the import
+
+-  The record importation will be treated as a background job.
+
+   |importenqueued|
+
+-  You will be presented with a confirmation of your MARC import
+
+   |detailsstagingjob|
+
+   -  Number of records added: new records added
+
+   -  Number of records updated: existing records replaced with the incoming 
+      ones
+
+   -  Number of records ignored: records that were ignored due to the matching 
+      rule 
+
+   -  Number of items added: new items added 
+
+   -  Number of items replaced: existing items updated with the incoming ones 
+
+   -  Number of items ignored because of duplicate barcode: items that were 
+      ignored because the barcode already exists in the database
+
+-  Once your import is complete a link to the new records will
+   appear to the right of each title that was imported
+
+-  You can undo your import by clicking the 'Undo import into
+   catalog' button
+
+Records imported using this tool remain in the 'reservoir' until they
+are cleaned either through the 'Clean' button in the Staged MARC record 
+management home page (see below) or through the 
+:ref:`cleanup\_database cronjob<cron-clean-up-database-label>`. Reservoir records 
+will appear when searching the catalog from the 
+:ref:`cataloging module<cataloging-label>`
+
+|reservoirresults|
+
+To manually clean items out of the 'reservoir':
+
+-  Visit the main screen of the manage staged MARC records tool
+
+   |managestaged|
+
+-  To clean a batch, click the 'Clean' button to the right
+
+-  You will be presented with a confirmation message
+
+   |cleanbatch|
+
+-  Accept the deletion and the records will be removed from the
+   reservoir and the status will be changed to 'cleaned'
+
 .. _adding-analytic-records-label:
 
 Adding analytic records
@@ -1380,6 +1676,125 @@ record will now contain the data you chose for it and the second record will be 
 The MARC tag of the linked headings will have been updated accordingly.
 
 |MergeAutsDiffFrameworksScreenshot7| 
+
+.. _export-data-(marc-and-authorities)-label:
+
+Exporting data
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Cataloging > Export catalog data
+
+Koha comes with a tool that will allow you to export your bibliographic,
+items and authority records in bulk. This can be used to send your
+records to fellow libraries, organizations or services; or simply for
+backup purposes.
+
+.. _export-bibliographic-records-label:
+
+Exporting bibliographic records
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+At the top of the screen you need to pick what data you're exporting. If
+you're exporting bibliographic records with or without the item
+information, click the 'Export bibliographic records' tab.
+
+-  Fill in the form in order to limit which records are exported (all fields 
+   are optional)
+
+   |bibexport|
+
+   -  From biblionumber / To biblionumber: limit the exportation to a range of 
+      biblionumbers
+
+   -  Item type: limit to a specific item type, or several item types
+
+      .. Warning::
+
+         This limit will use the item type defined in the
+         :ref:`item-level\_itypes <item-level\_itypes-label>` system preference.
+
+         If the :ref:`item-level\_itypes <item-level\_itypes-label>` system 
+         preference is set to 'specific item' and there are no items attached 
+         to a bibliographic record, that record will not be exported.
+
+         To export all bibliographic records of a specific type, the 
+         :ref:`item-level\_itypes <item-level\_itypes-label>` system preference 
+         needs to be set to 'bibliographic record'.
+
+   - With items owned by the following libraries: limit to a specific library 
+     or group of libraries
+
+     .. Warning::
+
+        This is a filter; if this is set to the default value (all libraries 
+        selected), or select one or more libraries, bibliographic records with
+        no items attached will not be exported. 
+
+        To get bibliographic records with no items, 'clear all' selected 
+        libraries (i.e. de-select all libraries).
+
+   -  Call number range: limit to a call number range
+
+   -  Accession date (inclusive): limit to an acquisition date range
+
+   -  Use a file: you can load a file of biblionumbers of the records to be 
+      exported. The file type needs to be .csv or .txt
+
+   -  Don't export items: by default, items will be exported. Check this box to 
+      only export bibliographic records
+
+   -  Remove items not owned by selected libraries: check this box to limit the 
+      exported items to items from the library you're logged in as (if the 
+      'With items owned by the following libraries' field above is set to 'All') 
+      or to the library or libraries selected above
+
+   -  Don't export fields: enter which fields that should not be exported, 
+      separated by spaces. This can be handy if you're sharing your data, you 
+      can remove all local fields before sending your data to another library
+
+   -  File format: choose the file type, MARC or MARCXML
+
+   -  File name: if needed, enter a new file name for the export file
+
+   -  Click 'Export bibliographic records'
+
+.. _export-authority-records-label:
+
+Exporting authority records
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+At the top of the screen you need to pick what data you're exporting. If
+you're exporting authority records, click the 'Export authority records' tab.
+
+-  Fill in the form in order to limit which records are exported (all fields 
+   are optional)
+
+   |authexport|
+
+   -  From authid / To authid: limit the exportation to a range of authids
+
+   -  Authority type: limit the exportation to records of a specific authority 
+      type
+
+   -  Use a file: you can load a file of authids of the records to be exported. 
+      The file type needs to be .csv or .txt
+
+   -  Next choose fields that you would like to exclude from the export
+      separated by a space (no commas)
+
+   -  Don't export fields: enter which fields that should not be exported, 
+      separated by spaces. 
+
+      -  To exclude all subfields of the 200 field, for example, just enter 200
+
+      -  To exclude a specific subfield, enter it beside the field value. For 
+         example, 100a will exclude just the subfield 'a' of the 100 field
+
+   -  File format: choose the file type, MARC or MARCXML
+
+   -  File name: if needed, enter a new file name for the export file
+
+   -  Click 'Export authority records'
 
 .. _cataloging-guides-label:
 

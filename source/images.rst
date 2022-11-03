@@ -559,17 +559,41 @@
 .. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
 				:alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
 
+.. |authexport| image:: images/cataloging/exportmarc/authexport.png
+				:alt: Form to export authority records
+
 .. |catalogingform| image:: images/cataloging/catalogingform.png
 				:alt: Basic cataloging form
 
 .. |catalogingtoolbar-witherrors| image:: images/cataloging/catalogingtoolbar-witherrors.png
 				:alt: Toolbar at the top of the cataloging form, the buttons are Save (with down arrow for more save options), Z39.50/SRU search, Link authorities automatically, Settings, Cancel and Errors. Also shown are the tabs of the form, tab 2 is selected and the field numbers in that tab are also displayed.
 
+.. |cleanbatch| image:: images/cataloging/marcimport/cleanbatch.png
+				:alt: Dialog message saying 'Clear all reservoir records staged in this batch? This cannot be undone.'
+
+.. |checkitems| image:: images/cataloging/marcimport/checkitems.png
+				:alt: Dropdown list of available options for importing items
+
+.. |detailsstagingjob| image:: images/cataloging/marcimport/detailsstagingjob.png
+				:alt: Details of record staging background job
+
 .. |editauthority| image:: images/cataloging/editauthority.png
 				:alt: Authority editing form
 
-.. |uploaditemcoverimage| image:: images/cataloging/uploaditemcoverimage.png
-				:alt: Upload a cover image for an item from Edit button
+.. |encoding| image:: images/cataloging/marcimport/encoding.png
+				:alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
+
+.. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
+				:alt: Form to export bibliographic records
+
+.. |format| image:: images/cataloging/marcimport/format.png
+				:alt: Dropdown list of available formats: MARC or MARCXML
+
+.. |importenqueued| image:: images/cataloging/marcimport/importenqueued.png
+				:alt: Message saying the record importation job has been enqueued, with a link to see the job
+
+.. |importframework| image:: images/cataloging/marcimport/importframework.png
+				:alt: Dropdown list of MARC bibliographic frameworks
 
 .. |itemcoverimagedisplay| image:: images/cataloging/itemcoverimagedisplay.png
 				:alt: Display of a cover image for an item
@@ -585,6 +609,24 @@
 
 .. |items-withoutlabelprint| image:: images/cataloging/items-withoutlabelprint.png
 				:alt: Holdings table in a detailed record
+
+.. |managestaged| image:: images/cataloging/marcimport/managestaged.png
+				:alt: Table of staged files
+
+.. |managestagedrecords| image:: images/cataloging/marcimport/managestagedrecords.png
+				:alt: Options selected when staging the file
+
+.. |matchfound| image:: images/cataloging/marcimport/matchfound.png
+				:alt: The matching record is linked under match details and a comparison of the two records is available under diff 
+
+.. |matchrule| image:: images/cataloging/marcimport/matchrule.png
+				:alt: Dropdown list of available matching rules
+
+.. |matches| image:: images/cataloging/marcimport/matches.png
+				:alt: The 'Look for existing records in catalog' section of the record staging form
+
+.. |multiplematches| image:: images/cataloging/marcimport/multiplematches.png
+				:alt: A staged record with two matches, each has it's radio button and it's diff view link
 
 .. |MergeAutsDiffFrameworksScreenshot1| image:: images/cataloging/MergeAutsDiffFrameworksScreenshot1.png 
 				:alt: Screenshot of authority search	results for Ahab, Captain, the top one a Topical Term and the bottom one a Personal Name
@@ -622,14 +664,47 @@
 .. |saveitemtemplate| image:: images/cataloging/saveitemtemplate.png
 				:alt: Save item template form 
 
+.. |recordtype| image:: images/cataloging/marcimport/recordtype.png
+				:alt: Record type dropdown list: Bibliographic or Authority
+
+.. |reservoirresults| image:: images/cataloging/marcimport/reservoirresults.png
+				:alt: List of catalog records, followed by list of records in reservoir
+
+.. |saveprofile| image:: images/cataloging/marcimport/saveprofile.png
+				:alt: Save profile section of the record staging tool
+
 .. |ShowComponentRecordsOPAC| image:: images/cataloging/ShowComponentRecordsOPAC.png
 				:alt: Record with component records shown in the 'Component' tab, in the OPAC
 
 .. |ShowComponentRecordsStaffInterface| image:: images/cataloging/ShowComponentRecordsStaffInterface.png
 				:alt: Record with component records shown in the 'Component' tab, in the staff interface
 
+.. |stagediff| image:: images/cataloging/marcimport/stagediff.png
+				:alt: A comparison of matching records
+
+.. |stagedrecords| image:: images/cataloging/marcimport/stagedrecords.png
+				:alt: List of staged records
+
+.. |stageenqueued| image:: images/cataloging/marcimport/stageenqueued.png
+				:alt: Message saying the record staging job has been enqueued, with a link to see the job
+
+.. |stagemarc-pt1| image:: images/cataloging/marcimport/stagemarc-pt1.png
+				:alt: The first section of the record staging tool, upload a file to stage
+
+.. |stagemarc-pt2| image:: images/cataloging/marcimport/stagemarc-pt2.png
+				:alt: The various settings of the record staging tool
+
+.. |stagemarc-results| image:: images/cataloging/marcimport/stagemarc-results.png
+				:alt: Result of the record staging step, details number of records in file, number of records with MARC error, number of records staged, number of records matching existing catalog, number of items staged
+
+.. |templatechoice| image:: images/cataloging/marcimport/templatechoice.png
+				:alt: Dropdown list of available MARC modification templates
+
 .. |uploadimage| image:: images/cataloging/uploadimage.png
 				:alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
+
+.. |uploaditemcoverimage| image:: images/cataloging/uploaditemcoverimage.png
+				:alt: Upload a cover image for an item from Edit button
 
 .. CIRCULATION
 
@@ -882,6 +957,9 @@
 
 .. |searchboxopac| image:: images/opac/searchboxopac.png
 				:alt: Library catalog search box at the top of the page in the OPAC
+
+.. |sortingresults| image:: images/opac/sortingresults.png
+				:alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
 
 .. |suggestfrommyaccount| image:: images/opac/suggestfrommyaccount.png
 				:alt: There is a link 'New purchase suggestion' under the title of the page
@@ -1182,23 +1260,11 @@
 .. |addpage| image:: images/tools/news/addpage.png
 				:alt: New page entry form
 
-.. |cleanbatch| image:: images/tools/marcimport/cleanbatch.png
-				:alt: Dialog message saying 'Clear all reservoir records staged in this batch? This cannot be undone.'
-
-.. |checkitems| image:: images/tools/marcimport/checkitems.png
-				:alt: Dropdown list of available options for importing items
-
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
 				:alt: Quote deletion confirmation modal
 
 .. |editimportquote| image:: images/tools/qotd/editimportquote.png 	
 				:alt: Clicking in the table on the source or the text of a quote will open a editable field
-
-.. |encoding| image:: images/tools/marcimport/encoding.png
-				:alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
-
-.. |format| image:: images/tools/marcimport/format.png
-				:alt: Dropdown list of available formats: MARC or MARCXML
 
 .. |newsdisplaylocations| image:: images/tools/news/newsdisplaylocations.png
 				:alt: Drop-down menu of display locations for news
@@ -1209,14 +1275,8 @@
 .. |importbarcodes| image:: images/tools/inventory/importbarcodes.png
 				:alt: The inventory form, the sections Use a barcode file, Or scan items one by one, and Parameters
 
-.. |importedrecords| image:: images/tools/marcimport/importedrecords.png
-				:alt: A summary of records added, records updated, records ignored, items added, items updated and items ignored because of duplicate barcodes 
-
 .. |importedsummary| image:: images/tools/qotd/importedsummary.png 
 				:alt: A list of imported quotes in a table
-
-.. |importframework| image:: images/tools/marcimport/importframework.png
-				:alt: Dropdown list of MARC bibliographic frameworks
 
 .. |importquotebuttons| image:: images/tools/qotd/importquotebuttons.png
 				:alt: Save quotes and cancel import buttons
@@ -1230,24 +1290,6 @@
 .. |logviewer| image:: images/tools/logs/logviewer.png
 				:alt: Screenshot of the log viewer tool
 
-.. |managestaged| image:: images/tools/marcimport/managestaged.png
-				:alt: Table of staged files
-
-.. |managestagedrecords| image:: images/tools/marcimport/managestagedrecords.png
-				:alt: Options selected when staging the file
-
-.. |matchfound| image:: images/tools/marcimport/matchfound.png
-				:alt: The matching record is linked under match details and a comparison of the two records is available under diff 
-
-.. |matchrule| image:: images/tools/marcimport/matchrule.png
-				:alt: Dropdown list of available matching rules
-
-.. |matches| image:: images/tools/marcimport/matches.png
-				:alt: The 'Look for existing records in catalog' section of the record staging form
-
-.. |multiplematches| image:: images/tools/marcimport/multiplematches.png
-				:alt: A staged record with two matches, each has it's radio button and it's diff view link
-
 .. |newquote| image:: images/tools/qotd/newquote.png 
 				:alt: New quote form
 
@@ -1260,35 +1302,11 @@
 .. |pages| image:: images/tools/news/pages.png
 				:alt: Pages tool main page, with table of current pages
 
-.. |recordtype| image:: images/tools/marcimport/recordtype.png
-				:alt: Record type dropdown list: Bibliographic or Authority
-
-.. |reservoirresults| image:: images/tools/marcimport/reservoirresults.png
-				:alt: List of catalog records, followed by list of records in reservoir
-
 .. |shelflist| image:: images/tools/inventory/shelflist.png
 				:alt: A table presenting the items corresponding to the filters
 
 .. |staffnews| image:: images/tools/news/staffnews.png
 				:alt: News blocks on the staff interface's main page
-
-.. |stagediff| image:: images/tools/marcimport/stagediff.png
-				:alt: A comparison of matching records
-
-.. |stagedrecords| image:: images/tools/marcimport/stagedrecords.png
-				:alt: List of staged records
-
-.. |stagemarc-pt1| image:: images/tools/marcimport/stagemarc-pt1.png
-				:alt: The first section of the record staging tool, upload a file to stage
-
-.. |stagemarc-pt2| image:: images/tools/marcimport/stagemarc-pt2.png
-				:alt: The various settings of the record staging tool
-
-.. |stagemarc-results| image:: images/tools/marcimport/stagemarc-results.png
-				:alt: Result of the record staging step, details number of records in file, number of records with MARC error, number of records staged, number of records matching existing catalog, number of items staged
-
-.. |templatechoice| image:: images/tools/marcimport/templatechoice.png
-				:alt: Dropdown list of available MARC modification templates
 
 .. |qotdeditor| image:: images/tools/qotd/qotdeditor.png
 				:alt: Main page of the quote of the day editor
@@ -1562,13 +1580,6 @@
 .. |image305| image:: images/tools/autoitemmodage/addeditrules.png
 .. |image306| image:: images/tools/autoitemmodage/ruleform.png
 .. |image307| image:: images/tools/autoitemmodage/savedrule.png
-.. |image308| image:: images/tools/exportmarc/marcexport-pt1.png
-.. |image309| image:: images/tools/exportmarc/fileexport.png
-.. |image310| image:: images/tools/exportmarc/marcexport-pt2.png
-.. |image311| image:: images/tools/exportmarc/marcexport-pt3.png
-.. |image312| image:: images/tools/exportmarc/authexport-pt1.png
-.. |image313| image:: images/tools/exportmarc/authexport-pt2.png
-.. |image314| image:: images/tools/exportmarc/authexport-pt3.png
 .. |image318| image:: images/tools/labelcreator/newtemplate.png
 .. |image319| image:: images/tools/labelcreator/labelform.png
 .. |image320| image:: images/tools/patroncards/units.png
@@ -2003,11 +2014,6 @@
 .. |image934| image:: images/reports/dictconfirm.png
 .. |image935| image:: images/reports/dictlist.png
 .. |image936| image:: images/reports/dictionarylimit.png
-.. |image938| image:: images/opac/totalresults-rss.png
-.. |image939| image:: images/opac/sortingresults.png
-.. |image940| image:: images/opac/leader.png
-.. |image941| image:: images/opac/holdings-results.png
-.. |image942| image:: images/opac/coverresults.png
 .. |image943| image:: images/opac/didyoumeanopac.png
 .. |image944| image:: images/opac/refineresults.png
 .. |image945| image:: images/opac/totalresults-rss.png
@@ -2246,7 +2252,6 @@
 .. |image1233| image:: images/tools/batchbibmod/recordstoedit.png
 .. |image1234| image:: images/tools/batchbibmod/marcpreview.png
 .. |image1235| image:: images/tools/autoitemmodage/newrule.png
-.. |image1236| image:: images/tools/exportmarc/authexport-pt1-5.png
 .. |image1237| image:: images/tools/marcmodtemplates/addaction.png
 				:alt: Add a new action box where the following values are chosen: Add new field(s) 942 c with value EBOOK Description: Add the biblio itemtype
 .. |image1238| image:: images/tools/marcmodtemplates/proxyurl.png
