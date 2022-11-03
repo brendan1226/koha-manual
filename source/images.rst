@@ -589,11 +589,20 @@
 .. |format| image:: images/cataloging/marcimport/format.png
 				:alt: Dropdown list of available formats: MARC or MARCXML
 
+.. |generateshelflist| image:: images/cataloging/inventory/generateshelflist.png
+				:alt: The inventory form, the sections Item location filters, Optional filters for inventory lists or comparing barcodes, and Additional options
+
+.. |importbarcodes| image:: images/cataloging/inventory/importbarcodes.png
+				:alt: The inventory form, the sections Use a barcode file, Or scan items one by one, and Parameters
+
 .. |importenqueued| image:: images/cataloging/marcimport/importenqueued.png
 				:alt: Message saying the record importation job has been enqueued, with a link to see the job
 
 .. |importframework| image:: images/cataloging/marcimport/importframework.png
 				:alt: Dropdown list of MARC bibliographic frameworks
+
+.. |inventorybuttons| image:: images/cataloging/inventory/inventorybuttons.png
+				:alt: Buttons in the inventory tool Mark seen and quit, Mark seen and continue, Continue without marking
 
 .. |itemcoverimagedisplay| image:: images/cataloging/itemcoverimagedisplay.png
 				:alt: Display of a cover image for an item
@@ -673,6 +682,9 @@
 .. |saveprofile| image:: images/cataloging/marcimport/saveprofile.png
 				:alt: Save profile section of the record staging tool
 
+.. |shelflist| image:: images/cataloging/inventory/shelflist.png
+				:alt: A table presenting the items corresponding to the filters
+
 .. |ShowComponentRecordsOPAC| image:: images/cataloging/ShowComponentRecordsOPAC.png
 				:alt: Record with component records shown in the 'Component' tab, in the OPAC
 
@@ -693,9 +705,6 @@
 
 .. |stagemarc-pt2| image:: images/cataloging/marcimport/stagemarc-pt2.png
 				:alt: The various settings of the record staging tool
-
-.. |stagemarc-results| image:: images/cataloging/marcimport/stagemarc-results.png
-				:alt: Result of the record staging step, details number of records in file, number of records with MARC error, number of records staged, number of records matching existing catalog, number of items staged
 
 .. |templatechoice| image:: images/cataloging/marcimport/templatechoice.png
 				:alt: Dropdown list of available MARC modification templates
@@ -1269,12 +1278,6 @@
 .. |newsdisplaylocations| image:: images/tools/news/newsdisplaylocations.png
 				:alt: Drop-down menu of display locations for news
 
-.. |generateshelflist| image:: images/tools/inventory/generateshelflist.png
-				:alt: The inventory form, the sections Item location filters, Optional filters for inventory lists or comparing barcodes, and Additional options
-
-.. |importbarcodes| image:: images/tools/inventory/importbarcodes.png
-				:alt: The inventory form, the sections Use a barcode file, Or scan items one by one, and Parameters
-
 .. |importedsummary| image:: images/tools/qotd/importedsummary.png 
 				:alt: A list of imported quotes in a table
 
@@ -1301,9 +1304,6 @@
 
 .. |pages| image:: images/tools/news/pages.png
 				:alt: Pages tool main page, with table of current pages
-
-.. |shelflist| image:: images/tools/inventory/shelflist.png
-				:alt: A table presenting the items corresponding to the filters
 
 .. |staffnews| image:: images/tools/news/staffnews.png
 				:alt: News blocks on the staff interface's main page
