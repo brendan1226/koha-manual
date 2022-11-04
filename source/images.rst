@@ -1102,6 +1102,9 @@
 .. |batchitemdeletionwithreportresults| image:: images/reports/batchitemdeletionwithreportresults.png
 				:alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item deletion' is selected
 
+.. |batchitemmodificationwithreportresults| image:: images/reports/batchitemmodificationwithreportresults.png
+				:alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item modification' is selected
+
 .. |runtimeparameterex1| image:: images/reports/runtimeparameterex1.png
 				:alt: When running the report, the user is asked to choose a library from a drop-down menu and enter a surname in an input text field
 

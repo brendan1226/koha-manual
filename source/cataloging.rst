@@ -1419,12 +1419,37 @@ To see the edited items, click on 'View detail of the enqueued job'.
 
 |batchmodresults|
 
-.. Note::
+.. _batch-edit-items-from-record-label:
 
-   You can also edit items on one bibliographic record in a batch by going to the
-   bibliographic record and clicking Edit > Edit items in batch
+Batch editing items from the bibliographic record
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+You can also edit items on one bibliographic record in a batch by going to the
+bibliographic record and clicking Edit > Edit items in batch
 
-   |editinbatch|
+|editinbatch|
+
+This will bring you to the same 
+:ref:`batch item modification tool as above<batch-item-modification-label>`.
+
+.. _batch-edit-items-from-reports-label:
+
+Batch editing items from a report
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+The :ref:`batch item modification tool<batch-item-modification-label>` is also 
+available from :ref:`reports<reports-label>` results when the results contain 
+itemnumbers.
+
+|batchitemmodificationwithreportresults|
+
+When the report contains the itemnumber, the option 'Batch operations with X 
+visible records' will automatically appear. This option contains batch item 
+modification ans batch item deletion. 
+
+By default, only 20 results are shown when running reports, therefore, the batch 
+modification will only be done on 20 results. If you have more results that you 
+want to edit in a batch, make sure to change the number of results per page 
+before choosing the batch operation.
 
 .. _item-information-label:
 
