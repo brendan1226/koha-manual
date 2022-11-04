@@ -1594,7 +1594,7 @@ To delete a new batch of items, click 'New batch item deletion'.
 Batch deleting items from the bibliographic record
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The :reg:`batch item deletion tool<batch-item-deletion-label>` is also available 
+The :ref:`batch item deletion tool<batch-item-deletion-label>` is also available 
 from the bibliographic record details page.
 
 From the bibliographic record details page, click the 'Edit' button and choose 
@@ -1602,7 +1602,7 @@ the 'Delete items in a batch' option.
 
 |deleteitemsinbatch|
 
-This will open the :reg:`batch item deletion tool<batch-item-deletion-label>` 
+This will open the :ref:`batch item deletion tool<batch-item-deletion-label>` 
 for the items of the specific record.
 
 .. _batch-delete-items-from-reports-label:
@@ -1610,8 +1610,8 @@ for the items of the specific record.
 Batch deleting items from a report
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The :reg:`batch item deletion tool<batch-item-deletion-label>` is also available 
-from reports results when the results contain itemnumbers.
+The :ref:`batch item deletion tool<batch-item-deletion-label>` is also available 
+from :ref:`reports<reports-label>` results when the results contain itemnumbers.
 
 |batchitemdeletionwithreportresults|
 

@@ -745,7 +745,7 @@
 .. |templatechoice| image:: images/cataloging/marcimport/templatechoice.png
 				:alt: Dropdown list of available MARC modification templates
 
-.. |toomanytodelete| image:: images/tools/batchdelete/toomanytodelete.png
+.. |toomanytodelete| image:: images/cataloging/batchdelete/toomanytodelete.png
 				:alt: The screen of the batch item deletion tool, but instead of the item details in a table, there is a message saying Too many items (1150) to display individually, This will delete all the items
 
 .. |uploadimage| image:: images/cataloging/uploadimage.png
