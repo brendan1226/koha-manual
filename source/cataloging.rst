@@ -1534,6 +1534,96 @@ selected items' at the top of the list.
 Finally you can use the :ref:`batch delete tool <batch-item-deletion-label>` to
 delete a batch of items.
 
+.. _batch-item-deletion-label:
+
+Batch deleting items
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Catalogue > Batch item deletion
+
+This tool will allow you to delete a batch of item records from Koha.
+
+From the tool, choose to either upload a file of barcodes or itemnumbers,
+or scan item barcodes one by one into the box below the upload tool.
+
+|batchdel|
+
+Once the file is uploaded or the barcodes listed, click 'Continue.'
+
+You will be presented with a confirmation screen. From here you can
+uncheck the items you don't want to delete. You can check the 'Delete records 
+if no items remain' box to delete the bibliographic record if the last item is 
+being deleted. 
+
+|confirmbatchdel|
+
+.. Note::
+
+   Items that are the last item attached to a bibliographic record with one or 
+   more record-level holds will be automatically unchecked. You will need to 
+   delete the hold before deleting the item.
+   
+   Items that are checked out will also be automatically unchecked. They will 
+   need to be checked in before they can be deleted.
+
+If your file (or list of scanned barcodes) has more than 1000 barcodes,
+Koha will be unable to present you with a list of the items. You will
+still be able to delete them, but not able to choose which items
+specifically to delete or delete the bibliographic records.
+
+|toomanytodelete|
+
+Click 'Delete selected items.'
+
+.. Note::
+
+   If the items are checked out the items will not be deleted.
+
+The deletion job will be enqueued in the background jobs.
+
+|batchdelenqueued|
+
+To see the deletion details, click 'View detail of the enqueued job'.
+
+|batchdeldone|
+
+To delete a new batch of items, click 'New batch item deletion'.
+
+.. _batch-delete-items-from-record-label:
+
+Batch deleting items from the bibliographic record
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+The :reg:`batch item deletion tool<batch-item-deletion-label>` is also available 
+from the bibliographic record details page.
+
+From the bibliographic record details page, click the 'Edit' button and choose 
+the 'Delete items in a batch' option.
+
+|deleteitemsinbatch|
+
+This will open the :reg:`batch item deletion tool<batch-item-deletion-label>` 
+for the items of the specific record.
+
+.. _batch-delete-items-from-reports-label:
+
+Batch deleting items from a report
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+The :reg:`batch item deletion tool<batch-item-deletion-label>` is also available 
+from reports results when the results contain itemnumbers.
+
+|batchitemdeletionwithreportresults|
+
+When the report contains the itemnumber, the option 'Batch operations with X 
+visible records' will automatically appear. This option contains batch item 
+modification ans batch item deletion. 
+
+By default, only 20 results are shown when running reports, therefore, the batch 
+deletion will only be done on 20 results. If you have more results that you want 
+to delete in a batch, make sure to change the number of results per page before 
+choosing the batch operation.
+
 .. _item-specific-circulation-history-label:
 
 Item specific circulation history

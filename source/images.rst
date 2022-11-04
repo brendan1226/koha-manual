@@ -562,6 +562,15 @@
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
 				:alt: Form to export authority records
 
+.. |batchdel| image:: images/cataloging/batchdelete/batchdel.png
+				:alt: Form to delete items in batches
+
+.. |batchdelenqueued| image:: images/cataloging/batchdelete/batchdelenqueued.png
+				:alt: Message saying the job has been enqueued, with links to view the enqueued job or make a new batch item modification
+
+.. |batchdeldone| image:: images/cataloging/batchdelete/batchdeldone.png
+				:alt: Details of the batch item deletion job, with the number or items and records deleted
+
 .. |batchitem| image:: images/cataloging/batchmod/batchitem.png
 				:alt: Form to edit items in batches
 
@@ -589,6 +598,9 @@
 .. |checkitems| image:: images/cataloging/marcimport/checkitems.png
 				:alt: Dropdown list of available options for importing items
 
+.. |confirmbatchdel| image:: images/cataloging/batchdelete/confirmbatchdel.png
+				:alt: Details of the items to be deleted
+
 .. |detailsstagingjob| image:: images/cataloging/marcimport/detailsstagingjob.png
 				:alt: Details of record staging background job
 
@@ -600,6 +612,9 @@
 
 .. |encoding| image:: images/cataloging/marcimport/encoding.png
 				:alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
+
+.. |deleteitemsinbatch| image:: images/cataloging/deleteitemsinbatch.png
+				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
 
 .. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
 				:alt: Form to export bibliographic records
@@ -729,6 +744,9 @@
 
 .. |templatechoice| image:: images/cataloging/marcimport/templatechoice.png
 				:alt: Dropdown list of available MARC modification templates
+
+.. |toomanytodelete| image:: images/tools/batchdelete/toomanytodelete.png
+				:alt: The screen of the batch item deletion tool, but instead of the item details in a table, there is a message saying Too many items (1150) to display individually, This will delete all the items
 
 .. |uploadimage| image:: images/cataloging/uploadimage.png
 				:alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
@@ -1080,6 +1098,9 @@
 .. POINT OF SALE
 
 .. REPORTS
+
+.. |batchitemdeletionwithreportresults| image:: images/reports/batchitemdeletionwithreportresults.png
+				:alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item deletion' is selected
 
 .. |runtimeparameterex1| image:: images/reports/runtimeparameterex1.png
 				:alt: When running the report, the user is asked to choose a library from a drop-down menu and enter a surname in an input text field
@@ -1586,11 +1607,6 @@
 .. |image290| image:: images/tools/patronphotos/uploadimagetool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
-.. |image298| image:: images/tools/batchdelete/batchdel.png
-.. |image299| image:: images/tools/batchdelete/confirmbatchdel.png
-.. |image300| image:: images/tools/batchdelete/toomanytodelete.png
-.. |image301| image:: images/tools/batchdelete/nobatchdel.png
-.. |image302| image:: images/tools/batchdelete/batchdeldone.png
 .. |image303| image:: images/tools/batchbibmod/batchbibmod1.png
 .. |image304| image:: images/tools/autoitemmodage/savedrule.png
 .. |image305| image:: images/tools/autoitemmodage/addeditrules.png
