@@ -1103,6 +1103,15 @@ Patron permissions defined
          including creating new suggestions and changing the suggestions' 
          statuses
 
+-  Manage the electronic resources module (erm)
+
+   -  This permission serves two purposes
+
+      -  Gives library staff access to ERM records (Agreements, Licenses, eHoldings etc.)
+
+      -  Library staff MUST have this permission in order to be attached as Agreement and 
+         License Users on Agreement and License records
+
 -  Use all tools (tools)
 
    -  Access to the files stored on the server (access\_files)

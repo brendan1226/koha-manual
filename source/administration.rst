@@ -613,6 +613,65 @@ is likely to use or that are used by the system.
    -  Departments are required by and are used in the 
       :ref:`course reserves <course-reserves-label>` module
 
+-  ERM\_AGREEMENT\_STATUS
+
+   -  Used to describe the status of an agreement record (active, in negotiation, 
+      closed). Can also be used in reporting.
+
+-  ERM\_AGREEMENT\_CLOSURE\_REASON
+
+   -  Used to describe the closure reason for agreement records (expired, cancelled)
+      once an agreement has been marked as Closed. Can also be used in reporting.
+
+-  ERM\_AGREEMENT\_RENEWAL\_PRIORITY
+
+   -  Used to describe the renewal priority for agreement records (for review, renew, 
+      cancel) in order to flag up how important the renewal of an agreement is. Can 
+      also be used in reporting.
+
+-  ERM\_AGREEMENT\_USER\_ROLES
+
+   -  Used to describe the role of a staff user who is attached to an agreement or 
+      license record (erm librarian, subject specialist).
+
+-  ERM\_LICENSE\_TYPE
+
+   -  Used to describe the type of license (local, consortial, national, alliance).
+      Can also be used in reporting.
+
+-  ERM\_LICENSE\_STATUS
+
+   -  Used to describe the status of a license record (in negotiation, not yet 
+      active, active, rejected, expired). Helps staff flag up licenses in their 
+      life cycle. Can also be used in reporting.
+
+-  ERM\_AGREEMENT\_LICENSE\_STATUS
+
+   -  Used to describe the status of a License linked to an agreement record 
+      (controlling, future, historic). Helps staff flag licenses in their life 
+      cycle.
+
+-  ERM\_AGREEMENT\_LICENSE\_LOCATION
+
+   -  Used to describe the physical location of an License record in the case where
+      you may still have a paper (rather than electronic) copy of a license (filing 
+      cabinet, cupboard)
+
+-  ERM\_PACKAGE\_TYPE
+
+   -  Used for Local packages **only** to describe the types of package (local, 
+      complete)
+
+-  ERM\_PACKAGE\_CONTENT\_TYPE
+
+   -  Used for Local packages **only** to describe the types of material found in a
+      local package (E-book, E-journal etc.)
+
+-  ERM\_TITLE\_PUBLICATION\_TYPE
+
+   -  Used for Local titles **only** to describe the type of material (Book, eBook, 
+      Journal, Database etc.)
+
 -  ETAT
 
    -  Used in French UNIMARC installations in field 995 $o to identify item status.
