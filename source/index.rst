@@ -20,6 +20,7 @@ Author: The Koha Community
    course_reserves
    serials
    acquisitions
+   erm
    lists
    reports
    opac
