@@ -39,9 +39,9 @@ Set up
 ~~~~~~
 
 Before you start to create new Agreement records, ensure your staff
-users have the user permission to work with ERM records and that you
-have reviewed the ERM\_ authorized values to suit your needs. Also,
-ensure you have reviewed the ERM system preferences.
+users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
+have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also,
+ensure you have reviewed the :ref:`ERM system preferences <e-resource-management-label>`.
 
 Create an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -59,7 +59,7 @@ You are required to give the Agreement a Name, Description and Status.
 The status determines if this agreement is active or not. All other
 fields are optional.
 
-The agreement can, optionally, be attached to an existing Vendor record
+The agreement can, optionally, be attached to an existing :ref:`Vendor record <vendors-label>` 
 in the acquisitions module. This allows you to keep a record of who
 supplied the e-resources and also to create purchase orders against it.
 
@@ -200,7 +200,7 @@ You are required to give the License a Name, Description, Type and
 Status. The status determines if this agreement is active or not. All
 other fields are optional.
 
-The license can, optionally, be attached to an existing Vendor record in
+The license can, optionally, be attached to an existing :ref:`Vendor record <vendors-label>` in
 the acquisitions module. This allows you to keep a record of which
 vendor the license is with.
 
@@ -269,9 +269,8 @@ eHoldings
 
 Definition of terms:
 
--  Resource - a resource is an instance of a title. Consequently a
-      resource would have a separate resource ID for each occurrence of
-      the title in a package. For example:-
+
+-  **Resource** - a resource is an instance of a title. Consequently a resource would have a separate resource ID for each occurrence of the title in a package. For example:-
 
    -  Teise / Law belongs in
 
@@ -281,22 +280,13 @@ Definition of terms:
 
       -  etc.
 
--  Knowledge base (KB) - A knowledge base is an extensive database
-      maintained by a knowledge base supplier (for example, EBSCO) that
-      contains information about electronic resources such as title
-      lists and coverage dates etc. Knowledge bases typically organize
-      the resources provided by a content provider into collections or
-      databases that reflect specific content provider offerings, for
-      example packages of e-journals, e-books, or other materials.
+-  **Knowledge base (KB)** - A knowledge base is an extensive database maintained by a knowledge base supplier (for example, EBSCO) that contains information about electronic resources such as title lists and coverage dates etc. Knowledge bases typically organize the resources provided by a content provider into collections or databases that reflect specific content provider offerings, for example packages of e-journals, e-books, or other materials.
 
--  Providers - The provider of the e-resource, for example, the vendor,
-      consortia or publisher.
+-  **Providers** - The provider of the e-resource, for example, the vendor, consortia or publisher.
 
--  Packages - A collection of e-resource titles bundled together and
-      distributed by a provider.
+-  **Packages** - A collection of e-resource titles bundled together and distributed by a provider.
 
--  Titles - The individual e-resources, for example a journal or e-book,
-      usually contained within a package.
+-  **Titles** - The individual e-resources, for example a journal or e-book, usually contained within a package.
 
 Get there: More > E-Resource management
 
@@ -332,15 +322,9 @@ Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
 your Customer ID in the system preference). There are two filters: -
 
--  Content type - This filter is provided by EBSCO as part of their
-      HoldingsIQ API and allows you to narrow down your search to a
-      particular content type (as defined by EBSCO).
+-  **Content type** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular content type (as defined by EBSCO).
 
--  Select status - This filter is provided by EBSCO as part of their
-      HoldingsIQ API and allows you to narrow down your search to
-      material that you may already have added to your holdings through
-      EBSCOadmin. So, for example, you can search for packages that you
-      have already subscribed to.
+-  **Select status** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to material that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for packages that you have already subscribed to.
 
 Any package which is already selected is indicated by a check mark on
 the right hand side of the title.
@@ -444,15 +428,9 @@ Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
 your Customer ID in the system preference). There are two filters: -
 
--  Publication type - This filter is provided by EBSCO as part of their
-      HoldingsIQ API and allows you to narrow down your search to a
-      particular publication type (as defined by EBSCO).
+-  **Publication type** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular publication type (as defined by EBSCO).
 
--  Select status - This filter is provided by EBSCO as part of their
-      HoldingsIQ API and allows you to narrow down your search to titles
-      that you may already have added to your holdings through
-      EBSCOadmin. So, for example, you can search for titles that you
-      have already subscribed to.
+-  **Select status** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to titles that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for titles that you have already subscribed to.
 
 Any title which is already selected is indicated by a check mark on the
 right hand side of the title.

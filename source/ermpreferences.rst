@@ -8,8 +8,7 @@ E-Resource management
 The E-Resource management tab in Koha will give you settings to enable
 and configure the module for the first time.
 
--  Get there: More > Administration > Global System Preferences >
-      E-Resource management
+-  Get there: More > Administration > Global System Preferences > E-Resource management
 
 .. _erm-interface-label:
 
@@ -31,8 +30,7 @@ Values:
 
 Description:
 
--  This preference controls whether or not staff can use the E-Resource
-      management module.
+-  This preference controls whether or not staff can use the E-Resource management module.
 
 -  This is the main switch for the E-Resource management functionality.
 
