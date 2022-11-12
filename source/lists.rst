@@ -146,7 +146,10 @@ the browser or logging out). The cart is best used for performing batch
 operations (holds, printing, emailing) or for getting a list of items to
 be printed or emailed to yourself or a patron.
 
-If you would like to enable the cart in the staff client, you need to
+The cart feature can be turned off in the OPAC using the :ref:`opacbookbag <opacbookbag-label>`
+system preference.
+
+If you would like to enable the cart in the staff interface, you need to
 set the :ref:`intranetbookbag <intranetbookbag-label>` system preference to
 'Show.' To add things to the cart, search the catalog and select the
 items you would like added to your cart and click on the 'Add to cart'
