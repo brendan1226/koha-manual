@@ -547,6 +547,18 @@
 
 .. CATALOGING
 
+.. |additem| image:: images/cataloging/additem.png
+				:alt: Add item form
+
+.. |additembuttons| image:: images/cataloging/additembuttons.png
+				:alt: Buttons under the add item form: Add item, Add and duplicate, Add multiple copies of this item, Save as template
+
+.. |addmultiplecopies| image:: images/cataloging/addmultiplecopies.png
+				:alt: The buttons under the add item form are replaced by 'Number of copies of this item to add' with an input box in which to enter the number
+
+.. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
+				:alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
+
 .. |catalogingform| image:: images/cataloging/catalogingform.png
 				:alt: Basic cataloging form
 
@@ -564,6 +576,15 @@
 				
 .. |itemcoverimagedelete| image:: images/cataloging/itemcoverimagedelete.png
 				:alt: Deleting a cover image for an item
+
+.. |items| image:: images/cataloging/items.png
+				:alt: A record's items in a table
+
+.. |items-activatefilters| image:: images/cataloging/items-activatefilters.png
+				:alt: Holdings table in a detailed record with filter input fields at the top of each column
+
+.. |items-withoutlabelprint| image:: images/cataloging/items-withoutlabelprint.png
+				:alt: Holdings table in a detailed record
 
 .. |MergeAutsDiffFrameworksScreenshot1| image:: images/cataloging/MergeAutsDiffFrameworksScreenshot1.png 
 				:alt: Screenshot of authority search	results for Ahab, Captain, the top one a Topical Term and the bottom one a Personal Name
@@ -591,6 +612,15 @@
 
 .. |newfromframework| image:: images/cataloging/newfromframework.png
 				:alt: A choice of bibliographic frameworks opens when the arrow next to the 'New record' button is clicked
+
+.. |newitem| image:: images/cataloging/newitem.png
+				:alt: The 'New' button in a detailed record is clicked and the mouse cursor is on the 'New item' option
+
+.. |requireditemfields| image:: images/cataloging/requireditemfields.png
+				:alt: Three item fields, x Non-public note, y - Koha item type (this one is required and displayed in red with 'Required' next to it), and z - Public note
+
+.. |saveitemtemplate| image:: images/cataloging/saveitemtemplate.png
+				:alt: Save item template form 
 
 .. |ShowComponentRecordsOPAC| image:: images/cataloging/ShowComponentRecordsOPAC.png
 				:alt: Record with component records shown in the 'Component' tab, in the OPAC
@@ -1847,13 +1877,6 @@
 .. |image672| image:: images/cataloging/deleterecord.png
 .. |image673| image:: images/cataloging/nodeleterecord.png
 .. |image674| image:: images/cataloging/catalogsearch.png
-.. |image675| image:: images/cataloging/newitem.png
-.. |image676| image:: images/cataloging/additem.png
-.. |image677| image:: images/cataloging/requireditemfields.png
-.. |image678| image:: images/cataloging/additembuttons.png
-.. |image679| image:: images/cataloging/items.png
-.. |image680| image:: images/cataloging/items-withoutlabelprint.png
-.. |image682| image:: images/cataloging/items-activatefilters.png
 .. |image683| image:: images/cataloging/edititem.png
 .. |image684| image:: images/cataloging/edititemlink.png
 .. |image685| image:: images/cataloging/itemstab.png

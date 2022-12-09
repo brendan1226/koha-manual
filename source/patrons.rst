@@ -937,6 +937,12 @@ Patron permissions defined
       -  The ability to catalog using only the :ref:`Fast add
          framework <fast-add-cataloging-label>` found on the
          `Circulation <#circulation>`__ page
+         
+   -  Create, update and delete item editor templates owned by others 
+      (manage\_item\_editor\_templates)
+      
+      -  The ability to manage :ref:`item templates <item-templates-label>` 
+         created by other users
 
 -  Manage patrons fines and fees (updatecharges)
 

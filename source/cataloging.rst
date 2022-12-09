@@ -747,22 +747,26 @@ results
 or you can add new item at any time by clicking 'New' on the
 bibliographic record and choosing 'New item'
 
-|image675|
+|newitem|
 
 The item edit form will appear:
 
-|image676|
+|additem|
+
+If you already have :ref:`item templates <item-templates-label>`, you can choose 
+the template to apply and click 'Apply template'. This will pre-fill the item 
+form with the template values.
 
 At the very least, if you plan on circulating the item, the following
 fields should be entered for new items:
 
--  2 - Source of classification
+-  :ref:`2 - Source of classification or shelving scheme <9522-classification-source-label>`
 
--  a - Permanent location
+-  :ref:`a - Home library <952a-homebranch-label>`
 
--  b - Current location
+-  :ref:`b - Current library <952b-holdingbranch-label>`
 
--  o - Full call number
+-  :ref:`o - Full call number <952o-callnumber-label>`
 
    -  If you'd like you can use the :ref:`cataloguing plugin <valuebuilder-label>` 'call number browser' (cn_browser.pl)
       for this field. If it's enabled you'll
@@ -773,27 +777,26 @@ fields should be entered for new items:
 
       |image1267|
 
--  p - Barcode
+-  :ref:`p - Barcode <952p-barcode-label>`
 
--  v - Cost, replacement price
+-  :ref:`v - Cost, replacement price <952v-replacement-cost-label>`
 
    -  This value will be charged to patrons when you mark an item they
       have checked out as 'Lost'
 
--  y - Koha item type
+-  :ref:`952$y - Koha item type <952y-item-type-label>`
 
 To make sure that these values are filled in you can mark them as
 mandatory in the :ref:`framework <marc-bibliographic-frameworks-label>` you're using and
 then they will appear in red with a 'required' label. The item will not
 save until the required fields are filled in.
 
-|image677|
+|requireditemfields|
 
-    **Note**
+.. Note::
 
-    To make item subfields required in a framework you'll want to
-    edit the 952 field in the :ref:`framework
-    editor <marc-bibliographic-frameworks-label>`.
+   To make item subfields required in a framework, edit the 952 field in the 
+   :ref:`framework editor <marc-bibliographic-frameworks-label>`.
 
 You can add a new authorized value directly from the add and edit item screen for any fields that are linked 
 to authorized value categories such as Shelving location (subfield$c) or Collection code (subfield$8).  
@@ -816,30 +819,40 @@ to authorized value categories such as Shelving location (subfield$c) or Collect
 
 Below the add form there are 3 buttons for adding the item.
 
-|image678|
+|additembuttons|
 
 -  'Add item' will add just the one item
 
 -  'Add & duplicate' will add the item and fill in a new form with the
    same values for you to alter
 
--  'Add multiple items' will ask how many items and will then add that
+-  'Add multiple copies of this item' will ask how many copies and will then add that
    number of items adding +1 to the barcode so each barcode is unique
+
+   |addmultiplecopies|
+
+-  'Save as template' will save this item as an 
+   :ref:`item template <item-templates-label>` to reuse later.
+   
+   .. Warning::
+     
+      Saving as template will not save the item. It will only create the 
+      template.
 
 Your added items will appear above the add form once submitted
 
-|image679|
+|items|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: Items Editor).
+   You can customize the columns of this table in the 
+   :ref:`'Table settings'<column-settings-label>` section of the 
+   Administration module (table id: Items Editor).
 
 Your items will also appear below the bibliographic details on the bib
 record display.
 
-|image680|
+|items-withoutlabelprint|
 
 If the :ref:`SpineLabelShowPrintOnBibDetails <SpineLabelShowPrintOnBibDetails-label>` system preference is set to
 'Show', there will be a button to print a quick spine label next to each item.
@@ -850,7 +863,110 @@ You can also filter the contents of your holdings table by clicking the
 'Activate filters' links. This will show a row at the top where you can
 type in any column to filter the results in the table.
 
-|image682|
+|items-withoutlabelprint|
+
+.. _item-templates-label:
+
+Adding and using item templates
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You can create item templates to share and reuse in order to easily fill out 
+the new item form.
+
+.. Note::
+   
+   Anyone who has the edit\_items permission can create and share item templates, 
+   and delete their own templates.
+   
+   However, the manage\_item\_editor\_templates (or superlibrarian) permission 
+   is needed to manage item templates created by others.
+
+.. _item-templates-create-label:
+
+Creating a new item template
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To create an item template, 
+
+-  Go to :ref:`add a new item <adding-items-label>`
+
+-  Fill out the item form with the values you want to add to the template
+
+-  Instead of saving the item, click the 'Save as template' button
+
+   |saveitemtemplate|
+   
+-  Choose 'Save as new template'
+
+-  Enter a template name
+
+-  Choose if you want this template to be shared with all other catalogers 
+
+-  Click 'Save'
+
+.. _item-templates-update-label:
+
+Updating an existing template
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To edit an existing template, 
+
+-  Go to :ref:`add a new item <adding-items-label>`
+
+-  Choose the template to update at the top of the form
+
+   |applyitemtemplate|
+
+-  Click 'Apply template'
+
+-  Change the values as needed
+
+-  Click the 'Save as template' button.
+
+   |saveitemtemplate|
+   
+-  Choose the template to update
+
+-  Choose if you want this template to be shared with all other catalogers 
+
+-  Click 'Save'
+
+.. _item-templates-use-label:
+
+Using a template
+­­­'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To use a template,
+
+-  Go to :ref:`add a new item <adding-items-label>`
+
+-  Choose the template to update at the top of the form
+
+   |applyitemtemplate|
+
+-  Click 'Apply template'
+
+-  If checking 'For session', all new items will be based on this template, 
+   unless otherwise specified
+
+-  Change the values as needed
+
+-  Save the item
+
+.. _item-templates-delete-label:
+
+Deleting a template
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To delete a template,
+
+-  Go to :ref:`add a new item <adding-items-label>`
+
+-  Choose the template to delete at the top of the form
+
+   |applyitemtemplate|
+
+-  Click 'Delete template'
 
 .. _editing-items-label:
 
