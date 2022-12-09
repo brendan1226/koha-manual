@@ -875,11 +875,12 @@ the new item form.
 
 .. Note::
    
-   Anyone who has the edit\_items permission can create and share item templates, 
-   and delete their own templates.
+   Anyone who has the edit\_items :ref:`permission <patron-permissions-defined-label>` 
+   can create and share item templates, and delete their own templates.
    
-   However, the manage\_item\_editor\_templates (or superlibrarian) permission 
-   is needed to manage item templates created by others.
+   However, the manage\_item\_editor\_templates (or superlibrarian) 
+   :ref:`permission <patron-permissions-defined-label>` is needed to manage 
+   item templates created by others.
 
 .. _item-templates-create-label:
 
@@ -934,7 +935,7 @@ To edit an existing template,
 .. _item-templates-use-label:
 
 Using a template
-­­­'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 To use a template,
 
