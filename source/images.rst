@@ -547,6 +547,12 @@
 
 .. CATALOGING
 
+.. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
+				:alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
+
+.. |addtemplate| image:: images/cataloging/marcmodtemplates/addtemplate.png
+				:alt: Form to create a new template
+
 .. |additem| image:: images/cataloging/additem.png
 				:alt: Add item form
 
@@ -561,6 +567,15 @@
 
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
 				:alt: Form to export authority records
+
+.. |batchbibmod1| image:: images/cataloging/batchbibmod/batchbibmod1.png
+				:alt: Batch record modification form for bibliographic records, the tab 'Upload a file' is selected by default
+
+.. |batchbibmod2| image:: images/cataloging/batchbibmod/batchbibmod2.png
+				:alt: Batch record modification form for bibliographic records, the tab 'Select a list of records' is selected and a dropdown menu 'Select a list' is visible
+
+.. |batchbibmod3| image:: images/tools/batchbibmod/batchbibmod3.png
+				:alt: Batch record modification form for bibliographic records, the tab 'Enter a list of record numbers' is selected and there is a text box
 
 .. |batchdel| image:: images/cataloging/batchdelete/batchdel.png
 				:alt: Form to delete items in batches
@@ -661,6 +676,9 @@
 .. |managestagedrecords| image:: images/cataloging/marcimport/managestagedrecords.png
 				:alt: Options selected when staging the file
 
+.. |marcmodtemplates| image:: images/cataloging/marcmodtemplates/marcmodtemplates.png
+        :alt: List of currently available MARC modification templates
+
 .. |matchfound| image:: images/cataloging/marcimport/matchfound.png
 				:alt: The matching record is linked under match details and a comparison of the two records is available under diff 
 
@@ -703,17 +721,17 @@
 .. |newitem| image:: images/cataloging/newitem.png
 				:alt: The 'New' button in a detailed record is clicked and the mouse cursor is on the 'New item' option
 
-.. |requireditemfields| image:: images/cataloging/requireditemfields.png
-				:alt: Three item fields, x Non-public note, y - Koha item type (this one is required and displayed in red with 'Required' next to it), and z - Public note
-
-.. |saveitemtemplate| image:: images/cataloging/saveitemtemplate.png
-				:alt: Save item template form 
-
 .. |recordtype| image:: images/cataloging/marcimport/recordtype.png
 				:alt: Record type dropdown list: Bibliographic or Authority
 
 .. |reservoirresults| image:: images/cataloging/marcimport/reservoirresults.png
 				:alt: List of catalog records, followed by list of records in reservoir
+
+.. |requireditemfields| image:: images/cataloging/requireditemfields.png
+				:alt: Three item fields, x Non-public note, y - Koha item type (this one is required and displayed in red with 'Required' next to it), and z - Public note
+
+.. |saveitemtemplate| image:: images/cataloging/saveitemtemplate.png
+				:alt: Save item template form 
 
 .. |saveprofile| image:: images/cataloging/marcimport/saveprofile.png
 				:alt: Save profile section of the record staging tool
@@ -1610,7 +1628,6 @@
 .. |image290| image:: images/tools/patronphotos/uploadimagetool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
-.. |image303| image:: images/tools/batchbibmod/batchbibmod1.png
 .. |image304| image:: images/tools/autoitemmodage/savedrule.png
 .. |image305| image:: images/tools/autoitemmodage/addeditrules.png
 .. |image306| image:: images/tools/autoitemmodage/ruleform.png
@@ -1634,8 +1651,6 @@
 .. |image335| image:: images/tools/labelcreator/exportbatch.png
 .. |image336| image:: images/tools/labelcreator/savebatch.png
 .. |image337| image:: images/tools/quickspinelable.png
-.. |image338| image:: images/tools/marcmodtemplates/addtemplate.png
-				:alt: Form for creating a new template
 .. |image339| image:: images/tools/marcmodtemplates/ifexample.png
 				:alt: Add a new action form with the following options: Copy first field 090 a to field 952 o if field 952 o doesn't exist Description: Move call number to item record if there isn't one there already
 .. |image340| image:: images/tools/marcmodtemplates/regexexample.png
@@ -2283,11 +2298,8 @@
 .. |image1230| image:: images/tools/tagging/taggedtitles.png
 .. |image1231| image:: images/tools/batchrecorddel/batchrecorddelete1.png
 .. |image1232| image:: images/tools/batchrecorddel/summary.png
-.. |image1233| image:: images/tools/batchbibmod/recordstoedit.png
 .. |image1234| image:: images/tools/batchbibmod/marcpreview.png
 .. |image1235| image:: images/tools/autoitemmodage/newrule.png
-.. |image1237| image:: images/tools/marcmodtemplates/addaction.png
-				:alt: Add a new action box where the following values are chosen: Add new field(s) 942 c with value EBOOK Description: Add the biblio itemtype
 .. |image1238| image:: images/tools/marcmodtemplates/proxyurl.png
 				:alt: Add a new action form with the following options: Copy and replace all fields 856 u to field 856 u RegEx s/^/http://proxy=/ Description: Add proxy URL
 .. |image1239| image:: images/tools/uploadlocalimg/multiplecovers.png
@@ -2408,8 +2420,6 @@
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1435| image:: images/illrequests/viewillrequests1.png
 .. |image1436| image:: images/illrequests/viewillrequests2.png
-.. |image1440| image:: images/tools/batchbibmod/batchbibmod2.png
-.. |image1441| image:: images/tools/batchbibmod/batchbibmod3.png
 .. |image1442| image:: images/tools/batchrecorddel/batchrecorddelete2.png
 .. |image1443| image:: images/tools/batchrecorddel/batchrecorddelete3.png
 .. |image1444| image:: images/admin/accounting/debittypes.png
@@ -2465,8 +2475,6 @@
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
                :alt: Example of a report result of Orders by fund
-.. |image1501| image:: images/tools/marcmodtemplates/marcmodtemplates.png
-               :alt: List of currently available MARC modification templates
 .. |image1502| image:: images/tools/csvprofiles/addcsv-marc.png
 				:alt: Add new CSV profile form filled with MARC information
 .. |image1503| image:: images/tools/opacproblemreports/opacproblemreports.png

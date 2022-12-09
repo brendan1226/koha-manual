@@ -889,6 +889,54 @@ have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` and/or
 Choosing 'Upload image' will take you to the :ref:`Upload local cover
 image tool <upload-local-cover-image-label>`.
 
+.. _batch-record-modification-label:
+
+Batch record modification
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Batch record modification
+
+This tool is used to edit batches of bibliographic and authority records 
+using :ref:`MARC modification templates <marc-modification-templates-label>`. 
+Before visiting this tool you will need to set up at least one 
+:ref:`MARC modification template<marc-modification-templates-label>`.
+
+|batchbibmod1|
+
+-  Record type: choose whether you're editing bibliographic or authority records
+
+-  Enter the biblionumbers or authids of records to be edited, in one of three 
+   ways
+
+   -  Upload a file of biblionumbers or authids
+
+   -  Use a :ref:`list <lists-label>`;
+
+      |batchbibmod2|
+
+   -  Or enter the numbers (one per line) in the box provided.
+
+      |batchbibmod3|
+
+-  MARC modification template: finally choose the MARC modification template 
+   to use to edit these records.
+
+Once you've entered your criteria click 'Continue'
+
+|image1233|
+
+You will be presented with a list of records that will be edited. Next
+to each one is a checkbox so you can uncheck any items you would rather
+not edit at this time.
+
+Clicking 'Preview MARC' will allow you to see what edits will be made when
+you finalize the edit.
+
+|image1234|
+
+Once you're sure everything is the way you want you can click the
+'Modify selected records' button and your records will be modified.
+
 .. _duplicating-records-label:
 
 Duplicating records
