@@ -3,12 +3,12 @@
 .. _opac-label:
 
 OPAC
-====
+===============================================================================
 
 .. _search-results-opac-label:
 
 Search results
----------------------------------------
+-------------------------------------------------------------------------------
 
 To search the OPAC you can either choose to enter your search words in
 the box at the top of the OPAC or click on the 'Advanced search' link to
@@ -16,59 +16,62 @@ perform a more detailed search.
 
 |searchboxopac|
 
-For more on searching check the '`Searching <#searching>`__' chapter in
-this manual.
+.. Note:: 
+   
+   For more on searching check the :ref:`Searching<searching-label>` chapter in
+   this manual.
 
 .. _results-overview-label:
 
 Results overview
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-After performing a search the number of results found for your search
-will appear above the results
+|opacsearchresults|
 
-|image938|
+After performing a search, the number of results found for the search
+will appear above the results.
 
-By default your search results will be sorted based on your
+By default, the search results are sorted based on the
 :ref:`OPACdefaultSortField and OPACdefaultSortOrder <opacdefaultsortfield-and-opacdefaultsortorder-label>`
-system preference values. To change this you can choose another sorting
-method from the pull down on the right.
+system preference values. To change the sort order of these results, you can 
+choose another sorting method from the drop-down menu on the right.
 
-|image939|
+|sortingresults|
 
-Under each title on your results list a series of values from your
-leader will appear. It is important to note that this has nothing to do
-with the item types or collection codes you have applied to your
-records, this data is all pulled from your fixed fields. This can be
-turned on or off with the
-:ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` system preference.
+Under each title in the results list, there will be a series of values from the 
+record's leader (field 000). 
 
-|image940|
+|opacsearchresultsingle|
 
-Below each title you will see the availability for the items attached to
-the record.
+.. Note:: 
+  
+   These values have nothing to do with the item types or collection codes you 
+   have applied to your records or items. This data is all pulled from the 
+   record's control fields.
+   
+   This can be turned on or off with the
+   :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` system preference.
 
-    **Note**
+Below each title, there will be the availability for the items attached to the 
+record.
 
-    Even if you filtered on one library location all locations that hold
-    the item will appear on the search results.
+.. Note::
 
-    **Important**
+   Even if you filtered on one library location, all locations that hold
+   the item will appear on the search results.
 
-    An item's hold status doesn't not affect whether or not the item is
-    'available' until the item is in 'waiting' status. Items with
-    on-shelf holds will show as available until a librarian has pulled
-    them from the shelf and checked the item in make it show 'waiting'.
+.. Warning::
 
-|image941|
+   An item's hold status does not affect whether or not the item is
+   'available' until the item is in 'waiting' status. Items with
+   on-shelf holds will show as available until a staff member has pulled
+   them from the shelf and checked the item in make it show 'waiting'.
 
-If you have turned on :ref:`Enhanced content system preferences <enhanced-content-system-preferences-label>`
-preferences you may have book jackets on your search results.
+If any :ref:`enhanced content system preferences <enhanced-content-system-preferences-label>`
+are turned on, there may be cover images next to the search results.
 
-|image942|
-
-If you have set your :ref:`Did you mean? <did-you-mean?-label>` options you will
-see a yellow bar across the top of your results will other related
+If :ref:`Did you mean? <did-you-mean?-label>` options are set, there will be a
+yellow bar across the top of your results will other related
 searches.
 
 |image943|
@@ -109,7 +112,7 @@ clicking the RSS icon in your address bar or next to the number of
 results. To learn more about what RSS feeds are check out `this tutorial
 video <http://www.youtube.com/watch?v=0klgLsSxGsU>`__.
 
-|image945|
+|opacsearchresults|
 
 Subscribing to search results as RSS feeds will allow you to see when a
 new item is added to the catalog in your area of interest.
