@@ -605,13 +605,13 @@
 				:alt: Details of the batch item modification, with the details of the modified items
 
 .. |batchrecorddelete1| image:: images/cataloging/batchrecorddel/batchrecorddelete1.png
-				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Upload file' tab is selected for the records source 
+				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Upload file' tab is selected for the records source
 
 .. |batchrecorddelete2| image:: images/cataloging/batchrecorddel/batchrecorddelete2.png
-				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Select a list of records' tab is selected for the records source 
+				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Select a list of records' tab is selected for the records source
 
 .. |batchrecorddelete3| image:: images/cataloging/batchrecorddel/batchrecorddelete3.png
-				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Enter a list of record numbers' tab is selected for the records source 
+				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Enter a list of record numbers' tab is selected for the records source
 
 .. |batchrecorddeletesummary| image:: images/cataloging/batchrecorddel/batchrecorddeletesummary.png
 				:alt: A table with all the records that will be deleted, also shown in the table are the number of items, holds, current checkouts, and subscriptions attached to each record. Records with current checkouts are highlighted to indicate they cannot be deleted.
