@@ -1765,55 +1765,6 @@ If a record you want to delete can't be deleted it will be highlighted.
 Check the records you want to delete and click the 'Delete selected
 records' button to finish the process.
 
-.. _batch-record-modification-label:
-
-Batch record modification
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
--  *Get there:* More > Tools > Catalog > Batch record modification
-
-This tool will allow you to edit batches of bibliographic and
-authority records using :ref:`MARC modification
-templates <marc-modification-templates-label>`. Before visiting this tool you will
-want to set up at least one MARC modification template.
-
-When you visit the tool it will ask you:
-
--  Choose whether you're editing bibliographic or authority records
-
--  Enter the biblionumbers or authids
-
-   -  You can upload a file of these numbers;
-
-      |image303|
-
-   -  You can use a :ref:`list <lists-label>`;
-
-      |image1440|
-
-   -  Or enter the numbers (one per line) in the box provided.
-
-      |image1441|
-
--  Finally choose the MARC modification template you'd like to use to
-   edit these records.
-
-Once you've entered your criteria click 'Continue'
-
-|image1233|
-
-You will be presented with a list of records that will be edited. Next
-to each one is a checkbox so you can uncheck any items you would rather
-not edit at this time.
-
-Clicking 'Preview MARC' will allow you to see what edits will be made when
-you finalize the edit.
-
-|image1234|
-
-Once you're sure everything is the way you want you can click the
-'Modify selected records' button and your records will be modified.
-
 .. _automatic-item-modifications-by-age-label:
 
 Automatic item modifications by age

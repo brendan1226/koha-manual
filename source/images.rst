@@ -589,6 +589,9 @@
 .. |batchitem| image:: images/cataloging/batchmod/batchitem.png
 				:alt: Form to edit items in batches
 
+.. |batchitemcolumns| image:: images/cataloging/batchmod/batchitemcolumns.png
+				:alt: Table of items to be edited in a batch
+
 .. |batchmod_regex| image:: images/cataloging/batchmod/batchmod_regex.png
 				:alt: Call number item subfield being edited with a regex substitution
 
@@ -600,6 +603,21 @@
 
 .. |batchmodresults| image:: images/cataloging/batchmod/batchmodresults.png
 				:alt: Details of the batch item modification, with the details of the modified items
+
+.. |batchrecorddelete1| image:: images/cataloging/batchrecorddel/batchrecorddelete1.png
+				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Upload file' tab is selected for the records source 
+
+.. |batchrecorddelete2| image:: images/cataloging/batchrecorddel/batchrecorddelete2.png
+				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Select a list of records' tab is selected for the records source 
+
+.. |batchrecorddelete3| image:: images/cataloging/batchrecorddel/batchrecorddelete3.png
+				:alt: Batch record deletion tool, record type is set to bibliographic, and the 'Enter a list of record numbers' tab is selected for the records source 
+
+.. |batchrecorddeletesummary| image:: images/cataloging/batchrecorddel/batchrecorddeletesummary.png
+				:alt: A table with all the records that will be deleted, also shown in the table are the number of items, holds, current checkouts, and subscriptions attached to each record. Records with current checkouts are highlighted to indicate they cannot be deleted.
+
+.. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
+				:alt: Form to export bibliographic records
 
 .. |catalogingform| image:: images/cataloging/catalogingform.png
 				:alt: Basic cataloging form
@@ -616,6 +634,12 @@
 .. |confirmbatchdel| image:: images/cataloging/batchdelete/confirmbatchdel.png
 				:alt: Details of the items to be deleted
 
+.. |deleteitemsinbatch| image:: images/cataloging/deleteitemsinbatch.png
+				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
+
+.. |deleterecord| image:: images/cataloging/deleterecord.png
+				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option
+
 .. |detailsstagingjob| image:: images/cataloging/marcimport/detailsstagingjob.png
 				:alt: Details of record staging background job
 
@@ -628,20 +652,14 @@
 .. |encoding| image:: images/cataloging/marcimport/encoding.png
 				:alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
 
-.. |deleteitemsinbatch| image:: images/cataloging/deleteitemsinbatch.png
-				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
-
-.. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
-				:alt: Form to export bibliographic records
-
 .. |format| image:: images/cataloging/marcimport/format.png
 				:alt: Dropdown list of available formats: MARC or MARCXML
 
 .. |generateshelflist| image:: images/cataloging/inventory/generateshelflist.png
 				:alt: The inventory form, the sections Item location filters, Optional filters for inventory lists or comparing barcodes, and Additional options
 
-.. |batchitemcolumns| image:: images/cataloging/batchmod/batchitemcolumns.png
-				:alt: Table of items to be edited in a batch
+.. |ifexample| image:: images/cataloging/marcmodtemplates/ifexample.png
+				:alt: Add a new action form with the following options: Copy first field 090 a to field 952 o if field 952 o doesn't exist Description: Move call number to item record if there isn't one there already
 
 .. |importbarcodes| image:: images/cataloging/inventory/importbarcodes.png
 				:alt: The inventory form, the sections Use a barcode file, Or scan items one by one, and Parameters
@@ -721,8 +739,20 @@
 .. |newitem| image:: images/cataloging/newitem.png
 				:alt: The 'New' button in a detailed record is clicked and the mouse cursor is on the 'New item' option
 
+.. |nodeleterecord| image:: images/cataloging/nodeleterecord.png
+				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying '1 item(s) are attached to this record. You must delete all items before deleting this record'.
+
+.. |proxyurl| image:: images/cataloging/marcmodtemplates/proxyurl.png
+				:alt: Add a new action form with the following options: Copy and replace all fields 856 u to field 856 u RegEx s/^/http://proxy=/ Description: Add proxy URL
+
+.. |recordstoedit| image:: images/cataloging/batchbibmod/recordstoedit.png
+				:alt: Table of records to be edited
+
 .. |recordtype| image:: images/cataloging/marcimport/recordtype.png
 				:alt: Record type dropdown list: Bibliographic or Authority
+
+.. |regexexample| image:: images/cataloging/marcmodtemplates/regexexample.png
+				:alt: Add a new action form with the following options: Copy and replace every field 020 c to field 020 c RegEx s/\$// if field 020 c matches m/^\$// RegEx Description: Remove $ (dollar sign) from 020$c fields
 
 .. |reservoirresults| image:: images/cataloging/marcimport/reservoirresults.png
 				:alt: List of catalog records, followed by list of records in reservoir
@@ -771,6 +801,9 @@
 
 .. |uploaditemcoverimage| image:: images/cataloging/uploaditemcoverimage.png
 				:alt: Upload a cover image for an item from Edit button
+
+.. |viewactions| image:: images/cataloging/marcmodtemplates/viewactions.png
+				:alt: List of all actions in a template
 
 .. CIRCULATION
 
@@ -1651,12 +1684,6 @@
 .. |image335| image:: images/tools/labelcreator/exportbatch.png
 .. |image336| image:: images/tools/labelcreator/savebatch.png
 .. |image337| image:: images/tools/quickspinelable.png
-.. |image339| image:: images/tools/marcmodtemplates/ifexample.png
-				:alt: Add a new action form with the following options: Copy first field 090 a to field 952 o if field 952 o doesn't exist Description: Move call number to item record if there isn't one there already
-.. |image340| image:: images/tools/marcmodtemplates/regexexample.png
-				:alt: Add a new action form with the following options: Copy and replace every field 020 c to field 020 c RegEx s/\$// if field 020 c matches m/^\$// RegEx Description: Remove $ (dollar sign) from 020$c fields
-.. |image341| image:: images/tools/marcmodtemplates/viewactions.png
-				:alt: List of all actions in a template
 .. |image363| image:: images/tools/uploadlocalimg/uploadsingle.png
 .. |image364| image:: images/tools/uploadlocalimg/bibnumurl.png
 .. |image365| image:: images/tools/uploadlocalimg/bibnummarc.png
@@ -1940,8 +1967,6 @@
 .. |image669| image:: images/lists/mergereportvalues.png
 .. |image670| image:: images/lists/mergeblankreport.png
 .. |image671| image:: images/lists/mergereport.png
-.. |image672| image:: images/cataloging/deleterecord.png
-.. |image673| image:: images/cataloging/nodeleterecord.png
 .. |image674| image:: images/cataloging/catalogsearch.png
 .. |image683| image:: images/cataloging/edititem.png
 .. |image684| image:: images/cataloging/edititemlink.png
@@ -2296,12 +2321,8 @@
 .. |image1228| image:: images/tools/patroncards/batchsummary.png
 .. |image1229| image:: images/tools/patroncards/export.png
 .. |image1230| image:: images/tools/tagging/taggedtitles.png
-.. |image1231| image:: images/tools/batchrecorddel/batchrecorddelete1.png
-.. |image1232| image:: images/tools/batchrecorddel/summary.png
 .. |image1234| image:: images/tools/batchbibmod/marcpreview.png
 .. |image1235| image:: images/tools/autoitemmodage/newrule.png
-.. |image1238| image:: images/tools/marcmodtemplates/proxyurl.png
-				:alt: Add a new action form with the following options: Copy and replace all fields 856 u to field 856 u RegEx s/^/http://proxy=/ Description: Add proxy URL
 .. |image1239| image:: images/tools/uploadlocalimg/multiplecovers.png
 .. |image1242| image:: images/tools/upload/uploadtemp.png
 .. |image1243| image:: images/tools/upload/upload.png
@@ -2420,8 +2441,6 @@
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1435| image:: images/illrequests/viewillrequests1.png
 .. |image1436| image:: images/illrequests/viewillrequests2.png
-.. |image1442| image:: images/tools/batchrecorddel/batchrecorddelete2.png
-.. |image1443| image:: images/tools/batchrecorddel/batchrecorddelete3.png
 .. |image1444| image:: images/admin/accounting/debittypes.png
 .. |image1445| image:: images/admin/accounting/alldebittypes.png
 .. |image1446| image:: images/admin/accounting/newdebittype.png

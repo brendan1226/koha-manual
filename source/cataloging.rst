@@ -923,19 +923,214 @@ Before visiting this tool you will need to set up at least one
 
 Once you've entered your criteria click 'Continue'
 
-|image1233|
+|recordstoedit|
 
-You will be presented with a list of records that will be edited. Next
-to each one is a checkbox so you can uncheck any items you would rather
+You will be presented with the list of records that will be edited. Next
+to each one is a checkbox so you can uncheck any records you would rather
 not edit at this time.
 
 Clicking 'Preview MARC' will allow you to see what edits will be made when
 you finalize the edit.
 
+.. Image to be redone when bug 32160 is fixed.
+
 |image1234|
 
 Once you're sure everything is the way you want you can click the
 'Modify selected records' button and your records will be modified.
+
+.. _marc-modification-templates-label:
+
+MARC modification templates
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The MARC modification templates system gives Koha users the power to
+make alterations to MARC records automatically while :ref:`staging MARC
+records for import <stage-marc-records-for-import-label>`
+or :ref:`making batch record modifications <batch-record-modification-label>`.
+
+This tool is useful for altering MARC records from various vendors or sources.
+The system essentially allows one to create a basic script using actions to
+copy, move, add, update and delete fields.
+
+|marcmodtemplates|
+
+Click on 'New template' (a template can be made up of one or more actions),
+enter a name and click 'Submit'.
+
+Optionally, you can copy an existing template by choosing the template to copy
+in the 'Duplicate a template' drop-down menu.
+
+|addtemplate|
+
+Next, you can add actions to the template. Click on 'New action'.
+
+A 'Add a new action' box will appear that you can use to specify what exactly
+you want to do.
+
+For example if you're loading in a batch of files from your EBook vendor
+you might want to add the biblio item type of EBOOK to 942$c.
+
+|addaction|
+
+-  Choose 'Add new'
+
+-  Enter the field 942 and subfield c
+
+-  Enter the value of 'EBOOK' (or whatever your ebook item type code is)
+
+-  Provide a description so you can identify this action later
+
+-  Click 'Add action'
+
+.. Note::
+
+   If you wish to update the values in an existing field choose the option
+   'Update existing or add new'. This will update existing values where found
+   and add a new field if one doesn't exist.
+
+Each action can also have an optional condition to check the value or
+existence of another field. For example you might want to add the call
+number to the item record if it's not already there.
+
+.. Note::
+
+   Editing item fields only works when using the template when
+   :ref:`staging records <stage-marc-records-for-import-label>`.
+   Once records are in Koha, the item is 'separated' from the record and can
+   only be edited using the
+   :ref:`batch item modification tool <batch-item-modification-label>`
+
+|ifexample|
+
+-  Choose 'Copy'
+
+-  Decide if you want to copy the first occurrence or all occurrence of
+   the field
+
+-  Enter the field 090 (or other bibliographic call number field) and subfield
+   a to copy
+
+-  Enter the 952 field and o subfield to copy to
+
+-  Choose 'if'
+
+-  Enter the 952 field and o subfield
+
+-  Choose "doesn't exist"
+
+-  Provide a description so you can identify this action later
+
+-  Click 'Add action'
+
+The move, copy, and copy and replace actions support regular expressions, which
+can be used to automatically modify field values during the copy or move. An
+example would be to strip out the '$' character in field 020$c.
+
+|regexexample|
+
+-  Choose 'Copy and replace'
+
+-  Decide if you want to copy the first occurrence or all occurrences of
+   the field
+
+-  Enter the field 020 and subfield c to copy
+
+-  Enter the 020 field and c subfield to copy to
+
+-  Check the 'RegEx' box and enter your regular expression (in this case
+   s/\\$// )
+
+-  Choose 'if'
+
+-  Enter the 020 field and c subfield
+
+-  Choose "matches"
+
+-  Check the 'RegEx' box and enter your regular expression (in this case
+   m/^\\$/ )
+
+-  Provide a description so you can identify this action later
+
+-  Click 'Add action'
+
+.. Note::
+
+   The value for an update can include variables that change each time
+   the template is used. Currently, the system supports two variables,
+   \_\_BRANCHCODE\_\_ which is replaced with the branchcode of the
+   library currently using the template, and \_\_CURRENTDATE\_\_ which
+   is replaced with the current date in ISO format ( YYYY-MM-DD ).
+
+You could also use regular expressions to add your library's proxy URL
+in front of links in your MARC record.
+
+|proxyurl|
+
+-  Choose 'Copy and replace'
+
+-  Decide if you want to copy the first occurrence or all occurrences of
+   the field
+
+-  Enter the field 856 and subfield u to copy
+
+-  Enter the 856 field and u subfield to copy to
+
+-  Check the 'RegEx' box and enter your regular expression (in this case
+   s/^/PROXY\_URL/ )
+
+-  Provide a description so you can identify this action later
+
+-  Click 'Add action'
+
+When choosing between 'Copy' and 'Copy and replace' keep the following
+example in mind:
+
+::
+
+    245 _aThe art of computer programming _cDonald E. Knuth.
+    300 _aA_exists _bB_exists
+
+If we apply action (a) Copy the whole field 245 to 300, we get:
+
+::
+
+    245 _aThe art of computer programming _cDonald E. Knuth.
+    300 _aA_exists _bB_exists
+    300 _aThe art of computer programming _cDonald E. Knuth.
+
+If we apply action (b) Copy the subfield 245$a to 300$a, we get:
+
+::
+
+    245 _aThe art of computer programming _cDonald E. Knuth.
+    300 _aThe art of computer programming _bB_exists
+
+Once your actions are saved you can view them at the top of the screen.
+Actions can be moved around using the arrows to the left of them.
+
+|viewactions|
+
+Actions will be done in the order they appear. Depending on your actions
+the order may be very important. For example you don't want to delete a field
+before you copy it to another field. You can use the arrows to move
+actions up or down the list
+
+-  The up arrow will move the action up one position
+
+-  The up arrow with a line at the top will move the action to the first position
+
+-  The down arrow with a line at the bottom will move the action to the last 
+   position
+
+-  The down arrow will move the action down one position
+
+Once your template is saved you will be able to pick it when using the
+:ref:`Stage MARC records for import <stage-marc-records-for-import-label>` tool
+or when using the :ref:`batch record modification <batch-record-modification-label>`
+tool.
+
+|templatechoice|
 
 .. _duplicating-records-label:
 
@@ -1068,18 +1263,61 @@ be deleted.
 .. _deleting-records-label:
 
 Deleting records
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To delete a bibliographic record simply choose the 'Edit' button and
-select 'Delete record'
+To delete a bibliographic record, click the 'Edit' button and choose 'Delete
+record'.
 
-|image672|
+|deleterecord|
 
 Bibliographic records can only be deleted once all items have been
 deleted. If you try to delete a bibliographic record with items still
-attached you will see that the delete option is grayed out.
+attached you will see that the delete option is grayed out. (See the
+:ref:`Deleting items section of this manual <deleting-items-label>` to learn
+how to delete items.)
 
-|image673|
+|nodeleterecord|
+
+.. _batch-record-deletion-label:
+
+Batch deleting records
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Batch record deletion
+
+This tool will take a batch of record numbers for either bibliographic
+records or authority records and delete all those records and any items attached
+to them in a batch.
+
+First, you need to tell the tool if you're deleting bibliographic or
+authority records.
+
+Next, you can:
+
+  -  load a file with biblionumbers or authids;
+
+     |batchrecorddelete1|
+
+  -  use a :ref:`list <lists-label>`;
+
+     |batchrecorddelete2|
+
+  -  or enter the list of numbers in the box provided.
+
+     |batchrecorddelete3|
+
+Once you submit the form you will be presented with a summary of the records
+you are trying to delete.
+
+|batchrecorddeletesummary|
+
+If a record you want to delete can't be deleted, it will be highlighted.
+
+Check the records you want to delete and click the 'Delete selected
+records' button to finish the process.
+
+You can also use the links at the top of the table to select only the records
+without items, holds, or subscriptions.
 
 .. _item-records-label:
 
