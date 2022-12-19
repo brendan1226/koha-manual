@@ -1737,6 +1737,98 @@ modification will only be done on 20 results. If you have more results that you
 want to edit in a batch, make sure to change the number of results per page 
 before choosing the batch operation.
 
+.. _automatic-item-modifications-by-age-label:
+
+Automatic item editing by age
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Automatic item modifications by age
+
+This tool allows you to update item specific fields when an item reaches a
+certain age.
+
+.. Note::
+
+   Staff need the items\_batchmod permission to access this tool.
+
+.. Note::
+
+   The settings in this tool will be acted upon by the :ref:`corresponding
+   cron job <cron-automatic-item-update-label>`.
+
+If you haven't created any rules, you will see the option to 'Add rules'
+on the page. Click this button to create rules.
+
+|newrule|
+
+If you have rules already there will be a button that reads 'Edit
+rules'. To create a new rule click the 'Edit rules' button at the top of
+the page.
+
+|savedrule|
+
+You will be brought to a page where you can edit existing rules or
+create a new rule.
+
+|addeditrules|
+
+Click 'Add rule'.
+
+|ruleform|
+
+Fill out the form that appears to set the new rule:
+
+-  Age in days: the age in days at which the item will update
+
+-  Age field: the field on which the age is based
+
+   -  items.dateaccessioned (default): date of acquisition of the item; in
+      MARC21, it is normally mapped to :ref:`952$d <952d-date-acquired-label>`
+
+   -  items.replacementpricedate: date the replacement price is effective from;
+      in MARC21, it is normally mapped to :ref:`952$w <952w-replacement-price-date-label>`
+
+   -  items.datelastborrowed: date the item was last checked out; in MARC21, it
+      is normally mapped to :ref:`952$s <952s-date-last-checked-out-label>` (not
+      editable manually)
+
+   -  items.datelastseen: date of the last transaction made on the item; in
+      MARC21, it is normally mapped to :ref:`952$r <952r-date-last-seen-label>`
+      (not editable manually)
+
+   -  items.damaged\_on: date on which the
+      :ref:`damaged status <9524-damaged-status-label>` was set (not editable
+      manually)
+
+   -  items.lost\_on: date on which the
+      :ref:`lost status <9521-lost-status-label>` was set (not editable
+      manually)
+
+   -  items.withdrawn\_on: date on which the
+      :ref:`withdrawn status <9520-withdrawn-status-label>` was set (not
+      editable manually)
+
+-  Conditions: what criteria is needed to trigger the update
+
+   -  Choose the field to check from the dropdown menu
+
+   -  Enter the value the field should have to trigger the update
+
+   -  If you need more than one condition, click 'Add a condition'
+
+-  Substitutions: what changes are made when the script runs
+
+   -  Choose the field to change from the dropdown menu
+
+   -  Enter the value the field should have after the update
+
+   -  If you need to do more than one change, click 'Add a substitution'
+
+Once you're done, click the 'Save' button to save the rule and go back to the
+main page, or click 'Add rule' again to add another rule.
+
+|savedrule|
+
 .. _item-information-label:
 
 Item information

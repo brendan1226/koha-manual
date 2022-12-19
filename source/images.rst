@@ -550,6 +550,9 @@
 .. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
 				:alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
 
+.. |addeditrules| image:: images/cataloging/autoitemmodage/addeditrules.png
+				:alt: Automatic item modifications by age tool page, buttons at the top of the page are 'add rule', 'save', and 'cancel', there is a message 'there are no rules defined'.
+
 .. |addtemplate| image:: images/cataloging/marcmodtemplates/addtemplate.png
 				:alt: Form to create a new template
 
@@ -739,6 +742,9 @@
 .. |newitem| image:: images/cataloging/newitem.png
 				:alt: The 'New' button in a detailed record is clicked and the mouse cursor is on the 'New item' option
 
+.. |newrule| image:: images/cataloging/autoitemmodage/newrule.png
+				:alt: Automatic item modifications by age tool page, there is a 'add rules' button and a message 'there are no rules defined'.
+
 .. |nodeleterecord| image:: images/cataloging/nodeleterecord.png
 				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying '1 item(s) are attached to this record. You must delete all items before deleting this record'.
 
@@ -759,6 +765,12 @@
 
 .. |requireditemfields| image:: images/cataloging/requireditemfields.png
 				:alt: Three item fields, x Non-public note, y - Koha item type (this one is required and displayed in red with 'Required' next to it), and z - Public note
+
+.. |ruleform| image:: images/cataloging/autoitemmodage/ruleform.png
+				:alt: Form to add a new rule for automatic item modification by age
+
+.. |savedrule| image:: images/cataloging/autoitemmodage/savedrule.png
+				:alt: Table with existing automatic item modification by age rules
 
 .. |saveitemtemplate| image:: images/cataloging/saveitemtemplate.png
 				:alt: Save item template form 
@@ -1664,10 +1676,6 @@
 .. |image290| image:: images/tools/patronphotos/uploadimagetool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
-.. |image304| image:: images/tools/autoitemmodage/savedrule.png
-.. |image305| image:: images/tools/autoitemmodage/addeditrules.png
-.. |image306| image:: images/tools/autoitemmodage/ruleform.png
-.. |image307| image:: images/tools/autoitemmodage/savedrule.png
 .. |image318| image:: images/tools/labelcreator/newtemplate.png
 .. |image319| image:: images/tools/labelcreator/labelform.png
 .. |image320| image:: images/tools/patroncards/units.png
@@ -2325,7 +2333,6 @@
 .. |image1229| image:: images/tools/patroncards/export.png
 .. |image1230| image:: images/tools/tagging/taggedtitles.png
 .. |image1234| image:: images/cataloging/batchbibmod/marcpreview.png
-.. |image1235| image:: images/tools/autoitemmodage/newrule.png
 .. |image1239| image:: images/tools/uploadlocalimg/multiplecovers.png
 .. |image1242| image:: images/tools/upload/uploadtemp.png
 .. |image1243| image:: images/tools/upload/upload.png
