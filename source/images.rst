@@ -574,7 +574,7 @@
 .. |batchbibmod2| image:: images/cataloging/batchbibmod/batchbibmod2.png
 				:alt: Batch record modification form for bibliographic records, the tab 'Select a list of records' is selected and a dropdown menu 'Select a list' is visible
 
-.. |batchbibmod3| image:: images/tools/batchbibmod/batchbibmod3.png
+.. |batchbibmod3| image:: images/cataloging/batchbibmod/batchbibmod3.png
 				:alt: Batch record modification form for bibliographic records, the tab 'Enter a list of record numbers' is selected and there is a text box
 
 .. |batchdel| image:: images/cataloging/batchdelete/batchdel.png
@@ -1155,6 +1155,9 @@
 
 .. |batchitemmodificationwithreportresults| image:: images/reports/batchitemmodificationwithreportresults.png
 				:alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item modification' is selected
+
+.. |lostitemsresult| image:: images/reports/lostitemsresult.png
+				:alt: Results of lost item report
 
 .. |runtimeparameterex1| image:: images/reports/runtimeparameterex1.png
 				:alt: When running the report, the user is asked to choose a library from a drop-down menu and enter a surname in an input text field
@@ -2321,7 +2324,7 @@
 .. |image1228| image:: images/tools/patroncards/batchsummary.png
 .. |image1229| image:: images/tools/patroncards/export.png
 .. |image1230| image:: images/tools/tagging/taggedtitles.png
-.. |image1234| image:: images/tools/batchbibmod/marcpreview.png
+.. |image1234| image:: images/cataloging/batchbibmod/marcpreview.png
 .. |image1235| image:: images/tools/autoitemmodage/newrule.png
 .. |image1239| image:: images/tools/uploadlocalimg/multiplecovers.png
 .. |image1242| image:: images/tools/upload/uploadtemp.png

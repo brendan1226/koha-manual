@@ -774,7 +774,7 @@ marked as Lost within the system
 
 Once you have chosen parameters, you will see the corresponding list of items.
 
-|image1501|
+|lostitemsresult|
 
      **Note**
 

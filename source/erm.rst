@@ -41,7 +41,7 @@ Set up
 Before you start to create new Agreement records, ensure your staff
 users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
 have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also,
-ensure you have reviewed the :ref:`ERM system preferences <e-resource-management-label>`.
+ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 Create an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
