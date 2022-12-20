@@ -363,35 +363,6 @@ Description:
     The :ref:`finesMode <finesMode-label>` system preference must be set to 'Calculate and charge' 
     in order for this system preference to have any effect.
 
-.. _cumulativerestrictionperiods-label:
-
-CumulativeRestrictionPeriods
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: \_\_\_ the restriction periods.
-
-Default: Don't cumulate
-
-Values:
-
--  Don't cumulate
-
--  Cumulate
-
-Description:
-
--  This system preference controls whether or not
-   :ref:`restriction<patron-restrictions-label>` periods should be served
-   concurrently or consecutively.
-
--  If set to "Don't cumulate", the patron will be restricted only for the
-   longest period. (For example, if a patron has a restriction of 10 days and
-   another restriction of 15 days, they will be restricted for 15 days.)
-
--  If set to "Cumulate", the patron will be restricted for the sum of all the
-   restriction period. (For example, if a patron has a restriction of 10 days 
-   and another restriction of 15 days, they will be restricted for 25 days.)
-
 .. _hidepersonalpatrondetailoncirculation-label:
 
 HidePersonalPatronDetailOnCirculation
@@ -1015,30 +986,6 @@ Description:
    marked as a holding location) or returned. Setting it to "Do" will
    ensure that items checked in at a branch other than their home branch
    will be sent to that home branch.
-
-.. _autoremoveoverduesrestrictions-label:
-
-AutoRemoveOverduesRestrictions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Do not
-
-Asks: \_\_\_ allow OVERDUES restrictions triggered by sent notices to be
-cleared automatically when all overdue items are returned by a patron.
-
-Values:
-
--  Do
-
--  Do not
-
-Description:
-
--  Using the :ref:`Overdue Notice/Status Triggers <overdue-notice/status-triggers-label>` you
-   can restrict patrons after they receive an overdue notice. This
-   preference lets you define whether Koha will automatically remove
-   that restriction once the overdue items in question are returned or
-   not.
 
 .. _autoreturncheckedoutitems-label:
 
@@ -1818,28 +1765,6 @@ Description:
    library. If it's set to Don't include then Koha will ignore all
    rental charges when figuring out if the patron owes too much money to
    checkout additional materials.
-
-.. _restrictionblockrenewing-label:
-
-RestrictionBlockRenewing
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Allow
-
-Asks: If patron is restricted, \_\_\_ renewing of items from the staff
-interface and via the 
-:ref:`misc/cronjobs/automatic_renewals.pl <cron-automatic-renewal-label>`
-cronjob.
-
-Values:
-
-- Allow
-- Block
-
-Description:
-
-- This preference affects all forms of renewals made from the staff 
-  interface and the automatic renewals cron job. 
 
 .. _returnbeforeexpiry-label:
 
@@ -4020,6 +3945,105 @@ Description:
 
 -  You can configure which ILL notices should be sent to staff.  More details can be found 
    in the :ref:`ILL email notifications <ILL-email-notification-label>` section.
+
+.. _patron-restrictions-label:
+
+Patron restrictions
+~~~~~~~~~~~~~~~~~~~
+
+.. _autoremoveoverduesrestrictions-label:
+
+AutoRemoveOverduesRestrictions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Default: Do not
+
+Asks: \_\_\_ allow OVERDUES restrictions triggered by sent notices to be
+cleared automatically when all overdue items are returned by a patron.
+
+Values:
+
+-  Do
+
+-  Do not
+
+Description:
+
+-  Using the :ref:`Overdue Notice/Status Triggers <overdue-notice/status-triggers-label>` you
+   can restrict patrons after they receive an overdue notice. This
+   preference lets you define whether Koha will automatically remove
+   that restriction once the overdue items in question are returned or
+   not.
+
+.. _cumulativerestrictionperiods-label:
+
+CumulativeRestrictionPeriods
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the restriction periods.
+
+Default: Don't cumulate
+
+Values:
+
+-  Don't cumulate
+
+-  Cumulate
+
+Description:
+
+-  This system preference controls whether or not
+   :ref:`restriction<patron-restrictions-label>` periods should be served
+   concurrently or consecutively.
+
+-  If set to "Don't cumulate", the patron will be restricted only for the
+   longest period. (For example, if a patron has a restriction of 10 days and
+   another restriction of 15 days, they will be restricted for 15 days.)
+
+-  If set to "Cumulate", the patron will be restricted for the sum of all the
+   restriction period. (For example, if a patron has a restriction of 10 days 
+   and another restriction of 15 days, they will be restricted for 25 days.)
+
+.. _patronrestrictiontypes-label:
+
+PatronRestrictionTypes
+^^^^^^^^^^^^^^^^^^^^^^
+
+Default: Don't allow
+
+Asks: \_\_\_ the type of patron restriction to be specified when applying manually. 
+
+Values:
+
+- Allow
+- Don't allow
+
+Description:
+
+- This preference allows staff the ability to pick a restriction type when adding a 
+  manual restriction to a patron. 
+
+.. _restrictionblockrenewing-label:
+
+RestrictionBlockRenewing
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Default: Allow
+
+Asks: If patron is restricted, \_\_\_ renewing of items from the staff
+interface and via the 
+:ref:`misc/cronjobs/automatic_renewals.pl <cron-automatic-renewal-label>`
+cronjob.
+
+Values:
+
+- Allow
+- Block
+
+Description:
+
+- This preference affects all forms of renewals made from the staff 
+  interface and the automatic renewals cron job. 
 
 .. _recalls-preferences-label:
 
