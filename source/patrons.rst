@@ -1642,7 +1642,7 @@ restrictions you will see that on the tab.
 If the patron has restrictions on their account the tab will show the
 number and the description.
 
-There are four kinds of restrictions:
+There are at least four kinds of restrictions:
   - Manual
   - Overdues
   - Suspension
@@ -1660,6 +1660,10 @@ you need to put manually on a patron record.
    there is no expiration date, the restriction will stay on the file until it
    is removed. If there is an expiration date, the restriction will
    automatically be removed.
+
+If you have enabled the :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>`
+preference, then you will have a select list of restriction types when attempting to 
+add a manual restriction.  This list can be managed from the administration :ref:`page <patron-restriction-types-label>`
 
 |patronrestrictions|
 
