@@ -2418,6 +2418,35 @@ down menu to make city selection easy.
 This will allow for easy entry of local cities into the patron record
 without risking the potential for typos or mistaken zip/postal codes.
 
+.. _patron-restriction-types-label:
+
+Patron restrictions
+~~~~~~~~~~~~~~~~~~~
+
+If you are using patron restrictions, you can manage the restriction
+types available from here.
+
+-  *Get there:* More > Administration > Patrons and circulation > Patron
+   restrictions
+
+.. _adding-a-patron-restriction-type-label:
+
+Adding a restriction type
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To add a new restriction type, click the 'New restriction' button at the 
+top of the page and enter the new code and a corresponding label.
+
+Once you click Save, your restriction will be saved and will be listed in
+the table of restriction types.
+
+Locally created restriction types can be set to set as the default restriction
+type to use when manually adding a restriction to a patron account. This can be
+achieved using the 'Make default' button.
+
+You can also delete any locally created restriction types using the 'Delete' so 
+long as they have not be assigned as the default.
+
 .. _accounting-administration-label:
 
 Accounting
