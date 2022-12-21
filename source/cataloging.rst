@@ -440,7 +440,7 @@ Importing records into Koha includes two steps.
 Staging records for import
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Stage records for import
+-  *Get there:* More > Cataloging > Import > Stage records for import
 
 -  First, find the MARC file on your computer
 
@@ -593,7 +593,7 @@ Staging records for import
 Managing staged records
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Manage staged records
+-  *Get there:* More > Cataloging > Import > Manage staged records
 
 Once you have :ref:`staged your records for import<stage-marc-records-for-import-label>` 
 you can complete the import using this tool.
@@ -894,7 +894,7 @@ image tool <upload-local-cover-image-label>`.
 Batch record modification
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Batch record modification
+-  *Get there:* More > Cataloging > Batch editing > Batch record modification
 
 This tool is used to edit batches of bibliographic and authority records 
 using :ref:`MARC modification templates <marc-modification-templates-label>`. 
@@ -943,6 +943,8 @@ Once you're sure everything is the way you want you can click the
 
 MARC modification templates
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Batch editing > MARC modification templates
 
 The MARC modification templates system gives Koha users the power to
 make alterations to MARC records automatically while :ref:`staging MARC
@@ -1283,7 +1285,7 @@ how to delete items.)
 Batch deleting records
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Batch record deletion
+-  *Get there:* More > Cataloging > Batch editing > Batch record deletion
 
 This tool will take a batch of record numbers for either bibliographic
 records or authority records and delete all those records and any items attached
@@ -1659,7 +1661,7 @@ the form with the values from the item you chose.
 Batch editing items
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Batch item modification
+-  *Get there:* More > Cataloging > Batch editing > Batch item modification
 
 This tool will allow you to modify a batch of item records in Koha.
 
@@ -1742,7 +1744,7 @@ before choosing the batch operation.
 Automatic item editing by age
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Automatic item modifications by age
+-  *Get there:* More > Cataloging > Automation > Automatic item modifications by age
 
 This tool allows you to update item specific fields when an item reaches a
 certain age.
@@ -1942,7 +1944,7 @@ delete a batch of items.
 Batch deleting items
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Catalogue > Batch item deletion
+-  *Get there:* More > Cataloging > Batch editing > Batch item deletion
 
 This tool will allow you to delete a batch of item records from Koha.
 
@@ -2044,6 +2046,650 @@ clicking that will open up the item's history which will look slightly
 different from the bibliographic record's history page.
 
 |image701|
+
+
+.. _label-creator-label:
+
+Creating labels
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Cataloging > Tools > Label creator
+
+The label creator tool allows you to use layouts and templates which you
+design to print a nearly unlimited variety of labels including barcodes.
+Here are some of the features of the label creator tool:
+
+-  Customize label layouts
+
+-  Design custom label templates for printed labels
+
+-  Build and manage batches of labels
+
+-  Export single or multiple batches
+
+-  Export single or multiple labels from within a batch
+
+-  Export label data in one of three formats:
+
+   -  PDF - Readable by any standard PDF reader, making labels printable
+      directly on a printer
+
+   -  CSV - Export label data after your chosen layout is applied
+      allowing labels to be imported in to a variety of applications
+
+   -  XML - Included as an alternate export format
+
+.. _label-layouts-label:
+
+Label layouts
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Tools > Label creator > Manage > Layouts
+
+A layout is used to define the fields you want to appear on your labels.
+
+.. _label-add-a-layout-label:
+
+Adding a layout
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To add a new layout, click on the 'New' button at the top of the label creator
+tool and choose 'Layout'.
+
+|newlayout|
+
+Using the form that appears, decide what appears on your labels.
+
+|newlayoutform|
+
+-  'Layout name': enter a name for the layout to help you identify it later.
+
+-  'Choose barcode type (encoding)': if this is a barcode label, choose the
+   encoding (Code 39 is the most common)
+
+-  'Choose layout type': choose what type of information is printed on the
+   label.
+
+   -  Only the bibliographic data is printed: only bibliographic information
+      will appear on the label (this can be used for spine labels for example)
+
+      |layoutbib|
+
+      .. Note::
+
+         Bibliographic data includes any of the data fields that may be
+         :ref:`mapped to your MARC frameworks <koha-to-marc-mapping-label>`.
+
+   -  Barcode precedes bibliographic data: the barcode will appear at the top
+      of the label and the bibliographic information underneath
+
+      |layoutbarbib|
+
+   -  Bibliographic data precedes barcode: the bibliographic information will
+      appear at the top of the label and the barcode underneath
+
+      |layoutbibbar|
+
+   -  Barcode and bibliographic data are printed on alternating labels: the
+      bibliographic information will appear on one label, and the barcode on
+      the next label, alternating for each item
+
+      |layoutalt|
+
+   -  Only the barcode is printed: only the barcode will appear on the label
+
+      |layoutbar|
+
+-  'Bibliographic data to print': if you chose to print bibliographic data on
+   the label, choose from the preset list of fields which fields should appear
+   on the label and in which order. Alternatively, you can click on 'List
+   fields' and enter your own data.
+
+   .. Retake image when bug 32513 is fixed -- CCLR 2022-12-21
+
+   |listlabelfields|
+
+   .. Note::
+
+      In 'List fields', you can specify any database field from the following
+      tables (use the schema viewer (http://schema.koha-community.org) to find
+      the field names):
+
+      -  items
+
+      -  biblioitems
+
+      -  biblio
+
+      -  branches
+
+      You can also specify MARC subfields as a 4-character tag-subfield string,
+      for example 254a for the title field in MARC21.
+
+      You can also enclose a whitespace-separated list of fields to concatenate
+      on one line in double quotes, for example "099a 099b" or "itemcallnumber
+      barcode".
+
+      Finally you can add in static text strings in single-quote, for example
+      'Some static text here.'
+
+-  'Draw guide boxes': choose if guidelines are printed around each label
+   (this is useful when first setting up the label creator to check alignment
+   with your label sheets)
+
+-  'Split call numbers': choose if call numbers should be split (usually used
+   on spine labels)
+
+   .. Note::
+
+      Call number splitting rules are managed under :ref:`Administration >
+      Classification sources <classification-sources-label>`.
+
+-  'Text justification': choose the text alignment (left, center or right)
+
+-  'Font': choose the font type
+
+   -  Font type choices are currently limited to:
+
+      -  Times-Roman (regular, bold, italic, or bold-italic): a serif font type
+
+      -  Courier (regular, bold, oblique (italic), or bold-oblique
+         (bold-italic)): a monospace font type
+
+      -  Helvetica (regular, bold, oblique (italic), or bold-oblique
+         (bold-italic)): a sans-serif font type
+
+-  'Font size': enter the font size in points
+
+-  'Oblique title': choose if the title should be italicized
+
+Click 'Save' to save the new layout.
+
+After saving, your layouts will appear under Manage > Layouts.
+
+|managelayouts|
+
+.. _label-edit-layout-label:
+
+Editing a layout
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To edit an existing layout, click on the 'Manage' button at the top of the
+label creator tool and choose 'Layout'.
+
+|managelayouts|
+
+In the table of currently available layouts, click the 'Edit' button next to
+the layout you want to edit.
+
+|layouts|
+
+Change the necessary values and click 'Save'.
+
+.. _label-delete-layout-label:
+
+Deleting a layout
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To delete an existing layout, click on the 'Manage' button at the top of the
+label creator tool and choose 'Layout'.
+
+|managelayouts|
+
+In the table of currently available layouts, click the 'Delete' button next to
+the layout you want to delete, and confirm the deletion.
+
+|layouts|
+
+.. _label-templates-label:
+
+Label templates
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Tools > Label creator > Manage > Label
+   templates
+
+A template is based on the label/card stock you are using. This might be
+Avery 5160 for address labels, Gaylord 47-284 for spine labels or Avery
+28371 for your patron cards, just to give a couple of examples. These
+labels will include all of the information you will need for setting up
+in Koha. This information may be on the packaging, on the vendor's website or
+it can be measured manually.
+
+.. _label-add-a-template-label:
+
+Adding a template
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To add a new template, click on the 'New' button at the top of the label
+creator page and choose 'Label template'.
+
+|newtemplate|
+
+Using the form that appears you can define the template for your sheet
+of labels or cards.
+
+|newtemplateform|
+
+-  'Template ID': this will be automatically generated after saving your
+   template, this is simply a system-generated unique id
+
+-  'Template code': enter a code for the template, the code should be something
+   you can use to identify your template on a list of templates
+
+-  'Template description': use this field to add additional information
+   about the template
+
+-  'Units': choose which measurement scale you're going to be using for the
+   template. This should probably match the unit of measurement used on the
+   template description provided by the product vendor.
+
+   |units|
+
+The measurements, number of columns and number of rows can be found on the
+packaging, on the vendor's website or they can be measured manually.
+
+-  Page height: height of the page
+
+-  Page width: width of the page
+
+-  Label width: width of the label
+
+   |labelwidth|
+
+-  Label height: height of the label
+
+   |labelheight|
+
+-  Top page margin: height between the top of the page and the top of the
+   first row of labels
+
+   |toppagemargin|
+
+-  Left page margin: width between the left side of the page and the left
+   side of the first column of labels
+
+   |leftpagemargin|
+
+-  Top text margin: height between the top of the label and the top of the
+   first line of text
+
+   |toptextmargin|
+
+-  Left text margin: width between the left side of the label and the
+   start of the text
+
+   |lefttextmargin|
+
+   .. Note::
+
+      If you do not supply a left text margin in the template, a
+      3/16" (13.5 point) left text margin will apply by default.
+
+-  Number of columns: number of columns of labels in a page, or number of
+   labels per row
+
+-  Number of rows: number of rows of labels in a page, or number of labels
+   per column
+
+-  Gap between columns: width between two columns of labels
+
+   |gapbetweencolumns|
+
+-  Gap between rows: height between two rows of labels
+
+   |gapbetweenrows|
+
+-  A profile is a set of "adjustments" applied to a given template just
+   prior to printing which compensates for anomalies unique and peculiar
+   to a given printer (to which the profile is assigned).
+
+   -  Before picking a profile try printing some sample labels so that
+      you can easily define a profile that is right for your
+      printer/template combination.
+
+   -  After finding any anomalies in the printed document, :ref:`create a
+      profile <label-add-a-profile-label>` and assign it to the template.
+
+Click 'Save' to save the new template.
+
+After saving, your templates will appear under Manage > Label templates.
+
+|managetemplates|
+
+.. _label-edit-template-label:
+
+Editing a template
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To edit an existing template, click on the 'Manage' button at the top of the
+label creator page and choose 'Label template'.
+
+|managetemplates|
+
+In the table of currently available templates, click the 'Edit' button next to
+the template you want to edit.
+
+|labeltemplates|
+
+Change the necessary values and click 'Save'.
+
+.. _label-delete-template-label:
+
+Deleting a template
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To delete an existing template, click on the 'Manage' button at the top of the
+label creator page and choose 'Label template'.
+
+In the table of currently available layouts, click the 'Delete' button next to
+the layout you want to delete, and confirm the deletion.
+
+|labeltemplates|
+
+.. _label-profiles-label:
+
+Pinter profiles
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Tools > Label creator > Manage >
+    Printer profiles
+
+A profile is a set of "adjustments" applied to a given
+:ref:`template <label-add-a-template-label>` just prior to printing which
+compensates for anomalies unique and peculiar to a given printer (to
+which the profile is assigned). This means if you set a template up and
+then print a sample set of data and find that the items are not all
+aligned the same on each label, you need to set up a profile for each
+printer to make up for the differences in printing styles, such as the
+shifting of text to the left, right, top or bottom.
+
+If your labels are printing just the way you want, you will not need a
+profile.
+
+.. _label-add-a-profile-label:
+
+Adding a printer profile
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To add a new profile, click on the 'New' button at the top of the label creator
+tool and choose 'Printer profile'.
+
+|newprofile|
+
+Using the form that appears you can create a profile to fix any problems
+with your template.
+
+|newprofileform|
+
+-  'Printer name': enter a name for the printer. It does not have to match your
+   printer exactly, it is only used for reference within Koha, so you can use
+   the printer model number or you can call it 'the printer on my desk'.
+
+-  'Paper bin': enter a name for the printer's paper tray. Like the printer
+   name, it is only used as a reference.
+
+-  'Template name' will be filled in once you have chosen which template to
+   apply the profile to in the
+   :ref:`template edit form <label-add-a-template-label>`
+
+-  'Units': define what measurement scale you're using for your profile.
+
+   |units|
+
+The next sections are used to adjust the label printing.
+
+-  Offset describes what happens when the entire image is off center either
+   vertically or horizontally
+
+-  Creep describes a condition where the distance between the labels changes
+   across the page or up and down the page
+
+   .. Note::
+
+      For these values, negative numbers move the error up and to the
+      left and positive numbers move the error down and to the right
+
+      Example: the text is .25" from the left edge of the first label,
+      .28" from the left edge of the second label and .31" from the left
+      edge of the third label. This means the horizontal creep should be
+      set to .03" to make up for this difference.
+
+Click 'Save' to save the new profile.
+
+After saving, your profiles will appear under Manage > Printer profiles.
+
+|manageprofiles|
+
+Once you have saved your new profile, you can return to the list of
+templates and :ref:`edit the template<label-edit-template-label>` that this
+profile is for.
+
+.. _label-edit-profile-label:
+
+Editing a printer profile
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To edit an existing printer profile, click on the 'Manage' button at the top of
+the label creator page and choose 'Printer profiles'.
+
+|manageprofiles|
+
+In the table of currently available printer profiles, click the 'Edit' button
+next to the profile you want to edit.
+
+|profiles|
+
+Change the necessary values and click 'Save'.
+
+.. _label-delete-profile-label:
+
+Deleting a printer profile
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To delete an existing printer profile, click on the 'Manage' button at the top
+of the label creator page and choose 'Printer profiles'.
+
+In the table of currently available profiles, click the 'Delete' button next to
+the profile you want to delete, and confirm the deletion.
+
+|profiles|
+
+.. _label-batches-label:
+
+Label batches
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Tools > Label creator > Manage > Label
+   batches
+
+Batches are made up of the items for which you would like to print labels. Once in
+this tool you can search for the item records you would like to print
+out labels for.
+
+.. _label-add-a-batch-label:
+
+Adding a label batch
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Batches can be created in one of two ways. The first is to click the
+'Create label batch' link on the
+:ref:`Staged MARC management <staged-marc-record-management-label>` page.
+
+|managestaged|
+
+The other is to choose to create a new batch from the label creator tool
+
+|newbatch|
+
+You will be brought to an empty batch with a box to scan barcodes or
+itemnumbers in to and an 'Add item(s)' button at the bottom of the page.
+
+|addbatchitems|
+
+You can either scan barcodes in to the box provided and click the 'Add
+item(s)' button or you can click the 'Add item(s)' button with the
+barcodes box empty. Clicking 'Add item(s)' with nothing in the barcodes
+box will open a search window for you to find the items you want to add
+to the batch.
+
+|searchforbatch|
+
+From the search results, click the check box next to the items you want
+to add to the batch and click the 'Add checked' button. You can also add
+items one by one by clicking the 'Add' link to the left of each item.
+
+|batchsearchresults|
+
+Once you have added all of the items click the 'Done' button. Click again
+on the 'Add item(s)' button to transfer the items from the barcode box to
+the batch. The resulting page will list the items you have selected.
+
+|itemsinbatch|
+
+If some items were added more than once by accident, you can click the
+'Remove duplicates' button. This will check barcodes and remove any duplicates
+from the batch.
+
+If you need to remove some items from the batch, select them by checking the
+box on the right and click the 'Remove selected items' button.
+
+Optionally, you can add a description to this batch, in case you need to find
+it later. Enter a description in the 'Batch description' field and click 'Save
+description'. This description will appear in the
+:ref:`'Currently available batches' page <label-edit-batch-label>`.
+
+To print your labels, click the 'Export full batch' button. To print
+only some of the labels, select the items and click the 'Export selected
+item(s)' button. To print only one label from the batch, click the 'Export'
+button to the right of that item. Either way you will be presented with a
+confirmation screen where you can choose your template and layout. If you're
+using a sheet of labels that is not complete, you can enter the starting label
+(labels are counted horizontally).
+
+|exportbatch|
+
+You will then be presented with three download options: PDF, CSV, or XML.
+
+|savebatch|
+
+After saving your file, simply print on the blank labels you have in
+your library.
+
+The batch is saved for later use, if needed, and is accessible under
+Manage > Label batches.
+
+|managebatches|
+
+.. _label-edit-batch-label:
+
+Editing a label batch
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To edit an existing label batch, click on the 'Manage' button at the top of
+the label creator page and choose 'Label batches'.
+
+|managebatches|
+
+You will access currently available batches.
+
+|labelbatches|
+
+You can print one or more batches directly from this page by checking the box
+to the right of the batch or batches to print and clicking 'Export selected'.
+
+To edit a batch, click the 'Edit' button next to the batch you want to edit.
+
+.. _label-delete-batch-label:
+
+Deleting a label batch
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To delete an existing label batch, click on the 'Manage' button at the top of
+the label creator page and choose 'Label batches'.
+
+|managebatches|
+
+You will access currently available batches.
+
+|labelbatches|
+
+Click the 'Delete' button next to the batch you want to delete, and confirm the
+deletion.
+
+You can also delete a batch from the batch page itself, by clicking the 'Delete
+batch' button above the table of items in the batch.
+
+.. _label-barcode-range-label:
+
+Barcode range
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Tools > Label creator > New > Barcode range
+
+If you want to print your barcode labels in advance, before even cataloging
+the items, you can choose to add a batch of a range of barcodes.
+
+Click 'New' and choose 'Barcode range' from the label creator tool.
+
+|newbarcoderange|
+
+Enter the starting and ending barcodes.
+
+|barcoderange|
+
+.. Warning::
+
+   The barcode range tool does not accept leading zeroes. If you enter 0001234
+   the barcode that will be printed will be 1234.
+
+Click 'Print range'.
+
+You will be presented with the confirmation screen where you can choose your
+template and layout and enter the starting label if using an incomplete sheet
+of labels.
+
+|exportbatch|
+
+.. Note::
+
+   The only download option for barcode ranges is PDF.
+
+Save the file and print it on a blank sheet of labels.
+
+.. _quick-spine-label-creator-label:
+
+Quick spine label creator
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Cataloging > Tools > Quick spine label creator
+
+.. Note::
+
+   This tool does not use the label layouts or templates, it simply prints a
+   spine label in the first spot on the label sheet, or on a single label from
+   a label printer.
+
+   -  Define the fields you want to print on the spine label in the
+      :ref:`SpineLabelFormat <spinelabelformat-label>` system preference
+
+   -  Format your label printing by editing spinelabel.css found in
+      koha-tmpl/intranet-tmpl/prog/en/css/
+
+|quickspinelabelform|
+
+To use this tool you simply need the barcode for the book you'd like to
+print the spine label for, and click 'View spine label'.
+
+|quickspinelabel|
+
+From the page that appears, click 'Print this label'.
+
+If for some reason you need to change the callnumber, click 'Edit this label'.
+The lock icon on the button will become unlocked, and you will be able to click
+on the callnumber to edit it.
+
+|quickspinelabeledit|
 
 .. _authorities-label:
 
@@ -2247,7 +2893,7 @@ The MARC tag of the linked headings will have been updated accordingly.
 Exporting data
 -------------------------------------------------------------------------------
 
--  *Get there:* More > Cataloging > Export catalog data
+-  *Get there:* More > Cataloging > Export > Export catalog data
 
 Koha comes with a tool that will allow you to export your bibliographic,
 items and authority records in bulk. This can be used to send your
@@ -2366,7 +3012,7 @@ you're exporting authority records, click the 'Export authority records' tab.
 Inventory
 -------------------------------------------------------------------------------
 
--  *Get there:* More > Cataloging > Inventory
+-  *Get there:* More > Cataloging > Reports > Inventory
 
 Koha's inventory tool can be used in one of three ways:
 

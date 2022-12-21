@@ -550,6 +550,9 @@
 .. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
 				:alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
 
+.. |addbatchitems| image:: images/cataloging/labelcreator/addbatchitems.png
+				:alt: New label batch form
+
 .. |addeditrules| image:: images/cataloging/autoitemmodage/addeditrules.png
 				:alt: Automatic item modifications by age tool page, buttons at the top of the page are 'add rule', 'save', and 'cancel', there is a message 'there are no rules defined'.
 
@@ -570,6 +573,9 @@
 
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
 				:alt: Form to export authority records
+
+.. |barcoderange| image:: images/cataloging/labelcreator/barcoderange.png
+				:alt: New barcode range form
 
 .. |batchbibmod1| image:: images/cataloging/batchbibmod/batchbibmod1.png
 				:alt: Batch record modification form for bibliographic records, the tab 'Upload a file' is selected by default
@@ -619,6 +625,9 @@
 .. |batchrecorddeletesummary| image:: images/cataloging/batchrecorddel/batchrecorddeletesummary.png
 				:alt: A table with all the records that will be deleted, also shown in the table are the number of items, holds, current checkouts, and subscriptions attached to each record. Records with current checkouts are highlighted to indicate they cannot be deleted.
 
+.. |batchsearchresults| image:: images/cataloging/labelcreator/batchsearchresults.png
+				:alt: Search results for adding items to a label batch
+
 .. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
 				:alt: Form to export bibliographic records
 
@@ -655,8 +664,17 @@
 .. |encoding| image:: images/cataloging/marcimport/encoding.png
 				:alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
 
+.. |exportbatch| image:: images/cataloging/labelcreator/exportbatch.png
+				:alt: Options for choosing the layout and format of the labels to create, and the starting label
+
 .. |format| image:: images/cataloging/marcimport/format.png
 				:alt: Dropdown list of available formats: MARC or MARCXML
+
+.. |gapbetweencolumns| image:: images/cataloging/labelcreator/gapbetweencolumns.png
+				:alt: Image showing a barcode label, a double arrow indicates the gap between columns, pointing from the right side of the first label to the left side of the second label in the row
+
+.. |gapbetweenrows| image:: images/cataloging/labelcreator/gapbetweenrows.png
+				:alt: Image showing a barcode label, a double arrow indicates the gap between rows, pointing from the bottom side of the first label to the top side of the second label in the column
 
 .. |generateshelflist| image:: images/cataloging/inventory/generateshelflist.png
 				:alt: The inventory form, the sections Item location filters, Optional filters for inventory lists or comparing barcodes, and Additional options
@@ -691,8 +709,62 @@
 .. |items-withoutlabelprint| image:: images/cataloging/items-withoutlabelprint.png
 				:alt: Holdings table in a detailed record
 
+.. |itemsinbatch| image:: images/cataloging/labelcreator/itemsinbatch.png
+				:alt: Table showing items in a label batch
+
+.. |labelbatches| image:: images/cataloging/labelcreator/labelbatches.png
+				:alt: Table of currently available label batches
+
+.. |labelheight| image:: images/cataloging/labelcreator/labelheight.png
+				:alt: Image showing a barcode label, a double arrow indicates the label height, pointing to the top and bottom sides
+
+.. |labeltemplates| image:: images/cataloging/labelcreator/labeltemplates.png
+				:alt: Table of currently available templates
+
+.. |labelwidth| image:: images/cataloging/labelcreator/labelwidth.png
+				:alt: Image showing a barcode label, a double arrow indicates the label width, pointing to the left and right sides
+
+.. |layoutalt| image:: images/cataloging/labelcreator/layoutalt.png
+				:alt: Image showing two labels, the first one has the name of the library printed on it and the second one contains the barcode
+
+.. |layoutbar| image:: images/cataloging/labelcreator/layoutbar.png
+				:alt: Image showing a barcode label
+
+.. |layoutbarbib| image:: images/cataloging/labelcreator/layoutbarbib.png
+				:alt: Image showing a barcode label, the barcode is at the top of the label, and the name of the library is printed at the bottom
+
+.. |layoutbib| image:: images/cataloging/labelcreator/layoutbib.png
+				:alt: Image showing a spine label, the call number appears on the label
+
+.. |layoutbibbar| image:: images/cataloging/labelcreator/layoutbibbar.png
+				:alt: Image showing a barcode label, the name of the library is printed the top of the label, and the barcode is at the bottom
+
+.. |layouts| image:: images/cataloging/labelcreator/layouts.png
+				:alt: Table of currently available layouts
+
+.. |leftpagemargin| image:: images/cataloging/labelcreator/leftpagemargin.png
+				:alt: Image showing a barcode label, a double arrow indicates the left page margin, pointing from the left side of the page to the left side of the label
+
+.. |lefttextmargin| image:: images/cataloging/labelcreator/lefttextmargin.png
+				:alt: Image showing a barcode label, a double arrow indicates the left text margin, pointing from the left side of the label to the leftmost side of the barcode
+
+.. |listlabelfields| image:: images/cataloging/labelcreator/listlabelfields.png
+				:alt: Bibliographic data to print section of the new label layout form, List fields is selected and there is an input field to enter bibliographic data field, separated by commas (it currently contains title, author, isbn, issn, itemtype, barcode, itemcallnumber)
+
+.. |managebatches| image:: images/cataloging/labelcreator/managebatches.png
+				:alt: 'Manage' menu in the label creator page is opened and the mouse cursor is on the 'Label batches' option
+
+.. |managelayouts| image:: images/cataloging/labelcreator/managelayouts.png
+				:alt: 'Manage' menu in the label creator page is opened and the mouse cursor is on the 'Layouts' option
+
+.. |manageprofiles| image:: images/cataloging/labelcreator/manageprofiles.png
+				:alt: 'Manage' menu in the label creator page is opened and the mouse cursor is on the 'Printer profiles' option
+
 .. |managestaged| image:: images/cataloging/marcimport/managestaged.png
 				:alt: Table of staged files
+
+.. |managetemplates| image:: images/cataloging/labelcreator/managetemplates.png
+				:alt: 'Manage' menu in the label creator page is opened and the mouse cursor is on the 'Label templates' option
 
 .. |managestagedrecords| image:: images/cataloging/marcimport/managestagedrecords.png
 				:alt: Options selected when staging the file
@@ -736,20 +808,56 @@
 .. |missingmandatoryimportantfields| image:: images/cataloging/missingmandatoryimportantfields.png
 				:alt: Warnings about mandatory or important fields or subfields that aren't filled
 
+.. |newbarcoderange| image:: images/cataloging/labelcreator/newbarcoderange.png
+				:alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Barcode range' option
+
+.. |newbatch| image:: images/cataloging/labelcreator/newbatch.png
+				:alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Label batch' option
+
 .. |newfromframework| image:: images/cataloging/newfromframework.png
 				:alt: A choice of bibliographic frameworks opens when the arrow next to the 'New record' button is clicked
 
 .. |newitem| image:: images/cataloging/newitem.png
 				:alt: The 'New' button in a detailed record is clicked and the mouse cursor is on the 'New item' option
 
+.. |newlayout| image:: images/cataloging/labelcreator/newlayout.png
+				:alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Layout' option
+
+.. |newlayoutform| image:: images/cataloging/labelcreator/newlayoutform.png
+				:alt: New label layout form
+
+.. |newprofile| image:: images/cataloging/labelcreator/newprofile.png
+				:alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Printer profile' option
+
+.. |newprofileform| image:: images/cataloging/labelcreator/newprofileform.png
+				:alt: New printer profile form
+
 .. |newrule| image:: images/cataloging/autoitemmodage/newrule.png
 				:alt: Automatic item modifications by age tool page, there is a 'add rules' button and a message 'there are no rules defined'.
+
+.. |newtemplate| image:: images/cataloging/labelcreator/newtemplate.png
+				:alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Label template' option
+
+.. |newtemplateform| image:: images/cataloging/labelcreator/newtemplateform.png
+				:alt: New label template form
 
 .. |nodeleterecord| image:: images/cataloging/nodeleterecord.png
 				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying '1 item(s) are attached to this record. You must delete all items before deleting this record'.
 
+.. |profiles| image:: images/cataloging/labelcreator/profiles.png
+				:alt: Table of currently available printer profiles
+
 .. |proxyurl| image:: images/cataloging/marcmodtemplates/proxyurl.png
 				:alt: Add a new action form with the following options: Copy and replace all fields 856 u to field 856 u RegEx s/^/http://proxy=/ Description: Add proxy URL
+
+.. |quickspinelabel| image:: images/cataloging/labelcreator/quickspinelabel.png
+				:alt: Quick spine label printing page, the callnumber is displayed in the page, and at the bottom, there are two buttons 'Print this label', and 'Edit this label'
+
+.. |quickspinelabeledit| image:: images/cataloging/labelcreator/quickspinelabeledit.png
+				:alt: Quick spine label printing page, the callnumber is displayed in the page, and at the bottom, there are two buttons 'Print this label', and 'Edit this label'; The lock icon next to the 'Edit this label' button is unlocked, the mouse cursor is on the callnumber and there are additional characters
+
+.. |quickspinelabelform| image:: images/cataloging/labelcreator/quickspinelabelform.png
+				:alt: Quick spine label creator form
 
 .. |recordstoedit| image:: images/cataloging/batchbibmod/recordstoedit.png
 				:alt: Table of records to be edited
@@ -769,6 +877,9 @@
 .. |ruleform| image:: images/cataloging/autoitemmodage/ruleform.png
 				:alt: Form to add a new rule for automatic item modification by age
 
+.. |savebatch| image:: images/cataloging/labelcreator/savebatch.png
+				:alt: Options to download the generated labels: PDF, CSV or XML.
+
 .. |savedrule| image:: images/cataloging/autoitemmodage/savedrule.png
 				:alt: Table with existing automatic item modification by age rules
 
@@ -777,6 +888,9 @@
 
 .. |saveprofile| image:: images/cataloging/marcimport/saveprofile.png
 				:alt: Save profile section of the record staging tool
+
+.. |searchforbatch| image:: images/cataloging/labelcreator/searchforbatch.png
+				:alt: Item search form to add items to a label batch
 
 .. |shelflist| image:: images/cataloging/inventory/shelflist.png
 				:alt: A table presenting the items corresponding to the filters
@@ -807,6 +921,12 @@
 
 .. |toomanytodelete| image:: images/cataloging/batchdelete/toomanytodelete.png
 				:alt: The screen of the batch item deletion tool, but instead of the item details in a table, there is a message saying Too many items (1150) to display individually, This will delete all the items
+
+.. |toppagemargin| image:: images/cataloging/labelcreator/toppagemargin.png
+				:alt: Image showing a barcode label, a double arrow indicates the top page margin, pointing from the top of the page to the top of the label
+
+.. |toptextmargin| image:: images/cataloging/labelcreator/toptextmargin.png
+				:alt: Image showing a barcode label, a double arrow indicates the top text margin, pointing from the top of the label to the top of the barcode
 
 .. |uploadimage| image:: images/cataloging/uploadimage.png
 				:alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
@@ -1425,6 +1545,8 @@
 .. |quotebuttons| image:: images/tools/qotd/quotebuttons.png
 				:alt: New quote and import quotes buttons
 
+.. |units| image:: images/tools/patroncards/units.png
+				:alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
 
 .. WEBSERVICES
 
@@ -1645,15 +1767,11 @@
 .. |image259| image:: images/tools/notices/newnotice.png
 .. |image260| image:: images/tools/triggers.png
 .. |image261| image:: images/tools/patroncards/addlayout.png
-.. |image262| image:: images/tools/patroncards/units.png
 .. |image263| image:: images/tools/patroncards/managelayouts.png
-.. |image264| image:: images/tools/patroncards/newtemplate.png
 .. |image265| image:: images/tools/patroncards/edittemplate.png
-.. |image266| image:: images/tools/patroncards/units.png
 .. |image267| image:: images/tools/patroncards/managetemplates.png
 .. |image268| image:: images/tools/patroncards/newprofile.png
 .. |image269| image:: images/tools/patroncards/addprofile.png
-.. |image270| image:: images/tools/patroncards/units.png
 .. |image271| image:: images/tools/patroncards/manageprofiles.png
 .. |image272| image:: images/tools/patroncards/newbatch.png
 .. |image273| image:: images/tools/patroncards/cards.png
@@ -1676,25 +1794,6 @@
 .. |image290| image:: images/tools/patronphotos/uploadimagetool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
-.. |image318| image:: images/tools/labelcreator/newtemplate.png
-.. |image319| image:: images/tools/labelcreator/labelform.png
-.. |image320| image:: images/tools/patroncards/units.png
-.. |image321| image:: images/tools/labelcreator/labeltemplates.png
-.. |image322| image:: images/tools/labelcreator/newprofile.png
-.. |image323| image:: images/tools/labelcreator/newprofileform.png
-.. |image325| image:: images/tools/labelcreator/profiles.png
-.. |image326| image:: images/tools/labelcreator/newlayout.png
-.. |image327| image:: images/tools/labelcreator/layoutform.png
-.. |image328| image:: images/tools/labelcreator/listlabelfields.png
-.. |image329| image:: images/tools/labelcreator/labelfromstaged.png
-.. |image330| image:: images/tools/labelcreator/newbatch.png
-.. |image331| image:: images/tools/labelcreator/addbatchitems.png
-.. |image332| image:: images/tools/labelcreator/searchforbatch.png
-.. |image333| image:: images/tools/labelcreator/batchsearchresults.png
-.. |image334| image:: images/tools/labelcreator/itemsinbatch.png
-.. |image335| image:: images/tools/labelcreator/exportbatch.png
-.. |image336| image:: images/tools/labelcreator/savebatch.png
-.. |image337| image:: images/tools/quickspinelable.png
 .. |image363| image:: images/tools/uploadlocalimg/uploadsingle.png
 .. |image364| image:: images/tools/uploadlocalimg/bibnumurl.png
 .. |image365| image:: images/tools/uploadlocalimg/bibnummarc.png
@@ -2457,11 +2556,6 @@
 .. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1449| image:: images/admin/accounting/addcashregister.png
 .. |image1450| image:: images/admin/accounting/cashregisters.png
-.. |image1453| image:: images/tools/labelcreator/layoutalt.png
-.. |image1454| image:: images/tools/labelcreator/layoutbar.png
-.. |image1455| image:: images/tools/labelcreator/layoutbarbib.png
-.. |image1456| image:: images/tools/labelcreator/layoutbib.png
-.. |image1457| image:: images/tools/labelcreator/layoutbibbar.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1459| image:: images/pointofsale/changeamount.gif
 .. |image1460| image:: images/tools/patronclubs/placeclubhold.png
@@ -2487,17 +2581,6 @@
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
 .. |image1480| image:: images/admin/basicparams/deleteauthvaluecategory.png
-.. |image1482| image:: images/tools/labelcreator/gapbetweencolumns.png
-.. |image1483| image:: images/tools/labelcreator/gapbetweenrows.png
-.. |image1484| image:: images/tools/labelcreator/labelheight.png
-.. |image1485| image:: images/tools/labelcreator/labelwidth.png
-.. |image1486| image:: images/tools/labelcreator/leftpagemargin.png
-.. |image1487| image:: images/tools/labelcreator/lefttextmargin.png
-.. |image1488| image:: images/tools/labelcreator/toppagemargin.png
-.. |image1489| image:: images/tools/labelcreator/toptextmargin.png
-.. |image1490| image:: images/tools/labelcreator/layouts.png
-.. |image1491| image:: images/tools/labelcreator/newbarcoderange.png
-.. |image1492| image:: images/tools/labelcreator/barcoderange.png
 .. |image1496| image:: images/patrons/holdshistory.png
 .. |image1497| image:: images/pointofsale/pointofsale.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
