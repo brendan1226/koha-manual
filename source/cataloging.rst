@@ -2657,6 +2657,73 @@ of labels.
 
 Save the file and print it on a blank sheet of labels.
 
+.. _barcode-generator-label:
+
+Barcode generator
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Cataloging > Tools > Barcode generator
+
+Koha offers a barcode generator tool that can be used to create images of 
+barcodes for various uses (in notices for example).
+
+This tool can be used for a number of types of barcodes, as well as QR codes.
+
+It will create an image from the given barcode in the chosen barcode format and 
+also generate a unique HTML tag which can be used anywhere.
+
+|barcodegenerator|
+
+To generate a new image, fill out the form.
+
+-  Barcode type: choose the barcode type to be used
+
+    .. Note:: 
+      
+       Most barcode types allow only numerical characters.
+       
+       The following allow alphanumeric characters:
+       
+       -  Code39
+       
+       -  NW7
+       
+       -  QRcode
+       
+       
+       Some barcode types (EAN13, EAN8, UPCA, and UPCE) expect specific
+       patterns (which can be found here https://barcode.tec-it.com/en/ under 
+       EAN/UPC).
+       
+-  Hide text: check this box if you only want the actual barcode on the image.
+   If unchecked, the number will be printed in human readable characters under
+   the barcode.
+
+-  Barcode height: enter the height in pixels the barcode image should have
+
+-  Barcode: enter the barcode to be printed
+
+Click 'Show barcode'.
+
+|barcodegenerated|
+
+On the right of the screen is the barcode image, which can be downloaded or
+printed.
+
+Under the image, there is an HTML 'img' tag. You can copy the tag and paste it
+anywhere you need the barcode to appear (however, note that it is only
+available in the staff interface).
+
+For a QR Code, the options are slightly different. Instead of 'Barcode height',
+there is a 'QR Code module size' field that can be adjusted by slider. The
+number refers to the size in pixels of each black or white square in the code
+(modules). The larger the modules, the larger the image will be.
+
+A QR Code can take not only alphanumeric characters, but any type of textual
+information, such as a URL or even a short text.
+
+|qrcodegenerated|
+
 .. _quick-spine-label-creator-label:
 
 Quick spine label creator

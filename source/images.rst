@@ -574,6 +574,12 @@
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
 				:alt: Form to export authority records
 
+.. |barcodegenerated| image:: images/cataloging/labelcreator/barcodegenerated.png
+				:alt: Barcode generator tool, on the right there is a barcode image and an HTML img tag
+
+.. |barcodegenerator| image:: images/cataloging/labelcreator/barcodegenerator.png
+				:alt: Form to generate a barcode image
+
 .. |barcoderange| image:: images/cataloging/labelcreator/barcoderange.png
 				:alt: New barcode range form
 
@@ -849,6 +855,9 @@
 
 .. |proxyurl| image:: images/cataloging/marcmodtemplates/proxyurl.png
 				:alt: Add a new action form with the following options: Copy and replace all fields 856 u to field 856 u RegEx s/^/http://proxy=/ Description: Add proxy URL
+
+.. |qrcodegenerated| image:: images/cataloging/labelcreator/qrcodegenerated.png
+				:alt: Barcode generator tool, on the right there is a qr code image and an HTML img tag
 
 .. |quickspinelabel| image:: images/cataloging/labelcreator/quickspinelabel.png
 				:alt: Quick spine label printing page, the callnumber is displayed in the page, and at the bottom, there are two buttons 'Print this label', and 'Edit this label'
