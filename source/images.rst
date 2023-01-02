@@ -634,6 +634,9 @@
 .. |batchsearchresults| image:: images/cataloging/labelcreator/batchsearchresults.png
 				:alt: Search results for adding items to a label batch
 
+.. |batchuploadfiles| image:: images/cataloging/uploadlocalimg/batchuploadfiles.png
+				:alt: File browser with image files and a text file called datalink.txt opened with the following text: 506,2gentlemen.jpeg 779,asyoulikeit.jpg 138,selected-poems-oscar-wilde.jpg 41,sonnets.jpg 499,3rdhenry6.jpg 787,macbeth.jpg 102,sonnets2.jpg
+
 .. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
 				:alt: Form to export bibliographic records
 
@@ -787,6 +790,12 @@
 .. |matches| image:: images/cataloging/marcimport/matches.png
 				:alt: The 'Look for existing records in catalog' section of the record staging form
 
+.. |multiplecoversopac| image:: images/cataloging/uploadlocalimg/multiplecoversopac.png
+				:alt: Detailed record in the OPAC, the record has two local cover images displayed in the 'Image' tab. The thumbnail next to the title is the first cover image, with two dots under it to switch from one image to the other.
+
+.. |multiplecoversstaff| image:: images/cataloging/uploadlocalimg/multiplecoversstaff.png
+				:alt: Detailed record in the staff interface, the record has two local cover images displayed in the 'Image' tab. The thumbnail next to the title is the first cover image, with two dots under it to switch from one image to the other.
+
 .. |multiplematches| image:: images/cataloging/marcimport/multiplematches.png
 				:alt: A staged record with two matches, each has it's radio button and it's diff view link
 
@@ -937,11 +946,20 @@
 .. |toptextmargin| image:: images/cataloging/labelcreator/toptextmargin.png
 				:alt: Image showing a barcode label, a double arrow indicates the top text margin, pointing from the top of the label to the top of the barcode
 
-.. |uploadimage| image:: images/cataloging/uploadimage.png
+.. |uploadcoverimgtooloptions| image:: images/cataloging/uploadlocalimg/uploadcoverimgtooloptions.png
+				:alt: Options after choosing the image file in the upload local cover image tool: ZIP file or image file, bibliographic record number, and the choice to replace existing covers
+
+.. |uploadimage| image:: images/cataloging/uploadlocalimg/uploadimage.png
 				:alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
 
 .. |uploaditemcoverimage| image:: images/cataloging/uploaditemcoverimage.png
 				:alt: Upload a cover image for an item from Edit button
+
+.. |uploadlocalcoverimagetool| image:: images/cataloging/uploadlocalimg/uploadlocalcoverimagetool.png
+				:alt: Upload cover image tool page
+
+.. |uploadsummary| image:: images/cataloging/uploadlocalimg/uploadsummary.png
+				:alt: Upload local cover image tool page with Image upload results: 7 images found, followed by the title of each record each title being a link to the record itself
 
 .. |viewactions| image:: images/cataloging/marcmodtemplates/viewactions.png
 				:alt: List of all actions in a template
@@ -1486,11 +1504,14 @@
 
 .. STAFF INTERFACE
 
-.. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
-				:alt: Menu and search bar at the top of the page in the staff interface
+.. |marcdetail| image:: images/staffinterface/marcdetail.png
+				:alt: MARC details of a record in the staff interface
 
 .. |recorddetail| image:: images/staffinterface/recorddetail.png
 				:alt: Detailed record in the staff interface
+
+.. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
+				:alt: Menu and search bar at the top of the page in the staff interface
 
 .. TOOLS
 
@@ -1606,7 +1627,6 @@
 .. |image48| image:: images/admin/globalprefs/Babeltheque.png
 .. |image49| image:: images/admin/globalprefs/HTML5MediaEnabled-opac.png
 .. |image50| image:: images/admin/globalprefs/HTML5MediaEnabled-staff.png
-.. |image54| image:: images/admin/globalprefs/AllowMultipleCovers.png
 .. |image55| image:: images/admin/globalprefs/novelisttab.png
 .. |image56| image:: images/admin/globalprefs/novelistside.png
 .. |image57| image:: images/admin/globalprefs/Overdrive.png
@@ -1803,12 +1823,6 @@
 .. |image290| image:: images/tools/patronphotos/uploadimagetool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
-.. |image363| image:: images/tools/uploadlocalimg/uploadsingle.png
-.. |image364| image:: images/tools/uploadlocalimg/bibnumurl.png
-.. |image365| image:: images/tools/uploadlocalimg/bibnummarc.png
-.. |image366| image:: images/tools/uploadlocalimg/zipfiles.png
-.. |image367| image:: images/tools/uploadlocalimg/uploadsummary.png
-.. |image368| image:: images/admin/globalprefs/AllowMultipleCovers.png
 .. |image369| image:: images/tools/calendar/calendar.png
 				:alt: View of the calendar
 .. |image370| image:: images/tools/calendar/calendaradd.png
@@ -2441,7 +2455,6 @@
 .. |image1229| image:: images/tools/patroncards/export.png
 .. |image1230| image:: images/tools/tagging/taggedtitles.png
 .. |image1234| image:: images/cataloging/batchbibmod/marcpreview.png
-.. |image1239| image:: images/tools/uploadlocalimg/multiplecovers.png
 .. |image1242| image:: images/tools/upload/uploadtemp.png
 .. |image1243| image:: images/tools/upload/upload.png
 .. |image1244| image:: images/tools/upload/uploadresult.png

@@ -1248,7 +1248,7 @@ Patron permissions defined
    -  Upload local cover images (upload\_local\_cover\_images)
 
       -  Access to the :ref:`Upload local cover image
-         tool <upload-local-cover-image-label>` as well as permission to add and
+         tool <adding-cover-images-label>` as well as permission to add and
          delete local cover images from the record detail page
 
    -  Manage uploaded files (upload\_manage)

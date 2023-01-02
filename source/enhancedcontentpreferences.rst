@@ -699,12 +699,12 @@ Local or remote cover images
 .. _allowmultiplecovers-label:
 
 AllowMultipleCovers
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ multiple images to be attached to each bibliographic record and 
+item.
 
 Default: Don't allow
-
-Asks: \_\_\_ multiple images to be attached to each bibliographic
-record.
 
 Values:
 
@@ -714,15 +714,15 @@ Values:
 
 Description:
 
--  If this preference is set to 'Allow' then you can upload multiple
-   images that will appear in the images tab on the bib record in the
-   OPAC and the staff client. This preference requires that either one
-   or both :ref:`LocalCoverImages <LocalCoverImages-label>` and
-   :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` are set to
-   'Display.^
+-  If this preference is set to 'Allow', you can upload multiple
+   images that will appear in the images tab of the bibliographic record in the
+   OPAC and the staff interface.
 
-   |image54|
+   |multiplecoversopac|
 
+-  This system preference requires that either one    or both of 
+   :ref:`LocalCoverImages <LocalCoverImages-label>` and
+   :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` be set to 'Show'.
 
 .. _customcoverimages-label:
 

@@ -879,16 +879,6 @@ search other libraries for the record in question.
 Once you have made your edits (via either method) you can click 'Save'
 at the top left of the editor.
 
-You can also use the edit menu to add your own custom cover image if you
-have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` and/or
-:ref:`LocalCoverImages <LocalCoverImages-label>` set to 'Show' by choosing
-'Upload image' from the menu.
-
-|uploadimage|
-
-Choosing 'Upload image' will take you to the :ref:`Upload local cover
-image tool <upload-local-cover-image-label>`.
-
 .. _batch-record-modification-label:
 
 Batch record modification
@@ -1198,6 +1188,188 @@ on the detail display.
     If the file is a PDF, it will be opened directly in the user's browser
     whereas if the file is an image or another type of file, the user will
     be prompted to download it.
+
+.. _adding-cover-images-label:
+
+Adding cover images
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Several free and paying services are integrated with Koha to provide cover
+images for your catalog, such as :ref:`Amazon <amazon-system-preferences-label>`,
+:ref:`Baker and Taylor <bakertaylorenabled-label>`,
+:ref:`Google books <googlejackets-label>`,
+:ref:`NovelList Select <novelist-select-label>`,
+:ref:`Open Library <openlibrarycovers-label>`, and 
+:ref:`Syndetics<syndeticscoverimages-and-syndeticscoverimagesize-label>`. Check
+the corresponding system preferences to enable the service of your choice.
+
+There are other options such as a
+:ref:`Coce image cache server <coce-cover-images-cache-label>`, or having
+:ref:`remote cover images with custom URLs <customcoverimages-label>`.
+
+.. Warning::
+
+   If you enable more than one service, you will have multiple cover images in
+   your records. 
+
+Most of these services use the ISBN of the record to fetch the cover image from
+the provider.
+
+Finally, you can upload your own images to your records with what is called
+:ref:`Local cover images <local-cover-images-label>` in Koha.
+
+.. Warning::
+
+   Make sure you are respecting copyright when using images.
+
+.. _adding-single-cover-images-label:
+
+Adding a single local cover image
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Before adding local cover images, make sure either the 
+:ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` system preference and/or
+the :ref:`LocalCoverImages <LocalCoverImages-label>` system preference is set
+to 'Show'.
+
+To upload local cover images staff need the
+:ref:`upload\_local\_cover\_images permission <patron-permissions-defined-label>`.
+
+-  In a bibliographic record, choose 'Upload image' from the edit menu to
+   add your cover image.
+
+   |uploadimage|
+
+-  Drag and drop the image to the area, or click on 'Drop files here or click
+   to select a file' a select the image file on your computer.
+
+   |uploadlocalcoverimagetool|
+
+   .. Warning::
+
+     Koha does not have a maximum file size limit for this tool, but the 
+     web-server (such as Apache) may limit the maximum size of uploads (ask your 
+     system administrator).
+
+-  If the :ref:`AllowMultipleCovers <allowmultiplecovers-label>` system 
+   preference is set to 'Allow', you will have the choice to replace existing
+   covers or not. If the system preference is set to "Don't allow", the image 
+   will replace existing cover images for this record.
+
+   .. Note::
+
+      Where there are multiple images for a record they will display left to right
+      (then top to bottom, depending on screen size) in the order they were 
+      uploaded. The image on the left (the first one uploaded) is used as a 
+      thumbnail cover in search results and on the details page. There is no way 
+      to reorder cover images uploaded in this way, so be sure to upload them in 
+      the order you'd like them to appear.
+
+      |multiplecoversopac|
+
+-  Click 'Process images'
+
+Alternatively, you can access the cover image upload tool itself in Cataloging
+> Tools > Upload local cover image. You will then need to specify the
+biblionumber of the record for which you are uploading the image.
+
+|uploadcoverimgtooloptions|
+
+.. Note::
+
+   The biblionumber or bibliographic record number is not the same as the 
+   barcode, it is the system-generated number assigned by Koha to each
+   bibliographic record. You can find the biblionumber in various place, namely:
+
+   -  At the end of the URL in the address bar of your browser when on the
+      record details page. The URL will look something like
+
+      ::
+        https://your-koha-staff-interface/cgi-bin/koha/catalogue/detail.pl?biblionumber=XXXX
+
+   -  In the MARC tab of the record details page in the staff interface
+
+      |marcdetail|
+
+.. _adding-batch-cover-images-label:
+
+Adding a batch of cover images
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The tool to upload cover images also allows batches of images to be uploaded in
+a ZIP file.
+
+To upload a batch of images:
+
+-  Create a folder with the images to upload in it
+
+-  Create a text file (\*.txt) named either datalink.txt or
+   idlink.txt listing the biblionumber followed by the image name for
+   each image, one per line. For example:
+
+      ::
+        506,2gentlemen.jpeg
+        779,asyoulikeit.jpg
+        138,selected-poems-oscar-wilde.jpg
+        41,sonnets.jpg
+        499,3rdhenry6.jpg
+        787,macbeth.jpg
+        102,sonnets2.jpg
+
+   |batchuploadfiles|
+
+   .. Warning::
+
+      Make sure there are no extra lines or characters in the text file.
+
+-  Create a ZIP file that includes all the images to upload and the text file
+
+-  In Koha's staff interface, go to the upload cover image tool in Cataloging
+   > Tools > Upload local cover image, and drag and drop or select the ZIP file
+   from your computer
+
+-  The file type 'ZIP file' should be selected
+
+-  If the :ref:`AllowMultipleCovers <allowmultiplecovers-label>` system 
+   preference is set to 'Allow', you will have the choice to replace existing
+   covers or not. If the system preference is set to "Don't allow", the image 
+   will replace existing cover images for this record.
+
+-  Click 'Process images'
+
+-  You are presented with a summary of the upload
+
+   |uploadsummary|
+
+.. Note::
+
+   The source image is used to generate a 140 x 200 px thumbnail image
+   and a 600 x 800 px full-size image. The original sized image
+   uploaded is not kept by Koha.
+
+In the staff interface, the cover images appear in the search results, in the 
+record details page on the right of the title, and in the 'Images' tab in the 
+holdings table at the bottom.
+
+|multiplecoversstaff|
+
+In the OPAC, the cover images appear in the search results, in the 
+record details page on the left of the title, and in the 'Images' tab in the 
+holdings table at the bottom.
+
+|multiplecoversopac|
+
+.. _delete-local-cover-image-label:
+
+Deleting a local cover image
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To remove a cover image, you need the :ref:`upload\_local\_cover\_images permission <patron-permissions-defined-label>`.
+
+-  Click 'Delete image' below the image in the 'Images' tab in the staff
+   interface.
+
+   |multiplecoversstaff|
 
 .. _merging-records-label:
 
@@ -2689,7 +2861,6 @@ To generate a new image, fill out the form.
        -  NW7
        
        -  QRcode
-       
        
        Some barcode types (EAN13, EAN8, UPCA, and UPCE) expect specific
        patterns (which can be found here https://barcode.tec-it.com/en/ under 
