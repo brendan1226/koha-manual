@@ -1068,11 +1068,9 @@ items.
 
 |image693|
 
-Clicking that tab will give you basic information about the items. From
-here you can see basic information about the item such as the home
-library, item type, collection code, call number and replacement price.
-You can also see and edit the status information. If an item is marked
-lost or withdrawn you will also see the date that status was applied.
+Clicking that tab will give you basic information about the items. From here you can see basic information about the item such as the home library, item type, collection code, call number and replacement price. If the item is on loan, the loan details are displayed and you can click ‘View’ to see the details of any renewals.
+
+You can also view and edit the status information. If an item is marked lost or withdrawn, you will see the date that status was applied.
 
 |image1270|
 

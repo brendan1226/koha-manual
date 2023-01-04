@@ -2128,13 +2128,17 @@ preference set to 'Allow' and the patron has decided that the library
 cannot keep this information this tab will only show currently checked
 out items.
 
-|image464|
+|circulationhistory|
 
      **Note**
 
      -  You can customize the columns of this table in the 
         :ref:`'Table settings'<column-settings-label>` section of the 
         Administration module (table id: checkouthistory-table).
+
+To see when an item was renewed and by whom, click ‘View’ in the Number of renewals column.
+
+|viewItemRenewals|
 
 If you would like to export a list of barcodes for the items checked in
 today you can find that option under the More menu on the top right of

@@ -918,6 +918,9 @@
 .. |cancelledcharge| image:: images/patrons/cancelledcharge.png
 				:alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
 
+.. |circulationhistory| image:: images/patrons/circHistory040123.png
+				:alt: Table of patron's circulation history
+
 .. |holdssummary| image:: images/patrons/holdssummary.png
 				:alt: Table of patron's current holds
 
@@ -962,6 +965,9 @@
 
 .. |patronsearchresults| image:: images/patrons/patronsearchresults.png
 				:alt: Patron search results table
+
+.. |viewItemRenewals| image:: images/patrons/viewItemRenewals.png
+				:alt: Item renewals pop-up
 
 .. POINT OF SALE
 
@@ -1695,7 +1701,6 @@
 .. |image461| image:: images/patrons/patroninvoice.png
 .. |image462| image:: images/patrons/routinglisttab.png
 .. |image463| image:: images/patrons/patronroutinglists.png
-.. |image464| image:: images/patrons/readinghistory.png
 .. |image465| image:: images/patrons/readinghistory-export.png
 .. |image466| image:: images/patrons/borrowerlog.png
 .. |image467| image:: images/patrons/patnoticestab.png
