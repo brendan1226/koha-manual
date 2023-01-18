@@ -2003,6 +2003,186 @@ main page, or click 'Add rule' again to add another rule.
 
 |savedrule|
 
+.. _stock-rotation-label:
+
+Rotating items through libraries automatically
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  *Get there:* More > Cataloging > Automation > Stock rotation
+
+.. Note::
+
+   This tool will only be available if the :ref:`StockRotation system preference <stockrotation-module-label>`
+   is enabled.
+
+.. Note::
+
+   To access this automation tool, staff needs the following
+   :ref:`permissions <patron-permissions-defined-label>`:
+
+   -  manage_rotas: this grants the ability to create, update and delete rotas
+
+   -  manage_rota_items: this grants the ability to add, remove and progress
+      items on a rota.
+
+Stock rotation helps to spread resources more fairly among library branches
+and allows patrons to see a wider range of titles.
+
+Items are popular whilst they are new at a particular branch. However, their
+use often tails off over time. This tool empowers librarians to automate the
+movement of items on to another branch before usage declines and thereby
+extends the items useful life.
+
+Library staff :ref:`create rotation plans (rotas)<stock-rotation-new-rota-label>`
+and then :ref:`assign them to items<stock-rotation-add-items-label>`. A
+:ref:`cronjob<cron-stockrotation-label>` is then used to cycle these items
+round the specified libraries on the rotation plan, moving them to the next
+stage after the prescribed period of time has passed at the current stage.
+
+.. Note::
+
+  This tool requires the :ref:`stockrotation.pl cron job<cron-stockrotation-label>`
+  that must be configured to run on a daily basis.
+
+Email notices may be used to provide the library branches with a list of
+items to be put in transit to the next branch and if an item is found to be
+on loan at the time that it should be transferred, an alert will be
+displayed when it is next returned.
+
+.. Note::
+
+   The notice used is SR\_SLIP. It can be customized with the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+From the stock rotation tool page you can :ref:`add new rotation plans (rotas)<stock-rotation-new-rota-label>` and see a
+summary of your currently configured rotation plans. You can then edit plan
+details, activate and deactivate plans and manage stages and items on a given
+rotation plan.
+
+|sr_summary|
+
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the Administration
+   module (table id: stock_rotation).
+
+.. _stock-rotation-new-rota-label:
+
+Creating a new rota
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To create a new rota (rotation plan), click the 'New rota' button on the main
+stock rotation page.
+
+|sr_new_rota|
+
+- Name: enter a name or code to identify the rota
+
+- Cyclical:
+
+  -  No: items will remain at the last library on the rotation plan upon
+     reaching the end of the rota
+
+  -  Yes: items will continue to rotate, returning back to the first library on
+     the rotation plan once they have completed their allotted time at the last
+     library, indefinitely until manually removed from the rota
+
+-  Description: optionally add an expanded description of the rota for display
+   in summary views
+
+Once the rota is complete with :ref:`stages<stock-rotation-add-stage-label>`
+and :ref:`items<stock-rotation-add-items-label>`, you can activate the rota to
+begin cycling the items through the rotation.
+
+From the stock rotation tool main page, click on 'Activate' next to the rota.
+
+|sr_summary|
+
+.. _stock-rotation-add-stage-label:
+
+Adding stages to a rota
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Once the rota is created, you can add stages to it. Stages are a length of
+time that an item will stay at a particular library before moving on.
+
+From the stock rotation summary page, click the 'Manage' button and choose the
+'Stages' option.
+
+|sr_manage_stages_button|
+
+Click the 'Add stage' button.
+
+|sr_new_stage|
+
+-  Library: choose the library this stage is for
+
+-  Duration: enter the number of days the item should stay at this library
+   before moving on
+
+Click 'Save'.
+
+|sr_manage_stages|
+
+Once all the stages have been added, you can move them around using the handles
+on the left to change the order.
+
+.. _stock-rotation-add-items-label:
+
+Adding items to a rota
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Once a rota has stages, items can be added to it.
+
+From the stock rotation summary page, click the 'Manage' button and choose the
+'Items' option.
+
+|sr_manage_items_button|
+
+Click the 'Add items' button.
+
+Items can be added to a rota individually (by barcode) or in bulk (via the
+upload of a line delimited barcode file).
+
+|sr_new_item|
+
+Items can also be added to a rota through the staff interface catalog, in the
+'Rota' tab on the left when viewing a detailed record.
+
+|sr_catalog_add|
+
+Choose the rota to add the item to and click 'Add to rota'.
+
+Items can also be automatically added to rotas at acquisition time by using the
+LRP (Library Rotation Plan) field in EDI.
+
+On the Manage > Items page, there will be a summary of all items on the rota
+with their current location. You have the options to immediately progress items,
+mark items as 'in demand' and remove an item from rotation.
+
+|sr_manage_items|
+
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: stock_rotation_manage_items).
+
+-  Move to next stage: progress the item directly to the next stage even if the
+   duration at the current stage is not complete.
+
+-  Add "In demand": double the duration the item will stay at it's current stage
+   compared to what is set in the rota. This is often used for items that are
+   found to be unexpectedly popular at a particular library.
+
+-  Remove from rota: remove the item from the rota.
+
+Individual items can also be managed from the staff interface catalog, in the
+'Rota' tab.
+
+|sr_catalog_view|
+
 .. _item-information-label:
 
 Item information

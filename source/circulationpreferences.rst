@@ -4464,17 +4464,17 @@ Description:
 
 .. _stock-rotation-system-preferences-label:
 
-Stock rotation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stock rotation module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _stockrotation-module-label:
 
 StockRotation
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Disable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the stock rotation module
+
+Default: Disable
 
 Values:
 
@@ -4484,6 +4484,7 @@ Values:
 
 Description:
 
--  If set to 'Enable' then the stock rotation module will appear under Tools.
+-  If set to 'Enable', the :ref:`stock rotation module <stock-rotation-label>`
+   will appear under Cataloging > Automation.
 
 

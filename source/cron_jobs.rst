@@ -1189,6 +1189,100 @@ Required by: :ref:`Automatic item modifications by age <automatic-item-modificat
 
 Frequency suggestions: nightly
 
+.. _cron-stockrotation-label:
+
+Stock rotation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/cronjobs/stockrotation.pl
+
+Does: moves items from one :ref:`stock rotation<stock-rotation-label>` stage to
+the next, if they are available for processing.
+
+Each library will receive a report with "items of interest" for them for
+today's rota checks. Each item there will be an item that should, according
+to Koha, be located on the shelves of that branch, and which should be picked
+up and checked in.
+
+.. Note::
+  
+   The email sent is based on the SR\_SLIP template. It can be customized in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+The item will either:
+
+-  have been placed in transit to their new stage library;
+
+-  have been placed in transit to be returned to their current stage library;
+
+-  have just been added to a rota and will already be at the correct library;
+
+Upon check-in,
+
+-  items that need to be transferred elsewhere will be put in transit and a
+   message will pop up requesting the item be sent to their new branch.
+
+-  items that are already at the correct library will be checked in and no
+   message will pop up.
+
+Required by: :ref:`Stock rotation<stock-rotation-label>` tool
+
+Frequency suggestion: nightly
+
+    **PARAMETERS**
+
+    -  -a|--admin-email
+
+       -  An address to which email reports should also be sent
+
+       -  This is an additional email address to which all email reports will be
+          sent, in addition to sending them to branch email addresses.
+
+    -  -b|--branchcode
+
+       -  Select branch to report on for 'email' reports (default: all)
+
+       -  If the 'email' report is selected, you can use the 'branchcode'
+          parameter to specify which branch's report you would like to see.
+
+       -  The default is 'all'.
+
+    -  -x|--execute
+
+       -  Actually perform stockrotation housekeeping
+
+       -  By default, this script merely reports on the current status of the
+          stock rotation subsystem. In order to actually place items in transit,
+          the script must be run with the 'execute' argument.
+
+    -  -r|--report
+
+       -  Select either 'full' or 'email'
+
+       -  The 'report' argument allows you to select the type of report that
+          will be emitted.
+
+       -  The default is 'full'.
+
+       -  If the 'email' report is selected, you can use the 'branchcode'
+          parameter to specify which branch's report you would like to see.
+
+    -  -S|--Send-all
+
+       -  Send email reports even if the report body is empty
+
+       -  This argument causes even reports with an empty body to be sent.
+
+    -  -s|--send-email
+
+       -  Send reports by email
+
+       -  This argument causes the script to send reports by email.
+
+    -  -h|--help
+
+       -  Display the help message
+
 .. _cron-opac-label:
 
 OPAC

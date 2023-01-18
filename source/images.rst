@@ -919,6 +919,36 @@
 .. |ShowComponentRecordsStaffInterface| image:: images/cataloging/ShowComponentRecordsStaffInterface.png
 				:alt: Record with component records shown in the 'Component' tab, in the staff interface
 
+.. |sr_catalog_add| image:: images/cataloging/stockrotation/sr_catalog_add.png
+				:alt: The 'Rota' tab in a detailed record in the staff interface catalog, the options are to add the item to a rota
+
+.. |sr_catalog_view| image:: images/cataloging/stockrotation/sr_catalog_view.png
+				:alt: The 'Rota' tab in a detailed record in the staff interface catalog, the item has already been added to a rota, the options are to manage the item
+
+.. |sr_manage_items| image:: images/cataloging/stockrotation/sr_manage_items.png
+				:alt: The rota items table
+
+.. |sr_manage_items_button| image:: images/cataloging/stockrotation/sr_manage_items_button.png
+				:alt: The stock rotation summary page, there is one rota in the table, the 'Manage' button on the right of the rota is clicked and the mouse cursor is on the 'Items' option
+
+.. |sr_manage_stages| image:: images/cataloging/stockrotation/sr_manage_stages.png
+				:alt: The rota stages table
+
+.. |sr_manage_stages_button| image:: images/cataloging/stockrotation/sr_manage_stages_button.png
+				:alt: The stock rotation summary page, there is one rota in the table, the 'Manage' button on the right of the rota is clicked and the mouse cursor is on the 'Stages' option
+
+.. |sr_new_item| image:: images/cataloging/stockrotation/sr_new_item.png
+				:alt: Add item to rota form, with a choice between scanning a single barcode or uploading a barcode file
+
+.. |sr_new_rota| image:: images/cataloging/stockrotation/sr_new_rota.png
+				:alt: New rota form
+
+.. |sr_new_stage| image:: images/cataloging/stockrotation/sr_new_stage.png
+				:alt: New stage form
+
+.. |sr_summary| image:: images/cataloging/stockrotation/sr_summary.png
+				:alt: The rota table
+
 .. |stagediff| image:: images/cataloging/marcimport/stagediff.png
 				:alt: A comparison of matching records
 
@@ -2550,11 +2580,6 @@
 .. |image1373| image:: images/opac/MyILLrequests.png
 .. |image1374| image:: images/opac/ILLformpicker.png
 .. |image1375| image:: images/opac/ILLform.png
-.. |image1381| image:: images/tools/stockrotation/sr_summary.png
-.. |image1382| image:: images/tools/stockrotation/sr_edit_rota.png
-.. |image1383| image:: images/tools/stockrotation/sr_manage_stages.png
-.. |image1384| image:: images/tools/stockrotation/sr_manage_items.png
-.. |image1385| image:: images/tools/stockrotation/sr_catalog_view.png
 .. |image1386| image:: images/illrequests/ILLformpickerstaff.png
 .. |image1387| image:: images/illrequests/CreateILLstaff1.png
 .. |image1388| image:: images/illrequests/createILLstaff2.png
