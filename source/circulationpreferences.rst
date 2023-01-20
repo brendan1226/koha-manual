@@ -2616,6 +2616,45 @@ Description:
     cron job <cron-message-queue-label>` is being run periodically to send the
     messages.
 
+.. _enableitemgroupshold-label:
+
+EnableItemGroupHolds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the ability to place holds on item groups.
+
+Values:
+
+-  Don't enable
+
+-  Enable
+
+Default: Don't enable
+
+Description:
+
+-  This system preference allows users to place holds on item groups.
+
+-  This is useful if you need to place holds on a subset of items on a
+   bibliographic record, rather than a specific item or the next available item.
+
+-  Requires :ref:`EnableItemGroups<enableitemgroups-label>`
+
+.. _enableitemgroups-label:
+
+EnableItemGroups
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the item groups feature to allow collecting groups of items on a
+record together.
+
+Description:
+
+-  This system preference enables the item groups feature.
+
+-  It can be used with :ref:`EnableItemGroupHolds<enableitemgroupholds-label>`
+   to allow holds on item groups.
+
 .. _excludeholidaysfrommaxpickupdelay-label:
 
 ExcludeHolidaysFromMaxPickUpDelay
