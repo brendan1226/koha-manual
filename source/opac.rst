@@ -566,6 +566,12 @@ be brought to the same hold screen.
 
    |image986|
 
+-  If the :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system
+   preference is set to 'Enable' and the record has
+   :ref:`item groups <item-groups-label>`, the patron can choose to place a hold
+   on the next available item of a group, rather than the next available item on
+   the whole record or a specific item.
+
 -  Depending on the rules you set regarding item specific holds in your
    :ref:`circulation and fines rules <circulation-and-fines-rules-label>` the patron will be
    allowed to choose whether to place the hold on the next available
