@@ -2183,6 +2183,61 @@ Individual items can also be managed from the staff interface catalog, in the
 
 |sr_catalog_view|
 
+.. _item-groups-label:
+
+Grouping items
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You can group items in order to place holds on a subset of items on a
+bibliographic record, rather than a specific item or the next available item.
+For example, if you have a bibliographic record for a series, and several items
+of each volume, you can group items by volumes and then place holds on the next
+available item of "Vol. 4".
+
+You need to first enable the item groups feature with the
+:ref:`EnableItemGroups<enableitemgroups-label>` system preference.
+
+Once the system preference is enabled, a new 'Item groups' tab will appear in
+the detailed record in the staff interface.
+
+|itemgroupstab-empty|
+
+-  Click on the 'New item group' button
+
+-  In the form that appear,
+
+   |newitemgroup|
+
+   -  Name: enter a name for the group, this name will visible in the staff
+      interface and the OPAC
+
+   -  Display order: enter a number for the position this group should be
+      displayed compared to the other groups of the same record (for example,
+      if you have groups with 0, 1 and 2 as display order, the 0 group will be
+      displayed first, the 1 group will be displayed second and the 2 group
+      will be displayed third. You can put any number in there, your groups can
+      be 3, 11 and 27, in that case, 3 will be displayed first, then 11 and
+      finally 27)
+
+  -  Click 'Submit' to create the group
+
+Once it is created, you can add items to the group.
+
+-  In the 'Holdings' tab, check the items that should be added to the group
+
+-  At the top of the table, there will be batch actions, click on 'Add/move to
+   item group'
+
+-  Choose which group the selected items should be added to
+
+   |addtoitemgroup|
+
+-  Click 'Set item group'
+
+The item group in which each item is will be shown in the 'Holding' table.
+
+|groupeditems|
+
 .. _item-information-label:
 
 Item information

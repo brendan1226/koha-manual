@@ -568,6 +568,9 @@
 .. |addmultiplecopies| image:: images/cataloging/addmultiplecopies.png
 				:alt: The buttons under the add item form are replaced by 'Number of copies of this item to add' with an input box in which to enter the number
 
+.. |addtoitemgroup| image:: images/cataloging/itemgroups/addtoitemgroup.png
+				:alt: Set item group for items form, there is only a drop-down with the different groups available
+
 .. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
 				:alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
 
@@ -688,6 +691,9 @@
 .. |generateshelflist| image:: images/cataloging/inventory/generateshelflist.png
 				:alt: The inventory form, the sections Item location filters, Optional filters for inventory lists or comparing barcodes, and Additional options
 
+.. |groupeditems| image:: images/cataloging/itemgroups/groupeditems.png
+				:alt: The 'Holdings' tab in a detailed record in the staff interface, there are six items, both volume ones are in the item group 'Part one', both volume twos are in the item group 'Part two' and both volume threes are in the item group 'Part three'
+
 .. |ifexample| image:: images/cataloging/marcmodtemplates/ifexample.png
 				:alt: Add a new action form with the following options: Copy first field 090 a to field 952 o if field 952 o doesn't exist Description: Move call number to item record if there isn't one there already
 
@@ -708,6 +714,9 @@
 				
 .. |itemcoverimagedelete| image:: images/cataloging/itemcoverimagedelete.png
 				:alt: Deleting a cover image for an item
+
+.. |itemgroupstab-empty| image:: images/cataloging/itemgroups/itemgroupstab-empty.png
+				:alt: A bibliographic record in the staff interface, the 'Item groups' tab is selected; there are currently no item groups, there is only a 'New item group' button and an empty table
 
 .. |items| image:: images/cataloging/items.png
 				:alt: A record's items in a table
@@ -837,6 +846,9 @@
 
 .. |newlayout| image:: images/cataloging/labelcreator/newlayout.png
 				:alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Layout' option
+
+.. |newitemgroup| image:: images/cataloging/itemgroups/newitemgroup.png
+				:alt: New item group form
 
 .. |newlayoutform| image:: images/cataloging/labelcreator/newlayoutform.png
 				:alt: New label layout form
