@@ -1082,6 +1082,12 @@ place a hold on.
    'non-priority' hold. This type of hold will not prevent the patron who 
    currently has the item to renew their checkout.
 
+-  If the :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system
+   preference is set to 'Enable' and the record has
+   :ref:`item groups <item-groups-label>`, you can choose to place a hold on the
+   next available item of a group, rather than the next available item on the
+   whole record or a specific item.
+
 If you're placing a hold on multiple items you will be presented with
 the next available option for all titles. If no items are available for
 hold it will say so on the confirmation screen.
