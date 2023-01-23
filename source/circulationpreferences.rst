@@ -2616,7 +2616,7 @@ Description:
     cron job <cron-message-queue-label>` is being run periodically to send the
     messages.
 
-.. _enableitemgroupshold-label:
+.. _enableitemgroupholds-label:
 
 EnableItemGroupHolds
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
