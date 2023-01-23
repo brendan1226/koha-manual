@@ -331,7 +331,7 @@ change.
 
 -  Click the 'Duplicate' button at the top of their record
 
-   |image422|
+   |patronedit|
 
 -  All of the fields with the exception of first name, card number,
    username and password have been duplicated. Fill in the missing
@@ -385,7 +385,7 @@ Patrons in Koha can be edited using one of many edit buttons.
 -  To edit the entire patron record simply click the 'Edit' button at
    the top of the patron record.
 
-   |image427|
+   |patronedit|
 
 -  Patron passwords are not recoverable. The stars show on the patron
    detail next to the password label are always there even if a password
@@ -2661,7 +2661,7 @@ OPAC messages
 
 OPAC messages are added to the patron's file using the 'Add message' button.
 
-|image427|
+|patronedit|
 
 To leave a message that the patron will be able to see in the OPAC, choose 
 "OPAC - Patron's name" in the 'Add a message for' field. Enter your message 
