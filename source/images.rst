@@ -1131,6 +1131,21 @@
 .. |patronnotes| image:: images/circ/patronnotes.png
 				:alt: Checkout box with notes and messages next to it
 
+.. |placeholdfindpatron| image:: images/circ/placeholdfindpatron.png
+				:alt: Patron search when placing a hold
+
+.. |placeholdfor| image:: images/circ/placeholdfor.png
+				:alt: Single search result in the staff interface, among the options at the bottom, there is Holds and Place hold for Eva Dillon
+
+.. |placeholdmultiple| image:: images/circ/placeholdmultiple.png
+				:alt: Form for placing holds on multiple bibliographic records
+
+.. |placeholdoptions| image:: images/circ/placeholdoptions.png
+				:alt: The arrow button next to the 'Place hold' at the top of the search results in the staff interface is pressed and the options are: Place hold, Place hold for Eva Dillon, and Forget Eva Dillon
+
+.. |placeholdsingle| image:: images/circ/placeholdsingle.png
+				:alt: Form for placing a hold on a single bibliographic record
+
 .. |recallsawaitingpickup| image:: images/circ/recalls/recallsawaitingpickup.png
 				:alt: Recalls awaiting pickup list
 
@@ -1323,6 +1338,9 @@
 .. |patronagelimit| image:: images/patrons/patronagelimit.png
 				:alt: Warning 'The following fields are wrong. Please fix them. Patron's age is incorrect for their category. Ages allowed are 5-17.'
 
+.. |patronedit| image:: images/patrons/patronedit.png
+				:alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
+
 .. |patronrecalls| image:: images/patrons/patronrecalls.png
 				:alt: The Recalls tab in a patron's detail page shows all the recalls placed by this patron
 
@@ -1423,10 +1441,13 @@
 				:alt: Bibliographic search history
 
 .. |searchresults| image:: images/searching/searchresults.png
-				:alt: Search results screen, 4 results found for 'king arthur'
+				:alt: Search results screen, 129 results found for 'shakespeare'
 
 .. |searchresults-facets| image:: images/searching/searchresults-facets.png
 				:alt: Facets on the search results page
+
+.. |searchresultsingle| image:: images/searching/searchresultsingle.png
+				:alt: A single search result in the staff interface
 
 .. |searchresultssort| image:: images/searching/searchresultssort.png
 				:alt: The sort options in the search results page
@@ -1924,13 +1945,10 @@
 				:alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record
 .. |image420| image:: images/patrons/statspatcat.png
 .. |image421| image:: images/patrons/newinhouse.png
-.. |image422| image:: images/patrons/patronedit.png
 .. |image423| image:: images/patrons/duplicatedpatron.png
 .. |image424| image:: images/patrons/duplicatedpatronfinal.png
 .. |image425| image:: images/patrons/addpatronimage.png
 .. |image426| image:: images/patrons/patronimage.png
-.. |image427| image:: images/patrons/patronedit.png
-				:alt: Row of action buttons at the top of the patron's detail page
 .. |image428| image:: images/patrons/patronpassword.png
 .. |image429| image:: images/patrons/patroneditsection.png
 				:alt: 'Library use' section of the patron's file
@@ -2024,15 +2042,6 @@
 .. |image542| image:: images/circ/leavecircmsg.png
 .. |image543| image:: images/circ/staffmessages.png
 .. |image544| image:: images/circ/opacmsg.png
-.. |image545| image:: images/circ/placeholdbib.png
-.. |image546| image:: images/circ/placeholdsearch.png
-.. |image547| image:: images/circ/placeholdfindpatron.png
-.. |image548| image:: images/circ/searchtohold.png
-.. |image549| image:: images/circ/holdresults.png
-.. |image550| image:: images/circ/holdmultiresults.png
-.. |image551| image:: images/circ/placeholdsingle.png
-.. |image552| image:: images/circ/placeholdmultiple.png
-.. |image553| image:: images/circ/forgethold.png
 .. |image554| image:: images/circ/holdtab.png
 .. |image555| image:: images/circ/holdslist.png
 .. |image556| image:: images/circ/holdpriority.png

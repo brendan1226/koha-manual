@@ -991,115 +991,125 @@ returns claim.
 .. _holds-circulation-label:
 
 Holds
-------------------
+-------------------------------------------------------------------------------
 
 Koha allows patrons to put things on hold. A 'Hold' is a way to reserve
 an item. Depending on your :ref:`circulation and fines
-rules <circulation-and-fines-rules-label>` and :ref:`hold preference <holds-policy-label>`
-settings patrons will be able to place items on hold for pickup at the
-library at a later date/time.
+rules <circulation-and-fines-rules-label>` and
+:ref:`hold system preference <holds-policy-label>` settings, patrons will be
+able to place items on hold for pickup at the library at a later date and time.
 
 .. _placing-holds-in-staff-client-label:
 
-Placing holds in staff client
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Placing holds in the staff interface
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There are several ways to place holds from the staff client. The most
+There are several ways to place holds from the staff interface. The most
 obvious is using the 'Place hold' button at the top of any bibliographic
 record.
 
-|image545|
+|recorddetail|
 
 You can also click the smaller 'Place hold' link found at the top of
 your catalog search results, or the 'Holds' link found below each
 result.
 
-|image546|
+|searchresultsingle|
+
+To place holds on multiple titles at the same time, check the boxes next to the
+titles in the search results, and click the 'Place hold' button at the top of
+the search results.
 
 You will be asked to search for a patron by barcode or any part of their
 name to start the hold process.
 
-|image547|
+|placeholdfindpatron|
 
-If you'd like to search for the patron first and then the bib record for
-the hold, you can open the patron record and click on the 'Search to
-Hold' button at the top of the patron record.
+If you'd like to search for the patron first and then the bibliographic record
+for the hold, you can open the patron record and click on the 'Search to Hold'
+button at the top of the patron record.
 
-|image548|
+|patronedit|
 
 After clicking the button you will be brought to the catalog search page
-where you can find the book(s) you want to place a hold on. Under each
-title on the results you'll see an option to 'Hold for Patron Name.'
+where you can find the title or titles you need to place a hold on. Under each
+title on the results you'll see an option to 'Place hold for (patron name).'
 
-|image549|
+|placeholdfor|
 
-If you want to place a hold on multiple items, simply check the boxes to
-the left of them and click the arrow to the right of the 'Place Hold'
-button.
+If you want to place a hold on multiple titles for this patron, check the boxes
+to the left of the titles, click the arrow to the right of the 'Place Hold'
+button and choose 'Place hold for (patron name)'.
 
-|image550|
+|placeholdoptions|
+
+.. Note::
+
+   Once the holds are placed, you can choose to have Koha 'forget'
+   the patron's name by clicking the arrow to the right of the 'Place hold'
+   button on the search results and choosing the 'Forget (patron name)' option.
 
 Depending on how many items you choose to place a hold on at once you
 will see a different place hold form. If you are placing a hold on one
 bibliographic record you will see a list of all of the items you can
 place a hold on.
 
-|image551|
+|placeholdsingle|
 
--  Enter any notes that might apply to this hold
+-  Patron: the patron's name for whom this hold is
 
--  Choose the library where the patron will pick up the item
+-  Estimated priority: this takes into account holds that are already placed on
+   this title
 
--  If you have the
+-  Note: enter any notes that might apply to this hold
+
+-  Pickup at: choose the library where the patron will pick up the item
+
+-  Request specific item type: if the
    :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-label>`
-   preference set to 'Allow' and the record had more than one item type
-   attached you will see an option to choose to limit the hold to a
-   specific item type
+   system preference is set to 'Allow' there will be an option to choose to
+   limit the hold to a specific item type
 
-   |image1259|
+-  Hold starts on date: if the
+   :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` system preference
+   is set to 'Allow', and the patron wants the hold to start on a date other
+   than today, enter the date here
 
--  If the patron wants the hold to start on a date other than today,
-   enter that in the 'Hold starts on date' field
-
-   -  This option will only appear if the
-      :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` system
-      preference is set to 'Allow'
-
--  If the patron has specified that they don't want the item after a
-   certain date, or if you have limits on hold lengths, you can enter an
+-  Hold expires on: if the patron has specified that they don't want the item
+   after a certain date, or if you have limits on hold lengths, you can enter an
    expiration date for the hold in the 'Hold expires on date'
 
-   -  To have expired holds cancelled automatically you will need to have
-      the :ref:`expired holds <cron-expired-holds-label>` cron job set to run on a
+   .. Note::
+
+      To cancel expired holds automatically you need to have the
+      :ref:`expired holds <cron-expired-holds-label>` cron job set to run on a
       regular basis.
 
--  Next choose if you want to place a hold on the next available item or
-   a specific item by clicking the radio button next to an individual
-   item.
+-  Hold next available item: check if the hold should on the next available
+   item, if not, choose an item group in the 'Hold next available item from an
+   item group' section or a specific item in the 'Place hold on a specific item'
+   section below
 
--  If you are placing a hold for internal purposes, such as checking for 
-   missing pages or needing to add a sticker, you can place a 
-   'non-priority' hold. This type of hold will not prevent the patron who 
-   currently has the item to renew their checkout.
+-  Non-priority hold: if you are placing a hold for internal purposes, such as
+   checking for missing pages or needing to add a label, check the 'Non-priority
+   hold' box. This type of hold will not prevent the patron who currently has
+   the item to renew their checkout.
 
--  If the :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system
-   preference is set to 'Enable' and the record has
-   :ref:`item groups <item-groups-label>`, you can choose to place a hold on the
-   next available item of a group, rather than the next available item on the
-   whole record or a specific item.
+-  Hold next available item from an item group: if the
+   :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system preference
+   is set to 'Enable' and the record has :ref:`item groups <item-groups-label>`,
+   you can choose to place a hold on the next available item of a group, rather
+   than the next available item on the whole record or a specific item.
 
-If you're placing a hold on multiple items you will be presented with
+-  Place hold on a specific item: if the hold should be on a specific item
+   rather than the next available item of the record or the group, select the
+   item that should be placed on hold
+
+If you're placing holds on multiple records you will be presented with
 the next available option for all titles. If no items are available for
 hold it will say so on the confirmation screen.
 
-|image552|
-
-Once your hold is placed, if you'd like to have Koha forget that you
-used the 'Search to hold' function, you can choose to have Koha 'forget'
-the patron's name by clicking the arrow to the right of the 'Place hold'
-button on the search results and choosing the 'Forget' option.
-
-|image553|
+|placeholdmultiple|
 
 .. _managing-holds-label:
 
