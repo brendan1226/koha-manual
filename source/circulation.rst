@@ -1111,87 +1111,122 @@ hold it will say so on the confirmation screen.
 
 |placeholdmultiple|
 
+If your library uses the :ref:`patron clubs feature <patron-clubs-label>`, use
+the clubs tab to place a hold for a club.
+
+To place a hold for a club, click the clubs tab, search for and select the club
+name, and click the 'Place hold' button.
+
+|placeclubhold|
+
 .. _managing-holds-label:
 
 Managing holds
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Holds can be altered and cancelled from the holds tab found on the left
 of the bibliographic record.
 
-|image554|
+|holdtab|
 
 From the list of holds you can change the order of the holds, the pickup
-location, suspend and/or cancel the hold.
+location, suspend, or cancel the hold.
 
-|image555|
+|holdslist|
 
-    **Note**
+.. Note::
 
-    If you have your
-    :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` preference
-    set to "Don't allow" then you will not have the option to put an end
-    date on the hold suspension.
+   If the :ref:`HoldsSplitQueue <HoldsSplitQueue-label>` system preference is
+   set, you will see the holds list split across different tables by either
+   pickup library, item type or both.
 
-    **Note**
+.. Note::
 
-    If you have your
-    :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` preference
-    set to "Don't allow" you will not have the option to edit the date the
-    hold was placed (the column labelled Date).
+   If the :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` system
+   preference is set to "Don't allow", you will not have the option to edit the
+   date the hold was placed (the column labelled Date).
 
-    **Note**
+.. Note::
 
-    If you have the :ref:`HoldsSplitQueue <HoldsSplitQueue-label>` system preference
-    set you will see the holds list split across different tables by either
-    pickup library, itemtype or both.
+   Depending on how the :ref:`HidePatronName <HidePatronName-label>` system
+   preference is set, the list may show card numbers instead of names in the
+   patron column like in the image above.
 
-    **Note**
+.. _changing-holds-order-label:
 
-    Depending on how you have your :ref:`HidePatronName <HidePatronName-label>`
-    system preference set the list may show card numbers instead of
-    names in the patron column like in the image above.
+Changing the order of the holds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To rearrange or delete holds, simply make a selection from the
-'Priority' pull down or click the arrows to the right of the priority
-pull down.
+To rearrange holds, make a selection from the 'Priority' drop-down or click the
+arrows to the right of the priority pull down.
 
-|image556|
+|holdpriority|
 
-If you use the priority pull down to rearrange or delete holds you will
-need to click the 'Update hold(s)' button to save your changes.
+.. Warning::
 
-Clicking the down arrow to the right of the hold will stick the hold at
-the bottom of the list even if more requests are made.
+   Clicking the double down arrow to the right of the hold will stick the hold
+   at the bottom of the list even if more requests are made.
 
-For example, your library has home-bound patrons that are allowed to
-keep books out for months at a time. It would not be fair to other
-patrons if a home-bound patron were able to check out a brand new book
-and keep it for months. For this reason, the home-bound patron's hold
-request would stay at the bottom of the queue until everyone else who
-wanted to read that book has already done so.
+   For example, if your library has home-bound patrons that are allowed to keep
+   items out for months at a time, it would not be fair to other patrons if a
+   home-bound patron were able to check out a brand new book and keep it for
+   months. For this reason, the home-bound patron's hold request would stay at
+   the bottom of the queue until everyone else who wanted to read that book has
+   already done so.
 
-|image557|
+   In the list of existing holds, lowest priority holds are indicated by the
+   double down arrow with a line underneath.
 
-If a patron asks to have their hold suspended and you have the
-:ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>` system preference set
-to 'allow' you can do so by clicking the 'Suspend' button to far right. If
-the patron gives you a date for the items to become unsuspended you can
+   |lowestpriority|
+
+   Clicking the double arrow again will put the hold back in regular priority,
+   in last place.
+
+.. _suspend-holds-label:
+
+Suspending holds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If a patron asks to have their hold suspended and the
+:ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>` system preference is
+set to 'Allow', you can do so by clicking the 'Suspend' button at the far right.
+
+If the patron gives you a date for the holds to resume, you can
 enter that in the date box and click the 'Update hold(s)' button to save
 your changes.
 
-|image558|
+|suspendholds|
 
-To delete or cancel a hold click the red 'X' to the right of the hold
-line. To delete/cancel a bunch of holds you can choose 'del' from pull
-down to the left of each line and then click 'Update hold(s)' at the
+.. Note::
+
+   If the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
+   system preference is set to "Don't allow" there will not be the option to put
+   an end date on the hold suspension.
+
+.. Note::
+
+   The :ref:`auto\_unsuspend\_holds.pl cron job <cron-unsuspend-holds-label>` is
+   required to automatically resume suspended holds.
+
+You can also unsuspend holds manually by clicking the 'Unsusped' button.
+
+If the :ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>` system preference is set
+to 'Allow', patrons will be able to suspend and unsuspend their own holds from
+:ref:`their online account <your-summary-label>`.
+
+.. _cancel-holds-label:
+
+Deleting holds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To delete or cancel a hold, click the red trash can to the right of the hold
+line.
+
+To delete/cancel a bunch of holds you can choose 'del' from the drop-down menu
+on the left of each line and then click 'Update hold(s)' at the
 bottom of the list.
 
-|image559|
-
-If your library uses the :ref:`patron clubs feature <patron-clubs-label>`, use the clubs tab to place a hold for a club. To place a hold for a club, click the clubs tab, search for and select the club name, and click the 'Place hold' button.
-
-|image1460|
+|cancelholds|
 
 .. _receiving-holds-label:
 
