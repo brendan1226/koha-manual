@@ -1044,6 +1044,9 @@
 .. |batchlocaluse| image:: images/circ/batchlocaluse.png
 				:alt: Batch checkout to a statistical patron, all checkouts were recorded as local use
 
+.. |cancelholds| image:: images/circ/cancelholds.png
+				:alt: The list of existing holds on a record, the Priority drop-down is open and the mouse cursor is on the 'del' option.
+
 .. |canceloverduerecalls| image:: images/circ/recalls/canceloverduerecalls.png
 				:alt: Screenshot of the overdue recalls, the Actions button is clicked and the mouse cursor is on the Cancel option.
 
@@ -1092,14 +1095,26 @@
 .. |holditem| image:: images/circ/holditem.png
 				:alt: Holdings table in a bibliographic record in the staff interface, the item's status indicates that it is Waiting at Centerville since 07/28/2022. Hold for Mary Burton.
 
+.. |holdpriority| image:: images/circ/holdpriority.png
+				:alt: In the table of existing holds on a record, the Priority drop-down is open
+
 .. |HoldsAutoFill| image:: images/circ/HoldsAutoFill.png
 				:alt: Hold found and confirmed message. The only option is to print the slip
+
+.. |holdslist| image:: images/circ/holdslist.png
+				:alt: List of existing holds on a record
+
+.. |holdtab| image:: images/circ/holdtab.png
+				:alt: 'Holds' tab of a bibliographic record
 
 .. |holdwaitingcheckinwarn| image:: images/circ/holdwaitingcheckinwarn.png
 				:alt: Hold found item is already waiting checkin message
 
 .. |holdwaitingwarn| image:: images/circ/holdwaitingwarn.png
 				:alt: Warning message when attempting to checkout an item that is currently on hold and awaiting pickup to another patron. There are two options: Cancel hold and Revert waiting status. And three buttons: Yes, checkout, Don't checkout and print slip, or No, don't checkout.
+
+.. |lowestpriority| image:: images/circ/lowestpriority.png
+				:alt: In the list of existing holds on a record, the last hold in the list has the lowest priority activated.
 
 .. |markoverduerecallsqueue| image:: images/circ/recalls/markoverduerecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Mark as overdue option.
@@ -1130,6 +1145,9 @@
 
 .. |patronnotes| image:: images/circ/patronnotes.png
 				:alt: Checkout box with notes and messages next to it
+
+.. |placeclubhold| image:: images/circ/placeclubhold.png
+				:alt: Club search box when placing a hold for a patron club
 
 .. |placeholdfindpatron| image:: images/circ/placeholdfindpatron.png
 				:alt: Patron search when placing a hold
@@ -1176,6 +1194,8 @@
 .. |renewbutton| image:: images/circ/renewbutton.png
 				:alt: Two buttons 'Renew or check in selected items' and 'Renew all'
 
+.. |suspendholds| image:: images/circ/suspendholds.png
+				:alt: List of existing holds on a record, the first hold is suspended until 03/14/2023
 
 .. COURSE RESERVES
 
@@ -2042,12 +2062,6 @@
 .. |image542| image:: images/circ/leavecircmsg.png
 .. |image543| image:: images/circ/staffmessages.png
 .. |image544| image:: images/circ/opacmsg.png
-.. |image554| image:: images/circ/holdtab.png
-.. |image555| image:: images/circ/holdslist.png
-.. |image556| image:: images/circ/holdpriority.png
-.. |image557| image:: images/circ/lowestpriority.png
-.. |image558| image:: images/circ/suspendholds.png
-.. |image559| image:: images/circ/cancelholds.png
 .. |image565| image:: images/circ/transfer.png
 .. |image566| image:: images/circ/itemtransferred.png
 .. |image567| image:: images/circ/itemintransit.png
@@ -2626,7 +2640,6 @@
 .. |image1450| image:: images/admin/accounting/cashregisters.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1459| image:: images/pointofsale/changeamount.gif
-.. |image1460| image:: images/tools/patronclubs/placeclubhold.png
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
 .. |image1463| image:: images/patrons/addGuarantor2.png
