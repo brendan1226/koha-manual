@@ -2204,7 +2204,7 @@ the detailed record in the staff interface.
 
 -  Click on the 'New item group' button
 
--  In the form that appear,
+-  In the form that appears,
 
    |newitemgroup|
 
