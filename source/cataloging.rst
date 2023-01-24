@@ -2194,6 +2194,11 @@ For example, if you have a bibliographic record for a series, and several items
 of each volume, you can group items by volumes and then place holds on the next
 available item of "Vol. 4".
 
+.. Note::
+
+   Staff users need the
+   :ref:`manage\_item\_groups permission <patron-permissions-defined-label>`
+
 You need to first enable the item groups feature with the
 :ref:`EnableItemGroups<enableitemgroups-label>` system preference.
 
