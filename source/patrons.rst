@@ -944,6 +944,11 @@ Patron permissions defined
       -  The ability to manage :ref:`item templates <item-templates-label>` 
          created by other users
 
+   -  Create, update and delete item groups, add or remove items from an item 
+      group (manage\_item\_groups)
+
+      -  The ability to manage :ref:`item groups <item-groups-label>`
+
 -  Manage patrons fines and fees (updatecharges)
 
    -  Discount debits for patrons (discount)
