@@ -2238,6 +2238,9 @@ The item group in which each item is will be shown in the 'Holding' table.
 
 |groupeditems|
 
+To delete an item group, go to the 'Item groups' tab, and click the 'Delete'
+button. This will only delete the group, the items will remain, but ungrouped.
+
 .. _item-information-label:
 
 Item information
