@@ -802,6 +802,8 @@ is likely to use or that are used by the system.
 
       -  Missing (4)
 
+      -  Missing from bundle (5)
+
       You can change those to suit your organization's needs, but the values must 
       be numerical.
 
@@ -836,6 +838,8 @@ is likely to use or that are used by the system.
       -  Not for loan (1)
 
       -  Staff collection (2)
+
+      -  Added to bundle (3)
 
       You can change those to suit your organization's needs, but the values must 
       be numerical.
