@@ -745,10 +745,12 @@ Configuration
 
 First you need to make some configuration choices.
 
-Item types - you may want to create a separate item type to identify
+Item types - you may want to
+:ref:`create a separate item type<adding-item-types-label>` to identify
 your bundles.
 
-Circulation rules - you can optionally create circulation rules for your
+Circulation rules - you can optionally
+:ref:`create circulation rules<defining-circulation-rules-label>` for your
 bundle item type.
 
 There are two system preferences which control the status values used
