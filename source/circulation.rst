@@ -772,7 +772,7 @@ for bundles with the ‘c’ set as a default value if you will use bundles
 regularly. You can also add any custom fields to the template that might
 be unique to bundles such as size or weight.
 
-.. image:: ./images/bundles/image10.png
+|leader|
 
 Your catalogue record will contain information to identify the content 
 of the bundle. 
@@ -781,7 +781,7 @@ For example, if the bundle is a box of resources for school children on
 the topic of oceans, the catalogue record might look something like the 
 one shown below.
 
-.. image:: ./images/bundles/image19.png
+|bundlerecord|
 
 Add an item record for each physical bundle. It is likely that you will
 want a specific item type for bundles so that you can identify them
@@ -798,18 +798,18 @@ Adding items to bundles
 Click on Manage bundle and then the Add to bundle button to add items to
 the bundle using the barcode of the item.
 
-.. image:: ./images/bundles/image25.png
+|addtobundle|
 
 You will see a message telling you that the item has been added
 successfully.
 
-.. image:: ./images/bundles/image17.png
+|addedtobundle|
 
 When you have finished scanning in items you can click on Close and view
 the bundle contents. The bundle contents list can be exported or printed
 if required.
 
-.. image:: ./images/bundles/image2.png
+|managebundle|
 
 Important: Items added to bundles are still attached to their permanent
 catalogue record, however, they cannot be checked out individually. When
@@ -818,17 +818,17 @@ viewed in the holdings table of the permanent record along with a link
 to the bundle. The Not for Loan status can be defined in the
 BundleNotLoanValue system preference.
 
-.. image:: ./images/bundles/image22.png
+|bundleditemnotforloan|
 
 If an item is already found to be attached to the bundle, a warning
 message will be displayed.
 
-.. image:: ./images/bundles/image20.png
+|alreadyattached|
 
 If an item cannot be added to the bundle for any other reason a failure
 message will display.
 
-.. image:: ./images/bundles/image23.png
+|belongstootherbundle|
 
 Removing items from bundles
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -841,22 +841,22 @@ To remove multiple items from the bundle you have two options:
 Use the ‘Remove from bundle’ button from within the Manage bundle
 display
 
-.. image:: ./images/bundles/image8.png
+|removefrombundlebutton|
 
 Scan in barcodes in the same way as you add items to bundles. You will
 see a confirmation dialogue to let you know the item has been removed.
 
-.. image:: ./images/bundles/image21.png
+|removedfrombundle|
 
 If the item couldn’t be removed you will see a Failure message.
 
-.. image:: ./images/bundles/image12.png
+|barcodematchedmultiple|
 
 The second way to remove multiple items is to scan the barcode of the
 item into the checkin box and you will be given the option to remove the
 item from its bundle.
 
-.. image:: ./images/bundles/image15.png
+|checkinbundleditem|
 
 When you have finished working with a bundle you can close the contents
 list by clicking on the Manage bundle button again.
@@ -875,7 +875,7 @@ Remember, once an item is within a bundle it cannot be checked out
 individually. If you try to do this the following alert will be
 displayed.
 
-.. image:: ./images/bundles/image4.png
+|confirmcheckout|
 
 *[Note: the option ‘Yes, checkout (Y)’ will be removed - Martin still to
 complete]*
@@ -885,13 +885,13 @@ suggest that users are currently given too many permissions]*
 
 You can see the checkout from the patron’s list of checkouts.
 
-.. image:: ./images/bundles/image7.png
+|checkedoutbundle|
 
 You can also see that the bundle is checked out from the status column
 of the Holdings table of the catalogue record.from the catalogue record
 display.
 
-.. image:: ./images/bundles/image16.png
+|checkedoutbundle-record|
 
 Checkin
 ^^^^^^^
@@ -904,7 +904,7 @@ returned, will display at the top of the dialogue. Beneath the list will
 be a ‘Barcodes’ box where you are expected to scan the barcodes of the
 returned items one by one.
 
-.. image:: ./images/bundles/image1.png
+|confirmbundlecontent|
 
 As you scan items, the matching row in the list will be highlighted to
 give some visual feedback. You also see a running total of items that
@@ -917,11 +917,11 @@ checkin.
 If all the bundle items were marked as found you will be presented with
 a message to say the checkin is complete.
 
-.. image:: ./images/bundles/image5.png
+|bundleverified|
 
 You can view and print a contents list.
 
-.. image:: ./images/bundles/image18.png
+|bundlecontents|
 
 Missing items
 ^^^^^^^^^^^^^
@@ -931,11 +931,11 @@ check in will proceed but you will be alerted to the fact that the
 bundle content has changed and you will be given the option to view and
 print an updated contents list.
 
-.. image:: ./images/bundles/image9.png
+|missingitems|
 
 You can also view a list of the missing items.
 
-.. image:: ./images/bundles/image24.png
+|itemsmissingfrombundle|
 
 Any items that were missing during the verification stage will
 automatically be marked with an appropriate Lost status and a return
@@ -944,12 +944,12 @@ your own Lost statuses as Authorized values and can control which lost
 status is used via the BundleLostValue system preference. For example a
 ‘Missing from bundle’ status as shown below.
 
-.. image:: ./images/bundles/image14.png
+|missingfrombundlestatus|
 
 In the Manage bundle contents view, the missing item displays with the
 date last seen.
 
-.. image:: ./images/bundles/image26.png
+|bundleditemlastseen|
 
 Claims returned process
 ^^^^^^^^^^^^^^^^^^^^^^^
@@ -957,19 +957,19 @@ Claims returned process
 Within the patron record the missing items are listed as claims returned
 and can be viewed from the Claim(s) tab in the Checkouts table.
 
-.. image:: ./images/bundles/image3.png
+|patrontabs|
 
 Click on the numbered square to view the missing items for the patron.
 
 If an item is found it should be checked in. The checkin dialogue box
 will include a button to ‘Resolve’ the claim.
 
-.. image:: ./images/bundles/image6.png
+|claimedreturned|
 
 You are required to add a resolution reason and can optionally change
 the lost value of the item.
 
-.. image:: ./images/bundles/image13.png
+|resolvereturnclaim|
 
 Inventory (checking bundle contents at any time)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -980,7 +980,7 @@ a modified confirmation dialogue is displayed which will include all
 items expected to be present in the bundle, even those currently marked
 as lost.
 
-.. image:: ./images/bundles/image11.png
+|confirmbundlecontent-2|
 
 This allows for a quick view of what should be in the bundle and what’s
 currently marked as missing. You can optionally cancel the checkin or

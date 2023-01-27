@@ -1008,11 +1008,20 @@
 
 .. CIRCULATION
 
+.. |addedtobundle| image:: images/circ/bundles/addedtobundle.png
+				:alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Success: Added' followed by a barcode
+
+.. |addtobundle| image:: images/circ/bundles/addtobundle.png
+				:alt: 'Add to bundle' pop-up, with a field to enter a barcode
+
 .. |accompanyingmaterials| image:: images/circ/accompanyingmaterials.png
 				:alt: Message in circulation, the message says "Note about the accompanying materials: + 1 folded map"
 
 .. |actionsmenu| image:: images/circ/articlerequests/actionsmenu.png
 				:alt: The actions menu next to a new article request has the following options, 'Set request as pending', 'Process request', 'Complete request', 'Cancel request', and 'Print slip'
+
+.. |alreadyattached| image:: images/circ/bundles/alreadyattached.png
+				:alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Warning: item xxxx already attached'
 
 .. |articlerequestbatchprocess| image:: images/circ/articlerequests/articlerequestbatchprocess.png
 				:alt: The actions button gives access to the option to complete the selected requests, cancel the selected requests or print the slip
@@ -1035,6 +1044,9 @@
 .. |articlerequeststaffinterfacenotification| image:: images/circ/articlerequests/articlerequeststaffinterfacenotification.png
 				:alt: Pending article request notification at the bottom of the main page of the staff interface
 
+.. |barcodematchedmultiple| image:: images/circ/bundles/barcodematchedmultiple.png
+				:alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failed: Barcode matched more than one item' followed by a barcode
+
 .. |batchcheckout| image:: images/circ/batchcheckout.png
 				:alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
 
@@ -1043,6 +1055,24 @@
 
 .. |batchlocaluse| image:: images/circ/batchlocaluse.png
 				:alt: Batch checkout to a statistical patron, all checkouts were recorded as local use
+
+.. |belongstootherbundle| image:: images/circ/bundles/belongstootherbundle.png
+				:alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failure: item xxxx belongs to another bundle'
+
+.. |bundlecontents| image:: images/circ/bundles/bundlecontents.png
+				:alt: 'Bundle contents' pop-up showing the barcode and title of each bundled item; there are two buttons: Close and Print
+
+.. |bundleditemlastseen| image:: images/circ/bundles/bundleditemlastseen.png
+				:alt: A section to manage the bundle is open under the bundle item, showing the attached items, a column status indicates 'Present' for all items except one, this one has 'Last seen' with a date
+
+.. |bundleditemnotforloan| image:: images/circ/bundles/bundleditemnotforloan.png
+				:alt: Holdings tab in a detailed record in the staff interface, one of the items has the 'Added to bundle' not for loan status, the status column also shows which bundle this item is a part of with a link to the bundle
+
+.. |bundlerecord| image:: images/circ/bundles/bundlerecord.png
+				:alt: Detailed view of a record in the staff interface, it is a simple record with two items, both items have a 'Manage bundle' button on the right
+
+.. |bundleverified| image:: images/circ/bundles/bundleverified.png
+				:alt: 'Bundle verified' checkin message with a button to view the bundle contents
 
 .. |cancelholds| image:: images/circ/cancelholds.png
 				:alt: The list of existing holds on a record, the Priority drop-down is open and the mouse cursor is on the 'del' option.
@@ -1062,6 +1092,15 @@
 .. |canceltransferrecallsqueue| image:: images/circ/recalls/canceltransferrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Cancel recall and return to option.
 
+.. |checkedoutbundle| image:: images/circ/bundles/checkedoutbundle.png
+				:alt: Checkouts tab in a patron file in the staff interface, the checked out bundle appears as a normal checkout
+
+.. |checkedoutbundle-record| image:: images/circ/bundles/checkedoutbundle-record.png
+				:alt: Holdings tab in a detailed record in the staff interface, the item is marked as checked out, with the name of the patron, their cardnumber and the due date
+
+.. |checkinbundleditem| image:: images/circ/bundles/checkinbundleditem.png
+				:alt: Warning when checking in an item that says 'Item belongs in bundle This item belongs in a bundle' followed by the title and barcode of the bundle and a button 'Remove from bundle'
+
 .. |checkoutpatron| image:: images/circ/checkoutpatron.png
 				:alt: Check out tab of a patron file, current checkouts are hidden
 
@@ -1079,6 +1118,18 @@
 
 .. |circulationsearchbar| image:: images/circ/circulationsearchbar.png
 				:alt: The search bar at the top of the circulation module main page; the selected tab is Check out
+
+.. |claimedreturned| image:: images/circ/bundles/claimedreturned.png
+				:alt: Warning message 'This item has been claimed as returned by' followed by the name and cardnumber of the patron and a button 'Resolve'
+
+.. |confirmbundlecontent| image:: images/circ/bundles/confirmbundlecontent.png
+				:alt: Please confirm bundle contents for xxxx pop-up, the pop-up shows the list of items that should be in the bundle, showing the title, author, item type and barcode, with a field in which to scan the bundled items' barcodes. One barcode has already been scanned, and there is a message 'Verified' followed by the barcode, visually, the scanned item is in a different color in the list above
+
+.. |confirmbundlecontent-2| image:: images/circ/bundles/confirmbundlecontent-2.png
+				:alt: Please confirm bundle contents for xxxx pop-up, the pop-up shows the list of items that should be in the bundle, showing the title, author, item type, barcode and status, with a field in which to scan the bundled items' barcodes. One item has the status 'Missing from bundle', the other items have the 'Present' status
+
+.. |confirmcheckout| image:: images/circ/bundles/confirmcheckout.png
+				:alt: Warning message that says 'Please confirm checkout Item is normally not for loan (Added to bundle). Check out anyway?' with two buttons: Yes, checkout (Y) and No, don't check out (N)
 
 .. |existingrecallsbibliorecord| image:: images/circ/recalls/existingrecallsbibliorecord.png
 				:alt: Recalls tab of a bibliographic record show all the existing recalls on this record, the Actions button is clicked and the mouse cursor is on the Cancel option.
@@ -1113,11 +1164,26 @@
 .. |holdwaitingwarn| image:: images/circ/holdwaitingwarn.png
 				:alt: Warning message when attempting to checkout an item that is currently on hold and awaiting pickup to another patron. There are two options: Cancel hold and Revert waiting status. And three buttons: Yes, checkout, Don't checkout and print slip, or No, don't checkout.
 
+.. |itemsmissingfrombundle| image:: images/circ/bundles/itemsmissingfrombundle.png
+				:alt: Items missing from bundle at checkin pop-up, showing the barcode and title of each missing item; there are two buttons: Close and Print
+
+.. |leader| image:: images/circ/bundles/leader.png
+				:alt: The leader cataloging form, the values are the default ones except for position 7 Bibliographic level, which is set to c - Collection
+
 .. |lowestpriority| image:: images/circ/lowestpriority.png
 				:alt: In the list of existing holds on a record, the last hold in the list has the lowest priority activated.
 
+.. |managebundle| image:: images/circ/bundles/managebundle.png
+				:alt: A section to manage the bundle is open under the bundle item, showing the attached items
+
 .. |markoverduerecallsqueue| image:: images/circ/recalls/markoverduerecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Mark as overdue option.
+
+.. |missingfrombundlestatus| image:: images/circ/bundles/missingfrombundlestatus.png
+				:alt: Holdings tab in a detailed record in the staff interface, one of the items has the 'Missing from bundle' lost status, the status column also shows which bundle this item is a part of with a link to the bundle
+
+.. |missingitems| image:: images/circ/bundles/missingitems.png
+				:alt: Warning message 'Bundle had missing items Bundle contents list updated', there are two buttons 'View updated contents list' and 'View list of missing items'
 
 .. |oldrecalls| image:: images/circ/recalls/oldrecalls.png
 				:alt: Old recalls list
@@ -1145,6 +1211,9 @@
 
 .. |patronnotes| image:: images/circ/patronnotes.png
 				:alt: Checkout box with notes and messages next to it
+
+.. |patrontabs| image:: images/circ/bundles/patrontabs.png
+				:alt: Tabs at the bottom of a patron's file in the staff interface: 0 Checkouts, 0 Holds, Claims 0 / 1, Restrictions
 
 .. |placeclubhold| image:: images/circ/placeclubhold.png
 				:alt: Club search box when placing a hold for a patron club
@@ -1175,6 +1244,15 @@
 
 .. |recallstopulltransfer| image:: images/circ/recalls/recallstopulltransfer.png
 				:alt: Recalls to pull table, the Cancel button is replaced by Cancel and return to if the item is in transit
+
+.. |removedfrombundle| image:: images/circ/bundles/removedfrombundle.png
+				:alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Success: Removed' followed by a barcode
+
+.. |removefrombundlebutton| image:: images/circ/bundles/removefrombundlebutton.png
+				:alt: A section to manage the bundle is open under the bundle item, there are two buttons: 'Add to bundle' and 'Remove from bundle'
+
+.. |resolvereturnclaim| image:: images/circ/bundles/resolvereturnclaim.png
+				:alt: 'Resolve return claim' pop-up with one field for the resolution and the new item lost value
 
 .. |requestmanagement| image:: images/circ/articlerequests/requestmanagement.png
 				:alt: Article requests table
