@@ -3985,6 +3985,60 @@ Description:
 -  You can configure which ILL notices should be sent to staff.  More details can be found 
    in the :ref:`ILL email notifications <ILL-email-notification-label>` section.
 
+.. _itembundles-preferences-label:
+
+Item bundles
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _bundlelostvalue-label:
+
+BundleLostValue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to 
+represent 'missing from bundle' at return.
+
+Default: 5
+
+Description:
+
+-  This system preference is used when circulating item bundles to set the lost
+   status of the item when it is missing from it's bundle upon checkin.
+
+-  The value in this system preference should be a number, representing a lost 
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
+
+-  The default value for this preference is 5, which is the 'Missing from bundle'
+   status in the default values for the LOST category. If you didn't install the
+   default values, make sure the system preference value refers to an actual
+   lost status.
+
+.. _bundlenotloanvalue-label:
+
+BundleNotLoanValue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use the :ref:`NOT_LOAN authorized value<existing-values-label>` \_\_\_ to
+represent 'added to bundle' when an item is attached to bundle.
+
+Default: 3
+
+Description:
+
+-  This system preference is used when creating item bundles, to set the not for
+   loan status of the item when it is added to a bundle so that the item itself
+   cannot be circulated by itself, but only as part as the bundle.
+
+-  The value in this system preference should be a number, representing a not
+   for loan status in the
+   :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
+
+-  The default value for this preference is 3, which is the 'Added to bundle'
+   status in the default values for the NOT\_LOAN category. If you didn't
+   install the default values, make sure the system preference value refers to
+   an actual not for loan status (the status should be positive so that patrons
+   cannot place holds on the bundled item).
+
 .. _patron-restrictions-label:
 
 Patron restrictions
