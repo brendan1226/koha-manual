@@ -728,7 +728,7 @@ Circulating bundles
 -------------------
 
 This feature adds the ability to create bundles of items that can be
-checked out as a single entity. A bundle could for exampl be a box of 
+checked out as a single entity. A bundle could for example be a box of 
 related items from your library or a collection of musical scores 
 which need to be circulated together.
 
@@ -767,12 +767,14 @@ The bundle functionality will only be displayed if you create a
 catalogue record with the Leader, (000 MARC tag) position 7 set to ‘c’
 for Collection.
 
-Note: It might be useful to have a separate MARC bibliographic framework
-for bundles with the ‘c’ set as a default value if you will use bundles
-regularly. You can also add any custom fields to the template that might
-be unique to bundles such as size or weight.
-
 |leader|
+
+.. Note::
+
+   It might be useful to have a separate MARC bibliographic framework
+   for bundles with the ‘c’ set as a default value if you will use bundles
+   regularly. You can also add any custom fields to the template that might
+   be unique to bundles such as size or weight.
 
 Your catalogue record will contain information to identify the content 
 of the bundle. 
@@ -811,14 +813,17 @@ if required.
 
 |managebundle|
 
-Important: Items added to bundles are still attached to their permanent
-catalogue record, however, they cannot be checked out individually. When
-added to a bundle an item’s Not for Loan status is updated and can be
-viewed in the holdings table of the permanent record along with a link
-to the bundle. The Not for Loan status can be defined in the
-BundleNotLoanValue system preference.
+.. Warning::
 
-|bundleditemnotforloan|
+   Items added to bundles are still attached to their permanent
+   catalogue record, however, they cannot be checked out individually. When
+   added to a bundle an item’s
+   :ref:`Not for Loan status<9527-notforloan-status-label>` is updated and can
+   be viewed in the holdings table of the permanent record along with a link
+   to the bundle. The Not for Loan status can be defined in the
+   :ref:`BundleNotLoanValue system preference<bundlenotloanvalue-label>`.
+
+   |bundleditemnotforloan|
 
 If an item is already found to be attached to the bundle, a warning
 message will be displayed.
@@ -877,12 +882,6 @@ displayed.
 
 |confirmcheckout|
 
-*[Note: the option ‘Yes, checkout (Y)’ will be removed - Martin still to
-complete]*
-
-*[Martin: This relies on CAN_user_circulate_force_checkout.. I would
-suggest that users are currently given too many permissions]*
-
 You can see the checkout from the patron’s list of checkouts.
 
 |checkedoutbundle|
@@ -896,7 +895,7 @@ display.
 Checkin
 ^^^^^^^
 
-Checkin bundles in the usual way from Circulation. You will then be
+Check in bundles in the usual way from Circulation. You will then be
 prompted to verify the presence of each item that belongs in the bundle.
 
 A list of the items currently attached to the bundle, and expected to be
@@ -940,8 +939,9 @@ You can also view a list of the missing items.
 Any items that were missing during the verification stage will
 automatically be marked with an appropriate Lost status and a return
 claim added to track which checkout lost the contained item. You can add
-your own Lost statuses as Authorized values and can control which lost
-status is used via the BundleLostValue system preference. For example a
+your own Lost statuses as :ref:`authorized values<existing-values-label>` and
+can control which lost status is used via the
+:ref:`BundleLostValue system preference<bundlelostvalue-label>`. For example a
 ‘Missing from bundle’ status as shown below.
 
 |missingfrombundlestatus|
