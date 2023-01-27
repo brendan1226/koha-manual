@@ -754,9 +754,9 @@ bundle item type.
 There are two system preferences which control the status values used
 with bundles:
 
--  BundleNotLoanValue.
+-  :ref:`BundleNotLoanValue<bundlenotloanvalue-label>`.
 
--  BundleLostValue.
+-  :ref:`BundleLostValue<bundlelostvalue-label>`.
 
 Creating bundles
 ~~~~~~~~~~~~~~~~
