@@ -379,18 +379,32 @@
 
 .. PATRONS AND CIRCULATION
 
+.. |addattribute| image:: images/admin/patroncirc/addattribute.png
+				:alt: Patron attribute form
+
+.. |attributes| image:: images/admin/patroncirc/attributes.png
+				:alt: Table of all patron attribute types already set up
+
 .. |defaultarticlerequestfee| image:: images/admin/patroncirc/defaultarticlerequestfee.png
 				:alt: Default article request fee by patron category form in the circulation and fines rules page
 
 .. |defaultopenarticlerequestslimit| image:: images/admin/patroncirc/defaultopenarticlerequestslimit.png
 				:alt: Default open article requests limit by patron category form in the circulation and fines rules page
 
+.. |deletepatronattr| image:: images/admin/patroncirc/deletepatronattr.png
+				:alt: Message saying 'Could not delete patron attribute type "STAFFID" — it is in use by 1 patron records'
+
 .. |newpatroncategory| image:: images/admin/patroncirc/newpatroncategory.png
 				:alt: New patron category form
 
+.. |pa_class| image:: images/admin/patroncirc/pa_class.png
+				:alt: Tables of all patron attribute types already set up, separated in two tables, 'Unclassified types' and 'Additional ID'
 
 .. |patroncatlist| image:: images/admin/patroncirc/patroncatlist.png
 				:alt: Patron categories table
+
+.. |showattribute| image:: images/admin/patroncirc/showattribute.png
+				:alt: The brief display of patron information on the left of the patron file, it has an extra line with Employee #
 
 .. CATALOG ADMINISTRATION
 
@@ -1400,6 +1414,45 @@
 .. |2falogincode| image:: images/patrons/2falogincode.png
 				:alt: When two-factor authentication is enabled and a user has enabled it in their account, a two-factor authentication code field will appear after they have entered their username and password to log into the staff interface
 
+.. |addaltaddress| image:: images/patrons/addaltaddress.png
+				:alt: 'Alternate address' section of the patron form
+
+.. |addaltcontact| image:: images/patrons/addaltcontact.png
+				:alt: 'Alternate contact' section of the patron form
+
+.. |addattributes| image:: images/patrons/addattributes.png
+				:alt: 'Additional attributes' section of the patron form, there is one attribute called 'Department' with a drop-down menu, a subheading 'Additional ID', with another attribute called 'Employee #'
+
+.. |addcontact| image:: images/patrons/addcontact.png
+				:alt: The Contact information section of the new patron form
+
+.. |addGuarantor| image:: images/patrons/addGuarantor.png
+				:alt: 'Patron guarantor' and 'Non-patron guarantor' sections of the patron form
+
+.. |addGuarantor2| image:: images/patrons/addGuarantor2.png
+				:alt: Search for patron pop up window
+
+.. |addGuarantor3| image:: images/patrons/addGuarantor3.png
+				:alt: List of results from the patron search when searching for a guarantor
+
+.. |addGuarantor4| image:: images/patrons/addGuarantor4.png
+				:alt: Patron guarantor section of the add new patron form with a patron selected as guarantor, the Relationship drop down menu is open, the options are father and mother
+
+.. |addhouseboundroles| image:: images/patrons/addhouseboundroles.png
+				:alt: 'Housebound roles' section of the patron form
+
+.. |addlibmanagement| image:: images/patrons/addlibmanagement.png
+				:alt: 'Library management' section of the patron form
+
+.. |addlibsetup| image:: images/patrons/addlibsetup.png
+				:alt: 'Library set-up' and 'OPAC/Staff login' sections of the patron form
+
+.. |addmainaddress| image:: images/patrons/addmainaddress.png
+				:alt: Main address section of the add new patron form
+
+.. |addpatronmsg| image:: images/patrons/addpatronmsg.png
+				:alt: 'Patron messaging preferences' section of the patron form
+
 .. |addrestriction| image:: images/patrons/addrestriction.png
 				:alt: Form to add a restriction on the patron's file
 
@@ -1409,8 +1462,14 @@
 .. |cancelledcharge| image:: images/patrons/cancelledcharge.png
 				:alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
 
+.. |circnote| image:: images/patrons/circnote.png
+				:alt: Circulation note appearing in red to the right of the checkout box
+
 .. |circulationhistory| image:: images/patrons/circHistory040123.png
 				:alt: Table of patron's circulation history
+
+.. |duplicatewarn| image:: images/patrons/duplicatewarn.png
+				:alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record
 
 .. |holdssummary| image:: images/patrons/holdssummary.png
 				:alt: Table of patron's current holds
@@ -1433,11 +1492,20 @@
 .. |myaccount| image:: images/patrons/myaccount.png
 				:alt: The user menu at the top of the page in the staff interface, the cursor is on the 'My account' option.
 
+.. |newpatron| image:: images/patrons/newpatron.png
+				:alt: Drop down of patron categories when adding a new patron
+
+.. |opacnote| image:: images/patrons/opacnote.png
+				:alt: 'Messages for you' box in the patron's online account with a note saying 'This is an OPAC note'
+
 .. |patronagelimit| image:: images/patrons/patronagelimit.png
 				:alt: Warning 'The following fields are wrong. Please fix them. Patron's age is incorrect for their category. Ages allowed are 5-17.'
 
 .. |patronedit| image:: images/patrons/patronedit.png
 				:alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
+
+.. |patronidentity| image:: images/patrons/patronidentity.png
+				:alt: 'Patron identity' section of the patron form
 
 .. |patronrecalls| image:: images/patrons/patronrecalls.png
 				:alt: The Recalls tab in a patron's detail page shows all the recalls placed by this patron
@@ -1865,13 +1933,6 @@
 .. |image161| image:: images/admin/patroncirc/defaultcheckholds.png
 .. |image162| image:: images/admin/patroncirc/checkoutsperpatron.png
 .. |image163| image:: images/admin/patroncirc/holdsperitem.png
-.. |image164| image:: images/admin/patroncirc/attributes.png
-.. |image165| image:: images/admin/patroncirc/addattribute.png
-.. |image166| image:: images/admin/patroncirc/showattribute.png
-.. |image167| image:: images/admin/patroncirc/pa_class.png
-.. |image168| image:: images/admin/patroncirc/patronattribute.png
-.. |image169| image:: images/admin/patroncirc/pa_class-patron.png
-.. |image170| image:: images/admin/patroncirc/deletepatronattr.png
 .. |image171| image:: images/admin/patroncirc/librarytransferselect.png
 .. |image172| image:: images/admin/patroncirc/collectcodes.png
 .. |image173| image:: images/admin/patroncirc/limittocollcode.png
@@ -2017,30 +2078,6 @@
 .. |image392| image:: images/tools/tasksched/taskscheduler.png
 .. |image393| image:: images/tools/tasksched/scheduledreports.png
 .. |image394| image:: images/tools/tasksched/savedreports.png
-
-.. |image407| image:: images/patrons/newpatron.png
-				:alt: Drop down of patron categories when adding a new patron
-.. |image408| image:: images/patrons/addpatronform.png
-				:alt: 'Patron identity' section of the patron form
-.. |image409| image:: images/patrons/addcontact.png
-.. |image410| image:: images/patrons/addGuarantor.png
-				:alt: 'Patron guarantor' and 'Non-patron guarantor' sections of the patron form
-.. |image411| image:: images/patrons/addaltaddress.png
-				:alt: 'Alternate address' section of the patron form
-.. |image412| image:: images/patrons/addaltcontact.png
-				:alt: 'Altenate contact' section of the patron form
-.. |image413| image:: images/patrons/addlibmanagement.png
-				:alt: 'Library management' section of the patron form
-.. |image414| image:: images/patrons/addlibsetup.png
-				:alt: 'Library set-up' and 'OPAC/Staff login' sections of the patron form
-.. |image415| image:: images/patrons/circnote.png
-				:alt: Circulation note appearing in red to the right of the checkout box
-.. |image416| image:: images/patrons/addattributes.png
-				:alt: 'Additional attributes' section of the patron form
-.. |image417| image:: images/patrons/addpatronmsg.png
-				:alt: 'Patron messaging preferences' section of the patron form
-.. |image418| image:: images/patrons/duplicatewarn.png
-				:alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record
 .. |image420| image:: images/patrons/statspatcat.png
 .. |image421| image:: images/patrons/newinhouse.png
 .. |image423| image:: images/patrons/duplicatedpatron.png
@@ -2720,14 +2757,6 @@
 .. |image1459| image:: images/pointofsale/changeamount.gif
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
-.. |image1463| image:: images/patrons/addGuarantor2.png
-				:alt: Search for patron pop up window
-.. |image1464| image:: images/patrons/addGuarantor3.png
-				:alt: Lst of results from the patron search
-.. |image1465| image:: images/patrons/addGuarantor4.png
-				:alt: Patron guarantor section of the add new patron form with a patron selected as guarantor
-.. |image1466| image:: images/patrons/addmainaddress.png
-				:alt: Main address section of the add new patron form
 .. |image1468| image:: images/patrons/deletepatronfines.png
 .. |image1469| image:: images/patrons/deletepatron.png
 .. |image1470| image:: images/patrons/deletepatroncheckout.png
@@ -2750,8 +2779,6 @@
 				:alt: Add new CSV profile form filled with MARC information
 .. |image1503| image:: images/tools/opacproblemreports/opacproblemreports.png
 				:alt: Table of problem reports submitted by patrons
-.. |image1504| image:: images/patrons/opacnote.png
-				:alt: 'Messages for you' box in the patron's online account with a note saying 'This is an OPAC note'
 .. |image1505| image:: images/patrons/opacmessage.png
 				:alt: Pop-up modal for 'Add message' with the option 'Add a message for OPAC - Patron's name' chosen
 .. |image1506| image:: images/patrons/opacmessage2.png
@@ -2760,8 +2787,6 @@
 				:alt: OPAC message appearing in the patron's detail page in the staff interface just under the edit buttons
 .. |image1508| image:: images/patrons/opacmessage4.png
 				:alt: OPAC message appearing in the patron's checkout page to the right of the checkout box
-.. |image1509| image:: images/patrons/addhouseboundroles.png
-				:alt: 'Housebound roles' section of the patron form
 .. |image1510| image:: images/admin/basicparams/parentitemtype.png
 				:alt: Item types DVD and Blu-ray, where DVD is the parent of Blu-ray
 .. |image1511| image:: images/admin/patroncirc/parentitemtypecircrule.png
