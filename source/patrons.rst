@@ -2656,12 +2656,12 @@ OPAC notes are added to the patron's file through the
 :ref:`edit patron form <editing-patrons-label>`, in the 'Library set-up' 
 section.
 
-|image414|
+|addlibsetup|
 
 They show up in the :ref:`'Your summary' section <your-summary-label>` of the 
 patron's online account in the OPAC.
 
-|image1504|
+|opacnote|
 
 In the staff interface, OPAC notes will be in the 'Library use' section of the 
 patron's file.
@@ -2718,7 +2718,7 @@ If the :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-
 'show', patrons will be able to modify their messaging preferences in their 
 online account.
 
-|image417|
+|addpatronmsg|
 
 -  Item due: A notice on the day and item is due back at the library
 

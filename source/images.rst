@@ -443,6 +443,9 @@
 .. |Display856uAsImage-results| image:: images/admin/globalprefs/Display856uAsImage-results.png
 				:alt: Search results in the staff interface, one of the 856 field is displayed as an image in the listing
 
+.. |DisplayClearScreenButton| image:: images/admin/globalprefs/DisplayClearScreenButton.png
+				:alt: The checkout box in a patron file, in the top right corner of the box, there is a printer button and an X button
+
 .. |DisplayIconsXSLT| image:: images/admin/globalprefs/DisplayIconsXSLT.png
 				:alt: Screenshot of the XSLT icons in the search results in the staff interface
 
@@ -1843,8 +1846,6 @@
 .. |image33| image:: images/admin/globalprefs/CircAutocompl.png
 .. |image34| image:: images/admin/globalprefs/FilterBeforeOverdueReport.png
 .. |image35| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
-.. |image36| image:: images/admin/globalprefs/DisplayClearScreenButtonOff.png
-.. |image37| image:: images/admin/globalprefs/DisplayClearScreenButton.png
 .. |image38| image:: images/admin/globalprefs/ExportRemoveFields.png
 .. |image39| image:: images/admin/globalprefs/ExportWithCsvProfile.png
 .. |image40| image:: images/admin/globalprefs/itemBarcodeFallbackSearch.png

@@ -2144,7 +2144,7 @@ Patron attribute types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Administration > Patrons and circulation > Patron
-attribute types
+   attribute types
 
 Patron attributes can be used to define custom fields to associate with
 your patron records. In order to enable the use of custom fields you

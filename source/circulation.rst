@@ -233,6 +233,13 @@ enter on your keyboard or scan a blank piece of paper with your barcode
 scanner. The idea being that you're "checking out" a blank barcode which
 triggers Koha to print the 'Quick slip.'
 
+If you have the :ref:`DisplayClearScreenButton <displayclearscreenbutton-label>`
+system preference set to 'Show print quick slip and clear buttons' or 'Show
+print slip and clear buttons', there will be a small printer button in the top
+right of the checkout box, which can be used to print the slip or quick slip.
+
+|DisplayClearScreenButton|
+
 You can also click the Print button at the top of the screen and choose
 'Print slip' or 'Print quick slip'.
 
