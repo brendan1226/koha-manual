@@ -1404,6 +1404,23 @@ To add a new patron category click 'New category' at the top of the page
       *not* be blocked from renewing and placing holds in the OPAC, regardless 
       of the setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
 
+-  Check for previous checkouts: if the
+   :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is set
+   to either 'Unless overridden by patron category' options, you will be able
+   to set the value for this particular patron category here.
+
+   -  Yes and try to override system preferences: Koha will check if the patron
+      already checked out this item, unless the patron's personal settings
+      prevent it.
+
+   -  No and try to override system preferences: Koha will not check in the
+      patron already checked out this item, unless the patron's personal
+      settings permit it.
+
+   -  Inherit from system preferences: the setting of the
+      :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference
+      will be followed.
+
 -  Default privacy: choose the default privacy settings for patrons of this
    category. 
 
@@ -2124,136 +2141,132 @@ types and types that remain with their home library.
 .. _patron-attribute-types-label:
 
 Patron attribute types
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Administration > Patrons and circulation > Patron
+attribute types
 
 Patron attributes can be used to define custom fields to associate with
 your patron records. In order to enable the use of custom fields you
 need to set the :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>`
 system preference.
 
--  *Get there:* More > Administration > Patrons and circulation > Patron
-   attribute types
-
 A common use for this field would be for a student ID number or a
 Driver's license number.
 
-|image164|
+|attributes|
 
 .. _adding-patron-attributes-label:
 
-Adding patron attributes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding patron attribute types
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To add a new patron attribute type, click the 'New patron attribute
 type' button at the top of the page
 
-|image165|
+|addattribute|
 
--  In the 'Patron attribute type code', enter a short code to identify
-   this field
+-  Patron attribute type code: enter a short code to identify this field
 
-   -  **Important**
+   .. Warning::
 
-          This field is limited to 10 characters (numbers and letters
-          only)
+      This field is limited to 10 characters (numbers and letters only)
 
-   -  **Important**
+   .. Warning::
 
-          This setting cannot be changed after an attribute is defined
+      This setting cannot be changed after an attribute is defined
 
--  In the 'Description' field, enter a longer (plain text) explanation
-   of what this field will contain
+-  Description: enter a longer (plain text) explanation of what this field will
+   contain
 
--  Check the box next to 'Repeatable' to let a patron record have
-   multiple values of this attribute.
+-  Repeatable: check this box if a patron record can have multiple values of
+   this attribute.
 
-   -  **Important**
+   .. Warning::
 
-          This setting cannot be changed after an attribute is defined
+      This setting cannot be changed after an attribute is defined
 
--  If 'Unique identifier' is checked, the attribute will be a unique
-   identifier which means, if a value is given to a patron record, the
+-  Unique identifier: check this box if a value is given to a patron record, the
    same value cannot be given to a different record.
 
    -  Unique attributes can be used as match points on the :ref:`patron
       import tool <patron-import-label>`
 
-   -  **Important**
+   .. Warning::
 
-          This setting cannot be changed after an attribute is defined
+      This setting cannot be changed after an attribute is defined
 
--  Check 'Display in OPAC' to display this attribute on a patron's
+-  Display in OPAC: check this box to display this attribute on a patron's
    details page in the OPAC.
 
--  Check 'Editable in OPAC' to enable patrons to edit this information in 
-   the OPAC.
+-  Editable in OPAC: check this box to enable patrons to edit this information
+   in the OPAC.
 
--  Check 'Searchable' to make this attribute searchable in the staff
-   patron search.
+-  Searchable: check this box to make this attribute searchable in the staff
+   interface's patron search.
 
--  Check 'Display in patron's brief information' to make this attribute visible in the
-   patron's short detail display on the left of the checkout screen and
-   other patron pages
+-  Mandatory: check this box if the attribute must be filled for every patron
 
-   |image166|
+-  Display in patron's brief information: check this box to make this attribute
+   visible in the patron's short detail display on the left of the checkout
+   screen and other patron pages
 
--  Authorized value category; if one is selected, the patron record
+   |showattribute|
+
+-  Authorized value category: if one is selected, the patron record
    input page will only allow values to be chosen from the authorized
    value list.
 
-   -  You will first need to add an authorized value list for it to
-      appear in this menu
+   -  You will first need to
+      :ref:`add an authorized value list<add-new-authorized-value-category-label>`
+      for it to  appear in this menu
 
-      -  *Get there:*\ More > Administration > Basic parameters >
-         :ref:`Authorized values <authorized-values-label>`
+   .. Warning::
 
-   -  **Important**
+      An authorized value list is not enforced during
+      :ref:`batch patron import<patron-import-label>`.
 
-          an authorized value list is not enforced during batch patron
-          import.
+-  Library limitations: if you would like this attribute to only be used by
+   specific branches you can choose those branches from this list. Choose 'All
+   branches' to show it for all libraries.
 
--  If you would like this attribute to only be used by specific branches
-   you can choose those branches from the 'Branches limitation' list.
-   Choose 'All branches' to show it for all libraries.
+   .. Warning::
 
-   -  **Important**
+      Patrons with attributes already set for them will not be altered. The
+      branch limitation only limits the field based on the library at which the
+      current staff is logged in.
 
-          Note that items with locations already set on them will not be
-          altered. The branch limitation only limits the choosing of an
-          authorized value based on the home branch of the current staff
-          login. All authorized values for item records (LOC, LOST,
-          CCODE, etc) will show in the OPAC for all patrons.
+      If an attribute is set for a patron, it will be displayed in their file
+      to all staff. However, only staff from the selected branches will be able
+      to edit it.
 
--  If you'd like to only show this attribute on patrons of one type
-   choose that patron type from the 'Category' pull down
+-  Category: if you'd like to only show this attribute on patrons of one type
+   choose that patron category here
 
--  If you have a lot of attributes it might be handy to group them so
+-  Class: if you have a lot of attributes it might be handy to group them so
    that you can easily find them for editing. If you create an
-   :ref:`Authorized value <authorized-values-label>` for PA\_CLASS it will show
-   in the 'Class' pull down and you can then change your attributes page
+   :ref:`authorized value <authorized-values-label>` for PA\_CLASS it will show
+   in the 'Class' drop-down menu and you can then change your attributes page
    to have sections of attributes
 
-   |image167|
+   |pa_class|
 
--  Click Save to save your new attribute
+Click 'Save' to save your new attribute.
 
-Once added your attribute will appear on the list of attributes and also
-on the patron record add/edit form
+Once added, your attribute will appear on the list of attributes and also
+on the :ref:`patron record add/edit form<add-a-new-patron-label>`
 
-|image168|
-
-If you have set up classes for organizing attributes they will appear
-that way on the add/edit patron form
-
-|image169|
+|addattributes|
 
 .. _editing/deleting-patron-attributes-label:
 
-Editing/deleting patron attributes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Editing/deleting patron attribute types
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Each patron attribute has an edit and a delete link beside it on the
+Each patron attribute has an edit and a delete button beside it on the
 list of attributes.
+
+|attributes|
 
 Some fields in the attribute will not be editable once created:
 
@@ -2265,7 +2278,7 @@ Some fields in the attribute will not be editable once created:
 
 You will be unable to delete an attribute if it's in use.
 
-|image170|
+|deletepatronattr|
 
 .. _library-transfer-limits-label:
 

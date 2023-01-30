@@ -21,26 +21,33 @@ Once there you can add a new patron.
 
 -  Click 'New patron'
 
-   |image407|
+   |newpatron|
 
--  The fields that appear on the patron add form can be controlled by
-   editing the :ref:`BorrowerUnwantedField <BorrowerUnwantedField-label>` system preference.
+.. Note::
 
--  Required fields are defined in the :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>` system
+   The fields that appear on the patron add form can be controlled by
+   editing the :ref:`BorrowerUnwantedField <BorrowerUnwantedField-label>`
+   system preference.
+
+.. Note::
+
+   Required fields are defined in the
+   :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>` system
    preference
 
 -  First, enter the identifying information regarding your patron
 
-   |image408|
+   |patronidentity|
 
-   -  'Salutation' is populated by the :ref:`BorrowersTitles <BorrowersTitles-label>` system preference
+   -  'Salutation' is populated by the
+      :ref:`BorrowersTitles <BorrowersTitles-label>` system preference
 
-   -  **Note**
+      .. Note::
 
-          If you'd like to prevent full names from printing on
-          :ref:`slips <notices-and-slips-label>` and you're not using the Initials or
-          Other name fields for anything else, you can use them for
-          shortened versions of the name to then be printed on the slip.
+         If you'd like to prevent full names from printing on
+         :ref:`slips <notices-and-slips-label>` and you're not using the Initials or
+         Other name fields for anything else, you can use them for
+         shortened versions of the name to then be printed on the slip.
 
           For example:
 
@@ -68,45 +75,45 @@ Once there you can add a new patron.
 -  If this patron is a child, you will be asked to attach the child
    patron to an adult patron (guarantor)
 
-.. Note::
+   |addGuarantor|
 
-   Guarantors can only be attached to patrons whose :ref:`category <patron-categories-label>` 
-   has 'Can be guarantee' set to 'Yes'.
+   .. Note::
 
-   |image410|
+      Guarantors can only be attached to patrons whose :ref:`category <patron-categories-label>`
+      has 'Can be guarantee' set to 'Yes'.
 
-   -  If the guarantor is a patron of the library, click 'Search to add' to 
+   -  If the guarantor is a patron of the library, click 'Add guarantor' to 
       search your system for an existing patron
 
-      |image1463|
+      |addGuarantor2|
 
    -  Click 'Select' to choose the patron
 
-      |image1464|
+      |addGuarantor3|
 
-   -  The relationships are set using the :ref:`borrowerRelationship <borrowerRelationship-label>` system 
-      preference
+   -  The relationships are set using the
+      :ref:`borrowerRelationship <borrowerRelationship-label>` system preference
 
-      |image1465|
+      |addGuarantor4|
 
-           **Note**
+      .. Note::
 
-           It is possible to add more than one guarantor to a patron account 
-           (both parents for example).
+         It is possible to add more than one guarantor to a patron account
+         (both parents for example).
 
    -  If the guarantor is not a patron, you can still add their information in 
       the 'Non-patron guarantor' section.
 
 -  Next enter the main address and contact information
 
-   |image1466|
+   |addmainaddress|
 
-       **Note**
+   .. Note::
 
-       The street type is populated by the ROADTYPE 
-       :ref:`authorized values <existing-values-label>`
+      The street type drop-down menu is populated by the ROADTYPE
+      :ref:`authorized values <existing-values-label>`
 
-   |image409|
+   |addcontact|
 
    -  For contact information, note that the primary phone number and primary 
       email address are the ones that appear on notices and slips printed
@@ -114,31 +121,34 @@ Once there you can add a new patron.
       primary email is also the one that overdue notices and other
       messages go to.
 
+   -  The 'Main contact method' can be used in reports and for staff to know
+      which method to use first when trying to contact the patron.
+
 -  You can also record an alternate address for each patron. This could be used 
    in an academic setting to store the patron's home address for example.
 
-   |image411|
+   |addaltaddress|
 
 -  Each patron can have an alternate contact. An alternate contact could be a 
    parent or guardian, for example.
 
-   |image412|
+   |addaltcontact|
 
 -  The library management section includes values that are used within
    the library
 
-   |image413|
+   |addlibmanagement|
 
    -  The card number field is automatically calculated if you have the
       :ref:`autoMemberNum <autoMemberNum-label>` system preference set that way
 
-      -  **Note**
+      .. Note::
 
-             For a newly installed system this preference will start at
-             1 and increment by 1 each time after. To have it start with
-             the starting number of your barcodes, enter the first
-             barcode by hand in the patron record and save the patron.
-             After that the field will increment that number by 1.
+         For a newly installed system, this preference will start at 1 and
+         increment by 1 each time after. To have it start with the starting
+         number of your barcodes, enter the first barcode by hand in the patron
+         record and save the patron. After that, the field will increment that
+         number by 1.
 
    -  If you accidentally chose the wrong patron category at the
       beginning you can fix that here
@@ -148,9 +158,13 @@ Once there you can add a new patron.
       -  You can create drop-down menus for these fields by adding values 
          in the Bsort1 and Bsort2 :ref:`authorized values categories <existing-values-label>`
 
-   -  'Allow auto-renewal of items' is used to control whether this patron’s checkouts will be renewed according to the circulation rules. If set to ‘Yes’, items for which automatic renewal is enabled in the circulation rules will be automatically renewed. This requires the 
-      :ref:`automatic_renewal cronjob <cron-automatic-renewal-label>` to run 
-      daily. If set to ‘No’, items for which automatic renewal is enabled in the circulation rules will not be automatically renewed.
+   -  'Allow auto-renewal of items' is used to control whether this patron’s
+      checkouts will be renewed according to the circulation rules. If set to
+      ‘Yes’, items for which automatic renewal is enabled in the circulation
+      rules will be automatically renewed. This requires the
+      :ref:`automatic_renewal cronjob <cron-automatic-renewal-label>` to run
+      daily. If set to ‘No’, items for which automatic renewal is enabled in the
+      circulation rules will not be automatically renewed.
 
    -  'Check for previous checkouts' is used to set the patron's personal 
       preference regarding checking their circulation history to see if they 
@@ -160,7 +174,7 @@ Once there you can add a new patron.
 
 -  Next, the library set-up section includes additional library settings
 
-   |image414|
+   |addlibsetup|
 
    -  The registration date will automatically be filled in with today's
       date
@@ -171,17 +185,17 @@ Once there you can add a new patron.
    -  The OPAC note is a note for the patron, it will appear in the patron's 
       online account on the OPAC
 
-      |image1504|
+      |opacnote|
 
-      **Note**
+      .. Note::
 
-      See also :ref:`OPAC messages <opac-messages-label>`
+         See also :ref:`OPAC messages <opac-messages-label>`
 
    -  The Circulation note is meant solely for your library staff and
       will appear when the circulation staff goes to check an item out
       to the patron
 
-      |image415|
+      |circnote|
 
 -  The 'OPAC/Staff interface login' section asks for the username and 
    password to be used by the patron (or staff member) to log into their 
@@ -195,46 +209,45 @@ Once there you can add a new patron.
    system preference), you will be able to choose a 
    :ref:`housebound role <housebound-patrons-label>` for this patron.
 
-   |image1509|
+   |addhouseboundroles|
 
 -  If you have set :ref:`additional patron attributes <patron-attribute-types-label>` 
    in the administration module, these will appear next
 
-   |image416|
+   |addattributes|
 
 -  Finally, if you have the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system 
    preference set to 'allow,' you can choose the messaging preferences for 
    this patron.
 
-   |image417|
+   |addpatronmsg|
 
    See the definition of each notice in the 
    :ref:`advance notices and hold notices <advance-notices-and-hold-notices-label>`
    section
 
-   -  **Important**
+   .. Warning::
 
-          These preferences will override any you set via the :ref:`patron
-          categories <adding-a-patron-category-label>`
+      These preferences will override any you set via the
+      :ref:`patron categories <adding-a-patron-category-label>`
 
-   -  **Important**
+   .. Warning::
 
-          These preference can be altered by the patron via the OPAC if the 
-          :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>` system preference is set to 
-          'show'
+      These preferences can be altered by the patron via the OPAC if the
+      :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`
+      system preference is set to 'show'.
 
 -  Once finished, click 'Save'
 
-If the system suspects this patron is a duplicate of another it will
-warn you.
+If the system suspects this patron is a duplicate of another it will warn you.
 
-|image418|
+|duplicatewarn|
 
-    **Note**
+.. Note::
 
-    See the :ref:`PatronDuplicateMatchingAddFIelds <PatronDuplicateMatchingAddFIelds-label>` system preference to see 
-    or change which fields are used to detect duplicate patrons. The default is 
-    the surname, the firstname and the date of birth.
+   See the :ref:`PatronDuplicateMatchingAddFIelds <PatronDuplicateMatchingAddFIelds-label>`
+   system preference to see or change which fields are used to detect duplicate
+   patrons. The default is the surname, the firstname and the date of birth.
 
 If you have set a minimum or upper age limit on the patron category and
 are requiring that the birth date be filled in, Koha will warn you if
