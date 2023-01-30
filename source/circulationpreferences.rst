@@ -2562,6 +2562,34 @@ Description:
 
    |decreaseLoanHighHoldsDuration|
 
+.. _defaultholdpickuplocation-label:
+
+DefaultHoldPickupLocation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When placing a hold via the staff interface default the pickup location
+to the \_\_\_ .
+
+Values:
+
+-  item's holding library
+
+-  item's home library
+
+-  logged in library
+
+Default: logged in library
+
+Description:
+
+-  This system preference lets you determine which library is the default
+   pickup location while
+   :ref:`placing holds in the staff interface<placing-holds-in-staff-client-label>`.
+
+.. Warning::
+
+   This system preference only applies to item-level holds.
+
 .. _displaymultiplacehold-label:
 
 DisplayMultiPlaceHold
