@@ -3421,8 +3421,8 @@ Default: Don't show clear screen button
 Description:
 
 -  This system preference is used to display a small button in the corner of
-   the checkout box to print either the quick slip or the slip, and clear the
-   screen
+   the checkout box to print either the quick slip or the slip, and go back to
+   the main checkout page
 
    |DisplayClearScreenButton|
 
