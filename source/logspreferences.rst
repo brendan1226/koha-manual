@@ -684,7 +684,7 @@ Description:
 
       -  EXPIRE: a recall expired
 
-      -  FULFILL: a recall was filled (confirmed and set aside to wait for pickup)
+      -  FILL: a recall was filled (confirmed and set aside to wait for pickup)
 
       -  OVERDUE: the status of a recall was set to 'overdue'
 
