@@ -3403,22 +3403,28 @@ Values:
 .. _displayclearscreenbutton-label:
 
 DisplayClearScreenButton
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Show
-
-Asks: \_\_\_ a button to clear the current patron from the screen on the
-circulation screen.
+Asks: \_\_\_ to clear the current patron from the screen on the circulation
+screen.
 
 Values:
 
--  Don't show
+-  Show print quick slip and clear buttons
 
-   |image36|
+-  Show print slip and clear buttons
 
--  Show
+-  Don't show clear screen button
 
-   |image37|
+Default: Don't show clear screen button
+
+Description:
+
+-  This system preference is used to display a small button in the corner of
+   the checkout box to print either the quick slip or the slip, and clear the
+   screen
+
+   |DisplayClearScreenButton|
 
 .. _exportcirchistory-label:
 
@@ -4067,7 +4073,7 @@ Description:
    an actual not for loan status (the status should be positive so that patrons
    cannot place holds on the bundled item).
 
-.. _patron-restrictions-label:
+.. _patron-restrictions-preferences-label:
 
 Patron restrictions
 ~~~~~~~~~~~~~~~~~~~
