@@ -1318,7 +1318,7 @@ To add a new patron category click 'New category' at the top of the page
        -  Adult: most common patron type, usually used for a general 'Patron' 
           category.
 
-       -  Child: children patrons can have a guardian to be attached to them.
+       -  Child: another common patron type.
 
        -  Staff: library staff
 
@@ -1333,6 +1333,10 @@ To add a new patron category click 'New category' at the top of the page
 
    -  This field is required in order to save your patron category.
       If left blank you will be presented with an error.
+
+-  Can be guarantee: if the patrons of this category can have guarantors, choose
+   yes. This will make the 'Patron guarantor' and 'Non-patron guarantor'
+   sections appear in the :ref:`patron form<add-a-new-patron-label>`.
 
 -  Branch limitations: if necessary, limit this patron category to only some 
    branches in your library system. Select 'All branches' if you would like 

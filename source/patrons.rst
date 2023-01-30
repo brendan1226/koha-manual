@@ -68,9 +68,10 @@ Once there you can add a new patron.
 -  If this patron is a child, you will be asked to attach the child
    patron to an adult patron (guarantor)
 
-   **Note**
+.. Note::
+
    Guarantors can only be attached to patrons whose :ref:`category <patron-categories-label>` 
-   is of the 'Child', 'Professional' or 'Organization' type.
+   has 'Can be guarantee' set to 'Yes'.
 
    |image410|
 
