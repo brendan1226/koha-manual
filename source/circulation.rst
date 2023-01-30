@@ -1107,6 +1107,12 @@ place a hold on.
    rather than the next available item of the record or the group, select the
    item that should be placed on hold
 
+   .. Note::
+
+      The default pickup library for item-level holds is determined by the
+      :ref:`DefaultHoldPickupLocation <defaultholdpickuplocation-label>`
+      system preference.
+
 If you're placing holds on multiple records you will be presented with
 the next available option for all titles. If no items are available for
 hold it will say so on the confirmation screen.
