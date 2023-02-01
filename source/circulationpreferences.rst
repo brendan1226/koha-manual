@@ -2041,7 +2041,8 @@ Default: Disable
 
 Description:
 
--  This system preference is the main switch for the curbside pickup module.
+-  This system preference is the main switch for the
+   :ref:`curbside pickup module<curbside-pickup-configuration-label>`.
 
 .. _fines-policy-label:
 

@@ -385,6 +385,9 @@
 .. |attributes| image:: images/admin/patroncirc/attributes.png
 				:alt: Table of all patron attribute types already set up
 
+.. |curbsidepickupconfiguration| image:: images/admin/patroncirc/curbsidepickup/curbsidepickupconfiguration.png
+				:alt: Curbside pickup configuration page, there are tabs at the top of the page for each library in the system, with a form under them
+
 .. |defaultarticlerequestfee| image:: images/admin/patroncirc/defaultarticlerequestfee.png
 				:alt: Default article request fee by patron category form in the circulation and fines rules page
 

@@ -2439,6 +2439,66 @@ down menu to make city selection easy.
 This will allow for easy entry of local cities into the patron record
 without risking the potential for typos or mistaken zip/postal codes.
 
+.. _curbside-pickup-configuration-label:
+
+Curbside pickup
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The curbside pickup feature is used to set up appointments with patrons for them
+to pick up their holds. This section is used to configure the pickup windows
+
+-  *Get there:* More > Administration > Patrons and circulation > Curbside
+   pickup
+
+.. Note::
+
+   In order to use this module, you must enable it with the
+   :ref:`CurbsidePickup <curbsidepickup-label>` system preference.
+
+.. _curbside-pickup-setup-label:
+
+Setting up curbside pickup
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  From the configuration page, click the tab corresponding to the library for
+   which you're setting up curbside pickup
+
+   |curbsidepickupconfiguration|
+
+-  Fill out the form
+
+   -  Enable: check this box to enable curbside pickup at this library
+
+   -  Pickup interval: enter the number of minutes each curbside pickup
+      interaction will take
+
+   -  Maximum patrons per interval: enter the number of patrons who can pickup
+      in the same interval
+
+   -  Patron-scheduled pickup: check this box if you want to allow patrons to
+      set up their own curbside pickup appointment through the OPAC
+
+   -  Enable for waiting holds only: check this box if curbside pickup should be
+      limited to patrons who have holds awaiting pickup
+
+-  Create curbside pickup slots
+
+   -  For each slot, enter the day of the week, the starting and ending hours
+      of the time slot in which patrons can come
+
+      -  these can be your opening hours, if you allow curbside pickup
+         throughout the day, or specific time slots in which you allow patrons
+         to come by
+
+      -  For the hours, the format must be XX:XX (numbers with a colon) and it
+         must be in 24-hour format (e.g. 1 PM is 13:00)
+
+   -  Click 'Add'
+
+-  Click 'Save configuration'
+
+Do this for every library that offers curbside pickup.
+
 .. _patron-restriction-types-label:
 
 Patron restrictions
