@@ -2019,6 +2019,30 @@ Description:
    circulation rules to these items while they are being used for a
    specific course.
 
+.. _curbside-pickup-preferences-label:
+
+Curbside pickup module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _curbsidepickup-label:
+
+CurbsidePickup
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the curbside pickup module.
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Default: Disable
+
+Description:
+
+-  This system preference is the main switch for the curbside pickup module.
+
 .. _fines-policy-label:
 
 Fines policy
