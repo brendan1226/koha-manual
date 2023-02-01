@@ -690,6 +690,10 @@ Patron permissions defined
       -  The permission to manage the checkout notes written by users
           through the OPAC
 
+   -  Manage curbside pickups (manage\_curbside\_pickups)
+
+      -  The permission to manage patron curbside pickup appointments
+
    -  Manage restrictions for accounts (manage\_restrictions)
 
       -  Grants permission to the staff member to lift a restriction that
@@ -775,6 +779,12 @@ Patron permissions defined
 
       -  The ability the access the :ref:`configure columns <column-settings-label>`
          page in the administration module.
+
+   -  Manage curbside pickups (manage\_curbside\_pickups)
+
+      -  The permission to
+         :ref:`manage curbside pickup slots and parameters<curbside-pickup-configuration-label>`
+         in the administration module.
 
    -  Manage Did you mean? configuration (manage\_didyoumean)
 
