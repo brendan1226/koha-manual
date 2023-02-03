@@ -1352,6 +1352,133 @@ the item is already waiting will appear.
    -  If you cancel the hold and further holds exist for the item you will be
       presented with a new option to confirm the hold for the next patron.
 
+.. _curbside-pickups-label:
+
+Curbside pickups
+-------------------------------------------------------------------------------
+
+Koha has an integrated curbside pickup module that can be used to schedule
+hold pickups by patrons.
+
+-  *Get there*: Circulation > Curbside pickups
+
+See the :ref:`curbside pickup configuration <curbside-pickup-configuration-label>`
+section to learn how to set up curbside pickup.
+
+.. Note::
+
+   Staff needs the manage\_curbside\_pickups permission (under circulate) in
+   order to schedule and manage pickups.
+
+.. _curbsidepickup-schedule-label:
+
+Scheduling a pickup
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there*: Circulation > Curbside pickups > Schedule pickup
+
+To schedule a pickup,
+
+-  Click the 'Schedule pickup' tab
+
+   |schedule-pickup|
+
+-  Search for the patron for whom to schedule a pickup, with either their name
+   or their card number
+
+   .. Warning::
+
+      If 'Enable for waiting holds only' is set in the
+      :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`
+      for your library, and the patron has no waiting holds, there will be an
+      error message.
+
+      |no-waiting-holds|
+
+-  Enter a date for the pickup
+
+   .. Note::
+
+      Only dates with available time slots will be displayed.
+
+-  The possible pickup times will be displayed, depending on the day of the week
+
+   |pickup-slots|
+
+   .. Note::
+
+      The number in parentheses under each time slot is the number of patrons
+      who are currently scheduled for a pickup at that time. If the maximum
+      number of appointments has been reached, based on the 'Maximum patrons
+      per interval' setting in the
+      :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`,
+      the time slot will be displayed in red and you will not be able to select
+      it.
+
+-  If needed, you can add a note concerning this pickup
+
+-  Click 'Submit'
+
+Alternatively, you can schedule a pickup from the patron's account.
+
+-  Click 'Schedule pickup' at the top of the patron's detail page
+
+   |patronedit|
+
+.. _curbsidepickup-preparation-label:
+
+Preparing for curbside pickups
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there*: Circulation > Curbside pickups > To be staged
+
+The 'To be staged' tab contains all the curbside pickups still waiting to be
+prepared.
+
+|tobestaged|
+
+Once the items are prepared and ready to be picked up, click 'Mark as staged &
+ready'. This will transfer the scheduled pickup appointment in the 'Staged &
+ready' tab.
+
+|stagedready|
+
+.. Note::
+
+   There is no need to checkout the item or items to the patron at this point.
+   When :ref:`delivering curbside pickups<curbsidepickup-delivery-label>`, the
+   module will automatically check the items out.
+
+.. _curbsidepickup-delivery-label:
+
+Delivering curbside pickups
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there*: Circulation > Curbside pickups > Patron is outside
+
+From the OPAC, the patron can alert that they are outside. Staff can also
+indicate that the patron has arrived by clicking on the 'Patron has arrived'
+button from the 'Staged & ready' tab.
+
+At the designated time, meet the patron to give them their items. Then, click
+'Mark as delivered'. This will check out the item or items to the patron and
+transfer the curbside pickup appointment to the 'Delivered today' tab.
+
+.. _curbsidepickup-cancel-label:
+
+Cancelling curbside pickups
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there*: Circulation > Curbside pickups > To be staged
+
+If, for any reason, you need to cancel a curbside pickup appointment, click
+the 'Cancel' button from the 'To be staged' tab.
+
+|tobestaged|
+
+If the appointment has already progressed beyond the 'To be staged' status,
+click 'Mark as To be staged' to bring it back there in order to cancel it.
+
 .. _recalls-label:
 
 Recalls
