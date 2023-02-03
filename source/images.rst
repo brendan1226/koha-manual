@@ -1205,6 +1205,9 @@
 .. |missingitems| image:: images/circ/bundles/missingitems.png
 				:alt: Warning message 'Bundle had missing items Bundle contents list updated', there are two buttons 'View updated contents list' and 'View list of missing items'
 
+.. |no-waiting-holds| image:: images/circ/curbsidepickups/no-waiting-holds.png
+				:alt: Curbside pickup management page, the Schedule pickup tab is selected, there is an error message that says 'The patron does not have waitings holds'.
+
 .. |oldrecalls| image:: images/circ/recalls/oldrecalls.png
 				:alt: Old recalls list
 
@@ -1234,6 +1237,9 @@
 
 .. |patrontabs| image:: images/circ/bundles/patrontabs.png
 				:alt: Tabs at the bottom of a patron's file in the staff interface: 0 Checkouts, 0 Holds, Claims 0 / 1, Restrictions
+
+.. |pickup-slots| image:: images/circ/curbsidepickups/pickup-slots.png
+				:alt: Curbside pickup management page, the Schedule pickup tab is selected, a patron and a date have been entered, all the possible time slots are displayed, in 10-minute intervals, most have (0) underneath the time, some have (1) or (2), one has (3) and is displayed in red
 
 .. |placeclubhold| image:: images/circ/placeclubhold.png
 				:alt: Club search box when placing a hold for a patron club
@@ -1283,6 +1289,12 @@
 .. |revertwaitingrecallsqueue| image:: images/circ/recalls/revertwaitingrecallsqueue.png
 				:alt: Screenshot of the recalls queue, the Actions button is clicked and the mouse cursor is on the Revert waiting option.
 
+.. |schedule-pickup| image:: images/circ/curbsidepickups/schedule-pickup.png
+				:alt: Curbside pickup management page, the Schedule pickup tab is selected and it contains a patron search box
+
+.. |tobestaged| image:: images/circ/curbsidepickups/tobestaged.png
+				:alt: Curbside pickup management page, the To be staged tab is selected, there are several scheduled pickups to prepare
+
 .. |transferrecall| image:: images/circ/recalls/transferrecall.png
 				:alt: Pop up indicating the checked in item has been recalled and needs to be transferred to a different library
 
@@ -1291,6 +1303,9 @@
 
 .. |renewbutton| image:: images/circ/renewbutton.png
 				:alt: Two buttons 'Renew or check in selected items' and 'Renew all'
+
+.. |stagedready| image:: images/circ/curbsidepickups/stagedready.png
+				:alt: Curbside pickup management page, the Staged & ready tab is selected, there are several scheduled pickups already prepared and waiting for pickup
 
 .. |suspendholds| image:: images/circ/suspendholds.png
 				:alt: List of existing holds on a record, the first hold is suspended until 03/14/2023
