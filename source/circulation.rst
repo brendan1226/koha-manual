@@ -1454,6 +1454,11 @@ ready' tab.
    When :ref:`delivering curbside pickups<curbsidepickup-delivery-label>`, the
    module will automatically check the items out.
 
+You have the option to refresh the list manually by clicking the 'Refresh'
+button. You can also set up your session to refresh every X seconds. Check the
+box next to 'Refresh automatically every X seconds' and enter the number of
+seconds.
+
 .. _curbsidepickup-delivery-label:
 
 Delivering curbside pickups
