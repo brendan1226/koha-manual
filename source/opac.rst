@@ -1392,6 +1392,62 @@ in the 'your recalls history' tab.
 The patron can cancel a recall by clicking the 'Cancel' button, provided that
 it is not already awaiting pickup.
 
+.. _curbside-pickup-opac-label:
+
+Curbside pickups
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If your library offers :ref:`curbside pickup <curbside-pickup-configuration-label>`,
+the patron will be able to see their scheduled pickups under 'Curbside pickups'.
+
+|yourcurbsidepickups|
+
+The patron has the option to indicate that they are outside the library by
+clicking 'Alert staff of your arrival'.
+
+The patron also has the option to cancel their scheduled pickup with the 'Cancel
+this pickup' button.
+
+If the 'Patron-scheduled pickup' setting is turned on in the
+:ref:`curbside pickup configuration <curbside-pickup-configuration-label>`, the
+patron will be able to schedule their own curbside pickup appointment.
+
+|scheduleapickup|
+
+-  The patron must first choose a library at which they want to pick up their
+   items
+
+   .. Note::
+
+      Only libraries with curbside pickup enabled will be displayed in the
+      drop-down menu.
+
+      Furthermore, if the 'Enable for waiting holds only' setting is turned on,
+      only the libraries at which the patron has waiting holds will be enabled.
+
+-  The patron must then choose a date
+
+   .. Note::
+
+     Only dates with available time slots will be displayed.
+
+-  The possible pickup times will be displayed, depending on the day of the week
+
+   |curbsidepickuptimeslots|
+
+   .. Note::
+
+      The number in parentheses under each time slot is the number of available
+      appointments for that time. If the maximum number of appointments has been
+      reached, based on the 'Maximum patrons per interval' setting in the
+      :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`,
+      the time slot will be greyed out and the patron will not be able to select
+      it.
+
+-  The patron can optionally add a note about their pickup
+
+-  The patron must then click 'Schedule pickup' to save their appointment
+
 .. _purchase-suggestions-opac-label:
 
 Purchase suggestions
