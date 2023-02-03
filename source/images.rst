@@ -1328,6 +1328,9 @@
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
 				:alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
 
+.. |curbsidepickuptimeslots| image:: images/opac/curbsidepickuptimeslots.png
+				:alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, a library is chosen in the library drop-down, a date is selected in the date field, all the time slots for that day are displayed and one is chosen in green, one is greyed out
+
 .. |forgotpwlink| image:: images/opac/forgotpwlink.png
 				:alt: Under the login fields, there is a 'Forgot your password' link
 
@@ -1403,6 +1406,9 @@
 .. |reseterror| image:: images/opac/reseterror.png
 				:alt: An error message says No account was found with the provided information. Please contact the library if you need further assistance.
 
+.. |scheduleapickup| image:: images/opac/scheduleapickup.png
+				:alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, with a drop-down to choose the library
+
 .. |searchboxopac| image:: images/opac/searchboxopac.png
 				:alt: Library catalog search box at the top of the page in the OPAC
 
@@ -1426,6 +1432,9 @@
 
 .. |yourcomment| image:: images/opac/yourcomment.png
 				:alt: The 'Comment' tab in the OPAC, show Your comment, the date of the comment, the comment itself, with an 'Edit' link and the patron's avatar
+
+.. |yourcurbsidepickups| image:: images/opac/yourcurbsidepickups.png
+				:alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Your pickups' tab, with one scheduled pickup with the library, the date and time, notes and action buttons (Alert staff of your arrival and Cancel this pickup)
 
 .. |yoursummary| image:: images/opac/yoursummary.png
 				:alt: View of the account summary on the OPAC
