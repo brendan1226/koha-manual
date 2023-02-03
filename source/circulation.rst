@@ -1437,6 +1437,11 @@ prepared.
 
 |tobestaged|
 
+.. Note::
+
+   If the patron has overdues or restrictions, it will be shown here, under
+   their name.
+
 Once the items are prepared and ready to be picked up, click 'Mark as staged &
 ready'. This will transfer the scheduled pickup appointment in the 'Staged &
 ready' tab.
