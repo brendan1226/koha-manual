@@ -597,6 +597,9 @@
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
 				:alt: Form to export authority records
 
+.. |authority024| image:: images/cataloging/authority024.png
+				:alt: 024 field in an authority record, first indicator contains 7, second indicator is empty, subfield 2 contains 'scopus' and subfield a contains a number
+
 .. |barcodegenerated| image:: images/cataloging/labelcreator/barcodegenerated.png
 				:alt: Barcode generator tool, on the right there is a barcode image and an HTML img tag
 
@@ -1324,6 +1327,9 @@
 
 .. |allowautorenewal| image:: images/opac/allowautorenewal.png
 				:alt: An option to update auto-renewal preferences
+
+.. |authoridentifiersopac| image:: images/opac/bibdetail/authoridentifiersopac.png
+				:alt: The detailed view of a bibliographic record, the selected tab at the bottom is Author identifiers, both authors are listed with their Scopus ID
 
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
 				:alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
