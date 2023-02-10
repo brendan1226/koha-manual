@@ -205,6 +205,13 @@ If you're allowing comments they will appear in the next tab
 
 |image957|
 
+If the :ref:`OPACAuthorIdentifiers system preference <opacauthoridentifiers-label>`
+is turned on, and that your author authority records have standard identifiers,
+there will be an 'Author identifiers' tab showing the identifiers with links
+to the author record on the source website.
+
+|authoridentifiersopac|
+
 And finally if you have enabled FRBR and you have other editions of the
 title in your collection you will see the 'Editions' tab.
 

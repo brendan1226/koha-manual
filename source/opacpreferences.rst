@@ -1623,6 +1623,57 @@ Description:
 -  If set to "Don't show", the holdings tab will only say "No physical items for
    this record".
 
+.. _opacauthoridentifiers-label:
+
+OPACAuthorIdentifiers
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ identifiers for authors and contributors to the detail pages in
+the OPAC.
+
+Values:
+
+-  Display
+
+-  Don't display
+
+Default: Don't display
+
+.. Note::
+
+   This is currently only available for MARC21.
+
+Description:
+
+-  This system preference is used to display an 'Author identifiers' tab in
+   the OPAC bibliographic record details page that contains the authors'
+   identifier numbers with a link to the author's record on the source website.
+
+   |authoridentifiersopac|
+
+-  In order to have the IDs display, the authors' authority records must have
+   identifying information in 024.
+
+   |authority024|
+
+   -  Subfield 2 must contain the source of the identifier.
+
+      .. Note::
+
+         Valid source codes in $2 are currently:
+
+         -  loop
+
+         -  orcid
+
+         -  rid
+
+         -  scopus
+
+         -  viaf
+
+    -  Subfield a must contain the identifier
+
 .. _opacauthorities-label:
 
 OpacAuthorities
