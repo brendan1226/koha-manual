@@ -2976,20 +2976,20 @@ Description:
    interface. Notification of patron account requests will appear on the
    dashboard below the list of modules with other pending actions.
 
-   |image97|
+   |patronsrequestingmod|
 
    Once you click the notification you will be presented with the
    changes the patron would like to make to their account and from there
    you can choose how to proceed.
 
-   |image98|
+   |updatepatronrecords|
 
        **Note**
 
        You can control which fields patrons see and can modify via the
        OPAC by setting the
-       :ref:`PatronSelfRegistrationBorrowerMandatoryField <PatronSelfRegistrationBorrowerMandatoryField-label>` and
-       :ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
+       :ref:`PatronSelfModificationBorrowerUnwantedField <patronselfmodificationborrowerunwantedfield-label>` and
+       :ref:`PatronSelfModificationMandatoryField <patronselfmodificationmandatoryfield-label>`
        preferences.
 
 .. _patronselfmodificationborrowerunwantedfield-label:
@@ -3008,9 +3008,20 @@ Description:
    public catalog with the :ref:`OPACPatronDetails <OPACPatronDetails-label>`
    preference.
 
-    **Important**
+.. _patronselfmodificationmandatoryfield-label:
 
-    Separate columns with \|
+PatronSelfModificationMandatoryField
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: The following `database
+columns <http://schema.koha-community.org/master/tables/borrowers.html>`__ must be filled in on the patron self-modification screen: \_\_\_
+
+Description:
+
+-  This system preference allows you to define which fields patrons must fill in if
+   you're allowing them to update their personal information via the
+   public catalog with the :ref:`OPACPatronDetails <OPACPatronDetails-label>`
+   preference.
 
 .. _patronselfregistration-label:
 

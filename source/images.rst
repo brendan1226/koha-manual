@@ -1388,6 +1388,9 @@
 .. |passwordreset| image:: images/opac/passwordreset.png
 				:alt: The reset password form
 
+.. |personaldetails| image:: images/opac/personalDetails.png
+				:alt: Personal details tab
+
 .. |placerecallform| image:: images/opac/placerecallform.png
 				:alt: The form to request a recall in the OPAC
 
@@ -1771,6 +1774,12 @@
 
 .. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
 				:alt: Menu and search bar at the top of the page in the staff interface
+
+.. |updatepatronrecords| image:: images/staffinterface/updatePatronRecords.png
+				:alt: Confirm requests to update patron records in the staff interface
+
+.. |patronsrequestingmod| image:: images/staffinterface/patronsRequestingMod.png
+				:alt: Prompt on staff interface homepage to view patrons requesting modifications
 
 .. TOOLS
 
