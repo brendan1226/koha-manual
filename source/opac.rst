@@ -1058,12 +1058,9 @@ If you have your :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference
 set to 'Allow', your patrons will see a form filled in with their
 contacting information by clicking on the 'Your personal details' tab. You
 can control what fields patrons see and can modify via the OPAC by
-setting the
-:ref:`PatronSelfRegistrationBorrowerMandatoryField <PatronSelfRegistrationBorrowerMandatoryField-label>`
-:ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
-preferences.
+setting the :ref:`PatronSelfModificationBorrowerUnwantedField <patronselfmodificationborrowerunwantedfield-label>` and :ref:`PatronSelfModificationMandatoryField <patronselfmodificationmandatoryfield-label>` preferences.
 
-|image1016|
+|personaldetails|
 
 Patrons can edit their details in this form and click 'Submit changes'
 to have their edits sent to the library for review before their record
@@ -1071,13 +1068,11 @@ is updated. Staff will see all patrons requesting modification to their
 record listed below the modules on the main dashboard along with
 anything else awaiting library attention.
 
-|image1017|
+|patronsrequestingmod|
 
 If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set to
 'Don't allow' then patrons will simply see their details and a message
 stating that they should contact the library for changes.
-
-|image1018|
 
 .. _your-tags-label:
 
