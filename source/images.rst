@@ -681,6 +681,9 @@
 .. |confirmbatchdel| image:: images/cataloging/batchdelete/confirmbatchdel.png
 				:alt: Details of the items to be deleted
 
+.. |createduplicate| image:: images/cataloging/createduplicate.png
+				:alt: Edit menu of a bibliographic record is open, the mouse cursor is on the 'Edit as new (duplicate)' option
+
 .. |deleteitemsinbatch| image:: images/cataloging/deleteitemsinbatch.png
 				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
 
@@ -2315,8 +2318,6 @@
 .. |image660| image:: images/cataloging/editrecord.png
 .. |image661| image:: images/cataloging/editingrecord.png
 .. |image662| image:: images/cataloging/replaceviaz39.png
-.. |image664| image:: images/cataloging/createduplicate.png
-.. |image665| image:: images/cataloging/newduprecord.png
 .. |image666| image:: images/lists/mergeprimary.png
 .. |image667| image:: images/lists/mergerecs.png
 .. |image668| image:: images/lists/nondupfield.png
