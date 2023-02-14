@@ -1127,7 +1127,7 @@ tool.
 .. _duplicating-records-label:
 
 Duplicating records
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Sometimes a copy of the record you need to catalog can't be found via
 Z39.50. In these cases you can create a duplicate of similar record and
@@ -1135,12 +1135,16 @@ edit the necessary pieces to create a new record. To duplicate an
 existing record click 'Edit as new (duplicate)' from the 'Edit' menu on
 the bibliographic record.
 
-|image664|
+|createduplicate|
 
 This will open a new MARC record with the fields filled in with the
 values from the original bibliographic record.
 
-|image665|
+Edit as needed and save.
+
+.. Note::
+
+   This will not change the original record.
 
 .. _attaching-files-to-records-label:
 
