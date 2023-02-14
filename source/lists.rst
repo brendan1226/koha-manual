@@ -122,19 +122,6 @@ From this list of items you can perform several actions
 
 You can sort the columns by clicking on the column header.
 
-.. _merging-bibliographic-records-via-lists-label:
-
-Merging bibliographic records via lists
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-One way to merge together duplicate bibliographic records is to add them
-to a list and use the merge tool from there.
-
-|image877|
-
-Once you have selected the records to merge together the process is the
-same as if you had chosen to :ref:`merge via cataloging <merging-records-label>`.
-
 .. _cart-label:
 
 Cart

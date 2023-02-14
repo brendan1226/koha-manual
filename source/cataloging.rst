@@ -1378,65 +1378,111 @@ To remove a cover image, you need the :ref:`upload\_local\_cover\_images permiss
 .. _merging-records-label:
 
 Merging records
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To merge bibliographic records together you will want to go to the
-Cataloging module and perform a search.
+To merge bibliographic records together,
 
-If you see duplicates on that search results screen you can check the
-boxes next to the duplicates and click the 'Merge selected' button at
-the top of the results.
+-  Perform a search in the catalog to find the records that need to be merged.
 
-Once you have selected the records you want to merge, click the 'Merge
-selected' button at the top of the list. You will be asked which of the
-records you would like to keep as your primary record and which will be
-deleted after the merge. If the records were created using different
-frameworks, Koha will also ask you what Framework you would like the
-newly merged record to use.
+-  Check the boxes next to the duplicates to select them.
 
-|image666|
+   |selectfromresults|
 
-You will be presented with the MARC for all of the records (each
-accessible by tabs labeled with the bib numbers for those records). By
-default the entire first record will be selected, uncheck the fields you
-don't want in the final (destination) record and then move on to the
-second tab to choose which fields should be in the final (destination)
-record.
+-  Click "Edit" and choose the "Merge records" option
 
-|image667|
+   |mergerecords|
 
-Should you try to add a field that is not repeatable two times (like
-choosing the 245 field from both record #1 and #2) you will be presented
-with an error
+.. Note::
 
-|image668|
+   Alternatively, you can go through the cataloging module to merge
+   bibliographic records.
+
+   After searching for the records in the cataloging search and selecting the
+   records to be merged, click the 'Merge selected' button at the top of the
+   list.
+
+   |selectfromcatalogingsearch|
+
+-  Choose which record to keep as the primary record, the other records will be
+   deleted after the merge
+
+   |mergereference|
+
+-  Choose which framework to use for the newly merged record
+
+You will be presented with the MARC for all of the records, each
+accessible by a tab labeled with the biblionumber for this record. By
+default the entire first record will be selected.
+
+|mergesourcedestination|
+
+-  Uncheck the fields you don't want in the final (destination) record from
+   each source records
+
+-  Check the fields you want to add in the final (destination) record
+
+.. Note::
+
+   Should you try to add a field that is not repeatable two times (like
+   choosing the 245 field from both records) you will be presented with an error
+
+   |nondupfield|
+
+.. Note::
+
+   If mandatory fields are missing in the destination record, Koha will not
+   merge the records. You must select a value for mandatory fields.
+
+   If important fields are missing in the destination record, Koha will warn
+   you, but will still merge the records.
 
 Below the records you are merging is an option to enter fields to report
 on. This will allow you to control what fields you see on the merge
 confirmation page:
 
-|image669|
+|mergereportvalues|
 
-If you enter nothing you will be presented with a confirmation of
-biblionumbers only
+-  If you enter nothing you will be presented with a confirmation of
+   biblionumbers only
 
-|image670|
+   |mergeblankreport|
 
-If you enter fields you will see those on the confirmation page (you can
-set defaults with the :ref:`MergeReportFields <MergeReportFields-label>`
-preference)
+-  If you enter fields you will see those on the confirmation page.
 
-|image671|
+   |mergereport|
 
-Once you have completed your selections click the 'merge' button. The
-primary record will now CONTAIN the data you chose for it as well as all
-of the items/holdings from both bib records, and the second record will
-be deleted.
+   .. Note::
 
-    **Note**
+     You can set defaults for this report with
+     the :ref:`MergeReportFields <MergeReportFields-label>` system preference.
 
-    If you would like you can also use the :ref:`Lists <lists-opac-label>` tool for
-    merging records together. :ref:`Learn more here <merging-bibliographic-records-via-lists-label>`.
+-  Once you have completed your selections click the 'merge' button.
+
+The primary record will now contain the data you chose for it, as well as all
+of the items and acquisition information from both bibliographic records, and
+the second record will be deleted.
+
+.. _merging-bibliographic-records-via-lists-label:
+
+Merging bibliographic records with lists
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Another way to merge together duplicate bibliographic records is to
+:ref:`add them to a list <add-to-a-list-label>` and use the merge tool from
+there.
+
+|listofdups|
+
+-  :ref:`Add duplicate records to a list <add-to-a-list-label>`
+
+-  Go to Lists and click on the list title to :ref:`view the list <viewing-lists-label>`
+
+-  Select the records to be merged
+
+-  Click the 'Merge selected' button at the top of the list
+
+Once you have selected the records to merge together the process is the
+same as :ref:`merging via cataloging <merging-records-label>`.
 
 .. _deleting-records-label:
 

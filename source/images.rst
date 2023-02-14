@@ -825,6 +825,24 @@
 .. |matches| image:: images/cataloging/marcimport/matches.png
 				:alt: The 'Look for existing records in catalog' section of the record staging form
 
+.. |mergeblankreport| image:: images/cataloging/mergeblankreport.png
+				:alt: Report of merged records, shown are the biblionumbers of the merged records
+
+.. |mergerecords| image:: images/cataloging/mergerecords.png
+				:alt: The Edit menu from the search results is open and the mouse cursor is on the Merge records option
+
+.. |mergereference| image:: images/cataloging/mergereference.png
+				:alt: Radio buttons to choose the reference record, and a drop down to select the merging framework
+
+.. |mergereport| image:: images/cataloging/mergereport.png
+				:alt: Report of merged records, shown are the biblionumbers of the merged records, as well as various MARC fields
+
+.. |mergereportvalues| image:: /images/cataloging/mergereportvalues.png
+				:alt: Merge button followed by 'Fields to display in report:' with a text field, and an example '(Example: "001,245ab,600")'
+
+.. |mergesourcedestination| image:: images/cataloging/mergesourcedestination.png
+				:alt: Source and destination records when merging records, the source record has checkboxes next to each field and subfield
+
 .. |multiplecoversopac| image:: images/cataloging/uploadlocalimg/multiplecoversopac.png
 				:alt: Detailed record in the OPAC, the record has two local cover images displayed in the 'Image' tab. The thumbnail next to the title is the first cover image, with two dots under it to switch from one image to the other.
 
@@ -897,6 +915,9 @@
 .. |nodeleterecord| image:: images/cataloging/nodeleterecord.png
 				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying '1 item(s) are attached to this record. You must delete all items before deleting this record'.
 
+.. |nondupfield| image:: images/cataloging/nondupfield.png
+				:alt: System warning message saying 'The field is non-repeatable and already exists in the destination record. Therefore, you cannot add it'
+
 .. |profiles| image:: images/cataloging/labelcreator/profiles.png
 				:alt: Table of currently available printer profiles
 
@@ -947,6 +968,9 @@
 
 .. |searchforbatch| image:: images/cataloging/labelcreator/searchforbatch.png
 				:alt: Item search form to add items to a label batch
+
+.. |selectfromcatalogingsearch| image:: images/cataloging/selectfromcatalogingsearch.png
+				:alt: Selected search results in the cataloging search
 
 .. |shelflist| image:: images/cataloging/inventory/shelflist.png
 				:alt: A table presenting the items corresponding to the filters
@@ -1326,6 +1350,9 @@
 
 .. LISTS
 
+.. |listofdups| image:: images/lists/listofdups.png
+			:alt: List called 'To merge' with some duplicate titles
+
 .. OPAC
 
 .. |allowautorenewal| image:: images/opac/allowautorenewal.png
@@ -1662,6 +1689,9 @@
 
 .. |searchterms| image:: images/searching/searchterms.png
 				:alt: Search the catalog box at the top of the page in the staff interface with the words 'king arthur' typed inside
+
+.. |selectfromresults| image:: images/searching/selectfromresults.png
+				:alt: Search results, some are selected
 
 .. SERIALS
 
@@ -2318,12 +2348,6 @@
 .. |image660| image:: images/cataloging/editrecord.png
 .. |image661| image:: images/cataloging/editingrecord.png
 .. |image662| image:: images/cataloging/replaceviaz39.png
-.. |image666| image:: images/lists/mergeprimary.png
-.. |image667| image:: images/lists/mergerecs.png
-.. |image668| image:: images/lists/nondupfield.png
-.. |image669| image:: images/lists/mergereportvalues.png
-.. |image670| image:: images/lists/mergeblankreport.png
-.. |image671| image:: images/lists/mergereport.png
 .. |image674| image:: images/cataloging/catalogsearch.png
 .. |image683| image:: images/cataloging/edititem.png
 .. |image684| image:: images/cataloging/edititemlink.png
@@ -2387,7 +2411,6 @@
 .. |image874| image:: images/lists/addtolist.png
 .. |image875| image:: images/lists/listslist.png
 .. |image876| image:: images/lists/listcontents.png
-.. |image877| image:: images/lists/listofdups.png
 .. |image878| image:: images/lists/addtocart.png
 .. |image879| image:: images/lists/itemsaddedcart.png
 .. |image880| image:: images/lists/cart.png
