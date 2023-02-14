@@ -26,7 +26,7 @@ production:
         - build/en/html
     stage: deploy
     script:
-    - DEBIAN_FRONTEND=noninteractive apt-get install -y python3-stemmer python3-pip make rsync
+    - DEBIAN_FRONTEND=noninteractive apt-get install -y python3-stemmer python3-pip enchant-2 make rsync
     - pip3 install sphinx
     - pip3 install pyenchant
     - pip3 install sphinxcontrib-spelling
