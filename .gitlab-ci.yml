@@ -28,6 +28,7 @@ production:
     script:
     - DEBIAN_FRONTEND=noninteractive apt-get install -y python3-stemmer python3-pip make rsync
     - pip3 install sphinx
+    - pip3 install pyenchant
     - pip3 install sphinxcontrib-spelling
     - pip3 install sphinx_rtd_theme
     - make all_epub # build/LANG/epub
