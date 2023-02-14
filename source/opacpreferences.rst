@@ -1010,6 +1010,132 @@ Values:
 
 -  home library
 
+.. _opacresultsmaxitems-label:
+
+OPACResultsMaxItems
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Show no more than \_\_\_ (available) individual items on the OPAC XSLT
+search results
+
+Default: 1
+
+Description:
+
+-  This system preference is used to limit the number of available items shown
+   in the search results in the OPAC.
+
+-  If you show a lot of information in :ref:`OpacItemLocation <opacitemlocation-label>`
+   and have a lot of items, the view can get cluttered or overwhelming for
+   patrons. Use this system preference to show only the information for a limited
+   number of individual items. By default, the details (such as location, call
+   number, etc.) of only one item are displayed in the search results.
+
+   -  Patrons can still click through to the detailed record to see the details
+      of each individual item.
+
+-  This system preference affects the display for 'available' and 'available for
+   reference' items
+
+   .. Note::
+
+      Statuses that are 'available for reference' are managed in the
+      :ref:`Reference_NFL_Statuses <reference_nfl_statuses-label>`.
+
+.. Note::
+
+   :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
+   does the same as this preference for unavailable items.
+
+.. _opacresultsmaxitemsunavailable-label:
+
+OPACResultsMaxItemsUnavailable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: [...] and show no more than \_\_\_ (unavailable) individual items for
+categories like Checked out, Damaged, On Hold, but only when you group them by
+branch.
+
+Default: 0
+
+Description:
+
+-  This system preference is used to limit the number of unavailable items shown
+   in the search results in the OPAC.
+
+-  By default, no individual information (such as location, call number, etc.)
+   is shown for unavailable items.
+
+.. Warning::
+
+   This preference only works if
+   :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
+   is set to 'branch and substatus'.
+
+   If :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
+   is set to 'branch and substatus', and this preference is set to a value higher
+   than 0, you will see the details specified in
+   :ref:`OpacItemLocation <opacitemlocation-label>` for the number of items set.
+
+   If :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
+   is set to 'branch only', it will only show the library name with the number
+   of unavailable items for this library in parentheses.
+
+   And if :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
+   is set to 'substatus only', it will only show the status ('checked out',
+   'withdrawn', 'on hold', or 'damaged') with the number of unavailable items
+   with this status in parentheses, across all libraries.
+
+.. _opacresultsunavailablegroupingby-label:
+
+OPACResultsUnavailableGroupingBy
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: [...] Group unavailable items by \_\_\_.
+
+Values:
+
+-  branch and substatus
+
+-  branch only
+
+-  substatus only
+
+Default: branch and substatus
+
+Description:
+
+-  This system preference is used to group unavailable items in the OPAC search
+   results.
+
+-  In this context, 'substatus' refers to the nature of the unavailability (for
+   example, 'Checked out', 'withdrawn', or 'on hold')
+
+-  If set to 'branch and substatus' the OPAC search results will show the
+   number of items for each substatus in each library.
+
+   -  If :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
+      is set to a value higher than 0, it will also show the information
+      specified in :ref:`OpacItemLocation <opacitemlocation-label>` for the
+      number of items set in
+      :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
+
+-  If set to 'branch only', the OPAC search results will show the number of
+   unavailable items for each library, regardless of their substatus.
+
+   .. Warning::
+
+      This option will disable
+      :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
+
+-  If set to 'substatus only', the OPAC search results will show the number of
+   unavailable items by substatus, across all the libraries.
+
+   .. Warning::
+
+      This option will disable
+      :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
+
 .. _opacresultssidebar-label:
 
 OPACResultsSidebar
