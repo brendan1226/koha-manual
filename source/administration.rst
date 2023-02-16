@@ -618,6 +618,11 @@ is likely to use or that are used by the system.
 
       You can change those to suit your organization's needs.
 
+      .. Warning::
+
+         For best results when searching, avoid using hyphens in location
+         codes.
+
 -  CONTROL\_NUM\_SEQUENCE
 
    -  Used to generate control numbers in the 
@@ -827,6 +832,11 @@ is likely to use or that are used by the system.
       -  Staff office (STAFF)
 
       You can change those to suit your organization's needs.
+
+      .. Warning::
+
+         For best results when searching, avoid using hyphens in location
+         codes.
 
 -  LOST
 
