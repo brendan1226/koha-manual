@@ -19,28 +19,29 @@ Basic parameters
 .. _libraries-label:
 
 Libraries
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 When setting up your Koha system you will want to add information for
 every library that will be sharing your system. This data is used in
 several areas of Koha.
 
--  *Get there:* More > Administration > Basic Parameters > Libraries
+-  *Get there:* More > Administration > Basic parameters > Libraries
 
-When visiting this page you are presented with a list of the libraries that have already been added to the system.
+When visiting this page you are presented with a list of the libraries that
+have already been added to the system.
 
-|image122|
+|librarylist|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: libraries).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: libraries).
 
 .. _adding-a-library-label:
 
 Adding a library
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To add a new library:
 
@@ -48,95 +49,137 @@ To add a new library:
 
 -  The top of the form asks for some basics about the library
 
-   |image124|
+   |newlibrary|
 
-   -  The library code should not contain any spaces and be 10 or fewer
-      characters. This code will be used as a unique identifier in the
-      database.
+   -  Library code (required): the code should not contain any spaces or hyphens and be
+      10 or fewer characters. This code will be used as a unique identifier in
+      the database.
 
-   -  The name will be displayed on the OPAC wherever the library name
-      displays to the public and should be a name that makes sense to
-      your patrons.
+   -  Name (required): the name will be displayed on the OPAC and staff interface wherever
+      the library name displays, and should be a name that makes sense to
+      your patrons and staff.
 
 -  Next you can enter basic contact info about the branch
 
-   |image125|
+   |librarycontact|
 
-   -  The address and contact fields can be used to make notices custom
-      for each library
+   -  Address, city, state, zip/postal code, country, phone, fax: the address
+      and contact fields can be used to make
+      :ref:`notices <notices-and-slips-label>` custom for each library, they
+      will also be displayed in the
+      :ref:`'Libraries' page of the OPAC <opaclibrariespage-label>`, if this
+      library is set as 'Public'
 
-   -  The email address field is not required, but it should be filled
+   -  Email: the email address field is not required, but it should be filled
       for every library in your system
 
-      -  **Important**
+      .. Note::
 
-             Be sure to enter a library email address to make sure that
-             notices are sent to and from the right address
+         Be sure to enter a library email address to make sure that notices are
+         sent to and from the right address
 
-   -  If you'd like you can enter a different 'Reply-To' email address.
+      .. Note::
+
+         If no email address is entered here, the address in the
+         :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` system
+         preference will be used to send notices from this library
+
+   -  ILL staff email: if this library uses a specific email address for
+      interlibrary loan management, enter it here
+
+      .. Note::
+
+        If no email address is entered here, the address in the
+        :ref:`ILLDefaultStaffEmail <illdefaultstaffemail-label>` system
+        preference will be used to receive ILL requests to this library
+
+   -  Reply-To: you can enter a different 'Reply-To' email address.
       This is the email address that all replies will go to.
 
-      -  **Note**
+      .. Note::
 
-             If you do not fill in this value Koha will use the address
-             in the :ref:`ReplytoDefault <ReplytoDefault-label>` preference
+         If no email address is entered here, the address in the
+         :ref:`ReplytoDefault <ReplytoDefault-label>` system
+         preference will be used to receive replies to this library
 
-   -  If you'd like you can also enter a different 'Return-Path' email
+   -  Return-Path: you can enter a different 'Return-Path' email
       address. This is the email address that all bounced messages will
       go to.
 
-      -  **Note**
+      .. Note::
 
-             If you do not fill in this value Koha will use the address
-             in the :ref:`ReturnpathDefault <ReturnpathDefault-label>`
-             preference
+         If no email address is entered here, the address in the
+         :ref:`ReturnpathDefault <ReturnpathDefault-label>` system
+         preference will be used to receive bounced messages from this library.
 
-   -  If the URL field is populated then the library name will be linked
+   -  SMTP server: if this library uses a different SMTP server from the default,
+      specify it here.
+
+   -  URL: if this field is populated, the library name will be linked
       in the holdings table on the OPAC
 
-      |image126|
+      |librarylink|
 
-   -  The OPAC info box is for you to put information about the library
-      that will appear in the OPAC when the library name is moused over
-      in the holdings table
+   -  OPAC info: this leads to the
+      :ref:`HTML customization <html-customizations-label>` tool, so that you
+      can add additional information about the library. This information will
+      appear in the :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`,
+      as well as in the holdings table in the OPAC.
 
-      |image127|
+      |libraryinfo|
 
-   -  IP does not have be filled in unless you plan on limiting
-      access to your staff client to a specific IP Address
+      Clicking on the library name that has a small 'i' icon next to it will
+      open a pop-up with the information.
 
-      -  **Important**
+      |opacinfo|
 
-             An IP address is required if you have enabled
-             :ref:`AutoLocation <AutoLocation-label>`
+   -  IP: this field does not have be filled in unless you plan on limiting
+      access to the staff interface to a specific IP address
 
-   -  If this library has a specific `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_, you can enter it   here. If left blank, the code entered in the :ref:`MARCOrgCode <MARCOrgCode-label>` preference will be used for this library.
+      .. Warning::
 
-   -  If you have any notes you can put them here. These will
-      not show in the OPAC
+         An IP address is required if you have enabled
+         :ref:`AutoLocation <AutoLocation-label>`
 
-   -  Finally, you can choose whether the library will display as an available pickup location for holds
+   -  MARC organization code: if this library has a specific
+      `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_,
+      you can enter it here.
 
-    **Note**
+      .. Note::
 
-    Of the fields listed, only 'Library code' and 'Name' are required
+         If left blank, the code entered in the
+         :ref:`MARCOrgCode <MARCOrgCode-label>` system preference will be used
+         for this library.
+
+   -  Notes: if you have any notes you can put them here. These will not show in
+      the OPAC.
+
+   -  Pickup location: choose whether this library will display as an available
+      pickup location for holds.
+
+   -  Public: choose whether this library will appear in the
+      :ref:`'Libraries' page on the OPAC <opaclibrariespage-label>`, as well as
+      as a limit option in the OPAC advanced search.
 
 .. _editing/deleting-a-library-label:
 
 Editing/deleting a library
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You will be unable to delete any library that has patrons or items
-attached to it.
+From the libraries table, click 'Edit' or 'Delete' to edit or delete a library.
 
-|image128|
+|librarylist|
 
-Each library will have an 'Edit' link to the right of it. Click this
-link to edit/alter details associated with the library in question.
+.. Warning::
 
-    **Important**
+   You will be unable to edit the 'Library code'.
 
-    You will be unable to edit the 'Library code'
+.. Warning::
+
+   You will be unable to delete any library that has patrons or items
+   attached to it.
+
+   |cannotdeletelibrary|
 
 .. _library-groups-label:
 

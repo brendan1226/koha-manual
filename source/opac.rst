@@ -1512,3 +1512,21 @@ If a purchase suggestion has been ordered through the
 :ref:`acquisitions module<managing-purchase-suggestions-label>`, the patron's
 purchase suggestion title will be clickable and bring the patron directly to
 the ordered record in the OPAC.
+
+.. _opaclibrariespage-label:
+
+Libraries
+-------------------------------------------------------------------------------
+
+The 'Libraries' page shows the contact information (address lines, city, state,
+zip/postal code, country, phone number, fax number, website) for
+:ref:`libraries <libraries-label>` in the system that are set as 'Public'.
+
+|librariespage|
+
+The library name is a link to a specific page for this library. This second
+page also includes
+:ref:`'OpacLibraryInfo' HTML customizations <html-customizations-label>` for
+this library.
+
+|librarypage|
