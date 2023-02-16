@@ -374,7 +374,7 @@
 .. |addauthcat| image:: images/admin/basicparams/addauthcat.png
 				:alt: New authorized value category form
 
-.. |addauthvalue| image:: images/admin/basicparams/addauthvalue.png
+.. |newauthvalue| image:: images/admin/basicparams/newauthvalue.png
 				:alt: New authorized value form
 
 .. |authvalcat| image:: images/admin/basicparams/authvalcat.png
