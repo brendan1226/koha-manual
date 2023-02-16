@@ -377,6 +377,18 @@
 .. |bor_notes| image:: images/admin/basicparams/bor_notes.png
 				:alt: Screen capture of an authorized value for the BOR\_NOTES category; the authorized value is ADDR and the Description is 'Please bring a proof of address on your next visit to the library.''
 
+.. |cannotdeletelibrary| image:: images/admin/basicparams/cannotdeletelibrary.png
+				:alt: Warning message saying "This library cannot be deleted. Patrons or items are still using it (4 patrons and 1243 items)."
+
+.. |librarycontact| image:: images/admin/basicparams/librarycontact.png
+				:alt: Second section of the new library form
+
+.. |librarylist| image:: images/admin/basicparams/librarylist.png
+				:alt: Table of existing libraries
+
+.. |newlibrary| image:: images/admin/basicparams/newlibrary.png
+				:alt: First section of the new library form
+
 .. PATRONS AND CIRCULATION
 
 .. |addattribute| image:: images/admin/patroncirc/addattribute.png
@@ -1373,6 +1385,18 @@
 .. |frozenaccount| image:: images/opac/frozenaccount.png
 				:alt: Message in the patron's account that says 'Please note: Your account has been frozen. Comment: Vandalism in study room 3 End date: 08/15/2022 Usually the reason for freezing an account is old overdues or damage fees. If your account shows to be clear, please contact the library. Go to your account page'
 
+.. |librariespage| image:: images/opac/librariespage.png
+				:alt: Libraries page in the opac
+
+.. |libraryinfo| image:: images/opac/libraryinfo.png
+				:alt: There is a small 'i' icon next to the library name in the holdings table
+
+.. |librarylink| image:: images/opac/librarylink.png
+				:alt: The library name in the holdings table is a link
+
+.. |librarypage| image:: images/opac/librarypage.png
+				:alt: Library-specific page for a Test library, showing the address lines, city, state, zip/postal code, country, phone, fax, website, and OpacLibraryInfo HTML customization
+
 .. |maxoutstanding| image:: images/opac/maxoutstanding.png
 				:alt: Warning message saying Please note Your account has outstanding fees & charges of 12.50. Holds are blocked because your fine balance is over the limit.
 
@@ -1402,6 +1426,9 @@
 
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
 				:alt: Screenshot of the holds history table in the patron's account on the OPAC.
+
+.. |opacinfo| image:: images/opac/opacinfo.png
+				:alt: Pop-up with the content of OpacLibraryInfo HTML customization for Centerville
 
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
 				:alt: Bibliographic record details page in the OPAC
@@ -1967,13 +1994,7 @@
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
-.. |image122| image:: images/admin/basicparams/librarylist.png
 .. |image123| image:: images/admin/basicparams/grouplists.png
-.. |image124| image:: images/admin/basicparams/newlibrary.png
-.. |image125| image:: images/admin/basicparams/librarycontact.png
-.. |image126| image:: images/admin/basicparams/librarylink.png
-.. |image127| image:: images/admin/basicparams/opacinfo.png
-.. |image128| image:: images/admin/basicparams/cannotdeletelibrary.png
 .. |image129| image:: images/admin/basicparams/addlibgroup.png
 .. |image130| image:: images/admin/basicparams/searchgroup.png
 .. |image131| image:: images/admin/basicparams/stafflibgroupsearch.png
