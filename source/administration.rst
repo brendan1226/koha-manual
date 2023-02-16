@@ -566,6 +566,16 @@ is likely to use or that are used by the system.
    -  Reasons why an :ref:`article request<article-requests-circulation-label>`
       might have been cancelled
 
+   -  If you chose to install the default values for this category, you will have
+
+      -  Item could not be located on shelves (NOT\_FOUND)
+
+      -  Item was found to be too damaged to fill article request (DAMAGED)
+
+      -  Cancelled from the OPAC user page (OPAC)
+
+      You can change those to suit your organization's needs.
+
 -  Asort1
 
    -  Used for acquisitions statistical purposes. You can use this as 
@@ -663,62 +673,209 @@ is likely to use or that are used by the system.
 
 -  ERM\_AGREEMENT\_STATUS
 
-   -  Used to describe the status of an agreement record (active, in negotiation, 
-      closed). Can also be used in reporting.
+   -  Used to describe the status of an :ref:`agreement record <erm-agreements-label>`
+      in the :ref:`e-resources management module <erm-label>`.
+
+   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+
+   -  Default values are
+
+      -  Active (active)
+
+      -  In negotiation (in\_negotiation)
+
+      -  Closed (closed)
+
+         .. Warning::
+
+            Do not change the authorized value for 'Closed' (the description
+            can be changed), it is used to activate the 'Closure reason'
+            drop-down menu.
 
 -  ERM\_AGREEMENT\_CLOSURE\_REASON
 
-   -  Used to describe the closure reason for agreement records (expired, cancelled)
-      once an agreement has been marked as Closed. Can also be used in reporting.
+   -  Used to describe the closure reason for an :ref:`agreement record <erm-agreements-label>`
+      once the has been marked as Closed in the :ref:`e-resources management module <erm-label>`.
+
+   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+
+   -  Default values are
+
+      -  Expired (expired)
+
+      -  Cancelled (cancelled)
 
 -  ERM\_AGREEMENT\_RENEWAL\_PRIORITY
 
-   -  Used to describe the renewal priority for agreement records (for review, renew, 
-      cancel) in order to flag up how important the renewal of an agreement is. Can 
-      also be used in reporting.
+   -  Used to describe the renewal priority for an :ref:`agreement record <erm-agreements-label>`
+      in the :ref:`e-resources management module <erm-label>`, in order to flag
+      up how important the renewal of that agreement is.
+
+   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+
+   -  Default values are
+
+      -  For review (for\_review)
+
+      -  Renew (renew)
+
+      -  Cancel (cancel)
 
 -  ERM\_AGREEMENT\_USER\_ROLES
 
-   -  Used to describe the role of a staff user who is attached to an agreement or 
-      license record (erm librarian, subject specialist).
+   -  Used to describe the role of a staff user who is attached to an
+      :ref:`agreement <erm-agreements-label>` or :ref:`license record <erm-licenses-label>`
+      in the :ref:`e-resources management module <erm-label>`.
+
+   -  Default values are
+
+      -  ERM librarian (librarian)
+
+      -  Subject specialist (subject\_specialist)
 
 -  ERM\_LICENSE\_TYPE
 
-   -  Used to describe the type of license (local, consortial, national, alliance).
-      Can also be used in reporting.
+   -  Used to describe the type of :ref:`license <erm-licenses-label>`
+      in the :ref:`e-resources management module <erm-label>`.
+
+   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+
+   -  Default values are
+
+      -  Local (local)
+
+      -  Consortial (consortial)
+
+      -  National (national)
+
+      -  Alliance (alliance)
 
 -  ERM\_LICENSE\_STATUS
 
-   -  Used to describe the status of a license record (in negotiation, not yet 
-      active, active, rejected, expired). Helps staff flag up licenses in their 
-      life cycle. Can also be used in reporting.
+   -  Used to describe the status of a :ref:`license record <erm-licenses-label>`
+      in the :ref:`e-resources management module <erm-label>`. Helps staff flag
+      up licenses in their life cycle. Can also be used in reporting.
+
+   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+
+   -  Default values are
+
+      -  In negotiation (in\_negotiation)
+
+      -  Not yet active (not\_yet\_active)
+
+      -  Active (active)
+
+      -  Rejected (rejected)
+
+      -  Expired (expired)
 
 -  ERM\_AGREEMENT\_LICENSE\_STATUS
 
-   -  Used to describe the status of a License linked to an agreement record 
-      (controlling, future, historic). Helps staff flag licenses in their life 
-      cycle.
+   -  Used to describe the status of a :ref:`license <erm-licenses-label>`
+      linked to an agreement record in the :ref:`e-resources management module <erm-label>`.
+      Helps staff flag licenses in their life cycle.
+
+   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+
+   -  Default values are
+
+      -  Controlling (controlling)
+
+      -  Future (future)
+
+      -  Historic (historic)
 
 -  ERM\_AGREEMENT\_LICENSE\_LOCATION
 
-   -  Used to describe the physical location of an License record in the case where
-      you may still have a paper (rather than electronic) copy of a license (filing 
-      cabinet, cupboard)
+   -  Used to describe the physical location of an
+      :ref:`license record <erm-licenses-label>` in the case where you may still
+      have a paper copy of the license (rather than electronic)
+
+   -  Default values are
+
+      -  Filing cabinet (filing cabinet)
+
+      -  Cupboard (cupboard)
 
 -  ERM\_PACKAGE\_TYPE
 
-   -  Used for Local packages **only** to describe the types of package (local, 
-      complete)
+   -  Used to describe the types of package
+      in the :ref:`e-resources management module <erm-label>`.
+
+   -  For local packages **only**
+
+   -  Default values are
+
+      -  Local (local)
+
+      -  Complete (complete)
 
 -  ERM\_PACKAGE\_CONTENT\_TYPE
 
-   -  Used for Local packages **only** to describe the types of material found in a
-      local package (E-book, E-journal etc.)
+   -  Used to describe the types of material found in a local package
+      in the :ref:`e-resources management module <erm-label>`.
+
+   -  For local packages **only**
+
+   -  Default values are
+
+      -  Aggregated full (AggregatedFullText)
+
+      -  Abstract and index (AbstractAndIndex)
+
+      -  E-book (EBook)
+
+      -  E-journal (EJournal)
+
+      -  Mixed content (MixedContent)
+
+      -  Online reference (OnlineReference)
+
+      -  Print (Print)
+
+      -  Streaming media (StreamingMedia)
+
+      -  Unknown (Unknown)
 
 -  ERM\_TITLE\_PUBLICATION\_TYPE
 
-   -  Used for Local titles **only** to describe the type of material (Book, eBook, 
-      Journal, Database etc.)
+   -  Used to describe the type of material of a title
+      in the :ref:`e-resources management module <erm-label>`.
+
+   -  For local titles **only**
+
+   -  Default values are
+
+      -  AudioBook (audiobook)
+
+      -  Book (book)
+
+      -  Bookseries (bookseries)
+
+      -  Database (database)
+
+      -  E-book (ebook)
+
+      -  Journal (journal)
+
+      -  Newsletter (newsletter)
+
+      -  Newspaper (newspaper)
+
+      -  Proceedings (proceedings)
+
+      -  Report (report)
+
+      -  Streaming audio (streamingaudio)
+
+      -  Streaming video (streamingvideo)
+
+      -  Thesis/Dissertation (thesisdissertation)
+
+      -  Unspecified (unspecified)
+
+      -  Website (website)
 
 -  ETAT
 
@@ -897,9 +1054,9 @@ is likely to use or that are used by the system.
       You can change those to suit your organization's needs, but the values must 
       be numerical.
 
-.. Warning::
+   .. Warning::
 
-   The authorized values for NOT\_LOAN must be numerical.
+      The authorized values for NOT\_LOAN must be numerical.
 
    -  Negative number values will still allow holds (use for 'on order' 
       statuses, for example) 
@@ -997,9 +1154,9 @@ is likely to use or that are used by the system.
       You can change those to suit your organization's needs, but the values must 
       be numerical.
 
-.. Warning::
+    .. Warning::
 
-   The authorized values for this category must be numerical.
+       The authorized values for this category must be numerical.
 
 -  RETURN\_CLAIM\_RESOLUTION
 
@@ -1024,6 +1181,30 @@ is likely to use or that are used by the system.
       :ref:`editing <editing-item-types-label>` an item type to assign a SIP specific
       media type for devices like lockers and sorters.
 
+   -  If you chose to install the default values for this category, you will have
+
+      -  Other (000)
+
+      -  Book (001)
+
+      -  Magazine (002)
+
+      -  Bound journal (003)
+
+      -  Audio tape (004)
+
+      -  Video tape (005)
+
+      -  CD/CDROM (006)
+
+      -  Diskette (007)
+
+      -  Book with diskette (008)
+
+      -  Book with CD (009)
+
+      -  Book with audio tape (010)
+
 -  STACK
 
    -  Shelving control number (appears when 
@@ -1031,9 +1212,9 @@ is likely to use or that are used by the system.
 
    -  This is normally mapped to items.stack in the Koha database.
 
-.. Warning::
+   .. Warning::
 
-   The authorized values for this category must be numerical.
+      The authorized values for this category must be numerical.
 
 -  SUGGEST
 
@@ -1042,13 +1223,19 @@ is likely to use or that are used by the system.
 
    -  If you chose to install the default values for this category, you will have 
 
+      -  Available via ILL (AVILL)
+
       -  Bestseller (BSELL)
 
-      -  Shelf copy damaged (SCD)
+      -  Document not corresponding to our acquisition policy (Poldoc)
+
+      -  Document too expensive (Expensive)
+
+      -  Insufficient budget (Budget)
 
       -  Library copy lost (LCL)
 
-      -  Available via ILL (AVILL)
+      -  Shelf copy damaged (SCD)
 
       You can change those to suit your organization's needs.
 
