@@ -1379,7 +1379,7 @@ To add a value:
 
 -  Fill out the form
 
-   |addauthvalue|
+   |newauthvalue|
 
    -  Authorized value: enter a code for your authorized value
 
