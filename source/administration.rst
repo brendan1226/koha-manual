@@ -553,6 +553,8 @@ control the values that can be entered into MARC fields by catalogers.
 
 -  *Get there:* More > Administration > Basic parameters > Authorized values
 
+|authvalcat|
+
 .. _existing-values-label:
 
 Existing authorized values categories
@@ -661,10 +663,9 @@ is likely to use or that are used by the system.
       You can change those to suit your organization's needs, but the values must 
       be numerical.
 
-.. Warning::
+   .. Warning::
 
-   The authorized values for DAMAGED must be numerical.
-
+      The authorized values for DAMAGED must be numerical.
 
 -  DEPARTMENT
 
@@ -1017,9 +1018,9 @@ is likely to use or that are used by the system.
       You can change those to suit your organization's needs, but the values must 
       be numerical.
 
-.. Warning::
+   .. Warning::
 
-   The authorized values for LOST must be numerical.
+      The authorized values for LOST must be numerical.
 
 -  OPAC\_SUG
 
@@ -1205,6 +1206,11 @@ is likely to use or that are used by the system.
 
       -  Book with audio tape (010)
 
+   .. Warning::
+
+      SIP media types are limited to 3 characters. Make sure your authorized
+      values for SIP\_MEDIA\_TYPE do not have more than 3 characters.
+
 -  STACK
 
    -  Shelving control number (appears when 
@@ -1258,6 +1264,11 @@ is likely to use or that are used by the system.
 
       You can change those to suit your organization's needs.
 
+      .. Warning::
+
+         Suggestion format types are limited to 30 characters. Make sure your
+         authorized values for this category do not have more than 30 characters.
+
 -  SUGGEST\_STATUS
 
    -  A list of additional custom status values for 
@@ -1295,9 +1306,9 @@ is likely to use or that are used by the system.
       You can change those to suit your organization's needs, but the values must 
       be numerical.
 
-.. Warning::
+   .. Warning::
 
-   The authorized values for this category must be numerical.
+      The authorized values for this category must be numerical.
 
 -  YES\_NO
 
@@ -1310,101 +1321,102 @@ is likely to use or that are used by the system.
 
       -  No (0)
 
+   .. Warning::
+
+      In general, binary fields require a 1 or 0 value. If you change these
+      values, make sure the field you intend to attach it to can take other
+      values than 0 or 1.
+
 .. _add-new-authorized-value-category-label:
 
-Add new authorized value category
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding new authorized value categories
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 In addition to the existing categories that come by default with Koha,
 librarians can add their own authorized value categories to control data
-that is entered into the system. To add a new category:
+that is entered into the system.
+
+To add a new category:
 
 -  Click 'New category'
 
-   |image144|
+   |addauthcat|
 
--  Limit your Category to 10 characters (something short to make it
+-  Limit your category code to 32 characters (something short to make it
    clear what the category is for)
 
-   -  **Important**
+   .. Warning::
 
-          Category cannot have spaces or special characters other than
-          underscores and hyphens in it.
+      A category code cannot have spaces or special characters other than
+      underscores and hyphens in it.
 
--  When adding a new category you're asked to create at least one
-   authorized value
+|authvalemptycat|
 
-   -  Enter a code for your Authorized value into the 'Authorized value'
-      field
-
-      -  **Important**
-
-             Authorized value is limited to 80 characters and cannot
-             have spaces or special characters other than underscores
-             and hyphens in it.
-
-   -  Use the Description field for the actual value that will be
-      displayed. If you want something different to show in the OPAC,
-      enter a 'Description (OPAC)'
-
-   -  If you would like to limit this authorized value category to only
-      specific libraries you can choose them from the 'Branches
-      limitation' menu. To have it show for all libraries just choose
-      'All branches' at the top of the list.
-
-   -  If you have
-      `StaffAuthorisedValueImages <#StaffAuthorisedValueImages>`__
-      and/or :ref:`AuthorisedValueImages <AuthorisedValueImages-label>` set to
-      show images for authorized values you can choose the image under
-      'Choose an icon'
-
--  Click 'Save'
-
--  Your new category and value will appear on the list of Authorized
-   values
-
-   |image145|
+Proceed to :ref:`add a new authorized value to the category <add-new-authorized-value-label>`.
 
 .. _add-new-authorized-value-label:
 
-Add new authorized value
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding new authorized values
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-New authorized values can be added to any existing or new category. To
-add a value:
+New authorized values can be added to any existing or new category.
 
--  Click 'New authorized value for ...'
+To add a value:
 
-   |image146|
+-  From the categories list, click the 'Add' button on the right of the category
 
--  Enter a code for your authorized value into the 'Authorized value'
-   field
+   |authvalcat|
 
-   -  **Important**
+   -  Alternatively, click on the category name, and then click 'New authorized
+      value for ...'
 
-          Authorized value is limited to 80 characters and cannot have
-          spaces or special characters other than underscores and
-          hyphens in it.
+      |bor_notes|
 
--  Use the Description field for the actual value that will be
-   displayed. If you want something different to show in the OPAC, enter
-   a 'Description (OPAC)'
+   -  If the category has no values yet, click on the 'Add a new authorized value'
+      button at the bottom of the page
 
--  If you would like to limit this authorized value category to only
-   specific libraries you can choose them from the 'Branches limitation'
-   menu. To have it show for all libraries just choose 'All branches' at
-   the top of the list.
+      |authvalemptycat|
 
--  If you have
-   `StaffAuthorisedValueImages <#StaffAuthorisedValueImages>`__ and/or
-   :ref:`AuthorisedValueImages <AuthorisedValueImages-label>` set to show images
-   for authorized values you can choose the image under 'Choose an icon'
+-  Fill out the form
+
+   |addauthvalue|
+
+   -  Authorized value: enter a code for your authorized value
+
+      .. Note::
+
+         Authorized value is limited to 80 characters and cannot have spaces or
+         special characters other than underscores and hyphens in it.
+
+         Some categories, such as SUGGEST\_STATUS, may have stricter limits.
+         Refer to the :ref:`Existing authorized values categories <existing-values-label>`
+         section above for specifid limits.
+
+   -  Description: use this field for the actual value that will be
+      displayed.
+
+   -  Description (OPAC): if you want a different description to show in the
+      OPAC, enter it here. If this field is empty, the 'Description' will be
+      used in both the staff interface and the OPAC.
+
+   -  Library limitations: if you would like to limit this authorized value to
+      only specific libraries, you can choose them from this menu. To have it
+      available to all libraries just choose 'All libraries' at the top of the
+      list.
+
+   -  Choose an icon: you can choose an image that will appear next to the value
+      in the staff interface and OPAC.
+
+      .. Note::
+
+         This feature doesn't work everywhere. It's mostly for item locations
+         (LOC) and collections (CCODE) in the advanced search.
 
 -  Click 'Save'
 
 -  The new value will appear in the list along with existing values
 
-   |image147|
+   |bor_notes|
 
 .. _delete-authorized-values-label:
 
@@ -1414,10 +1426,12 @@ Deleting authorized values
 To delete an authorized value, click on the 'Delete' button at the right of the 
 authorized value.
 
+|bor_notes|
+
 Once there are no authorized values left in an authorized value category, you 
 can delete the category.
 
-|image1480|
+|authvalemptycat|
 
 .. _patrons-and-circulation-label:
 

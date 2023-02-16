@@ -356,9 +356,6 @@
 .. |currenciesnohide| image:: images/admin/additional/currenciesnohide.png
 				:alt: The currencies administration table, all columns are visible
 
-.. |report_subgroup| image:: images/admin/basicparams/report_subgroup.png
-				:alt: Authorized values for the REPORT_SUBGROUP categories, this screen capture shows that the code for the report group is saved in the Description (OPAC) field of the subgroup authorized value.
-
 .. |setcurrencyhide| image:: images/admin/additional/setcurrencyhide.png
 				:alt: The currencies table settings, the symbol and ISO code columns are marked as hidden
 
@@ -374,8 +371,20 @@
 
 .. BASIC PARAMETERS
 
+.. |addauthcat| image:: images/admin/basicparams/addauthcat.png
+				:alt: New authorized value category form
+
+.. |addauthvalue| image:: images/admin/basicparams/addauthvalue.png
+				:alt: New authorized value form
+
+.. |authvalcat| image:: images/admin/basicparams/authvalcat.png
+				:alt: List of existing authorized value categories
+
+.. |authvalemptycat| image:: images/admin/basicparams/authvalemptycat.png
+				:alt: Authorized value category with no values. At the top of the page, two buttons 'New category' and 'New authorized value for CONTENT\_TYPE'; at the bottom two buttons 'Add a new authorized value' and 'Delete category CONTENT\_TYPE'
+
 .. |bor_notes| image:: images/admin/basicparams/bor_notes.png
-				:alt: Screen capture of an authorized value for the BOR\_NOTES category; the authorized value is ADDR and the Description is 'Please bring a proof of address on your next visit to the library.'
+				:alt: Screen capture of an authorized value for the BOR\_NOTES category; the authorized value is ADDR and the Description is 'Please bring a proof of address on your next visit to the library.' At the top of the page, two buttons 'New category' and 'New authorized value for BOR\_NOTES'
 
 .. |cannotdeletelibrary| image:: images/admin/basicparams/cannotdeletelibrary.png
 				:alt: Warning message saying "This library cannot be deleted. Patrons or items are still using it (4 patrons and 1243 items)."
@@ -388,6 +397,10 @@
 
 .. |newlibrary| image:: images/admin/basicparams/newlibrary.png
 				:alt: First section of the new library form
+
+.. |report_subgroup| image:: images/admin/basicparams/report_subgroup.png
+				:alt: Authorized values for the REPORT\_SUBGROUP categories, this screen capture shows that the code for the report group is saved in the Description (OPAC) field of the subgroup authorized value. At the top of the page, two buttons 'New category' and 'New authorized value for REPORT\_SUBGROUP'
+
 
 .. PATRONS AND CIRCULATION
 
@@ -2013,10 +2026,6 @@
 .. |image139| image:: images/admin/basicparams/newitemtype.png
 				:alt: Item types table with the item type 'book'
 .. |image140| image:: images/admin/basicparams/nodeleteitemtype.png
-.. |image144| image:: images/admin/basicparams/addauthcat.png
-.. |image145| image:: images/admin/basicparams/authvallist.png
-.. |image146| image:: images/admin/basicparams/addauthvalue.png
-.. |image147| image:: images/admin/basicparams/authvals.png
 .. |image156| image:: images/admin/patroncirc/selectissuinglibrary.png
 				:alt: 'Select a library' drop down menu
 .. |image157| image:: images/admin/patroncirc/addcircrule.png
@@ -2856,7 +2865,6 @@
 .. |image1477| image:: images/admin/basicparams/newdesk.png
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
-.. |image1480| image:: images/admin/basicparams/deleteauthvaluecategory.png
 .. |image1496| image:: images/patrons/holdshistory.png
 .. |image1497| image:: images/pointofsale/pointofsale.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
