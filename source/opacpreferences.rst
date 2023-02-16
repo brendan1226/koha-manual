@@ -116,25 +116,6 @@ Appearance
 
 These preferences control how things appear in the OPAC.
 
-.. _authorisedvalueimages-label:
-
-AuthorisedValueImages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't show
-
-Asks: \_\_\_ images for authorized values (such as lost statuses and
-locations) in search results and item detail pages on the OPAC.
-
-Values:
-
--  Don't show
-
--  Show
-
-*Get there:* More > Administration > :ref:`Authorized
-values <authorized-values-label>`
-
 .. _bibliodefaultview-label:
 
 BiblioDefaultView
