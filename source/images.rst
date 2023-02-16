@@ -357,7 +357,7 @@
 				:alt: The currencies administration table, all columns are visible
 
 .. |report_subgroup| image:: images/admin/basicparams/report_subgroup.png
-				:alt: Authorized values for the REPORT_SUBGROUP categories, this screencapture shows that the code for the report group is saved in the Description (OPAC) field of the subgroup authorized value.
+				:alt: Authorized values for the REPORT_SUBGROUP categories, this screen capture shows that the code for the report group is saved in the Description (OPAC) field of the subgroup authorized value.
 
 .. |setcurrencyhide| image:: images/admin/additional/setcurrencyhide.png
 				:alt: The currencies table settings, the symbol and ISO code columns are marked as hidden
@@ -375,7 +375,7 @@
 .. BASIC PARAMETERS
 
 .. |bor_notes| image:: images/admin/basicparams/bor_notes.png
-				:alt: Screen capture of an authorized value for the BOR\_NOTES category; the authorized value is ADDR and the Description is 'Please bring a proof of address on your next visit to the library.''
+				:alt: Screen capture of an authorized value for the BOR\_NOTES category; the authorized value is ADDR and the Description is 'Please bring a proof of address on your next visit to the library.'
 
 .. |cannotdeletelibrary| image:: images/admin/basicparams/cannotdeletelibrary.png
 				:alt: Warning message saying "This library cannot be deleted. Patrons or items are still using it (4 patrons and 1243 items)."
