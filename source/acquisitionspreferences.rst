@@ -599,9 +599,11 @@ Default: English 3-page
 
 Values:
 
-.. Note ::
+.. Note::
 
    Values will depend on the installed languages in your Koha installation.
+
+-  1-page
 
 -  2-page
 
@@ -612,8 +614,11 @@ Description:
 -  This preference determines how :ref:`basket groups <create-a-basket-group-label>` 
    are printed when exported as PDFs.
 
+-  A 1-page layout will have vendor information and ordered titles on the same
+   page
+
 -  A 2-page layout will have vendor information on the first page and ordered 
    titles on the second page
 
--  A 3-page layout will additionally have a page with basket informations
+-  A 3-page layout will additionally have a page with basket information
 
