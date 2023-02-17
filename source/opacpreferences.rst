@@ -3134,7 +3134,7 @@ Description:
    interface. Notification of patron account requests will appear on the
    dashboard below the list of modules with other pending actions.
 
-   |patronsrequestingmod|
+   |pendingrequests|
 
    Once you click the notification you will be presented with the
    changes the patron would like to make to their account and from there

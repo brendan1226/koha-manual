@@ -1857,8 +1857,8 @@
 .. |updatepatronrecords| image:: images/staffinterface/updatePatronRecords.png
 				:alt: Confirm requests to update patron records in the staff interface
 
-.. |patronsrequestingmod| image:: images/staffinterface/patronsRequestingMod.png
-				:alt: Prompt on staff interface homepage to view patrons requesting modifications
+.. |pendingrequests| image:: images/staffinterface/pendingrequests.png
+				:alt: Prompt on staff interface homepage to view pending article requests, pending purchase suggestions, and patrons requesting modifications
 
 .. TOOLS
 

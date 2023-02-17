@@ -1075,7 +1075,7 @@ is updated. Staff will see all patrons requesting modification to their
 record listed below the modules on the main dashboard along with
 anything else awaiting library attention.
 
-|patronsrequestingmod|
+|pendingrequests|
 
 If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set to
 'Don't allow' then patrons will simply see their details and a message
