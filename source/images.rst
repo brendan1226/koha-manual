@@ -305,9 +305,6 @@
 .. |suggestionspendingacqhome| image:: images/acquisitions/suggestionspendingacqhome.png
 				:alt: Pending suggestions section on the acquisitions module home page
 
-.. |suggestionspendingstaffhome| image:: images/acquisitions/suggestionspendingstaffhome.png
-				:alt: Pending suggestions section on the staff interface home page
-
 .. |suggestionsreasons| image:: images/acquisitions/suggestionsreasons.png
 				:alt: Dropdown menu for reasons of accepting or rejecting a purchase suggestion
 

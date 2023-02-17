@@ -275,7 +275,7 @@ management tool.
 
 It will also appear on the main staff dashboard under the module labels.
 
-|suggestionspendingstaffhome|
+|pendingrequests|
 
 If there are no pending suggestions you can access the suggestion
 management tool by going to the 'More' menu and choosing 'Suggestions' or by 
