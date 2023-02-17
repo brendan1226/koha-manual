@@ -26,6 +26,9 @@
 .. |addbasket| image:: images/acquisitions/addbasket.png
 				:alt: New basket form
 
+.. |addfieldsorderbasket| image:: images/acquisitions/addfieldsorderbasket.png
+				:alt: New basket form with additional fields at the bottom
+
 .. |addmultipleitems| image:: images/acquisitions/addmultipleitems.png
 				:alt: Buttons at the bottom of the new item form, 'Add item', 'Clear', 'Add multiple items', next to Add multiple items, a text field says 'Number of items to add' Followed by 'Add' button. A message underneath says 'NOTE: Fields listed in the UniqueItemsFields system preference will not be copied'
 
@@ -114,7 +117,7 @@
 				:alt: List of titles in the staged file, with checkboxes
 
 .. |invoice| image:: images/acquisitions/invoice.png
-				:alt: Detailed invoice page
+				:alt: Detailed invoice page, with additional fields
 
 .. |invoicefiles| image:: images/acquisitions/invoicefiles.png
 				:alt: List of attached files to an invoice above the form to upload files
@@ -123,7 +126,7 @@
 				:alt: List of invoices, separated in tabs for open and closed invoices
 
 .. |invoicesearch| image:: images/acquisitions/invoicesearch.png
-				:alt: Invoice search form
+				:alt: Invoice search form, additional fields that are searchable are available in this search
 
 .. |itemfromstaged| image:: images/acquisitions/itemfromstaged.png
 				:alt: Item form in the Item information tab 
@@ -341,8 +344,6 @@
 
 .. |addfield| image:: images/admin/additional/addfield.png
 				:alt: Add field form
-
-.. |addfieldsorderbasket| image:: images/admin/additional/addfieldsorderbasket.png
 
 .. |addmarcfield| image:: images/admin/additional/addmarcfield.png
 				:alt: Add field form, filled with Target audience as the Name, and 521$a as the MARC field
@@ -1736,7 +1737,7 @@
 				:alt: Add a new subscription form (1 of 2)
 
 .. |addsub2| image:: images/serials/addsub2.png
-				:alt: Add a new subscription form (2 of 2)
+				:alt: Add a new subscription form (2 of 2), with additional fields at the bottom
 
 .. |addtorouting| image:: images/serials/addtorouting.png
 				:alt: Patron search to add to routing list

@@ -632,6 +632,11 @@ about the order basket:
    The default is set by the :ref:`AcqCreateItem <acqcreateitem-label>`
    system preference.
 
+-  If you have :ref:`additional fields for order baskets <additional-fields-label>`,
+   they will appear here.
+
+   |addfieldsorderbasket|
+
 When finished, click 'Save'.
 
 |basketempty|
@@ -1569,6 +1574,10 @@ The detailed invoice page presents all the information about the invoice.
 -  Close: if the invoice is still open, it can be closed by checking this box
 
 -  Reopen: if the invoice is closed, it can be reopened by checking this box
+
+-  Additional fields: if there are
+   :ref:`additional fields <additional-fields-label>` for invoices, they will
+   appear here.
 
 In the Adjustments section, you can add adjustments to your invoices by 
 clicking 'Add an adjustment'.

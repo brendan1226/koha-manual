@@ -5621,24 +5621,29 @@ are not a robot to finish the Mana KB setup.
 Additional fields
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-This section is used to add custom fields to serial subscriptions or
-order baskets.
+This section is used to add custom fields to order baskets, invoice, serial
+subscriptions, and accountlines.
 
 To add a new field, first choose which table you want to add it to.
 
-- Order baskets (aqbasket): a field added to aqbasket will appear upon
-  the :ref:`creation of a new order basket <create-a-basket-label>`
-  or the modification of an existing order basket in the 
-  :ref:`acquisitions module<acquisitions-label>`.
+-  Order baskets (aqbasket): a field added to aqbasket will appear upon
+   the :ref:`creation of a new order basket <create-a-basket-label>`
+   or the modification of an existing order basket in the
+   :ref:`acquisitions module<acquisitions-label>`.
 
-  |addfieldsorderbasket|
+   |addfieldsorderbasket|
 
-- Subscriptions (subscription): a field added to subscription will appear
-  when :ref:`creating a new subscription <add-a-subscription-label>` or
-  when :ref:`editing an existing subscription <edit-subscription-label>` in the 
-  serials module.
+-  Invoices (aqinvoices): a field added to aqinvoices will appear when viewing
+   an :ref:`invoice in the acquisitions module <invoices-label>`.
 
-  |addsub2|
+   |invoice|
+
+-  Subscriptions (subscription): a field added to subscription will appear
+   when :ref:`creating a new subscription <add-a-subscription-label>` or
+   when :ref:`editing an existing subscription <edit-subscription-label>` in the
+   serials module.
+
+   |addsub2|
 
 Click on "Create field"
 
@@ -5646,16 +5651,16 @@ Fill out the form
 
 |addfield|
 
-- Name: this is the name of the field as you want it to appear.
+-  Name: this is the name of the field as you want it to appear.
 
-- Authorized value category: if you want to add a drop-down menu to the field
-  choose an :ref:`authorized value category <existing-values-label>` here (you 
-  can also :ref:`create a new authorized value category <add-new-authorized-value-category-label>` 
-  if you need to).
+-  Authorized value category: if you want to add a drop-down menu to the field
+   choose an :ref:`authorized value category <existing-values-label>` here (you
+   can also :ref:`create a new authorized value category <add-new-authorized-value-category-label>`
+   if you need to).
 
-- MARC field: for additional subscription fields, it is possible to link
-  the field to a MARC field. The additional field will be automatically
-  populated with the corresponding record's value for this MARC field.
+-  MARC field: for additional subscription fields, it is possible to link
+   the field to a MARC field. The additional field will be automatically
+   populated with the corresponding record's value for this MARC field.
 
 .. Note::
 
@@ -5668,14 +5673,17 @@ Fill out the form
 
     For example: 590$a
 
-- Searchable: check this box if you want to be able to search baskets or
-  subscriptions based on this field
+-  Searchable: check this box if you want to be able to search baskets or
+   subscriptions based on this field
 
-  - Order basket searchable additional fields will be available in the
-    :ref:`orders advanced search <searching-orders-label>` form
+  -  Order basket searchable additional fields will be available in the
+     :ref:`orders advanced search <searching-orders-label>` form
 
-  - Subscription searchable additional fields will be available in the
-    :ref:`subscription advanced search <searching-serials-label>` form
+  -  Invoice searchable additional fields will be available in the
+     :ref:`invoice search <invoices-label>` form
+
+  -  Subscription searchable additional fields will be available in the
+     :ref:`subscription advanced search <searching-serials-label>` form
 
 .. _additional-fields-examples-label:
 
