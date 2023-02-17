@@ -55,9 +55,21 @@ contacts and ordering information.
 
    |newvendor1|
 
-   -  Of these fields, only the vendor name is required, the rest of the
-      information should be added to help with generating claim letters
-      and invoices
+   -  Name (required): this name is the name that will appear everywhere in Koha
+      when referring to this vendor
+
+   -  Postal address, physical address, phone, fax, website, account number:
+      these fields are optional and should be filled to help with generating
+      claim letters and invoices
+
+   -  Vendor type: use this field as needed to categorize your vendors (for
+      example, bookseller, donor, electronic resource provider)
+
+      .. Note::
+
+         By default, this field is a free text field. If you'd rather have a
+         drop-down menu, :ref:`add values <add-new-authorized-value-label>` in
+         the VENDOR\_TYPE :ref:`authorized value category <existing-values-label>`.
 
 -  Contacts: information regarding your contact(s) at the vendor's office
 

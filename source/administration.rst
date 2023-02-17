@@ -1292,6 +1292,11 @@ is likely to use or that are used by the system.
       a category, an upload is considered temporary and may be removed during 
       automated cleanup.
 
+-  VENDOR\_TYPE
+
+   -  Values used to categorize :ref:`vendors <add-a-vendor-label>` in the
+      acquisitions module.
+
 -  WITHDRAWN
 
    -  Description of a withdrawn item (appears when 
