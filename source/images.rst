@@ -339,6 +339,9 @@
 
 	.. ADDITIONAL PARAMETERS
 
+.. |addcheck| image:: images/admin/additional/addcheck.png
+				:alt: Add field form, filled with Check # as the Name, and Searchable is checked
+
 .. |adddept| image:: images/admin/additional/adddept.png
 				:alt: Add field form, filled with Department as the Name, DEPARTMENT as the authorized value category and Searchable is checked
 
@@ -689,6 +692,9 @@
 .. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
 				:alt: Form to export bibliographic records
 
+.. |catalogingbuttons| image:: images/cataloging/catalogingbuttons.png
+				:alt: Buttons at the top of the cataloging module: Advanced editor, New record (with caret for framework options), and New from Z39.50/SRU (with caret for framework options)
+
 .. |catalogingform| image:: images/cataloging/catalogingform.png
 				:alt: Basic cataloging form
 
@@ -935,6 +941,9 @@
 .. |newtemplateform| image:: images/cataloging/labelcreator/newtemplateform.png
 				:alt: New label template form
 
+.. |newz3950fromframework| image:: images/cataloging/newz3950fromframework.png
+				:alt: A choice of bibliographic frameworks opens when the arrow next to the 'New from Z39.50/SRU' button is clicked
+
 .. |nodeleterecord| image:: images/cataloging/nodeleterecord.png
 				:alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying '1 item(s) are attached to this record. You must delete all items before deleting this record'.
 
@@ -1078,6 +1087,21 @@
 
 .. |viewactions| image:: images/cataloging/marcmodtemplates/viewactions.png
 				:alt: List of all actions in a template
+
+.. |tryanotherzsearch| image:: images/cataloging/tryanotherzsearch.png
+				:alt: At the bottom of the search results, buttons to access the previous or next page of results, a field to access a specific page, and a button to 'Try another search'
+
+.. |z3950cardpreview| image:: images/cataloging/z3950cardpreview.png
+				:alt: The Card preview of a record during Z39.50 search
+
+.. |z3950marcpreview| image:: images/cataloging/z3950marcpreview.png
+				:alt: The MARC preview of a record during Z39.50 search
+
+.. |zsearch| image:: images/cataloging/zsearch.png
+				:alt: Z39.50 search form, search fields on the left, Z39.50 targets on the right
+
+.. |zsearchresults| image:: images/cataloging/zsearchresults.png
+				:alt: Z39.50 search results, the preview and import options are displayed
 
 .. CIRCULATION
 
@@ -1821,10 +1845,7 @@
 				:alt: The Subscriptions tab of a bibliographic record in the OPAC
 
 .. |subscriptiondetails| image:: images/serials/subscriptiondetails.png
-				:alt: Subscription details page, Information tab, with buttons at the top (New subscription for this serial, Edit, Renew, Receive, Close) and menu on the left (Serial collection, Create routing list, Claims, Check expiration, Manage frequencies, Manage numbering patterns, Serials statistics wizard)
-
-.. |subscriptiondetailsinfo| image:: images/serials/subscriptiondetailsinfo.png
-				:alt: Subscription details page, Information tab
+				:alt: Subscription details page, Information tab, with buttons at the top (New subscription for this serial, Edit, Renew, Receive, Close) and menu on the left (Serial collection, Create routing list, Claims, Check expiration, Manage frequencies, Manage numbering patterns, Manage subscription fields, Serials statistics wizard)
 
 .. |subscriptionexpiration| image:: images/serials/subscriptionexpiration.png
 				:alt: Check expiration search results
@@ -2342,9 +2363,6 @@
 .. |image624| image:: images/circ/offlinesummary.png
 .. |image625| image:: images/circ/offlinecirclog.png
 .. |image626| image:: images/circ/offlinecircsuccess.png
-.. |image628| image:: images/cataloging/zsearch.png
-.. |image629| image:: images/cataloging/zsearchresults.png
-.. |image631| image:: images/cataloging/tryanotherzsearch.png
 .. |image632| image:: images/cataloging/showtags.png
 .. |image633| image:: images/cataloging/lockedauthority.png
 .. |image634| image:: images/cataloging/catauthoritysearch.png
@@ -2746,7 +2764,6 @@
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png
 .. |image1260| image:: images/circ/pendingonsite.png
 .. |image1261| image:: images/circ/syncedoffline.png
-.. |image1262| image:: images/cataloging/advanceditorbtn.png
 .. |image1263| image:: images/cataloging/advancededitor.png
 .. |image1264| image:: images/cataloging/uploadwarning.png
 .. |image1265| image:: images/cataloging/uploadfilebib.png

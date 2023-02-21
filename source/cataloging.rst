@@ -3,52 +3,58 @@
 .. _cataloging-label:
 
 Cataloging
-==========
+===============================================================================
 
-Before you start cataloging in Koha you're going to want to do some
-basic setup. Refer to the :ref:`Implementation checklist <implementation-checklist-label>`
-for a full list of these things. Most importantly you're going to want
-to make sure that your :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>` 
+-  *Get there:* More > Cataloging
+
+Before you start cataloging in Koha, you need to do some basic setup. Refer to
+the :ref:`Implementation checklist <implementation-checklist-label>`
+for a full list of these things. Most importantly, you need to make sure that
+your :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>`
 are all defined the way you want. Once in the cataloging module you will not be
-able to add or remove fields and subfields so your frameworks must be
+able to add or remove fields and subfields, so your frameworks must be
 ready before you start cataloging.
 
 You can also use OCLC Connexion to send records directly in to Koha. For
-more information on that please review the :ref:`OCLC Connexion Gateway <oclc-connexion-gateway-label>`
-setup Appendix.
-
--  *Get there:* More > Cataloging
+more information on that please review the
+:ref:`OCLC Connexion Gateway <oclc-connexion-gateway-label>` setup appendix.
 
 .. _bibliographic-records-label:
 
 Bibliographic records
-------------------------------------
+-------------------------------------------------------------------------------
 
-In Koha the bibliographic record contains the main information related
+In Koha, the bibliographic record contains the main information related
 to the material. This includes things like the title, author, ISBN, etc.
-This information is stored in Koha in Marc (different flavors of Marc
-are supported in Koha). Once this information is saved,
-:ref:`item records <item-records-label>` can be attached.
+This information is stored in Koha in MARC.
+
+.. Note::
+
+   Koha supports MARC21 and UNIMARC.
+
+Once this information is saved, :ref:`item records <item-records-label>` can be
+attached to the bibliographic record.
 
 .. _adding-records-label:
 
 Adding records
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Records can be added to Koha via original or copy cataloging. You can
 also choose to use the basic or advanced cataloging interface for all of
 your work.
 
-If you would like to catalog a record using a blank template in the
-basic editor
+To catalog a record using a blank template in the basic editor:
 
 -  Click 'New record'
 
+   |catalogingbuttons|
+
    .. Note::
 
-      The 'New record' button will open the default 
-      :ref:`bibliographic framework <marc-bibliographic-frameworks-label>`. If 
-      you want to use a different framework, click the small arrow to the right 
+      The 'New record' button will open the default
+      :ref:`bibliographic framework <marc-bibliographic-frameworks-label>`. If
+      you want to use a different framework, click the small arrow to the right
       of the 'New record' button and choose the framework.
 
       |newfromframework|
@@ -58,53 +64,85 @@ basic editor
       You can create or modify frameworks in the :ref:`Administration
       module <marc-bibliographic-frameworks-label>`.
 
-If you would like to catalog a record using a blank template in the
-advanced editor
+To catalog a record using a blank template in the advanced editor:
 
--  Enable the :ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>` preference
+-  Enable the :ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>`
+   system preference
 
 -  Click the 'Advanced editor' button
 
-   |image1262|
+   |catalogingbuttons|
 
-If you want to catalog a record based on an existing record at another
-library in the basic or advanced editor
+To catalog a record based on an existing record at another library in the basic
+or advanced editor:
 
 -  Click 'New from Z39.50/SRU'
 
--  Click on the arrow to pre-select a framework for your imported your
-   catalog record (the Default framework is used if you do not make a selection).
+   |catalogingbuttons|
 
-   |image628|
+   .. Note::
 
-   -  Search for the item you would like to catalog
+     The 'New from Z39.50/SUR' button will import the record into the default
+     :ref:`bibliographic framework <marc-bibliographic-frameworks-label>`. If
+     you want to use a different framework, click the small arrow to the right
+     of the 'New from Z39.50/SRU' button and choose the framework.
 
-   **Note**
+     |newz3950fromframework|
 
-   If no results are found, try searching for fewer fields,
-   not all Z39.50 targets can search all of the fields above.
+-  Search for the item you would like to catalog
 
--  Search targets can be altered by using the :ref:`Z39.50 admin <z39.50/sru-servers-label>` area.
+   |zsearch|
 
--  The display of extra MARC fields and subfields can be configured via
-   the :ref:`AdditionalFieldsInZ3950ResultSearch <AdditionalFieldsInZ3950ResultSearch-label>` preference.
+   .. Note::
 
--  From the results' 'Actions' button you can view the MARC or Card
-   view for the record or choose to import it into Koha.
+      If no results are found, try searching for fewer fields, not all
+      Z39.50 targets can search all of the fields above.
 
-   |image629|
+   .. Note::
 
-        **Note**
+      Search targets can be edited by using the
+      :ref:`Z39.50/SRU servers <z39.50/sru-servers-label>` section of the
+      administration module.
 
-        -  You can customize the columns of this table in the 
-           :ref:`'Table settings'<column-settings-label>` section of the 
-           Administration module (table id: resultst).
+   .. Note::
 
-   - If you don't find the title you need in your Z39.50 search
-     results you can click the 'Try Another Search' button at the
-     bottom left of your results
+      The display of extra MARC fields and subfields can be configured via
+      the :ref:`AdditionalFieldsInZ3950ResultSearch <AdditionalFieldsInZ3950ResultSearch-label>`
+      system preference.
 
-     |image631|
+-  Clicking the arrow button next to a result (or clicking anywhere on the
+   result line) will give you preview and import options.
+
+   |zsearchresults|
+
+   .. Note::
+
+      The default option in the button next to a result is the last option used.
+      In the above screenshot, the last option used was 'Card preview' so the
+      button is set to open the card preview by default.
+
+   .. Note::
+
+      You can customize the columns of this table in the
+      :ref:`'Table settings'<column-settings-label>` section of the
+      Administration module (table id: resultst).
+
+   -  MARC preview: this option will open the record in plain MARC format.
+
+      |z3950marcpreview|
+
+   -  Card preview: this option will open the record formatted like a card
+      catalog.
+
+      |z3950cardpreview|
+
+   -  Import: this option will open the record in Koha's cataloging editor so
+      that you can modify and save the record in your own catalog.
+
+- If you don't find the title you need in the Z39.50 search results, you can
+  click the 'Try another search' button at the bottom left of your results
+
+  |tryanotherzsearch|
 
 .. _basic-editor-cataloging-label:
 
