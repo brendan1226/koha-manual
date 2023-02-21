@@ -5712,14 +5712,14 @@ authorized values drop-down menu.
 When you view the subscription, the field will appear under 'Additional
 fields'.
 
-|subscriptiondetailsinfo|
+|subscriptiondetails|
 
 Because we made the field searchable, it will also be in the serials
 subscription search.
 
 |advancedserialsearch|
 
-**Example 2:** Additional field using MARC field
+**Example 2:** Additional subscription field using MARC field
 
 This is particularly useful if you want to view bibliographic
 information in the subscription detail page. In this example, we will
@@ -5740,6 +5740,27 @@ add the 521$a field, which is, in MARC21, the target audience note.
 When you view the subscription, the field and the information from the
 bibliographic record will appear under 'Additional fields'.
 
-|subscriptiondetailsinfo|
+|subscriptiondetails|
+
+**Example 3:** Free text invoice additional field
+
+If you need to enter additional information in invoices, such as the number of
+the check used to pay for the invoice, you can choose not to use an authorized
+value at all.
+
+-  In the 'Name' field, enter 'Check #'
+
+-  Check the 'Searchable' box
+
+|addcheck|
+
+The new fields will be displayed when :ref:`viewing the invoice <invoices-label>`
+in the :ref:`acquisitions module <acquisitions-label>`.
+
+|invoice|
+
+Because we made the field searchable, it will also be in the invoice search.
+
+|invoicesearch|
 
 .. TO DO: add an example for order basket additional field

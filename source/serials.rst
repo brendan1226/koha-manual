@@ -19,7 +19,7 @@ serials module.
 
 .. _manage-serial-frequencies-label:
 
-Manage serial frequencies
+Managing serial frequencies
 -------------------------------------------------------------------------------
 
 Koha keeps a record of publication frequencies for easy management and
@@ -817,7 +817,7 @@ You can see those who subscribe to new issue alerts by going to the
 subscription page in the staff client and looking on the right of the
 'Information' tab.
 
-|subscriptiondetailsinfo|
+|subscriptiondetails|
 
 Whereas the full view shows extensive details, broken out by year,
 regarding the subscription
@@ -941,8 +941,8 @@ You can also click the 'Advanced search' link to the right of the
 
 .. Note::
    
-    If you have :ref:`additional fields<additional-fields-label>` that are 
-    searchable, they will appear in this form.
+   If you have :ref:`additional fields<additional-fields-label>` that are
+   searchable, they will appear in this form.
 
 From your results you can filter by using the search boxes at the bottom
 of each column and adjust the number of results using the toolbar at the
