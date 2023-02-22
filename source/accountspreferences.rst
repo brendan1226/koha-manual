@@ -68,6 +68,36 @@ Description:
   If you enable this system preference, make sure to enable :ref:`UseCashRegisters <UseCashRegisters-label>` 
   as well.
 
+.. _requirecashregister-label:
+
+RequireCashRegister
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When collecting payment, \_\_\_.
+
+Default: require a cash register only when the CASH payment type is selected
+
+Values:
+
+-  require a cash register only when the CASH payment type is selected
+
+-  always require a cash register
+
+Description:
+
+-  This system preference is only used if the
+   :ref:`UseCashRegisters <usecashregisters-label>` system preference is
+   enabled.
+
+-  This system preference is used to determine if selecting a cash register is
+   required when :ref:`paying charges <pay-and-writeoff-fines-label>` in a
+   patron's account.
+
+-  When using :ref:`UseCashRegisters <usecashregisters-label>`, selecting a cash
+   register will always be required when the CASH payment type is chosen. This
+   system preference determines if selecting a cash register is required when
+   choosing another payment type.
+
 .. _usecashregisters-label:
 
 UseCashRegisters

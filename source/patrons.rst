@@ -2022,6 +2022,17 @@ tendered' fields.
       system preference is enabled, you will have a choice of cash register in
       which to enter the transaction.
 
+      .. Note::
+
+         If the :ref:`UseCashRegisters <UseCashRegisters-label>` system
+         preference is enabled, and the CASH payment type is chosen above,
+         you will be required to choose a cash register for the payment.
+
+         Whether or not this field is required when another payment type is
+         chosen is determined by the
+         :ref:`RequireCashRegister <requirecashregister-label>` system
+         preference.
+
    -  If any :ref:`additional fields <additional-fields-label>` were set up for
       account line credits, they will appear here.
 
@@ -2102,6 +2113,17 @@ tendered' fields.
       system preference is enabled, you will have a choice of cash register in
       which to enter the transaction.
 
+      .. Note::
+
+         If the :ref:`UseCashRegisters <UseCashRegisters-label>` system
+         preference is enabled, and the CASH payment type is chosen above,
+         you will be required to choose a cash register for the payment.
+
+         Whether or not this field is required when another payment type is
+         chosen is determined by the
+         :ref:`RequireCashRegister <requirecashregister-label>` system
+         preference.
+
    -  If any :ref:`additional fields <additional-fields-label>` were set up for
       account line credits, they will appear here.
 
@@ -2174,6 +2196,17 @@ populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
       which to enter the transaction.
+
+      .. Note::
+
+         If the :ref:`UseCashRegisters <UseCashRegisters-label>` system
+         preference is enabled, and the CASH payment type is chosen above,
+         you will be required to choose a cash register for the payment.
+
+         Whether or not this field is required when another payment type is
+         chosen is determined by the
+         :ref:`RequireCashRegister <requirecashregister-label>` system
+         preference.
 
    -  Note: if needed, add a note about this payment.
 
@@ -2252,6 +2285,17 @@ populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
       which to enter the transaction.
+
+      .. Note::
+
+         If the :ref:`UseCashRegisters <UseCashRegisters-label>` system
+         preference is enabled, and the CASH payment type is chosen above,
+         you will be required to choose a cash register for the payment.
+
+         Whether or not this field is required when another payment type is
+         chosen is determined by the
+         :ref:`RequireCashRegister <requirecashregister-label>` system
+         preference.
 
    -  Note: if needed, add a note about this payment.
 
@@ -2496,6 +2540,17 @@ fine amount.
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
       which to enter the transaction.
+
+      .. Note::
+
+         If the :ref:`UseCashRegisters <UseCashRegisters-label>` system
+         preference is enabled, and the CASH transaction type is chosen above,
+         you will be required to choose a cash register for the payment.
+
+         Whether or not this field is required when another transaction type is
+         chosen is determined by the
+         :ref:`RequireCashRegister <requirecashregister-label>` system
+         preference.
 
    -  If any :ref:`additional fields <additional-fields-label>` were set up for
       account line credits, they will appear here.
