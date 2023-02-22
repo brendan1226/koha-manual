@@ -1593,6 +1593,9 @@
 .. |cancelledcharge| image:: images/patrons/cancelledcharge.png
 				:alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
 
+.. |changetogive| image:: images/patrons/changetogive.png
+				:alt: Pop-up window saying 'The amount collected is more than the outstanding charge The amount collected from the patron is higher than the amount to be paid. The change to give is 2.25. Confirm this payment?' with Yes and No buttons
+
 .. |circnote| image:: images/patrons/circnote.png
 				:alt: Circulation note appearing in red to the right of the checkout box
 
@@ -1604,6 +1607,9 @@
 
 .. |holdssummary| image:: images/patrons/holdssummary.png
 				:alt: Table of patron's current holds
+
+.. |makepayment| image:: images/patrons/makepayment.png
+				:alt: Make a payment tab in the patron's accounting section
 
 .. |manage2fa| image:: images/patrons/manage2fa.png
 				:alt: When two-factor authentication is enabled, the current logged in user has access to a 'manage two-factor authentication' option from the 'More' menu
@@ -1659,8 +1665,29 @@
 .. |patronsearchresults| image:: images/patrons/patronsearchresults.png
 				:alt: Patron search results table
 
+.. |payamount| image:: images/patrons/payamount.png
+				:alt: Form to pay an amount towards all charges
+
+.. |payfine| image:: images/patrons/payfine.png
+				:alt: Form to pay an individual charge
+
+.. |paypartial| image:: images/patrons/paypartial.png
+				:alt: Form to pay an individual charge, the amount of the charge is 6.75$, the amount to be paid is 5$ and the amount tendered is 5$
+
+.. |payselected| image:: images/patrons/payselected.png
+				:alt: Form to pay an amount towards selected charges
+
+.. |payselected-select| image:: images/patrons/payselected-select.png
+				:alt: Make a payment tab in the patron's accounting section, two of the three charges are selected
+
 .. |viewItemRenewals| image:: images/patrons/viewItemRenewals.png
 				:alt: Item renewals pop-up
+
+.. |writeofffine| image:: images/patrons/writeofffine.png
+				:alt: Form to write off an individual charge
+
+.. |writeoffselected| image:: images/patrons/writeoffselected.png
+				:alt: Form to write off selected charges
 
 .. POINT OF SALE
 
@@ -2229,12 +2256,6 @@
 .. |image445| image:: images/patrons/checkoutsummary.png
 .. |image446| image:: images/patrons/relativecheckouts.png
 .. |image450| image:: images/patrons/patronaccount.png
-.. |image451| image:: images/patrons/makepayment.png
-.. |image452| image:: images/patrons/payfine.png
-.. |image453| image:: images/patrons/paypartial.png
-.. |image454| image:: images/patrons/payamount.png
-.. |image455| image:: images/patrons/payselected-select.png
-.. |image456| image:: images/patrons/payselected.png
 .. |image457| image:: images/patrons/reverselink.png
 .. |image458| image:: images/patrons/reversed.png
 .. |image459| image:: images/patrons/manualinvoice.png

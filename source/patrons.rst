@@ -1913,129 +1913,470 @@ in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system pr
 
 .. _pay-and-writeoff-fines-label:
 
-Pay and writeoff fines
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Paying and writing off charges
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Each line item can be paid in full (or written off) using the 'Pay charges' 
-tab.  You can switch between 'Pay' and 'Write off' mode using the buttons located at  
-the top of this tab if you are part way through a transaction.   
+Each account line can be paid in full or written off using the 'Make a payment'
+tab.
 
-|image451|
+|makepayment|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: pay-fines-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: pay-fines-table).
 
--  Each line item can be paid in full, partially paid, or written off.
+Each account line can be paid in full, partially paid, or written off.
 
--  Pay a fine in full
+.. _pay-fine-in-full-label:
 
-   -  If you have a note about the payment please type that first then
-      move on
+Paying an individual charge in full
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Click "Pay" next to the fine you want to pay in full
+To pay an individual charge in full:
 
-   -  The full amount of the fine will be populated for you in the
-      "Collect from patron" box
+-  If you need to add a note about the payment, click 'Add note' and type in
+   the note before proceeding.
 
-   -  There is a change feature included in this payment process. An option to   
-      specify how much money was collected when paying a fine, as well as defining how 
-      much was paid on the fine. If these numbers are different (i.e. more money was 
-      collected) a popup displaying the amount of change to be given will be displayed and  
-      require confirmation before proceeding
+-  Click the 'Pay' button next to the charge to be paid in full.
 
-   -  If one or more values are defined under the PAYMENT\_TYPE authorized value
-      category a dropdown selection box will be displayed to specify a custom
-      payment type.
+   |makepayment|
 
-   -  If the :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is enabled, you will
-      have a choice of cash register in which to enter the transaction
+A table will show the details of the charge being paid, the full amount of the
+charge will be populated for you in the 'Amount being paid' and the 'Amount
+tendered' fields.
 
-   -  Click "Confirm"
+.. Note::
 
-   -  The fine will be removed from outstanding fines, and displayed as
-      fully paid.
+  If you made a mistake and this charge should be written off instead, you can
+  switch between 'Pay' and 'Write off' mode using the buttons located at the top
+  of this tab. See :ref:`Writing off an individual charge <writeoff-single-fine-label>`
+  below.
+
+|payfine|
+
+   -  Amount being paid: this is the amount that will be debited from the
+      charge. When paying a charge in full, this should be the full amount.
+
+   -  Amount tendered: this is the actual amount handed to you by the patron,
+      it will be used to calculate the change. For example, if a patron has a
+      2.75$ fine to pay, and they pay with a 5$ bill, enter 5 in 'Amount
+      tendered'.
+
+   -  Change to give: if the amount being paid and the amount tendered are
+      different (i.e. more money was collected) the amount of change to be
+      given will be displayed.
+
+   -  Payment type: choose the type of payment.
+
+      .. Note::
+
+         This field will only appear if one or more values are defined under
+         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+
+      .. Note::
+
+         This field will be required if the
+         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
+         enabled.
+
+   -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
+      system preference is enabled, you will have a choice of cash register in
+      which to enter the transaction.
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
+
+-  Click 'Confirm'.
+
+-  If change was to be given back to the patron, a pop-up window will appear to
+   remind you, click 'Yes' to confirm that you gave back the correct amount and
+   confirm the payment.
+
+   |changetogive|
+
+The charge's outstanding amount will be set to zero (fully paid), and a payment
+line will be added in the patron's transactions.
  
-   **Note**
+.. Note::
 
-   - If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system preference is enabled a print dialogue window
-     will display.  If change was given for this transaction the details will be included when
-     using this system preference. 
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. If change was
+   given for this transaction the details will be included when using this
+   system preference.
 
-   - In addition to printing receipts you can enable email receipts for payment and writeoff transactions
-     with the :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
 
+.. _partial-pay-fine-label:
 
--  Pay a partial fine
+Partially paying an individual charge
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Click "Pay" next to the fine you want to partially pay
+To partially pay an individual charge:
 
-   -  Enter the amount you are collecting from the patron in the
-      "Collect from patron" box
+-  Click the 'Pay' button next to the charge to be partially paid.
 
-      |image453|
+   |makepayment|
 
-   -  Click "Confirm"
+A table will show the details of the charge being paid, the full amount of the
+charge will be populated for you in the 'Amount being paid' and the 'Amount
+tendered' fields.
 
-   -  The fine will be updated to show the original amount, and the
-      current amount outstanding
+.. Note::
 
--  Pay an amount towards all fines
+  If you made a mistake and this charge should be written off instead, you can
+  switch between 'Pay' and 'Write off' mode using the buttons located at the top
+  of this tab. See
+  :ref:`Partially writing off an individual charge <partial-writeoff-single-fine-label>`
+  below.
 
-   -  Click the "Pay amount" button
+|paypartial|
 
-   -  Enter the amount you are collecting from the patron in "Collect
-      from patron." The sum of all fines is shown in "Total amount
-      outstanding"
+   -  Amount being paid: this is the amount that will be debited from the
+      charge. When partially paying a charge, enter the amount that should be
+      paid.
 
-      |image454|
+   -  Amount tendered: this is the actual amount handed to you by the patron,
+      it will be used to calculate the change. For example, if a patron has a
+      2.75$ fine to pay, and they pay with a 5$ bill, enter 5 in 'Amount
+      tendered'.
 
-   -  Click "Confirm"
+   -  Change to give: if the amount being paid and the amount tendered are
+      different (i.e. more money was collected) the amount of change to be
+      given will be displayed.
 
-   -  The fine totals will be updated with the payment applied to oldest
-      fines first.
+   -  Payment type: choose the type of payment.
 
--  Pay selected fines
+      .. Note::
 
-   -  Check the selection boxes next to the fines you wish to pay, click
-      "Pay selected"
+         This field will only appear if one or more values are defined under
+         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
 
-      |image455|
+      .. Note::
 
-   -  Enter an amount to pay towards the fines.
+         This field will be required if the
+         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
+         enabled.
 
-      |image456|
+   -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
+      system preference is enabled, you will have a choice of cash register in
+      which to enter the transaction.
 
-   -  Click "Confirm"
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
 
-   -  The fine totals will be updated with the payment applied to the
-      oldest selected fines first.
+-  Click 'Confirm'.
 
--  Writeoff a single fine
+-  If change was to be given back to the patron, a pop-up window will appear to
+   remind you, click 'Yes' to confirm that you gave back the correct amount and
+   confirm the payment.
 
-   -  Click "Writeoff" next to the fine you wish to writeoff.
+   |changetogive|
 
-   -  A confirmation box will appear to specify a total amount to writeoff.
-      This box allows a partial writeoff of fines.
+The charge will be updated to show the original amount and the current amount
+outstanding, and a payment line will be added in the patron's transactions.
 
-   -  The fine will be removed from outstanding fines, and displayed as
+.. Note::
+
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. If change was
+   given for this transaction the details will be included when using this
+   system preference.
+
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+
+.. _pay-amount-label:
+
+Paying an amount towards all charges
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To pay an amount towards all charges:
+
+-  Click the 'Pay amount' button.
+
+   |makepayment|
+
+The total amount outstanding in the patron's account will be displayed, and
+populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
+
+|payamount|
+
+   -  Total amount outstanding: this is the total unpaid charges in the patron's
+      account.
+
+   -  Amount being paid: this is the amount that will be debited from the
+      outstanding amount. Enter the amount that will be paid.
+
+   -  Amount tendered: this is the actual amount handed to you by the patron,
+      it will be used to calculate the change. For example, if a patron has a
+      2.75$ fine to pay, and they pay with a 5$ bill, enter 5 in 'Amount
+      tendered'.
+
+   -  Change to give: if the amount being paid and the amount tendered are
+      different (i.e. more money was collected) the amount of change to be
+      given will be displayed.
+
+   -  Payment type: choose the type of payment.
+
+      .. Note::
+
+         This field will only appear if one or more values are defined under
+         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+
+      .. Note::
+
+         This field will be required if the
+         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
+         enabled.
+
+   -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
+      system preference is enabled, you will have a choice of cash register in
+      which to enter the transaction.
+
+   -  Note: if needed, add a note about this payment.
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
+
+-  Click 'Confirm'.
+
+-  If change was to be given back to the patron, a pop-up window will appear to
+   remind you, click 'Yes' to confirm that you gave back the correct amount and
+   confirm the payment.
+
+   |changetogive|
+
+The charges' outstanding amounts will be updated, with the payment applied to
+oldest charges first, and a payment line will be added in the patron's transactions.
+
+.. Note::
+
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. If change was
+   given for this transaction the details will be included when using this
+   system preference.
+
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+
+.. _pay-selected-label:
+
+Paying selected charges
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To pay only some charges:
+
+-  Check the selection boxes next to the charges to be paid.
+
+   |payselected-select|
+
+-  Click the 'Pay selected' button.
+
+The total outstanding amount for the selected charges will be displayed, and
+populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
+
+|payselected|
+
+   -  Total amount outstanding: this is the total unpaid amount for the selected
+      charges.
+
+   -  Amount being paid: this is the amount that will be debited from the
+      total outstanding amount of the selected charges. Enter the amount that
+      will be paid.
+
+   -  Amount tendered: this is the actual amount handed to you by the patron,
+      it will be used to calculate the change. For example, if a patron has a
+      2.75$ fine to pay, and they pay with a 5$ bill, enter 5 in 'Amount
+      tendered'.
+
+   -  Change to give: if the amount being paid and the amount tendered are
+      different (i.e. more money was collected) the amount of change to be
+      given will be displayed.
+
+   -  Payment type: choose the type of payment.
+
+      .. Note::
+
+         This field will only appear if one or more values are defined under
+         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+
+      .. Note::
+
+         This field will be required if the
+         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
+         enabled.
+
+   -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
+      system preference is enabled, you will have a choice of cash register in
+      which to enter the transaction.
+
+   -  Note: if needed, add a note about this payment.
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
+
+-  Click 'Confirm'.
+
+-  If change was to be given back to the patron, a pop-up window will appear to
+   remind you, click 'Yes' to confirm that you gave back the correct amount and
+   confirm the payment.
+
+   |changetogive|
+
+The selected charges' outstanding amounts will be updated, with the payment
+applied to oldest charges first, and a payment line will be added in the patron's
+transactions.
+
+.. Note::
+
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. If change was
+   given for this transaction the details will be included when using this
+   system preference.
+
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+
+.. _writeoff-all-label:
+
+Writing off all charges
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To write off all charges in a patron's account:
+
+-  Click the 'Write off all' button
+
+   |makepayment|
+
+-  Confirm the writeoff
+
+All charges' outstanding amounts will be set to zero (fully paid/written off),
+and a writeoff line will be added in the patron's transactions.
+
+.. _writeoff-single-fine-label:
+
+Writing off an individual charge
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To write off a single charge:
+
+-  If you need to add a note about the writeoff, click 'Add note' and type in
+   the note before proceeding
+
+-  Click the 'Write off' button next to the charge to be written off
+
+   |makepayment|
+
+A table will show the details of the charge being written off, the full amount
+of the charge will be populated for you in the 'Writeoff amount' field.
+
+.. Note::
+
+  If you made a mistake and this charge should be paid instead, you can
+  switch between 'Pay' and 'Write off' mode using the buttons located at the top
+  of this tab. See :ref:`Paying an individual charge in full <pay-fine-in-full-label>`
+  above.
+
+|writeofffine|
+
+   -  Writeoff amount: this is the amount that will be debited from the
+      charge. When writing off a charge completely, this should be the full
+      amount.
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
+
+-  Click 'Write off this charge'
+
+The charge's outstanding amount will be set to zero (fully paid/written off),
+and a writeoff line will be added in the patron's transactions.
+
+.. _partial-writeoff-single-fine-label:
+
+Partially writing off an individual charge
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+To partially write off a single charge:
+
+-  If you need to add a note about the writeoff, click 'Add note' and type in
+   the note before proceeding
+
+-  Click the 'Write off' button next to the charge to be written off
+
+   |makepayment|
+
+A table will show the details of the charge being written off, the full amount
+of the charge will be populated for you in the 'Writeoff amount' field.
+
+.. Note::
+
+  If you made a mistake and this charge should be paid instead, you can
+  switch between 'Pay' and 'Write off' mode using the buttons located at the top
+  of this tab. See :ref:`Partially paying an individual charge <partial-pay-fine-label>`
+  above.
+
+|writeofffine|
+
+   -  Writeoff amount: this is the amount that will be debited from the
+      charge. When partially writing off a charge, enter the amount to be
       written off.
 
--  Writeoff selected fines
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
 
-   -  Check the selection boxes next to the fines you wish to pay, click "Writeoff selected".
+-  Click 'Write off this charge'
 
-   -  Click "Confirm".
+The charge will be updated to show the original amount and the current amount
+outstanding, and a writeoff line will be added in the patron's transactions.
 
-   -  The fine will be removed from outstanding fines, and displayed as written off.
+.. _writeoff-selected-fine-label:
 
--  Writeoff all fines
+Writing off selected charges
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Click the "Writeoff all" button
+To write off only some charges:
 
-   -  All fines will be removed from outstanding fines, and displayed as written off.
+-  If you need to add a note about the writeoff, click 'Add note' and type in
+   the note before proceeding
+
+-  Check the selection boxes next to the fines to be written off
+
+   |payselected-select|
+
+-  Click the 'Writeoff selected' button
+
+The total outstanding amount for the selected charges will be displayed, and
+populated for you in the 'Writeoff amount' field.
+
+.. Note::
+
+  If you made a mistake and this charge should be paid instead, you can
+  switch between 'Pay' and 'Write off' mode using the buttons located at the top
+  of this tab. See :ref:`Paying selected charges <pay-selected-label>` above.
+
+|writeoffselected|
+
+   -  Writeoff amount: this is the amount that will be debited from the
+      charge. When writing off the charges completely, this should be the full
+      amount.
+
+   -  Note: if needed, enter a note about this writeoff.
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
+
+-  Click 'Confirm'
+
+The selected charges' outstanding amounts will be updated, with the writeoff
+applied to oldest charges first, and a writeoff line will be added in the patron's
+transactions.
 
 .. _cancel-charges-label:
 
