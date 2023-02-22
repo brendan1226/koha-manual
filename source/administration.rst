@@ -5645,6 +5645,10 @@ To add a new field, first choose which table you want to add it to.
 
    |addsub2|
 
+-  Account lines (credit) (accountlines:credit): a field added to account line
+   credits will appear when
+   :ref:`paying or writing off charges in a patron's account <pay-and-writeoff-fines-label>`.
+
 Click on "Create field"
 
 Fill out the form
