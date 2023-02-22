@@ -1364,30 +1364,6 @@ Description:
 
 -  Clicking on the stars in the search results will not submit a rating.
 
-.. _opacsuggestionmanagedby-label:
-
-OpacSuggestionManagedBy
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Show
-
-Asks: \_\_\_ the name of the staff member who managed a suggestion in
-OPAC.
-
-Values:
-
--  Don't show
-
--  Show
-
-Description:
-
--  If you're :ref:`allowing patrons to make purchase
-   suggestions <suggestion-label>` then they will see the 'your purchase
-   suggestions' tab when logged in. This tab shows the patron the
-   librarian who approved or rejected the purchase suggestion. This
-   preference controls if the patron sees the librarian's name or not.
-
 .. _opacthemes-label:
 
 opacthemes
@@ -2384,24 +2360,6 @@ Description:
     In order for these share buttons to work when clicked you must have
     filled in your :ref:`OPACBaseURL <OPACBaseURL-label>` preference.
 
-.. _suggestion-label:
-
-suggestion
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Allow
-
-Asks: \_\_\_ patrons to make purchase suggestions on the OPAC.
-
-Values:
-
--  Allow
-
-   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
-      unless :ref:`AnonSuggestions <AnonSuggestions-label>` is set to 'allow'
-
--  Don't allow
-
 .. _payments-label:
 
 Payments
@@ -2536,34 +2494,6 @@ Description:
    permissions for patrons who are expired. This system preference can be
    overwritten by the setting on :ref:`individual patron
    categories <patron-categories-label>`.
-
-.. _maxopensuggestions-label:
-
-MaxOpenSuggestions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: blank
-
-Asks: Limit patrons to \_\_\_ open suggestions. Leave empty for no limit.
-
-    **Note**
-
-    This setting does not affect anonymous suggestions.
-
-.. _maxtotalsuggestions-numberofsuggestionsdays-label:
-
-MaxTotalSuggestions and NumberOfSuggestionDays
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Number of total suggestions allowed \_\_\_ in \_\_\_ days.
-
-Description:
-
--  This system preference is used to limit the number of suggestions a patron 
-   can make in a certain number of days.
-
--  For example, if you want to limit patrons to 10 suggestions per week, enter 
-   10 and 7.
 
 .. _opacallowpubliclistcreation-label:
 
@@ -2770,72 +2700,6 @@ Description:
    renewals, this preference defines which library is entered in to the
    table when a patron renews an item for themselves via the OPAC.
 
-.. _opacsuggestionmandatoryfields-label:
-
-OPACSuggestionMandatoryFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Blank
-
-Asks: Fields that should be mandatory for patron purchase suggestions:
-\_\_\_ Note: if none of the above options are selected, 'Title' field
-would be mandatory anyway, by default.
-
-Values:
-
--  [Select all]
-
--  Author
-
--  Collection title
-
--  Copyright or publication date
-
--  ISBN, ISSN or other standard number
-
--  Item type
-
--  Library
-
--  Note
-
--  Patron reason
-
--  Publication place
-
--  Publisher name
-
--  Title
-
-.. _opacsuggestionunwantedfields-label:
-
-OPACSuggestionUnwantedFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Blank
-
-Asks: Fields that should be hidden for patron purchase suggestions:
-\_\_\_ Note: Do not make OPACSuggestionMandatoryFields unwanted fields.
-
-Values: As for :ref:`OPACSuggestionMandatoryFields <OPACSuggestionMandatoryFields-label>` shown above.
-
-.. _opacviewotherssuggestions-label:
-
-OPACViewOthersSuggestions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't show
-
-Asks: \_\_\_ purchase suggestions from other patrons on the OPAC.
-
-Values:
-
--  Don't show
-
--  Show
-
-   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
-
 .. _searchmylibraryfirst-label:
 
 SearchMyLibraryFirst
@@ -2890,26 +2754,6 @@ Description:
    via the public catalog. This system preference requires that you allow
    patrons to choose their own privacy with the
    :ref:`OPACPrivacy <OPACPrivacy-label>` preference.
-
-.. _anonsuggestions-label:
-
-AnonSuggestions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't allow
-
-Asks: \_\_\_ patrons that aren't logged in to make purchase suggestions.
-
-    **Important**
-
-    If set to 'Allow', suggestions are connected to the
-    :ref:`AnonymousPatron <AnonymousPatron-label>`
-
-Values:
-
--  Allow
-
--  Don't allow
 
 .. _anonymouspatron-label:
 
@@ -3572,4 +3416,218 @@ Description:
    browser to take into consideration what shelving location the books
    belong to when populating the virtual shelf browser.
 
+.. _suggestionspreferences-label:
 
+Suggestions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _anonsuggestions-label:
+
+AnonSuggestions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons that aren't logged in to make purchase suggestions.
+
+Default: Don't allow
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Description:
+
+-  This system preference determines whether or not patrons who aren't logged
+   into the OPAC, or people who aren't patrons of the library can make
+   :ref:`purchase suggestions <purchase-suggestions-opac-label>`.
+
+.. Warning::
+
+   If set to 'Allow', suggestions are connected to the
+   :ref:`AnonymousPatron <AnonymousPatron-label>`. Make sure that system
+   preference is set to a patron account.
+
+.. _maxopensuggestions-label:
+
+MaxOpenSuggestions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Limit patrons to \_\_\_ open suggestions.
+
+Default: blank
+
+Description:
+
+-  This system preference is used to limit how many
+   :ref:`purchase suggestions <purchase-suggestions-opac-label>` patrons can
+   have open at one time.
+
+-  Leave empty to have no limit.
+
+.. Note::
+
+   This setting does not affect :ref:`anonymous suggestions <anonsuggestions-label>`.
+
+.. _maxtotalsuggestions-numberofsuggestionsdays-label:
+
+MaxTotalSuggestions and NumberOfSuggestionDays
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Number of total suggestions allowed \_\_\_ in \_\_\_ days.
+
+Default: blank
+
+Description:
+
+-  This system preference is used to limit the number of
+   :ref:`purchase suggestions <purchase-suggestions-opac-label>` a patron
+   can make in a certain number of days.
+
+-  For example, if you want to limit patrons to 10 suggestions per week, enter
+   10 and 7.
+
+-  Leave empty to have no limit.
+
+.. _opacsuggestionmanagedby-label:
+
+OpacSuggestionManagedBy
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the name of the staff member who managed a suggestion in OPAC.
+
+Default: Show
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Description:
+
+-  If you're :ref:`allowing patrons to make purchase
+   suggestions <suggestion-label>`, they will see the 'your purchase
+   suggestions' tab when logged in. By default, this tab displays the name of
+   the staff member who approved or rejected the purchase suggestion. This
+   preference controls if the patron sees the staff member's name or not.
+
+.. _opacsuggestionmandatoryfields-label:
+
+OPACSuggestionMandatoryFields
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Fields that should be mandatory for patron purchase suggestions: \_\_\_
+
+Default: Blank
+
+.. Note::
+
+   The 'Title' field is always mandatory.
+
+Values:
+
+-  [Select all]
+
+-  Author
+
+-  Collection title
+
+-  Copyright date
+
+-  ISBN
+
+-  Item type
+
+-  Library
+
+-  Note
+
+-  Patron reason
+
+-  Place of publication
+
+-  Publisher
+
+-  Quantity
+
+-  Title
+
+Description:
+
+-  This system preference allows you to choose which fields are mandatory when
+   patrons :ref:`make purchase suggestions from the OPAC <purchase-suggestions-opac-label>`.
+
+.. _opacsuggestionunwantedfields-label:
+
+OPACSuggestionUnwantedFields
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Fields that should be hidden for patron purchase suggestions: \_\_\_
+
+Default: Blank
+
+Values: As for :ref:`OPACSuggestionMandatoryFields <OPACSuggestionMandatoryFields-label>` shown above.
+
+Description:
+
+-  This system preference allows you to hide fields from the :ref:`purchase suggestion <purchase-suggestions-opac-label>`
+   form in the OPAC.
+
+.. Warning::
+
+   Do not make fields in
+   :ref:`OPACSuggestionMandatoryFields <opacsuggestionmandatoryfields-label>`
+   unwanted fields.
+
+.. _opacviewotherssuggestions-label:
+
+OPACViewOthersSuggestions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ purchase suggestions from other patrons on the OPAC.
+
+Default: Don't show
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Description:
+
+-  This system preference determines whether or not patrons can see and
+   search through :ref:`purchase suggestions <purchase-suggestions-opac-label>`
+   made by other patrons.
+
+-  Only patrons logged in will be able to see purchase suggestions made by other
+   patrons.
+
+.. Warning::
+
+   The :ref:`opacuserlogin <opacuserlogin-label>` system preference needs to be
+   set to 'Allow'.
+
+.. _suggestion-label:
+
+suggestion
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ purchase suggestions in the OPAC.
+
+Default: Enable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference is the main switch for the
+   :ref:`purchase suggestion <purchase-suggestions-opac-label>` feature.
+
+-  If enabled, :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
+   unless :ref:`AnonSuggestions <AnonSuggestions-label>` is set to 'allow'.
