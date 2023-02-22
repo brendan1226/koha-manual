@@ -1495,6 +1495,10 @@ Clicking any one of these links will open the purchase suggestion form.
 -  The :ref:`OPACSuggestionUnwantedFields <OPACSuggestionUnwantedFields-label>` system preference can be used to
    hide unnecessary fields.
 
+-  The :ref:`OPACSuggestionAutoFill <opacsuggestionautofill-label>` system
+   preference can be used to help patrons fill out the form using information
+   from Google Books.
+
 -  The item type list can be edited by editing the SUGGEST\_FORMAT
    :ref:`authorized value list<authorized-values-label>`.
 

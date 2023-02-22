@@ -3489,6 +3489,31 @@ Description:
 
 -  Leave empty to have no limit.
 
+.. _opacsuggestionautofill-label:
+
+OPACSuggestionAutoFill
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ OPAC suggestions form automatically filling with data from Google
+Books API.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  When this system preference is enabled, the
+   :ref:`purchase suggestions <purchase-suggestions-opac-label>` form on the
+   OPAC will have a 'Search Google Books' button next to the ISBN field. When a
+   patron enters a valid ISBN, Koha will check the Google Books API for the
+   information, such as title, author, and publication date and automatically
+   fill out the suggestion form for the patron.
+
 .. _opacsuggestionmanagedby-label:
 
 OpacSuggestionManagedBy
