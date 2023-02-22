@@ -5649,6 +5649,13 @@ To add a new field, first choose which table you want to add it to.
    credits will appear when
    :ref:`paying or writing off charges in a patron's account <pay-and-writeoff-fines-label>`.
 
+   |payfine|
+
+-  Account lines (debit) (accountlines:debit): a field added to account line
+   debit will appear when :ref:`creating a manual invoice <creating-manual-invoices-label>`
+
+   |manualinvoice|
+
 Click on "Create field"
 
 Fill out the form
