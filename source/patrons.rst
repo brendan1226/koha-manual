@@ -2453,23 +2453,68 @@ by clicking 'Void' to the right of the line
 .. _creating-manual-credits-label:
 
 Creating manual credits
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Manual credits can be used to pay off parts of fines, or to forgive a
 fine amount.
 
-|image460|
+-  Click 'Create manual credit'.
 
--  First choose the type of credit you'd like to apply
+   |manualcredit|
 
--  If this credit is associated with an item you can enter that item's
-   barcode so that the line item links to the right item
+   -  Type: choose the type of credit to apply.
 
--  The description field is where you will enter the description of the
-   credit
+      .. Note::
 
--  In the amount field, do not enter currency symbols, only numbers and
-   decimals
+         To add additional values to the manual credit type drop-down
+         menu, add them to the :ref:`credit types <credit-types-label>`
+         in the Administration module.
+
+   -  Barcode: if this credit is associated with an item you can enter that item's
+      barcode so that the line item links to the right item.
+
+   -  Description: enter the description of the credit.
+
+   -  Note: if needed, add a note about this credit.
+
+   -  Amount: enter the credit's amount, do not enter currency symbols, only
+      numbers and decimals.
+
+   -  Transaction type: choose the type of credit.
+
+      .. Note::
+
+         This field will only appear if one or more values are defined under
+         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+
+      .. Note::
+
+         This field will be required if the
+         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
+         enabled.
+
+   -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
+      system preference is enabled, you will have a choice of cash register in
+      which to enter the transaction.
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line credits, they will appear here.
+
+-  Click 'Add credit'.
+
+This will add a credit line to the patron's account.
+
+.. Note::
+
+   If the :ref:`AccountAutoReconcile <accountautoreconcile-label>` system
+   preference is set to 'Do', the credit will automatically be used to reduce
+   the outstanding amounts in the patron's account, starting with the oldest
+   charges.
+
+.. Note::
+
+   If the :ref:`AutoCreditNumber <autocreditnumber-label>` system preference
+   is enabled, credits will be numbered.
 
 .. _printing-invoices-label:
 
