@@ -165,6 +165,31 @@ Description:
    a patron's account, a printing popup will be displayed automatically instead
    of having to click on the 'print' button.
 
+.. _requirepaymenttype-label:
+
+RequirePaymentType
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ staff to select a payment type when a payment is made.
+
+Default: Do not require
+
+Values:
+
+-  Do not require
+
+-  Require
+
+Description:
+
+-  This system preference is only used if the
+   :ref:`UseCashRegisters <usecashregisters-label>` system preference
+   disabled.
+
+-  This system preference is used to make the 'Payment type' field mandatory
+   when :ref:`paying charges <pay-and-writeoff-fines-label>` in a
+   patron's account.
+
 .. _roundfinesatpayment-label:
 
 RoundFinesAtPayment

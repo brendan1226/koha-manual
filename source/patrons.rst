@@ -2014,9 +2014,10 @@ tendered' fields.
 
       .. Note::
 
-         This field will be required if the
-         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
-         enabled.
+         This field will be required if either the
+         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference
+         or the :ref:`RequirePaymentType <requirepaymenttype-label>` system
+         preference is enabled.
 
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
@@ -2105,9 +2106,10 @@ tendered' fields.
 
       .. Note::
 
-         This field will be required if the
-         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
-         enabled.
+        This field will be required if either the
+        :ref:`UseCashRegisters <UseCashRegisters-label>` system preference
+        or the :ref:`RequirePaymentType <requirepaymenttype-label>` system
+        preference is enabled.
 
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
@@ -2189,9 +2191,10 @@ populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
 
       .. Note::
 
-         This field will be required if the
-         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
-         enabled.
+        This field will be required if either the
+        :ref:`UseCashRegisters <UseCashRegisters-label>` system preference
+        or the :ref:`RequirePaymentType <requirepaymenttype-label>` system
+        preference is enabled.
 
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
@@ -2278,9 +2281,10 @@ populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
 
       .. Note::
 
-         This field will be required if the
-         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
-         enabled.
+        This field will be required if either the
+        :ref:`UseCashRegisters <UseCashRegisters-label>` system preference
+        or the :ref:`RequirePaymentType <requirepaymenttype-label>` system
+        preference is enabled.
 
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
@@ -2533,9 +2537,10 @@ fine amount.
 
       .. Note::
 
-         This field will be required if the
-         :ref:`UseCashRegisters <UseCashRegisters-label>` system preference is
-         enabled.
+        This field will be required if either the
+        :ref:`UseCashRegisters <UseCashRegisters-label>` system preference
+        or the :ref:`RequirePaymentType <requirepaymenttype-label>` system
+        preference is enabled.
 
    -  Cash register: if the :ref:`UseCashRegisters <UseCashRegisters-label>`
       system preference is enabled, you will have a choice of cash register in
