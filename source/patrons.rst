@@ -1911,6 +1911,43 @@ in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system pr
    :ref:`article request fees <default-article-request-fees-label>` section of
    the circulation rules page.
 
+.. _creating-manual-invoices-label:
+
+Creating manual invoices
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+For fees that are not automatically charged, staff can create a manual invoice.
+
+-  Click on the 'Create manual invoice' tab
+
+   |manualinvoice|
+
+   -  Type: choose the type of invoice to create.
+
+      .. Note::
+
+         To add additional values to the manual invoice type pull down
+         menu, add them to the :ref:`debit types <add-debit-type-label>`
+         in the Administration module.
+
+   -  Barcode: if the fee is associated with an item you can enter its barcode so
+      that the line item shows a link to that item.
+
+   -  Description: enter the description of the charge.
+
+   -  Note: if needed, add a note about this charge.
+
+   -  Amount: enter the amount of the charge, do not enter currency symbols, only
+      numbers and decimals
+
+   -  If any :ref:`additional fields <additional-fields-label>` were set up for
+      account line debits, they will appear here.
+
+-  Click 'Save' to charge the amount to the patron's account, or
+
+-  Click 'Save and pay' to charge the amount to the patron's account and go
+   directly to the :ref:`payment page <pay-fine-in-full-label>`.
+
 .. _pay-and-writeoff-fines-label:
 
 Paying and writing off charges
@@ -2412,31 +2449,6 @@ by clicking 'Void' to the right of the line
    the Pay fines tab as an outstanding charge.
 
    |image458|
-
-.. _creating-manual-invoices-label:
-
-Creating manual invoices
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-For fees that are not automatically charged, librarians can create a
-manual invoice
-
-|image459|
-
--  First choose the type of invoice you would like to create
-
-   -  To add additional values to the manual invoice type pull down
-      menu, add them to the :ref:`debit types <add-debit-type-label>`
-      in the Administration module.
-
--  If the fee is associated with an item you can enter its barcode so
-   that the line item shows a link to that item
-
--  The description field is where you will enter the description of the
-   charge
-
--  In the amount field, do not enter currency symbols, only numbers and
-   decimals
 
 .. _creating-manual-credits-label:
 

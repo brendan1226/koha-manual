@@ -1623,6 +1623,9 @@
 .. |manage2fa-qrcode| image:: images/patrons/manage2fa-qrcode.png
 				:alt: The manage two-factor authentication page; a QR code is presented with a field for a pin code underneath
 
+.. |manualinvoice| image:: images/patrons/manualinvoice.png
+				:alt: Create manual invoice form
+
 .. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
 				:alt: The compare screen shows both patron files next to each other with differences highlighted
 
@@ -2258,7 +2261,6 @@
 .. |image450| image:: images/patrons/patronaccount.png
 .. |image457| image:: images/patrons/reverselink.png
 .. |image458| image:: images/patrons/reversed.png
-.. |image459| image:: images/patrons/manualinvoice.png
 .. |image460| image:: images/patrons/manualcredit.png
 .. |image461| image:: images/patrons/patroninvoice.png
 .. |image462| image:: images/patrons/routinglisttab.png
