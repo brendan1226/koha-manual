@@ -3631,3 +3631,21 @@ Description:
 
 -  If enabled, :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
    unless :ref:`AnonSuggestions <AnonSuggestions-label>` is set to 'allow'.
+
+.. _suggestionpatroncategoryexceptions-label:
+
+suggestionPatronCategoryExceptions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When :ref:`suggestion <suggestion-label>` is enabled and
+:ref:`AnonSuggestions <anonsuggestions-label>` is disabled, the following patron
+categories are not allowed to make purchase suggestions: \_\_\_
+
+Default: blank
+
+Values: your :ref:`patron categories <patron-categories-label>`
+
+Description:
+
+-  This system preference is used to limit some patrons from making
+   :ref:`purchase suggestion <purchase-suggestions-opac-label>` in the OPAC.
