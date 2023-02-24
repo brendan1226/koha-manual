@@ -660,11 +660,11 @@ SMSSendDriver
 
 Asks: Use the SMS::Send:: \_\_\_ driver to send SMS messages.
 
-    **Note**
+.. Note::
 
     This may not work with all providers.
 
-    **Important**
+.. Important::
 
     Please refer to your national laws concerning the sending of bulk
     SMS messages before enabling this feature.
@@ -686,13 +686,13 @@ Description:
    Additional values can be found here:
    http://search.cpan.org/search?query=sms%3A%3Asend&mode=all
 
-       **Note**
+.. Note::
 
-       Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway. 
+   Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway. 
 
-       **Important**
+.. Important::
 
-       Only drivers available as Perl modules will work in this
+   Only drivers available as Perl modules will work in this
        preference, so make sure a Perl module is available before
        choosing an SMS service.
 

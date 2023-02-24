@@ -5477,13 +5477,13 @@ a trigger as: #name\_of\_selector
 SMS cellular providers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    **Important**
+.. Important::
 
-    This option will only appear if the
+   This option will only appear if the
     :ref:`smssenddriver-label` preference is set to 'Email'.
 
-    **Note**
-    Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway.
+.. Note::
+   Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway.
 
 From here you can enter as many cellular providers as you need to send
 SMS notices to your patrons using the email protocol.
