@@ -686,6 +686,10 @@ Description:
    Additional values can be found here:
    http://search.cpan.org/search?query=sms%3A%3Asend&mode=all
 
+       **Note**
+
+       Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway. 
+
        **Important**
 
        Only drivers available as Perl modules will work in this

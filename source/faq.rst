@@ -393,7 +393,7 @@ have Perl drivers) are:
 Alternatively you can configure Koha to send SMS via Email. In order
 to use this feature you need to set the :ref:`SMSSendDriver <SMSSendDriver-label>` system
 preference to 'Email' and configure the email gateways for the different
-:ref:`SMS cellular providers <sms-cellular-providers-label>` of your patrons.
+:ref:`SMS cellular providers <sms-cellular-providers-label>` of your patrons. Be aware that many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway.
 
 In any case you might want to check if sending SMS to your patrons is
 legal in your location.
