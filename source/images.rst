@@ -110,9 +110,6 @@
 .. |highestholdratio| image:: images/acquisitions/highestholdratio.png
 				:alt: Report of high hold ratios, in the last column, there is a button to order the suggested quantity
 
-.. |importallstaged| image:: images/acquisitions/importallstaged.png
-				:alt: List of titles in the staged file, with checkboxes
-
 .. |invoice| image:: images/acquisitions/invoice.png
 				:alt: Detailed invoice page, with additional fields and AcqEnableFiles enabled
 

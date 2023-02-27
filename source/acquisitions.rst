@@ -5,7 +5,7 @@
 Acquisitions
 ===============================================================================
 
-Koha' Acquisitions module provides a way for the library to record
+Koha's acquisitions module provides a way for the library to record
 orders placed with vendors and manage purchase budgets.
 
 *Get there:* More > Acquisitions
@@ -15,7 +15,7 @@ orders placed with vendors and manage purchase budgets.
 Setting up the acquisitions module
 -------------------------------------------------------------------------------
 
-Before using the Acquisitions module you will want to make sure that you
+Before using the acquisitions module, you need to make sure that you
 have completed all of the set up.
 
 First, set your :ref:`acquisitions system preferences <acquisitions-system-preferences-label>` 
@@ -890,8 +890,6 @@ your acquisitions workflow or your :ref:`permissions <patron-permissions-label>`
 
 -  From the list of files you are presented with, click on the 'Add orders' 
    button to add the records in the staged file to your order.
-
-   |importallstaged|
 
 -  Next to each title is a checkbox, check the items you would like to order, 
    or choose 'Select all' at the top. Depending on your settings in the 
