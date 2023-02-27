@@ -1634,7 +1634,7 @@ If you're allowing the uploading of acquisitions files with the
 to manage invoice files next to the link to 'Go to receipt
 page'
 
-|AcqEnableFiles|
+|invoice|
 
 To see or attach new files click the 'Manage invoice files' link
 

@@ -14,9 +14,6 @@
 .. |acqclaimfilter| image:: images/acquisitions/acqclaimfilter.png
 				:alt: Late orders filters
 
-.. |AcqEnableFiles| image:: images/acquisitions/AcqEnableFiles.png
-				:alt: Detailed invoice page when AcqEnableFiles is enabled
-
 .. |acqfunds| image:: images/acquisitions/acqfunds.png
 				:alt: Funds table on the acquisitions module's main page
 
@@ -117,7 +114,7 @@
 				:alt: List of titles in the staged file, with checkboxes
 
 .. |invoice| image:: images/acquisitions/invoice.png
-				:alt: Detailed invoice page, with additional fields
+				:alt: Detailed invoice page, with additional fields and AcqEnableFiles enabled
 
 .. |invoicefiles| image:: images/acquisitions/invoicefiles.png
 				:alt: List of attached files to an invoice above the form to upload files
