@@ -1618,6 +1618,12 @@ and click on 'Update adjustments'.
 
 |adjustments2|
 
+In the 'Invoice details' section, you will see the details of each received
+title in this invoice.
+
+-  If needed, you can change the fund used for each title by clicking 'Modify
+   fund' in the 'Fund' column.
+
 .. _attaching-files-to-invoices-label:
 
 Attaching files to invoices
