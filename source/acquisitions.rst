@@ -1004,6 +1004,13 @@ Accounting information.
       created in the :ref:`Acquisitions administration <acquisitions-module-label>` 
       area.
 
+   -  If you have a lot of funds, you can start to type the fund name in the
+      field and the list will be filtered for you.
+
+   -  By default, only funds for active budgets will be available in the
+      drop-down menu. If you need to also see your inactive funds, check the
+      'Show inactive' box.
+
 -  Currency: choose the currency of the price.
 
    -  The currency pull down will have the
