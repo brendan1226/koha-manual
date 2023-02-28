@@ -3287,7 +3287,7 @@ online account.
    receipt
 
    -  Customize this notice by editing the CHECKOUT notice in the 
-      :ref:`Notices & slips tool <notices-and-slips-label>`
+      :ref:`Notices and slips tool <notices-and-slips-label>`
 
 -  Auto renewal: A notice that notifies the patron that their checkouts have 
    been automatically renewed, or if there was a problem with their automatic 
