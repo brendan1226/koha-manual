@@ -631,9 +631,10 @@ Here are some of what those notices do:
       #. The vendor contact marked as 'Primary acquisitions contact' and
          'Contact when ordering' has a valid email address.
 
--  ACQ_NOTIF_ON_RECEIV
+-  ACQ\_NOTIF\_ON\_RECEIV
 
-   -  Used in the acquisition module to inform patrons on receiving orders
+   -  Used in the acquisition module to
+      :ref:`inform patrons on receiving orders <order-patron-notifications-label>`
       they have been added to.
 
 -  AR\_CANCELED
