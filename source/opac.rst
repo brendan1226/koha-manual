@@ -1276,6 +1276,11 @@ additional column to receive these messages via Phone.
    -  Item check-in: A notice that lists all the of the items the
       patron has just checked in
 
+      .. Note::
+
+        This notice can be customized by editing the CHECKIN notice in the
+        :ref:`Notices and slips tool <notices-and-slips-label>`.
+
    -  Item checkout: A notice that lists all the of the items the patron has just
       checked out and/or renewed, this is an electronic form of the checkout
       receipt
