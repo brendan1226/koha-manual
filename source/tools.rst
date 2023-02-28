@@ -657,8 +657,9 @@ Here are some of what those notices do:
 
 -  AR\_PROCESSING
 
-   -  This notice is sent to the patron when an article request is marked
-      as being processed by staff.
+   -  This notice is sent to the patron when an
+      :ref:`article request <managing-article-requests-label>` is marked as
+      being processed by staff.
 
 -  AR\_REQUESTED
 

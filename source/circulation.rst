@@ -2443,6 +2443,13 @@ select 'Process request'. This will move the request to the processing tab.
 
 |actionsmenu|
 
+  .. Note::
+
+     Setting an article request to 'Processing' will send a notification to the
+     patron. The notice sent is based on the AR\_PROCESSING template. The
+     content of this notification can be customized in the
+     :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 If for any reason, a request cannot be processed right away (for example, if
 the title is currently checked out), the status can be changed to 'Pending'.
 This will send a notice to the patron indicating the request has been received
