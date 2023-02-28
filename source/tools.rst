@@ -651,7 +651,8 @@ Here are some of what those notices do:
 
 -  AR\_PENDING
 
-   -  This notice is sent to the patron when an article request is changed to
+   -  This notice is sent to the patron when an
+      :ref:`article request <managing-article-requests-label>` is changed to
       'pending' status
 
 -  AR\_PROCESSING

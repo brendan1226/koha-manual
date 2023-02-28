@@ -2448,6 +2448,13 @@ the title is currently checked out), the status can be changed to 'Pending'.
 This will send a notice to the patron indicating the request has been received
 and seen, but has yet to be processed.
 
+  .. Note::
+
+     Setting an article request to 'Pending' will send a notification to the patron.
+     The notice sent is based on the AR\_PENDING template. The content of this
+     notification can be customized in the
+     :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 Next staff will go to the shelf and make a copy of the requested article.
 
 Once that is complete, staff can print the article request slip (this can be
