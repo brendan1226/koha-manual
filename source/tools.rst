@@ -663,8 +663,9 @@ Here are some of what those notices do:
 
 -  AR\_REQUESTED
 
-   -  This notice is sent to the patron when an article request has been
-      made in order to confirm the request.
+   -  This notice is sent to the patron when an
+      :ref:`article request has been made <placing-article-requests-label>` in
+      order to confirm the request.
 
 -  AUTO\_RENEWALS
 

@@ -2411,13 +2411,30 @@ to 'processing'.
 
 |opacarticlerequestprocessing|
 
-The patron will also receive an email notification when the status of
-the request changes.
+The patron will receive an email notification after placing the request to
+confirm it as well as when the status of the request changes.
+
+  .. Note::
+
+     When placing an article request, the patron will receive a notification.
+     The notice sent is based on the AR\_REQUESTED template.
+
+     Each status is also linked to a notification. See below, under
+     :ref:`Managing article requests <managing-article-requests-label>` for
+     the letter code for each status.
+
+     The content of any notification can be customized in the
+     :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 Once the request is completed the patron will receive an email notification
 and the article request will no longer appear in their account.
 
-Email notifications can be customized in :ref:`notices and slips <notices-and-slips-label>`.
+  .. Note::
+
+     When staff :ref:`marks the article request as 'Completed' <managing-article-requests-label>`,
+     the patron will receive a notification. The notice sent is based on the
+     AR\_COMPLETED template. The content of this notification can be customized
+     in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _managing-article-requests-label:
 
