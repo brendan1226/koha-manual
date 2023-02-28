@@ -1830,55 +1830,65 @@ Actions
 Action buttons will be available for the different account lines depending on 
 the users available permissions and the account type and status.
 
-- A button to print a receipt for that line item
+-  A button to print a receipt or invoice for that line item
 
-- A button to show further details about the charge and any payments that have been made
+   .. Note::
 
-- A button to void (reverse) a payment/credit
+      If the line item is a credit (payment, writeoff or other credit), the
+      receipt that will be printed will be the ACCOUNT\_CREDIT notice. It can be
+      customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
-  - This button will only appear on a payment/credit line. Upon voiding the
-    line it will reverse the payment process restoring the amountoutstanding
-    for any debts/debits which the payment/credit may have previously been 
-    used to offset. This action is most commonly used to correct cases where
-    a payment was recorded but never actually received. The credit line will be
-    set to a zero amount and updated to `VOID`.
+      If the line item is a debit (a charge), the invoice that will be printed
+      will be the ACCOUNT\_DEBIT notice. It can be customized in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`.
 
-- A button to cancel (remove) a charge/debit
+-  A button to show further details about the charge and any payments that have been made
 
-  - This button will only appear on a charge/debit line that has not already
-    had any payment/credits applied to it. Upon cancelling the line it will
-    be marked as 'Cancelled' and a `CANCELLATION` line will be added and offset 
-    against it. This action is most commonly used to correct cases where a 
-    charge was made mistakenly.
+-  A button to void (reverse) a payment/credit
 
-- A button to pay against charges/debits with outstanding amounts
+   -  This button will only appear on a payment/credit line. Upon voiding the
+      line it will reverse the payment process restoring the amountoutstanding
+      for any debts/debits which the payment/credit may have previously been
+      used to offset. This action is most commonly used to correct cases where
+      a payment was recorded but never actually received. The credit line will be
+      set to a zero amount and updated to `VOID`.
 
-  - This button will appear against any charge/debit with an outstanding 
-    amount.  The subsequent page can be used to pay or writeoff the line 
-    partially or in full with a `PAYMENT` or `WRITEOFF` line will being added.
+-  A button to cancel (remove) a charge/debit
 
-- A button to issue a payout of credit
+   -  This button will only appear on a charge/debit line that has not already
+      had any payment/credits applied to it. Upon cancelling the line it will
+      be marked as 'Cancelled' and a `CANCELLATION` line will be added and offset
+      against it. This action is most commonly used to correct cases where a
+      charge was made mistakenly.
 
-  - This button will appear against any credit line that has an amount 
-    outstanding and you have the :ref:`payout permission <patron-permissions-defined-label>`.
-    It allows the librarian to return outstanding credit to the patron and 
-    record the action with a `PAYOUT` line.
+-  A button to pay against charges/debits with outstanding amounts
 
-- A button to issue a refund against a charge/debit
+   -  This button will appear against any charge/debit with an outstanding
+      amount.  The subsequent page can be used to pay or writeoff the line
+      partially or in full with a `PAYMENT` or `WRITEOFF` line will being added.
 
-  - This button will appear against any charge/debit line that has been paid or
-    partially paid and you have the :ref:`refund permission <patron-permissions-defined-label>`.
-    The subsequent modal dialogue will allow you to partially or fully refund 
-    the offset debt, either in `CASH` or by means of a credit added to the 
-    account.
+-  A button to issue a payout of credit
 
-- A button to apply a discount to a charge/debit
+   -  This button will appear against any credit line that has an amount
+      outstanding and you have the :ref:`payout permission <patron-permissions-defined-label>`.
+      It allows the librarian to return outstanding credit to the patron and
+      record the action with a `PAYOUT` line.
 
-  - This button will appear against any charge/debit which has not already been
-    offset by a credit/payment and you have the 
-    :ref:`discount permission <patron-permissions-defined-label>`.
-    The subsequent modal dialogue will allow you to add a discount upon the 
-    charge.
+-  A button to issue a refund against a charge/debit
+
+   -  This button will appear against any charge/debit line that has been paid or
+      partially paid and you have the :ref:`refund permission <patron-permissions-defined-label>`.
+      The subsequent modal dialogue will allow you to partially or fully refund
+      the offset debt, either in `CASH` or by means of a credit added to the
+      account.
+
+-  A button to apply a discount to a charge/debit
+
+   -  This button will appear against any charge/debit which has not already been
+      offset by a credit/payment and you have the
+      :ref:`discount permission <patron-permissions-defined-label>`.
+      The subsequent modal dialogue will allow you to add a discount upon the
+      charge.
 
 .. _charging-fines/fees-label:
 
@@ -2051,13 +2061,17 @@ line will be added in the patron's transactions.
 .. Note::
 
    If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
-   preference is enabled, a print dialogue window will display. If change was
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
    given for this transaction the details will be included when using this
    system preference.
 
    In addition to printing receipts you can enable email receipts for payment
    and writeoff transactions with the
    :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _partial-pay-fine-label:
 
@@ -2143,13 +2157,17 @@ outstanding, and a payment line will be added in the patron's transactions.
 .. Note::
 
    If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
-   preference is enabled, a print dialogue window will display. If change was
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
    given for this transaction the details will be included when using this
    system preference.
 
    In addition to printing receipts you can enable email receipts for payment
    and writeoff transactions with the
    :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _pay-amount-label:
 
@@ -2230,13 +2248,17 @@ oldest charges first, and a payment line will be added in the patron's transacti
 .. Note::
 
    If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
-   preference is enabled, a print dialogue window will display. If change was
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
    given for this transaction the details will be included when using this
    system preference.
 
    In addition to printing receipts you can enable email receipts for payment
    and writeoff transactions with the
    :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _pay-selected-label:
 
@@ -2321,13 +2343,17 @@ transactions.
 .. Note::
 
    If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
-   preference is enabled, a print dialogue window will display. If change was
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
    given for this transaction the details will be included when using this
    system preference.
 
    In addition to printing receipts you can enable email receipts for payment
    and writeoff transactions with the
    :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _writeoff-all-label:
 
@@ -2383,6 +2409,21 @@ of the charge will be populated for you in the 'Writeoff amount' field.
 The charge's outstanding amount will be set to zero (fully paid/written off),
 and a writeoff line will be added in the patron's transactions.
 
+.. Note::
+
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
+   given for this transaction the details will be included when using this
+   system preference.
+
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _partial-writeoff-single-fine-label:
 
 Partially writing off an individual charge
@@ -2420,6 +2461,21 @@ of the charge will be populated for you in the 'Writeoff amount' field.
 
 The charge will be updated to show the original amount and the current amount
 outstanding, and a writeoff line will be added in the patron's transactions.
+
+.. Note::
+
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
+   given for this transaction the details will be included when using this
+   system preference.
+
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _writeoff-selected-fine-label:
 
@@ -2462,6 +2518,21 @@ populated for you in the 'Writeoff amount' field.
 The selected charges' outstanding amounts will be updated, with the writeoff
 applied to oldest charges first, and a writeoff line will be added in the patron's
 transactions.
+
+.. Note::
+
+   If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+   preference is enabled, a print dialogue window will display. The receipt
+   printed uses the letter ACCOUNT\_CREDIT, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. If change was
+   given for this transaction the details will be included when using this
+   system preference.
+
+   In addition to printing receipts you can enable email receipts for payment
+   and writeoff transactions with the
+   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
+   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _cancel-charges-label:
 

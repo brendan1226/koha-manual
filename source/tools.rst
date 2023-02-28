@@ -560,34 +560,44 @@ Which, assuming two items were overdue, would result in a notice like:
 .. _existing-notices-and-slips-label:
 
 Existing notices and slips
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Among the default notices are notices for several common actions within
 Koha. All of these notices can be customized by altering their text via
-the Notices & slips tool and their style using the
-:ref:`NoticeCSS <noticecss-label>` preference to define a stylesheet. You will
-also want to review the `Customising notices and slips
-<https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
-wiki page for information on formatting item
-information in these notices. Here are some of what those notices do:
+the Notices and slips tool and their style using the
+:ref:`NoticeCSS <noticecss-label>` system preference to define a stylesheet.
+
+.. Tip::
+
+   Review the `Customising notices and slips
+   <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
+   wiki page for information on formatting item
+   information in these notices.
+
+Here are some of what those notices do:
 
 -  ACCEPTED
 
-   -  This notice is sent when a patron's suggestion is accepted.
+   -  This notice is sent to the patron when their
+      :ref:`purchase suggestion is accepted <approve-reject-suggestions-label>`.
 
-   -  *Note:* If you don't want to send this notice, just delete it.
+      .. Note::
+
+         If you don't want to send this notice, simply delete it.
 
 -  ACCOUNT\_PAYMENT
 
-   -  This notice is sent for each payment transaction in a patron's
-      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system preference is set
-      to 'Send'.
+   -  This notice is sent for each
+      :ref:`payment transaction <pay-and-writeoff-fines-label>` in a patron's
+      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system
+      preference is set to 'Send'.
 
 -  ACCOUNT\_WRITEOFF
 
-   -  This notice is sent for each writeoff transaction in a patron's
-      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system preference is set
-      to 'Send'.
+   -  This notice is sent for each
+      :ref:`writeoff transaction <pay-and-writeoff-fines-label>` in a patron's
+      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system
+      preference is set to 'Send'.
 
 -  ACQCLAIM (Acquisition claim)
 
@@ -988,6 +998,29 @@ page. All of these slips can be customized by altering their text via
 the Notices & slips tool and their style using the
 :ref:`SlipCSS <slipcss-label>` preference to define a stylesheet. Here is what
 those slips are used for:
+
+-  ACCOUNT\_CREDIT
+
+   -  Used to print a receipt for a credit (either a payment, writeoff or other
+      credit).
+
+   -  The slip or receipt can be printed manually with the 'Print' button
+      next to a credit type account line in the
+      :ref:`patron's accounting tab <charging-fines/actions-label>`.
+
+   -  The slip or receipt can also be printed semi-automatically when
+      :ref:`paying or writing off a charge <pay-and-writeoff-fines-label>` if
+      the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
+      preference is enabled.
+
+-  ACCOUNT\_DEBIT
+
+   -  Used to print an invoice for a debit (any type of charge, such as a lost
+      item fee, or overdue fine).
+
+   -  The slip or invoice can be printed manually with the 'Print' button
+      next to a debit type account line in the
+      :ref:`patron's accounting tab <charging-fines/actions-label>`.
 
 -  AR\_SLIP
 
