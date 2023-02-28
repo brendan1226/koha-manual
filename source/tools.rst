@@ -639,8 +639,9 @@ Here are some of what those notices do:
 
 -  AR\_CANCELED
 
-   -  This notice is sent to the patron when an article request is cancelled
-      by staff.
+   -  This notice is sent to the patron when an
+      :ref:`article request <managing-article-requests-label>` is cancelled by
+      staff.
 
 -  AR\_COMPLETED
 
