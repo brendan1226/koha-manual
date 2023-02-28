@@ -711,10 +711,13 @@ Here are some of what those notices do:
 
       2. The patron has requested to receive this notice
 
-         -  *Get there:*\ OPAC > Login > your messaging
+         -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            is set to 'Show', patrons will be able to choose their messaging
+            preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
 
-         -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices <notices-label>`
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
 -  CHECKOUT
 

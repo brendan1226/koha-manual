@@ -1226,7 +1226,7 @@ top of this list.
 
 .. _your-messaging-label:
 
-Your messaging
+Messaging
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If your library has the
