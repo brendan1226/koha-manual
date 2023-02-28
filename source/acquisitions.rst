@@ -401,7 +401,7 @@ From there, change the status in the 'Suggestion management' section and click
 
 A suggestion's status change will trigger a notice to be sent to the patron who 
 made the suggestion. The notices can be edited in the 
-:ref:`Notices & slips tool <notices-and-slips-label>`.
+:ref:`Notices and slips tool <notices-and-slips-label>`.
 
 -  The 'Accepted' status will trigger the ACCEPTED notice
 
