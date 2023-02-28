@@ -536,7 +536,14 @@ Values:
 
 Description:
 
--  This system preference determines whether automatic renewal notices
+-  This system preference determines whether automatic renewal notices are sent
+   to patrons to inform them their checkouts have been renewed.
+
+   .. Note::
+
+      The notice sent is based on the AUTO\_RENEWALS or AUTO\_RENEWALS\_DGST
+      templates. The content of these notifications can be customized in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _enhancedmessagingpreferences-label:
 

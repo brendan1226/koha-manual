@@ -1708,27 +1708,31 @@ To add a new patron category click 'New category' at the top of the page
    -  No: holds for patrons of this category are subjected to the setting in 
       :ref:`LocalHoldsPriority <localholdspriority-preferences-label>`.
 
--  Default messaging preferences for this patron category: assign advanced 
-   messaging preferences by default to the patron category
+-  Default messaging preferences for this patron category: assign
+   :ref:`advanced messaging preferences <advance-notices-and-hold-notices-label>`
+   by default to the patron category
 
-   -  These default preferences can be changed on an individual basis for 
-      each patron. This setting is just a default to make it easier to set up 
+   -  These default preferences can be
+      :ref:`changed on an individual basis <advance-notices-and-hold-notices-label>`
+      for each patron. This setting is just a default to make it easier to set up
       messages when creating new patrons. 
 
-.. Note::
+   .. Note::
 
-   This requires that you have :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system 
-   preference set to 'Allow'.
+      This requires that you have
+      :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
+      system preference set to 'Allow'.
 
-.. Warning::
+   .. Warning::
 
-   These defaults will only be applied to new patrons that are added to the 
-   system. They will not edit the preferences of the existing patrons.
+      These defaults will only be applied to new patrons that are added to the
+      system. They will not edit the preferences of the existing patrons.
 
-   If you need to apply the default preferences to existing patrons, you can 
-   force those changes by running the borrowers-force-messaging-defaults script 
-   found in the misc/maintenance folder. Ask your system administrator for 
-   assistance with this script.
+      If you need to apply the default preferences to existing patrons, you can
+      force those changes by running the
+      :ref:`borrowers-force-messaging-defaults script <cron-borrowers-messaging-preferences-label>`
+      found in the misc/maintenance folder. Ask your system administrator for
+      assistance with this script.
 
 .. _circulation-and-fines-rules-label:
 
