@@ -2481,10 +2481,15 @@ and seen, but has yet to be processed.
 
 Next staff will go to the shelf and make a copy of the requested article.
 
-Once that is complete, staff can print the article request slip (this can be
-customized in :ref:`notices and slips <notices-and-slips-label>` under AR\_SLIP)
-and staple or paper clip it to the article. In the actions column, you can
-select the dropdown and select print slip.
+Once that is complete, staff can print the article request slip and staple or
+paper clip it to the article. In the actions column, you can select the dropdown
+and select print slip.
+
+  .. Note::
+
+     The slip used is based on the AR\_SLIP template. The content of this
+     slip can be customized in the
+     :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 Finally, staff will select the complete article request from the actions
 dropdown menu which will send a notice to the patron who made the request

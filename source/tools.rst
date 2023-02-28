@@ -1021,10 +1021,10 @@ those slips are used for:
 
 -  AR\_SLIP
 
-   -  Used to print a slip for an article request
+   -  Used to print a slip for an :ref:`article request <managing-article-requests-label>`
 
-   -  The slip or receipt can be printed manually when managing article
-      requests from the staff interface.
+   -  The slip or receipt can be printed manually when
+      :ref:`managing article requests from the staff interface <managing-article-requests-label>`.
 
    -  *Get there:* Circulation > Article requests > Actions > Print slip
 
