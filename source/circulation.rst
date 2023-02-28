@@ -247,18 +247,41 @@ You can also click the Print button at the top of the screen and choose
 
 If you choose 'Print slip' it will print all of the items the patron has
 checked out, including those they checked out at an earlier date.
+
+.. Note::
+
+   The slip uses the ISSUESLIP notice. You can customize the notice in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 Choosing 'Print quick slip' will print only the items that were checked
 out today.
 
+.. Note::
+
+   The quick slip uses the ISSUEQSLIP notice. You can customize the notice in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 'Print summary' will generate a full page summary for the patron's
-circulation information and 'Print overdues' will print out a slip that
-lists all items that are overdue.
+circulation information.
+
+.. Note::
+
+   The summary cannot be customized.
+
+'Print overdues' will print out a slip that lists all items that are overdue.
+
+.. Note::
+
+   The overdue slip uses the OVERDUE\_SLIP notice. You can customize the notice
+   in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 'Print checkin slip' will print out a slip that lists items that were 
 checked in today.
 
-What prints on the slips can be customized by altering the slip
-templates under the :ref:`Notices and slips <notices-and-slips-label>` tool.
+.. Note::
+
+   The checkin slip uses the CHECKINSLIP notice. You can customize the notice
+   in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _clear-patron-information-label:
 
