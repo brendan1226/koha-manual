@@ -645,8 +645,9 @@ Here are some of what those notices do:
 
 -  AR\_COMPLETED
 
-   -  This notice is sent to the patron when an article request is marked
-      as completed by staff.
+   -  This notice is sent to the patron when an
+      :ref:`article request <managing-article-requests-label>` is marked as
+      completed by staff.
 
 -  AR\_PENDING
 

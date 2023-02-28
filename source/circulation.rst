@@ -2461,13 +2461,20 @@ letting them know the request is ready for pickup.
 
 This removes the article request from the processing tab.
 
+  .. Note::
+
+     Completing an article request will send a notification to the patron.
+     The notice sent is based on the AR\_COMPLETED template. The content of this
+     notification can be customized in the
+     :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 If, for any reason, an article request must be cancelled, staff can choose the
 'Cancel request' option from the 'Actions' button.
 
   .. Note::
 
      Cancelling an article request will send a notification to the patron.
-     The notice sent is base on the AR\_CANCELED template. The content of this
+     The notice sent is based on the AR\_CANCELED template. The content of this
      notification can be customized in the
      :ref:`Notices and slips tool <notices-and-slips-label>`.
 
