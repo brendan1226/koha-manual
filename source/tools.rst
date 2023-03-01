@@ -637,17 +637,19 @@ Here are some of what those notices do:
 
 -  ACQORDER (Acquisition order)
 
-   -  Used in the acquisitions module to send order information to the vendor
+   -  Used in the :ref:`acquisitions module <acquisitions-label>` to send order
+      information to the vendor
 
-   -  The notice is triggered manually from the basket summary page using
-      the 'Email order' button in the toolbar.
+   -  The notice is triggered manually from the
+      :ref:`basket summary page <edit-basket-label>` using the 'Email order'
+      button in the toolbar.
 
    -  This notice is sent if several criteria are met:
 
       #. The staff patron triggering the email has a valid email address.
 
-      #. The vendor contact marked as 'Primary acquisitions contact' and
-         'Contact when ordering' has a valid email address.
+      #. The :ref:`vendor contact <vendors-label>` marked as 'Primary acquisitions
+         contact' and 'Contact when ordering' has a valid email address.
 
 -  ACQ\_NOTIF\_ON\_RECEIV
 

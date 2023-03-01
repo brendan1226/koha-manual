@@ -1155,6 +1155,11 @@ at the top of the basket header.
      vendor. Make sure your contact has a email address in the 
      :ref:`vendor profile <vendors-label>`.
 
+     .. Note::
+
+        The email sent is based on the ACQORDER notice template. It can be
+        customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _ordering-closing-basket-label:
 
 Ordering (closing the basket)
