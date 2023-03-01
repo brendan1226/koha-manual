@@ -722,6 +722,15 @@ Here are some of what those notices do:
 
          If you don't want to send this notice, simply delete it.
 
+-  CANCEL\_HOLD\_ON\_LOST
+
+   -  This notice is sent to a patron who placed a hold on an item and staff
+      marked this items as lost from the :ref:`'Holds to pull' list <holds-to-pull-label>`.
+
+   -  This notice is sent if the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>`
+      system preference is set to 'Allow to mark items as lost and notify the
+      patron'.
+
 -  CHECKIN
 
    -  This notice is sent as the 'Check in' notice for all items that
