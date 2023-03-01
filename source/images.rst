@@ -1254,6 +1254,9 @@
 .. |holdslist| image:: images/circ/holdslist.png
 				:alt: List of existing holds on a record
 
+.. |holdstopull| image:: images/circ/holdstopull.png
+				:alt: Holds to pull list
+
 .. |holdtab| image:: images/circ/holdtab.png
 				:alt: 'Holds' tab of a bibliographic record
 
@@ -1352,6 +1355,9 @@
 
 .. |recallstopulltransfer| image:: images/circ/recalls/recallstopulltransfer.png
 				:alt: Recalls to pull table, the Cancel button is replaced by Cancel and return to if the item is in transit
+
+.. |refineholdstopull| image:: images/circ/refineholdstopull.png
+				:alt: Refine results filters for the 'Holds to pull' list
 
 .. |removedfrombundle| image:: images/circ/bundles/removedfrombundle.png
 				:alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Success: Removed' followed by a barcode
@@ -2370,8 +2376,6 @@
 .. |image575| image:: images/circ/fastadditem.png
 .. |image576| image:: images/circ/fastaddcheckedout.png
 .. |image577| image:: images/circ/holdsqueue.png
-.. |image578| image:: images/circ/holdstopull.png
-.. |image579| image:: images/circ/refineholdstopull.png
 .. |image580| image:: images/circ/holdspickup.png
 .. |image581| image:: images/circ/holdspickupover.png
 .. |image582| image:: images/circ/holdratio.png

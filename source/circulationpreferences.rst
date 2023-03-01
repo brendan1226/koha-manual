@@ -2474,11 +2474,20 @@ Values:
 Description:
 
 -  This preference lets you choose whether the staff can mark items
-   as lost directly from the 'Holds to pull' list if they can't
-   find the item on the shelf.
+   as lost directly from the :ref:`'Holds to pull' list <holds-to-pull-label>`
+   if they can't find the item on the shelf.
 
 -  The actual lost value that will be assigned to the item is defined in the 
-   :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>` system preference.
+   :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>`
+   system preference.
+
+-  If the patron is notified, the message sent will be based on the
+   CANCEL\_HOLD\_ON\_LOST template. It can be customized in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. Warning::
+
+   This only applies to item-level holds.
 
 .. _canreservefromotherbranches-label:
 

@@ -2208,32 +2208,49 @@ To use the Transport cost matrix simply set your :ref:`UseTransportCostMatrix <U
 .. _holds-to-pull-label:
 
 Holds to pull
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This report will show you all of the items that have holds on them that
 are available at the library for pulling. If the items are available at
 multiple libraries then all libraries with that item available will see
-the hold to pull until one library triggers the hold.
+the hold to pull until one library :ref:`triggers the hold <receiving-holds-label>`.
 
-If enabled, clicking the *Mark item as lost* button will mark item as lost and notify
-the requesting patron depending on the value of the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>`
+|holdstopull|
+
+.. Note::
+
+  You can customize the columns of this table in the
+  :ref:`'Table settings'<column-settings-label>` section of the
+  Administration module (table id: holds-to-pull).
+
+Depending on the value of the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>`
+system preference, clicking the "Mark item as lost" button or "Mark item as lost
+and notify patron" button will mark item as lost and notify the requesting patron.
+
+You can choose which :ref:`LOST value<existing-values-label>` to set the
+item to with the :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>`
 system preference.
 
-|image578|
+.. Warning::
 
-     **Note**
+   These buttons will only appear on item-level holds.
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holds-to-pull).
+.. Note::
 
-You can choose which :ref:`LOST value<existing-values-label>` to set the 
-item to with the :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>` system preference.
+   The notification sent to the patron will use the CANCEL\_HOLD\_ON\_LOST
+   template. It can be customized in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 You can limit the results you see by using the Refine box on the left
-side of the page:
+side of the page.
 
-|image579|
+|refineholdstopull|
+
+.. Note::
+
+   The default dates in the filters are determined by the
+   :ref:`HoldsToPullStartDate <holdstopullstartdate-label>` and
+   :ref:`ConfirmFutureHolds <confirmfutureholds-label>` system preferences.
 
 .. _holds-awaiting-pickup-label:
 
