@@ -3287,7 +3287,7 @@ online account.
 -  Item due: A notice on the day and item is due back at the library
 
    -  Customize this notice by editing the DUE or DUEDGST notices in the 
-      :ref:`Notices & slips tool <notices-and-slips-label>`
+      :ref:`Notices and slips tool <notices-and-slips-label>`
 
 -  Advance notice: A notice in advance of the patron's items being due (the 
    patron can choose the number of days in advance)
