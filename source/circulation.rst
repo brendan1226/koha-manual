@@ -472,6 +472,64 @@ acknowledged before you will be able to continue checking items out.
 
       |CircConfirmItemParts-require-checkout|
 
+.. _checkoutnotes-label:
+
+Checkout notes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Checkout notes are notes that patrons can add from the OPAC about a particular
+item they have checked out (for example: missing first page, or DVD is
+scratched, etc.).
+
+To enable checkout notes, set the :ref:`AllowCheckoutNotes <allowcheckoutnotes-label>`
+system preference to 'Allow'.
+
+Once the system preference is activated, a new column titled 'Report a problem'
+will appear in the list of checkouts in the
+:ref:`patron's summary in the OPAC <your-summary-label>`.
+
+|AllowCheckoutNotes|
+
+When the patron clicks on 'Add note', they will be able to write a note about
+this checkout.
+
+|checkoutnote|
+
+Staff will be alerted of new checkout notes in the section at the bottom of the
+staff interface's home page, with other pending requests.
+
+|pendingrequests|
+
+An email will also be sent to the email address in
+:ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` to alert the system
+administrator that a checkout note was added.
+
+.. Note::
+
+   You can customize this message in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+   The letter code is CHECKOUT\_NOTE.
+
+Checkout notes can be managed from the circulation module home page, under
+Circulation > Checkout notes, or by clicking on the message in the pending
+requests section of the staff interface home page.
+
+|circmenu|
+
+|checkoutnotes|
+
+From this page, staff can mark notes as seen, either individually by clicking
+the 'Mark seen' button on the right, or in a batch by selecting the notes and
+clicking 'Mark seen' at the top of the page. Marking the notes as seen will
+remove them from the pending requests section of the staff interface homepage.
+
+Seen notes can be filtered out with the 'Hide seen' link at the top of the table.
+
+Checkout notes will also appear :ref:`upon checkin <check-in-(returning)-label>`.
+
+|patronnotecheckin|
+
+Once the item is checked in, the note will be removed permanently from this page.
+
 .. _renewing-label:
 
 Renewing
@@ -2043,7 +2101,7 @@ ways to add titles via fast add. If you know that you're about to check
 out an item that isn't in you catalog you can go to the Circulation
 module and click 'Fast cataloging.'
 
-|image571|
+|circmenu|
 
 The cataloging interface will open up with the short cataloging record:
 

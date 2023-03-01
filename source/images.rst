@@ -429,6 +429,8 @@
 .. |showattribute| image:: images/admin/patroncirc/showattribute.png
 				:alt: The brief display of patron information on the left of the patron file, it has an extra line with Employee #
 
+.. |SHOW_BCODEadd| image:: images/admin/patroncirc/SHOW_BCODEadd.png
+
 .. CATALOG ADMINISTRATION
 
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
@@ -1192,6 +1194,9 @@
 .. |checkinbundleditem| image:: images/circ/bundles/checkinbundleditem.png
 				:alt: Warning when checking in an item that says 'Item belongs in bundle This item belongs in a bundle' followed by the title and barcode of the bundle and a button 'Remove from bundle'
 
+.. |checkoutnotes| image:: images/circ/checkoutnotes.png
+				:alt: Table to manage checkout notes
+
 .. |checkoutpatron| image:: images/circ/checkoutpatron.png
 				:alt: Check out tab of a patron file, current checkouts are hidden
 
@@ -1200,6 +1205,9 @@
 
 .. |checkoutsettings| image:: images/circ/checkoutsettings.png
 				:alt: Checkout box with checkout settings section opened
+
+.. |circmenu| image:: images/circ/circmenu.png
+				:alt: Home page of the circulation module
 
 .. |circonholdings| image:: images/circ/circonholdings.png
 				:alt: Item table in a record detail page showing which items are checked out and to whom
@@ -1303,6 +1311,9 @@
 .. |overriderenew| image:: images/circ/overriderenew.png
 				:alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
 
+.. |patronnotecheckin| image:: images/circ/patronnotecheckin.png
+				:alt: 'Patron note' message when checking in an item for which a patron added a checkout note. Shown are the date, title and author and the patron's note
+
 .. |patronnotes| image:: images/circ/patronnotes.png
 				:alt: Checkout box with notes and messages next to it
 
@@ -1399,11 +1410,17 @@
 .. |allowautorenewal| image:: images/opac/allowautorenewal.png
 				:alt: An option to update auto-renewal preferences
 
+.. |AllowCheckoutNotes| image:: images/opac/AllowCheckoutNotes.png
+				:alt: Patron's 'Your summary' page with AllowCheckoutNotes enabled, there is a column titled 'Report a problem' in the checkouts table, with a button 'Add note' for each checkout
+
 .. |authoridentifiersopac| image:: images/opac/bibdetail/authoridentifiersopac.png
 				:alt: The detailed view of a bibliographic record, the selected tab at the bottom is Author identifiers, both authors are listed with their Scopus ID
 
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
 				:alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
+
+.. |checkoutnote| image:: images/opac/checkoutnote.png
+				:alt: Window for the patron to report a problem about on of their checkouts
 
 .. |curbsidepickuptimeslots| image:: images/opac/curbsidepickuptimeslots.png
 				:alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, a library is chosen in the library drop-down, a date is selected in the date field, all the time slots for that day are displayed and one is chosen in green, one is greyed out
@@ -1683,6 +1700,9 @@
 .. |payselected-select| image:: images/patrons/payselected-select.png
 				:alt: Make a payment tab in the patron's accounting section, two of the three charges are selected
 
+.. |SHOW_BCODEattribute| image:: images/patrons/SHOW_BCODEattribute.png
+				:alt: Mouse cursor is selecting 'Yes' for the attribute 'Show barcode on patron' checkouts in the OPAC'
+
 .. |viewItemRenewals| image:: images/patrons/viewItemRenewals.png
 				:alt: Item renewals pop-up
 
@@ -1907,7 +1927,7 @@
 				:alt: Confirm requests to update patron records in the staff interface
 
 .. |pendingrequests| image:: images/staffinterface/pendingrequests.png
-				:alt: Prompt on staff interface homepage to view pending article requests, pending purchase suggestions, and patrons requesting modifications
+				:alt: Prompt on staff interface homepage to view pending article requests, pending purchase suggestions, patrons requesting modifications and pending checkout notes
 
 .. TOOLS
 
@@ -2344,7 +2364,6 @@
 .. |image568| image:: images/circ/itemlocations.png
 .. |image569| image:: images/circ/mylibrary.png
 .. |image570| image:: images/circ/setlibrary.png
-.. |image571| image:: images/circ/circmenu.png
 .. |image572| image:: images/circ/fastadd.png
 .. |image573| image:: images/circ/barcodefastadd.png
 .. |image574| image:: images/circ/fastaddbarcode.png
@@ -2605,9 +2624,6 @@
 .. |image998| image:: images/opac/zoterotitle.png
 .. |image1000| image:: images/opac/patronregistration.png
 .. |image1001| image:: images/opac/patronregistrationcomplete.png
-.. |image1005| image:: images/opac/SHOW_BCODEadd.png
-.. |image1006| image:: images/opac/SHOW_BCODEattribute.png
-.. |image1007| image:: images/opac/barcodeoncheckouts.png
 .. |image1011| image:: images/opac/nocard.png
 .. |image1012| image:: images/opac/noaddress.png
 .. |image1013| image:: images/opac/debarred.png
@@ -2882,7 +2898,6 @@
 .. |image1388| image:: images/illrequests/createILLstaff2.png
 .. |image1389| image:: images/illrequests/confirmrequeststaff.png
 .. |image1390| image:: images/circ/warnings/prevcheckout.png
-.. |image1391| image:: images/opac/checkoutnote.png
 .. |image1392| image:: images/patrons/account_renewal_date.png
 .. |image1393| image:: images/patrons/renew_account.png
 .. |image1426| image:: images/admin/additional/manaconfiguration.png

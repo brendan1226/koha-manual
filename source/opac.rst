@@ -912,32 +912,40 @@ renewed automatically. If they choose ‘Yes’, items for which automatic renew
 If you have HTML entered in the :ref:`OPACMySummaryHTML <OPACMySummaryHTML-label>`
 preference then you will see that to the right of the 'Fines' column.
 
-If your patrons would like to see the items barcodes on their list of
-checked out items you can set up a :ref:`patron
-attribute <patron-attribute-types-label>` with the value of SHOW\_BCODE and
-:ref:`authorized value <authorized-values-label>` of YES\_NO.
+.. Tip::
 
-|image1005|
+   By default, the barcode is not displayed in the patron's checkout table on
+   the OPAC. If your patrons would like to see the items barcodes on their list of
+   checked out items you can set up a
+   :ref:`patron attribute <patron-attribute-types-label>` with the value of
+   SHOW\_BCODE and :ref:`authorized value <authorized-values-label>` of YES\_NO.
 
-Then on the :ref:`patron's record set the value <editing-patrons-label>` for
-SHOW\_BCODE to yes.
+   |SHOW_BCODEadd|
 
-|image1006|
+   Then, on the :ref:`patron's record set the value <editing-patrons-label>` for
+   SHOW\_BCODE to 'Yes'.
 
-This will add a column to the check out summary in the OPAC that shows
-the patrons the barcodes of the items they have checked out.
+   |SHOW_BCODEattribute|
 
-|image1007|
+   This will add a column to the checkout summary in the OPAC that shows
+   the patron the barcodes of the items they have checked out.
 
 If you would like your patrons to leave a note on an item they have checked out
-:ref:`allowcheckoutnotes <allowcheckoutnotes-label>` preference must be set to allow.
+:ref:`AllowCheckoutNotes <allowcheckoutnotes-label>` preference must be set to allow.
 
 In the patron's summary of checkouts, there will be an added column
 to allow the patron to leave a note (for example:  missing first page, or DVD is
-scratched).  This note once confirmed by the patron will appear to the staff
-at the bottom of the staff interface's home page, and also when the item is checked in.
+scratched).
 
-|image1391|
+|AllowCheckoutNotes|
+
+When the patron clicks on 'Add note', they will be able to write a note about
+this checkout.
+
+|checkoutnote|
+
+Staff will be able to :ref:`see and manage checkout notes <checkoutnotes-label>`
+from the staff interface.
 
 If their guarantee has allowed it via :ref:`their privacy <your-privacy-label>`,
 or alternatively, if the staff is allowed to change this privacy setting in the

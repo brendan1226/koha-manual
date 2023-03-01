@@ -740,6 +740,13 @@ Here are some of what those notices do:
          -  Staff can select this notice for a patron in their
             :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
+-  CHECKOUT\_NOTE
+
+   -  This notice is sent to the system administration (the email address in
+      :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`) to alert them
+      that a patron added a :ref:`checkout note <checkoutnotes-label>` from
+      their :ref:`checkouts list on the OPAC <your-summary-label>`.
+
 -  DISCHARGE
 
   -  This notice is used to generate a PDF to document a successful
