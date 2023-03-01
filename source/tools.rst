@@ -588,6 +588,13 @@ Here are some of what those notices do:
       :ref:`two-factor authentication <two-factor-authentication-staff-label>`
       on their account.
 
+-  2FA\_OTP\_TOKEN
+
+   -  This notice is used to send a time-based one-time password to a staff user
+      for them to use to log into the staff interface if they have enabled the
+      :ref:`two-factor authentication <two-factor-authentication-staff-label>`
+      on their account.
+
 -  ACCEPTED
 
    -  This notice is sent to the patron when their

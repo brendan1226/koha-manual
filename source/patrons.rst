@@ -3087,6 +3087,15 @@ code.
 The user must then open their authenticator app, generate a time-based
 one-time password and enter it in the field in order to log in.
 
+.. Note::
+
+   Alternatively, if the user doesn't have the app handy, they can click on
+   'Send the code by email', which will send them an email with a time-based
+   one-time password for them to use.
+
+   The email is based on the 2FA\_OTP\_TOKEN notice template, which can be
+   customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 Should the user wish to disable their two-factor authentication, they can go to
 their account in the staff interface, click More > Manage two-factor
 authentication and click 'Disable two-factor authentication'.
