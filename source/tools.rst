@@ -576,6 +576,18 @@ the Notices and slips tool and their style using the
 
 Here are some of what those notices do:
 
+-  2FA\_DISABLE
+
+   -  This notice is sent to a staff user when they disable the
+      :ref:`two-factor authentication <two-factor-authentication-staff-label>`
+      on their account.
+
+-  2FA\_ENABLE
+
+   -  This notice is sent to a staff user when they enable the
+      :ref:`two-factor authentication <two-factor-authentication-staff-label>`
+      on their account.
+
 -  ACCEPTED
 
    -  This notice is sent to the patron when their

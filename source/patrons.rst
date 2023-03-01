@@ -3070,6 +3070,14 @@ two-factor app'.
 
 The status of the two-factor authentication will now be enabled.
 
+.. Note::
+
+   An email will be sent to the user's email address to alert them that the
+   two-factor authentication has been enabled on their account.
+
+   You can customize this message in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+   The letter code is 2FA\_ENABLE.
+
 When this user tries to log in to the staff interface, they will have to enter
 their username and password, like always, but also a two-factor authentication
 code.
@@ -3084,6 +3092,14 @@ their account in the staff interface, click More > Manage two-factor
 authentication and click 'Disable two-factor authentication'.
 
 |manage2fa-enabled|
+
+.. Note::
+
+   An email will be sent to the user's email address to alert them that the
+   two-factor authentication has been disabled on their account.
+
+   You can customize this message in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+   The letter code is 2FA\_DISABLE.
 
 .. _patron-search-label:
 
