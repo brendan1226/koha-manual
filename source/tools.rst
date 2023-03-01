@@ -713,10 +713,14 @@ Here are some of what those notices do:
 
 -  AVAILABLE
 
-   -  This notice is sent to the patron who made a suggestion, when the
-      order created from the suggestion is received.
+   -  This notice is sent to the patron who
+      :ref:`made a purchase suggestion <purchase-suggestions-opac-label>`, when
+      the :ref:`order created from the suggestion <order-from-purchase-suggestion-label>`
+      is :ref:`received <receiving-orders-label>`.
 
-   -  *Note:* If you don't want to send this notice, just delete it.
+      .. Note::
+
+         If you don't want to send this notice, simply delete it.
 
 -  CHECKIN
 

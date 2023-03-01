@@ -1448,6 +1448,18 @@ Received orders will have '(received)' before the title in the basket view.
 
    |showallbaskets|
 
+.. Note::
+
+   If a patron was marked as
+   :ref:`needing to be notified when the order is received <order-patron-notifications-label>`,
+   they will receive the ACQ\_NOTIF\_ON\_RECEIV notice.
+
+   If a patron :ref:`suggested the purchase <purchase-suggestions-opac-label>`,
+   they will receive the AVAILABLE notice.
+
+   Both of these notices can be
+   customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _transferring-orders-label:
 
 Transferring orders
