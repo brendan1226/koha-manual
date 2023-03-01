@@ -620,21 +620,20 @@ Here are some of what those notices do:
 
 -  ACQCLAIM (Acquisition claim)
 
-   -  Used for claiming orders in the aquisitions module
+   -  Used for :ref:`claiming orders <claims-and-late-orders-label>` in the
+      :ref:`aquisitions module <acquisitions-label>`.
 
    -  ACQCLAIM is the code of the sample notice, but it's possible to define
       several notices choosing any code. Only the module 'Claim
       acquisition' will be taken into account. All notices with this module
-      will appear in the pull down on the late orders page.
-
-   -  *Get there:* More > Acquisitions > Late orders
+      will appear in the pull down on the :ref:`late orders page <claims-and-late-orders-label>`.
 
    -  This notice is sent if several criteria are met:
 
       #. The staff patron triggering the email has a valid email address.
 
-      #. The vendor contact marked as 'Contact about late orders?' has
-         a valid email address.
+      #. The :ref:`vendor contact <vendors-label>` marked as 'Contact about late
+         orders?' has a valid email address.
 
 -  ACQORDER (Acquisition order)
 
