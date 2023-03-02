@@ -431,6 +431,9 @@
 
 .. |SHOW_BCODEadd| image:: images/admin/patroncirc/SHOW_BCODEadd.png
 
+.. |waitingholdcancelpolicy| image:: images/admin/patroncirc/waitingholdcancelpolicy.png
+				:alt: Default waiting hold cancellation policy section of the circulation rules page
+
 .. CATALOG ADMINISTRATION
 
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png

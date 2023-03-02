@@ -2250,6 +2250,23 @@ patrons only have a total of 12 things checked out at once. If you enter
 12 here and the patron has 10 books out already they will only be
 allowed 2 DVDs to equal the 12 total they're allowed.
 
+.. _defaultwaitingholdcancellationpolicy-label:
+
+Default waiting hold cancellation policy
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+For this library, you can specify if patrons can cancel holds that are already
+awaiting pickup.
+
+|waitingholdcancelpolicy|
+
+For each patron category and item type combination, choose if these patrons can
+cancel holds that are already waiting for pickup.
+
+Just like the circulation rules, the more specific rules will apply before the
+more generic rules (i.e. the "all" patron categories / "all" item types rule
+will apply only if no other rule exists for this combination).
+
 .. _default-open-article-requests-limit-label:
 
 Default open article requests limit

@@ -980,11 +980,10 @@ all of the items they have on hold.
 
 |myholds|
 
-Patrons can cancel or suspend (depending on the value of your
-:ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>` system preference) their own
-holds if they are not in transit or already waiting for them. When they
-click 'Suspend' they will be presented with the option to choose a date
-for their hold to resume.
+Depending on the value of the :ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>`
+system preference, patrons can suspend their own holds if they are not in
+transit or already waiting for them. When they click 'Suspend' they will be
+presented with the option to choose a date for their hold to resume.
 
 |suspenduntil|
 
@@ -992,12 +991,15 @@ They can also suspend all of their holds indefinitely or until a
 specific date if they choose by filling in the suspend options at the
 bottom of the page.
 
-    **Note**
+.. Note::
 
-    If you have your
-    :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>` preference
-    set to "Don't allow" then you will not have the option to put an end
-    date on the hold suspension
+   If the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
+   system preference is set to "Don't allow", patrons will not have the option
+   to put an end date on the hold suspension.
+
+From this tab, patrons can also cancel holds. Depending on the
+:ref:`waiting hold cancellation policy <defaultwaitingholdcancellationpolicy-label>`,
+they may also be able to cancel holds that are already waiting for them.
 
 If your library :ref:`allows recalls<recalls-label>`, the patron can see the
 recalls they have requested and their various statuses in the 'Recalls' tab.

@@ -2294,6 +2294,19 @@ You can cancel individual holds manually by clicking the 'Cancel hold' button
 to the right of each hold, or you can cancel selected holds using the button at
 the top of the list, or even cancel all holds.
 
+The 'Holds with cancellation requests' tab contains waiting holds that have been
+canceled by patrons through :ref:`their account on the OPAC <your-summary-label>`,
+if that is allowed by the
+:ref:`waiting hold cancellation policy <defaultwaitingholdcancellationpolicy-label>`.
+
+From this tab, staff can cancel the holds, and transfer them back to their home
+library, if that is the case.
+
+.. Note::
+
+   :ref:`Checking in the items <check-in-(returning)-label>` will also cancel
+   the holds with cancellation requests.
+
 .. _hold-ratios-label:
 
 Hold ratios
