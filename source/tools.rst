@@ -859,6 +859,18 @@ Here are some of what those notices do:
    -  When this notice references the branches table it is referring to
       the pickup branch information.
 
+-  HOLD\_CHANGED
+
+   -  This notice is sent to library staff (either the email address in
+      :ref:`ExpireReservesAutoFillEmail <expirereservesautofillemail-label>`),
+      or the :ref:`library's <libraries-label>` reply-to address, to alert them
+      that a hold has been canceled, the item filled the next hold and is now
+      waiting for another patron.
+
+   -  This notice is only sent if
+      :ref:`ExpireReservesAutoFill <expirereservesautofill-label>` is set to
+      'Do'.
+
 -  HOLDPLACED (a notice to the library staff that a hold has been
    placed)
 

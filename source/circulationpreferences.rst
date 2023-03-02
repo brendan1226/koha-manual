@@ -2770,6 +2770,87 @@ Description:
    preference. Holds will only be cancelled if the :ref:`Expire Holds cron
    job <cron-expired-holds-label>` is running.
 
+.. _expirereservesautofill-label:
+
+ExpireReservesAutoFill
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ automatically fill the next hold using the item.
+
+Default: Don't
+
+Values:
+
+-  Don't
+
+-  Do
+
+Description:
+
+-  If :ref:`ExpireReservesMaxPickUpDelay <expirereservesmaxpickupdelay-label>`
+   is set to 'Allow', you can choose to automatically fill the next hold when
+   a hold is cancelled.
+
+-  If this system preference is set to "Don't", the expired hold will be
+   cancelled, but the item will not be used to fill the next hold, if there is
+   one. Staff must manually
+   :ref:`check in the item in order to trigger the next hold <receiving-holds-label>`.
+
+-  If this system preference is set to "Do", the item will be used to fill the
+   next hold, if there is one, without manual input from staff members.
+
+   -  If :ref:`they opted to receive 'Hold filled' notices <advance-notices-and-hold-notices-label>`,
+      a notification will be sent to the next patron to advise them that they
+      can now come pick up their hold.
+
+      .. Note::
+
+         The notice sent is based on the HOLD template, which can be customized
+         in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+    -  A notification will also be sent to the email address in
+       :ref:`ExpireReservesAutoFillEmail <expirereservesautofillemail-label>`
+       to alert staff that the hold is now waiting for someone else.
+
+       .. Note::
+
+         The notice sent is based on the HOLD\_CHANGED template, which can be
+         customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. Warning::
+
+   This system preference will not have any effect unless
+   :ref:`ExpireReservesMaxPickUpDelay <expirereservesmaxpickupdelay-label>` is
+   set to 'Allow'.
+
+.. _expirereservesautofillemail-label:
+
+ExpireReservesAutoFillEmail
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Send email notification of the new hold filled with a canceled item to \_\_\_.
+
+Description:
+
+-  If :ref:`ExpireReservesMaxPickUpDelay <expirereservesmaxpickupdelay-label>`
+   is set to 'Allow', and :ref:`ExpireReservesAutoFill <expirereservesautofill-label>`
+   is set to 'Do', an email will be sent to alert staff that the hold is now
+   waiting for someone else.
+
+   .. Note::
+
+      The notice sent is based on the HOLD\_CHANGED template, which can be
+      customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+-  If this system preference is empty, the notification will be sent to the
+   :ref:`library's <libraries-label>` reply-to address.
+
+.. Warning::
+
+   This system preference will not have any effect unless
+   :ref:`ExpireReservesAutoFill <expirereservesautofill-label>` is
+   set to 'Do'.
+
 .. _expirereservesmaxpickupdelaycharge-label:
 
 ExpireReservesMaxPickUpDelayCharge
