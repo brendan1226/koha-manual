@@ -837,17 +837,23 @@ Here are some of what those notices do:
 
 -  HOLD (Hold available for pickup)
 
+   -  This notice is sent to the patron when their hold is ready for pickup.
+
    -  This notice is used if two criteria are met:
 
-      1. The
+      #. The
          :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
-      2. The patron has requested to receive this notice
+      #. The patron has requested to receive this notice as a digest
 
-         -  *Get there:*\ OPAC > Login > your messaging
+         -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            is set to 'Show', patrons will be able to choose their messaging
+            preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
 
-         -  *Get there:*\ Staff client > Patron record >
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
             :ref:`Notices <notices-label>`
 
    -  When this notice references the branches table it is referring to
