@@ -1254,6 +1254,12 @@
 .. |holdslist| image:: images/circ/holdslist.png
 				:alt: List of existing holds on a record
 
+.. |holdspickup| image:: images/circ/holdspickup.png
+				:alt: Holds awaiting pickup list, holds waiting tab
+
+.. |holdspickupover| image:: images/circ/holdspickupover.png
+				:alt: Holds awaiting pickup list, holds waiting over 7 days tab
+
 .. |holdstopull| image:: images/circ/holdstopull.png
 				:alt: Holds to pull list
 
@@ -2376,8 +2382,6 @@
 .. |image575| image:: images/circ/fastadditem.png
 .. |image576| image:: images/circ/fastaddcheckedout.png
 .. |image577| image:: images/circ/holdsqueue.png
-.. |image580| image:: images/circ/holdspickup.png
-.. |image581| image:: images/circ/holdspickupover.png
 .. |image582| image:: images/circ/holdratio.png
 .. |image583| image:: images/circ/transitreceive.png
 .. |image584| image:: images/circ/transferlate.png

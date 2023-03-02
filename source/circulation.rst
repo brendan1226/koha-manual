@@ -2255,33 +2255,44 @@ side of the page.
 .. _holds-awaiting-pickup-label:
 
 Holds awaiting pickup
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This report will show all of the holds that are waiting for patrons to
 pick them up.
 
-|image580|
+|holdspickup|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holdst).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: holdst).
+
+You can cancel individual holds manually by clicking the 'Cancel hold' button
+to the right of each hold, or you can cancel selected holds using the button at
+the top of the list.
 
 Items that have been on the hold shelf longer than you normally allow
 (based on the :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`
-preference value) will appear on the 'Holds over' tab, they will not
-automatically be cancelled unless you have set the :ref:`cron
-job <cron-expired-holds-label>` to do that for you, but you can cancel all
-holds using the button at the top of the list.
+system preference value) will appear on the 'Holds waiting over X days' tab.
 
-|image581|
+|holdspickupover|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holdso).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: holdso).
+
+These holds will not automatically be canceled unless the
+:ref:`ExpireReservesMaxPickUpDelay <expirereservesmaxpickupdelay-label>` system
+preference is set to 'Allow' and the
+:ref:`cancel\_expired\_holds.pl cron job <cron-expired-holds-label>` is
+scheduled to run regularly.
+
+You can cancel individual holds manually by clicking the 'Cancel hold' button
+to the right of each hold, or you can cancel selected holds using the button at
+the top of the list, or even cancel all holds.
 
 .. _hold-ratios-label:
 
