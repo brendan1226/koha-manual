@@ -3325,14 +3325,14 @@ online account.
       "according to patrons messaging preferences"
 
 -  Hold reminder: A notice that is sent a certain number of days after the
-   hold has been filled, in order to remind the patron that they have to pick it
-   up.
+   :ref:`hold has been filled <receiving-holds-label>`, in order to remind the
+   patron that they have to pick it up.
 
    -  Customize this notice by editing the HOLD\_REMINDER
-      notice in the :ref:`Notices & slips tool <notices-and-slips-label>`.
+      notice in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
    -  This notice requires the
-      :ref:`holds\_reminder.pl <cron-holdsreminder-label:>` cron job.
+      :ref:`holds\_reminder.pl <cron-holdsreminder-label>` cron job.
 
 Patrons can choose to receive their notices as a digest by checking the 
 'Digest only' box along with the delivery method. A digest is a combination of 
