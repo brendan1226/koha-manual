@@ -2953,6 +2953,33 @@ Description:
 Self registration and modification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _emailpatronregistrations-and-emailaddressforpatronregistrations:
+
+EmailPatronRegistrations and EmailAddressForPatronRegistrations
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Choose email address that new patron self-registrations will be sent to: \_\_\_. If you choose EmailAddressForPatronRegistrations you have to enter a valid email address: \_\_\_
+
+Default: none
+
+Values:
+-  none
+-  email address of library
+-  EmailAddressForPatronRegistrations
+-  KohaAdminEmailAddress
+
+Description:
+
+-  These system preferences allow libraries to receive notifications when patrons self-register. The notice text can be customised in the :ref:`Notices and slips <notices-and-slips-label>` tool; the letter code is OPAC_REG.
+-  If the value of EmailPatronRegistrations is set to 'none', no notifications will be sent.
+-  If the value of EmailPatronRegistrations is set to 'email address of library', notifications will be sent to the registration library using the email address entered in the :ref:`Libraries settings <libraries-label>`.
+-  If the value is set to 'EmailAddressForPatronRegistrations', notifications will be sent to the email address in the input field.
+-  Lastly, when the value of EmailPatronRegistrations is set to 'KohaAdminEmailAddress', notifications will be sent to the email address entered in the :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` system preference.
+
+.. Note::
+
+	If verification is required for self-registrations (when PatronSelfRegistrationVerifyByEmail is enabled), then notifications are only sent to the library once the registration is confirmed.
+
 .. _opacpatrondetails-label:
 
 OPACPatronDetails
@@ -3047,9 +3074,11 @@ Description:
    registration <self-registration-label>` system preferences you
    can control how this preference will function.
 
-   |image103|
+   |opachomeloginform|
 
-    **Important**
+-  To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations>` system preference.
+
+.. Important::
 
     Patrons registering via the OPAC will not need to be approved by a
     librarian. For this reason it is recommended that you set up a

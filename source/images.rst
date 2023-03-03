@@ -1456,6 +1456,9 @@
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
 				:alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
+.. |opachomeloginform| image:: images/opac/opachomeloginform.png
+				:alt: "Log in to your account" section on the OPAC homepage. Underneath the Log in button is the mention: "Don't have an account? Register here."
+
 .. |opacinfo| image:: images/opac/opacinfo.png
 				:alt: Pop-up with the content of OpacLibraryInfo HTML customization for Centerville
 
@@ -2049,7 +2052,6 @@
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
 .. |image100| image:: images/admin/globalprefs/topissues.png
 .. |image102| image:: images/admin/globalprefs/SocialNetworks.png
-.. |image103| image:: images/admin/globalprefs/PatronSelfRegistration.png
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
@@ -2586,7 +2588,6 @@
 .. |image996| image:: images/opac/recentcomments.png
 .. |image997| image:: images/opac/zoteroaddressbar.png
 .. |image998| image:: images/opac/zoterotitle.png
-.. |image999| image:: images/opac/PatronSelfRegistration.png
 .. |image1000| image:: images/opac/patronregistration.png
 .. |image1001| image:: images/opac/patronregistrationcomplete.png
 .. |image1005| image:: images/opac/SHOW_BCODEadd.png

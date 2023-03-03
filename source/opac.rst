@@ -777,10 +777,9 @@ OPAC self registration
 If you allow it, patrons can register for their own accounts via the
 OPAC. If you have the
 :ref:`PatronSelfRegistration <PatronSelfRegistration-label>` preference set to
-'Allow' then patrons will see a link to register below the log in box on
-the right of the main OPAC page.
+'Allow' then patrons will see a link to register below the log in box.
 
-|image999|
+|opachomeloginform|
 
 When the patron clicks the 'Register here' link they will be brought to a
 registration page. The options on the registration page can be controlled
@@ -792,7 +791,7 @@ preferences.
 
 |image1000|
 
-Once the patron has confirmed submitted their registration they will
+Once the patron has submitted their registration they will
 either be sent an email to confirm their account (if you have the
 :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>`
 preference to require this) or presented with their new username and
@@ -802,6 +801,8 @@ set to 'Show and prefill', they will be presented with the prefilled login form.
 |image1001|
 
 
+
+To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations>` system preference.
 
 Patrons registered in this way will not have a cardnumber until assigned
 one by the library, but will have access to all OPAC functionality
