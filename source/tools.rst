@@ -930,6 +930,33 @@ Here are some of what those notices do:
          The option will only appear in the messaging preferences if the
          :ref:`ILLModule <illmodule-label>` system preference is enabled.
 
+-  ILL\_REQUEST\_UNAVAIL
+
+   -  This notice is sent to the patron when the
+      :ref:`inter-library loan <ill-requests-label>` they requested has been
+      cancelled because it was unavailable.
+
+   -  Staff can select this notice for a patron in their
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
+      :ref:`Notices <notices-label>`. The notice is 'Interlibrary loan
+      unavailable'.
+
+      .. Note::
+
+         The option will only appear in the messaging preferences if the
+         :ref:`ILLModule <illmodule-label>` system preference is enabled.
+
+   -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+      is set to 'Show', patrons will be able to choose their messaging
+      preferences in their online account in the
+      :ref:`Messaging tab <your-messaging-label>`. The notice is 'Interlibrary
+      loan unavailable'.
+
+      .. Note::
+
+         The option will only appear in the messaging preferences if the
+         :ref:`ILLModule <illmodule-label>` system preference is enabled.
+
 -  MEMBERSHIP\_EXPIRY
 
    -  This notice can be sent to patrons to warn them that their cards
