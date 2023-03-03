@@ -1226,7 +1226,7 @@ those slips are used for:
 
 -  ISSUEQSLIP
 
-   -  Used to print the quick slip in circulation
+   -  Used to :ref:`print the quick slip in circulation <printing-receipts-label>`
 
    -  The quick slip only includes items that were checked out today
 
