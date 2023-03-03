@@ -853,8 +853,7 @@ Here are some of what those notices do:
             :ref:`Messaging tab <your-messaging-label>`.
 
          -  Staff can select this notice for a patron in their
-            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
-            :ref:`Notices <notices-label>`
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
    -  When this notice references the branches table it is referring to
       the pickup branch information.
@@ -882,8 +881,8 @@ Here are some of what those notices do:
       :ref:`Messaging tab <your-messaging-label>`. The notice is 'Hold reminder'.
 
    -  Staff can select this notice for a patron in their
-      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
-      :ref:`Notices <notices-label>`. The notice is 'Hold reminder'.
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
+      The notice is 'Hold reminder'.
 
    -  The :ref:`holds\_reminder.pl <cron-holdsreminder-label:>` cron job is
       required to generate this notice.
@@ -911,8 +910,8 @@ Here are some of what those notices do:
       fulfilled and is now ready for pickup.
 
    -  Staff can select this notice for a patron in their
-      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
-      :ref:`Notices <notices-label>`. The notice is 'Interlibrary loan ready'.
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
+      The notice is 'Interlibrary loan ready'.
 
       .. Note::
 
@@ -949,9 +948,8 @@ Here are some of what those notices do:
       cancelled because it was unavailable.
 
    -  Staff can select this notice for a patron in their
-      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
-      :ref:`Notices <notices-label>`. The notice is 'Interlibrary loan
-      unavailable'.
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
+      The notice is 'Interlibrary loan unavailable'.
 
       .. Note::
 
@@ -975,8 +973,8 @@ Here are some of what those notices do:
       :ref:`their inter-library loan request has been updated <managing-ILL-requests-label>`.
 
    -  Staff can select this notice for a patron in their
-      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
-      :ref:`Notices <notices-label>`. The notice is 'Interlibrary loan updated'.
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
+      The notice is 'Interlibrary loan updated'.
 
       .. Note::
 
@@ -1002,6 +1000,25 @@ Here are some of what those notices do:
    -  Requires that you have the
       :ref:`MembershipExpiryDaysNotice <membershipexpirydaysnotice-label>` set
       and the :ref:`related cron job <cron-notify-patrons-of-expiration-label>` set.
+
+-  NEW\_CURBSIDE\_PICKUP
+
+   -  This notice is sent to the patron when
+      :ref:`a curbside pickup is scheduled <urbsidepickup-schedule-label>`.
+
+   -  In order to send this notice,
+
+      -  The :ref:`curbside pickup module must be enabled <curbside-pickup-configuration-label>`
+
+      -  The patron must have chosen to receive the 'Hold filled' notice by email.
+
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`
+
+         -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            is set to 'Show', patrons will be able to choose their messaging
+            preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
 
 -  NOTIFY\_MANAGER
    

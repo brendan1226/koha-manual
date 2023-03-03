@@ -1506,6 +1506,14 @@ Alternatively, you can schedule a pickup from the patron's account.
 
    |patronedit|
 
+.. Note::
+
+   If the patron has chosen to receive the 'Hold filled' notice by email, they
+   will also get a notification when a curbside pickup is scheduled.
+
+   You can customize the notice by editing the NEW\_CURBSIDE\_PICKUP template in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _curbsidepickup-preparation-label:
 
 Preparing for curbside pickups
