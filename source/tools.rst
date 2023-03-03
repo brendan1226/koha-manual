@@ -936,6 +936,12 @@ Here are some of what those notices do:
       :ref:`cancels their inter-library loan request <your-interlibrary-loan-requests-label>`
       from their account in the OPAC.
 
+-  ILL\_REQUEST\_MODIFIED
+
+   -  This notice is sent to library staff when a patron
+      :ref:`modifies their inter-library loan request <your-interlibrary-loan-requests-label>`
+      from their account in the OPAC.
+
 -  ILL\_REQUEST\_UNAVAIL
 
    -  This notice is sent to the patron when the

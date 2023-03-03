@@ -1415,6 +1415,15 @@ You cannot edit the form details but you can add a note to request a
 modification and then click on ‘Submit modifications’ at the bottom of
 the screen.  Your modification will be sent to the library for processing.
 
+.. Note::
+
+   When a patron modifies an inter-library loan request, an email is sent to
+   library staff so that they can view the changes from the
+   :ref:`ILL module <managing-ILL-requests-label>`.
+
+   The email sent is based on the ILL\_REQUEST\_MODIFIED template. It can be
+   customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 For new requests you will also have the option to ‘Request cancellation’.
 Your request will be updated with the status ‘Cancellation requested’ and
 can then be removed by library staff.
