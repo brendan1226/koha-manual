@@ -1232,7 +1232,7 @@ those slips are used for:
 
 -  ISSUESLIP
 
-   -  Used to print a full slip in circulation
+   -  Used to :ref:`print a full slip in circulation <printing-receipts-label>`
 
    -  The slip or receipt will show items checked out today as well as
       items that are still checked out
