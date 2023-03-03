@@ -1145,8 +1145,8 @@ those slips are used for:
 
    -  Used to print a holds slip
 
-   -  The holds slip is generated when a hold is confirmed and set to
-      waiting.
+   -  The holds slip is generated when
+      :ref:`a hold is confirmed and set to waiting <receiving-holds-label>`.
 
 -  OVERDUE\_SLIP
 
