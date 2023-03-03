@@ -904,6 +904,12 @@ Here are some of what those notices do:
    -  This notice is used by the :ref:`ILL module <ill-requests-label>` to send
       :ref:`requests to partner libraries <place-request-with-partners-label>`.
 
+-  ILL\_PICKUP\_READY
+
+   -  This notice is sent to the patron when the
+      :ref:`inter-library loan <ill-requests-label>` they requested has been
+      fulfilled and is now ready for pickup.
+
 -  MEMBERSHIP\_EXPIRY
 
    -  This notice can be sent to patrons to warn them that their cards

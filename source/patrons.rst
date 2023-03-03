@@ -3314,6 +3314,15 @@ online account.
    -  Customize this notice by editing the CHECKOUT notice in the 
       :ref:`Notices and slips tool <notices-and-slips-label>`
 
+-  Interlibrary loan ready: A notice that is sent when an inter-library loan the
+   patron requested has been fulfilled and is now ready for pickup.
+
+   -  Customize this notice by editing the ILL\_PICKUP\_READY notice in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`
+
+   -  This option will only appear if the :ref:`ILLModule <illmodule-label>`
+      system preference is enabled.
+
 -  Auto renewal: A notice that notifies the patron that their checkouts have 
    been automatically renewed, or if there was a problem with their automatic 
    renewal.
