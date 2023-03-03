@@ -871,6 +871,23 @@ Here are some of what those notices do:
       :ref:`ExpireReservesAutoFill <expirereservesautofill-label>` is set to
       'Do'.
 
+-  HOLD\_REMINDER
+
+   -  This notice is sent to the patron when their hold has been waiting for
+      pickup for more than a number of days
+
+   -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+      is set to 'Show', patrons will be able to choose their messaging
+      preferences in their online account in the
+      :ref:`Messaging tab <your-messaging-label>`. The notice is 'Hold reminder'.
+
+   -  Staff can select this notice for a patron in their
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
+      :ref:`Notices <notices-label>`. The notice is 'Hold reminder'.
+
+   -  The :ref:`holds\_reminder.pl <cron-holdsreminder-label:>` cron job is
+      required to generate this notice.
+
 -  HOLDPLACED (a notice to the library staff that a hold has been
    placed)
 

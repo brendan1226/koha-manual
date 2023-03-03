@@ -910,6 +910,121 @@ Frequency suggestion: nightly
    The :ref:`misc/cronjobs/process\_message\_queue.pl<cron-message-queue-label>`
    script sends the emails.
 
+.. _cron-holdsreminder-label:
+
+Holds reminder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/cronjobs/holds/holds\_reminder.pl
+
+Does: prepares reminder messages to be sent to patrons with waiting holds.
+
+:ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` must be
+set to 'Allow', and patrons must have requested to have this notice (either
+through the :ref:`Messaging tab <your-messaging-label>` in their online account
+in the OPAC, if :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+is set to 'Show', or in their
+:ref:`messaging preferences <advance-notices-and-hold-notices-label>` in the
+staff interface).
+
+Frequency suggestion: nightly
+
+    **PARAMETERS**
+
+    -  -c | --confirm
+
+       -  Confirm flag, no email will be generated if this parameter is not set
+
+    -  -date <YYYY-MM-DD>
+
+       -  Send notices as would have been sent on a specific date
+
+    -  -days <number of days>
+
+       -  Number of days the hold has been waiting
+
+       -  If this parameter is not set, a notice will be sent to all patrons
+          with waiting holds
+
+       -  Optional parameter
+
+    -  -holidays
+
+       -  Use the calendar exclude holidays from waiting days
+
+    -  -lettercode <lettercode>
+
+       -  Code of the :ref:`predefined notice <existing-notices-and-slips-label>`
+          to use
+
+       -  Optional parameter, the default is HOLD\_REMINDER
+
+    -  -library <branchcode>
+
+       -  Only deal with holds from this library
+
+       -  This flag is repeatable, to select notices for a group of libraries
+
+    -  -mtt <message_transport_type>
+
+       -  Type of messages to send (email, sms, print)
+
+          -  'email' and 'sms' will fall back to 'print' if the patron does not
+             have an email address/phone number
+
+       -  The default is to use the patrons'
+          :ref:`messaging preferences <advance-notices-and-hold-notices-label>`
+          for the 'Hold reminder' notice
+
+       -  Passing this parameter will force send even if the patron has not
+          chosen to receive hold reminder notices
+
+       -  This can be repeated to send various notices
+
+    -  -t | --triggered
+
+       -  Include only holds <days> days waiting, and not longer
+
+       -  If this is not set, the script will send messages for all holds
+          waiting for equal to or more than <days> days
+
+       -  This option is useful if the cron is being run daily to avoid
+          spamming the patrons
+
+       -  Optional parameter
+
+    -  -v
+
+       -  Verbose
+
+       -  Without this flag set, only fatal errors are reported.
+
+       -  If verbose is set but not confirm, a list of notices that would have
+          been sent to the patrons are printed to standard out
+
+    -  -help
+
+       -  Brief help message
+
+    -  -man
+
+       -  Full documentation
+
+       **EXAMPLES**
+
+       The following are examples of this script:
+
+       ::
+         holds_reminder.pl -library MAIN -days 14
+
+       prepares notices of holds waiting for 2 weeks for the MAIN library
+
+       ::
+         holds_reminder.pl -lettercode LATE_HOLDS -library MAIN -days 14
+
+      prepares notices of holds waiting for 2 weeks for the MAIN library, using
+      the 'LATE_HOLDS' notice template
+
 .. _cron-printoverdues-label:
 
 Print overdues
