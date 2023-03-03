@@ -888,15 +888,16 @@ Here are some of what those notices do:
    -  The :ref:`holds\_reminder.pl <cron-holdsreminder-label:>` cron job is
       required to generate this notice.
 
--  HOLDPLACED (a notice to the library staff that a hold has been
-   placed)
+-  HOLDPLACED
+
+   -  This notice is sent to the library staff when a hold has been placed.
 
    -  This notice requires the
       :ref:`emailLibrarianWhenHoldIsPlaced <emaillibrarianwhenholdisplaced-label>`
-      system preference to be set to 'Enable'
+      system preference to be set to 'Enable'.
 
    -  When this notice references the branches table it is referring to
-      the pickup branch information.
+      the pickup library information.
 
 -  MEMBERSHIP\_EXPIRY
 
