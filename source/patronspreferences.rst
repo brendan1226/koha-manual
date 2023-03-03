@@ -431,13 +431,14 @@ Description:
 
 -  If you would like to notify patrons that their accounts are about to
    expire then you can enter a number of days before expiration in this
-   preference. The notice text can be customized in the :ref:`Notices &
-   slips <notices-and-slips-label>` tool.
+   preference. The notice text can be customized in the :ref:`Notices and
+   slips <notices-and-slips-label>` tool, the letter code is MEMBERSHIP\_EXPIRY.
 
-    **Important**
+.. Important::
 
-    You will need to enable the :ref:`membership expiry cron
-    job <cron-notify-patrons-of-expiration-label>` for this notice to be sent.
+   You will need to enable the
+   :ref:`membership expiry cron job <cron-notify-patrons-of-expiration-label>`
+   for this notice to be sent.
 
 .. _notifyborrowerdeparture-label:
 
