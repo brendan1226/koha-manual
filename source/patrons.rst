@@ -3352,6 +3352,15 @@ online account.
    -  This notice requires the
       :ref:`holds\_reminder.pl <cron-holdsreminder-label>` cron job.
 
+-  Interlibrary loan updated: A notice that is sent when an inter-library
+   loan the patron requested has been updated.
+
+   -  Customize this notice by editing the ILL\_REQUEST\_UPDATE notice in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`
+
+   -  This option will only appear if the :ref:`ILLModule <illmodule-label>`
+      system preference is enabled.
+
 Patrons can choose to receive their notices as a digest by checking the 
 'Digest only' box along with the delivery method. A digest is a combination of 
 all the messages of that type (so all items due in 3 days in one email) in to 
