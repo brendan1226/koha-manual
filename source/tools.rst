@@ -899,6 +899,11 @@ Here are some of what those notices do:
    -  When this notice references the branches table it is referring to
       the pickup library information.
 
+-  ILL\_PARTNER\_REQ
+
+   -  This notice is used by the :ref:`ILL module <ill-requests-label>` to send
+      :ref:`requests to partner libraries <place-request-with-partners-label>`.
+
 -  MEMBERSHIP\_EXPIRY
 
    -  This notice can be sent to patrons to warn them that their cards

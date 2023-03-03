@@ -175,8 +175,12 @@ If you have a network of partner libraries which permit ILL requests you can man
 
 -  You will need to create a patron account with this category for each partner library.
 
--  Each library must have an email address as this will be the mechanism for sending the inter-library loan request.  The notice 
-   template is ILL_PARTNER_REQ and the text can be customized from :ref:`Notices & slips <notices-and-slips-label>` in the Tools module.
+-  Each library must have an email address as this will be the mechanism for sending the inter-library loan request.
+
+.. Note::
+
+   The notice template is ILL\_PARTNER\_REQ and the text can be customized from
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 You can now use the 'Place request with partners' option when processing requests.
 
