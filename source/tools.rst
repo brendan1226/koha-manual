@@ -910,6 +910,26 @@ Here are some of what those notices do:
       :ref:`inter-library loan <ill-requests-label>` they requested has been
       fulfilled and is now ready for pickup.
 
+   -  Staff can select this notice for a patron in their
+      :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.ord >
+      :ref:`Notices <notices-label>`. The notice is 'Interlibrary loan ready'.
+
+      .. Note::
+
+         The option will only appear in the messaging preferences if the
+         :ref:`ILLModule <illmodule-label>` system preference is enabled.
+
+   -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+      is set to 'Show', patrons will be able to choose their messaging
+      preferences in their online account in the
+      :ref:`Messaging tab <your-messaging-label>`. The notice is 'Interlibrary
+      loan ready'.
+
+      .. Note::
+
+         The option will only appear in the messaging preferences if the
+         :ref:`ILLModule <illmodule-label>` system preference is enabled.
+
 -  MEMBERSHIP\_EXPIRY
 
    -  This notice can be sent to patrons to warn them that their cards
