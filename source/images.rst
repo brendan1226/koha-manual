@@ -1974,6 +1974,21 @@
 .. |units| image:: images/tools/patroncards/units.png
 				:alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
 
+.. |usepage1| image:: images/tools/pages/usepage1.png
+
+.. |usepage2| image:: images/tools/pages/usepage2.png
+
+.. |usepage3| image:: images/tools/pages/usepage3.png
+
+.. |usepage4| image:: images/tools/pages/usepage4.png
+
+.. |usepage5| image:: images/tools/pages/usepage4.png
+
+.. |cleverways1| image:: images/tools/pages/cleverways1.png
+
+.. |cleverways2| image:: images/tools/pages/cleverways2.png		 
+
+
 .. WEBSERVICES
 
 .. APPENDICES
