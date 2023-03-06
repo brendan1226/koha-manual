@@ -2953,7 +2953,7 @@ Description:
 Self registration and modification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _emailpatronregistrations-and-emailaddressforpatronregistrations:
+.. _emailpatronregistrations-and-emailaddressforpatronregistrations-label:
 
 EmailPatronRegistrations and EmailAddressForPatronRegistrations
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

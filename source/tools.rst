@@ -1042,6 +1042,12 @@ Here are some of what those notices do:
    -  Requires that you set :ref:`Overdue notice/status
       triggers <overdue-notice/status-triggers-label>`
 
+-  OPAC\_REG
+
+   -  This notice is sent to library staff when the
+      :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>`
+      system preference is enabled.
+
 -  ORDERED
 
    -  This notice is sent to the patron who made a suggestion, when the
