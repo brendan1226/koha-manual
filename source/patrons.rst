@@ -1792,6 +1792,12 @@ The Transactions tab will show you the following columns:
 -  Description of charges: a description of the charges including the due date for
    overdue items and a link to the item record where one is available
 
+   .. Note::
+
+      For overdue fines, the default is the title and the due date. You can
+      customize this by editing the OVERDUE\_FINE\_DESC template in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 -  Barcode: if the charge is linked to a particular item, the barcode is 
    displayed
 

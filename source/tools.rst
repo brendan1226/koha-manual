@@ -1304,6 +1304,19 @@ those slips are used for:
    -  The transfer slip is printed when you confirm a transfer from one
       branch to another in your system
 
+This tool also allows you to modify database entries for some specific purposes.
+So far, only the overdue fine description is available.
+
+-  OVERDUE\_FINE\_DESC
+
+   -  This template is used to generate the description for overdue fines in a
+      :ref:`patron's account <fines-label>`.
+
+      .. Note::
+
+         The information available to this customization come from the checkouts
+         (issues), items and patrons (borrowers).
+
 .. _overdue-notice/status-triggers-label:
 
 Overdue notice/status triggers
