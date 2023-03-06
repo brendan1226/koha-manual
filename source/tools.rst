@@ -1020,6 +1020,12 @@ Here are some of what those notices do:
             preferences in their online account in the
             :ref:`Messaging tab <your-messaging-label>`.
 
+-  NEW\_SUGGESTION
+
+   -  This notice is sent to library staff when the
+      :ref:`EmailPurchaseSuggestions <emailpurchasesuggestions-and-emailaddressforsuggestions-label>`
+      system preference is enabled.
+
 -  NOTIFY\_MANAGER
    
    -  This notice is sent to a staff member when they are :ref:`assigned as manager of 

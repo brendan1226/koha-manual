@@ -318,7 +318,7 @@ Values:
 
 -  none
 
--  email address of branch
+-  email address of library
 
 -  EmailAddressForSuggestions
 
@@ -331,7 +331,7 @@ Description:
 
    -  none will deactivate this feature
 
-   -  email address of branch will use the email address entered in the 
+   -  email address of library will use the email address entered in the
       :ref:`libraries settings <libraries-label>`
 
    -  if you choose EmailAddressForSuggestions, enter the email address in the 
