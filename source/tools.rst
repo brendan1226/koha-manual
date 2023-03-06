@@ -1058,10 +1058,14 @@ Here are some of what those notices do:
 
 -  ORDERED
 
-   -  This notice is sent to the patron who made a suggestion, when the
-      'from a suggestion' option is used to create an order from it.
+   -  This notice is sent to the
+      :ref:`patron who made a suggestion <your-purchase-suggestions-label>`,
+      when the
+      :ref:`'from a suggestion' option is used to create an order from it <order-from-purchase-suggestion-label>`.
 
-   -  Note: If you don't want to send this notice, just delete it.
+   .. Note::
+
+      If you don't want to send this notice, just delete it.
 
 -  PASSWORD_RESET
 
