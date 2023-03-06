@@ -720,7 +720,7 @@ the order using this link.
 
 -  Orders added to the basket in this way will notify the patron via email that 
    their suggestion has been ordered (with the 'ORDERED' notice in Tools > 
-   :ref:`Notices & slips <existing-notices-and-slips-label>`) and will update 
+   :ref:`Notices and slips <existing-notices-and-slips-label>`) and will update
    the patron's 
    ':ref:`your purchase suggestions <your-purchase-suggestions-label>`' page in 
    the OPAC.
