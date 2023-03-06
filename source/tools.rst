@@ -1289,8 +1289,9 @@ those slips are used for:
 
    -  Used to print an overdues slip
 
-   -  The overdues slip can be generated manually using the 'print' menu
-      in the patron account in staff. It will show all items overdue.
+   -  The overdues slip can be generated manually using the
+      :ref:`'print' menu in the patron account <printing-receipts-label>` in
+      the staff interface. It will show all items overdue.
 
 -  RECALL\_REQUESTER\_DET
 
