@@ -1961,11 +1961,20 @@
 .. |addpage| image:: images/tools/news/addpage.png
 				:alt: New page entry form
 
+.. |cleverways1| image:: images/tools/pages/cleverways1.png
+				:alt: Example of an enquiry form embedded on the OPAC with a custom page
+
+.. |cleverways2| image:: images/tools/pages/cleverways2.png
+				:alt: A custom page, catalogued, and showing in search results
+
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
 				:alt: Quote deletion confirmation modal
 
 .. |editimportquote| image:: images/tools/qotd/editimportquote.png 	
 				:alt: Clicking in the table on the source or the text of a quote will open a editable field
+
+.. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
+				:alt: 'New' menu in the patron card creator page is opened and the mouse cursor is on the 'Card template' option
 
 .. |newsdisplaylocations| image:: images/tools/news/newsdisplaylocations.png
 				:alt: Drop-down menu of display locations for news
@@ -1994,7 +2003,7 @@
 .. |newsrss| image:: images/tools/news/newsrss.png
 				:alt: View of a news item on the OPAC with an RSS icon next to the text 'RSS feed for system-wide library news'
 
-.. |pages| image:: images/tools/news/pages.png
+.. |pages| image:: images/tools/pages/pages.png
 				:alt: Pages tool main page, with table of current pages
 
 .. |staffnews| image:: images/tools/news/staffnews.png
@@ -2009,20 +2018,17 @@
 .. |units| image:: images/tools/patroncards/units.png
 				:alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
 
-.. |usepage1| image:: images/tools/pages/usepage1.png
-
 .. |usepage2| image:: images/tools/pages/usepage2.png
+				:alt: Preview of a custom page
 
 .. |usepage3| image:: images/tools/pages/usepage3.png
+				:alt: Custom page linked on the OPAC in OpacNav and in the #moresearches section
 
 .. |usepage4| image:: images/tools/pages/usepage4.png
+				:alt: Example of linking custom page as an OpacNav HTML customisation
 
-.. |usepage5| image:: images/tools/pages/usepage4.png
-
-.. |cleverways1| image:: images/tools/pages/cleverways1.png
-
-.. |cleverways2| image:: images/tools/pages/cleverways2.png		 
-
+.. |usepage5| image:: images/tools/pages/usepage5.png
+				:alt: Example of linking custom page in OPACUserJS system preference.
 
 .. WEBSERVICES
 
@@ -2707,9 +2713,6 @@
 .. |image1109| image:: images/appendix-marcedit/excelimport/step-19.png
 .. |image1110| image:: images/appendix-marcedit/excelimport/step-20.png
 .. |image1111| image:: images/appendix-oclc/oclcgatewaysetup.png
-.. |image1112| image:: images/opac/SHOW_BCODEadd.png
-.. |image1113| image:: images/opac/SHOW_BCODEattribute.png
-.. |image1114| image:: images/opac/barcodeoncheckouts.png
 .. |image1115| image:: images/cataloging/lockedauthority.png
 .. |image1118| image:: images/appendix-extending/colorccode.png
 .. |image1119| image:: images/appendix-services/accounts.png

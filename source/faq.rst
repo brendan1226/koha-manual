@@ -180,17 +180,17 @@ in the OPAC. You can set up a :ref:`patron
 attribute <patron-attribute-types-label>` with the value of SHOW\_BCODE and
 :ref:`authorized value <authorized-values-label>` of YES\_NO to make this happen.
 
-|image1112|
+|SHOW_BCODEadd|
 
 Then on the :ref:`patron's record set the value <editing-patrons-label>` for
 SHOW\_BCODE to yes.
 
-|image1113|
+|SHOW_BCODEattribute|
 
 This will add a column to the check out summary in the OPAC that shows
 the patrons the barcodes of the items they have checked out.
 
-|image1114|
+|yoursummary|
 
 Clicking on the 'Overdue' tab will show only the items that are overdue.
 

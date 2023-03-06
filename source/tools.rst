@@ -884,7 +884,7 @@ Here are some of what those notices do:
       :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
       The notice is 'Hold reminder'.
 
-   -  The :ref:`holds\_reminder.pl <cron-holdsreminder-label:>` cron job is
+   -  The :ref:`holds\_reminder.pl <cron-holdsreminder-label>` cron job is
       required to generate this notice.
 
 -  HOLDPLACED
@@ -1004,7 +1004,7 @@ Here are some of what those notices do:
 -  NEW\_CURBSIDE\_PICKUP
 
    -  This notice is sent to the patron when
-      :ref:`a curbside pickup is scheduled <urbsidepickup-schedule-label>`.
+      :ref:`a curbside pickup is scheduled <curbsidepickup-schedule-label>`.
 
    -  In order to send this notice,
 
@@ -1485,7 +1485,7 @@ may also choose to press 'Manage templates' on the left side. Here you
 are offered a list of available templates you can select for editing.
 But in the top of the page there is still the 'New template' button.
 
-|image264|
+|newcardtemplate|
 
 Using the form that appears after pressing either 'Edit' or 'New
 template' you can define the template for your sheet of labels or cards.
@@ -2677,42 +2677,31 @@ Once the page has been developed and saved, you will see a summary table of all 
 This table also displays the generated links to access these custom pages. The links will be available in both the default 
 language, and the installed language currently in use by the logged in staff member.
 
-|usepage1|
-
-Summary table of custom pages
+|pages|
 
 There is a button to preview the created page. This is helpful to check how the page looks and functions before it is deployed.
 
 |usepage2|
 
-Preview of a custom page
-
 Now the page has been created, there are a number of ways to make the page accessible to your patrons in the Koha OPAC.
 
 |usepage3|
-
-Custom page linked on the OPAC in OpacNav and in the #moresearches section
 
 One option is to use an HTML customisation to add the link to the page to a section of the OPAC. The page can be added as 
 a navigation link (in OpacNav, OpacNavBottom, or OpacNavRight). Depending on the page, it may be more suitable in the header 
 (opacheader), footer (opaccredits), or main section of the homepage (OpacMainUserBlock).
 
-HTML customisations are only displayed on the OPAC, so News items would be the appropriate tool to add the link to 
+HTML customizations are only displayed on the OPAC, so News items would be the appropriate tool to add the link to
 the main landing page of the staff interface.
 
 |usepage4|
 
-Example of linking custom page as an OpacNav HTML customisation
-
-The benefit of putting the page link in an HTML customisation or News item is that you can use the WYSIWYG editor, instead of 
+The benefit of putting the page link in an HTML customization or News item is that you can use the WYSIWYG editor, instead of
 writing code. However, there is always the option to write the content in the HTML text editor too, if you prefer.
 
 Those more proficient in writing code could use jQuery (Javascript) to insert their page link anywhere in the OPAC or staff interface.
 
 |usepage5|
-
-
-Example of linking custom page in OPACUserJS system preference.
 
 Using jQuery, the pages could be added to either interface as simple text links, or as more advanced button links or image links. Add code 
 to the OPACUserJS system preference to apply jQuery to the OPAC, or to the IntranetUserJS system preference to apply jQuery to the staff interface.
@@ -2725,18 +2714,14 @@ frequently asked questions pages for the library, and enquiry forms.
 
 |cleverways1|
 
-Example of an enquiry form embedded on the OPAC with a custom page
-
 Another way to make custom Koha page content accessible for users, would be to catalogue those pages so 
 they pop in in Koha search results, for example library tutorials that patrons may be looking for.
 
 |cleverways2|
 
-A custom page, catalogued, and showing in search results
-
 Once the page has been created, it can be catalogued in the URI field of a record (856$u). Alternatively, it could 
 be catalogued in the URI field of an item attached to a record (952$u). Both of these fields get converted into hyperlinks
- by Koha. If catalogued in a record or item, it would then be indexed and become searchable.
+by Koha. If catalogued in a record or item, it would then be indexed and become searchable.
 
 Once catalogued, these pages could be used in other ways that are typically reserved for books and other records. The records 
 representing pages can be added to lists, or stored in virtual collections or locations that make them easier to find in the catalogue. 

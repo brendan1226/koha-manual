@@ -2956,7 +2956,7 @@ Self registration and modification
 .. _emailpatronregistrations-and-emailaddressforpatronregistrations:
 
 EmailPatronRegistrations and EmailAddressForPatronRegistrations
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Choose email address that new patron self-registrations will be sent to: \_\_\_. If you choose EmailAddressForPatronRegistrations you have to enter a valid email address: \_\_\_
 
