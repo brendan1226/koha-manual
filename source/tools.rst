@@ -1046,6 +1046,14 @@ Here are some of what those notices do:
 
    -  This notice is sent to library staff when the
       :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>`
+      system preference is enabled and a
+      :ref:`patron registers through the OPAC <opac-self-registration-label>`.
+
+-  OPAC\_REG\_VERIFY
+
+   -  This notice is sent to the
+      :ref:`patron who registered through the OPAC <opac-self-registration-label>`
+      if the :ref:`PatronSelfRegistrationVerifyByEmail <patronselfregistrationverifybyemail-label>`
       system preference is enabled.
 
 -  ORDERED
