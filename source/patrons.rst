@@ -419,6 +419,14 @@ Patrons in Koha can be edited using one of many edit buttons.
    -  Changing the password through this form will also update the password
       expiry date, as set in the :ref:`patron category<patron-categories-label>`.
 
+   -  If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
+      preference is enabled, the patron will receive a notification indicating
+      their password was changed.
+
+      The content of this email can be customized with the
+      :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter
+      is PASSWORD\_CHANGE.
+
 -  Only staff members with 'superlibrarian' permissions can see and change the
    password expiry date manually. This date can be changed by clicking the 'Edit'
    button at the top of the patron's record, or the 'Edit' button next to the

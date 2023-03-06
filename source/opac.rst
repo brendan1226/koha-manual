@@ -879,6 +879,14 @@ The content of the email can be customized with the
 :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter 
 is PASSWORD\_RESET.
 
+If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
+preference is enabled, the patron will receive a notification indicating their
+password was changed.
+
+The content of that email can be customized with the
+:ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter
+is PASSWORD\_CHANGE.
+
 .. _your-summary-label:
 
 Your summary
@@ -1117,6 +1125,14 @@ presented with a standard form asking them to enter their old password
 and then their new password twice.
 
 |image1020|
+
+If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
+preference is enabled, the patron will receive a notification indicating their
+password was changed.
+
+The content of this email can be customized with the
+:ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter
+is PASSWORD\_CHANGE.
 
 .. _your-search-history-label:
 

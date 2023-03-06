@@ -1067,7 +1067,13 @@ Here are some of what those notices do:
 
       If you don't want to send this notice, just delete it.
 
--  PASSWORD_RESET
+-  PASSWORD\_CHANGE
+
+   -  This notice is sent to a patron whose password was changed, if the
+      :ref:`NotifyPasswordChange <notifypasswordchange-label>` system preference
+      is enabled.
+
+-  PASSWORD\_RESET
 
    -  This notice is sent when 
       :ref:`a patron requests a new password from the OPAC <resetting-your-password-label>` 

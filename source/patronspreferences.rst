@@ -661,6 +661,32 @@ Description:
    patron has no email address and has an SMS alert number, the suggestions 
    notices will be sent to their SMS number.
 
+.. _notifypasswordchange-label:
+
+NotifyPasswordChange
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons whenever their password is changed.
+
+Default: Don't notify
+
+Values:
+
+-  Don't notify
+
+-  Notify
+
+Description:
+
+-  This system preference is used to send a notification to a patron whose
+   password has been changed, either
+   :ref:`changing the password in the patron's account in the staff interface <editing-patrons-label>`,
+   :ref:`resetting the password from the OPAC <resetting-your-password-label>`,
+   or :ref:`changing the password through the OPAC <change-your-password-label>`.
+
+-  The notification sent is based on the PASSWORD\_CHANGE template. It can be
+   customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _smssenddriver-label:
 
 SMSSendDriver
