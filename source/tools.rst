@@ -1084,8 +1084,9 @@ Here are some of what those notices do:
 
 -  PICKUP\_RECALLED\_ITEM
 
-   -  This notice is sent to the patron who has requested a recall when the
-      item is ready for them to pick up.
+   -  This notice is sent to the patron who has
+      :ref:`requested a recall <request-recalls-opac-label>` when the
+      item is :ref:`ready for them to pick up <recalls-receive-label>`.
 
 -  PREDUE
 
