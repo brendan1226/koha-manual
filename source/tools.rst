@@ -1090,38 +1090,47 @@ Here are some of what those notices do:
 
 -  PREDUE
 
-   -  This notice is sent as the 'Advanced notice' for an item is due
+   -  This notice is sent as the
+      :ref:`'Advanced notice' <advance-notices-and-hold-notices-label>` when an
+      item is due
 
    -  This notice is used if two criteria are met:
 
-      1. The
+      #. The
          :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
-      2. The patron has requested to receive this notice
+      #. The patron has requested to receive this notice
 
-         -  *Get there:*\ OPAC > Login > your messaging
+         -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            is set to 'Show', patrons will be able to choose their messaging
+            preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
 
-         -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices <notices-label>`
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
 -  PREDUEDGST
 
-   -  This notice is sent as the 'Advanced notice' for all items that
-      are due
+   -  This notice is sent as the
+      :ref:`'Advanced notice' digest <advance-notices-and-hold-notices-label>`
+      for all items that are due
 
    -  This notice is used if two criteria are met:
 
-      1. The
+      #. The
          :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
-      2. The patron has requested to receive this notice as a digest
+      #. The patron has requested to receive this notice as a digest
 
-         -  *Get there:*\ OPAC > Login > your messaging
+         -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            is set to 'Show', patrons will be able to choose their messaging
+            preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
 
-         -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices <notices-label>`
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
 -  REJECTED
 

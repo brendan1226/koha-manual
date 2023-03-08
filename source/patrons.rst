@@ -3307,7 +3307,7 @@ online account.
    patron can choose the number of days in advance)
 
    -  Customize this notice by editing the PREDUE or PREDUEDGST notices 
-      in the :ref:`Notices & slips tool <notices-and-slips-label>`
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`
 
 -  Hold filled: A notice when you have confirmed the hold is waiting for the 
    patron, and when a curbside pickup is scheduled.
