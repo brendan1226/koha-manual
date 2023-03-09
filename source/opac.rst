@@ -627,9 +627,16 @@ Either of those links will lead to the recall form.
    they will be asked to select the item in the list.
 
 Once the patron confirms their recall request, they will have get a message
-saying the the patron who currently has the item will be notified. The request
-will be added to the recalls tab in their account summary, as well as in  their
-recall history list.
+saying the the patron who currently has the item will be notified.
+
+.. Note::
+
+   The notice sent to the patron who currently has the item is
+   RETURN\_RECALLED\_ITEM. It can be edited in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+The request will be added to the recalls tab in their account summary, as well
+as in  their recall history list.
 
 .. _enhanced-content-opac-label:
 

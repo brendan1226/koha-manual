@@ -1180,8 +1180,8 @@ Here are some of what those notices do:
 -  RETURN\_RECALLED\_ITEM
 
    -  This notice is sent to the patron who currently has an item in their
-      possession that has been recalled. It serves to notify them of the new
-      due date for the checked out item.
+      possession that :ref:`has been recalled <request-recalls-opac-label>`.
+      It serves to notify them of the new due date for the checked out item.
 
 -  SERIAL_ALERT (New serial issue)
 
