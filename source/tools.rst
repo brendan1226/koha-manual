@@ -1319,7 +1319,7 @@ those slips are used for:
 -  RECALL\_REQUESTER\_DET
 
    -  Used to print the details of the patron who has requested a recall on an
-      item.
+      item, when :ref:`receiving the recall <recalls-receive-label>`.
 
 -  TRANSFERSLIP
 
