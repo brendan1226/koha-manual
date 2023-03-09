@@ -3008,21 +3008,22 @@ or access_files patron permission
 .. _opac-problem-reports-tool:
 
 OPAC problem reports
-~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Tools > Additional tools > OPAC problem reports
 
 This tool is used to manage the problem reports sent by patrons via the OPAC.
 
-     **Note**
+.. Note::
 
-     This tool only appears if you have enabled the :ref:`OPACReportProblem <opacreportproblem-label>`
-     system preference.
+   This tool only appears if the
+   :ref:`OPACReportProblem <opacreportproblem-label>` system preference is
+   enabled.
 
 From this tool, you will see all the problems that were reported by patrons on 
 the OPAC.
 
-|image1503|
+|opacproblemreports|
 
 From the 'Actions' column, you can
 

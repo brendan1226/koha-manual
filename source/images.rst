@@ -1494,6 +1494,9 @@
 .. |opacinfo| image:: images/opac/opacinfo.png
 				:alt: Pop-up with the content of OpacLibraryInfo HTML customization for Centerville
 
+.. |opacmain| image:: images/opac/opacmain.png
+				:alt: Main page of the OPAC
+
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
 				:alt: Bibliographic record details page in the OPAC
 
@@ -1529,6 +1532,9 @@
 
 .. |relativecheckouts| image:: images/opac/relativecheckouts.png
 				:alt: The Relatives' checkouts tab in a patron's summary page on the OPAC
+
+.. |reportproblem| image:: images/opac/reportproblem.png
+				:alt: The report a problem page
 
 .. |resetconfirm| image:: images/opac/resetconfirm.png
 				:alt: Confirmation message says You will receive an email shortly. Please click the link in this email to finish the process of resetting your password. This link is valid for 2 days starting now. Return to the main page
@@ -2002,6 +2008,9 @@
 
 .. |newsrss| image:: images/tools/news/newsrss.png
 				:alt: View of a news item on the OPAC with an RSS icon next to the text 'RSS feed for system-wide library news'
+
+.. |opacproblemreports| image:: images/tools/opacproblemreports/opacproblemreports.png
+				:alt: Table of problem reports submitted by patrons
 
 .. |pages| image:: images/tools/pages/pages.png
 				:alt: Pages tool main page, with table of current pages
@@ -2952,8 +2961,6 @@
                :alt: Example of a report result of Orders by fund
 .. |image1502| image:: images/tools/csvprofiles/addcsv-marc.png
 				:alt: Add new CSV profile form filled with MARC information
-.. |image1503| image:: images/tools/opacproblemreports/opacproblemreports.png
-				:alt: Table of problem reports submitted by patrons
 .. |image1505| image:: images/patrons/opacmessage.png
 				:alt: Pop-up modal for 'Add message' with the option 'Add a message for OPAC - Patron's name' chosen
 .. |image1506| image:: images/patrons/opacmessage2.png

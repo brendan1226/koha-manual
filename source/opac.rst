@@ -1607,3 +1607,31 @@ page also includes
 this library.
 
 |librarypage|
+
+.. _opac-report-problem-label:
+
+Reporting problems
+-------------------------------------------------------------------------------
+
+If the :ref:`OPACReportProblem <opacreportproblem-label>` system preference is
+enabled, patrons will have the option to report problems on the OPAC (broken
+links or inaccurate information for example).
+
+At the bottom of each page is a 'Report a problem' link.
+
+|opacmain|
+
+When the patron clicks on the link, they are brought to a form where they can
+specify what exactly is the problem.
+
+|reportproblem|
+
+The problem report is sent to the Koha administrator by email (to the address
+in :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>`), and will appear
+in the :ref:`Opac problem reports tool <opac-problem-reports-tool>`.
+
+.. Note::
+
+   The notice sent by email is customizable in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. The letter code is
+   PROBLEM\_REPORT.

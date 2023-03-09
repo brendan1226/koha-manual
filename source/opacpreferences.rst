@@ -2096,18 +2096,21 @@ Values:
 
 Description:
 
--  This system preference controls the 'Report a problem' feature on the OPAC.
+-  This system preference controls the
+   :ref:`'Report a problem' feature on the OPAC <opac-report-problem-label>`,
+   which enables patrons to send problem reports from the OPAC.
 
--  This feature enables patrons to send problem reports from the OPAC.
+-  Problem reports are sent by email to the address in
+   :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>`.
 
--  Problem reports are managed in the :ref:`OPAC problem reports <opac-problem-reports-tool>` 
-   tool
+   .. Note::
 
-      **Note**
+      The notice sent by email is customizable in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`. The letter code is
+      PROBLEM\_REPORT.
 
-      This system preference requires that :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` have a 
-      value.
-
+-  Problem reports are managed in the
+   :ref:`OPAC problem reports tool <opac-problem-reports-tool>`.
 
 .. _opacresetpassword-label:
 
