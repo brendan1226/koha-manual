@@ -1139,6 +1139,11 @@ Here are some of what those notices do:
       preference when a patron
       :ref:`reports a problem on the OPAC <opac-report-problem-label>`.
 
+-  RECEIPT
+
+   -  Used to send a payment receipt by email from the
+      :ref:`point of sale module <point-of-sale-label>`.
+
 -  REJECTED
 
    -  This notice is sent when a patron's suggestion is rejected.
@@ -1320,6 +1325,11 @@ those slips are used for:
 
    -  Used to print the details of the patron who has requested a recall on an
       item, when :ref:`receiving the recall <recalls-receive-label>`.
+
+-  RECEIPT
+
+   -  Used to print a payment receipt in the
+      :ref:`point of sale module <point-of-sale-label>`.
 
 -  TRANSFERSLIP
 

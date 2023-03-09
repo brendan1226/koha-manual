@@ -1746,6 +1746,12 @@
 
 .. POINT OF SALE
 
+.. |paymentreceived| image:: images/pointofsale/paymentreceived.png
+				:alt: Payment received message with Print receipt and Email receipt buttons
+
+.. |pointofsale| image:: images/pointofsale/pointofsale.png
+			:alt: Point of sale screen
+
 .. REPORTS
 
 .. |batchitemdeletionwithreportresults| image:: images/reports/batchitemdeletionwithreportresults.png
@@ -2962,7 +2968,6 @@
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
 .. |image1496| image:: images/patrons/holdshistory.png
-.. |image1497| image:: images/pointofsale/pointofsale.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
