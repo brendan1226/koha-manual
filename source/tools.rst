@@ -1132,6 +1132,13 @@ Here are some of what those notices do:
          -  Staff can select this notice for a patron in their
             :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
+-  PROBLEM\_REPORT
+
+   -  This notice is sent to the email address in the
+      :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` system
+      preference when a patron
+      :ref:`reports a problem on the OPAC <opac-report-problem-label>`.
+
 -  REJECTED
 
    -  This notice is sent when a patron's suggestion is rejected.
