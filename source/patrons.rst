@@ -3332,6 +3332,13 @@ online account.
    -  Customize this notice by editing the CHECKOUT notice in the 
       :ref:`Notices and slips tool <notices-and-slips-label>`
 
+   .. Note::
+
+      If the :ref:`RenewalSendNotice <renewalsendnotice-label>` system preference
+      is set to 'Send', this notice will be called 'Item checkout and renewal'.
+
+      For renewals, the notice sent is RENEWAL.
+
 -  Interlibrary loan ready: A notice that is sent when an inter-library loan the
    patron requested has been fulfilled and is now ready for pickup.
 

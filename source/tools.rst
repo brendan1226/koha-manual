@@ -1155,24 +1155,27 @@ Here are some of what those notices do:
 
 -  RENEWAL
 
-   -  This notice is sent as the 'Check out' notice for all items that
+   -  This notice is sent as the 'Item checkout and renewal' notice for all items that
       are renewed
 
    -  This notice is used if three criteria are met:
 
-      1. The
+      #. The
          :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
          is set to 'Allow'
 
-      2. The :ref:`RenewalSendNotice <renewalsendnotice-label>` preference is
+      #. The :ref:`RenewalSendNotice <renewalsendnotice-label>` system preference is
          set to 'Send'
 
-      3. The patron has requested to receive the checkout notice
+      #. The patron has requested to receive this notice
 
-         -  *Get there:*\ OPAC > Login > your messaging
+         -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            is set to 'Show', patrons will be able to choose their messaging
+            preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
 
-         -  *Get there:*\ Staff client > Patron record >
-            :ref:`Notices <notices-label>`
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
 -  RETURN\_RECALLED\_ITEM
 
