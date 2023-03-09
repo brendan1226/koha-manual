@@ -2827,14 +2827,14 @@ Debit types
 
 This is where you define the manual fees you can charge patrons.
 
-|image1444|
+|debittypes|
 
 When you first get to the page, you will only see the manual fees that 
 are already defined in your system. 
 
 You can see the default system fees by clicking "Show all debit types".
 
-|image1445|
+|alldebittypes|
 
 You can go back to seeing only the manual fees by clicking "Filter 
 system debit types".
@@ -2924,41 +2924,45 @@ To add a new debit type:
 
 -  Click 'New debit type'
 
-   |image1446|
+   |newdebittype|
 
-   -  Enter a code (limited to 64 letters)
+   -  Debit type code: enter a code (limited to 64 letters).
 
-   -  Enter the default amount
+   -  Default amount: enter the default amount.
 
-      **Note**
+      .. Note::
 
-      Staff will be able to change this amount when adding the charge 
-      to the patron's account, if necessary
+         Staff will be able to change this amount when adding the charge
+         to the patron's account, if necessary.
 
-      **Note**
+      .. Important::
 
-      Do not enter currency symbols. Only write the amount with a decimal 
-      point (for example, 5 or 5.00 instead of $5)
+         Do not enter currency symbols. Only write the amount with a decimal
+         point (for example, 5 or 5.00 instead of $5).
 
-   -  Write a description
+   -  Description: write a description, this description will be used in the
+      drop-down menu when
+      :ref:`adding a new charge to a patron's account <creating-manual-invoices-label>`
+      or when making a sale in the :ref:`point of sale <point-of-sale-label>`
+      as well as in their :ref:`transaction history <fines-label>`.
 
-      This description will be used in the drop-down menu when adding 
-      a new charge to a patron's account as well as in their transaction 
-      history
+   -  Can be manually invoiced: check this box if this debit type can be added
+      manually by staff to a patron's account via the
+      :ref:`manual invoices <creating-manual-invoices-label>`.
 
-   -  If this debit type can be added manually by staff to a patron's 
-      account via the :ref:`manual invoices <creating-manual-invoices-label>`, 
-      check the 'Can be added manually?' check box
+   -  Can be sold: check this box if this debit type can be used in the
+      :ref:`point of sale <point-of-sale-label>`.
 
-   -  If this debit type is only to be used in specific branches, you can 
-      select the libraries in 'Libraries limitation'
+   -  Libraries limitation: if necessary, select the libraries where this debit
+      type can be used. Choosing 'All libraries' will make the debit type
+      available everywhere.
 
-      **Note**
+      .. Note::
 
-      You can select more than one library by pressing the 'Ctrl' key 
-      while selecting.
+         You can select more than one library by pressing the 'Ctrl' key
+         while selecting.
 
-   -  Click 'Save'
+-  Click 'Save'
 
 .. _edit-debit-type-label:
 

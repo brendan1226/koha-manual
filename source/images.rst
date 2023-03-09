@@ -434,6 +434,17 @@
 .. |waitingholdcancelpolicy| image:: images/admin/patroncirc/waitingholdcancelpolicy.png
 				:alt: Default waiting hold cancellation policy section of the circulation rules page
 
+.. ACCOUNTING ADMINISTRATION
+
+.. |alldebittypes| image:: images/admin/accounting/alldebittypes.png
+				:alt: Table of debit types, expanded to show system debit types
+
+.. |debittypes| image:: images/admin/accounting/debittypes.png
+				:alt: Table of debit types
+
+.. |newdebittype| image:: images/admin/accounting/newdebittype.png
+				:alt: New debit type form
+
 .. CATALOG ADMINISTRATION
 
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
@@ -2932,9 +2943,6 @@
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1435| image:: images/illrequests/viewillrequests1.png
 .. |image1436| image:: images/illrequests/viewillrequests2.png
-.. |image1444| image:: images/admin/accounting/debittypes.png
-.. |image1445| image:: images/admin/accounting/alldebittypes.png
-.. |image1446| image:: images/admin/accounting/newdebittype.png
 .. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1449| image:: images/admin/accounting/addcashregister.png
 .. |image1450| image:: images/admin/accounting/cashregisters.png
