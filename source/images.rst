@@ -1562,6 +1562,9 @@
 .. |sortingresults| image:: images/opac/sortingresults.png
 				:alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
 
+.. |subscriptiontab| image:: images/opac/bibdetail/subscriptiontab.png
+				:alt: Subscription tab in a detailed record in the OPAC
+
 .. |suggestfrommyaccount| image:: images/opac/suggestfrommyaccount.png
 				:alt: There is a link 'New purchase suggestion' under the title of the page
 
@@ -2968,7 +2971,6 @@
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
 .. |image1496| image:: images/patrons/holdshistory.png
-.. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
                :alt: Example of a report result of Orders by fund

@@ -193,13 +193,19 @@ If the bibliographic record is linked to a subscription in the
 :ref:`Serials module<serials-label>`, there will be a 'Subscriptions' tab 
 with the subscription and issues information.
 
-|image1498|
+|subscriptiontab|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: subscriptionst).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: subscriptionst).
+
+.. Note::
+
+   If you chose a notice in the 'Patron notification' field when
+   :ref:`adding the subscription <add-a-subscription-label>`, there will be a
+   button patrons can click to be notified by email when a new issue is received.
 
 If you're allowing comments they will appear in the next tab
 

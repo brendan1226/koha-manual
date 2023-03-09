@@ -1191,22 +1191,20 @@ Here are some of what those notices do:
       freely as only the module is taken into account. Multiple notices
       can also be managed.
 
-      -  *Get there:* More > Serials > :ref:`New
-         subscription <add-a-subscription-label>`
-
    -  You have the option to select the notice used to inform the patron
-      about a received serial issue for a subscription. Choose from the
-      'Patron notification' drop down.
+      about a received serial issue when
+      :ref:`adding or editing a subscription <add-a-subscription-label>`. Choose
+      from the 'Patron notification' drop down menu.
 
    -  If a notice has been selected for a subscription, patrons can
       subscribe to the email notification from the subscription tab
-      in the detail view in the OPAC.
+      in the :ref:`detail view in the OPAC <bibliographic-record-label>`.
 
-   -  **Note**
+      .. Note::
 
-          Notice also that if you'd like to notify patrons of new serial
-          issues, you can click on 'define a notice' which will take you
-          to the 'Notices' tool
+         Notice also that if you'd like to notify patrons of new serial
+         issues, you can click on 'define a notice' which will take you
+         to the 'Notices' tool.
 
 -  SHARE\_ACCEPT
 
