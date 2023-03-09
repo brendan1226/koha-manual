@@ -1146,9 +1146,12 @@ Here are some of what those notices do:
 
 -  REJECTED
 
-   -  This notice is sent when a patron's suggestion is rejected.
+   -  This notice is sent when a
+      :ref:`patron's purchase suggestion is rejected <approve-reject-suggestions-label>`.
 
-   -  Note: If you don't want to send this notice, just delete it.
+      .. Note::
+
+         If you don't want to send this notice, just delete it.
 
 -  RENEWAL
 
