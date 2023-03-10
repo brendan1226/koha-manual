@@ -316,7 +316,16 @@ and populate the form that appears
    -  Nobody: nobody, including the patron themselves will be able to add or
       remove titles.
 
-   -  Owner only: only the patron who created the list will be able to 
+   -  Owner only: only the patron who created the list will be able to add or
+      remove titles. If the list is public or shared, the OPAC users or sharers
+      will not be able to change the list contents.
+      
+   -  Anyone seeing this list: everyone who has access to the list will be able
+      to add or remove titles. If the list is public, this means everyone. If the
+      list is private, only the owner will have the ability to change the contents.
+      And if the list is shared, the owner and sharers will have this ability.
+      
+   -  Staff only: this option will only appear to 
 
 Lists can also be created by choosing the 'New list' option in the 'Add
 to' menu on the search results
