@@ -1433,6 +1433,9 @@
 
 .. OPAC
 
+.. |addtonewlist| image:: images/opac/addtonewlist.png
+				:alt: In search results in the OPAC, With selected results dropdown menu is open and the mouse cursor is on the New list option
+
 .. |allowautorenewal| image:: images/opac/allowautorenewal.png
 				:alt: An option to update auto-renewal preferences
 
@@ -1483,6 +1486,9 @@
 
 .. |myoverdues| image:: images/opac/myoverdues.png
 				:alt: The Overdues tab in a patron's summary page on the OPAC
+
+.. |newlist| image:: images/opac/newlist.png
+				:alt: Create a new list form
 
 .. |newsuggestion| image:: images/opac/newsuggestion.png
 				:alt: New purchase suggestion form
@@ -1585,6 +1591,9 @@
 
 .. |yourcurbsidepickups| image:: images/opac/yourcurbsidepickups.png
 				:alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Your pickups' tab, with one scheduled pickup with the library, the date and time, notes and action buttons (Alert staff of your arrival and Cancel this pickup)
+
+.. |yourlists| image:: images/opac/yourlists.png
+				:alt: List of private lists in a patron's account on the OPAC
 
 .. |yoursummary| image:: images/opac/yoursummary.png
 				:alt: View of the account summary on the OPAC
@@ -2636,10 +2645,7 @@
 .. |image962| image:: images/opac/bibdetail/bibmoresearch.png
 .. |image963| image:: images/opac/bibdetail/bibsave.png
 .. |image964| image:: images/opac/bibdetail/bibviews.png
-.. |image965| image:: images/opac/nolists.png
-.. |image966| image:: images/opac/addtonewlist.png
 .. |image967| image:: images/opac/publiclistpermissions.png
-.. |image968| image:: images/opac/newlist.png
 .. |image969| image:: images/opac/addtolistcart.png
 .. |image970| image:: images/opac/chooselist.png
 .. |image971| image:: images/opac/listview.png

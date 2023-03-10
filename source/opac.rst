@@ -278,45 +278,52 @@ manual.
 .. _lists-opac-label:
 
 Lists
-~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Patrons can manage their own private lists by visiting the 'your lists'
-section of their account.
+Patrons can manage their own private lists by visiting the 'Lists' section of
+their account.
 
-|image965|
+|yourlists|
 
 .. _creating-lists-label:
 
 Creating lists
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Lists can also be created by choosing the 'New list' option in the 'Add
-to' menu on the search results
-
-|image966|
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To create a list the patron simply needs to click the 'New list' link
 and populate the form that appears
 
-|image967|
+|newlist|
 
-The only field required is the 'List name,' but the patron can also
-choose how they want the list sorted and if the list is public or
-private.
+-  List name: the patron must enter a list name, it is the only required field
 
--  A private list is managed by you and can be seen only by you
-   (depending on your permissions settings below)
+-  Sort this list by: the patron can choose how they want the list sorted (by
+   title, author, publication year, call number or date added to the list).
 
--  A public list can be seen by everybody, but managed only by you
-   (depending on your permissions settings below)
+-  Category: the patron can choose to keep this list private or make it public.
+   A public list will be visible to all OPAC users.
 
-    **Important**
+   .. Note::
+     
+      This field will only appear if the
+      :ref:`OpacAllowPublicListCreation <opacallowpubliclistcreation-label>`
+      system preference is set to 'Allow'. Otherwise all lists created by
+      patrons will be private.
 
-    If you aren't allowing patrons to create public lists with the
-    :ref:`OpacAllowPublicListCreation <OpacAllowPublicListCreation-label>`
-    preference then patrons will only be able to create private lists.
+-  Allow changes to content from: the patron can choose who will be able to add
+   or remove titles from the list.
+   
+   -  Nobody: nobody, including the patron themselves will be able to add or
+      remove titles.
 
-    |image968|
+   -  Owner only: only the patron who created the list will be able to 
+
+Lists can also be created by choosing the 'New list' option in the 'Add
+to' menu on the search results
+
+|addtonewlist|
+
+
 
 -  Finally decide what your permissions will be on the list. You can all
    or disallow:
