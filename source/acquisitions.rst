@@ -1800,13 +1800,20 @@ EDI process
 -------------------------------------------------------------------------------
 
 Previous sections explain all ordering options, this section pulls out
-the parts related to EDI or EDIFACT ordering to help those who are only
-using EDI for ordering.
+the parts related to EDI or EDIFACT ordering to help those who are using EDI for some or all of the ordering process.
+
+EDI allows order files to be sent between vendors and Koha.  When the files are processed the order information is loaded directly into Koha.
+
+The full workflow is outlined below. 
+
+|ediprocess|
 
 .. Note::
   
-   In order to use EDIFACT in Koha, the 
-   :ref:`EDIFACT system preference<edifact-syspref-label>` must be enabled.
+   Libraries do not have to automate the full process and not all vendors support all functions.  For example 
+   a library might use QUOTE and ORDER files but carry out manual invoicing/receipting.  Or a library may 
+   create the basket on Koha either manually or from a file of MARC records but send the order back 
+   to the vendor via an ORDER file.  Speak to your vendors to establish which functions they support.
 
 .. Warning::
 
@@ -1818,10 +1825,13 @@ using EDI for ordering.
 Setting up EDI in Koha
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+In order to use EDIFACT in Koha, the 
+   :ref:`EDIFACT system preference<edifact-syspref-label>` must be enabled.
+   
 Before you begin ordering using EDI you will need to take the following steps:
 
 -  Ask your vendor/bookseller/jobber for their 
-   :ref:`connection information <edi-questions-for-vendors-label>`
+   connection information. See :ref:`EDI questions for vendors <edi-questions-for-vendors-label>` below.
 
    -  It might also be beneficial to ask for a few sample EDIFACT files
       from the vendor
@@ -1839,22 +1849,23 @@ Before you begin ordering using EDI you will need to take the following steps:
       vendors here:
       https://github.com/bywatersolutions/koha-plugin-edifact-enhanced
 
--  :ref:`Enter the vendor/bookseller/jobber <add-a-vendor-label>` in
+-  :ref:`Create a vendor/bookseller/jobber record <add-a-vendor-label>` in
    Acquisitions
 
 -  Review your 
    :ref:`Acquisitions system preferences <acquisitions-system-preferences-label>`
 
-   -  Be sure to fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference with 
+   -  Fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference with 
       values for order files (see the 
-      :ref:`MARC order fields<marc-order-fields-edi-label>` section below)
+      :ref:`MARC order fields<marc-order-fields-edi-label>` section below) if your vendor will be 
+      sending you files of MARC records for you to import manually.  If the vendor will be sending
+      automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.
 
 -  Enter your :ref:`EDI Accounts<edi-accounts-label>`
 
 -  Enter your :ref:`Library EANs<library-eans-label>`
 
--  Turn on the :ref:`EDI cron <cron-edi-message-processing-label>` so that it 
-   can process files
+-  Turn on the :ref:`EDI cron <cron-edi-message-processing-label>` so that EDI files can be processed.
 
 .. _edi-questions-for-vendors-label:
 
@@ -1918,11 +1929,11 @@ section.
 -  Standard: Which standard is used by the vendor, this will change how the 
    EDI messages are interpreted
 
-  -  Options:
+   -  Options:
 
-     -  BiC
+      -  BiC
 
-     -  EDItEUR
+      -  EDItEUR
 
 -  Quotes enabled: (yes or no) Does this vendor support sending and
    receiving quotes via EDIFACT and do you want to send and receive
@@ -1974,6 +1985,11 @@ EAN. This will fill in the :ref:`Library EANs <library-eans-label>` setting.
 MARC order fields or grid ordering
 *******************************************************************************
 
+.. Note::
+  
+  This is only necessary if your vendor will be sending you files of MARC records for you to import via the :ref:`Stage MARC records for import <stage-marc-records-for-import-label>`
+   tool.   If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
+
 These values will fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference.
 
 -  price: MARC21 field that contains the item price
@@ -1996,9 +2012,16 @@ Ordering via EDI
 
 The first step in ordering using EDI happens on the book vendor's
 website. Each seller will use different language, but you will need to
-place your order on their site and then download the MARC order file.
-Some language that you might see included "basket", "order", "cart",
-and/or "MARC order." Once you have this MARC file downloaded to your
+place your order on their site.  Some language that you might see included "basket", "order", "cart",
+and/or "MARC order".  THe vendor will then either send you a file of MARC records to import into Koha OR 
+the vendor will send a QUOTE file if you have this enabled in your :ref:`EDI accounts<edi-accounts-label>` settings.
+
+.. _working-with-a-marc-file-label:
+
+Working with a MARC file
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Once you have this MARC file downloaded to your
 computer you will want to log in to Koha and continue the process there.
 
 In Acquisitions :ref:`create a basket <create-a-basket-label>` for the vendor
@@ -2013,24 +2036,31 @@ and quantity filled in then be sure to confirm that your
 Once you have added all of the items to the basket you can click the
 'Create EDIFACT order' button.
 
+.. Note::
+  
+  The 'Create EDIFACT order' button only displays is you have enabled the :ref:`EDIFACT system preference<edifact-syspref-label>`.
+
+You will be asked if you wish to create the EDI order and close the basket.
+
 .. _sending-the_edifact-order-label:
 
 Sending the EDIFACT order
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-This will generate a pending file in the 
+This will generate an ORDER file with the status 'Pending'in the 
 :ref:`EDIFACT messages <edifact-messages-label>` in Koha.
 
 The pending files will be processed by the 
-:ref:`EDI cron job <cron-edi-message-processing-label>` and sent to your vendor.
+:ref:`EDI cron job <cron-edi-message-processing-label>` and sent to your vendor and the status 
+in :ref:`EDIFACT messages <edifact-messages-label>` will be updated to 'Sent'.   
 
-.. _edi-ordering-with-quote-files-label:
+.. _working-with-a-quote-file-label:
 
-Ordering via EDI with quote files
+Working with a QUOTE file
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If you have Quote files enabled you can place the order on the bookseller's 
-website and a Quote file will be automatically generated and made available to 
+If you have QUOTE files enabled you can place the order on the bookseller's 
+website and a QUOTE file will be automatically generated and made available to 
 be collected and loaded to Koha. You will see the file listed in the 
 :ref:`EDIFACT messages <edifact-messages-label>` in Koha with a status of 
 'Received'. The basket will have been created and records and items added to 
@@ -2045,10 +2075,13 @@ for :ref:`Sending the EDIFACT order <sending-the_edifact-order-label>` above.
 EDI invoicing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-When the book vendor is done processing your files they will send an
-invoice via EDI as well. The :ref:`EDI cron job <cron-edi-message-processing-label>` will grab
-invoices and mark items found in the invoice as received and update your
-funds without any need for manual intervention.
+When the book vendor is done processing your files they can send an
+INVOICE file via EDI as well. The :ref:`EDI cron job <cron-edi-message-processing-label>` will grab
+invoice file, create an invoice on Koha and mark items found in the invoice as received and update your
+funds without any need for manual intervention.  As a final check the invoice can be reviewed and closed if all items have
+been receipted correctly.
+
+INVOICE files can be viewed in the :ref:`EDIFACT messages <edifact-messages-label>`.  Processed files have the status 'Received'.
 
 If you set the :ref:`EdifactInvoiceImport <EdifactInvoiceImport-label>` preference to 'Don't' you can load 
 invoice files manually.
