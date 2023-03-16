@@ -291,7 +291,7 @@ Creating lists
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To create a list the patron simply needs to click the 'New list' link
-and populate the form that appears
+and populate the form that appears.
 
 |newlist|
 
@@ -325,33 +325,18 @@ and populate the form that appears
       list is private, only the owner will have the ability to change the contents.
       And if the list is shared, the owner and sharers will have this ability.
       
-   -  Staff only: this option will only appear to 
+   -  Staff only: this option will only appear to staff members, to make the
+      list editable by all staff members.
 
 Lists can also be created by choosing the 'New list' option in the 'Add
 to' menu on the search results
 
 |addtonewlist|
 
-
-
--  Finally decide what your permissions will be on the list. You can all
-   or disallow:
-
-   -  anyone else to add entries
-
-   -  anyone to remove his own contributed entries
-
-      -  **Note**
-
-             The owner of a list is always allowed to add entries, but
-             needs permission to remove.
-
-   -  anyone to remove other contributed entries    
-
 .. _adding-titles-to-lists-label:
 
 Adding titles to lists
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Titles can be added to lists from the search results and/or from the
 bibliographic record. On the search results options to add items to the
