@@ -583,7 +583,7 @@ or 'Renew all'.
 The second option is to visit the 'Renew' page found under the
 Circulation menu.
 
-|image521|
+|circmodulecolumn1|
 
 And scan the barcodes of the items you would like to renew.
 
