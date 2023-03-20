@@ -365,34 +365,47 @@ change.
 
 .. _add-patron-images-label:
 
-Add patron images
-----------------------------------------
+Adding patron images
+-------------------------------------------------------------------------------
 
-If you would like you can add patron images to help identify patrons. To
-enable this feature you must first set the
-:ref:`patronimages <patronimages-label>` preference to 'Allow'.
+You can add patron pictures to help identify patrons. To enable this feature,
+you must first set the :ref:`patronimages <patronimages-label>` system
+preference to 'Allow'.
 
-If the preference is set to 'Allow' you will see a placeholder image
-under the patron's name and box to upload a patron image below the basic
-contact information.
+If the preference is set to 'Allow', you will see a placeholder image
+under the patron's name on the left of the screen.
 
-|image425|
+|patronimageempty|
 
-In the 'Upload patron image' box click 'Browse' to find the image on
-your computer and 'Upload' to load the image on to the patron record.
+Click the 'Add' button on the placeholder image.
 
-|image426|
+|addpatronimage|
 
-    **Important**
+You have the option of either uploading an existing picture from the computer
+or taking a picture with the webcam.
 
-    There is a limit of 100K on the size of the picture uploaded and it
-    is recommended that the image be 200x300 pixels, but smaller images
-    will work as well.
+To upload an existing image, click 'Browse' or 'Choose file' to find the image
+on your computer and click 'Upload' to load the image in the patron's file.
+
+.. Warning::
+
+   There is a limit of 100K on the size of the picture uploaded and it
+   is recommended that the image be 200x300 pixels, but smaller images
+   will work as well.
+
+To take a picture with the webcam, click the 'Take photo' button once the webcam
+is facing the patron. The system will take a picture and present it to you for
+review. If you are satisfied, click 'Upload'. If not, click 'Retake photo' to
+take a new picture. You can also download the picture by clicking 'Download
+photo'.
+
+To add patron images in bulk, use the
+:ref:`Upload patron images <upload-patron-images-label>` tool.
 
 .. _editing-patrons-label:
 
 Editing patrons
-----------------------------------
+-------------------------------------------------------------------------------
 
 Patrons in Koha can be edited using one of many edit buttons.
 
@@ -401,97 +414,139 @@ Patrons in Koha can be edited using one of many edit buttons.
 
    |patronedit|
 
--  Patron passwords are not recoverable. The stars show on the patron
-   detail next to the password label are always there even if a password
-   isn't set. If a patron forgets their password the only option is to
-   reset their password. To change the patron's password, click the
-   'Change password' button.
-
-   |image428|
-
-   -  Koha cannot display existing passwords as they are encrypted in the
-      database. Leave the field blank to leave password unchanged.
-
-   -  This form can automatically generate a random password if you
-      click the link labeled "Click to fill with a randomly generated
-      suggestion. Passwords will be displayed as text."
-
-   -  Changing the password through this form will also update the password
-      expiry date, as set in the :ref:`patron category<patron-categories-label>`.
-
-   -  If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
-      preference is enabled, the patron will receive a notification indicating
-      their password was changed.
-
-      The content of this email can be customized with the
-      :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter
-      is PASSWORD\_CHANGE.
-
--  Only staff members with 'superlibrarian' permissions can see and change the
-   password expiry date manually. This date can be changed by clicking the 'Edit'
-   button at the top of the patron's record, or the 'Edit' button next to the
-   'Library use' section.
-
 -  To edit a specific section of the patron record (for example the
    'Library use' section) click the 'Edit' button beside the section.
 
-   |image429|
+   |libraryusesection|
 
--  A patron image can be added by browsing for the image on your machine
-   from the 'Manage patron image' section.
+Edit the patron's file and click 'Save'.
 
-   |image430|
+.. _patron-password-label:
 
-   -  This form will not appear if you have the
-      :ref:`patronimages <patronimages-label>` system preference to not allow
-      patron images.
+Modifying patron passwords
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-   -  To add patron images in bulk, use the :ref:`Upload patron
-      images <upload-patron-images-label>` tool.
+Patron passwords are not recoverable.
 
--  Patrons can also be blocked from checking items out by setting Patron
-   flags
+The stars on the patron details page next to the password label are always there
+even if a password isn't set.
 
-   |image431|
+If a patron forgets their password, the only option is to reset their password.
 
-   -  If you would like your circulation staff to confirm a patron's
-      address before checking items out to the patron, you can see the
-      'Gone no address' flag
+This can be done from the staff interface. To change the patron's password,
+click the 'Change password' button.
 
-      |image432|
+|patronpassword|
 
-   -  If the patron reports that they have lost their card you can set
-      the 'Lost card' flag to prevent someone else from using that card
-      to check items out
+-  Koha cannot display existing passwords as they are encrypted in the database.
+   Leave the field blank to leave password unchanged.
 
-      |image433|
+-  This form can automatically generate a random password if you click the link
+   labeled "Click to fill with a randomly generated suggestion. Passwords will
+   be displayed as text."
 
-   -  If you would like to bar a patron from the library you can add a
-      manual restriction
+Changing the password through this form will also update the password expiry
+date, as set in the :ref:`patron category<patron-categories-label>`.
 
-      |image434|
+If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
+preference is enabled, the patron will receive a notification indicating their
+password was changed.
 
-      -  **Note**
+.. Note::
 
-             This flag can automatically be set with the :ref:`Overdue/notice
-             status triggers <overdue-notice/status-triggers-label>`
+   The content of this email can be customized with the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter
+   is PASSWORD\_CHANGE.
 
-   -  If you enter in a date and/or note related to the restriction you
-      will see that in the restricted message as well
+If the :ref:`OpacResetPassword <opacresetpassword-label>` system preference is
+enabled, or if the :ref:`patron category <patron-categories-label>` allows it,
+you can also send a password reset email to the patron by clicking on 'More' and
+choosing 'Send password reset'.
 
-      |image435|
+|moremenu|
 
--  Children patrons do not become adults automatically in Koha unless
-   you have the :ref:`Update patron categories <cron-update-patron-categories-label>` cron job running. To
-   upgrade a child patron to and adult patron category manually go to
-   the 'More' menu and choose 'Update child to adult patron'
+This will send a password reset email to the patron, similar to the one sent if
+they click on the :ref:`'Forgot your password?' <resetting-your-password-label>`
+link on the OPAC. However, the reset link is set to expire after 5 days rather
+than 2 days when it is sent this way.
 
-   |image436|
+.. Note::
 
-   -  You will then be presented with a pop up window asking which one
-      of your adult patron categories this Child should be updated to
+   The content of the email can be customized with the
+   :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the
+   letter is STAFF\_PASSWORD\_RESET.
 
-      |image437|
+Only staff members with 'superlibrarian' permissions can see and change the
+password expiry date manually. This date can be changed by clicking the 'Edit'
+button at the top of the patron's record, or the 'Edit' button next to the
+'Library use' section.
+
+.. _add-patron-flags-label:
+
+Adding patron flags
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+:ref:`Restrictions <patron-restrictions-label>` are used to prevent patrons from
+checking out.
+
+Patrons can also be blocked from checking items out by setting patron flags.
+
+|patronflags|
+
+If you would like your circulation staff to confirm a patron's address before
+checking items out to the patron, set the 'Gone no address' flag. This will
+create a warning when checking out.
+
+|addresswarning|
+
+If the patron reports that they have lost their card you can set the 'Lost card'
+flag to prevent someone else from using that card to check items out.
+
+|lostcardwarning|
+
+If you would like to bar a patron from the library you can add a manual
+restriction.
+
+|addpatronrestriction|
+
+.. Note::
+
+   This is the same as the :ref:`restrictions tab <patron-restrictions-label>`
+   at the bottom of the patrons details page.
+
+.. Note::
+
+   A patron can automatically be restricted with the
+   :ref:`Overdue/notice status triggers <overdue-notice/status-triggers-label>`
+
+If you enter in a date and/or note related to the restriction, you will see that
+in the restricted message as well.
+
+|patronrestrictions-checkout|
+
+.. _change-child-to-adult-label:
+
+Changing children to adults
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Children patrons do not become adults automatically in Koha unless the
+:ref:`update patron categories <cron-update-patron-categories-label>` cron job
+is running.
+
+To upgrade a child patron to and adult patron category manually go to the 'More'
+menu and choose 'Update child to adult patron'.
+
+|moremenu|
+
+You will then be presented with a pop up window asking which one of your adult
+patron categories this child should be updated to.
+
+|chooseadultcategory|
+
+.. Note::
+
+   This list shows the :ref:`patron categories <patron-categories-label>` that
+   have the category type 'adult'.
 
 .. _renew-patron-account-label:
 
@@ -1719,6 +1774,9 @@ In that case, returning an overdue document will trigger a suspension restrictio
 Patrons may also be restricted if you have issued a
 :ref:`discharge <patron-discharges-label>` for them. Once the discharge is
 validated, the patron is automatically restricted.
+
+Patrons can also be restricted by
+:ref:`setting flags in their accounts <add-patron-flags-label>`.
 
 Restrictions on a patron record will block checkouts. In fact,
 a message will appear in red when going to the checkout page.
@@ -3244,7 +3302,7 @@ patron's online account in the OPAC.
 In the staff interface, OPAC notes will be in the 'Library use' section of the 
 patron's file.
 
-|image429|
+|libraryusesection|
 
 .. _opac-messages-label:
 

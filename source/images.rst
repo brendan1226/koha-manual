@@ -1118,6 +1118,9 @@
 .. |addedtobundle| image:: images/circ/bundles/addedtobundle.png
 				:alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Success: Added' followed by a barcode
 
+.. |addresswarning| image:: images/circ/addresswarning.png
+				:alt: Warning message 'Cannot check out! Attention Address: Patron's address flagged as in doubt'
+
 .. |addtobundle| image:: images/circ/bundles/addtobundle.png
 				:alt: 'Add to bundle' pop-up, with a field to enter a barcode
 
@@ -1292,6 +1295,9 @@
 .. |leader| image:: images/circ/bundles/leader.png
 				:alt: The leader cataloging form, the values are the default ones except for position 7 Bibliographic level, which is set to c - Collection
 
+.. |lostcardwarning| image:: images/circ/lostcardwarning.png
+				:alt: Warning message 'Cannot check out! Attention Lost: Patron's card is flagged as lost'
+
 .. |lowestpriority| image:: images/circ/lowestpriority.png
 				:alt: In the list of existing holds on a record, the last hold in the list has the lowest priority activated.
 
@@ -1342,6 +1348,9 @@
 
 .. |patrontabs| image:: images/circ/bundles/patrontabs.png
 				:alt: Tabs at the bottom of a patron's file in the staff interface: 0 Checkouts, 0 Holds, Claims 0 / 1, Restrictions
+
+.. |patronrestrictions-checkout| image:: images/circ/patronrestrictions-checkout.png
+				:alt: Warning message 'Cannot check out! Attention Restricted: Patron's account is restricted until 2023-04-17 with the explanation: Vandalism' there are two action buttons 'View restrictions' and 'Override restriction temporarily'
 
 .. |pickup-slots| image:: images/circ/curbsidepickups/pickup-slots.png
 				:alt: Curbside pickup management page, the Schedule pickup tab is selected, a patron and a date have been entered, all the possible time slots are displayed, in 10-minute intervals, most have (0) underneath the time, some have (1) or (2), one has (3) and is displayed in red
@@ -1687,8 +1696,14 @@
 .. |addmainaddress| image:: images/patrons/addmainaddress.png
 				:alt: Main address section of the add new patron form
 
+.. |addpatronimage| image:: images/patrons/addpatronimage.png
+				:alt: Patron photo pop-up modal, with option to upload a photo from the computer or take a picture with the webcam
+
 .. |addpatronmsg| image:: images/patrons/addpatronmsg.png
 				:alt: 'Patron messaging preferences' section of the patron form
+
+.. |addpatronrestriction| image:: images/patrons/addpatronrestriction.png
+				:alt: Patron restrictions section of the patron form, with the manual restriction sub-form open
 
 .. |addrestriction| image:: images/patrons/addrestriction.png
 				:alt: Form to add a restriction on the patron's file
@@ -1702,6 +1717,9 @@
 .. |changetogive| image:: images/patrons/changetogive.png
 				:alt: Pop-up window saying 'The amount collected is more than the outstanding charge The amount collected from the patron is higher than the amount to be paid. The change to give is 2.25. Confirm this payment?' with Yes and No buttons
 
+.. |chooseadultcategory| image:: images/patrons/chooseadultcategory.png
+				:alt: Pop up window with choice of adult type patron categories
+
 .. |circnote| image:: images/patrons/circnote.png
 				:alt: Circulation note appearing in red to the right of the checkout box
 
@@ -1713,6 +1731,9 @@
 
 .. |holdssummary| image:: images/patrons/holdssummary.png
 				:alt: Table of patron's current holds
+
+.. |libraryusesection| image:: images/patrons/libraryusesection.png
+				:alt: 'Library use' section of the patron's file, with an 'Edit' button in the top right of the section
 
 .. |makepayment| image:: images/patrons/makepayment.png
 				:alt: Make a payment tab in the patron's accounting section
@@ -1738,6 +1759,9 @@
 .. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
 				:alt: The compare screen shows both patron files next to each other with differences highlighted
 
+.. |moremenu| image:: images/patrons/moremenu.png
+				:alt: The More menu open, options are: Renew patron, Set permissions, Send welcome email, Send password reset, Delete, Update child to adult patron, Export today's checked in barcodes
+
 .. |myaccount| image:: images/patrons/myaccount.png
 				:alt: The user menu at the top of the page in the staff interface, the cursor is on the 'My account' option.
 
@@ -1753,8 +1777,17 @@
 .. |patronedit| image:: images/patrons/patronedit.png
 				:alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
 
+.. |patronflags| image:: images/patrons/patronflags.png
+				:alt: Patron account flags section of the patron form
+
 .. |patronidentity| image:: images/patrons/patronidentity.png
 				:alt: 'Patron identity' section of the patron form
+
+.. |patronimageempty| image:: images/patrons/patronimageempty.png
+				:alt: Top of the patron details page, on the left is the patron information with an empty patron image
+
+.. |patronpassword| image:: images/patrons/patronpassword.png
+				:alt: 'Change username and/or password' form
 
 .. |patronrecalls| image:: images/patrons/patronrecalls.png
 				:alt: The Recalls tab in a patron's detail page shows all the recalls placed by this patron
@@ -1764,9 +1797,6 @@
 
 .. |patronrestrictions| image:: images/patrons/patronrestrictions.png
 				:alt: List of restrictions currently on the patron's file, with the type of restriction, the comment, the expiration date and the date it was added
-
-.. |patronrestrictions-checkout| image:: images/patrons/patronrestrictions-checkout.png
-				:alt: Checkout is blocked for this patron because the patron is restricted
 
 .. |patronrestrictions-none| image:: images/patrons/patronrestrictions-none.png
 				:alt: Restrictions tab of the patron's file says "Patron is currently unrestricted" and there is an option to add a manual restriction
@@ -2377,19 +2407,6 @@
 .. |image421| image:: images/patrons/newinhouse.png
 .. |image423| image:: images/patrons/duplicatedpatron.png
 .. |image424| image:: images/patrons/duplicatedpatronfinal.png
-.. |image425| image:: images/patrons/addpatronimage.png
-.. |image426| image:: images/patrons/patronimage.png
-.. |image428| image:: images/patrons/patronpassword.png
-.. |image429| image:: images/patrons/patroneditsection.png
-				:alt: 'Library use' section of the patron's file
-.. |image430| image:: images/patrons/patronaddimage.png
-.. |image431| image:: images/patrons/patronflags.png
-.. |image432| image:: images/patrons/patronaddress.png
-.. |image433| image:: images/patrons/patroncardlost.png
-.. |image434| image:: images/patrons/addpatronrestriction.png
-.. |image435| image:: images/patrons/restricteduntil.png
-.. |image436| image:: images/patrons/updatetoadult.png
-.. |image437| image:: images/patrons/choosadulttype.png
 .. |image438| image:: images/patrons/pendingpatronrequest.png
 .. |image439| image:: images/patrons/managepatronupdates.png
 .. |image440| image:: images/patrons/editpatronpermissions.png
@@ -2426,8 +2443,6 @@
 .. |image499| image:: images/circ/fineswarning.png
 .. |image500| image:: images/circ/debarwarning.png
 .. |image501| image:: images/circ/overridetemporarily.png
-.. |image502| image:: images/circ/addresswarning.png
-.. |image503| image:: images/circ/lostcardwarning.png
 .. |image504| image:: images/circ/warnings/patrondebt.png
 .. |image505| image:: images/circ/warnings/onhold.png
 .. |image506| image:: images/circ/warnings/holdwaiting.png

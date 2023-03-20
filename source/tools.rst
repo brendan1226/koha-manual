@@ -1231,10 +1231,19 @@ Here are some of what those notices do:
 
 -  SR\_SLIP
 
-   -  Used to notify library staff of a particular branch of items that should be
-      transferred to another branch in the context of :ref:`stock rotation <stock-rotation-label>`
+   -  Used to notify library staff from a particular library branch of items
+      that should be transferred to another library in the context of
+      :ref:`stock rotation <stock-rotation-label>`.
 
-   -  Requires the :ref:`stockrotation.pl <cron-stockrotation-label>`
+   -  Requires the :ref:`stockrotation.pl <cron-stockrotation-label>` cron job.
+
+-  STAFF\_PASSWORD\_RESET
+
+   -  This notice is sent when a staff member sends a
+      :ref:`password reset email <patron-password-label>` to a patron.
+
+   -  The password reset feature is controlled by the
+      :ref:`OpacResetPassword <opacresetpassword-label>` system preference.
 
 -  TO\_PROCESS
 

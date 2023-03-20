@@ -1109,7 +1109,7 @@ it is not already awaiting pickup.
 Patron flags
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have `flagged your patron's account <#patronflags>`__ they may
+If you have :ref:`flagged your patron's account <add-patron-flags-label>` they may
 see one of the following error messages at the top of their account.
 
 -  Card marked as lost

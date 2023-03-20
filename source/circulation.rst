@@ -358,7 +358,7 @@ notifying the librarian of why the patron cannot check items out.
    |image500|
 
    -  This can be set by the librarian editing a patron record and
-      adding a `restriction <#patronflags>`__ or by the :ref:`Overdue/Notice
+      adding a :ref:`restriction <patron-restrictions-label>` or by the :ref:`Overdue/Notice
       Status Triggers <overdue-notice/status-triggers-label>`
 
    -  If the staff member has the right permission they can override the
@@ -368,17 +368,17 @@ notifying the librarian of why the patron cannot check items out.
 
 -  Patron needs to confirm their address
 
-   |image502|
+   |addresswarning|
 
-   -  This can be set by the librarian editing a patron record and
-      adding a `flag <#patronflags>`__
+   -  This can be set by the staff editing a patron record and
+      :ref:`adding a flag <add-patron-flags-label>`.
 
 -  Patrons has lost their library card
 
-   |image503|
+   |lostcardwarning|
 
-   -  This can be set by the librarian editing a patron record and
-      adding a `flag <#patronflags>`__
+   -  This can be set by the staff editing a patron record and
+      :ref:`adding a flag <add-patron-flags-label>`.
 
 .. _check-out-warnings-label:
 
@@ -2487,7 +2487,7 @@ Then, click on 'Place request'.
 From the OPAC, patrons can place requests themselves either from the
 results list
 
-|opacsearchresultsingle|
+|opacsearchresults|
 
 or by going to the detailed record.
 
