@@ -266,14 +266,16 @@ the Marc or the ISBD you can click the tabs across the top of the record
 .. _lists-and-cart-opac-label:
 
 Lists and the cart
----------------------------------
+-------------------------------------------------------------------------------
 
-A cart is a temporary holding place for records you're interested in
-finding during this session. That means that once you log out of the
-OPAC or close the browser you lose the items in your cart. A list is a
-more permanent location for saving items. To learn more about lists,
-check the `Lists in the staff client <#stafflists>`__ chapter of this
-manual.
+A cart is a temporary holding place for records you're interested in finding
+during this session. That means that once you log out of the OPAC or close the
+browser you lose the items in your cart.
+
+A list is a more permanent location for saving items.
+
+To learn more about lists, check the :ref:`Lists and cart <lists-and-cart-label>`
+chapter of this manual, which deal with these features in the staff interface.
 
 .. _lists-opac-label:
 
@@ -338,11 +340,17 @@ to' menu on the search results
 Adding titles to lists
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Titles can be added to lists from the search results and/or from the
-bibliographic record. On the search results options to add items to the
-list appear below each result and across the top of the results page
+Titles can be added to lists from the search results or from the
+bibliographic record.
 
-|image969|
+In the search results, the option to add items to the list appear below each
+result ('Save to lists' button)
+
+|opacsearchresultsingle|
+
+and across the top of the results page, next to 'Select titles to: Add to...'
+
+|opacsearchresults|
 
 To add a single title to a list, click the 'Save to lists' option and
 then choose the list you'd like to add the title to. To add multiple
@@ -350,24 +358,35 @@ titles to a list check the boxes on the left of the titles you want to
 add and then choose the list you want to add the titles to from the 'Add
 too' pull down at the top of the screen.
 
+From the bibliographic record, the option to save the title to a list is in the
+menu on the right.
+
+|opacrecorddetails|
+
+Titles can also be added to a list from the :ref:`cart <cart-opac-label>`.
+
 .. _viewing-lists-contents-label:
 
 Viewing lists contents
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To view the contents of a list, click on the list name under the 'Lists'
 button.
 
-|image970|
+|chooselist|
 
 The contents of the list will look similar to your search results pages
 except that there will be different menu options across the top of the
 list.
 
-|image971|
+|listview|
 
 To the right of the list title there is an RSS icon that will allow you
 to subscribe to updates to the list.
+
+.. Note::
+
+   The RSS icon only appears on public lists.
 
 Using the menu options above the list you can place multiple items on
 hold, download the list contents, email the list or print the list out.
@@ -381,127 +400,167 @@ hold, download the list contents, email the list or print the list out.
 -  To email the list contents to someone, click the 'Send list' link and
    enter in your email details in the form that pops up
 
-   |image972|
+   |emailist|
 
 -  To print the contents of your list out click the 'Print list' link
 
 .. _managing-lists-label:
 
 Managing lists
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Once the list is saved patrons can begin adding items to it. From the
-'your lists' tab on the patron record the patron can edit and delete the
-lists they have created by clicking the appropriate link to the right of
-the list name.
+Once the list is saved, patrons can begin
+:ref:`adding items to it <adding-titles-to-lists-label>`. From the
+:ref:`'Lists' tab <your-lists-label>` in their account, the patron can edit
+and delete the lists they have created by clicking the appropriate button to the
+right of the list name.
 
-|image973|
+|yourlists|
 
-To edit the list's title or sorting patrons click the 'Edit' link to the
+To edit the list's title or sorting patrons click the 'Edit' button to the
 right of the list description.
 
-|image974|
+|editlist|
 
 When clicking 'Delete' next to a list you will be asked to confirm that
 you want to delete the list.
 
-|image975|
+|deletelist|
 
-The list will not be deleted until the 'Confirm' button is clicked to
-the right of the list you'd like to delete.
+If the :ref:`OpacAllowSharingPrivateLists <OpacAllowSharingPrivateLists-label>`
+system preference is set to 'Allow', patrons will see the 'Share' button on the
+list of lists and the 'Share list' button at the top of each individual list.
+Clicking this will ask you to enter the email address of a patron.
 
-If the library is allowing you to share private lists with the
-:ref:`OpacAllowSharingPrivateLists <OpacAllowSharingPrivateLists-label>`
-preference then you will see the 'Share' link on your list of lists and
-the 'Share list' link at the top of each individual list. Clicking this
-will ask you to enter the email address of a patron.
-
-|image1298|
+|sharelist|
 
 Once the email address is entered Koha will present you with a
 confirmation message
 
-|image976|
+|shareconfirmation|
 
 and will send a message to that patron.
+
+Once the other patron accepts the shared list, the sharing patron will receive
+a confirmation.
+
+.. Note::
+
+   The message sent to share the list is SHARE\_INVITE and the message sent
+   to the sharing patron to confirm the other patron has accepted the share is
+   SHARE\_ACCEPT. Both messages are customizable in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
+enabled, patrons will have the possibility of
+:ref:`adding tags to titles <opac-tagging-label>` from the list view.
 
 .. _cart-opac-label:
 
 Cart
-~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _adding-titles-to-the-cart-label:
 
 Adding titles to the cart
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Titles can be added to the cart from the search results and/or from the
-bibliographic record. On the search results options to add items to the
-cart appear below each result and across the top of the results page
+Titles can be added to the cart from the search results or from the
+bibliographic record.
 
-|image977|
+In the search results, the option to add items to the cart appear below each
+result ('Add to cart' button)
 
-Clicking the 'Add to cart' button will add the one title to your cart.
+|opacsearchresultsingle|
+
+and across the top of the results page, next to 'Select titles to: Add to...'
+
+|opacsearchresults|
+
+Clicking the 'Add to cart' button under a single result will add the one title
+to your cart.
+
 To add multiple titles at once, check the box to the left of each result
 and then choose 'Cart' from the 'Add to' pull down at the top of the
 screen. Once titles are added to the cart you will be presented with a
-confirmation
+confirmation at the top of the page.
 
-|image978|
+|addedtocart|
 
 From the results you will see which items are in your cart and will be
 able to remove those items by clicking '(remove)'.
 
-|image1299|
+|iteminyourcart|
+
+From the bibliographic record, the option to add the title to the cart is in the
+menu on the right.
+
+|opacrecorddetails|
 
 .. _managing-the-cart-label:
 
 Managing the cart
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Once you have titles in your cart you can manage the contents by
+Once there are titles in the cart, you can manage the contents by
 clicking on the 'Cart' button usually found at the top of the screen.
 Your cart will open in a new window.
 
-|image979|
+|cartcontents|
 
 From this window you are presented with several options. Across the top
 of the cart are several buttons.
 
-First is the 'More details' button. Clicking this will show you
-additional information about the titles in your cart (ISBNs, subjects,
-publisher info, notes and more).
+-  More details: clicking this will show additional information about the titles
+   in the cart (ISBNs, subjects, publisher info, notes and more).
 
-|image1300|
+   |cartmoredetails|
 
-Next is the option to send the contents of your cart to an email
-address. This is handy if you want to send the resources you found at
-the library to your home email account to refer to later or to send to a
-patron researching a specific topic. Clicking this link will open up a
-new window that asks for the email address and message to send.
+   When clicked, tThe 'More details' button will become 'Brief display'.
+   Clicking this will return to the default display in table form of the title,
+   author, copyright date and item location and status.
 
-|image980|
+-  Send: the option to send the contents of the cart to an email address.
+   This is handy if you want to send the resources you found at the library to
+   your home email account to refer to later or to send to a patron researching
+   a specific topic. Clicking this link will open up a new window that asks for
+   the email address and message to send.
 
-    **Important**
+   |emailcart|
 
-    The cart can only be emailed by logged in users. This will prevent
-    your cart email function from being used for spamming.
+   .. Warning::
 
-In addition to sending your cart you can download the contents of your
-cart in several pre-defined formats or using a :ref:`CSV
-profile <csv-profiles-label>` that you defined in the tools module.
+      The cart can only be emailed by logged in users. This will prevent the
+      cart email function from being used for spamming.
 
-|image981|
+-  Download: you can download the contents of the cart in several pre-defined
+   formats or using a :ref:`CSV profile <csv-profiles-label>` that you defined
+   in the tools module.
 
-Finally you can print out the contents of your cart by choosing the
-'Print' link.
+   |downloadcart|
 
-In addition to the various different ways to save the contents of your
-cart, there are ways to add value to the data in your cart. By selecting
-one or more titles from the cart you can add them to a list (click 'Add
-to a list'), place hold(s) (click 'Place hold'), or tag them (click
-'Tag'). All of these operations follow the same procedure as they do
-when performing them in the OPAC.
+-  Empty and close: this will empty the cart and close the window.
+
+-  Hide window: this will close the window, but the cart will not be emptied.
+
+-  Print: this will print out the contents of the cart.
+
+In addition to the various different ways to save the contents of the
+cart, there are ways to add value to the data in your cart.
+
+Select one or more titles from the cart and choose one of the options:
+
+-  Remove: this will remove the selected titles from the cart.
+
+-  Add to a list: this will add the selected titles to a
+   :ref:`list <adding-titles-to-lists-label>`
+
+-  Place hold: this will :ref:`place a hold <placing-holds-label>` on all
+   selected titles
+
+-  Tag: if the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system
+   preference is enabled, patrons will be able to
+   :ref:`add tags to selected titles <opac-tagging-label>`.
 
 .. _placing-holds-label:
 
@@ -653,34 +712,48 @@ Enhanced content
 .. _opac-tagging-label:
 
 Tagging
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Depending on your settings for the :ref:`TagsEnabled <TagsEnabled-label>`,
+Depending on the settings for the :ref:`TagsEnabled <TagsEnabled-label>`,
 :ref:`TagsInputOnList <TagsInputOnList-label>` and
-:ref:`TagsInputOnDetail <TagsInputOnDetail-label>` preferences you may be able
-to add tags to bibliographic records from the search results and/or
-bibliographic records. If you are allowing patrons to add tags from the
-search results screen you will see an input box below each result and a
-'Tag' option at the top of the screen.
+:ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preferences, patrons
+may be able to add tags to bibliographic records from the search results and/or
+from the bibliographic records' detail page.
 
-|image988|
+If you are allowing patrons to add tags from the search results list (see
+:ref:`TagsInputOnDetail <TagsInputOnDetail-label>`), patron will see an 'Add
+tag' button below each result and a 'Tag' option at the top of the screen.
 
-To add a tag to one item, type the tabs (separated by commas) in the
-'New tag' box and click 'Add'. You will be presented with a confirmation
-of your tags being added.
+|opacsearchresults|
 
-|image989|
+To add a tag to one item, click 'Add tag', type the tag or tags (separated by
+commas) in the 'New tag' box and click 'Add'. You will be presented with a
+confirmation of your tags being added.
+
+|tagsadded-results|
 
 From the results you can also tag items in bulk by clicking the
 checkboxes on the left and then clicking the 'Tag' button at the top.
 After clicking the button it will change into an input box for you to
 add tags to all of the items you have selected.
 
-|image990|
+|tagaddmultiple-results|
 
-Emojis can also be included using the emoji picker when adding tags
+If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
+enabled, patrons will also have the possibility to add tags from a
+:ref:`list <lists-opac-label>` and from the :ref:`cart <cart-opac-label>`.
 
-|image1341|
+If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
+enabled, patrons will have the possibility of adding tags from the record detail
+page by clicking the 'Add tag(s)' link. The link will be replaced by an input
+box.
+
+|tagadd-detail|
+
+Emojis can also be included using the emoji picker when adding tags from the
+record detail page.
+
+|emojipicker|
 
 .. _opac-comments-label:
 
@@ -1360,15 +1433,16 @@ an option to choose 'Preferred language for notices' with a dropdown list of ava
 
 .. _your-lists-label:
 
-Your lists
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Lists
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If your library has the :ref:`virtualshelves <virtualshelves-label>`
-set to 'Allow' they will see the 'your lists' tab. From here your
-patrons can review public lists and create or edit their own private
-lists.
+If the :ref:`virtualshelves <virtualshelves-label>` system preference is set
+to 'Allow', patron will see a 'Lists' tab.
 
-|image1030|
+From here, patrons can view public lists and
+:ref:`create or edit their own private lists <creating-lists-label>`.
+
+|yourlists|
 
 .. _ask-for-a-discharge-label:
 

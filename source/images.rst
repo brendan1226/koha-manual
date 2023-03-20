@@ -1433,6 +1433,9 @@
 
 .. OPAC
 
+.. |addedtocart| image:: images/opac/addedtocart.png
+				:alt: At the top of the page in the OPAC, next to the cart, a pop up message says '2 item(s) added to your cart' and there is a small 2 next to the cart
+
 .. |addtonewlist| image:: images/opac/addtonewlist.png
 				:alt: In search results in the OPAC, With selected results dropdown menu is open and the mouse cursor is on the New list option
 
@@ -1448,17 +1451,47 @@
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
 				:alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
 
+.. |cartcontents| image:: images/opac/cartcontents.png
+				:alt: Content of the cart
+
+.. |cartmoredetails| image:: images/opac/cartmoredetails.png
+				:alt: Content of the cart, expanded. Shown is the title, author, subjects, copyright date, notes, url and item location and status of the first title in the cart.
+
 .. |checkoutnote| image:: images/opac/checkoutnote.png
 				:alt: Window for the patron to report a problem about on of their checkouts
 
+.. |chooselist| image:: images/opac/chooselist.png
+				:alt: Main page of the OPAC, the mouse cursor is on the Lists button at the top and the list of lists is open
+
 .. |curbsidepickuptimeslots| image:: images/opac/curbsidepickuptimeslots.png
 				:alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, a library is chosen in the library drop-down, a date is selected in the date field, all the time slots for that day are displayed and one is chosen in green, one is greyed out
+
+.. |deletelist| image:: images/opac/deletelist.png
+				:alt: Confirmation message when deleting a list: Are you sure you want to delete this list? Followed by the name of the list and the number of items in the list. The options are Yes, delete and No, do not delete.
+
+.. |downloadcart| image:: images/opac/downloadcart.png
+				:alt: Options to download the contents of the cart: BibTeX, ISBD, MARC, RIS and custom CSV profiles
+
+.. |editlist| image:: images/opac/editlist.png
+				:alt: Edit list form
+
+.. |emailcart| image:: images/opac/emailcart.png
+				:alt: 'Sending your cart' form
+
+.. |emailist| image:: images/opac/emailist.png
+				:alt: 'Sending your list' form
+
+.. |emojipicker| image:: images/opac/emojipicker.png
+				:alt: The smiling face emoji in the input box is activated and a list of emojis is open underneath
 
 .. |forgotpwlink| image:: images/opac/forgotpwlink.png
 				:alt: Under the login fields, there is a 'Forgot your password' link
 
 .. |frozenaccount| image:: images/opac/frozenaccount.png
 				:alt: Message in the patron's account that says 'Please note: Your account has been frozen. Comment: Vandalism in study room 3 End date: 08/15/2022 Usually the reason for freezing an account is old overdues or damage fees. If your account shows to be clear, please contact the library. Go to your account page'
+
+.. |iteminyourcart| image:: images/opac/iteminyourcart.png
+				:alt: A single search result in the OPAC, the option 'Add to cart' is replaced by 'In your cart (remove)'
 
 .. |librariespage| image:: images/opac/librariespage.png
 				:alt: Libraries page in the opac
@@ -1471,6 +1504,9 @@
 
 .. |librarypage| image:: images/opac/librarypage.png
 				:alt: Library-specific page for a Test library, showing the address lines, city, state, zip/postal code, country, phone, fax, website, and OpacLibraryInfo HTML customization
+
+.. |listview| image:: images/opac/listview.png
+				:alt: Contents of a list
 
 .. |maxoutstanding| image:: images/opac/maxoutstanding.png
 				:alt: Warning message saying Please note Your account has outstanding fees & charges of 12.50. Holds are blocked because your fine balance is over the limit.
@@ -1517,11 +1553,8 @@
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
 				:alt: Bibliographic record details page in the OPAC
 
-.. |opacresults| image:: images/opac/opacresults.png
-				:alt: Results list in the OPAC
-
 .. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
-				:alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
+				:alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, request article option, add tags, save to lists option and add to cart option, and a cover image on the far right
 
 .. |opacsearchresults| image:: images/opac/opacsearchresults.png
 				:alt: Search results list in the OPAC, facets are on the left
@@ -1565,6 +1598,12 @@
 .. |searchboxopac| image:: images/opac/searchboxopac.png
 				:alt: Library catalog search box at the top of the page in the OPAC
 
+.. |shareconfirmation| image:: images/opac/shareconfirmation.png
+				:alt: Share confirmation message: An invitation to share list Shakespeare will be sent shortly to email address of the other patron. You will receive an email notification if someone accepts your share before it expires.
+
+.. |sharelist| image:: images/opac/sharelist.png
+				:alt: Share a list with another patron form
+
 .. |sortingresults| image:: images/opac/sortingresults.png
 				:alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
 
@@ -1582,6 +1621,15 @@
 
 .. |suspenduntil| image:: images/opac/suspenduntil.png
 				:alt: Suspend hold pop up modal asking until which date to suspend the hold (clear date to suspend indefinitely) and to confirm the suspension
+
+.. |tagaddmultiple-results| image:: images/opac/tagaddmultiple-results.png
+				:alt: List of search results on the OPAC, several titles are selected, the 'Tag' button at the top has been replaced by an input box name 'New tag' with and 'Add' button and a '(done)' link
+
+.. |tagadd-detail| image:: images/opac/tagadd-detail.png
+				:alt: Bibliographic record details page in the OPAC, the 'Add tag(s)' link has been replaced by an input field name 'New tag(s), separated by a comma', inside the input field on the right is a smiling face emoji (emoji picker), followed 'Add' button and a '(done)' link
+
+.. |tagsadded-results| image:: images/opac/tagsadded-results.png
+				:alt: A single search result in the OPAC, under the 'Add tag' button is an input box 'New tag(s), separated by a comma' with and 'Add' button and a '(done)' link
 
 .. |yourcheckouthistory| image:: images/opac/yourcheckouthistory.png
 				:alt: View of the patron's checkout history on the OPAC
@@ -2118,7 +2166,6 @@
 .. |image55| image:: images/admin/globalprefs/novelisttab.png
 .. |image56| image:: images/admin/globalprefs/novelistside.png
 .. |image57| image:: images/admin/globalprefs/Overdrive.png
-.. |image58| image:: images/admin/globalprefs/TagsInputOnList.png
 .. |image59| image:: images/admin/globalprefs/TagsInputOnDetail.png
 .. |image60| image:: images/admin/globalprefs/alphabet.png
 .. |image61| image:: images/admin/globalprefs/opaclanguagesdisplay.png
@@ -2646,27 +2693,11 @@
 .. |image963| image:: images/opac/bibdetail/bibsave.png
 .. |image964| image:: images/opac/bibdetail/bibviews.png
 .. |image967| image:: images/opac/publiclistpermissions.png
-.. |image969| image:: images/opac/addtolistcart.png
-.. |image970| image:: images/opac/chooselist.png
-.. |image971| image:: images/opac/listview.png
-.. |image972| image:: images/opac/emailist.png
-.. |image973| image:: images/opac/mylists.png
-.. |image974| image:: images/opac/editlist.png
-.. |image975| image:: images/opac/deletelist.png
-.. |image976| image:: images/opac/shareconfirmation.png
-.. |image977| image:: images/opac/addtolistcart.png
-.. |image978| image:: images/opac/addedtocart.png
-.. |image979| image:: images/opac/cartcontents.png
-.. |image980| image:: images/opac/emailcart.png
-.. |image981| image:: images/opac/downloadcart.png
 .. |image982| image:: images/opac/opacplaceholdresults.png
 .. |image984| image:: images/opac/opacplaceholdsdetail.png
 .. |image985| image:: images/opac/opacplacehold.png
 .. |image986| image:: images/opac/holdnote.png
 .. |image987| image:: images/opac/opacplaceholdspecific.png
-.. |image988| image:: images/opac/tags-results.png
-.. |image989| image:: images/opac/tagsadded-results.png
-.. |image990| image:: images/opac/tagaddmultiple-results.png
 .. |image991| image:: images/opac/commentstab.png
 .. |image992| image:: images/opac/addcomment.png
 .. |image993| image:: images/opac/commentpending.png
@@ -2694,7 +2725,6 @@
 .. |image1027| image:: images/opac/mymessages.png
 .. |image1028| image:: images/opac/OPACSMSSendDriver.png
 .. |image1029| image:: images/opac/smsopac.png
-.. |image1030| image:: images/opac/mylists.png
 .. |image1031| image:: images/opac/dischargeopac.png
 .. |image1032| image:: images/opac/dischargeopac-confirm.png
 .. |image1049| image:: images/searching/ex1.png
@@ -2878,9 +2908,6 @@
 .. |image1295| image:: images/opac/editadvanced.png
 .. |image1296| image:: images/opac/locationfacet.png
 .. |image1297| image:: images/opac/removefilter.png
-.. |image1298| image:: images/opac/sharelist.png
-.. |image1299| image:: images/opac/iteminyourcart.png
-.. |image1300| image:: images/opac/cartmoredetails.png
 .. |image1301| image:: images/opac/AllowHoldItemTypeSelection.png
 .. |image1306| image:: images/opac/finescheckboxes.png
 .. |image1307| image:: images/opac/paypalconfirm.png
@@ -2913,7 +2940,6 @@
 .. |image1338| image:: images/webservices/clientid-secret-description.png
 .. |image1339| image:: images/webservices/sample-api-key.png
 .. |image1340| image:: images/tools/accessfiles/accessfiles.png
-.. |image1341| image:: images/opac/emojipicker.png
 .. |image1342| image:: images/tools/notices/preview-data.png
 .. |image1343| image:: images/reports/senditemnumberstobatch.png
 .. |image1346| image:: images/patrons/quickadd.png

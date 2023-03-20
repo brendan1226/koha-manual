@@ -2528,11 +2528,11 @@ Description:
 .. _opacallowsharingprivatelists-label:
 
 OpacAllowSharingPrivateLists
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ OPAC users to share private lists with other patrons.
 
 Default: Don't allow
-
-Asks: \_\_\_ opac users to share private lists with other patrons.
 
 Values:
 
@@ -2543,10 +2543,17 @@ Values:
 Description:
 
 -  This feature will add the option for patrons to share their lists
-   with other patrons. When this is set to 'Allow' patrons will see a
-   share link at the top of their list. When they click that link it
-   will ask for the email of the patron they would like to share with.
-   Koha will then email the patron an invitation to see the list.
+   with other patrons.
+
+-  When this is set to 'Allow' patrons will see a 'Share list' link at the top
+   of their list. When they click that link it will ask for the email of the
+   patron they would like to share with.
+
+-  Koha will then email the patron an invitation to see the list, and, once the
+   other patron accepts the shared list, email the sharing patron to notify them
+   that the share has been accepted.
+
+-  See :ref:`Managing lists <managing-lists-label>` for more information.
 
 .. _opacfinenorenewals-label:
 

@@ -1585,19 +1585,30 @@ Values:
 .. _tagsinputonlist-label:
 
 TagsInputOnList
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ patrons to input tags on search results on the OPAC.
+
+Default: Don't allow
 
 Values:
 
 -  Allow
 
-   |image58|
-
 -  Don't allow
+
+Description:
+
+-  This system preference is used to control whether or not patrons can add tags
+   to titles from the search results, lists and cart.
+
+-  When set to 'Allow', a button to add tags will appear under each search
+   result, under each title in a list and in the cart.
+
+   |opacsearchresultsingle|
+
+-  Patrons will also have the possibility of selecting several titles and
+   tagging them all.
 
 .. _tagsmoderation-label:
 

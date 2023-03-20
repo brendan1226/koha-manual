@@ -2487,7 +2487,7 @@ Then, click on 'Place request'.
 From the OPAC, patrons can place requests themselves either from the
 results list
 
-|opacresults|
+|opacsearchresultsingle|
 
 or by going to the detailed record.
 

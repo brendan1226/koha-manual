@@ -1208,21 +1208,26 @@ Here are some of what those notices do:
 
 -  SHARE\_ACCEPT
 
-   -  Used to notify a patron when another patron has accepted their
-      shared list.
+   -  Used to notify a patron when another patron has accepted their shared list.
 
-   -  Requires that you set
+   -  Requires that the
       :ref:`OpacAllowSharingPrivateLists <opacallowsharingprivatelists-label>`
-      to 'Allow'
+      system preference be set to 'Allow'.
+
+   -  See :ref:`Managing lists <managing-lists-label>` for more information
+      about sharing lists.
 
 -  SHARE\_INVITE
 
    -  Used to notify a patron that another patron would like to share a
       list with them.
 
-   -  Requires that you set
+   -  Requires that the
       :ref:`OpacAllowSharingPrivateLists <opacallowsharingprivatelists-label>`
-      to 'Allow'
+      system preference be set to 'Allow'.
+
+   -  See :ref:`Managing lists <managing-lists-label>` for more information
+      about sharing lists.
 
 -  SR\_SLIP
 
