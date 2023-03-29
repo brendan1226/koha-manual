@@ -283,7 +283,7 @@ You will be asked to choose a patron category.
 
 Then, you will be presented with a shortened form.
 
-|image1346|
+|add_patron|
 
 Once the form is filled out, click on 'Save'.
 
@@ -320,7 +320,7 @@ category <patron-categories-label>` set up for your statistical patron.
 
 Next, you will need to create a new patron of the statistical type.
 
-|image421|
+|add_statistical_patron|
 
 Next, follow the steps put forth in the ':ref:`Add a new
 patron <add-a-new-patron-label>`' section of this manual. Since this patron is
@@ -351,7 +351,7 @@ change.
    username and password have been duplicated. Fill in the missing
    pieces and click 'Save'
 
-   |image423|
+   |duplicate|
 
    -  **Note**
 
@@ -361,7 +361,7 @@ change.
 
 -  You will be brought to your new patron
 
-   |image424|
+   |duplicated_patron|
 
 .. _add-patron-images-label:
 
