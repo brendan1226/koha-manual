@@ -22,11 +22,11 @@ Create a list
 
 A list can be created by visiting the Lists page and clicking 'New list'
 
-|image868|
+|newlistbutton|
 
 The new list form offers several options for creating your list:
 
-|image869|
+|newlistform|
 
 -  The name is what will appear on the list of lists
 
@@ -50,14 +50,14 @@ The new list form offers several options for creating your list:
 
 A list can also be created from the catalog search results
 
-|image870|
+|newlistsearch|
 
 -  Check the box to the left of the titles you want to add to the new
    list
 
 -  Choose 'New list' from the 'Add to:' pull down menu
 
-   |image871|
+   |newlistfromsearch|
 
    -  Name the list and choose what type of list this is
 
@@ -79,19 +79,19 @@ Add to a list
 To add titles to an existing list click on the list name from the page
 of lists
 
-|image872|
+|listslist|
 
 To open a list you can click the list name.
 
 From that page you can add titles by scanning barcodes into the box at
 the bottom of the page
 
-|image873|
+|listcontents|
 
 A title can also be added to a list by selecting titles on the search
 results page and choosing the list from the 'Add to' menu
 
-|image874|
+|addtolist|
 
 .. _viewing-lists-label:
 
@@ -100,11 +100,11 @@ Viewing lists
 
 To see the contents of a list, visit the Lists page on the staff client
 
-|image875|
+|listslist|
 
 Clicking on the 'List name' will show the contents of the list
 
-|image876|
+|listcontents|
 
 From this list of items you can perform several actions
 
@@ -142,16 +142,16 @@ set the :ref:`intranetbookbag <intranetbookbag-label>` system preference to
 items you would like added to your cart and click on the 'Add to cart'
 button.
 
-|image878|
+|addtocart|
 
 A confirmation will appear below the cart button at the top of the staff
 client
 
-|image879|
+|itemsaddedcart|
 
 Clicking on the cart icon will provide you with the contents of the cart
 
-|image880|
+|cart|
 
 From this list of items you can perform several actions
 
