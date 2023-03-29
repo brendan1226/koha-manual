@@ -43,7 +43,7 @@ of their name. The checkout option appears in three main places:
 -  Check out option in the search bar at the top of the staff interface's main
    page
 
-   |searchbar-checkout|
+   |checkoutsearchbar|
 
 -  Check out option in the search bar at the top of the main circulation page
 
