@@ -1996,7 +1996,7 @@ at. If you are at another library (or on a bookmobile) you will want to
 set your library before you start circulating items. To do this you can
 click 'Set' at the top right or on the Circulation page.
 
-|image570|
+|setlibrary|
 
 Once you have saved your changes you new library will appear in the top
 right.
