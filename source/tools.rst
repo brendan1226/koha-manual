@@ -27,11 +27,11 @@ Patron lists are a way to store a group of patrons for easy modification
 via the :ref:`batch patron modification tool <batch-patron-modification-label>` or
 reporting.
 
-|image245|
+|patronlists|
 
 To create a new list of patrons click the 'New patron list' button
 
-|image246|
+|newpatronlist|
 
 Enter a list name.
 
@@ -40,11 +40,11 @@ the :ref:`manage_patron_lists permission <patron-permissions-defined-label>`.
 
 Save the list.
 
-|image247|
+|addtopatronlist|
 
 Each list has an 'Actions' menu with more list options.
 
-|image1218|
+|patronlistmenu|
 
 To add patrons to the list click the 'Add patrons' link in the 'Actions'
 menu.
@@ -57,12 +57,12 @@ right result to add the patron.
 Alternatively, you can click on the 'Enter multiple card numbers' link and
 scan (or type in) barcodes in the box.
 
-|image249|
+|patronstoadd|
 
 Once you have all of the patrons you would like to add you can click the
 'Add patrons' button to save them to the list.
 
-|image250|
+|patronlist|
 
      **Note**
 
