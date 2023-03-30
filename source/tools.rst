@@ -214,27 +214,27 @@ require moderation by the librarians. If there are comments awaiting
 moderation they will be listed on the main page of the staff client
 below the module list:
 
-|image251|
+|commentswaiting|
 
 and next to the Comments tool on the Tools page
 
-|image1219|
+|commentswaitingtools|
 
 To moderate comments click on the notification on the main dashboard or
 go directly to the Comments tool and click 'Approve' or 'Delete' to the
 right of the comments awaiting moderation.
 
-|image252|
+|commentmoderation|
 
 If there are no comments to moderate you will see a message saying just
 that
 
-|image253|
+|nocomments|
 
 You can also review and unapprove comments you have approved in the past
 by choosing the 'Approved comments' tab
 
-|image254|
+|commentapproved|
 
 .. _patron-import-label:
 
