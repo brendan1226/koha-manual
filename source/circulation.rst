@@ -53,12 +53,12 @@ Those two options are essentially a :ref:`patron search<patron-search-label>`.
 If you only have one result, Koha will automatically go to the patron's file,
 in the 'Check out' tab.
 
-|checkoutpatron|
+|checkoutpatrondetail|
 
 If your search gives you more than one result, it will ask you to choose which
 patron to check out to.
 
-|patronsearchresults|
+|patronsearchtable|
 
 .. Note::
 
