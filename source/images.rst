@@ -1150,7 +1150,7 @@
 .. |barcodematchedmultiple| image:: images/circ/bundles/barcodematchedmultiple.png
                                 :alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failed: Barcode matched more than one item' followed by a barcode
 
-.. |batchcheckout| image:: images/circ/batchcheckout.png
+.. |batchcheckout| image:: images/circ/batch-check-out.png
                                 :alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
 
 .. |batchcheckoutwarn| image:: images/circ/batchcheckoutwarn.png
@@ -1207,7 +1207,7 @@
 .. |checkoutsearchbar| image:: images/circ/checkoutsearchbar-home.png
                                 :alt: Menu and search bar at the top of the page in the staff interface
 
-.. |checkoutpatron| image:: images/circ/checkoutpatron.png
+.. |checkoutpatrondetail| image:: images/circ/checkoutpatrondetail.png
                                 :alt: Check out tab of a patron file, current checkouts are hidden
 
 .. |checkoutpatron-alwaysshow| image:: images/circ/checkoutpatron-alwaysshow.png
@@ -1324,6 +1324,9 @@
 .. |patronnotes| image:: images/circ/patronnotes.png
                                 :alt: Checkout box with notes and messages next to it
 
+.. |patronsearchtable| image:: images/circ/patronsearchtable.png
+                                :alt: Patron search results table
+
 .. |patrontabs| image:: images/circ/bundles/patrontabs.png
                                 :alt: Tabs at the bottom of a patron's file in the staff interface: 0 Checkouts, 0 Holds, Claims 0 / 1, Restrictions
 
@@ -1381,7 +1384,7 @@
 .. |schedule-pickup| image:: images/circ/curbsidepickups/schedule-pickup.png
                                 :alt: Curbside pickup management page, the Schedule pickup tab is selected and it contains a patron search box
 
-.. |setlibrary| image:: images/circ/curbsidepickups/setlibrarydropdown.png
+.. |setlibrary| image:: images/circ/setlibrarydropdown.png
                                 :alt: Dropdown menu with branches list in the Set library setting.
 
 .. |tobestaged| image:: images/circ/curbsidepickups/tobestaged.png
@@ -1435,9 +1438,6 @@
 
 .. |listcontents| image:: images/lists/listcontents.png
                         :alt: View of contents of a list showing titles and functions
-
-.. |listofdups| image:: images/lists/listofdups.png
-                        :alt: List called 'To merge' with some duplicate titles
 
 .. |listslist| image:: images/lists/listslist.png
                         :alt: List of public and private lists
@@ -1724,9 +1724,6 @@
 
 .. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
                                 :alt: Pop up window for patron search
-
-.. |patronsearchresults| image:: images/patrons/patronsearchresults.png
-                                :alt: Patron search results table
 
 .. |payamount| image:: images/patrons/payamount.png
                                 :alt: Form to pay an amount towards all charges
@@ -2016,6 +2013,21 @@
 .. |addpage| image:: images/tools/news/addpage.png
                                 :alt: New page entry form
 
+.. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
+                                :alt: View of patrons in the list and search form to add new patrons to the list
+
+.. |commentapproved| image:: images/tools/comments/commentapproved.png
+                                :alt: List of comments to approved with action buttons
+
+.. |commentmoderation| image:: images/tools/comments/commentmoderation.png
+                                :alt: List of comments to moderate with action buttons
+
+.. |commentswaiting| image:: images/tools/comments/commentswaiting.png
+                                :alt: View of alert that there are comments wainting on Koha main page
+
+.. |commentswaitingtools| image:: images/tools/comments/commentswaitingtools.png
+                                :alt: View of alert that there are comments wainting on Koha tools page
+
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
                                 :alt: Quote deletion confirmation modal
 
@@ -2040,6 +2052,9 @@
 .. |logviewer| image:: images/tools/logs/logviewer.png
                                 :alt: Screenshot of the log viewer tool
 
+.. |newpatronlist| image:: images/tools/patronlists/newpatronlist.png
+                                :alt: New patron list form
+
 .. |newquote| image:: images/tools/qotd/newquote.png 
                                 :alt: New quote form
 
@@ -2049,11 +2064,24 @@
 .. |newsrss| image:: images/tools/news/newsrss.png
                                 :alt: View of a news item on the OPAC with an RSS icon next to the text 'RSS feed for system-wide library news'
 
+.. |nocomments| image:: images/tools/comments/nocomments.png
+                                :alt: List of comments moderation when no comments
+
 .. |pages| image:: images/tools/news/pages.png
                                 :alt: Pages tool main page, with table of current pages
 
+.. |patronlist| image:: images/tools/patronlists/patronlist.png
+                                :alt: View of all patrons of the list after adding patrons
+
+.. |patronlistmenu| image:: images/tools/patronlists/patronlistmenu.png
+                                :alt: Action menu available on each patron list
+
 .. |patronlists| image:: images/tools/patronlists/patronlists.png
                                 :alt: View of all patron lists and New patron list button
+
+.. |patronstoadd| image:: images/tools/patronlists/patronstoadd.png
+                                :alt: View of selected patron ready to be added to the list
+
 
 .. |staffnews| image:: images/tools/news/staffnews.png
                                 :alt: News blocks on the staff interface's main page
@@ -2264,15 +2292,7 @@
 .. |image237| image:: images/admin/additional/didyoumeanopacexplode.png
 .. |image238| image:: images/admin/additional/didyoumeanopacauth.png
 
-.. |image246| image:: images/tools/patronlists/newpatronlist.png
-.. |image247| image:: images/tools/patronlists/addtopatronlist.png
 .. |image248| image:: images/tools/patronlists/addpatrontolist.png
-.. |image249| image:: images/tools/patronlists/patronstoadd.png
-.. |image250| image:: images/tools/patronlists/patronlist.png
-.. |image251| image:: images/tools/comments/commentswaiting.png
-.. |image252| image:: images/tools/comments/commentmoderation.png
-.. |image253| image:: images/tools/comments/nocomments.png
-.. |image254| image:: images/tools/comments/commentapproved.png
 .. |image255| image:: images/tools/importpatrons/importpatrons.png
 .. |image256| image:: images/tools/importpatrons/patronmatch.png
 .. |image257| image:: images/tools/importpatrons/patronmatching.png
@@ -2835,8 +2855,6 @@
 .. |image1215| image:: images/admin/additional/smsproviders.png
 .. |image1216| image:: images/admin/additional/smsadd.png
 .. |image1217| image:: images/admin/additional/smsopacoptions.png
-.. |image1218| image:: images/tools/patronlists/patronlistmenu.png
-.. |image1219| image:: images/tools/comments/commentswaitingtools.png
 .. |image1220| image:: images/tools/notices/newemail.png
 .. |image1221| image:: images/tools/notices/newphone.png
 .. |image1222| image:: images/tools/notices/newprint.png
