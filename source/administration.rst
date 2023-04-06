@@ -2258,7 +2258,7 @@ Default waiting hold cancellation policy
 For this library, you can specify if patrons can cancel holds that are already
 awaiting pickup.
 
-|waitingholdcancelpolicy|
+|defaultwaitingholdcancellationpolicy|
 
 For each patron category and item type combination, choose if these patrons can
 cancel holds that are already waiting for pickup.

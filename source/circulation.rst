@@ -83,7 +83,7 @@ To check an item out to a patron, first search for that patron using one
 of the many options listed above. You will then be presented with the
 checkout screen.
 
-|checkoutpatron|
+|checkoutpatrondetail|
 
 If 'Always show checkouts immediately' is checked, you will see the list of
 current checkouts below the check out box.

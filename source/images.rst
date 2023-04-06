@@ -420,6 +420,9 @@
 .. |defaultopenarticlerequestslimit| image:: images/admin/patroncirc/defaultopenarticlerequestslimit.png
                                 :alt: Default open article requests limit by patron category form in the circulation and fines rules page
 
+.. |defaultwaitingholdcancellationpolicy| image:: images/admin/patroncirc/defaultwaitingholdcancellationpolicy.png
+          :alt: Default waiting hold cancellation policy form in the circulation and fines rules page
+
 .. |deletepatronattr| image:: images/admin/patroncirc/deletepatronattr.png
                                 :alt: Message saying 'Could not delete patron attribute type "STAFFID" — it is in use by 1 patron records'
 
@@ -598,7 +601,16 @@
 .. |viewMARC| image:: images/admin/globalprefs/viewMARC.png
                                 :alt: The MARC tab and record view
 
-.. CASH MANAGEMENT
+.. ACCOUNTING
+
+.. |alldebittypes| image:: images/admin/accounting/alldebittypes.png
+        :alt: Table showing all debit types, including system debit types
+
+.. |debittypes| image:: images/admin/accounting/debittypes.png
+        :alt: Table showing debit types (system debit types filtered out)
+
+.. |newdebittype| image:: images/admin/accounting/newdebittype.png
+        :alt: New debit type form
 
 .. CATALOGING
 
@@ -1120,6 +1132,9 @@
 .. |addtobundle| image:: images/circ/bundles/addtobundle.png
                                 :alt: 'Add to bundle' pop-up, with a field to enter a barcode
 
+.. |addresswarning| image:: images/circ/addresswarning.png
+        :alt: Warning Cannot check out Address: patron's address flagged as in doubt
+
 .. |accompanyingmaterials| image:: images/circ/accompanyingmaterials.png
                                 :alt: Message in circulation, the message says "Note about the accompanying materials: + 1 folded map"
 
@@ -1207,17 +1222,23 @@
 .. |checkinbundleditem| image:: images/circ/bundles/checkinbundleditem.png
                                 :alt: Warning when checking in an item that says 'Item belongs in bundle This item belongs in a bundle' followed by the title and barcode of the bundle and a button 'Remove from bundle'
 
+.. |checkoutnotes| image:: images/circ/checkoutnotes.png
+        :alt: List of checkout notes submitted by patrons, next to each note are action buttons Mark seen and Mark not seen
+
 .. |checkoutsearchbar| image:: images/circ/checkoutsearchbar-home.png
                                 :alt: Menu and search bar at the top of the page in the staff interface
 
 .. |checkoutpatrondetail| image:: images/circ/checkoutpatrondetail.png
-                                :alt: Check out tab of a patron file, current checkouts are hidden
+        :alt: Check out tab of a patron file, current checkouts are hidden
 
 .. |checkoutpatron-alwaysshow| image:: images/circ/checkoutpatron-alwaysshow.png
                                 :alt: Check out tab of a patron file, current checkouts are displayed
 
 .. |checkoutsettings| image:: images/circ/checkoutsettings.png
                                 :alt: Checkout box with checkout settings section opened
+
+.. |circmenu| image:: images/circ/circmenu.png
+        :alt: Main page of the circulation module
 
 .. |circonholdings| image:: images/circ/circonholdings.png
                                 :alt: Item table in a record detail page showing which items are checked out and to whom
@@ -1281,6 +1302,9 @@
 
 .. |leader| image:: images/circ/bundles/leader.png
                                 :alt: The leader cataloging form, the values are the default ones except for position 7 Bibliographic level, which is set to c - Collection
+
+.. |lostcardwarning| image:: images/circ/lostcardwarning.png
+        :alt: Warning Cannot check out Lost: patron's card is flagged as lost
 
 .. |lowestpriority| image:: images/circ/lowestpriority.png
                                 :alt: In the list of existing holds on a record, the last hold in the list has the lowest priority activated.
@@ -1444,6 +1468,9 @@
 
 .. |listcontents| image:: images/lists/listcontents.png
                         :alt: View of contents of a list showing titles and functions
+
+.. |listofdups| image:: images/lists/listofdups.png
+        :alt: Contents of a list called 'To merge', two identical titles are selected
 
 .. |listslist| image:: images/lists/listslist.png
                         :alt: List of public and private lists
@@ -1828,6 +1855,12 @@
                                 :alt: Form to write off selected charges
 
 .. POINT OF SALE
+
+.. |paymentreceived| image:: images/pointofsale/paymentreceived.png
+        :alt: Payment received alert with two buttons Print receipt or Email receipt
+
+.. |pointofsale| image:: images/pointofsale/pointofsale.png
+        :alt: Point of sale page, on the left is a list of items for purchase, on the right is a list of items in this transaction, followed by a payment form
 
 .. REPORTS
 
@@ -2483,8 +2516,6 @@
 .. |image499| image:: images/circ/fineswarning.png
 .. |image500| image:: images/circ/debarwarning.png
 .. |image501| image:: images/circ/overridetemporarily.png
-.. |image502| image:: images/circ/addresswarning.png
-.. |image503| image:: images/circ/lostcardwarning.png
 .. |image504| image:: images/circ/warnings/patrondebt.png
 .. |image505| image:: images/circ/warnings/onhold.png
 .. |image506| image:: images/circ/warnings/holdwaiting.png
@@ -2525,7 +2556,6 @@
 .. |image567| image:: images/circ/itemintransit.png
 .. |image568| image:: images/circ/itemlocations.png
 .. |image569| image:: images/circ/mylibrary.png
-.. |image571| image:: images/circ/circmenu.png
 .. |image572| image:: images/circ/fastadd.png
 .. |image573| image:: images/circ/barcodefastadd.png
 .. |image574| image:: images/circ/fastaddbarcode.png
@@ -3035,9 +3065,6 @@
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1435| image:: images/illrequests/viewillrequests1.png
 .. |image1436| image:: images/illrequests/viewillrequests2.png
-.. |image1444| image:: images/admin/accounting/debittypes.png
-.. |image1445| image:: images/admin/accounting/alldebittypes.png
-.. |image1446| image:: images/admin/accounting/newdebittype.png
 .. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1449| image:: images/admin/accounting/addcashregister.png
 .. |image1450| image:: images/admin/accounting/cashregisters.png
@@ -3057,7 +3084,6 @@
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
 .. |image1496| image:: images/patrons/holdshistory.png
-.. |image1497| image:: images/pointofsale/pointofsale.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
