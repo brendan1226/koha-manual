@@ -1150,7 +1150,7 @@
 .. |barcodematchedmultiple| image:: images/circ/bundles/barcodematchedmultiple.png
                                 :alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failed: Barcode matched more than one item' followed by a barcode
 
-.. |batchcheckout| image:: images/circ/batch-check-out.png
+.. |batchcheckout| image:: images/circ/batchcheckout.png
                                 :alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
 
 .. |batchcheckoutwarn| image:: images/circ/batchcheckoutwarn.png
@@ -1456,8 +1456,17 @@
 
 .. OPAC
 
+.. |addedtocart| image:: images/opac/addedtocart.png
+				:alt: At the top of the page in the OPAC, next to the cart, a pop up message says '2 item(s) added to your cart' and there is a small 2 next to the cart
+
+.. |addtonewlist| image:: images/opac/addtonewlist.png
+				:alt: In search results in the OPAC, With selected results dropdown menu is open and the mouse cursor is on the New list option
+
 .. |allowautorenewal| image:: images/opac/allowautorenewal.png
                                 :alt: An option to update auto-renewal preferences
+
+.. |AllowCheckoutNotes| image:: images/opac/AllowCheckoutNotes.png
+				:alt: Patron's 'Your summary' page with AllowCheckoutNotes enabled, there is a column titled 'Report a problem' in the checkouts table, with a button 'Add note' for each checkout
 
 .. |authoridentifiersopac| image:: images/opac/bibdetail/authoridentifiersopac.png
                                 :alt: The detailed view of a bibliographic record, the selected tab at the bottom is Author identifiers, both authors are listed with their Scopus ID
@@ -1465,14 +1474,47 @@
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
                                 :alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
 
+.. |cartcontents| image:: images/opac/cartcontents.png
+				:alt: Content of the cart
+
+.. |cartmoredetails| image:: images/opac/cartmoredetails.png
+				:alt: Content of the cart, expanded. Shown is the title, author, subjects, copyright date, notes, url and item location and status of the first title in the cart.
+
+.. |checkoutnote| image:: images/opac/checkoutnote.png
+				:alt: Window for the patron to report a problem about on of their checkouts
+
+.. |chooselist| image:: images/opac/chooselist.png
+				:alt: Main page of the OPAC, the mouse cursor is on the Lists button at the top and the list of lists is open
+
 .. |curbsidepickuptimeslots| image:: images/opac/curbsidepickuptimeslots.png
                                 :alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, a library is chosen in the library drop-down, a date is selected in the date field, all the time slots for that day are displayed and one is chosen in green, one is greyed out
+
+.. |deletelist| image:: images/opac/deletelist.png
+				:alt: Confirmation message when deleting a list: Are you sure you want to delete this list? Followed by the name of the list and the number of items in the list. The options are Yes, delete and No, do not delete.
+
+.. |downloadcart| image:: images/opac/downloadcart.png
+				:alt: Options to download the contents of the cart: BibTeX, ISBD, MARC, RIS and custom CSV profiles
+
+.. |editlist| image:: images/opac/editlist.png
+				:alt: Edit list form
+
+.. |emailcart| image:: images/opac/emailcart.png
+				:alt: 'Sending your cart' form
+
+.. |emailist| image:: images/opac/emailist.png
+				:alt: 'Sending your list' form
+
+.. |emojipicker| image:: images/opac/emojipicker.png
+				:alt: The smiling face emoji in the input box is activated and a list of emojis is open underneath
 
 .. |forgotpwlink| image:: images/opac/forgotpwlink.png
                                 :alt: Under the login fields, there is a 'Forgot your password' link
 
 .. |frozenaccount| image:: images/opac/frozenaccount.png
                                 :alt: Message in the patron's account that says 'Please note: Your account has been frozen. Comment: Vandalism in study room 3 End date: 08/15/2022 Usually the reason for freezing an account is old overdues or damage fees. If your account shows to be clear, please contact the library. Go to your account page'
+
+.. |iteminyourcart| image:: images/opac/iteminyourcart.png
+				:alt: A single search result in the OPAC, the option 'Add to cart' is replaced by 'In your cart (remove)'
 
 .. |librariespage| image:: images/opac/librariespage.png
                                 :alt: Libraries page in the opac
@@ -1485,6 +1527,9 @@
 
 .. |librarypage| image:: images/opac/librarypage.png
                                 :alt: Library-specific page for a Test library, showing the address lines, city, state, zip/postal code, country, phone, fax, website, and OpacLibraryInfo HTML customization
+
+.. |listview| image:: images/opac/listview.png
+				:alt: Contents of a list
 
 .. |maxoutstanding| image:: images/opac/maxoutstanding.png
                                 :alt: Warning message saying Please note Your account has outstanding fees & charges of 12.50. Holds are blocked because your fine balance is over the limit.
@@ -1500,6 +1545,9 @@
 
 .. |myoverdues| image:: images/opac/myoverdues.png
                                 :alt: The Overdues tab in a patron's summary page on the OPAC
+
+.. |newlist| image:: images/opac/newlist.png
+				:alt: Create a new list form
 
 .. |newsuggestion| image:: images/opac/newsuggestion.png
                                 :alt: New purchase suggestion form
@@ -1521,6 +1569,9 @@
 
 .. |opacinfo| image:: images/opac/opacinfo.png
                                 :alt: Pop-up with the content of OpacLibraryInfo HTML customization for Centerville
+
+.. |opacmain| image:: images/opac/opacmain.png
+				:alt: Main page of the OPAC
 
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
                                 :alt: Bibliographic record details page in the OPAC
@@ -1558,6 +1609,9 @@
 .. |relativecheckouts| image:: images/opac/relativecheckouts.png
                                 :alt: The Relatives' checkouts tab in a patron's summary page on the OPAC
 
+.. |reportproblem| image:: images/opac/reportproblem.png
+				:alt: The report a problem page
+
 .. |resetconfirm| image:: images/opac/resetconfirm.png
                                 :alt: Confirmation message says You will receive an email shortly. Please click the link in this email to finish the process of resetting your password. This link is valid for 2 days starting now. Return to the main page
 
@@ -1570,8 +1624,17 @@
 .. |searchboxopac| image:: images/opac/searchboxopac.png
                                 :alt: Library catalog search box at the top of the page in the OPAC
 
+.. |shareconfirmation| image:: images/opac/shareconfirmation.png
+				:alt: Share confirmation message: An invitation to share list Shakespeare will be sent shortly to email address of the other patron. You will receive an email notification if someone accepts your share before it expires.
+
+.. |sharelist| image:: images/opac/sharelist.png
+				:alt: Share a list with another patron form
+
 .. |sortingresults| image:: images/opac/sortingresults.png
                                 :alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
+
+.. |subscriptiontab| image:: images/opac/bibdetail/subscriptiontab.png
+				:alt: Subscription tab in a detailed record in the OPAC
 
 .. |suggestfrommyaccount| image:: images/opac/suggestfrommyaccount.png
                                 :alt: There is a link 'New purchase suggestion' under the title of the page
@@ -1585,6 +1648,15 @@
 .. |suspenduntil| image:: images/opac/suspenduntil.png
                                 :alt: Suspend hold pop up modal asking until which date to suspend the hold (clear date to suspend indefinitely) and to confirm the suspension
 
+.. |tagaddmultiple-results| image:: images/opac/tagaddmultiple-results.png
+				:alt: List of search results on the OPAC, several titles are selected, the 'Tag' button at the top has been replaced by an input box name 'New tag' with and 'Add' button and a '(done)' link
+
+.. |tagadd-detail| image:: images/opac/tagadd-detail.png
+				:alt: Bibliographic record details page in the OPAC, the 'Add tag(s)' link has been replaced by an input field name 'New tag(s), separated by a comma', inside the input field on the right is a smiling face emoji (emoji picker), followed 'Add' button and a '(done)' link
+
+.. |tagsadded-results| image:: images/opac/tagsadded-results.png
+				:alt: A single search result in the OPAC, under the 'Add tag' button is an input box 'New tag(s), separated by a comma' with and 'Add' button and a '(done)' link
+
 .. |yourcheckouthistory| image:: images/opac/yourcheckouthistory.png
                                 :alt: View of the patron's checkout history on the OPAC
 
@@ -1594,6 +1666,9 @@
 .. |yourcurbsidepickups| image:: images/opac/yourcurbsidepickups.png
                                 :alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Your pickups' tab, with one scheduled pickup with the library, the date and time, notes and action buttons (Alert staff of your arrival and Cancel this pickup)
 
+.. |yourlists| image:: images/opac/yourlists.png
+				:alt: List of private lists in a patron's account on the OPAC
+                                
 .. |yoursummary| image:: images/opac/yoursummary.png
                                 :alt: View of the account summary on the OPAC
 
@@ -2589,7 +2664,6 @@
 .. |image735| image:: images/coursereserves/courselinkopac.png
 .. |image736| image:: images/coursereserves/coursesopac.png
 .. |image737| image:: images/coursereserves/courseopac.png
-
 .. |image890| image:: images/reports/newsql.png
 .. |image891| image:: images/reports/reportfromsql.png
 .. |image892| image:: images/reports/reportsubgroup.png
