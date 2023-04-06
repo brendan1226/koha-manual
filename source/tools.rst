@@ -2764,11 +2764,11 @@ language, and the installed language currently in use by the logged in staff mem
 
 There is a button to preview the created page. This is helpful to check how the page looks and functions before it is deployed.
 
-|usepage2|
+|pagepreview|
 
 Now the page has been created, there are a number of ways to make the page accessible to your patrons in the Koha OPAC.
 
-|usepage3|
+|pageexample|
 
 One option is to use an HTML customisation to add the link to the page to a section of the OPAC. The page can be added as 
 a navigation link (in OpacNav, OpacNavBottom, or OpacNavRight). Depending on the page, it may be more suitable in the header 
@@ -2777,14 +2777,14 @@ a navigation link (in OpacNav, OpacNavBottom, or OpacNavRight). Depending on the
 HTML customizations are only displayed on the OPAC, so News items would be the appropriate tool to add the link to
 the main landing page of the staff interface.
 
-|usepage4|
+|opacnavexample|
 
 The benefit of putting the page link in an HTML customization or News item is that you can use the WYSIWYG editor, instead of
 writing code. However, there is always the option to write the content in the HTML text editor too, if you prefer.
 
 Those more proficient in writing code could use jQuery (Javascript) to insert their page link anywhere in the OPAC or staff interface.
 
-|usepage5|
+|opacuserjsexample|
 
 Using jQuery, the pages could be added to either interface as simple text links, or as more advanced button links or image links. Add code 
 to the OPACUserJS system preference to apply jQuery to the OPAC, or to the IntranetUserJS system preference to apply jQuery to the staff interface.
@@ -2795,12 +2795,12 @@ Clever ways to use custom pages:
 There are many interesting ways to use custom pages in a Koha library. We’ve heard discussion of pages being used for tables of contents, 
 frequently asked questions pages for the library, and enquiry forms.
 
-|cleverways1|
+|pageexample-form|
 
 Another way to make custom Koha page content accessible for users, would be to catalogue those pages so 
 they pop in in Koha search results, for example library tutorials that patrons may be looking for.
 
-|cleverways2|
+|pageexample-record|
 
 Once the page has been created, it can be catalogued in the URI field of a record (856$u). Alternatively, it could 
 be catalogued in the URI field of an item attached to a record (952$u). Both of these fields get converted into hyperlinks

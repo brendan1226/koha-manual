@@ -441,6 +441,9 @@
 .. |showattribute| image:: images/admin/patroncirc/showattribute.png
                                 :alt: The brief display of patron information on the left of the patron file, it has an extra line with Employee #
 
+.. |SHOW_BCODEadd| image:: images/admin/patroncirc/SHOW_BCODEadd.png
+        :alt: Example of adding a patron attribute type with code SHOW_BCODE, the description is "Show barcode on patrons' checkouts in the OPAC" and the authorized value is YES_NO
+
 .. CATALOG ADMINISTRATION
 
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
@@ -1324,6 +1327,9 @@
 .. |patronnotes| image:: images/circ/patronnotes.png
                                 :alt: Checkout box with notes and messages next to it
 
+.. |patronrestrictions-checkout| image:: images/circ/patronrestrictions-checkout.png
+        :alt: Checkout is blocked for this patron because the patron is restricted
+
 .. |patronsearchtable| image:: images/circ/patronsearchtable.png
                                 :alt: Patron search results table
 
@@ -1576,9 +1582,6 @@
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
                                 :alt: Bibliographic record details page in the OPAC
 
-.. |opacresults| image:: images/opac/opacresults.png
-                                :alt: Results list in the OPAC
-
 .. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
                                 :alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
 
@@ -1791,9 +1794,6 @@
 .. |patronrestrictions| image:: images/patrons/patronrestrictions.png
                                 :alt: List of restrictions currently on the patron's file, with the type of restriction, the comment, the expiration date and the date it was added
 
-.. |patronrestrictions-checkout| image:: images/patrons/patronrestrictions-checkout.png
-                                :alt: Checkout is blocked for this patron because the patron is restricted
-
 .. |patronrestrictions-none| image:: images/patrons/patronrestrictions-none.png
                                 :alt: Restrictions tab of the patron's file says "Patron is currently unrestricted" and there is an option to add a manual restriction
 
@@ -1814,6 +1814,9 @@
 
 .. |payselected-select| image:: images/patrons/payselected-select.png
                                 :alt: Make a payment tab in the patron's accounting section, two of the three charges are selected
+
+.. |SHOW_BCODEattribute| image:: images/patrons/SHOW_BCODEattribute.png
+        :alt: Example of modifying patron attributes in a patron's file. The mouse cursor is on the 'Yes' option for "Show barcode on patron's checkouts in the OPAC"
 
 .. |viewItemRenewals| image:: images/patrons/viewItemRenewals.png
                                 :alt: Item renewals pop-up
@@ -2073,19 +2076,19 @@
 
 .. TOOLS
 
-.. |addadditionalcontent| image:: images/tools/news/addadditionalcontent.png
+.. |addadditionalcontent| image:: images/tools/additionalcontent/addadditionalcontent.png
                                 :alt: New additional content entry form
 
-.. |additionalcontent| image:: images/tools/news/additionalcontent.png
+.. |additionalcontent| image:: images/tools/additionalcontent/additionalcontent.png
                                 :alt: Additional content / HTML customizations main page
 
-.. |additionalcontentdisplaylocations| image:: images/tools/news/additionalcontentdisplaylocations.png
+.. |additionalcontentdisplaylocations| image:: images/tools/additionalcontent/additionalcontentdisplaylocations.png
                                 :alt: Drop-down menu of display locations for additional content
 
-.. |addnews| image:: images/tools/news/addnews.png
+.. |addnews| image:: images/tools/additionalcontent/addnews.png
                                 :alt: New news entry form
 
-.. |addpage| image:: images/tools/news/addpage.png
+.. |addpage| image:: images/tools/additionalcontent/addpage.png
                                 :alt: New page entry form
 
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
@@ -2109,7 +2112,7 @@
 .. |editimportquote| image:: images/tools/qotd/editimportquote.png         
                                 :alt: Clicking in the table on the source or the text of a quote will open a editable field
 
-.. |newsdisplaylocations| image:: images/tools/news/newsdisplaylocations.png
+.. |newsdisplaylocations| image:: images/tools/additionalcontent/newsdisplaylocations.png
                                 :alt: Drop-down menu of display locations for news
 
 .. |importedsummary| image:: images/tools/qotd/importedsummary.png 
@@ -2133,16 +2136,31 @@
 .. |newquote| image:: images/tools/qotd/newquote.png 
                                 :alt: New quote form
 
-.. |news| image:: images/tools/news/news.png
+.. |news| image:: images/tools/additionalcontent/news.png
                                 :alt: News tool main page
 
-.. |newsrss| image:: images/tools/news/newsrss.png
+.. |newsrss| image:: images/tools/additionalcontent/newsrss.png
                                 :alt: View of a news item on the OPAC with an RSS icon next to the text 'RSS feed for system-wide library news'
 
 .. |nocomments| image:: images/tools/comments/nocomments.png
                                 :alt: List of comments moderation when no comments
 
-.. |pages| image:: images/tools/news/pages.png
+.. |opacnavexample| image:: images/tools/additionalcontent/opacnavexample.png
+        :alt: Example of an OpacNav HTML customization with links to pages
+
+.. |pageexample| image:: images/tools/additionalcontent/pageexample.png
+        :alt: Example of a page on the OPAC
+
+.. |pageexample-form| image:: images/tools/additionalcontent/pageexample-form.png
+        :alt: Example of a custom page, with a form for patrons to send enquiries to the library
+
+.. |pageexample-record| image:: images/tools/additionalcontent/pageexample-record.png
+        :alt: Example of a custom page "How to use eBooks Tutorial" catalogued as a bibliographic record
+
+.. |pagepreview| image:: images/tools/additionalcontent/pagepreview.png
+        :alt: Preview of a page
+
+.. |pages| image:: images/tools/additionalcontent/pages.png
                                 :alt: Pages tool main page, with table of current pages
 
 .. |patronlist| image:: images/tools/patronlists/patronlist.png
@@ -2157,8 +2175,7 @@
 .. |patronstoadd| image:: images/tools/patronlists/patronstoadd.png
                                 :alt: View of selected patron ready to be added to the list
 
-
-.. |staffnews| image:: images/tools/news/staffnews.png
+.. |staffnews| image:: images/tools/additionalcontent/staffnews.png
                                 :alt: News blocks on the staff interface's main page
 
 .. |qotdeditor| image:: images/tools/qotd/qotdeditor.png
@@ -2170,19 +2187,8 @@
 .. |units| image:: images/tools/patroncards/units.png
                                 :alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
 
-.. |usepage1| image:: images/tools/pages/usepage1.png
-
-.. |usepage2| image:: images/tools/pages/usepage2.png
-
-.. |usepage3| image:: images/tools/pages/usepage3.png
-
-.. |usepage4| image:: images/tools/pages/usepage4.png
-
-.. |usepage5| image:: images/tools/pages/usepage4.png
-
-.. |cleverways1| image:: images/tools/pages/cleverways1.png
-
-.. |cleverways2| image:: images/tools/pages/cleverways2.png                 
+.. |opacuserjsexample| image:: images/tools/additionalcontent/opacuserjsexample.png
+        :alt: Example of using javascript in the OPACUserJS system preference to add a link to a custom page under the search bar in the OPAC
 
 
 .. WEBSERVICES
@@ -2235,7 +2241,6 @@
 .. |image55| image:: images/admin/globalprefs/novelisttab.png
 .. |image56| image:: images/admin/globalprefs/novelistside.png
 .. |image57| image:: images/admin/globalprefs/Overdrive.png
-.. |image58| image:: images/admin/globalprefs/TagsInputOnList.png
 .. |image59| image:: images/admin/globalprefs/TagsInputOnDetail.png
 .. |image60| image:: images/admin/globalprefs/alphabet.png
 .. |image61| image:: images/admin/globalprefs/opaclanguagesdisplay.png
@@ -2430,25 +2435,18 @@
 .. |image382| image:: images/tools/csvprofiles/csvmodified.png
 .. |image383| image:: images/tools/csvprofiles/deletecsv.png
 .. |image384| image:: images/tools/csvprofiles/exportlist.png
-.. |image391| image:: images/tools/news/slipnews.png
+.. |image391| image:: images/tools/additionalcontent/slipnews.png
                                 :alt: Issue slip with news at the bottom
 .. |image392| image:: images/tools/tasksched/taskscheduler.png
 .. |image393| image:: images/tools/tasksched/scheduledreports.png
 .. |image394| image:: images/tools/tasksched/savedreports.png
 .. |image420| image:: images/patrons/statspatcat.png
 .. |image425| image:: images/patrons/addpatronimage.png
-.. |image426| image:: images/patrons/patronimage.png
 .. |image428| image:: images/patrons/patronpassword.png
 .. |image429| image:: images/patrons/patroneditsection.png
                                 :alt: 'Library use' section of the patron's file
-.. |image430| image:: images/patrons/patronaddimage.png
 .. |image431| image:: images/patrons/patronflags.png
-.. |image432| image:: images/patrons/patronaddress.png
-.. |image433| image:: images/patrons/patroncardlost.png
 .. |image434| image:: images/patrons/addpatronrestriction.png
-.. |image435| image:: images/patrons/restricteduntil.png
-.. |image436| image:: images/patrons/updatetoadult.png
-.. |image437| image:: images/patrons/choosadulttype.png
 .. |image438| image:: images/patrons/pendingpatronrequest.png
 .. |image439| image:: images/patrons/managepatronupdates.png
 .. |image440| image:: images/patrons/editpatronpermissions.png
@@ -2668,7 +2666,6 @@
 .. |image891| image:: images/reports/reportfromsql.png
 .. |image892| image:: images/reports/reportsubgroup.png
 .. |image895| image:: images/reports/duplicatereport.png
-.. |image896| image:: images/reports/savedreports.png
 .. |image897| image:: images/reports/editreportoption.png
 .. |image898| image:: images/reports/editreport.png
 .. |image899| image:: images/reports/runreport.png
@@ -2730,19 +2727,15 @@
 .. |image962| image:: images/opac/bibdetail/bibmoresearch.png
 .. |image963| image:: images/opac/bibdetail/bibsave.png
 .. |image964| image:: images/opac/bibdetail/bibviews.png
-.. |image965| image:: images/opac/nolists.png
 .. |image966| image:: images/opac/addtonewlist.png
 .. |image967| image:: images/opac/publiclistpermissions.png
 .. |image968| image:: images/opac/newlist.png
-.. |image969| image:: images/opac/addtolistcart.png
 .. |image970| image:: images/opac/chooselist.png
 .. |image971| image:: images/opac/listview.png
 .. |image972| image:: images/opac/emailist.png
-.. |image973| image:: images/opac/mylists.png
 .. |image974| image:: images/opac/editlist.png
 .. |image975| image:: images/opac/deletelist.png
 .. |image976| image:: images/opac/shareconfirmation.png
-.. |image977| image:: images/opac/addtolistcart.png
 .. |image978| image:: images/opac/addedtocart.png
 .. |image979| image:: images/opac/cartcontents.png
 .. |image980| image:: images/opac/emailcart.png
@@ -2752,7 +2745,6 @@
 .. |image985| image:: images/opac/opacplacehold.png
 .. |image986| image:: images/opac/holdnote.png
 .. |image987| image:: images/opac/opacplaceholdspecific.png
-.. |image988| image:: images/opac/tags-results.png
 .. |image989| image:: images/opac/tagsadded-results.png
 .. |image990| image:: images/opac/tagaddmultiple-results.png
 .. |image991| image:: images/opac/commentstab.png
@@ -2764,9 +2756,6 @@
 .. |image998| image:: images/opac/zoterotitle.png
 .. |image1000| image:: images/opac/patronregistration.png
 .. |image1001| image:: images/opac/patronregistrationcomplete.png
-.. |image1005| image:: images/opac/SHOW_BCODEadd.png
-.. |image1006| image:: images/opac/SHOW_BCODEattribute.png
-.. |image1007| image:: images/opac/barcodeoncheckouts.png
 .. |image1011| image:: images/opac/nocard.png
 .. |image1012| image:: images/opac/noaddress.png
 .. |image1013| image:: images/opac/debarred.png
@@ -2785,7 +2774,6 @@
 .. |image1027| image:: images/opac/mymessages.png
 .. |image1028| image:: images/opac/OPACSMSSendDriver.png
 .. |image1029| image:: images/opac/smsopac.png
-.. |image1030| image:: images/opac/mylists.png
 .. |image1031| image:: images/opac/dischargeopac.png
 .. |image1032| image:: images/opac/dischargeopac-confirm.png
 .. |image1049| image:: images/searching/ex1.png
@@ -2839,9 +2827,6 @@
 .. |image1109| image:: images/appendix-marcedit/excelimport/step-19.png
 .. |image1110| image:: images/appendix-marcedit/excelimport/step-20.png
 .. |image1111| image:: images/appendix-oclc/oclcgatewaysetup.png
-.. |image1112| image:: images/opac/SHOW_BCODEadd.png
-.. |image1113| image:: images/opac/SHOW_BCODEattribute.png
-.. |image1114| image:: images/opac/barcodeoncheckouts.png
 .. |image1115| image:: images/cataloging/lockedauthority.png
 .. |image1118| image:: images/appendix-extending/colorccode.png
 .. |image1119| image:: images/appendix-services/accounts.png
