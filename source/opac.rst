@@ -889,7 +889,7 @@ set to 'Show and prefill', they will be presented with the prefilled login form.
 
 
 
-To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations>` system preference.
+To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
 
 Patrons registered in this way will not have a cardnumber until assigned
 one by the library, but will have access to all OPAC functionality
