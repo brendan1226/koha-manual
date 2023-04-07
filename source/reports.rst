@@ -95,7 +95,7 @@ sort it in to groups and subgroups and enter any notes regarding it.
 Once your report is saved it will appear on the 'Use saved' page with
 all other saved reports.
 
-|guidedreportseesaved|
+|savedreports|
 
      **Note**
 
@@ -406,7 +406,7 @@ Edit custom reports
 Every report can be edited from the reports lists. To see the list of
 reports already stored in Koha, click 'Use saved.'
 
-|image889|
+|savedreports|
 
      **Note**
 

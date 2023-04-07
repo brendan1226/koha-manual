@@ -1288,6 +1288,15 @@
 .. |holdslist| image:: images/circ/holdslist.png
                                 :alt: List of existing holds on a record
 
+.. |holdspickup| image:: images/circ/holdspickup.png
+        :alt: Holds awaiting pickup report
+
+.. |holdspickupover| image:: images/circ/holdspickupover.png
+        :alt: Holds awaiting pickup report, the Holds waiting over 7 days tab is selected
+
+.. |holdstopull| image:: images/circ/holdstopull.png
+        :alt: List of holds to pull
+
 .. |holdtab| image:: images/circ/holdtab.png
                                 :alt: 'Holds' tab of a bibliographic record
 
@@ -1348,14 +1357,14 @@
 .. |overriderenew| image:: images/circ/overriderenew.png
                                 :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
 
+.. |patronnotecheckin| image:: images/circ/patronnotecheckin.png
+        :alt: Patron note message on checkin, containing the date of the note, the title and author, and the patron's note
+
 .. |patronnotes| image:: images/circ/patronnotes.png
                                 :alt: Checkout box with notes and messages next to it
 
 .. |patronrestrictions-checkout| image:: images/circ/patronrestrictions-checkout.png
         :alt: Checkout is blocked for this patron because the patron is restricted
-
-.. |patronsearchtable| image:: images/circ/patronsearchtable.png
-                                :alt: Patron search results table
 
 .. |patrontabs| image:: images/circ/bundles/patrontabs.png
                                 :alt: Tabs at the bottom of a patron's file in the staff interface: 0 Checkouts, 0 Holds, Claims 0 / 1, Restrictions
@@ -1392,6 +1401,9 @@
 
 .. |recallstopulltransfer| image:: images/circ/recalls/recallstopulltransfer.png
                                 :alt: Recalls to pull table, the Cancel button is replaced by Cancel and return to if the item is in transit
+
+.. |refineholdstopull| image:: images/circ/refineholdstopull.png
+        :alt: Refine results filters on the holds to pull page, start date and end date
 
 .. |removedfrombundle| image:: images/circ/bundles/removedfrombundle.png
                                 :alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Success: Removed' followed by a barcode
@@ -1743,8 +1755,14 @@
 .. |addmainaddress| image:: images/patrons/addmainaddress.png
                                 :alt: Main address section of the add new patron form
 
+.. |addpatronimage| image:: images/patrons/addpatronimage.png
+        :alt: Patron photo pop-up modal, with options to upload an image or take a picture
+
 .. |addpatronmsg| image:: images/patrons/addpatronmsg.png
                                 :alt: 'Patron messaging preferences' section of the patron form
+
+.. |addpatronrestriction| image:: images/patrons/addpatronrestriction.png
+        :alt: Patron restrictions section of the patron edit form, add a manual restriction with fields for comment and expiration date
 
 .. |addrestriction| image:: images/patrons/addrestriction.png
                                 :alt: Form to add a restriction on the patron's file
@@ -1758,6 +1776,9 @@
 .. |changetogive| image:: images/patrons/changetogive.png
                                 :alt: Pop-up window saying 'The amount collected is more than the outstanding charge The amount collected from the patron is higher than the amount to be paid. The change to give is 2.25. Confirm this payment?' with Yes and No buttons
 
+.. |chooseadultcategory| image:: images/patrons/chooseadultcategory.png
+        :alt: Table to choose an adult category
+
 .. |circnote| image:: images/patrons/circnote.png
                                 :alt: Circulation note appearing in red to the right of the checkout box
 
@@ -1769,6 +1790,9 @@
 
 .. |holdssummary| image:: images/patrons/holdssummary.png
                                 :alt: Table of patron's current holds
+
+.. |libraryusesection| image:: images/patrons/libraryusesection.png
+        :alt: Library use section of the patron's detail page
 
 .. |makepayment| image:: images/patrons/makepayment.png
                                 :alt: Make a payment tab in the patron's accounting section
@@ -1794,6 +1818,9 @@
 .. |mergepatrons-compare| image:: images/patrons/mergepatrons-compare.png
                                 :alt: The compare screen shows both patron files next to each other with differences highlighted
 
+.. |moremenu| image:: images/patrons/moremenu.png
+        :alt: More button in a patron's account is open, the options are renew patron, set permissions, send welcome email, send password reset, delete, update child to adult patron, and export today's checked in barcodes
+
 .. |myaccount| image:: images/patrons/myaccount.png
                                 :alt: The user menu at the top of the page in the staff interface, the cursor is on the 'My account' option.
 
@@ -1809,8 +1836,17 @@
 .. |patronedit| image:: images/patrons/patronedit.png
                                 :alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
 
+.. |patronflags| image:: images/patrons/patronflags.png
+        :alt: Patron account flags section of the patron edit form, options are Gone no address yes/no and lost card yes/no
+
 .. |patronidentity| image:: images/patrons/patronidentity.png
                                 :alt: 'Patron identity' section of the patron form
+
+.. |patronimageempty| image:: images/patrons/patronimageempty.png
+        :alt: Patron details page, the patron's image on the left of the screen is a placeholder represented by a silhouette with an interrogation mark
+
+.. |patronpassword| image:: images/patrons/patronpassword.png
+        :alt: Change username and/or password form
 
 .. |patronrecalls| image:: images/patrons/patronrecalls.png
                                 :alt: The Recalls tab in a patron's detail page shows all the recalls placed by this patron
@@ -1826,6 +1862,9 @@
 
 .. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
                                 :alt: Pop up window for patron search
+
+.. |patronsearchresults| image:: images/patrons/patronsearchresults.png
+        :alt: Patron search results table
 
 .. |payamount| image:: images/patrons/payamount.png
                                 :alt: Form to pay an amount towards all charges
@@ -1897,9 +1936,6 @@
 .. |guidedreportsave| image:: images/reports/guided-report-save.png
                                 :alt: Save custom report
 
-.. |guidedreportseesaved| image:: images/reports/guided-report-seesaved.png
-                                :alt: See your report in the saved reports list
-
 .. |lostitemsresult| image:: images/reports/lostitemsresult.png
                                 :alt: Results of lost item report
 
@@ -1917,6 +1953,9 @@
 
 .. |runtimeparameterex5| image:: images/reports/runtimeparameterex5.png
                                 :alt: When running the report, the user is asked to enter a list of values
+
+.. |savedreports| image:: images/reports/savedreports.png
+        :alt: List of saved reports, "All" tab is selected
 
 .. SEARCHING
 
@@ -2163,6 +2202,9 @@
 .. |logviewer| image:: images/tools/logs/logviewer.png
                                 :alt: Screenshot of the log viewer tool
 
+.. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
+        :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
+
 .. |newpatronlist| image:: images/tools/patronlists/newpatronlist.png
                                 :alt: New patron list form
 
@@ -2180,6 +2222,9 @@
 
 .. |opacnavexample| image:: images/tools/additionalcontent/opacnavexample.png
         :alt: Example of an OpacNav HTML customization with links to pages
+
+.. |opacproblemreports| image:: images/tools/opacproblemreports/opacproblemreports.png
+        :alt: Table of problem reports submitted by patrons
 
 .. |pageexample| image:: images/tools/additionalcontent/pageexample.png
         :alt: Example of a page on the OPAC
@@ -2474,12 +2519,8 @@
 .. |image393| image:: images/tools/tasksched/scheduledreports.png
 .. |image394| image:: images/tools/tasksched/savedreports.png
 .. |image420| image:: images/patrons/statspatcat.png
-.. |image425| image:: images/patrons/addpatronimage.png
-.. |image428| image:: images/patrons/patronpassword.png
 .. |image429| image:: images/patrons/patroneditsection.png
                                 :alt: 'Library use' section of the patron's file
-.. |image431| image:: images/patrons/patronflags.png
-.. |image434| image:: images/patrons/addpatronrestriction.png
 .. |image438| image:: images/patrons/pendingpatronrequest.png
 .. |image439| image:: images/patrons/managepatronupdates.png
 .. |image440| image:: images/patrons/editpatronpermissions.png
@@ -2562,10 +2603,6 @@
 .. |image575| image:: images/circ/fastadditem.png
 .. |image576| image:: images/circ/fastaddcheckedout.png
 .. |image577| image:: images/circ/holdsqueue.png
-.. |image578| image:: images/circ/holdstopull.png
-.. |image579| image:: images/circ/refineholdstopull.png
-.. |image580| image:: images/circ/holdspickup.png
-.. |image581| image:: images/circ/holdspickupover.png
 .. |image582| image:: images/circ/holdratio.png
 .. |image583| image:: images/circ/transitreceive.png
 .. |image584| image:: images/circ/transferlate.png
@@ -3090,8 +3127,6 @@
                :alt: Example of a report result of Orders by fund
 .. |image1502| image:: images/tools/csvprofiles/addcsv-marc.png
                                 :alt: Add new CSV profile form filled with MARC information
-.. |image1503| image:: images/tools/opacproblemreports/opacproblemreports.png
-                                :alt: Table of problem reports submitted by patrons
 .. |image1505| image:: images/patrons/opacmessage.png
                                 :alt: Pop-up modal for 'Add message' with the option 'Add a message for OPAC - Patron's name' chosen
 .. |image1506| image:: images/patrons/opacmessage2.png

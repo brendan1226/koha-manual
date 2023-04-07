@@ -58,7 +58,7 @@ in the 'Check out' tab.
 If your search gives you more than one result, it will ask you to choose which
 patron to check out to.
 
-|patronsearchtable|
+|patronsearchresults|
 
 .. Note::
 

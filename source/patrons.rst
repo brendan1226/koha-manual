@@ -3268,11 +3268,11 @@ a list from which to choose.
 
 |patronsearchresults|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: memberresultst).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module, under the patrons tab (table id: memberresultst).
 
 .. _communication-with-patrons-label:
 
