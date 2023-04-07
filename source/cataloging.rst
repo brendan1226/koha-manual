@@ -3240,10 +3240,24 @@ Quick spine label creator
    a label printer.
 
    -  Define the fields you want to print on the spine label in the
-      :ref:`SpineLabelFormat <spinelabelformat-label>` system preference
+      :ref:`SpineLabelFormat <spinelabelformat-label>` system preference.
 
-   -  Format your label printing by editing spinelabel.css found in
-      koha-tmpl/intranet-tmpl/prog/en/css/
+   -  Format your label printing by either editing the spinelabel.css file found
+      in koha-tmpl/intranet-tmpl/prog/en/css/ or adding the CSS directly in
+      the :ref:`IntranetUserCSS <intranetusercss-label>` system preference.
+
+      For example, adding the following CSS code in
+      :ref:`IntranetUserCSS <intranetusercss-label>` will alter the label's
+      font.
+
+      ::
+
+        /* Modify the Quick Spine Label Creator Font etc */
+        .tools.labels #spinelabel {
+	           font-size:11.5pt;
+	           font-family:courier new;
+	           font-weight:bold;
+          }
 
 |quickspinelabelform|
 
