@@ -1581,6 +1581,110 @@ records' button to finish the process.
 You can also use the links at the top of the table to select only the records
 without items, holds, or subscriptions.
 
+.. _catalog-concerns-label:
+
+Catalog concerns
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _report-concern-staff-label:
+
+Reporting concerns about bibliographic records
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If the :ref:`CatalogConcerns <catalogconcerns-label>` system preference is
+enabled, staff will be able to report concerns regarding specific bibliographic
+records.
+
+To report a new concern,
+
+-  In the bibliographic record's detail page, click the 'New' button and choose
+   'New catalog concern'.
+
+   |newconcern|
+
+-  Fill in the concern form.
+
+   |addconcern|
+
+   -  Title: enter a title describing succinctly the problem.
+
+   -  Please describe your concern: enter details about the problem, being the
+      more descriptive possible so that the staff member who receives this is
+      able to replicate and see the problem.
+
+      An example of what is expected in the description is provided in the field:
+
+      ::
+
+       **Describe the concern**
+
+       A clear and concise description of what the concern is.
+
+       **To Reproduce**
+
+       Steps to reproduce the behavior:
+       1. Go to '...'
+       2. Click on '....'
+       3. Scroll down to '....'
+       4. See error
+
+       **Expected behavior**
+
+       A clear and concise description of what you expected to happen.
+
+      .. Note::
+
+         This text is customizable in the
+         :ref:`HTML customizations tool <html-customizations-label>`, by
+         changing the 'CatalogConcernTemplate' entry.
+
+         The text at the bottom of the form ("Please describe your concern
+         clearly...") is also customizable in the
+         :ref:`HTML customizations tool <html-customizations-label>`, by
+         changing the 'CatalogConcernHelp' entry.
+
+-  Click 'Submit'.
+
+This will send an email to the cataloging team to notify them that a new concern
+has been created. The email will be sent to the email address in the
+:ref:`CatalogerEmails <catalogeremails-label>` system preference. The email
+sent is the TICKET\_NOTIFY notice, which can be customized in the
+:ref:`Notices and slips tool <notices-and-slips-label>`.
+
+An email will also be sent to the reporter to notify them that the concern has
+been received. The email
+sent is the TICKET\_ACKNOWLEDGE notice, which can be customized in the
+:ref:`Notices and slips tool <notices-and-slips-label>`.
+
+Concerns reported about this record are visible in the 'Concerns' tab.
+
+|concernstab|
+
+All concern tickets will be visible in the
+:ref:`catalog concerns report <manage-catalog-concerns-label>`.
+
+Newly opened concern reports will also appear in the notification section at the
+bottom of the staff interface main page.
+
+|pendingrequests|
+
+.. _manage-catalog-concerns-label:
+
+Managing catalog concerns
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When staff or patrons report concerns about bibliographic records, all concerns
+will be accessible through the catalog concerns report.
+
+-  *Get there:* More > Cataloging > Reports > Catalog concerns
+
+.. Note::
+
+   This report will only be visible if either the
+   :ref:`CatalogConcerns <catalogconcerns-label>` system preference or the
+   :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>` system preference are
+   enabled.
+
 .. _item-records-label:
 
 Item records

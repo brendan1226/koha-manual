@@ -801,6 +801,61 @@ Description:
 
    |advancedMARCeditor-dontshow|
 
+.. _catalogconcerns-label:
+
+CatalogConcerns
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ staff to report concerns about catalog records.
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Default: Don't allow
+
+Description:
+
+-  This system preference is used to turn on the
+   :ref:`concern reporting feature in the staff interface <report-concern-staff-label>`.
+
+-  When set to 'Allow' staff members can create concern tickets.
+
+See also:
+
+-  :ref:`CatalogerEmails <catalogeremails-label>`
+
+-  :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+
+.. _catalogeremails-label:
+
+CatalogerEmails
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use \_\_\_ as the notification address for catalog concerns.
+
+Default: empty
+
+Description:
+
+-  This system preference is used to define to which email address new catalog
+   concerns should be sent.
+
+-  You can input more than one email address by separating them with commas.
+
+-  If left empty, no email will be sent.
+
+-  The email sent is the TICKET\_NOTIFY notice, which can be customized in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+See also:
+
+-  :ref:`CatalogConcerns <catalogconcerns-label>`
+
+-  :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+
 .. _defaultclassificationsource-label:
 
 DefaultClassificationSource

@@ -1853,6 +1853,26 @@ Description:
 -  This system preference will control the option to return to your results
    and/or browse them from the detail page in the OPAC.
 
+.. _opaccatalogconcerns-label:
+
+OpacCatalogConcerns
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ OPAC users to report concerns about catalog records.
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Default: Don't allow
+
+Description:
+
+-  This system preference is used to turn on the
+   :ref:`concern reporting feature in the OPAC <report-concern-opac-label>`.
+
 .. _opaccloud-label:
 
 OpacCloud

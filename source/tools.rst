@@ -1245,6 +1245,30 @@ Here are some of what those notices do:
    -  The password reset feature is controlled by the
       :ref:`OpacResetPassword <opacresetpassword-label>` system preference.
 
+-  TICKET\_ACKNOWLEDGE
+
+   -  This notice is sent to the reporter of a catalog concern when they
+      :ref:`report a concern through the staff interface <report-concern-staff-label>`,
+      or when they :ref:`report a concern through the OPAC <report-concern-opac-label>`,
+      to acknowledge that the concern report was received.
+
+   -  The concern report feature is enabled in the staff interface by the
+      :ref:`CatalogConcerns <catalogconcerns-label>` system preference and in
+      the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+      system preference.
+
+-  TICKET\_NOTIFY
+
+   -  This notice is sent to the cataloging team, to the email address in the
+      :ref:`CatalogerEmails <catalogeremails-label>` system preference, to
+      notify them that
+      :ref:`a concern was reported about a bibliographic record <report-concern-staff-label>`.
+
+   -  The concern report feature is enabled in the staff interface by the
+      :ref:`CatalogConcerns <catalogconcerns-label>` system preference and in
+      the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+      system preference.
+
 -  TO\_PROCESS
 
    -  Used to notify a staff member if a purchase suggestion has been
@@ -2599,6 +2623,42 @@ To add content to the OPAC:
             is found in the tools module. The rest of the customizable blocks are 
             managed in the HTML customizations tool.
 
+      -  CatalogConcernHelp: content will appear at the bottom of catalog
+         concern form when
+         :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+         :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+         The default text is "Please describe your concern clearly and the
+         library will try to deal with it as quickly as possible".
+
+      -  CatalogConcernTemplate: content will appear in the main text area of
+         the catalog concern form when
+         :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+         :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+         The default text is
+
+         ::
+
+          **Describe the concern**
+
+          A clear and concise description of what the concern is.
+
+          **To Reproduce**
+
+          Steps to reproduce the behavior:
+          1. Go to '...'
+          2. Click on '....'
+          3. Scroll down to '....'
+          4. See error
+
+          **Expected behavior**
+
+          A clear and concise description of what you expected to happen.
+
+         .. Tip::
+
+            Since this will be in a text field, there is no way to add formatting.
+            Make sure to use the text editor, not the WYSIWYG editor, in order
+            to have line breaks in your text.
 
       -  OpacNavRight: content will appear on the right side of the OPAC page
 

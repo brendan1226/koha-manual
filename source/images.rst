@@ -620,6 +620,9 @@
 .. |addbatchitems| image:: images/cataloging/labelcreator/addbatchitems.png
         :alt: New label batch form
 
+.. |addconcern| image:: images/cataloging/addconcern.png
+				:alt: 'Add concern' form
+
 .. |addeditrules| image:: images/cataloging/autoitemmodage/addeditrules.png
         :alt: Automatic item modifications by age tool page, buttons at the top of the page are 'add rule', 'save', and 'cancel', there is a message 'there are no rules defined'.
 
@@ -727,6 +730,9 @@
 
 .. |checkitems| image:: images/cataloging/marcimport/checkitems.png
         :alt: Dropdown list of available options for importing items
+
+.. |concernstab| image:: images/cataloging/concernstab.png
+				:alt: The Concerns tab of a bibliographic record in the staff interface, it contains a table with the concerns reported for this record
 
 .. |confirmbatchdel| image:: images/cataloging/batchdelete/confirmbatchdel.png
         :alt: Details of the items to be deleted
@@ -931,6 +937,9 @@
 
 .. |newbatch| image:: images/cataloging/labelcreator/newbatch.png
         :alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Label batch' option
+
+.. |newconcern| image:: images/cataloging/newconcern.png
+				:alt: The 'New' button in a detailed record is clicked and the mouse cursor is on the 'New catalog concern' option
 
 .. |newfromframework| image:: images/cataloging/newfromframework.png
         :alt: A choice of bibliographic frameworks opens when the arrow next to the 'New record' button is clicked
@@ -1517,7 +1526,7 @@
         :alt: The detailed view of a bibliographic record, the selected tab at the bottom is Author identifiers, both authors are listed with their Scopus ID
 
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
-        :alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Save record, More searches
+        :alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Report a concern, Unhighlight, Send to device, Save record, More searches
 
 .. |cartcontents| image:: images/opac/cartcontents.png
         :alt: Content of the cart
@@ -1650,6 +1659,9 @@
 
 .. |relativecheckouts| image:: images/opac/relativecheckouts.png
         :alt: The Relatives' checkouts tab in a patron's summary page on the OPAC
+
+.. |reportaconcern| image:: images/opac/reportaconcern.png
+				:alt: The report a concern form
 
 .. |reportproblem| image:: images/opac/reportproblem.png
         :alt: The report a problem page
@@ -2134,6 +2146,9 @@
 .. |marcdetail| image:: images/staffinterface/marcdetail.png
         :alt: MARC details of a record in the staff interface
 
+.. |pendingrequests| image:: images/staffinterface/pendingrequests.png
+        :alt: Prompt on staff interface homepage to view pending article requests, pending purchase suggestions, patrons requesting modifications, pending catalog concerns, pending checkout notes, and pending OPAC problem reports
+
 .. |recorddetail| image:: images/staffinterface/recorddetail.png
         :alt: Detailed record in the staff interface
 
@@ -2142,9 +2157,6 @@
 
 .. |updatepatronrecords| image:: images/staffinterface/updatePatronRecords.png
         :alt: Confirm requests to update patron records in the staff interface
-
-.. |pendingrequests| image:: images/staffinterface/pendingrequests.png
-        :alt: Prompt on staff interface homepage to view pending article requests, pending purchase suggestions, and patrons requesting modifications
 
 .. TOOLS
 
