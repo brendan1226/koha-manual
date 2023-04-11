@@ -1269,6 +1269,26 @@ Here are some of what those notices do:
       the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
       system preference.
 
+-  TICKET\_RESOLVE
+
+   -  This notice is sent to the reporter of a catalog concern when
+      :ref:`the concern is marked as resolved with the 'Notify' flag <manage-catalog-concerns-label>`.
+
+   -  The concern report feature is enabled in the staff interface by the
+      :ref:`CatalogConcerns <catalogconcerns-label>` system preference and in
+      the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+      system preference.
+
+-  TICKET\_UPDATE
+
+   -  This notice is sent to the reporter of a catalog concern when
+      :ref:`the concern is updated with the 'Notify' flag <manage-catalog-concerns-label>`.
+
+   -  The concern report feature is enabled in the staff interface by the
+      :ref:`CatalogConcerns <catalogconcerns-label>` system preference and in
+      the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+      system preference.
+
 -  TO\_PROCESS
 
    -  Used to notify a staff member if a purchase suggestion has been

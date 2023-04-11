@@ -1685,6 +1685,43 @@ will be accessible through the catalog concerns report.
    :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>` system preference are
    enabled.
 
+.. Note::
+
+   To access this page, staff members need the
+   :ref:`edit\_catalogue permission <patron-permissions-defined-label>`.
+
+|catalogconcerns|
+
+From this report, you can see all concerns, ordered by date, with the name of
+the reporter, the details of the concern, the title of the bibliographic record,
+the status (open or resolved), and if resolved, the date and name of the staff
+member who managed it.
+
+.. Note::
+
+   By default, all concerns are shown. If needed, you can click on 'Hide
+   resolved' at the top of the page to hide concerns that have already been
+   resolved.
+
+   Click 'Show all' to return to the full table.
+
+To see the details of a concern, either click the text in the 'Details' column,
+or click the 'Details' button in the 'Actions' column.
+
+|concerndetails|
+
+From this view, you can enter a comment in the 'Update' field.
+
+To simply add the comment as an update, click the 'Comment' button.
+
+If this concern is resolved, click the 'Resolve' button.
+
+If 'Notify' is checked, the reporter will receive an email indicating that the
+concern was updated. The email sent for an update is the TICKET\_UPDATE notice,
+and the email sent when the concern is resolved is the TICKET\_RESOLVE notice,
+both of which can be customized in the
+:ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _item-records-label:
 
 Item records

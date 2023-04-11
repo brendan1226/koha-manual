@@ -716,6 +716,9 @@
 .. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
         :alt: Form to export bibliographic records
 
+.. |catalogconcerns| image:: images/cataloging/catalogconcerns.png
+        :alt: Catalog concerns report, showing the date, reporter's name, details, title of the concerned bibliographic record, and status, with a 'Details' button
+
 .. |catalogingbuttons| image:: images/cataloging/catalogingbuttons.png
         :alt: Buttons at the top of the cataloging module: Advanced editor, New record (with caret for framework options), and New from Z39.50/SRU (with caret for framework options)
 
@@ -730,6 +733,9 @@
 
 .. |checkitems| image:: images/cataloging/marcimport/checkitems.png
         :alt: Dropdown list of available options for importing items
+
+.. |concerndetails| image:: images/cataloging/concerndetails.png
+        :alt: Details of a catalog concern, the text the reporter submitted is visible, there is a field to enter an update, a 'Notify' check box, and buttons are 'Resolve' and 'Comment'
 
 .. |concernstab| image:: images/cataloging/concernstab.png
 				:alt: The Concerns tab of a bibliographic record in the staff interface, it contains a table with the concerns reported for this record
