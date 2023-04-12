@@ -1136,8 +1136,8 @@ Here are some of what those notices do:
 
    -  This notice is sent to the email address in the
       :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` system
-      preference when a patron
-      :ref:`reports a problem on the OPAC <opac-report-problem-label>`.
+      preference, or the :ref:`library <libraries-label>`'s email address when
+      a patron :ref:`reports a problem on the OPAC <opac-report-problem-label>`.
 
 -  RECEIPT
 

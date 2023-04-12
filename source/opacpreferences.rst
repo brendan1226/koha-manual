@@ -2121,7 +2121,8 @@ Description:
    which enables patrons to send problem reports from the OPAC.
 
 -  Problem reports are sent by email to the address in
-   :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>`.
+   :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` or to the
+   :ref:`library <libraries-label>`'s email address.
 
    .. Note::
 

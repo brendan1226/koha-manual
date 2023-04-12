@@ -1806,7 +1806,9 @@ specify what exactly is the problem.
 
 The problem report is sent to the Koha administrator by email (to the address
 in :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>`), and will appear
-in the :ref:`Opac problem reports tool <opac-problem-reports-tool>`.
+in the :ref:`OPAC problem reports tool <opac-problem-reports-tool>`. If the
+:ref:`library <libraries-label>` has an email address, the patron will have the
+choice to either send the problem report to the library or to the administrator.
 
 .. Note::
 
