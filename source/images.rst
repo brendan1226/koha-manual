@@ -1405,6 +1405,9 @@
 .. |placeholdsingle| image:: images/circ/placeholdsingle.png
         :alt: Form for placing a hold on a single bibliographic record
 
+.. |prevcheckout| image:: images/circ/warnings/prevcheckout.png
+        :alt: Checkout warning message: Please confirm checkout Patron has previously checked out this title ... Check out anyway? Yes, check out (Y), No, don't check out (N)
+
 .. |recallsawaitingpickup| image:: images/circ/recalls/recallsawaitingpickup.png
         :alt: Recalls awaiting pickup list
 
@@ -3107,7 +3110,6 @@
 .. |image1387| image:: images/illrequests/CreateILLstaff1.png
 .. |image1388| image:: images/illrequests/createILLstaff2.png
 .. |image1389| image:: images/illrequests/confirmrequeststaff.png
-.. |image1390| image:: images/circ/warnings/prevcheckout.png
 .. |image1391| image:: images/opac/checkoutnote.png
 .. |image1392| image:: images/patrons/account_renewal_date.png
 .. |image1393| image:: images/patrons/renew_account.png

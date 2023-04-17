@@ -62,26 +62,39 @@ Description:
    An alert will show up on the screen indicating that patron has indeed checked
    this item out. Staff will be prompted to allow the checkout to occur.
 
-   |image1390|
+   |prevcheckout|
 
 -  If the value is set to 'do not', Koha will not check the patron's circulation
    history.
 
--  When the value is set to 'Unless overridden by patron category, do', this will 
+-  When the value is set to 'Unless overridden by patron category, do', this will
    check the patron's circulation history unless the patron's
-   :ref:`personal setting <add-a-new-patron-label>` or the :ref:`patron category setting <adding-a-patron-category-label>` 
-   specifically say not to.
+   :ref:`personal setting <add-a-new-patron-label>` or the
+   :ref:`patron category setting <adding-a-patron-category-label>` specifically
+   say not to.
 
 -  Lastly, if the value is set to 'Unless overridden by patron category, do not',
-   Koha will not check circulation history unless the patron's :ref:`personal
-   setting <add-a-new-patron-label>` or the
-   :ref:`patron category setting <adding-a-patron-category-label>` specifically say
-   to check.
+   Koha will not check circulation history unless the patron's
+   :ref:`personal setting <add-a-new-patron-label>` or the
+   :ref:`patron category setting <adding-a-patron-category-label>` specifically
+   say to check.
 
-     **Note**
+.. Note::
 
-This system preference will not work for patrons that have chosen to anonymize
-their reading history.
+   This system preference will not work for patrons that have chosen to anonymize
+   their reading history.
+
+.. Note::
+
+   The circulation history will be checked at record-level for most items,
+   except if the item is on a serial record.
+
+   This means that if a patron has checked out a copy of a book, the warning
+   will show if they try to check out any item of the same record.
+
+   However, if the record has 's' in its leader, position 7, marking this
+   record as a serial, the warning will only show if they try to check out the
+   exact same item.
 
 .. _checkprevcheckoutdelay-label:
 

@@ -472,6 +472,12 @@ acknowledged before you will be able to continue checking items out.
 
       |CircConfirmItemParts-require-checkout|
 
+-  If the :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference
+   says to check the patron's circulation history, a warning will show to
+   indicate that the patron has already checked out the item
+
+   |prevcheckout|
+
 .. _checkoutnotes-label:
 
 Checkout notes
