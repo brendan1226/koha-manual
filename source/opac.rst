@@ -541,6 +541,13 @@ a confirmation.
    SHARE\_ACCEPT. Both messages are customizable in the
    :ref:`Notices and slips tool <notices-and-slips-label>`.
 
+The other patron will see the shared list with their own private lists (the type
+will be 'Shared' rather than 'Private'). They will also have the option to
+remove the share, if they don't want to have access to this list anymore.
+
+The owner of the shared list will have the option to transfer the ownership of
+the list to one of the patrons with whom the list is shared.
+
 If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
 enabled, patrons will have the possibility of
 :ref:`adding tags to titles <opac-tagging-label>` from the list view.

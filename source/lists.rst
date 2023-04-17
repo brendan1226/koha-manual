@@ -3,7 +3,7 @@
 .. _lists-and-cart-label:
 
 Lists and cart
-==============
+===============================================================================
 
 Lists are a way to save a collection of content on a specific topic or
 for a specific purpose. The cart is a session specific storage space.
@@ -13,12 +13,12 @@ for a specific purpose. The cart is a session specific storage space.
 .. _lists-label:
 
 Lists
-------------------
+-------------------------------------------------------------------------------
 
 .. _create-a-list-label:
 
 Create a list
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 A list can be created by visiting the Lists page and clicking 'New list'
 
@@ -28,25 +28,39 @@ The new list form offers several options for creating your list:
 
 |newlistform|
 
--  The name is what will appear on the list of lists
+-  Name: the name is what will appear on the list of lists, it is the only
+   required field
 
--  You can also choose how to sort the list
+-  Owner: this is the username of the owner of the list, the creator is the
+   default owner, but that can be changed later
 
--  Next, decide if your list is going to be private or public
+-  Sort this list by: you can choose how to sort the list (by
+   title, author, publication year, call number or date added to the list)
+
+-  Public: decide if the list is going to be private or public
 
    -  A private list can be seen only by you
 
-   -  A public list can be seen by everybody
+   -  A public list can be seen by everybody, including OPAC users
 
--  Finally decide what your permissions will be on the list. You can allow
-   changes to the list from:
+-  Allow changes to contents from: decide who has permission to add or remove
+   titles from the list
 
    -  Nobody: this will close the list to contributions
 
-   -  Owner only: only you will be able to add or remove items from the list
+   -  Owner only: only you will be able to add or remove items from the list.
+      If the list is public or shared, the OPAC users or sharers will not be
+      able to change the list contents.
 
-   -  Anyone seeing this list: other users will be able to add or remove
-      items from the list
+   -  Anyone seeing this list: everyone who has access to the list will be able
+      to add or remove titles. If the list is public, this means everyone. If
+      the list is private, only the owner will have the ability to change the
+      contents. And if the list is shared, the owner and sharers will have this
+      ability.
+
+   -  Staff only: this option will make the list editable by all staff members
+      (users with the catalogue
+      :ref:`permission <patron-permissions-defined-label>`).
 
 A list can also be created from the catalog search results
 
@@ -59,11 +73,14 @@ A list can also be created from the catalog search results
 
    |newlistfromsearch|
 
-   -  Name the list and choose what type of list this is
+   -  Name: the name is what will appear on the list of lists, it is the only
+      required field
+
+   -  Category: decide if the list is going to be private or public
 
       -  A private list can be seen only by you
 
-      -  A public list can be seen by everybody
+      -  A public list can be seen by everybody, including OPAC users
 
    -  The list will have the default sort (title) and the default modification
       permissions (owner only).
@@ -74,19 +91,21 @@ the 'Add to' menu at the top of the search results.
 .. _add-to-a-list-label:
 
 Add to a list
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To add titles to an existing list click on the list name from the page
 of lists
 
 |listslist|
 
-To open a list you can click the list name.
-
-From that page you can add titles by scanning barcodes into the box at
-the bottom of the page
+To open a list, click the list name.
 
 |listcontents|
+
+From that page, click 'Add items' to add titles by scanning barcodes into the
+box, or entering biblionumbers.
+
+|additemstolist|
 
 A title can also be added to a list by selecting titles on the search
 results page and choosing the list from the 'Add to' menu
@@ -96,11 +115,37 @@ results page and choosing the list from the 'Add to' menu
 .. _viewing-lists-label:
 
 Viewing lists
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To see the contents of a list, visit the Lists page on the staff client
+To see the contents of a list, visit the Lists page in the staff interface
 
 |listslist|
+
+From this page, you can perform some actions on the lists.
+
+-  Edit: will allow you to edit the description and permissions for
+   this list
+
+   .. Note::
+
+      For public lists, this option will only appear to staff members with the
+      edit\_public\_lists :ref:`permission <patron-permissions-defined-label>`.
+
+-  Delete: will delete the list
+
+   .. Note::
+
+      For public lists, this option will only appear to staff members with the
+      delete\_public\_lists :ref:`permission <patron-permissions-defined-label>`.
+
+-  Transfer: will allow you to change the owner of the list
+
+   .. Note::
+
+      This option is only possible on public lists.
+
+      This option will only appear to staff members with the
+      edit\_public\_lists :ref:`permission <patron-permissions-defined-label>`.
 
 Clicking on the 'List name' will show the contents of the list
 
@@ -108,17 +153,20 @@ Clicking on the 'List name' will show the contents of the list
 
 From this list of items you can perform several actions
 
--  'New list' will allow you to create another list
+-  New list: will allow you to create another list
 
--  'Edit' will allow you to edit the description and permissions for
+-  Add items: will allow you to add items to the list with barcodes or
+   biblionumbers
+
+-  Edit: will allow you to edit the description and permissions for
    this list, or delete this list
 
--  'Download list' will allow you to download the cart using one of 3
+-  Download list: will allow you to download the list using one of 3
    default formats or your :ref:`CSV profiles <csv-profiles-label>`
 
--  'Send list' will send the list to the email address you enter
+-  Send list: will send the list to the email address you enter
 
--  'Print list' will present you with a printable version of the list
+-  Print list: will present you with a printable version of the list
 
 You can sort the columns by clicking on the column header.
 

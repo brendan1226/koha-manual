@@ -608,6 +608,11 @@ There will be an alert if the patron has checkouts, holds, fines or credits.
 
    |image1462|
 
+-  If a patron has public or shared :ref:`lists <lists-label>`, those will be
+   deleted along with the patron, unless the
+   :ref:`ListOwnershipUponPatronDeletion <listownershipuponpatrondeletion-label>`
+   system preference is set to 'change owner of these lists'.
+
 .. _managing-patron-self-edits-label:
 
 Managing patron self edits
@@ -774,13 +779,32 @@ Patron permissions defined
       -  Requires that the staff member also has
          circulate\_remaining\_permissions
 
--  Staff access, allows viewing the catalogue in staff client (catalogue)
+-  Staff access, allows viewing the catalogue in staff interface (catalogue)
    **Required for staff login.**
 
-      **Important**
+   .. Important::
 
-      Must be given to all staff members to allow them to login
-      to the staff interface
+      This permission must be given to all staff members to allow them to log
+      into the staff interface
+
+   -  This will allow access to the staff interface, with the possibility of
+
+      -  searching the catalogue (:ref:`simple search <basic-searching-label>`,
+         :ref:`advanced search <advanced-searching-label>` and
+         :ref:`item search <item-searching-label>`)
+
+      -  searching the authorities
+
+      -  viewing the checkout history of a title (no patron information is shown)
+
+      -  :ref:`creating private or public lists <create-a-list-label>`,
+         :ref:`adding items to private lists and public lists <add-to-a-list-label>`,
+         if the public list permission allows it, editing and deleting private
+         lists
+
+      -  using the :ref:`cart <cart-label>`
+
+      -  viewing :ref:`course reserves <course-reserves-label>`
 
 -  Manage Koha system settings (Administration panel) (parameters)
 
@@ -1484,16 +1508,24 @@ Patron permissions defined
 
 -  Lists (lists)
 
-      **Important**
+   .. Important::
 
-      All staff have permission to create and modify their own
-      lists, this permission is only necessary if you'd like to give
-      a staff member permission to delete public lists that they
+      All staff members have permission to create, modify and delete their own
+      lists. These permissions are only necessary if you'd like to give
+      a staff member permission to edit or delete public lists that they
       have not created.
 
    -  Delete public lists (delete\_public\_lists)
 
       -  The ability to delete public lists created by someone else
+
+   -  Edit public lists (edit\_public\_lists)
+
+      -  The ability to edit the name, settings, and permissions of a public
+         list owned by someone else.
+
+      -  This does not give the staff member permission to change the contents
+         of the list, unless the list permissions allow them to.
 
 -  Patron clubs (clubs)
 

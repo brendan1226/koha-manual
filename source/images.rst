@@ -1484,6 +1484,9 @@
 
 .. LISTS
 
+.. |additemstolist| image:: images/lists/additemstolist.png
+        :alt: Window to add items to a list by barcode or biblionumber
+
 .. |addtocart| image:: images/lists/addtocart.png
         :alt: Add titles to cart from search results
 

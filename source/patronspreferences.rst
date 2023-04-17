@@ -237,6 +237,58 @@ Values:
     access or not unless the patron has chosen to have their history
     anonymized via their :ref:`privacy page <your-privacy-label>`.
 
+.. _listownershipuponpatrondeletion-label:
+
+ListOwnershipUponPatronDeletion
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When deleting a patron who owns public or shared lists, \_\_\_ .
+
+Default: delete these lists
+
+Values:
+
+-  delete these lists
+
+-  change owner of these lists
+
+Description:
+
+-  This system preference lets you decide what happens to public or shared
+   :ref:`lists <lists-label>` when their owner (creator) is deleted.
+
+-  For example, this is used to salvage public lists when a staff member is
+   deleted.
+
+-  If 'change owner of these lists' is chosen, make sure to enter the new owner's
+   borrowernumber in the :ref:`ListOwnerDesignated <listownerdesignated-label>`
+   system preference.
+
+-  This system preference does not affect private lists. Private lists will be
+   deleted with the patron.
+
+.. _listownerdesignated-label:
+
+ListOwnerDesignated
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When changing owner at patron deletion, use borrowernumber \_\_\_ as new
+list owner, or leave this field empty in order to change owner to the active
+staff member who deletes the patron.
+
+Default: (empty)
+
+Description:
+
+-  This system preference is used when
+   :ref:`ListOwnershipUponPatronDeletion <listownershipuponpatrondeletion-label>`
+   is set to 'change owner of these lists'.
+
+-  The borrowernumber in this system preference will be the recipient of the
+   public and shared lists of deleted patrons.
+
+-  If left empty, the user who deletes the patron will be the recipient of the
+   patron's public and shared lists
 
 .. _lockexpireddelay-label:
 
