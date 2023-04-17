@@ -884,6 +884,31 @@ Descriptions:
    9781843345855 but the ISBN was cataloged as 978-1843345855 you'll
    still be able to find it if this system preference is set to 'search'.
 
+.. _searchwithissnvariations-label:
+
+SearchWithISSNVariations
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When searching on the ISSN index, \_\_\_ on all variations of the ISSN.
+
+Default: don't search
+
+Values:
+
+-  don't search
+
+-  search
+
+Descriptions:
+
+-  If this system preference is set to 'search' you'll be able to search for
+   ISSNs without the hyphen. For example, searching for 12345678 will find
+   records that have the ISSN 1234-5678.
+
+-  This system preference currently works in the
+   :ref:`advanced search <advanced-searching-label>`, when using the ISSN index,
+   and in the :ref:`orders advanced search in acquisitions <searching-orders-label>`.
+
 .. _unimarcauthorsfacetsseparator-label:
 
 UNIMARCAuthorsFacetsSeparator
