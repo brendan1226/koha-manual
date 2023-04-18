@@ -26,11 +26,11 @@ production:
         - build/en/html
     stage: deploy
     script:
-    - DEBIAN_FRONTEND=noninteractive apt-get install -y python3-stemmer python3-pip enchant-2 make rsync
-    - pip3 install sphinx
-    - pip3 install pyenchant
-    - pip3 install sphinxcontrib-spelling
-    - pip3 install sphinx_rtd_theme
+    - DEBIAN_FRONTEND=noninteractive apt-get install -y python3-stemmer python3-pip python3-venv enchant-2 make rsync
+    - mkdir ~/environments
+    - python3 -m venv ~/environments/sphinx-koha-manual
+    - source ~/environments/sphinx-koha-manual/bin/activates
+    - python -m pip install sphinx pyenchant sphinxcontrib-spelling sphinx_rtd_theme
     - make all_epub # build/LANG/epub
     - make all_html # build/LANG/html
     - rsync -c -u -r -e "ssh" --del --progress build/* chrisc@www.koha-community.org:/var/www/manual/22.11/

@@ -64,7 +64,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'Koha Manual'
-copyright = '2021-22, Koha Community'
+copyright = '2021-23, Koha Community'
 author = 'Koha Community'
 
 # The version info for the project you're documenting, acts as replacement for
