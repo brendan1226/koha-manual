@@ -1193,6 +1193,19 @@ From this tab, patrons can also cancel holds. Depending on the
 :ref:`waiting hold cancellation policy <defaultwaitingholdcancellationpolicy-label>`,
 they may also be able to cancel holds that are already waiting for them.
 
+Depending on the value of the :ref:`OPACAllowUserToChangeBranch <opacallowusertochangebranch-label>`
+system preference, the patron may be able to change the pickup library of holds.
+When one or more status is selected in the system preference, a 'Change' link
+will appear under the current pickup library's name for holds that have that
+status.
+
+|myholds-changepickuplibrary|
+
+When the patron clicks on the 'Change' link, there is a pop-up with a selection
+of libraries that allow hold pickups.
+
+|myholds-changepickuplibrary-modal|
+
 If your library :ref:`allows recalls<recalls-label>`, the patron can see the
 recalls they have requested and their various statuses in the 'Recalls' tab.
 

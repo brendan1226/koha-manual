@@ -494,6 +494,8 @@ Values:
 
 -  author
 
+-  biblionumber
+
 -  call number
 
 -  date of publication

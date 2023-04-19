@@ -1066,6 +1066,14 @@ Patron permissions defined
 
       -  Grant the ability to apply discounts to charges
 
+   -  Add manual credits to a patron account (manual\_credit)
+
+      -  The ability to :ref:`add manual credits to a patron's account <creating-manual-credits-label>`
+
+   -  Add manual invoices to a patron account (manual\_invoice)
+
+      -  The ability to :ref:`create manual invoices in a patron's account <creating-manual-invoices-label>`
+
    -  Payout credits to patrons (payout)
 
       -  Grant the ability to reimburse credits to patrons
@@ -2032,6 +2040,12 @@ Creating manual invoices
 
 For fees that are not automatically charged, staff can create a manual invoice.
 
+.. Note::
+
+   Staff need the manual\_invoice (or superlibrarian)
+   :ref:`permission <patron-permissions-label>` in order to add manual credits
+   to a patron's account.
+
 -  Click on the 'Create manual invoice' tab
 
    |manualinvoice|
@@ -2680,6 +2694,12 @@ Creating manual credits
 
 Manual credits can be used to pay off parts of fines, or to forgive a
 fine amount.
+
+.. Note::
+
+   Staff need the manual\_credit (or superlibrarian)
+   :ref:`permission <patron-permissions-label>` in order to add manual credits
+   to a patron's account.
 
 -  Click 'Create manual credit'.
 

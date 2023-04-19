@@ -2782,31 +2782,51 @@ Do this for every library that offers curbside pickup.
 .. _patron-restriction-types-label:
 
 Patron restrictions
-~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you are using patron restrictions, you can manage the restriction
 types available from here.
 
+Patron restrictions are enabled by the
+:ref:`PatronRestrictionTypes <patronrestrictiontypes-label>` system preference.
+
+.. Note::
+
+   The manage\_restrictions (or superlibrarian) permission is required to access
+   this page.
+
 -  *Get there:* More > Administration > Patrons and circulation > Patron
    restrictions
+
+|patronrestrictiontypes|
 
 .. _adding-a-patron-restriction-type-label:
 
 Adding a restriction type
-^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To add a new restriction type, click the 'New restriction' button at the 
-top of the page and enter the new code and a corresponding label.
+top of the page.
 
-Once you click Save, your restriction will be saved and will be listed in
+|newrestriction|
+
+-  Code: enter a code for the restriction. Codes are limited to 50 characters
+   and should not contain spaces, diacritics, or special characters.
+
+-  Name: enter the name for the restriction. The name will be the one displayed
+   throughout Koha.
+
+Once you click 'Save', your restriction will be saved and will be listed in
 the table of restriction types.
+
+|patronrestrictiontypes|
 
 Locally created restriction types can be set to set as the default restriction
 type to use when manually adding a restriction to a patron account. This can be
 achieved using the 'Make default' button.
 
 You can also delete any locally created restriction types using the 'Delete' so 
-long as they have not be assigned as the default.
+long as they have not been assigned as the default.
 
 .. _accounting-administration-label:
 

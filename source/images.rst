@@ -435,11 +435,17 @@
 .. |newpatroncategory| image:: images/admin/patroncirc/newpatroncategory.png
         :alt: New patron category form
 
+.. |newrestriction| image:: images/admin/patroncirc/newrestriction.png
+        :alt: New patron restriction type form
+
 .. |pa_class| image:: images/admin/patroncirc/pa_class.png
         :alt: Tables of all patron attribute types already set up, separated in two tables, 'Unclassified types' and 'Additional ID'
 
 .. |patroncatlist| image:: images/admin/patroncirc/patroncatlist.png
         :alt: Patron categories table
+
+.. |patronrestrictiontypes| image:: images/admin/patroncirc/patronrestrictiontypes.png
+        :alt: Patron restriction types administration page, table with restriction types, each type has an Edit action button, manually added types also have Delete and Make default buttons
 
 .. |showattribute| image:: images/admin/patroncirc/showattribute.png
         :alt: The brief display of patron information on the left of the patron file, it has an extra line with Employee #
@@ -1606,6 +1612,12 @@
 .. |myholds| image:: images/opac/myholds.png
         :alt: The Holds tab in a patron's summary page on the OPAC
 
+.. |myholds-changepickuplibrary| image:: images/opac/myholds-changepickuplibrary.png
+        :alt: The Holds tab in a patron's summary page on the OPAC, OPACAllowUserToChangeBranch is enabled for pending holds, there is a Change link under the current pickup library's name
+
+.. |myholds-changepickuplibrary-modal| image:: images/opac/myholds-changepickuplibrary-modal.png
+        :alt: Pop-up window for the patron to choose a new pickup library for their hold
+
 .. |myrecalls| image:: images/opac/myrecalls.png
         :alt: The Recalls tab in a patron's summary page on the OPAC
 
@@ -2163,6 +2175,9 @@
 
 .. |recorddetail| image:: images/staffinterface/recorddetail.png
         :alt: Detailed record in the staff interface
+
+.. |searchbar-catalog-librarypulldown| image:: images/staffinterface/searchbar-catalog-librarypulldown.png
+        :alt: Menu and search bar at the top of the page in the staff interface, the Search catalog option is selected, the mouse cursor is on  the settings icon and there is a library drop-down menu
 
 .. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
         :alt: Menu and search bar at the top of the page in the staff interface

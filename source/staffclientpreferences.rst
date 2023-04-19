@@ -921,6 +921,32 @@ See also:
 
 -  :ref:`OPACShowCheckoutName <OPACShowCheckoutName-label>`
 
+.. _intranetaddmastheadlibrarypulldown-label:
+
+IntranetAddMastheadLibraryPulldown
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_  a library select pulldown menu on the staff header search.
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Default: Don't show
+
+Description:
+
+-  When set to 'Show', there will a settings icon in the catalog search bar that,
+   when clicked, will give the option of choosing a specific library.
+
+   |searchbar-catalog-librarypulldown|
+
+-  This will search for records that have items whose home library is the
+   selected library. It's the same as the
+   :ref:`library limit on the advanced search page <advanced-search-location-availability-label>`.
+
 .. _intranetbookbag-label:
 
 intranetbookbag

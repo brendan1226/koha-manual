@@ -2999,6 +2999,41 @@ Values:
 
 -  Don't allow
 
+.. _opacallowusertochangebranch-label:
+
+OPACAllowUserToChangeBranch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Asks: Allow users to change the library to pick up a hold for these statuses:
+\_\_\_
+
+Default: none
+
+Values (multiple values allowed):
+
+-  [Select all]
+
+-  In transit
+
+-  Pending
+
+-  Suspended
+
+Description:
+
+-  This system preference is used to allow patrons to change the pickup location
+   of their holds through their account in the OPAC.
+
+-  This system preference allows multiple values. Check all that apply.
+
+-  By default, patrons cannot change the pickup location of their holds from the
+   OPAC.
+
+-  When one or more status is selected, a 'Change' link will appear under the
+   current pickup library's name for holds that have that status in the holds
+   tab of the :ref:`patron's account <your-summary-label>`.
+
+   |myholds-changepickuplibrary|
+
 .. _opacallowusertochoosebranch-label:
 
 OPACAllowUserToChooseBranch
@@ -4249,21 +4284,22 @@ Description:
 .. _patronrestrictiontypes-label:
 
 PatronRestrictionTypes
-^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the type of patron restriction to be specified when applying manually. 
+
+Default: Don't allow
 
 Values:
 
 - Allow
+
 - Don't allow
 
 Description:
 
-- This preference allows staff the ability to pick a restriction type when adding a 
-  manual restriction to a patron. 
+- This preference allows staff the ability to pick a restriction type when
+  :ref:`adding a manual restriction to a patron <patron-restrictions-label>`.
 
 .. _restrictionblockrenewing-label:
 
