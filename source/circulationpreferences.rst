@@ -1044,6 +1044,31 @@ Values:
    -  The :ref:`circulation and fines policies <circulation-and-fines-rules-label>` will be
       determined by the library that checked the item out to the patron
 
+.. _circcontrolreturnsbranch-label:
+
+CircControlReturnsBranch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: To determine whether an item is transferred or remains in the library
+after checkin, use the circulation rules of \_\_\_.
+
+Default: the library the item is owned by (homebranch)
+
+Values:
+
+-  the library the item is checked in at (checkin library)
+
+-  the library the item is currently held by (holdingbranch)
+
+-  the library the item is owned by (homebranch)
+
+Description:
+
+-  This system preference controls which
+   :ref:`return policy rule <item-hold-policies-label>` (item returns home,
+   item returns to issuing library, or item floats) is used when checking in
+   items.
+
 .. _consideronsitecheckoutsasnormalcheckouts-label:
 
 ConsiderOnSiteCheckoutsAsNormalCheckouts
@@ -4427,6 +4452,115 @@ Asks: Warn librarians that a patron has excessive return claims if the patron ha
 Description:
 
 -  Enter a number if a library would like to set a limit to the number of returns claims that the patron can have before showing a warning on the patron's screen.
+
+.. _sip2preferences-label:
+
+SIP2
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _sip2sortbinmapping-label:
+
+SIP2SortBinMapping
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use the following mappings to determine the sort_bin of a returned item.
+
+Description:
+
+-  This system preference is used to set the 'sort bin' or CL response for SIP
+   equipment when checking in an item.
+
+-  This system preference must be filled with a specific syntax.
+
+   -  Each mapping should be on its own line.
+
+   -  Each mapping should be of the form
+
+      ::
+
+       branchcode:item field:comparator:item field value:sort bin number
+
+      where
+
+      -  'branchcode' is the library where the checkin is being performed (i.e.
+         library assigned to the SIP user)
+
+      -  'item field' is a database column in the items table
+
+      -  'comparator' is the type of comparison, possible values are:
+
+        -  :code:`eq` (is equal to)
+
+        -  :code:`<` (is less than)
+
+        -  :code:`<=` (is less than or equal to)
+
+        -  :code:`>` (is greater than)
+
+        -  :code:`>=` (is greater than or equal to)
+
+        -  :code:`ne` (is not equal to)
+
+      - 'item field value' is the value to compare against the value in the
+        specified 'item field'
+
+        .. Note::
+
+           Specifying 'item field value' with a leading :code:`\$` and an item field
+           name will use the value of that field in the item for comparison.
+
+           For example, :code:`\$holdingbranch` will compare the item field to the item's
+           homebranch.
+
+      - 'sort bin number' is the expected return value in the CL field of the
+        SIP response for an item matching the rule
+
+-  Mapping examples
+
+   ::
+
+    CPL:itype:eq:BOOK:1
+
+   This will return sort bin 1 for an item of itemtype 'BOOK' returned to CPL.
+
+   ::
+
+    CPL:itemcallnumber:<:339.6:3
+
+   This will return sort bin 3 for an item with a callnumber less than 339.6
+   returned to CPL .
+
+   ::
+
+    CPL:homebranch:ne:\$holdingbranch:X
+
+   This will return sort bin 'X' for an item returned to CPL where the
+   holdingbranch is not equal to the homebranch (i.e. any item belonging to a
+   different branch than CPL).
+
+.. _uselocationasaqisip-label:
+
+UseLocationAsAQInSIP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use \_\_\_ for AQ field in SIP protocol.
+
+Default: homebranch
+
+Values:
+
+-  homebranch
+
+-  permanent\_location
+
+Description:
+
+-  This system preference allows you to decide which item information is used
+   as the AQ response for SIP equipment.
+
+-  AQ is used in automated sorting bins, for example, as the item's 'permanent
+   location'. For some libraries, that might mean the item's home library,
+   whereas for others it might mean the item's permanent location.
 
 Self check-in module (sci-main.pl)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

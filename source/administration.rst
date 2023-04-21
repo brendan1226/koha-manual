@@ -2347,7 +2347,7 @@ Default holds policy by item type
 For this library, you can edit hold and return policies for a given item
 type, regardless of the patron's category.
 
-|image163|
+|holdsperitem|
 
 The various hold policies have the following effects:
 
@@ -2417,6 +2417,12 @@ placed on hold if the items' owning library and the patron's home
 library are the same. You can also block holds completely on specific
 item types from this form. This is also how you can set up floating item
 types and types that remain with their home library.
+
+.. Note::
+
+   The library whose return policy is used is determined by the
+   :ref:`CircControlReturnsBranch <circcontrolreturnsbranch-label>` system
+   preference.
 
 .. _patron-attribute-types-label:
 

@@ -838,6 +838,60 @@ Description:
 -  If this system preference is disabled, records are displayed faster when
    using the default XSLT stylesheets.
 
+.. _retaincatalogsearchterms-label:
+
+RetainCatalogSearchTerms
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ search terms between searches when searching from the 'search the
+catalog' tab in the staff interface header.
+
+Default: Retain
+
+Values:
+
+-  Don't retain
+
+-  Retain
+
+Description:
+
+-  This system preference is used to determine whether or not, for catalog
+   searches in the staff interface, the search term entered in the search bar
+   at the top of the page stays there once the search is launched.
+
+-  If set to "Don't retain", the search bar will be emptied after the search is
+   launched.
+
+-  If set to "Retain", the search term will stay in the search bar.
+
+.. _retainpatronssearchterms-label:
+
+RetainPatronsSearchTerms
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ search terms between searches when searching from the 'checkout'
+and 'search patrons' tab in the staff interface header.
+
+Default: Retain
+
+Values:
+
+-  Don't retain
+
+-  Retain
+
+Description:
+
+-  This system preference is used to determine whether or not, for checkout and
+   patron searches in the staff interface, the search term entered in the search
+   bar at the top of the page stays there once the search is launched.
+
+-  If set to "Don't retain", the search bar will be emptied after the search is
+   launched.
+
+-  If set to "Retain", the search term will stay in the search bar.
+
 .. _searchlimitlibrary-label:
 
 SearchLimitLibrary

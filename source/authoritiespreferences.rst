@@ -151,56 +151,89 @@ Values:
 .. _autocreateauthorities-label:
 
 AutoCreateAuthorities
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: do not generate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When editing records, \_\_\_ authority records that are missing.
 
+Default: don't generate
+
 Values:
 
--  do not generate
+-  don't generate
 
 -  generate
 
-    **Important**
+Description:
 
-    `BiblioAddsAuthorities <#biblioaddsauthorities>`__ must be set to
-    "allow" for this to have any effect
+-  This system preference allows you to decide if Koha automatically creates
+   new authority records from the bibliographic records.
+
+.. Warning::
+
+   :ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+   must be set to "don't require", otherwise this system preference has no
+   effect.
+
+-  If this is set to "don't generate", and catalogers enter uncontrolled terms
+   in controlled fields, Koha will not generate matching authority records.
+
+-  If set to "generate" (and
+   :ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+   is set to "don't require"), Koha will automatically create authority records
+   for headings that don't have any authority link when saving a bibliographic
+   record.
+
+.. _generateauthorityfield667-label:
+
+GenerateAuthorityField667
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use the following text as default value for the 667$a field of MARC21
+authority records: \_\_\_
+
+Default: Machine generated authority record
 
 Description:
 
--  When this and `BiblioAddsAuthorities <#biblioaddsauthorities>`__ are
-   both turned on, automatically create authority records for headings
-   that don't have any authority link when cataloging. When
-   BiblioAddsAuthorities is on and AutoCreateAuthorities is turned off,
-   do not automatically generate authority records, but allow the user
-   to enter headings that don't match an existing authority. When
-   BiblioAddsAuthorities is off, this has no effect.
+-  This system preference is used when Koha automatically creates authority
+   records when
+   :ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+   is set to "don't require" and
+   :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>` is set to
+   "generate".
 
-.. _biblioaddsauthorities-label:
+-  Enter the text you want to use in the 667$a field.
 
-BiblioAddsAuthorities
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.. Note::
 
-Default: allow
+   This system preference is only used when :ref:`marcflavour <marcflavour-label>`
+   is set to MARC21.
 
-Asks: When editing records, \_\_\_ them to automatically create new
-authority records if needed, rather than having to reference existing
-authorities.
+.. _generateauthorityfield670-label:
 
-Values:
+GenerateAuthorityField670
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  allow
+Asks: Use the following text as default value for the 670$a field of MARC21
+authority records: \_\_\_
 
-   -  This setting allows you to type values in the fields controlled by
-      authorities and then adds a new authority if one does not exist
+Default: Work cat.
 
--  don't allow
+Description:
 
-   -  This setting will lock the authority controlled fields, forcing
-      you to search for an authority versus allowing you to type the
-      information in yourself.
+-  This system preference is used when Koha automatically creates authority
+   records when
+   :ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+   is set to "don't require" and
+   :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>` is set to
+   "generate".
+
+-  Enter the text you want to use in the 670$a field.
+
+.. Note::
+
+   This system preference is only used when :ref:`marcflavour <marcflavour-label>`
+   is set to MARC21.
 
 .. _marcauthoritycontrolfield008-label:
 
@@ -222,6 +255,36 @@ Description:
 
 -  This preference controls the default value in the 008 field on
    Authority records. It does not effect bibliographic records.
+
+.. _requirechoosingexistingauthority-label:
+
+RequireChoosingExistingAuthority
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When editing records, \_\_\_ catalogers to reference existing authorities.
+
+Default: don't require
+
+Values:
+
+-  don't require
+
+-  require
+
+Description:
+
+-  This system preference determines whether or not catalogers can type into
+   authority controlled fields.
+
+-  If set to "don't require", catalogers can manually enter uncontrolled terms
+   into controlled fields
+
+-  If set to "require", authority controlled fields will be locked, forcing
+   catalogers to search for an authority.
+
+-  If set to "require", it will block
+   :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>`. Authorities will
+   have to be catalogued manually (or imported).
 
 .. _unimarcauthorityfield100-label:
 
@@ -290,35 +353,70 @@ records added before these preferences are set there is a script
 (misc/link\_bibs\_to\_authorities.pl) that your system administrator can
 run to link records together.
 
-.. _catalogmodulerelink-label:
+.. _autolinkbiblios-label:
 
-CatalogModuleRelink
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AutoLinkBiblios
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not
+Asks: \_\_\_ attempt to automatically link headings when saving records in the
+cataloging module.
 
-Asks: \_\_\_ automatically relink headings that have previously been
-linked when saving records in the cataloging module.
+Default: Don't
 
 Values:
 
 -  Do
 
--  Do not
+-  Don't
 
 Description:
 
--  Longtime users of Koha don't expect the authority and bib records to
-   link consistently. This preference makes it possible to disable
-   authority relinking in the cataloging module only (i.e. relinking is
-   still possible if link\_bibs\_to\_authorities.pl is run). Note that
-   though the default behavior matches the previous behavior of Koha
-   (retaining links to outdated authority records), it does not match
-   the intended behavior (updating biblio/authority link after
-   bibliographic record is edited). Libraries that want the intended
-   behavior of authority control rather than the way Koha used to handle
-   linking should set CatalogModuleRelink to 'Do'. Once setting this to
-   'Do' the following preferences can also be set.
+-  This system preference determines whether or not Koha will attempt to link
+   terms in authority controlled field to existing authority records upon saving
+   a new bibliographic record.
+
+-  This system preference is used when creating new bibliographic records.
+   :ref:`CatalogModuleRelink <catalogmodulerelink-label>` and
+   :ref:`LinkerRelink <linkerrelink-label>` are used when editing bibliographic
+   records.
+
+-  If set to "Do", Koha will search in the thesaurus to find a matching
+   authority record. If it finds one, it will link it. If it finds more than one,
+   :ref:`LinkerModule <linkermodule-label>` will determine which one is linked.
+
+-  If set to "Don't", no linking attempt will be made when saving a new
+   bibliographic record.
+
+.. _catalogmodulerelink-label:
+
+CatalogModuleRelink
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ automatically relink headings that have previously been
+linked when saving records in the cataloging module.
+
+Default: Don't
+
+Values:
+
+-  Do
+
+-  Don't
+
+Description:
+
+-  This system preference determines whether or not authority links are checked
+   and adjusted when saving a bibliographic record.
+
+-  When set to "Do", Koha will automatically relink headings when a record is
+   saved in the cataloging module when :ref:`LinkerRelink <linkerrelink-label>`
+   is turned on, even if the headings were manually linked to a different
+   authority by the cataloger.
+
+.. Note::
+
+   This system preference requires that :ref:`AutoLinkBiblios <autolinkbiblios-label>`
+   be set to "Do".
 
 .. _linkerkeepstale-label:
 

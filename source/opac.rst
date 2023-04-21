@@ -1081,6 +1081,13 @@ checked out with the overdue items highlighted in red.
 
 |yoursummary|
 
+You can add content to this page with the
+:ref:`OpacMySummaryNote HTML customization location <html-customizations-label>`.
+Content added there will appear above the patron's summary and below the
+welcome message.
+
+|OpacMySummaryNote|
+
 If :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` set to 'Allow', patrons will be able to renew 
 their checkouts from the OPAC.
 

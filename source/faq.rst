@@ -449,23 +449,20 @@ Cataloging
 .. _faq-authorities-label:
 
 Authorities
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Question:** Why can't I edit 1xx, 6xx, or 7xx fields in my catalog
+**Question:** Why can't I edit 1xx, 6xx, or 7xx fields in my bibliographic
 record?
 
+|lockedauthority|
+
 **Answer:** These fields are authority controlled and you probably have
-the :ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` set to "Don't
-allow". When it is set to "Don't allow" these fields will be locked and
-require you to search for an existing authority record to populate the
-field with. To allow typing in these authority fields set
-:ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` to 'Allow'.
-
-    **Note**
-
-    Fields affected by this preference will show a lock symbol in them
-
-|image1115|
+the :ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+system preference set to "require". When it is set to "require", these fields
+will be locked and require you to search for an existing authority record to
+populate the field with. To allow typing in these authority fields set
+:ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+to "don't require".
 
 **Question:** Can I use Koha without creating authority records?
 
@@ -473,6 +470,13 @@ field with. To allow typing in these authority fields set
 remove the authority link by blanking the Thesaurus setting for the fields
 in your MARC bibliographic frameworks. See also:
 :ref:`Edit framework subfields <edit-framework-fields-and-subfields-label>`
+
+You can also set the
+:ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`
+system preference to "don't require" and the
+:ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>` system preference to
+"don't generate". This will allow you to enter anything in controlled fields,
+and no authority will be created.
 
 .. _faq-koha-to-marc-mapping-label:
 

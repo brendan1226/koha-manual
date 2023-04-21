@@ -469,13 +469,15 @@ you should configure several preferences.
 
 -  Authority system preferences
 
-   -  :ref:`BiblioAddsAuthorities <BiblioAddsAuthorities-label>` : Decide if Koha creates authorities when 
-      cataloging
+   -  :ref:`RequireChoosingExistingAuthority <requirechoosingexistingauthority-label>`:
+      Decide if catalogers can type into controlled fields, or if they have to
+      search for existing authority records.
+
+   -  :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>`: Decide if Koha
+      creates authorities when cataloging.
 
    -  :ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>`: Decide if updates to authorities trigger 
       updates to the bibliographic records that link to them
-
-   -  :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>` : Decide when authorities are created
 
    -  :ref:`LinkerModule <LinkerModule-label>` : Decide which match the authority linker should use
 
@@ -587,11 +589,6 @@ There are a lot of ways you can customize your OPAC in Koha.
    -  :ref:`LibraryName <LibraryName-label>` : Enter your library name for display in the <title> 
       tag and on the top of the OPAC
 
-   -  :ref:`OpacNav <OpacNav-label>` : Enter HTML that will appear to the left on the main OPAC 
-      page
-
-   -  :ref:`OpacNavBottom <OpacNavBottom-label>` : Enter HTML that will appear below OpacNav
-
    -  :ref:`OPACNoResultsFound <OPACNoResultsFound-label>` : Enter the HTML that will appear when no 
       results are found
 
@@ -656,22 +653,22 @@ There are a lot of ways you can customize your OPAC in Koha.
 Editable OPAC regions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Using the :ref:`news tool <news-label>` you can customize various blocks of the 
-OPAC. The following graphic shows what each display location updates in the 
-Bootstrap theme.
+Using the :ref:`HTML customizations tool <news-label>` you can customize various
+blocks of the OPAC. The following graphic shows what each display location
+updates.
 
 |image1068|
 
 |image1069|
 
-Some of the regions are system preferences:
-
--  :ref:`OpacNav <OpacNav-label>`
-
--  :ref:`OpacNavBottom <OpacNavBottom-label>`
-
 And 'quotes of the day' are managed in the 
 :ref:`Quote of the day editor <quote-of-the-day-(qotd)-editor-label>`
+
+The :ref:`news tool <news-label>` can be used to add news items to the OPAC's
+main page.
+
+The :ref:`pages tool <additional-content-pages-label>` can be used to add more
+content pages to the OPAC.
 
 .. _enhanced-content-configuration-label:
 

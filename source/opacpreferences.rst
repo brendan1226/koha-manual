@@ -779,27 +779,6 @@ Description:
 -  This system preference adds functionality to add a meta description tag with content (up to 160 characters).
    This is used by search engines to add a description to the library in search results.
 
-.. _opacMoreSearches-label:
-
-OpacMoreSearches
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Add additional elements to the "More Searches" bar on the OPAC, 
-with the following HTML (leave blank to disable)
-
-Description:
-
--  This system preference allows you to add more links/searches under the search box at the
-   top of the OPAC.  By default (and depending on system preferences) there is a link for Advanced Search, 
-   Course reserves, Authority search, and Tag cloud.  Any new searches will be added to the left of the already 
-   present links.
-
-An example of the HTML that would be added to this system preference:
-
--   <a href="Koha-community.org">Koha Community</a>
-
-On the OPAC, this will display the text Koha Community and link to the Koha Community website.
-
 .. _opacmysummaryhtml-label:
 
 OPACMySummaryHTML
@@ -828,54 +807,6 @@ Sample Data:
     <br />AUTHOR: {AUTHOR}
     <br />ISBN: {ISBN}
     <br />BIBLIONUMBER: {BIBLIONUMBER}</p>
-
-.. _opacmysummarynote-label:
-
-OPACMySummaryNote
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Note to display on the patron summary page.
-
-Description:
-
--  This system preference will display text above the patron's summary and
-   below the welcome message when the patron logs in to the OPAC and
-   view their 'your summary' tab.
-
-    |image1193|
-
-.. _opacnav-label:
-
-OpacNav
-^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Important links here.
-
-Asks: Show the following HTML on the left hand column of the main page
-and patron account on the OPAC (generally navigation links)
-
-|image79|
-
-Learn more in the :ref:`OPAC editable regions <editable-opac-regions-label>` section.
-
-.. _opacnavbottom-label:
-
-OpacNavBottom
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Show the following HTML on the left hand column of the main page
-and patron account on the OPAC, after :ref:`OpacNav <OpacNav-label>`, and before
-patron account links if available:
-
-Description:
-
--  When a patron is logged in to their account they see a
-   series of tabs to access their account information.
-   :ref:`OpacNav <OpacNav-label>` appears above this list of tabs and OpacNavBottom
-   will appear below them. When not on the patron account pages the HTML in
-   OpacNavBottom will just appear right below :ref:`OpacNav <OpacNav-label>`.
-
-|image80|
 
 .. _opacnoitemtypeimages-label:
 

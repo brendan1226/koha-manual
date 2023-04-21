@@ -1058,6 +1058,12 @@ Accounting information.
 -  Vendor note: this will appear in the acquisitions module
    as well as on the order when exported as CSV.
 
+-  Estimated delivery date: you can specify an estimated delivery date for this
+   specific order. If no date is entered here, the estimated delivery date will
+   be calculated according to the 'Delivery time' in the
+   :ref:`vendor information <vendors-label>`. This date is used when managing
+   :ref:`late orders <claims-and-late-orders-label>`
+
 -  If you added statistical categories when :ref:`creating the
    fund <add-a-fund-label>`, those values will appear in the two
    statistics fields.
@@ -1706,8 +1712,14 @@ side. These filters will be applied only closed baskets.
 
 -  Estimated delivery date from ... to ...: this filter limits the results to 
    orders estimated to be delivered between two dates. The estimated delivery 
-   date is calculated as follows: order date (date the basket was closed) + 
+   date is either the date entered in the 'Estimated delivery date' field in the
+   :ref:`accounting details section of the order <accounting-details-orders-label>`,
+   or it is calculated as order date (date the basket was closed) +
    delivery time entered when :ref:`creating the vendor<add-a-vendor-label>`.
+
+   .. Note::
+
+      The estimated delivery date can be edited in the late orders table.
 
 -  Vendor: this filter limits the results to orders to a specific vendor.
 

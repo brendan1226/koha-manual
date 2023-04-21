@@ -432,6 +432,9 @@
 .. |duplicated_patron| image:: images/patrons/duplicated_patron.png
         :alt: Duplicated patron
 
+.. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
+        :alt: Default holds policy by item type section of the circulation rules
+
 .. |newpatroncategory| image:: images/admin/patroncirc/newpatroncategory.png
         :alt: New patron category form
 
@@ -863,6 +866,9 @@
 .. |listlabelfields| image:: images/cataloging/labelcreator/listlabelfields.png
         :alt: Bibliographic data to print section of the new label layout form, List fields is selected and there is an input field to enter bibliographic data field, separated by commas (it currently contains title, author, isbn, issn, itemtype, barcode, itemcallnumber)
 
+.. |lockedauthority| image:: images/cataloging/lockedauthority.png
+        :alt: View of the 100 MARC21 field, Main entry personal name, and subfields 100$a, Personal name, and 100$d, dates associated with a name. 100$a, Personal name, is grayed out and has a lock icon in the field.
+
 .. |managebatches| image:: images/cataloging/labelcreator/managebatches.png
         :alt: 'Manage' menu in the label creator page is opened and the mouse cursor is on the 'Label batches' option
 
@@ -1126,6 +1132,9 @@
 
 .. |uploadsummary| image:: images/cataloging/uploadlocalimg/uploadsummary.png
         :alt: Upload local cover image tool page with Image upload results: 7 images found, followed by the title of each record each title being a link to the record itself
+
+.. |UseOCLCEncodingLevels| image:: images/cataloging/UseOCLCEncodingLevels.png
+        :alt: The leader value builder pop-up window, the drop-down menu for position 17 - Encoding level is open, and the extra OCLC values are displayed (I - Full-level input by OCLC participants, J - Deleted record, K - Less-than-full input by OCLC participants, M - Added from a batch process)
 
 .. |viewactions| image:: images/cataloging/marcmodtemplates/viewactions.png
         :alt: List of all actions in a template
@@ -1650,6 +1659,9 @@
 
 .. |opacmain| image:: images/opac/opacmain.png
         :alt: Main page of the OPAC
+
+.. |OpacMySummaryNote| image:: images/opac/OpacMySummaryNote.png
+        :alt: Top of the your summary page, under the title of the page, it is written Welcome Mary Burton, Click here if you're not Mary Burton and below that is a text that says This is OpacMySummaryNote.
 
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
         :alt: Bibliographic record details page in the OPAC
@@ -2369,8 +2381,6 @@
 .. |image75| image:: images/admin/globalprefs/OpacKohaUrl.png
 .. |image76| image:: images/admin/globalprefs/opacmaintenance.png
 .. |image78| image:: images/admin/globalprefs/OPACMySummaryHTML.png
-.. |image79| image:: images/admin/globalprefs/OpacNav.png
-.. |image80| image:: images/admin/globalprefs/OpacNavBottom.png
 .. |image82| image:: images/admin/globalprefs/OPACNoResultsFound.png
 .. |image83| image:: images/admin/globalprefs/OpacSeparateHoldings.png
 .. |image88| image:: images/admin/globalprefs/OpacShowRecentComments.png
@@ -2419,7 +2429,6 @@
         :alt: Confirmation message that says 'The rules have been cloned.'
 .. |image161| image:: images/admin/patroncirc/defaultcheckholds.png
 .. |image162| image:: images/admin/patroncirc/checkoutsperpatron.png
-.. |image163| image:: images/admin/patroncirc/holdsperitem.png
 .. |image171| image:: images/admin/patroncirc/librarytransferselect.png
 .. |image172| image:: images/admin/patroncirc/collectcodes.png
 .. |image173| image:: images/admin/patroncirc/limittocollcode.png
@@ -2687,7 +2696,6 @@
 .. |image625| image:: images/circ/offlinecirclog.png
 .. |image626| image:: images/circ/offlinecircsuccess.png
 .. |image632| image:: images/cataloging/showtags.png
-.. |image633| image:: images/cataloging/lockedauthority.png
 .. |image634| image:: images/cataloging/catauthoritysearch.png
 .. |image635| image:: images/cataloging/catauthoritysearchresults.png
 .. |image636| image:: images/cataloging/dupfield.png
@@ -2933,7 +2941,6 @@
 .. |image1109| image:: images/appendix-marcedit/excelimport/step-19.png
 .. |image1110| image:: images/appendix-marcedit/excelimport/step-20.png
 .. |image1111| image:: images/appendix-oclc/oclcgatewaysetup.png
-.. |image1115| image:: images/cataloging/lockedauthority.png
 .. |image1118| image:: images/appendix-extending/colorccode.png
 .. |image1119| image:: images/appendix-services/accounts.png
 .. |image1120| image:: images/appendix-services/institution.png
@@ -3002,7 +3009,6 @@
 .. |image1186| image:: images/admin/globalprefs/SpecifyReturnDate-no.png
 .. |image1187| image:: images/admin/globalprefs/OpenLibrarySearch.png
 .. |image1192| image:: images/admin/globalprefs/OpacExportOptions.png
-.. |image1193| image:: images/admin/globalprefs/OPACMySummaryNote.png
 .. |image1195| image:: images/admin/globalprefs/OpacResetPassword.png
 .. |image1196| image:: images/admin/globalprefs/AnonymousPatron.png
 .. |image1201| image:: images/admin/globalprefs/idref1.png

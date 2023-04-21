@@ -634,6 +634,11 @@ Description:
    "Journal of Interesting Things" and "Transactions of the Interesting
    Stuff Society" respectively.
 
+.. Note::
+
+   You can use the :ref:`autoControlNumber <autocontrolnumber-label>` system
+   preference to automatically fill 001 with the biblionumber of the record.
+
 .. _exporting-label:
 
 Exporting
@@ -1034,6 +1039,39 @@ Description:
    Learn more about editing frameworks under the :ref:`MARC Bibliographic
    Frameworks <marc-bibliographic-frameworks-label>` section of this manual.
 
+.. _autocontrolnumber-label:
+
+autoControlNumber
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Control Number (001) is \_\_\_.
+
+Default: not generated automatically
+
+Values:
+
+-  generated as biblionumber
+
+-  not generated automatically
+
+Description:
+
+-  This system preference is used to automatically generate a control number in
+   the MARC field 001.
+
+-  By default, Koha does not generate a control number for records.
+
+-  If set to 'generated as biblionumber', the control number will be filled
+   with the biblionumber once the record is saved.
+
+   -  This will not affect existing records that already have a value in 001.
+      The existing value will be preserved.
+
+   -  If an existing record has no value in 001, the biblionumber will be added.
+
+   -  When duplicating a record, 001 will not be copied to the new record. The
+      biblionumber will be added to 001 upon saving the new record.
+
 .. _defaultcountryfield008-label:
 
 DefaultCountryField008
@@ -1343,6 +1381,32 @@ Default: fre
 
 Asks: Use the language (ISO 690-2) \_\_\_ as default language in the
 UNIMARC field 100 when creating a new record or in the field plugin.
+
+.. _useoclcencodinglevels-label:
+
+UseOCLCEncodingLevels
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ OCLC defined values for MARC encoding level in leader value
+builder for position 17.
+
+Default: Don't display
+
+Values:
+
+-  Don't display
+
+-  Display
+
+Description:
+
+-  This system preference controls whether or not the OCLC values for encoding
+   levels are shown in the leader value builder.
+
+-  When set to "Display", the extra OCLC values are displayed in the drop-down
+   menu in the leader value builder.
+
+   |UseOCLCEncodingLevels|
 
 .. _z3950normalizeauthor-and-z3950authorauthfields-label:
 

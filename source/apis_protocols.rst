@@ -101,6 +101,12 @@ It is also possible to add custom patron attributes to SIP2 profiles using the f
 
 .. note:: Now you have a running SIP2 server.
 
+.. Note::
+
+   Optionally, you can configure sorting bin behavior, using the
+   :ref:`UseLocationAsAQInSIP <uselocationasaqisip-label>` and
+   :ref:`SIP2SortBinMapping <sip2sortbinmapping-label>` system preferences.
+
 .. _using-sip2-label:
 
 Using SIP2
