@@ -1366,8 +1366,12 @@ The following command will generate one:
    % htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/$2y/$2a/'
 
 Then edit $KOHA_CONF and paste the generated key into <bcrypt_settings>. If that section does not exist, add it before the end of the config section (</config)
-It should look like:
+It should look something like:
     <bcrypt_settings>$2a$10$PfdrEBdRcL2MZlEtKueyLegxI6zg735jD07GRnc1bt.N/ZYMvBAB2</bcrypt_settings>
+
+.. Warning ::
+
+Do not, under any circumstances, copy the example above in your own configuration! Instead use the command to generate your own key.
 
 Finally, restart memcached then plack (alias restart_all)
 
