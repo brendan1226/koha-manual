@@ -1352,6 +1352,25 @@ give it a try with the 10 digit ISBN in the first 020a. If you have a
 Server administration
 --------------------------------------
 
+.. _bcrypt-settings-faq:
+
+Bcrypt settings
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Question**: How do I configure bcrypt_settings in the Koha configuration file?
+
+**Answer**: You need to generate a key and put it in the koha-conf.xml file.
+
+The following command will generate one:
+::
+   % htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/$2y/$2a/'
+
+Then edit $KOHA_CONF and paste the generated key into <bcrypt_settings>. If that section does not exist, add it before the end of the config section (</config)
+It should look like:
+    <bcrypt_settings>$2a$10$PfdrEBdRcL2MZlEtKueyLegxI6zg735jD07GRnc1bt.N/ZYMvBAB2</bcrypt_settings>
+
+Finally, restart memcached then plack (alias restart_all)
+
 .. _faq-making-z39.50-target-public-label:
 
 Making Z39.50 target public
