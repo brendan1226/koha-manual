@@ -1371,7 +1371,8 @@ It should look something like:
 
 .. Warning ::
 
-Do not, under any circumstances, copy the example above in your own configuration! Instead use the command to generate your own key.
+   Do not, under any circumstances, copy the example above in your own configuration! A key is like a password: using one that has been posted online is the opposite of secure.
+   Instead, use the command to generate your own key.
 
 Finally, restart memcached then plack (alias restart_all)
 
