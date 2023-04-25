@@ -305,6 +305,27 @@ Description:
 
    This system preference is used with Zebra only.
 
+.. _savedsearchfilters-label:
+
+SavedSearchFilters
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the option for staff with permission to create/edit custom saved
+search filters.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  When enabled, this system preference will add the possibility to
+   :ref:`save searches as search filters <search-filters-label>`.
+
 .. _tracecompletesubfields-label:
 
 TraceCompleteSubfields

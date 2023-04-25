@@ -844,6 +844,8 @@ Values:
 
 -  Enable
 
+-  Enforce
+
 Description:
 
 -  This system preference can be used to turn on two-factor authentication
@@ -864,6 +866,10 @@ Description:
 -  See the section
    :ref:`Two factor authentication in the staff interface<two-factor-authentication-staff-label>`
    for more information.
+
+-  If this system preference is set to 'Enforce', staff will no longer be able
+   to log into the staff interface without setting up and using two-factor
+   authentication.
 
 .. _staff-client-options-preferences-label:
 

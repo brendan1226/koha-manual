@@ -2596,16 +2596,23 @@ Description:
 .. _opachiddenitemsexceptions-label:
 
 OpacHiddenItemsExceptions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: List of patron categories, that can see items otherwise hidden by
+:ref:`OpacHiddenItems <opachiddenitems-label>`
 
 Default: blank
 
-Asks: List of borrower categories, separated by (pipe) \|, that can see items
-otherwise hidden by OpacHiddenItems
+Description:
 
-Description: Patron category codes listed here separated by a pipe
-| will be able to view items on the OPAC that would otherwise be hidden by the
-OpacHiddenItems system preference.
+-  Patron categories chosen here will be able to view items on the OPAC that
+   would otherwise be hidden by the :ref:`OpacHiddenItems <opachiddenitems-label>`
+   system preference.
+
+.. Note::
+
+   Users need to be logged into the OPAC to be able to see hidden items if they
+   are part of the excepted categories.
 
 .. _opacrenewalallowed-label:
 

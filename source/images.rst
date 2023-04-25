@@ -417,6 +417,9 @@
 .. |defaultarticlerequestfee| image:: images/admin/patroncirc/defaultarticlerequestfee.png
         :alt: Default article request fee by patron category form in the circulation and fines rules page
 
+.. |defaultlostitemfeerefund| image:: images/admin/patroncirc/defaultlostitemfeerefund.png
+        :alt: Default lost item fee refund on return policy, options to set the refund policy for the replacement fee as well as the processing fee
+
 .. |defaultopenarticlerequestslimit| image:: images/admin/patroncirc/defaultopenarticlerequestslimit.png
         :alt: Default open article requests limit by patron category form in the circulation and fines rules page
 
@@ -458,8 +461,17 @@
 
 .. CATALOG ADMINISTRATION
 
+.. |editfiltersearch| image:: images/admin/cataloging/editfiltersearch.png
+        :alt: Top of the advanced search form, titled Editing filter Shakespeare ebooks, with visibility in OPAC and staff interface options. Buttons are Save filter, Search using filter, and Cancel.
+
+.. |editsearchfilter| image:: images/admin/cataloging/editsearchfilter.png
+        :alt: Edit filter pop-up, with option to edit the name, and visibility in OPAC and staff interface. Buttons are Save and Cancel.
+
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
         :alt: The example above shown in the interface
+
+.. |searchfiltersadmin| image:: images/admin/cataloging/searchfiltersadmin.png
+        :alt: Search filter administration page
 
 .. SYSTEM PREFERENCES
 
@@ -2039,6 +2051,12 @@
 
 .. |resultssummary2| image:: images/searching/resultssummary2.png
         :alt: 4 results found for 'arthur king'
+
+.. |savesearchfilter| image:: images/searching/savesearchfilter.png
+        :alt: Form to save a search as a filter
+
+.. |savesearchfilter-replace| image:: images/searching/savesearchfilter-replace.png
+        :alt: Form to save a search as a filter, a replace option is available
 
 .. |searchboxintranet| image:: images/searching/searchboxintranet.png
         :alt: Search the catalog box at the top of the page in the staff interface

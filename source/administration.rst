@@ -2330,9 +2330,43 @@ be charged for every request and the amount of the fee.
 .. _item-fee-refund-on-return-label:
 
 Default lost item fee refund on return policy
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Here, you can specify the default policy for lost item fees on return.
+
+|defaultlostitemfeerefund|
+
+-  Refund lost item replacement fee: choose whether or not the item's
+   replacement cost is refunded when the lost item is returned.
+
+   -  Refund lost item charge: the replacement cost is refunded. This might
+      create a credit to be paid out to the patron if they had already paid the
+      fee.
+
+   -  Refund lost item charge (only if unpaid): the replacement cost is refunded
+      only if it hasn't yet been paid.
+
+   -  Refund lost item charge and charge new overdue fine: the replacement cost
+      is refunded and overdue fines are calculated as of today.
+
+   -  Refund lost item charge and restore overdue fine: the replacement cost is
+      refunded and fines are restored as of the day the item was declared lost.
+
+   -  Leave lost item charge: the replacement cost stays in the patron's account.
+
+-  Refund lost item processing fee: choose whether or not the item's processing
+   fee is refunded when the lost item is returned.
+
+   -  Refund lost item processing charge: the processing fee is refunded. This
+      might create a credit to be paid out to the patron if they had already
+      paid the fee.
+
+   -  Refund lost item processing charge (only if unpaid): the processing fee
+      is refunded only if it hasn't yet been paid.
+
+   -  Leave lost item processing charge: the processing fee stays in the patron's
+      account.
+
 This policy will apply to this library. This rule is to be used with the
 :ref:`RefundLostOnReturnControl <RefundLostOnReturnControl-label>` system preference.
 
@@ -4664,6 +4698,53 @@ Once your new field is added it will be visible at the top of this page
 and on the item search page
 
     |image1207|
+
+.. _search-filter-administration-label:
+
+Search filters
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Search filters are custom searches or filters that can be applied to search
+results.
+
+This functionality is enabled on using the
+:ref:`SavedSearchFilters <savedsearchfilters-label>` system preference.
+
+.. Note::
+
+   This section will only be visible if the
+   :ref:`SavedSearchFilters <savedsearchfilters-label>` system preference is
+   enabled and you have the manage\_search\_filters (or superlibrarian)
+   :ref:`permission <patron-permissions-defined-label>`.
+
+Search filters are added by
+:ref:`searching the catalog through the staff interface <adding-search-filters-label>`.
+
+This page is used to manage existing search filters.
+
+|searchfiltersadmin|
+
+You can make changes to each search filter by clicking on the action buttons on
+the right.
+
+-  Edit filter: change the name of the filter, and its availability in the OPAC
+   or staff interface
+
+   |editsearchfilter|
+
+-  Edit search: clicking this button will bring you to the
+   :ref:`advanced search form <advanced-searching-label>`, with the filter
+   already applied. You can change the search parameters, and click 'Save filter'
+   at the top of the page.
+
+   |editfiltersearch|
+
+-  Delete: clicking this button will delete the filter.
+
+   .. Warning::
+
+      There is no confirmation when deleting a search filter. Once you click
+      'Delete', the filter will be deleted immediately.
 
 .. _search-engine-configuration:
 

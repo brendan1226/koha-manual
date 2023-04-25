@@ -946,6 +946,12 @@ Patron permissions defined
          administration module. Note: This area will only be visible when
          the :ref:`SearchEngine <SearchEngine-label>` system preference is set to 'Elasticsearch'.
 
+   -  Manage saved search filters (manage\_search\_filters)
+
+      -  The ability to access the
+         :ref:`search filters administration page <search-filter-administration-label>`
+         in the administration module.
+
    -  Manage Z39.50 and SRU server configuration (manage\_search\_targets)
 
       -  The ability to access the :ref:`Z39.50/SRU servers <z39.50/sru-servers-label>`

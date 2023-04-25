@@ -525,6 +525,10 @@ appear above the results.
 There will also be a link to return to the advanced search screen to edit the
 search.
 
+If the :ref:`SavedSearchFilters <savedsearchfilters-label>` system preference is
+enabled, there will also be a link to
+:ref:`save the search as a search filter <adding-search-filters-label>`.
+
 |searchresults|
 
 If :ref:`StaffHighlightedWords <StaffHighlightedWords-label>` is set to 'highlight', the search term(s) will be
@@ -671,6 +675,11 @@ When using UNIMARC, the default separator for authors' last and first names in
 the facets is a comma, but you can change this using the
 :ref:`UNIMARCAuthorsFacetsSeparator <UNIMARCAuthorsFacetsSeparator-label>` system preference, if necessary.
 
+.. Note::
+
+   If you have any :ref:`search filters <search-filters-label>`, they will
+   appear above the facets.
+
 .. _search-results-actions-labels:
 
 Actions on search results
@@ -753,6 +762,83 @@ Under each record, at the bottom, there are more action links:
 
       The 'OPAC view' option needs the :ref:`OPACBaseURL <OPACBaseURL-label>` system preference to
       be properly set.
+
+.. _search-filters-label:
+
+Search filters
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Search filters are custom searches or filters that can be applied to search
+results.
+
+This functionality is enabled on using the
+:ref:`SavedSearchFilters <savedsearchfilters-label>` system preference.
+
+.. _adding-search-filters-label:
+
+Adding search filters
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Once the :ref:`SavedSearchFilters <savedsearchfilters-label>` system preference
+is enabled, there will be a new option on the search results page to create a
+new search filter from this search.
+
+To create a new search filter:
+
+-  Search the catalog from the staff interface
+   :ref:`basic search <basic-searching-label>` or
+   :ref:`advanced search <advanced-searching-label>`.
+
+-  Click 'Save search as filter' at the top of the results.
+
+A form will pop up.
+
+|savesearchfilter|
+
+   -  Visibility
+
+      -  Show on OPAC: If checked, this search filter will be available on the
+         OPAC.
+
+      -  Show in staff interface: If checked, this search filter will be available
+         in the staff interface.
+
+   -  Name: Enter the name of the search filter. This name will appear to staff
+      and OPAC user, depending on where this search filter is available.
+
+-  Click 'Save' next to the name field.
+
+Search filters will be displayed before the facets in the search results page,
+in the staff interface or OPAC, depending on visibility.
+
+All search filters can be managed in the
+:ref:`search filter administration section <search-filter-administration-label>`.
+
+.. _editing-search-filters-label:
+
+Editing existing search filters
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Once you have existing search filters, the way to edit them is basically the
+same as adding a new one, but you are replacing instead of adding
+
+-  Search the catalog from the staff interface
+   :ref:`basic search <basic-searching-label>` or
+   :ref:`advanced search <advanced-searching-label>`.
+
+-  Click 'Save search as filter' at the top of the results.
+
+The form will pop up.
+
+|savesearchfilter-replace|
+
+-  Choose which search filter to replace from the 'Replace existing search
+   filter' drop-down menu.
+
+-  Click 'Replace' next to the drop-down menu.
+
+To further edit search filters, visit the
+:ref:`search filter administration page <search-filter-administration-label>`.
 
 .. _search-history-label:
 
