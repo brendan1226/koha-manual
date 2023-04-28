@@ -5331,6 +5331,237 @@ Additional parameters
 
 -  *Get there:* More > Administration > Additional parameters
 
+.. _identity-providers-label:
+
+Identity providers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This section is used to define and manage external identity providers for Koha
+users. This is used when your users come from an external source, such as student
+management system, active directory, or other similar databases.
+
+-  *Get there:* More > Administration > Additional parameters > Identity
+   providers
+
+.. _add-identity-provider-label:
+
+Adding an identity provider
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To add an identity provider, click the 'New identity provider' button.
+
+|newidentityprovider|
+
+-  Basic configuration
+
+   -  Code: enter a code for this provider.
+
+      .. Note::
+
+         The code for the identity provider is limited to 20 characters and
+         can only be composed of letters, numbers, and underscore (\_).
+
+   -  Description: enter a name for this provider. This is what you will see in
+      the interface.
+
+   -  Protocol: choose which protocol this identity provider uses.
+
+      -  OAuth
+
+      -  OIDC
+
+-  Advanced configuration
+
+   -  Configuration: Use this field to enter the configuration specific to the
+      protocol chosen above.
+
+      You can click on the 'Add default OAuth configuration' button or the 'Add
+      default OIDC configuration' button to prefill the field with some default
+      values, which you can change for your own values.
+
+      The default OAuth configuration is::
+
+       {
+        "key": "<enter client id>",
+        "secret": "<enter client secret>",
+        "authorize_url": "<enter authorization endpoint>",
+        "token_url": "<enter token endpoint>",
+        "userinfo_url": "<enter user info endpoint (optional)>",
+        "scope": "email"
+       }
+
+      The default OIDC configuration is::
+
+       {
+        "key": "<enter client id>",
+        "secret": "<enter client secret>",
+        "well_known_url": "<enter openid configuration endpoint>",
+        "scope": "openid email"
+       }
+
+   -  Mapping: Use this field to define the field mappings from the external
+      database to the Koha borrower fields.
+
+      The key is the Koha field from the borrowers table, and the value is the
+      external field.
+
+      .. Note::
+
+         You can find all fields of the borrowers table in the
+         `database schema <https://schema.koha-community.org/>`_.
+
+      You can click on the 'Add default OAuth mapping' button or the 'Add
+      default OIDC mapping' button to prefill the field with some default
+      values, which you can change for your own values.
+
+      Both the default OAuth mapping and default OIDC mapping are::
+
+       {
+        "email": "email",
+        "firstname": "given_name",
+        "surname": "family_name"
+       }
+
+      If the external fields are nested, you can use periods to separate the
+      levels.
+
+      For example, if the firstname is nested like so::
+
+       <user>
+          <given_name>First name</given_name>
+          <family_name>Family name</family_name>
+          <email>Email address</email>
+       </user>
+
+      Use::
+
+       "firstname": "user.0.given_name"
+
+      This will fetch the "given_name" field in the first "user" field (0 =
+      first).
+
+      .. Important::
+
+         If you plan on using the auto register function (see below), make sure
+         either "userid" or "cardnumber" are present in the mappings.
+
+      .. Important::
+
+         Make sure the field for the matchpoint (see below) is included in the
+         mappings.
+
+   -  Matchpoint: choose which field is used to match incoming users to existing
+      users.
+
+      .. Note::
+
+         The field chosen here must be included in the mappings (see above).
+
+   -  Icon URL: if you want an icon to show on the login screen for this
+      provider, enter the URL to the image file here.
+
+-  Domain configuration
+
+   .. Note::
+
+      Enter at least one domain for this provider. Once it is saved, you will be
+      able to :ref:`add more domains to this provider <add-domain-label>`.
+
+   -  Domain: enter the email domain for incoming users.
+
+      .. Note::
+
+         Enter an asterisk (\*) to include all domains.
+
+   -  Default library: if auto register is enabled, choose at which
+      :ref:`library <libraries-label>` new users will be registered.
+
+   -  Default category: if auto register is enabled, choose which
+      :ref:`patron category <patron-categories-label>` will be assigned to new
+      users.
+
+   -  Allow OPAC: choose if patrons of this domain can log into the OPAC with
+      their credentials from this identity provider.
+
+   -  Allow staff: chose if staff members of this domain can log into the staff
+      interface with their credentials from this identity provider.
+
+   -  Auto register: choose whether or not a new patron account is created in
+      Koha when a user from this domain logs in for the first time with their
+      credentials from this identity provider.
+
+      .. Note::
+
+         If auto register is enabled, make sure the "userid" or "cardnumber"
+         fields are included in the mappings (see above).
+
+         Also make sure the default library and default category are set
+         correctly for new patrons. These will be assigned to the new patrons.
+
+   -  Update on login: choose whether or not the patron account in Koha is
+      updated with the external information when a user from this domain logs
+      in with their credentials from this identity provider.
+
+      .. Warning::
+
+         Information may be lost if you change it directly in Koha.
+
+Once the form is completed, click 'Submit' to save the new identity provider.
+
+You will need to restart Koha once the identity provider is added.
+
+Adding an email domain to an existing identity provider
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You will need to add at least one email domain when
+:ref:`creating a new identity provider <add-identity-provider-label>`. You can
+add more by clicking the 'Manage domains' button to the right of the identity
+provider from the main identity providers page, and clicking 'New email domain'.
+
+|newemaildomain|
+
+-  Domain: enter the email domain for incoming users.
+
+   .. Note::
+
+      Enter an asterisk (\*) to include all domains.
+
+-  Update on login: choose whether or not the patron account in Koha is
+   updated with the external information when a user from this domain logs
+   in with their credentials from this identity provider.
+
+   .. Warning::
+
+      Information may be lost if you change it directly in Koha.
+
+-  Auto register: choose whether or not a new patron account is created in
+   Koha when a user from this domain logs in for the first time with their
+   credentials from this identity provider.
+
+   .. Note::
+
+      If auto register is enabled, make sure the "userid" or "cardnumber"
+      fields are included in the mappings of the
+      :ref:`identity provider <add-identity-provider-label>`.
+
+      Also make sure the default library and default category are set
+      correctly for new patrons. These will be assigned to the new patrons.
+
+-  Default library: if auto register is enabled, choose at which
+   :ref:`library <libraries-label>` new users will be registered.
+
+-  Default category: if auto register is enabled, choose which
+   :ref:`patron category <patron-categories-label>` will be assigned to new
+   users.
+
+-  Allow OPAC: choose if patrons of this domain can log into the OPAC with
+   their credentials from this identity provider.
+
+-  Allow staff: chose if staff members of this domain can log into the staff
+   interface with their credentials from this identity provider.
+
+Once the form is completed, click 'Submit' to save the new email domain.
+
 .. _z39.50/sru-servers-label:
 
 Z39.50/SRU servers

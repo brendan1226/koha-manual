@@ -351,6 +351,12 @@
 .. |currenciesnohide| image:: images/admin/additional/currenciesnohide.png
         :alt: The currencies administration table, all columns are visible
 
+.. |newemaildomain| image:: images/admin/additional/newemaildomain.png
+        :alt: New email domain form
+
+.. |newidentityprovider| image:: images/admin/additional/newidentityprovider.png
+        :alt: New identity provider form
+
 .. |setcurrencyhide| image:: images/admin/additional/setcurrencyhide.png
         :alt: The currencies table settings, the symbol and ISO code columns are marked as hidden
 

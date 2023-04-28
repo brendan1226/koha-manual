@@ -878,6 +878,11 @@ Patron permissions defined
       -  The ability to access the :ref:`Did you mean? <did-you-mean?-label>`
          configuration in the administration module.
 
+   -  Manage authentication providers (manage\_identity\_providers)
+
+      -  Grants access to the :ref:`Identity providers <identity-providers-label>`
+         configuration in the administration module.
+
    -  Manage item circulation alerts (manage\_item\_circ\_alerts)
 
       -  The ability to access the :ref:`item circulation alerts <item-circulation-alerts-label>`
