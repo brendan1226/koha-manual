@@ -2988,6 +2988,12 @@ To add a new debit type:
 
    -  Debit type code: enter a code (limited to 64 letters).
 
+      .. Warning::
+
+         Codes should be limited to letters, numbers, and underscores (\_).
+
+         Avoid spaces, diacritics, and special characters.
+
    -  Default amount: enter the default amount.
 
       .. Note::
@@ -3139,6 +3145,12 @@ To add a new credit type:
 
    -  Enter a code (limited to 64 letters)
 
+      .. Warning::
+
+         Codes should be limited to letters, numbers, and underscores (\_).
+
+         Avoid spaces, diacritics, and special characters.
+
    -  Write a description
 
       This description will be used in the drop-down menu when adding 
@@ -3247,10 +3259,113 @@ Adding a new cash register
 
 -  Click 'Add'
 
+.. _plugn-administration-label:
+
+Plugins
+-------------------------------------------------------------------------------
+
+This section is used to manage all types of plugins.
+
+.. Important::
+
+   Before using plugins, make sure that
+   :ref:`they are enabled in the configuration file <setup-plugin-system-label>`.
+
+See also the :ref:`tool plugins <tool-plugins-label>` and
+:ref:`report plugins <report-plugins-label>` sections.
+
+-  *Get there:* More > Administration > Plugins
+
+.. _manage-plugins-label:
+
+Managing plugins
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This section is used to view, manage and configure all types of plugins.
+
+The page will show all currently installed plugins.
+
+|plugins|
+
+If you have a lot of plugins, you can view a subset by clicking 'View plugins
+by class'.
+
+|pluginclasses|
+
+.. _install-plugin-label:
+
+Installing a plugin
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To install a new plugin manually,
+
+-  Click 'Upload plugin'.
+
+   |uploadplugin|
+
+-  Choose the KPZ file on your computer and click 'Upload'.
+
+If you :ref:`configured external plugin repositories <install-plugin-repository-label>`,
+you will have a search box at the top of the page to search these repositories
+and install directly from there without having to download and upload the KPZ
+file. To install a plugin from a repository,
+
+-  Enter a search term in the search box.
+
+   |pluginsearch|
+
+-  Click 'Install' to the right of the plugin.
+
+Some plugins might need to be enabled before usage.
+
+To enable a plugin,
+
+-  Click the 'Actions' button to the right of the plugin and choose 'Enable'
+
+   |pluginsactions|
+
+.. _run-plugin-label:
+
+Using a plugin
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+All plugins are different. Some might need configuration before usage, others
+are simply run.
+
+-  Click the 'Actions' button and choose 'Configure' or 'Run'.
+
+-  Follow the instructions issued by the plugin's creator.
+
+.. _disable-plugin-label:
+
+Disabling a plugin
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you need to temporarily stop the plugin from taking effect, you can disable
+it.
+
+-  Click the 'Actions' button to the right of the plugin and choose 'Disable'
+
+This will not uninstall the plugin. It will remain installed, but will not have
+any effect on your Koha installation.
+
+.. _delete-plugin-label:
+
+Deleting a plugin
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To delete of uninstall a plugin,
+
+-  Click the 'Actions' button to the right of the plugin and choose 'Delete'
+
+This will remove the plugin from your Koha installation. Any action or effect it
+had will stop. If you need to, you can reinstall it later, provided it is still
+available.
+
 .. _catalog-administration-label:
 
 Catalog administration
---------------------------------------
+-------------------------------------------------------------------------------
 
 Set these controls before you start cataloging on your Koha system.
 
@@ -3259,7 +3374,7 @@ Set these controls before you start cataloging on your Koha system.
 .. _marc-bibliographic-frameworks-label:
 
 MARC bibliographic frameworks
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Think of frameworks as templates for creating new bibliographic records.
 Koha comes with some predefined frameworks that can be edited or
@@ -3269,7 +3384,7 @@ specific to their libraries.
 -  *Get there:* More > Administration > Catalog > MARC bibliographic
    frameworks
 
-|image181|
+|frameworks|
 
     **Important**
 
@@ -3277,32 +3392,39 @@ specific to their libraries.
     problems with your cataloging records - always create a new template
     based on the Default framework, or alter the other frameworks.
 
+.. Is the above still true? CCLR 2023-04-28
+
+.. Note::
+
+   This section will only be available to staff members with the
+   manage\_marc\_frameworks (or superlibrarian) :ref:`permission <patron-permissions-label>`.
 
 .. _add-new-framework-label:
 
-Add new framework
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding a new framework
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To add a new framework
 
 -  Click 'New framework'
 
-   |image183|
+   |addframework|
 
-   -  Enter a code of 4 or fewer characters
+   -  Code: enter a code of 4 or fewer characters, avoiding spaces, diacritics,
+      or other special characters.
 
-   -  Use the Description field to enter a more detailed definition of
-      your framework
+   -  Description: enter a more detailed definition of your framework, this is
+      what will be displayed in Koha.
 
 -  Click 'Submit'
 
--  Once your framework is added click Actions then 'MARC structure' to the right of
-   it on the list of frameworks
-
-   |image184|
+-  Once your framework is added click 'Actions' to the right of
+   it on the list of frameworks and choose 'MARC structure'
 
    -  You will be asked to choose a framework to base your new framework
       on, this will make it easier than starting from scratch
+
+   |startnewframework|
 
 -  Once your framework appears on the screen you can edit or delete each
    field by following the instructions for :ref:`editing fields and
@@ -3310,63 +3432,97 @@ To add a new framework
 
 .. _edit-existing-frameworks-label:
 
-Edit existing frameworks
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Editing existing frameworks
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Clicking Actions and then 'Edit' to the right of a framework will only allow you to edit
-the description for the framework:
+Clicking 'Actions' and then 'Edit' to the right of a framework will only allow
+you to edit the description for the framework.
 
-|image185|
+|editframework|
 
 .. _edit-framework-fields-and-subfields-label:
 
-Edit framework fields and subfields
+Editing framework fields and subfields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Frameworks are made up of MARC fields (tags) and subfields.  To make edits to the fields and subfields 
-associated with the framework you must click on 'Actions' and then 'MARC structure'.
+Frameworks are made up of MARC fields (tags) and subfields. To make edits to the
+fields and subfields associated with the framework you must click on 'Actions'
+and then 'MARC structure'.
+
+.. Important::
+
+   Whenever you make changes to the framework fields and subfields, make sure
+   to run the :ref:`MARC bibliographic framework test <marc-bibliographic-framework-test-label>`.
 
 .. _edit-a-marc-field-label:
 
-Edit a MARC field (tag)
+Editing a MARC field (tag)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-After clicking on 'MARC structure' you will be taken to a screen listing all the available tags for that framework and you can search for the tag you need. To make edits to a MARC **field** click on 'Actions' on the right of the field then 'Edit tag'.
+After clicking on 'MARC structure' you will be taken to a screen listing all the
+available tags for that framework and you can search for the tag you need. To
+make edits to a MARC **field** click on 'Actions' on the right of the field and
+choose 'Edit tag'.
 
-|image189|
+|editfield|
 
 The next screen shows details of the tag.
 
--  Each field has a tag (which is the MARC tag) that is uneditable
+-  Tag: the MARC tag, or field number, is uneditable.
 
--  The 'Label for lib' is what will show in the staff interface if you have 
-   :ref:`advancedMARCeditor <advancedMARCeditor-label>` set to display labels
+-  Label for lib: text that will show in the staff interface MARC view, and in
+   the :ref:`basic editor <basic-editor-cataloging-label>` if the
+   :ref:`advancedMARCeditor <advancedMARCeditor-label>` system preference is
+   set to display labels.
 
--  The 'Label for OPAC' is what will show on the MARC view in the OPAC
+   .. Note::
 
--  If you check 'Repeatable' then the field will have an icon next to it 
-   allowing you to add multiples of that tag
+      If you use XSLT (see the
+      :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` system preference),
+      the labels for the 'Normal' view are defined in the XSLT stylesheet.
 
--  If you check 'Mandatory' the record cannot be saved unless the field has a 
-   value. A 'Required' flag will display as a prompt
+      This will not affect the 'Normal' view unless you don't use XSLT.
 
--  If you check 'Important', the field will generate a warning if it is not 
-   filled, but unlike 'Mandatory', you will still be able to save your record 
-   nonetheless
+-  Label for OPAC: text that will show on the MARC view in the OPAC.
 
--  If you add default values for indicators here these will be pre-filled to 
-   save time when cataloging but can still be edited if required
+   .. Note::
 
--  'Authorized value' is where you define an :ref:`authorized value 
-   <authorized-values-label>` pull down list for your catalogers
+      If you use XSLT (see the
+      :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` system
+      preference), the labels for the 'Normal' view are defined in the XSLT
+      stylesheet.
 
-   **Note**
+      This will not affect the 'Normal' view unless you don't use XSLT.
 
-   The authorized value option at field level does not work.
+-  Repeatable: when checked, the field will have an icon next to it in
+   the :ref:`basic editor <basic-editor-cataloging-label>`, allowing
+   you to add multiples of that tag.
+
+-  Mandatory: when checked, the record cannot be saved unless the field has a
+   value. In the :ref:`basic editor <basic-editor-cataloging-label>`, a
+   'Required' flag will display as a prompt.
+
+-  Important: when checked, the field will generate a warning if it is not
+   filled, but unlike 'Mandatory', you will still be able to save your record
+   nonetheless. In the :ref:`basic editor <basic-editor-cataloging-label>`, an
+   'Important' flag will display as a prompt.
+
+-  Indicator default values: add default values for indicators here so that they
+   will be pre-filled to save time when cataloging, but can still be edited if
+   required.
+
+-  Authorized value: define an :ref:`authorized value <authorized-values-label>`
+   pull down list for the catalogers
+
+   .. Warning::
+
+      The authorized value option at field level does not work.
+
+Click 'Save changes' to save any modification.
 
 .. _edit-a-marc-subfield-label:
 
-Edit a MARC subfield
+Editing a MARC subfield
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 To edit the **subfields** associated with the tag, click 'Actions' then 'Edit 
@@ -3374,43 +3530,67 @@ subfields' to the right of the tag on the framework field list. Each subfield
 has its own tab which contains three sections - Basic constraints, Advanced 
 constraints and Other options.
 
+|editsubfield|
+
 -  For each subfield you can set the following basic constraint options
 
-   |image190|
-
    -  Subfield code: this is the MARC subfield code, this wouldn't normally be 
-      changed
+      changed.
 
-   -  Text for librarian: what appears before the subfield in the staff 
-      interface
+   -  Text for librarian: text that will show in the staff interface MARC view,
+      and in the :ref:`basic editor <basic-editor-cataloging-label>` if the
+      :ref:`advancedMARCeditor <advancedMARCeditor-label>` system preference is
+      set to display labels.
 
-   -  Text for OPAC: what appears before the field in the OPAC
+      .. Note::
 
-         -  If left empty, the text for librarian is used instead
+         If you use XSLT (see the
+         :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` system preference),
+         the labels for the 'Normal' view are defined in the XSLT stylesheet.
 
-   -  Repeatable: the field will have an icon next to it allowing you to add
-      multiples of the subfield
+         This will not affect the 'Normal' view unless you don't use XSLT.
 
-   -  Mandatory: the record cannot be saved unless you have a value assigned 
-      to this subfield. A 'Required' flag will display as a prompt
+   -  Text for OPAC: text that will show on the MARC view in the OPAC.
 
-   -  Important: this indicates that a field is not mandatory, but important. 
-      If you try to save a record where an important field is empty, you will 
-      get a warning, but the record will still be saved. 
+      .. Note::
+
+         If left empty, the 'Text for librarian' is used instead
+
+      .. Note::
+
+         If you use XSLT (see the
+         :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` system
+         preference), the labels for the 'Normal' view are defined in the XSLT
+         stylesheet.
+
+         This will not affect the 'Normal' view unless you don't use XSLT.
+
+   -  Repeatable: when checked, the field will have an icon next to it in
+      the :ref:`basic editor <basic-editor-cataloging-label>`, allowing
+      you to add multiples of this subfield.
+
+   -  Mandatory: when checked, the record cannot be saved unless the subfield
+      has a value. In the :ref:`basic editor <basic-editor-cataloging-label>`, a
+      'Required' flag will display as a prompt.
+
+   -  Important: when checked, the field will generate a warning if it is not
+      filled, but unlike 'Mandatory', you will still be able to save your record 
+      nonetheless. In the :ref:`basic editor <basic-editor-cataloging-label>`, an
+      'Important' flag will display as a prompt.
 
    -  Managed in tab: defines the tab where the subfield is shown.
 
-         **Important**
+      .. Important::
 
          All subfields of a given field must be in the same tab or ignored. 
          Ignore means that the subfield is not managed.
 
-         **Important**
+      .. Warning::
 
-         When :ref:`importing records<stage-marc-records-for-import-label>`, 
-         subfields that are managed in tab 'ignore' will be deleted. If you 
-         still wish to keep the subfields, but hide them, use the 'Visibility' 
-         options below.
+         When :ref:`importing records<stage-marc-records-for-import-label>`, or
+         editing existing records, subfields that are managed in tab 'ignore'
+         will be deleted. If you still wish to keep the subfields, but hide
+         them, use the 'Visibility' options below.
 
 -  For each subfield you can set the following advanced constraint options
 
@@ -3418,39 +3598,57 @@ constraints and Other options.
       this will be editable, but it saves time if you use the same text over 
       and over or the same value in a field often.
 
-      **Note**
+      .. Note::
     
-      There are several values that you can use here that will be replaced 
-      automatically when a new record is created:
+         There are several values that you can use here that will be replaced
+         automatically when a new record is created:
              
-      -  <<MM>> - the current month, 2 digits
+         -  <<MM>> - the current month, 2 digits
 
-      -  <<DD>> - the current day of month, 2 digits
+         -  <<DD>> - the current day of month, 2 digits
 
-      -  <<YYYY>> - the current year, 4 digits
+         -  <<YYYY>> - the current year, 4 digits
 
-      -  <<USER>> - the username of the currently logged in user
+         -  <<USER>> - the username of the currently logged in user
              
-      For example: a default of "<<MM>>/<<DD>>/<<YYYY>>" 
-      (without quotes) will print the current date in the form of
-      "01/21/2021"
+         For example: a default of "<<MM>>/<<DD>>/<<YYYY>>"
+         (without quotes) will print the current date in the form of
+         "01/21/2021"
+
+      .. Note::
+
+         When those default values are filled depends on the
+         :ref:`ApplyFrameworkDefaults <applyframeworkdefaults-label>`
+         system preference.
+
+   -  Max length: enter a value here to limit the number of characters that can
+      be entered in the subfield.
 
    -  Visibility: allows you to select from where this subfield is
-      visible/hidden, simply check the boxes where you would like the
-      field to show and uncheck the boxes where you would like it
+      visible or hidden. Check the boxes where you would like the
+      field to show, and uncheck the boxes where you would like it
       hidden.
 
-      **Note**
+      -  OPAC: when checked, this will make the subfield available for display
+         in the OPAC. For non-XSLT views, the field will be displayed. For XSLT
+         views, it will depend on the stylesheet.
 
-      The Editor checkbox controls whether this subfield will display within
-      cataloging editor for this framework. If you check Collapsed the
-      subfield will be hidden in the editor but will be displayed if
-      the field label is clicked to expand all subfields
+      -  Staff interface: when checked, this will make the subfield available
+         for display in the staff interface. For non-XSLT views, the field will
+         be displayed. For XSLT views, it will depend on the stylesheet.
 
-      |image192|
+      -  Editor: when checked, this will make the subfield available for
+         modification in the :ref:`basic editor <basic-editor-cataloging-label>`.
+
+      -  Collapsed: when checked, the subfield will be hidden in the
+         :ref:`basic editor <basic-editor-cataloging-label>`, but will display
+         when the field label is clicked to expand all subfields.
+
+      -  Flagged: when checked, the subfield will be unavailable and hidden from
+         all views (equivalent to all boxes being unchecked).
 
    -  Is a URL: if checked, it means that the subfield is a URL and can be
-      clicked
+      clicked.
 
    -  Link: if you enter an index name here, a link appears after
       the subfield in the MARC detail view in the staff interface.
@@ -3458,47 +3656,33 @@ constraints and Other options.
       the index and the content of the subfield.
 
    -  Koha link: this field is used to create a link between the MARC subfield
-      and a column in the items, biblioitems and biblio database
-      tables. Whenever a record is added or changed, this mapping
-      will be used to update the linked database column. The information
-      from the database columns is used as a way to quickly look up
-      important information without having to parse the full MARC record.
-      It is used for displaying information in a lot of pages and can
-      also be used in reports.
-
-      It is possible to map multiple MARC subfields to the same database
-      column. The first existing mapped subfield will be saved into the 
-      database. Usage example: For a MARC21 installation with both RDA and AACR2
-      records where some records store the publication data 
-      in 260 and others in 264 both fields can be mapped to the database
-      columns for publisher, publication date and publication year.
-
-      The mappings can be changed on this page or from the
+      and a column in the items, biblioitems, and biblio database tables. The
+      mappings can be changed from the
       :ref:`Koha to MARC mapping <koha-to-marc-mapping-label>` page.
-
-      **Warning**
-
-      The Koha links should not be changed after data has been added to
-      your catalog. If you need to change or improve them, you must ask
-      your system administrator to run misc/batchRebuildBiblioTables.pl.
-      This will update the values in the database columns for all your
-      records.
 
 -  For each subfield you can set the following Other option values
 
-   -  Authorized value: means the value cannot by typed, but must be
-      chosen from a pull down generated by the :ref:`authorized
-      value <authorized-values-label>` list
+   -  Authorized value: means the value must be chosen from a drop-down menu
+      generated from the :ref:`authorized value <authorized-values-label>` list.
 
-      In the example above, the 504a field will show the MARC504
-      authorized values when cataloging
+      In the example below, the LANG authorized value category has been set to
+      041$a.
 
-      |image194|
+      |otheroptions-authval-lang|
 
-   -  Thesaurus: means that the value is not free text, but must be searched in
-      the authority/thesaurus of the selected category
+      This creates a drop-down menu in the
+      :ref:`basic editor <basic-editor-cataloging-label>`.
 
-   -  Plugin: means the value is calculated or managed by a :ref:`cataloguing plugin <valuebuilder-label>` Cataloguing plugins, or value builders, can do almost anything.
+      |authvalcataloging|
+
+   -  Thesaurus: means that the value is linked to the
+      :ref:`authority catalog <authorities-label>` of the selected category.
+      Authority categories are managed in the
+      :ref:`Authority types <authority-types-label>` section.
+
+   -  Plugin: means the value is calculated or managed by a
+      :ref:`cataloguing plugin <valuebuilder-label>`. Cataloguing plugins, or
+      value builders, can do almost anything.
 
       -  Examples:
 
@@ -3524,87 +3708,61 @@ constraints and Other options.
             typing in a publisher name you will be given search results based on publisher 
             names already in the catalog.
 
--  To save your changes simply click the 'Save changes'.
+-  To save your changes, click 'Save changes'.
 
 .. _add-fields-to-frameworks-label:
 
-Add fields to frameworks
+Adding fields to frameworks
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If a framework doesn't contain a field that you require you may need to add it.
+If a framework doesn't contain a field that you require, you may need to add it.
 To add a field to a framework click the 'New tag' button at the top of
-the framework definition
+the framework definition.
 
-|image186|
+|marcframework|
 
 This will open up a blank form for entering MARC field data
 
-|image187|
+|newtagform|
 
-Enter the information about your new tag:
-
--  The 'Tag' is the MARC field number
-
--  The 'Label for lib' is the text that will appear in the staff interface
-   when in the cataloging module
-
--  The 'Label for OPAC' is the text that will appear in the OPAC when
-   viewing the MARC version of the record
-
--  If this field can be repeated, check the 'Repeatable' box
-
--  If this field is mandatory, check the 'Mandatory' box
-
--  If this field is not mandatory but is important, check the 'Important' box
-
-   -  If the important field is not filled upon saving the record, there will 
-      be a warning, but the user will still be able to save the record
-
--  You can enter default values for indicators in the 'First indicator default 
-   value' and 'Second indicator default value' field
-
--  If you want this field to be a pull down with limited possible
-   answers, choose which 'Authorized value' list you want to use
-   
-   **Note**
-
-   The authorized value option at field level does not work.
+Enter the field number for you new tag. The process for entering the
+remainder of the settings for the new tag is the same as those found in
+the :ref:`editing fields and subfields in frameworks <edit-framework-fields-and-subfields-label>`
+section of this manual.
 
 When you're finished, click 'Save changes' and your new tag will be displayed 
 in the framework field list.
 
-|image188|
-
 You will need to add at least one subfield to your new tag before it will appear 
 in your framework when you are cataloging.
 
-Click on the 'Actions' button for your new tag and then 'Edit subfields'.  Click on the 'New' tab and enter your
-subfield code.  The process for entering the remainder of the settings for the new subfield 
-is the same as those found in the :ref:`editing fields and subfields in 
-frameworks <edit-framework-fields-and-subfields-label>` section of this manual.
+Click on the 'Actions' button for your new tag and then 'Edit subfields'. Click
+on the 'New' tab and enter your subfield code.  The process for entering the
+remainder of the settings for the new subfield is the same as those found in
+the :ref:`editing fields and subfields in frameworks <edit-framework-fields-and-subfields-label>`
+section of this manual.
 
 .. _import/export-frameworks-label:
 
-Import/export frameworks
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Importing and exporting frameworks
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Next to each framework is a link to either import or export the
-framework.
+Next to each framework is a link to either import or export the framework.
 
 .. _export-framework-label:
 
 Export framework
-''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-To export a framework simply click the 'Export' link to the right of
-framework title.
+To export a framework, click the 'Export' option in the 'Actions' button to the
+right of framework title.
 
-|image195|
+|frameworkactions|
 
 When you click 'Export' you will be prompted to choose what format to
 export the file in.
 
-|image196|
+|exportoptions|
 
 A framework exported this way can be imported into any other Koha
 installation using the import framework option.
@@ -3612,7 +3770,7 @@ installation using the import framework option.
 .. _import-framework-label:
 
 Import framework
-''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 An easy way to create a new framework is to import one created for your
 or another Koha installation. This framework would need to be exported
@@ -3621,81 +3779,108 @@ above <export-framework-label>` to be available for import here.
 
 To import a framework you first need to create :ref:`a new
 framework <add-new-framework-label>`. Once you have that framework, click
-Actions then 'Import' to the right of the new framework.
+'Actions' then 'Import' to the right of the new framework.
 
-|image197|
+|frameworkactions|
 
 You will be prompted to find a file on your computer to import into the
 framework.
 
-|image198|
+|importfile|
 
 You will be asked to confirm your actions before the file is imported.
 
-|image199|
+|importconfirm|
 
-As your file is uploaded you will see an image that will confirm that
+As your file is uploaded, you will see a spinning icon to indicate that
 the system is working.
 
-|image200|
+|importtimer|
 
 Once your import is complete you will be brought to the framework edit
-tool where you can make any changes you need to the framework you
-imported.
+tool where you can :ref:`make any changes <edit-framework-fields-and-subfields-label>`
+you need to the framework you imported.
 
 .. _koha-to-marc-mapping-label:
 
 Koha to MARC mapping
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 While Koha stores the entire MARC record, it also stores common fields
-for easy access in various tables in the database. Koha to MARC mapping
-is used to tell Koha where to find these values in the MARC record. In
-many cases you will not have to change the default values set by in this
+for easy access in various tables in the database (mainly the the items,
+biblioitems, and biblio tables). Koha to MARC mapping
+is used to tell Koha where to find these values in the MARC record. Whenever a
+record is added or changed, this mapping will be used to update the linked
+database column. The information from the database columns is used as a way to
+quickly look up important information without having to parse the full MARC
+record. It is used for displaying information in a lot of pages and can also be
+used in reports.
+
+In many cases you will not have to change the default values set by in this
 tool on installation, but it is important to know that the tool is here
 and can be used at any time.
 
+.. Warning::
+
+   If you change mappings after data has been added to your catalog, ask your
+   system administrator to run misc/batchRebuildBiblioTables.pl. This will
+   update the values in the database columns for all your records.
+
 -  *Get there:* More > Administration > Catalog > Koha to MARC mapping
+
+.. Note::
+
+   This section will only be available to staff members with the
+   manage\_marc\_frameworks (or superlibrarian) :ref:`permission <patron-permissions-label>`.
 
 The table shows all the database fields that can be mapped to MARC fields.
 
-|image201|
+|kohamarcmapping|
 
 To add a new mapping, click on the 'Add' button to the right of the
 appropriate field.
 
-|image202|
+|mapmarc|
 
 Write in the MARC field and subfield you would like to map, separated
-by a comma, to this Koha field and click the 'OK' button.
+by a comma, to this Koha field (for example, "264,a") and click the 'OK' button.
 
-    **Note**
+.. Note::
 
-    It is possible to link more than one MARC field to a database field.
-    For example, you could link both 260$a and 264$a to the biblioitems.place
-    field.
+   It is possible to link more than one MARC field to a database field.
+   For example, you could link both 260$a and 264$a to the biblioitems.place
+   field.
 
 If you would like to clear the mapping for a database field, click
 the 'Remove' button.
 
-    **Note**
+.. Note::
 
-    All changes are immediate.
+   All changes are immediate. Records created or edited after the change will
+   immediately have the new mappings. However, if you want to update the mappings
+   for records already in the catalog, ask your system administrator to run
+   misc/batchRebuildBiblioTables.pl. This will update the values in the database
+   columns for all your records.
 
 .. _marc-bibliographic-framework-test-label:
 
 MARC bibliographic framework test
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Checks the MARC structure.
+The tool checks the MARC structure of bibliographic frameworks.
 
 -  *Get there:* More > Administration > Catalog > MARC bibliographic
    framework test
 
-If you change your MARC bibliographic framework it's recommended that
-you run this tool to test for errors in your definition.
+.. Note::
 
-|image206|
+   This section will only be available to staff members with the
+   manage\_marc\_frameworks (or superlibrarian) :ref:`permission <patron-permissions-label>`.
+
+If you change your :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`,
+it's recommended that you run this tool to test for errors in your definition.
+
+|frameworktest|
 
 .. _authority-types-label:
 

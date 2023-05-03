@@ -1360,7 +1360,7 @@ Default: 8
 .. _pseudonymization-prefs:
 
 Pseudonymization, PseudonymizationPatronFields and PseudonymizationTransactionFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ pseudonymization to comply with GDPR for personal information. Patrons and transactions will be copied to a separate table for statistics purpose.
 Use the following fields for patrons: \_\_\_

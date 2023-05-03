@@ -243,7 +243,7 @@ right of the checkout box, which can be used to print the slip or quick slip.
 You can also click the Print button at the top of the screen and choose
 'Print slip' or 'Print quick slip'.
 
-|image494|
+|printslip|
 
 If you choose 'Print slip' it will print all of the items the patron has
 checked out, including those they checked out at an earlier date.
@@ -267,6 +267,19 @@ circulation information.
 .. Note::
 
    The summary cannot be customized.
+
+'Print account balance' will generate a summary of outstanding charges and
+unused credits in the patron's account.
+
+.. Note::
+
+   The quick slip uses the ACCOUNTS_SUMMARY notice. You can customize the notice
+   in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. Note::
+
+   This option will only appear if the patron has charges in their
+   :ref:`Accounting tab <fines-label>`.
 
 'Print overdues' will print out a slip that lists all items that are overdue.
 
@@ -674,25 +687,35 @@ Check in messages
 
 There are several messages that can appear when checking items in:
 
--  If you are checking an item in at a library other than the home
-   branch, a message will appear asking you to transfer the book to the
-   home library
+-  If the :ref:`return policy <item-hold-policies-label>` dictates items need to
+   be returned back to their home or holding library, a message will appear
+   asking staff to transfer the item.
 
-   |image531|
+   |checkintransfer|
 
-   -  After this item is checked in the status of the item will be
-      changed in the catalog to 'in transit'
+   .. Note::
 
-      |image532|
+      When set to 'Block', the :ref:`TransfersBlockCirc <transfersblockcirc-label>`
+      system preference will block all actions until the pop-up is confirmed.
 
-   -  To mark an item as back at the home branch, check the item in at
-      the home branch
+      When set to "Don't block", the
+      :ref:`AutomaticConfirmTransfer <automaticconfirmtransfer-label>` system
+      preference determines what happens if the pop-up is dismissed without
+      confirming the transfer.
 
-      |image533|
+   -  After this item is checked in and the transfer is confirmed, the status
+      of the item will be changed in the catalog to 'in transit'.
 
-      -  A message will appear tell you that the item is not checked
+      |transferstatus|
+
+   -  To mark an item as back at the home or holding library, check the item
+      in at that library.
+
+      |transfercheckin|
+
+      -  A message will appear to tell you that the item is not checked
          out, but the status will now say available in the catalog. This
-         step is necessary to mark items as received by the home branch.
+         step is necessary to mark items as received by the library.
 
 -  If you are checking in an item that should have multiple parts or
    pieces a message will appear warning you about the number of pieces

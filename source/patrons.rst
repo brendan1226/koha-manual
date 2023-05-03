@@ -1239,15 +1239,6 @@ Patron permissions defined
          including creating new suggestions and changing the suggestions' 
          statuses
 
--  Manage the electronic resources module (erm)
-
-   -  This permission serves two purposes
-
-      -  Gives library staff access to ERM records (Agreements, Licenses, eHoldings etc.)
-
-      -  Library staff MUST have this permission in order to be attached as Agreement and 
-         License Users on Agreement and License records
-
 -  Use all tools (tools)
 
    -  Access to the files stored on the server (access\_files)
@@ -1608,6 +1599,15 @@ Patron permissions defined
 
       -  Grants access to the recall management page
 
+-  Manage the electronic resources module (erm)
+
+   -  This permission serves two purposes
+
+      -  Gives library staff access to ERM records (Agreements, Licenses, eHoldings etc.)
+
+      -  Library staff MUST have this permission in order to be attached as Agreement and 
+         License Users on Agreement and License records
+
 .. _patron-information-label:
 
 Patron information
@@ -1888,6 +1888,17 @@ for patrons.
      -  You can customize the columns of this table in the 
         :ref:`'Table settings'<column-settings-label>` section of the 
         Administration module (table id: account-fines).
+
+.. Note::
+
+   It's possible to print a summary of outstanding charges and unused credits
+   in the patron's account by clicking 'Print' at the top of the page and
+   choosing the 'Print account balance'.
+
+   |printslip|
+
+   'Print summary' will print a full summary of the patron's account, including
+   outstanding charges.
 
 The Transactions tab will show you the following columns:
 

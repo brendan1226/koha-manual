@@ -1337,6 +1337,15 @@ those slips are used for:
       next to a debit type account line in the
       :ref:`patron's accounting tab <charging-fines/actions-label>`.
 
+-  ACCOUNTS_SUMMARY
+
+   -  Used to print a summary of outstanding charges and unused credits in the
+      patron's account.
+
+   -  The slip can be printed manually with the 'Print account balance' option
+      in the :ref:`'Print' button <printing-receipts-label>` at the top of the
+      patron's details page.
+
 -  AR\_SLIP
 
    -  Used to print a slip for an :ref:`article request <managing-article-requests-label>`
@@ -3087,6 +3096,22 @@ Confirm the deletion by clicking 'Delete'.
 
 |deletequote|
 
+.. _tool-plugins-label:
+
+Tool plugins
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This tool is used to view, manage and configure plugins used as tools.
+
+This section will only be visible once you have uploaded tool-type plugins in
+the :ref:`plugin administration page <plugn-administration-label>`.
+
+-  *Get there:* More > Tools > Additional Tools > Tool plugins
+
+From this page, you will see only tool-type plugins.
+
+See the :ref:`managing plugins section <manage-plugins-label>` of this manual
+to learn how to manage your tool-type plugins.
 
 .. _upload-label:
 

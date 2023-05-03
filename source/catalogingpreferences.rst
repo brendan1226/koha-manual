@@ -1003,6 +1003,37 @@ Description:
 
    |image22|
 
+.. _applyframeworkdefaults-label:
+
+ApplyFrameworkDefaults
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Apply framework default values \_\_\_
+
+Default: when cataloguing new records
+
+Values:
+
+-  [Select all]
+
+-  when cataloguing new records
+
+-  when changing the framework while editing the existing record
+
+-  when editing records as new (duplicating)
+
+-  when importing a record via z39.50
+
+Description:
+
+-  This system preference is used to determine when default values as defined
+   in the :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>`
+   or the :ref:`authority frameworks <authority-types-label>`.
+
+-  If choosing values other than for a new record, the default values will
+   only be filled if the fields are empty. It will not overwrite the existing
+   information.
+
 .. _autobarcode-label:
 
 autoBarcode

@@ -265,6 +265,36 @@ See also:
 Checkin policy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _automaticconfirmtransfer-label:
+
+AutomaticConfirmTransfer
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ automatically confirm a transfer when the modal is dismissed
+without clicking 'Yes'.
+
+Default: Don't
+
+Values:
+
+-  Don't
+
+-  Do
+
+Description:
+
+-  This system preference is used to control the transfer behavior when a staff
+   member clicks away from the transfer confirmation pop-up.
+
+-  When set to "Don't", clicking away from the pop-up will leave the item as is.
+
+-  When set to "Do", clicking away from the pop-up will confirm the transfer
+   and put the item in transit.
+
+-  It is only possible to click away from the pop-up if the
+   :ref:`TransfersBlockCirc <transfersblockcirc-label>` system preference is set
+   to "Don't block".
+
 .. _blockreturnoflostitems-label:
 
 BlockReturnOfLostItems
@@ -514,6 +544,11 @@ Description:
 -  This system preference controls whether or not the transfer pop-up blocks
    further checkins.
 
+-  If this is set to "Don't block", the
+   :ref:`AutomaticConfirmTransfer <automaticconfirmtransfer-label>` system
+   preference determines what happens if the pop-up is dismissed without
+   confirming the transfer.
+
 .. _trapholdsonorder-label:
 
 TrapHoldsOnOrder
@@ -616,6 +651,14 @@ Description:
 
 -  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be 
    available for loan
+
+-  This system preference can also be used to only display the not for loan
+   status. To do so, enter :code:`ONLYMESSAGE` on the right of the colon.
+   For example ::
+
+   -1: ONLYMESSAGE
+
+   This will simply show the label for -1 without changing the status.
 
 .. Warning::
 

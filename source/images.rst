@@ -459,19 +459,87 @@
 .. |SHOW_BCODEadd| image:: images/admin/patroncirc/SHOW_BCODEadd.png
         :alt: Example of adding a patron attribute type with code SHOW_BCODE, the description is "Show barcode on patrons' checkouts in the OPAC" and the authorized value is YES_NO
 
+.. PLUGINS
+
+.. |pluginclasses| image:: images/admin/plugins/pluginclasses.png
+        :alt: The 'View plugins by class' button is pressed, the options are: view all plugins, view report plugins, view tool plugins, view MARC conversion plugins, view online payment plugins, view bibliographic record enhancement plugins for the staff interface, view ILL availability plugins
+
+.. |plugins| image:: images/admin/plugins/plugins.png
+        :alt: Plugins administration page showing a table of all currently installed plugins
+
+.. |pluginsactions| image:: images/admin/plugins/pluginsactions.png
+        :alt: Plugins administration page, the Actions button is pressed, the options are: run tool, configure, uninstall, enable
+
+.. |pluginsearch| image:: images/admin/plugins/pluginsearch.png
+        :alt: Search results of plugins in external repositories
+
+.. |uploadplugin| image:: images/admin/plugins/uploadplugin.png
+        :alt: Page to upload a plugin
+
 .. CATALOG ADMINISTRATION
+
+.. |addframework| image:: images/admin/cataloging/addframework.png
+        :alt: New MARC bibliographic framework form
+
+.. |editfield| image:: images/admin/cataloging/editfield.png
+        :alt: Form to edit a MARC field
 
 .. |editfiltersearch| image:: images/admin/cataloging/editfiltersearch.png
         :alt: Top of the advanced search form, titled Editing filter Shakespeare ebooks, with visibility in OPAC and staff interface options. Buttons are Save filter, Search using filter, and Cancel.
 
+.. |editframework| image:: images/admin/cataloging/editframework.png
+        :alt: Form to edit the description of the framework
+
 .. |editsearchfilter| image:: images/admin/cataloging/editsearchfilter.png
         :alt: Edit filter pop-up, with option to edit the name, and visibility in OPAC and staff interface. Buttons are Save and Cancel.
+
+.. |editsubfield| image:: images/admin/cataloging/editsubfield.png
+        :alt: Subfield editing form
+
+.. |exportoptions| image:: images/admin/cataloging/exportoptions.png
+        :alt: Prompt to choose the framework export format, options are: Export to CSV spreadsheet, or Export to OpenDocument spreadsheet format
+
+.. |frameworkactions| image:: images/admin/cataloging/frameworkactions.png
+        :alt: The 'Actions' button for a MARC framework, options are: MARC structure, Edit, Delete, Export, Import
+
+.. |frameworks| image:: images/admin/cataloging/frameworks.png
+        :alt: List of MARC bibliographic frameworks
+
+.. |frameworktest| image:: images/admin/cataloging/frameworktest.png
+        :alt: Results of the framework test
+
+.. |importconfirm| image:: images/admin/cataloging/importconfirm.png
+        :alt: Warning message Are you sure you want to replace the fields and subfields for the XXX framework structure? The existing structure will be overwritten! For safety reasons, it is recommended to use the export option to make a backup first.
+
+.. |importfile| image:: images/admin/cataloging/importfile.png
+        :alt: Pop-up to choose the file to import into a MARC framework
+
+.. |importtimer| image:: images/admin/cataloging/importtimer.png
+        :alt: Pop-up to choose the file to import into a MARC framework, underneath is a spinning icon with the text Importing to framework
+
+.. |kohamarcmapping| image:: images/admin/cataloging/kohamarcmapping.png
+        :alt: Koha to MARC mapping table showing the database field with the linked MARC tag, subfield, and label
+
+.. |mapmarc| image:: images/admin/cataloging/mapmarc.png
+        :alt: Prompt to add a new mapping
+
+.. |marcframework| image:: images/admin/cataloging/marcframework.png
+        :alt: List of fields in the default MARC framework
 
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
         :alt: The example above shown in the interface
 
+.. |newtagform| image:: images/admin/cataloging/newtagform.png
+        :alt: Form to add a new MARC tag in a MARC bibliographic framework
+
+.. |otheroptions-authval-lang| image:: images/admin/cataloging/otheroptions-authval-lang.png
+        :alt: Other options section of the subfield modification form in the MARC bibliographic framework; authorized value has the value LANG
+
 .. |searchfiltersadmin| image:: images/admin/cataloging/searchfiltersadmin.png
         :alt: Search filter administration page
+
+.. |startnewframework| image:: images/admin/cataloging/startnewframework.png
+        :alt: Dropdown menu to choose on which existing framework to base the new framework
 
 .. SYSTEM PREFERENCES
 
@@ -670,6 +738,9 @@
 
 .. |authority024| image:: images/cataloging/authority024.png
         :alt: 024 field in an authority record, first indicator contains 7, second indicator is empty, subfield 2 contains 'scopus' and subfield a contains a number
+
+.. |authvalcataloging| image:: images/cataloging/authvalcataloging.png
+        :alt: Field 041 in the basic editor, the 041$a subfield had a drop-down menu of languages.
 
 .. |barcodegenerated| image:: images/cataloging/labelcreator/barcodegenerated.png
         :alt: Barcode generator tool, on the right there is a barcode image and an HTML img tag
@@ -1264,6 +1335,9 @@
 .. |checkinbundleditem| image:: images/circ/bundles/checkinbundleditem.png
         :alt: Warning when checking in an item that says 'Item belongs in bundle This item belongs in a bundle' followed by the title and barcode of the bundle and a button 'Remove from bundle'
 
+.. |checkintransfer| image:: images/circ/checkintransfer.png
+        :alt: Pop-up indicating an item needs to be transferred back to its home library. Options are OK and Print slip.
+
 .. |checkoutnotes| image:: images/circ/checkoutnotes.png
         :alt: List of checkout notes submitted by patrons, next to each note are action buttons Mark seen and Mark not seen
 
@@ -1435,6 +1509,9 @@
 .. |prevcheckout| image:: images/circ/warnings/prevcheckout.png
         :alt: Checkout warning message: Please confirm checkout Patron has previously checked out this title ... Check out anyway? Yes, check out (Y), No, don't check out (N)
 
+.. |printslip| image:: images/circ/printslip.png
+        :alt: Menu at the top of a patron's account, the 'Print' button is pressed and the options are Print summary, Print slip, Print quick slip, Print account balance, Print overdues, and Print checkin slip
+
 .. |recallsawaitingpickup| image:: images/circ/recalls/recallsawaitingpickup.png
         :alt: Recalls awaiting pickup list
 
@@ -1491,6 +1568,12 @@
 
 .. |suspendholds| image:: images/circ/suspendholds.png
         :alt: List of existing holds on a record, the first hold is suspended until 03/14/2023
+
+.. |transfercheckin| image:: images/circ/transfercheckin.png
+        :alt: Check in message Not checked out Item received from Fairview.
+
+.. |transferstatus| image:: images/circ/transferstatus.png
+        :alt: Item display in the staff interface, the status is 'In transit from Fairview to Centerville since 25/04/2023'.
 
 .. COURSE RESERVES
 
@@ -2457,30 +2540,6 @@
 .. |image178| image:: images/admin/patroncirc/newcity.png
 .. |image179| image:: images/admin/patroncirc/cities.png
 .. |image180| image:: images/admin/patroncirc/patroncity.png
-.. |image181| image:: images/admin/cataloging/frameworks.png
-.. |image182| image:: images/admin/cataloging/frameworkoptions.png
-.. |image183| image:: images/admin/cataloging/addframework.png
-.. |image184| image:: images/admin/cataloging/startnewframework.png
-.. |image185| image:: images/admin/cataloging/editframework.png
-.. |image186| image:: images/admin/cataloging/newtag.png
-.. |image187| image:: images/admin/cataloging/newtagform.png
-.. |image188| image:: images/admin/cataloging/subfieldslink.png
-.. |image189| image:: images/admin/cataloging/editfield.png
-.. |image190| image:: images/admin/cataloging/editsubfield.png
-        :alt: Subfield editing form
-.. |image192| image:: images/admin/cataloging/frameworkvisibility.png
-        :alt: CLose up of visibility options in the Advanced constraints
-.. |image194| image:: images/admin/cataloging/504auth.png
-        :alt: Example of a MARC framework where an authorised value was added in 504$a, this creates a drop-down menu in the editor
-.. |image195| image:: images/admin/cataloging/importexport.png
-.. |image196| image:: images/admin/cataloging/exportoptions.png
-.. |image197| image:: images/admin/cataloging/importexport.png
-.. |image198| image:: images/admin/cataloging/importfile.png
-.. |image199| image:: images/admin/cataloging/importconfirm.png
-.. |image200| image:: images/admin/cataloging/importtimer.png
-.. |image201| image:: images/admin/cataloging/kohamarcmapping.png
-.. |image202| image:: images/admin/cataloging/mapmarc.png
-.. |image206| image:: images/admin/cataloging/frameworktest.png
 .. |image207| image:: images/admin/cataloging/classsources.png
         :alt: Classification sources, classification filing rules and classification splitting rules tables
 .. |image208| image:: images/admin/cataloging/addclasssource.png
@@ -2618,7 +2677,6 @@
 .. |image479| image:: images/patrons/patronfieldsearch.png
 .. |image480| image:: images/patrons/patronsearchcontains.png
 .. |image481| image:: images/patrons/patronbrowse.png
-.. |image494| image:: images/circ/printslip.png
 .. |image495| image:: images/admin/globalprefs/DisplayClearScreenButton.png
 .. |image499| image:: images/circ/fineswarning.png
 .. |image500| image:: images/circ/debarwarning.png
@@ -2646,9 +2704,6 @@
 .. |image528| image:: images/circ/checkinlink.png
 .. |image529| image:: images/circ/checkincirc.png
 .. |image530| image:: images/circ/checkin.png
-.. |image531| image:: images/circ/checkintransfer.png
-.. |image532| image:: images/circ/transferstatus.png
-.. |image533| image:: images/circ/transfercheckin.png
 .. |image535| image:: images/circ/holdfound.png
 .. |image536| image:: images/circ/waitingstatus.png
 .. |image538| image:: images/circ/intransithold.png

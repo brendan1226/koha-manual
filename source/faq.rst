@@ -1362,14 +1362,19 @@ Bcrypt settings
 **Answer**: You need to generate a key and put it in the koha-conf.xml file.
 
 The following command will generate one:
-::
+
+  ::
+
    % htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/$2y/$2a/'
 
 Then edit $KOHA_CONF and paste the generated key into <bcrypt_settings>. If that section does not exist, add it before the end of the config section (</config)
 It should look something like:
-    <bcrypt_settings>$2a$10$PfdrEBdRcL2MZlEtKueyLegxI6zg735jD07GRnc1bt.N/ZYMvBAB2</bcrypt_settings>
 
-.. Warning ::
+  ::
+
+   <bcrypt_settings>$2a$10$PfdrEBdRcL2MZlEtKueyLegxI6zg735jD07GRnc1bt.N/ZYMvBAB2</bcrypt_settings>
+
+.. Warning::
 
    Do not, under any circumstances, copy the example above in your own configuration! A key is like a password: using one that has been posted online is the opposite of secure.
    Instead, use the command to generate your own key.

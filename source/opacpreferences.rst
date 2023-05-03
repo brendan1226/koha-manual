@@ -116,6 +116,55 @@ Appearance
 
 These preferences control how things appear in the OPAC.
 
+.. _authorityxsltopacresultsdisplay-label:
+
+AuthorityXSLTOpacResultsDisplay
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Display authority results in the OPAC using the XSLT stylesheet at: \_\_\_
+
+Default: Empty
+
+Values:
+
+-  Leave empty to disable XSLT display
+
+-  Enter a path to an XSLT file
+
+   -  For example, :code:`/path/to/koha/and/your/stylesheet.xsl`
+
+-  Enter an URL to an external stylesheet
+
+   -  For example, http://mykohaopac.org/stylesheet.xsl
+
+Description:
+
+-  XSLT stylesheets allow for the customization of the details shown on
+   the screen when viewing an authority record. This system preference will
+   allow you to either use the default look that comes with Koha (no XSLT) or
+   design your own stylesheet.
+
+-  This system preference controls the display of the authority search results
+   in the OPAC.
+
+-  In a multi-language system, you can enter :code:`{langcode}` in the internal
+   path or external URL to tell Koha to look in the right language folder
+
+   -  For example, :code:`http://mykohaopac.org/{langcode}/stylesheet.xsl`
+
+-  If you have different stylesheets for different authority types, use the
+   :code:`{authtypecode}` placeholder for the authority type code
+
+   -  For example, :code:`http://mykohaopac.org/{authtypecode}/stylesheet.xsl`
+
+See also:
+
+-  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
+
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
+
+-  :ref:`AuthorityXSLTResultsDisplay <authorityxsltresultsdisplay-label>`
+
 .. _bibliodefaultview-label:
 
 BiblioDefaultView
@@ -927,7 +976,7 @@ Values:
 OPACResultsMaxItems
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Show no more than \_\_\_ (available) individual items on the OPAC XSLT
+Asks: Show no more than \_\_\_ individual (available) items on the OPAC XSLT
 search results
 
 Default: 1
@@ -964,9 +1013,9 @@ Description:
 OPACResultsMaxItemsUnavailable
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: [...] and show no more than \_\_\_ (unavailable) individual items for
-categories like Checked out, Damaged, On Hold, but only when you group them by
-branch.
+Asks: If OPACResultsUnavailableGroupingBy is set to "library and substatus",
+show no more than \_\_\_ individual (unavailable) items per library and category
+(like Checked out, Damaged, On hold, etc.)
 
 Default: 0
 
@@ -982,15 +1031,15 @@ Description:
 
    This preference only works if
    :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
-   is set to 'branch and substatus'.
+   is set to 'library and substatus'.
 
    If :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
-   is set to 'branch and substatus', and this preference is set to a value higher
+   is set to 'library and substatus', and this preference is set to a value higher
    than 0, you will see the details specified in
    :ref:`OpacItemLocation <opacitemlocation-label>` for the number of items set.
 
    If :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
-   is set to 'branch only', it will only show the library name with the number
+   is set to 'library only', it will only show the library name with the number
    of unavailable items for this library in parentheses.
 
    And if :ref:`OPACResultsUnavailableGroupingBy <opacresultsunavailablegroupingby-label>`
@@ -1007,13 +1056,13 @@ Asks: [...] Group unavailable items by \_\_\_.
 
 Values:
 
--  branch and substatus
+-  library and substatus
 
--  branch only
+-  library only
 
 -  substatus only
 
-Default: branch and substatus
+Default: library and substatus
 
 Description:
 
@@ -1023,7 +1072,7 @@ Description:
 -  In this context, 'substatus' refers to the nature of the unavailability (for
    example, 'Checked out', 'withdrawn', or 'on hold')
 
--  If set to 'branch and substatus' the OPAC search results will show the
+-  If set to 'library and substatus' the OPAC search results will show the
    number of items for each substatus in each library.
 
    -  If :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
@@ -1032,7 +1081,7 @@ Description:
       number of items set in
       :ref:`OPACResultsMaxItemsUnavailable <opacresultsmaxitemsunavailable-label>`
 
--  If set to 'branch only', the OPAC search results will show the number of
+-  If set to 'library only', the OPAC search results will show the number of
    unavailable items for each library, regardless of their substatus.
 
    .. Warning::

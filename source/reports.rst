@@ -863,3 +863,17 @@ will see an option to limit by the definition at the bottom of the usual
 filters.
 
 |image936|
+
+.. _report-plugins-label:
+
+Report plugins
+-------------------------------------------------------------------------------
+
+Some plugins that are available can be used to make or enhance reports.
+
+-  *Get there:* More > Reports > Report plugins > Report plugins
+
+From this page, you will see only report-type plugins.
+
+See the :ref:`managing plugins section <manage-plugins-label>` of this manual
+to learn how to manage your report-type plugins.
