@@ -1328,6 +1328,16 @@ those slips are used for:
       the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
       preference is enabled.
 
+   .. Note::
+
+      It is possible to set specific notices for different credit types. To do
+      so, :ref:`create a new notice <adding-notices-and-slips-label>` with the
+      code CREDIT\_ followed by the :ref:`credit type code <credit-types-label>`.
+
+      For example, to have a specific slip for writeoffs,
+      :ref:`create a new notice <adding-notices-and-slips-label>` with the code
+      CREDIT\_WRITEOFF.
+
 -  ACCOUNT\_DEBIT
 
    -  Used to print an invoice for a debit (any type of charge, such as a lost
@@ -1336,6 +1346,16 @@ those slips are used for:
    -  The slip or invoice can be printed manually with the 'Print' button
       next to a debit type account line in the
       :ref:`patron's accounting tab <charging-fines/actions-label>`.
+
+   .. Note::
+
+      It is possible to set specific notices for different debit types. To do
+      so, :ref:`create a new notice <adding-notices-and-slips-label>` with the
+      code DEBIT\_ followed by the :ref:`debit type code <debit-types-label>`.
+
+      For example, to have a specific slip for lost items,
+      :ref:`create a new notice <adding-notices-and-slips-label>` with the code
+      DEBIT\_LOST.
 
 -  ACCOUNTS_SUMMARY
 

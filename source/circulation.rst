@@ -1255,7 +1255,8 @@ of the bibliographic record.
 |holdtab|
 
 From the list of holds you can change the order of the holds, the pickup
-location, suspend, or cancel the hold.
+location, :ref:`suspend <suspend-holds-label>`, or :ref:`cancel <cancel-holds-label>`
+the hold.
 
 |holdslist|
 
@@ -1352,6 +1353,9 @@ on the left of each line and then click 'Update hold(s)' at the
 bottom of the list.
 
 |cancelholds|
+
+Alternatively, you can select the holds to be cancelled and click the 'Cancel
+selected' button.
 
 .. _receiving-holds-label:
 
@@ -2185,27 +2189,33 @@ module.
 .. _holds-queue-label:
 
 Holds queue
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-This report will show you all holds waiting to be pulled off the shelf at your library.
+This report will show you all holds waiting to be pulled off the shelf at your
+library.
 
-.. this image needs to be changed, but I can't make my holds queue report work!
+First, choose some filters for the report.
 
-|image577|
+|holdsqueuefilter|
 
-     **Note**
+Then, the report will be displayed.
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holds-table).
+|holdsqueue|
 
-To generate this report, you must have the :ref:`Build holds queue cron
-job <cron-holds-queue-report-label>` running. This cron job is a script that should
-be run periodically if your library system allows borrowers to place
-on-shelf holds. This script decides which library should be responsible
-for fulfilling a given hold request.
+.. Note::
 
-It's behavior is controlled by the system preferences
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: holds-table).
+
+To generate this report, you must either have the :ref:`Build holds queue cron
+job <cron-holds-queue-report-label>` running, or the
+:ref:`RealTimeHoldsQueue <realtimeholdsqueue-label>` system preference must be
+set to 'Enable'. Either of these will run a script that decides which library
+should be responsible for fulfilling a given hold request. This should
+be enabled if your library system allows borrowers to place on-shelf holds.
+
+The holds queue behavior is controlled by the system preferences
 :ref:`StaticHoldsQueueWeight <holds-queue-system-preferences-label>`,
 :ref:`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>` and
 :ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>`.
@@ -2213,25 +2223,29 @@ It's behavior is controlled by the system preferences
 If you do not want all of your libraries to participate in the on-shelf
 holds fulfillment process, you should list the libraries that \*do\*
 participate in the process here by inputting all the participating
-library's branchcodes, separated by commas ( e.g. "MPL,CPL,SPL,BML" etc.
-).
+library's branchcodes, separated by commas (e.g. "MPL,CPL,SPL,BML" etc.).
 
 By default, the holds queue will be generated such that the system will
 first attempt to hold fulfillment using items already at the pickup
 library if possible. If there are no items available at the pickup
-library to fill a hold, build\_holds\_queue.pl will then use the list of
-libraries defined in StaticHoldsQueueWeight. If
-RandomizeHoldsQueueWeight is disabled (which it is by default), the
-script will assign fulfillment requests in the order the branches are
-placed in the StaticHoldsQueueWeight system preference.
+library to fill a hold, the system will then use the list of
+libraries defined in
+:ref:`StaticHoldsQueueWeight <holds-queue-system-preferences-label>`. If
+:ref:`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>` is
+disabled (which it is by default), the script will assign fulfillment requests
+in the order the libraries are placed in the
+:ref:`StaticHoldsQueueWeight <holds-queue-system-preferences-label>` system
+preference.
 
-For example, if your system has three libraries, of varying sizes (
-small, medium and large) and you want the burden of holds fulfillment
+For example, if your system has three libraries, of varying sizes (small,
+medium and large) and you want the burden of holds fulfillment
 to be on larger libraries before smaller libraries, you would want
-StaticHoldsQueueWeight to look something like "LRG,MED,SML".
+:ref:`StaticHoldsQueueWeight <holds-queue-system-preferences-label>` to look
+something like "LRG,MED,SML".
 
 If you want the burden of holds fulfillment to be spread out equally
-throughout your library system, simply enable RandomizeHoldsQueueWeight.
+throughout your library system, simply enable
+:ref:`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>`.
 When this system preference is enabled, the order in which libraries
 will be requested to fulfill an on-shelf hold will be randomized each
 time the list is regenerated.
@@ -2240,7 +2254,8 @@ An alternative to static and randomized is using the
 :ref:`Tansport cost matrix <transport-cost-matrix-label>`.
 It takes precedence in controlling where holds are filled from and allows you
 to define the 'cost' of transport between any two libraries.
-To use the Transport cost matrix simply set your :ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to 'Use'.
+To use the Transport cost matrix simply set your
+:ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to 'Use'.
 
 .. _holds-to-pull-label:
 

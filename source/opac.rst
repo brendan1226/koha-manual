@@ -250,7 +250,7 @@ fill out.
 Clicking 'More searches' will show the list of libraries you entered in
 your :ref:`OPACSearchForTitleIn <OPACSearchForTitleIn-label>` preference
 
-|image962|
+|bibmoresearch|
 
 Under the 'Save record' label you will find a series of file formats you
 can save the record as. This list can be customized by altering the

@@ -1112,23 +1112,39 @@ Description:
 .. _opacsearchfortitlein-label:
 
 OPACSearchForTitleIn
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: <li><a href="http://worldcat.org/search?q={TITLE}"
-target="\_blank">Other Libraries (WorldCat)</a></li> <li><a
-href="http://www.scholar.google.com/scholar?q={TITLE}"
-target="\_blank">Other Databases (Google Scholar)</a></li> <li><a
-href="http://www.bookfinder.com/search/?author={AUTHOR}&title={TITLE}&st=xl&ac=qr"
-target="\_blank">Online Stores (Bookfinder.com)</a></li>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Include a "More Searches" box on the detail pages of items on the
 OPAC, with the following HTML (leave blank to disable)
 
-    **Note**
+Default::
 
-    The placeholders {BIBLIONUMBER}, {CONTROLNUMBER}, {TITLE}, {ISBN},
-    {ISSN} and {AUTHOR} will be replaced with information from the
-    displayed record.
+ <a href="https://worldcat.org/search?q={TITLE}" target="_blank">Other Libraries (WorldCat)</a>
+ <a href="https://scholar.google.com/scholar?q={TITLE}" target="_blank">Other Databases (Google Scholar)</a>
+ <a href="https://www.bookfinder.com/search/?author={AUTHOR}&amp;title={TITLE}&amp;st=xl&amp;ac=qr" target="_blank">Online Stores (Bookfinder.com)</a>
+ <a href="https://openlibrary.org/search?author=({AUTHOR})&title=({TITLE})" target="_blank">Open Library (openlibrary.org)</a>
+
+Description:
+
+-  Enter search links to other catalogs, these will appear in the 'More searches'
+   option in the detailed record in the OPAC.
+
+   |bibmoresearch|
+
+-  The placeholders :code:`{BIBLIONUMBER}`, :code:`{CONTROLNUMBER}`,
+   :code:`{OCLC_NO}`, :code:`{TITLE}`, :code:`{ISBN}`, :code:`{ISSN}` and
+   :code:`{AUTHOR}` will be replaced with information from the displayed record.
+
+-  To search by OCLC number in Worldcat,
+
+   -  the record must have the OCLC number in 035$a, with the (OCoLC) prefix,
+      for example::
+
+        035    _a(OCoLC)62385712
+
+   -  the link to add in the preference is::
+
+        <a href="https://worldcat.org/search?q={OCLC_NO}" target="_blank">WorldCat (via OCLC number)</a>
 
 .. _opacseparateholdings-and-opacseparateholdingsbranch-label:
 
@@ -1673,18 +1689,27 @@ Values:
 Description:
 
 -  If set to 'Show' this preference shows patrons how many items are on order
-   in the Holdings tab if the basket is set to create items when 'cataloging
-   the record'.
+   in the Holdings tab of the detailed record in the OPAC.
 
    |OPACAcquisitionDetails|
 
-   .. Note::
+   -  If the items are created when placing the order, it will show how many
+      items are on order and the individual items will have an 'On order' note
+      under the status.
 
-      This does not work if items are created when 'receiving the order'. In
-      that case, it will only show that there are no physical items.
+   -  If the item is created when receiving the order, or when cataloging the
+      record, it will only show how many items are on order.
 
--  If set to "Don't show", the holdings tab will only say "No physical items for
-   this record".
+-  If set to "Don't show", the holdings tab will say "No physical items for
+   this record" if the items are created on receiving or when cataloging the
+   record. Items will be displayed without any special note if they are created
+   when placing the order.
+
+.. Note::
+
+   Note that items are considered ordered when the
+   :ref:`basket is closed <ordering-closing-basket-label>`. This preference has
+   no effect while the basket is still open.
 
 .. _opacauthoridentifiers-label:
 

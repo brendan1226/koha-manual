@@ -582,6 +582,8 @@ and a reference to a proxy server if one is required for this service
 
 A title can belong to multiple packages.
 
+.. _import-from-list-label:
+
 Import a new local title record from a List
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 

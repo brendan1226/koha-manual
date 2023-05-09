@@ -836,6 +836,11 @@ Patron permissions defined
       - The ability to access the :ref:`auhorized values <authorized-values-label>`
         configuration in the administration module.
 
+   -  Manage background jobs (manage\_background\_jobs)
+
+      -  The ability to access the :ref:`jobs <jobs-administration-label>`
+         management section of the administration module.
+
    -  Manage circulation rules (manage\_circ\_rules)
 
       -  The ability to access the :ref:`circulation and fines rules
@@ -968,6 +973,11 @@ Patron permissions defined
          <sms-cellular-providers-label>` configuration in the administration
          module. Note: This area will only be visible when the
          :ref:`SMSSendDriver <SMSSendDriver-label>` system preference is set to 'Email'.
+
+   -  Manage SMTP servers (manage\_smtp\_servers)
+
+     -  The ability to access the :ref:`SMTP servers <smtp-servers-label>`
+        section of the administration to add new SMTP servers.
 
    -  Manage global system preferences (manage\_sysprefs)
 

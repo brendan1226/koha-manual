@@ -446,6 +446,15 @@ expired before, last seen, category code, or library branch.
      -  --not_borrowed_since
         Delete patrons who have not borrowed since this date.
 
+        .. Warning::
+
+           Patrons who have all their old checkouts anonymized will have an
+           empty circulation history and be deleted if this option is used.
+           Anonymization can happen because the patron has borrowers.privacy = 2,
+           through :ref:`cronjobs doing anonymization <cron-anonymize-patron-data-label>`
+           or by the :ref:`patron choosing to anonymize their history in the OPAC <your-privacy-label>`.
+
+
      -  --expired_before
         Delete patrons with an account expired before this date.
 

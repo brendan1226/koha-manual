@@ -112,8 +112,8 @@ To add a new library:
          :ref:`ReturnpathDefault <ReturnpathDefault-label>` system
          preference will be used to receive bounced messages from this library.
 
-   -  SMTP server: if this library uses a different SMTP server from the default,
-      specify it here.
+   -  SMTP server: if this library uses a different
+      :ref:`SMTP server <smtp-servers-label>` from the default, specify it here.
 
    -  URL: if this field is populated, the library name will be linked
       in the holdings table on the OPAC
@@ -433,14 +433,14 @@ top of the Item types page.
        occurs. 
 
        -  Check the 'Daily rentals use calendar', to exclude holidays from 
-          the the rental fee calculation.
+          the rental fee calculation.
 
     -  For items that are loaned out hourly, enter the cost per hour in 'Hourly 
        rental charge'. Again, the total (hourly cost * number of hours loaned) 
        will be charged to the patron upon checkout and renewal.
 
        -  Check the 'Hourly rentals use calendar', to exclude holidays from 
-          the the rental fee calculation.
+          the rental fee calculation.
 
     - Each amount will charge the patron on checkout.
 
@@ -3354,13 +3354,136 @@ any effect on your Koha installation.
 Deleting a plugin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To delete of uninstall a plugin,
+To delete or uninstall a plugin,
 
 -  Click the 'Actions' button to the right of the plugin and choose 'Delete'
 
 This will remove the plugin from your Koha installation. Any action or effect it
 had will stop. If you need to, you can reinstall it later, provided it is still
 available.
+
+.. _jobs-administration-label:
+
+Jobs
+-------------------------------------------------------------------------------
+
+This section is used to manage background jobs. Jobs are tasks that are queued
+in the system to be treated when the server has the resources to do it, such as
+:ref:`batch record modification <batch-record-modification-label>` and others.
+
+-  *Get there:* More > Administration > Jobs
+
+.. Note::
+
+   This section will only be available to staff members with the
+   manage\_background\_jobs (or superlibrarian)
+   :ref:`permission <patron-permissions-label>`.
+
+.. _manage-jobs-label:
+
+Managing jobs
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+By default, when accessing the page, you will only see current jobs and jobs
+enqueued in the last hour.
+
+|jobs|
+
+To see all jobs, uncheck the boxes at the top of the page.
+
+-  Current jobs only: uncheck this to include finished jobs
+
+-  Only include jobs enqueued in the last hour: uncheck this to include jobs
+   enqueued earlier
+
+You can search for jobs using the search boxes under the table headings.
+
+To the right of each job, there are action buttons.
+
+-  View: this will display the details of the job, including, but not limited to:
+
+   |jobdetails|
+
+   -  Job ID: this is the identifier of the job in the Koha database, an
+      incremental number
+
+   -  Status: the status of the job
+
+      -  New: the job has been queued
+
+      -  Cancelled: the job was cancelled by a user
+
+      -  Finished: the job was successfully carried out
+
+      -  Started: the job was started, but it is not yet finished
+
+      -  Running: the job is currently being executed
+
+      -  Failed: the job was started, but failed for some reason
+
+   -  Progress: indicates how much of the job is done
+
+   -  Type: indicates the type of job
+
+      -  :ref:`Batch bibliographic record modification <batch-record-modification-label>`:
+         batch of bibliographic records to be modified.
+
+      -  :ref:`Batch bibliographic record deletion <batch-record-deletion-label>`:
+         batch of bibliographic records to be deleted.
+
+      -  :ref:`Batch authority record modification <batch-record-modification-label>`:
+         batch of authority records to be modified.
+
+      -  :ref:`Batch authority record deletion <batch-record-deletion-label>`:
+         batch of authority records to be deleted.
+
+      -  :ref:`Batch item record modification <batch-item-modification-label>`:
+         batch of items to be modified.
+
+      -  :ref:`Batch item record deletion <batch-item-deletion-label>`:
+         batch of items to be deleted.
+
+      -  Batch hold cancellation: a batch of holds to be
+         :ref:`cancelled <cancel-holds-label>` (when using the 'Cancel selected'
+         button).
+
+      -  Create eHoldings titles: titles to be
+         :ref:`created from a list <import-from-list-label>` in the ERM module.
+
+      -  Update Elasticsearch index: bibliographic or autority records, or items
+         to be updated in the Elasticsearch index. Any changes to a bibliographic
+         or authority record, or item trigger an update of the index, including
+         changes in circulation status.
+
+      -  Holds queue update: when the :ref:`RealTimeHoldsQueue <realtimeholdsqueue-label>`
+         system preference is enabled, changes to holds trigger an update of the
+         :ref:`holds queue <holds-queue-label>`.
+
+      -  :ref:`Staged MARC records for import <stage-marc-records-for-import-label>`:
+         bibliographic or authority records to be staged for import.
+
+      -  :ref:`Import MARC records <staged-marc-record-management-label>`: staged
+         bibliographic or authority records to be imported in the catalog.
+
+      -  Revert import MARC records: imported bibliographic or authority records
+         to be unimported.
+
+   -  Queued: date and time when the job was queued
+
+   -  Started: date and time when the job was started
+
+   -  Ended: date and time when the job was finished
+
+   -  Report: this section will contain messages specific to the type of job
+      (for example, number of records modified, in the case of batch record
+      modification)
+
+   -  Detailed messages: this section will contain messages specific to the
+      type of job (for example, which records were modified, in the case of
+      batch record modification)
+
+-  Cancel: for jobs that are still new or have started, it's possible to cancel
+   them
 
 .. _catalog-administration-label:
 
@@ -3687,7 +3810,7 @@ constraints and Other options.
       -  Examples:
 
          -  For call numbers there is an option to add a call number
-            browser next to the the call number subfield so that you can
+            browser next to the call number subfield so that you can
             identify which call numbers are in use and which are not.
             Simply choose the cn\_browser.pl plugin. Learn more in the
             :ref:`cataloging section <adding-items-label>` of this manual.
@@ -3725,7 +3848,7 @@ This will open up a blank form for entering MARC field data
 
 |newtagform|
 
-Enter the field number for you new tag. The process for entering the
+Enter the field number for your new tag. The process for entering the
 remainder of the settings for the new tag is the same as those found in
 the :ref:`editing fields and subfields in frameworks <edit-framework-fields-and-subfields-label>`
 section of this manual.
@@ -3755,7 +3878,7 @@ Export framework
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 To export a framework, click the 'Export' option in the 'Actions' button to the
-right of framework title.
+right of the framework title.
 
 |frameworkactions|
 
@@ -3807,7 +3930,7 @@ Koha to MARC mapping
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 While Koha stores the entire MARC record, it also stores common fields
-for easy access in various tables in the database (mainly the the items,
+for easy access in various tables in the database (mainly the items,
 biblioitems, and biblio tables). Koha to MARC mapping
 is used to tell Koha where to find these values in the MARC record. Whenever a
 record is added or changed, this mapping will be used to update the linked
@@ -3816,8 +3939,8 @@ quickly look up important information without having to parse the full MARC
 record. It is used for displaying information in a lot of pages and can also be
 used in reports.
 
-In many cases you will not have to change the default values set by in this
-tool on installation, but it is important to know that the tool is here
+In many cases, you will not have to change the default values set at the time
+of the installation, but it is important to know that the tool is here
 and can be used at any time.
 
 .. Warning::
@@ -4931,6 +5054,17 @@ the right.
       There is no confirmation when deleting a search filter. Once you click
       'Delete', the filter will be deleted immediately.
 
+.. Note::
+
+   Search filters can be used as pre-defined search URLs that you can use on
+   your website or in :ref:`HTML customizations <html-customizations-label>`.
+
+   Search filters are available through relatively short links.
+
+   :code:`<OPACBaseURL>/cgi-bin/koha/opac-search.pl?limit=search_filter:<Id of filter>`
+
+   Use this URL anywhere to link directly to the search.
+
 .. _search-engine-configuration:
 
 Search engine configuration
@@ -5510,6 +5644,8 @@ Once the form is completed, click 'Submit' to save the new identity provider.
 
 You will need to restart Koha once the identity provider is added.
 
+.. _add-domain-label:
+
 Adding an email domain to an existing identity provider
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -5804,6 +5940,64 @@ Add a SRU target
 
          -  Del9LinksExcept995.xsl: Remove $9 links. Skip item fields
             (UNIMARC)
+
+.. _smtp-servers-label:
+
+SMTP servers
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there:* More > Administration > Additional parameters > SMTP servers
+
+This section is used to configure SMTP servers to send emails through Koha.
+
+.. Note::
+
+   This section is only available to staff members with the manage\_smtp\_servers
+   (or superlibrarian) :ref:`permission <patron-permissions-defined-label>`.
+
+The default STMP configuration is set in the koha-conf.xml file. But this
+section allows you to add additional servers.
+
+|smtpservers|
+
+To add a new server,
+
+-  Click 'New SMTP server'
+
+   |newsmtpserver|
+
+   -  Name (required): give the server a significant name, this is the name that
+      will be displayed in Koha
+
+   -  Host (required): enter the host name or IP address of the server
+
+   -  Port (required): enter the port number provided by your administrator
+
+   -  Timeout (seconds): enter the number of seconds after which an unsent email
+      will result in an error
+
+   -  SSL: choose the security protocol provided by your administrator
+
+      -  Disabled: no security (not recommended)
+
+      -  SSL
+
+      -  STARTTLS
+
+   -  Username: enter the username provided by your administrator
+
+   -  Password: enter the password provided by your administrator
+
+   -  Debug mode: choose whether to enable the debug mode to send additional
+      output to the logs
+
+   -  Default server: choose whether this server is the default one to be used
+      by all libraries
+
+-  Click 'Submit'
+
+Once the server is added, you can select it in the
+:ref:`library's details <adding-a-library-label>`.
 
 .. _did-you-mean?-label:
 

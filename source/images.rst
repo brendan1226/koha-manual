@@ -357,11 +357,17 @@
 .. |newidentityprovider| image:: images/admin/additional/newidentityprovider.png
         :alt: New identity provider form
 
+.. |newsmtpserver| image:: images/admin/additional/newsmtpserver.png
+        :alt: New SMTP server form
+
 .. |setcurrencyhide| image:: images/admin/additional/setcurrencyhide.png
         :alt: The currencies table settings, the symbol and ISO code columns are marked as hidden
 
 .. |setcurrencynohide| image:: images/admin/additional/setcurrencynohide.png
         :alt: The currencies table settings, no columns are marked as hidden
+
+.. |smtpservers| image:: images/admin/additional/smtpservers.png
+        :alt: Main page of the SMTP servers configuration section, there are no servers except the default
 
 .. |tablesettings| image:: images/admin/additional/tablesettings.png
         :alt: Screenshot of the Table settings page, where we can see all the modules of Koha that have customizable tables
@@ -481,6 +487,14 @@
 
 .. |uploadplugin| image:: images/admin/plugins/uploadplugin.png
         :alt: Page to upload a plugin
+
+.. JOBS
+
+.. |jobdetails| image:: images/admin/jobs/jobdetails.png
+        :alt: Detailed view of a job
+
+.. |jobs| image:: images/admin/jobs/jobs.png
+        :alt: Default view of the jobs management page, checkboxes at the top are checked, to show only current and recent jobs, and the table is empty
 
 .. CATALOG ADMINISTRATION
 
@@ -708,6 +722,9 @@
         :alt: New debit type form
 
 .. CATALOGING
+
+.. |008plugin| image:: images/cataloging/008plugin.png
+        :alt: 008 value builder
 
 .. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
         :alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
@@ -945,6 +962,9 @@
 
 .. |layouts| image:: images/cataloging/labelcreator/layouts.png
         :alt: Table of currently available layouts
+
+.. |leaderbuilder| image:: images/cataloging/leaderbuilder.png
+        :alt: Leader value builder
 
 .. |leftpagemargin| image:: images/cataloging/labelcreator/leftpagemargin.png
         :alt: Image showing a barcode label, a double arrow indicates the left page margin, pointing from the left side of the page to the left side of the label
@@ -1416,6 +1436,12 @@
 .. |holdspickupover| image:: images/circ/holdspickupover.png
         :alt: Holds awaiting pickup report, the Holds waiting over 7 days tab is selected
 
+.. |holdsqueue| image:: images/circ/holdsqueue.png
+        :alt: Holds queue for Centerville library
+
+.. |holdsqueuefilter| image:: images/circ/holdsqueuefilter.png
+        :alt: Filters for the holds queue: library, item type, collection, and shelving location
+
 .. |holdstopull| image:: images/circ/holdstopull.png
         :alt: List of holds to pull
 
@@ -1652,6 +1678,9 @@
 
 .. |authoridentifiersopac| image:: images/opac/bibdetail/authoridentifiersopac.png
         :alt: The detailed view of a bibliographic record, the selected tab at the bottom is Author identifiers, both authors are listed with their Scopus ID
+
+.. |bibmoresearch| image:: images/opac/bibdetail/bibmoresearch.png
+        :alt:  The detailed view of a bibliographic record, in the options on the left, the 'More searches' option is open and options to search for this title in various external catalogs are displayed
 
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
         :alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Report a concern, Unhighlight, Send to device, Save record, More searches
@@ -2729,7 +2758,6 @@
 .. |image574| image:: images/circ/fastaddbarcode.png
 .. |image575| image:: images/circ/fastadditem.png
 .. |image576| image:: images/circ/fastaddcheckedout.png
-.. |image577| image:: images/circ/holdsqueue.png
 .. |image582| image:: images/circ/holdratio.png
 .. |image583| image:: images/circ/transitreceive.png
 .. |image584| image:: images/circ/transferlate.png
@@ -2779,8 +2807,6 @@
 .. |image635| image:: images/cataloging/catauthoritysearchresults.png
 .. |image636| image:: images/cataloging/dupfield.png
 .. |image637| image:: images/cataloging/clonesubfield.png
-.. |image638| image:: images/cataloging/leaderbuilder.png
-.. |image639| image:: images/cataloging/008plugin.png
 .. |image640| image:: images/cataloging/savecataloging.png
 .. |image641| image:: images/cataloging/duprecordwarn.png
 .. |image642| image:: images/cataloging/advancedzresults.png
@@ -2917,7 +2943,6 @@
 .. |image958| image:: images/opac/bibdetail/bibeditions.png
 .. |image959| image:: images/opac/bibdetail/bibsearch.png
 .. |image960| image:: images/opac/bibdetail/bibbrowseresults.png
-.. |image962| image:: images/opac/bibdetail/bibmoresearch.png
 .. |image963| image:: images/opac/bibdetail/bibsave.png
 .. |image964| image:: images/opac/bibdetail/bibviews.png
 .. |image966| image:: images/opac/addtonewlist.png

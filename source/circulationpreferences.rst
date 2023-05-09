@@ -3162,6 +3162,30 @@ Description:
 -  Patron category codes listed here separated by a pipe ^|^ are unaffected by
    :ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`.
 
+.. _realtimeholdsqueue-label:
+
+RealTimeHoldsQueue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ updating the holds queue in real time.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference is used to enable the automatic updating of the
+   :ref:`holds queue <holds-queue-label>`.
+
+-  If this system preference is set to 'Disable', the
+   :ref:`build\_holds\_queue.pl cronjob <cron-holds-queue-report-label>` should
+   be run regularly to build the holds queue.
+
 .. _reservescontrolbranch-label:
 
 ReservesControlBranch
