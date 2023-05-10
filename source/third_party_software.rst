@@ -424,7 +424,7 @@ barcode in subfield p as well. Review the :ref:`Location and item information <9
 Talking Tech
 -------------------------------------------------
 
-Talking Tech I-tiva is a third party, proprietary, product that
+Talking Tech i-tiva is a third party, proprietary, product that
 libraries can subscribe to. Learn more here:
 http://www.talkingtech.com/solutions/library.
 
@@ -461,7 +461,7 @@ Sending notices file
    script to your crontab
 
 2. Add an FTP/SFTP or other transport method to send the output file to
-   the I-tiva server
+   the i-tiva server
 
 3. If you wish, archive the sent notices file in another directory after
    sending

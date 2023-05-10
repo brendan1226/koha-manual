@@ -399,6 +399,9 @@
 .. |librarycontact| image:: images/admin/basicparams/librarycontact.png
         :alt: Second section of the new library form
 
+.. |librarydetails| image:: images/admin/basicparams/librarydetails.png
+        :alt: Library details page
+
 .. |librarylist| image:: images/admin/basicparams/librarylist.png
         :alt: Table of existing libraries
 
@@ -1865,6 +1868,9 @@
 .. |suggestfromsearch| image:: images/opac/suggestfromsearch.png
         :alt: A link labeled 'Purchase suggestions' appears under the search bar on the main page of the OPAC
 
+.. |suggestionmatch| image:: images/opac/suggestionmatch.png
+        :alt: A message reading "A similar document already exists: Shakespeare's Sonnets . Click on "Confirm your suggestion" to ignore this message." The title is a link to the record.
+
 .. |suspenduntil| image:: images/opac/suspenduntil.png
         :alt: Suspend hold pop up modal asking until which date to suspend the hold (clear date to suspend indefinitely) and to confirm the suspension
 
@@ -2318,6 +2324,9 @@
 .. |marcdetail| image:: images/staffinterface/marcdetail.png
         :alt: MARC details of a record in the staff interface
 
+.. |staffnews| image:: images/staffinterface/news.png
+        :alt: A news block on the main page of the staff interface, followed by a quote of the day
+
 .. |pendingrequests| image:: images/staffinterface/pendingrequests.png
         :alt: Prompt on staff interface homepage to view pending article requests, pending purchase suggestions, patrons requesting modifications, pending catalog concerns, pending checkout notes, and pending OPAC problem reports
 
@@ -2376,9 +2385,6 @@
 
 .. |importedsummary| image:: images/tools/qotd/importedsummary.png 
         :alt: A list of imported quotes in a table
-
-.. |importquotebuttons| image:: images/tools/qotd/importquotebuttons.png
-        :alt: Save quotes and cancel import buttons
 
 .. |importquotes| image:: images/tools/qotd/importquotes.png
         :alt: Quote uploader screen
@@ -2440,14 +2446,8 @@
 .. |patronstoadd| image:: images/tools/patronlists/patronstoadd.png
         :alt: View of selected patron ready to be added to the list
 
-.. |staffnews| image:: images/tools/additionalcontent/staffnews.png
-        :alt: News blocks on the staff interface's main page
-
 .. |qotdeditor| image:: images/tools/qotd/qotdeditor.png
         :alt: Main page of the quote of the day editor
-
-.. |quotebuttons| image:: images/tools/qotd/quotebuttons.png
-        :alt: New quote and import quotes buttons
 
 .. |units| image:: images/tools/patroncards/units.png
         :alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
@@ -3289,8 +3289,6 @@
         :alt: Creating a circulation rule for a parent item type                                
 .. |image1512| image:: images/admin/patroncirc/parentchilditemtyperule.png                        
         :alt: Circulation rules table with a rule for DVDs for which the maximum is 5 checkouts and a rule for Blu-ray (child of DVD) for which the maximum is 2 checkouts
-.. |image1513| image:: images/tools/qotd/quotesinstaff.png
-        :alt: A quote of the day block under the news blocks on the main page of the staff interface
 .. |image1515| image:: images/cash-management/cashup_summary.png
         :alt: A cashup summary view modal
 .. |image1516| image:: images/circ/koctcheckout.png

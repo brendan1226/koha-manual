@@ -437,7 +437,7 @@ Values:
 Description:
 
 -  If set to 'Do', the holds confirmation pop-up will not appear upon checking
-   in a reserved item.
+   in an item placed on hold.
 
 .. _holdsautofillprintslip-label:
 
@@ -457,7 +457,7 @@ Values:
 Description:
 
 -  If set to 'Do', the holds slip print pop-up will appear automatically
-   upon checking in a reserved item.
+   upon checking in an item placed on hold.
 
 -  :ref:`HoldsAutoFill <HoldsAutoFill-label>` must be set to 'do' for this preference to have any
    effect.
@@ -2790,7 +2790,7 @@ Description:
 ExcludeHolidaysFromMaxPickUpDelay
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ when calculating the period for reserves max pickup delay.
+Asks: \_\_\_ when calculating the period for a hold's max pickup delay.
 
 Default: Ignore the calendar
 

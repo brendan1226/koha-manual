@@ -38,6 +38,11 @@ have already been added to the system.
    :ref:`'Table settings'<column-settings-label>` section of the
    Administration module (table id: libraries).
 
+Clicking on the library's name will bring you to a detailed view of the
+library's information.
+
+|librarydetails|
+
 .. _adding-a-library-label:
 
 Adding a library
@@ -2085,11 +2090,15 @@ item types to apply the rules to
    -  Item only: patrons of this category will be able to place article 
       requests on items of this type, but not on entire records
 
-   **Important**
+   .. Warning::
 
-   If you want to use the article request functionality you need to enable it 
-   using the :ref:`ArticleRequests <ArticleRequests-label>` system preference and configure the form 
-   using the other related preferences.
+      This column will only appear if the
+      :ref:`ArticleRequests <ArticleRequests-label>` system preference is
+      enabled.
+
+      If you want to use the article request functionality you need to enable it
+      using the :ref:`ArticleRequests <ArticleRequests-label>` system preference
+      and configure the form using the other related preferences.
 
 -  If you :ref:`charge a rental fee for the item type <adding-item-types-label>`
    and want to give this specific patron category a discount on that fee,

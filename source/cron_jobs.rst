@@ -688,22 +688,79 @@ Notices
 .. _cron-message-queue-label:
 
 Message queue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Script path: misc/cronjobs/process\_message\_queue.pl
 
-Does: processes the message queue to send the check out, check in and
-hold filled emails and SMS message to users and sends outgoing emails to
-patrons. requires
-:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` to be
-on
+Does: processes the message queue to send outgoing emails and SMS messages to
+patrons. Messages are queued in the message queue by other scripts, such as
+:ref:`advance\_notices.pl <cron-advanced-notice-label>`,
+:ref:`overdue\_notices.pl <cron-overdue-notice-label>`, and
+:ref:`holds\_reminder.pl <cron-holdsreminder-label>`.
+
+.. Note::
+
+   Requires that
+   :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` be
+   set to 'Allow'.
 
 Frequency suggestion: 1-4 hours
 
-    **Important**
+    **DESCRIPTION**
 
-    Item due and Advanced due notices are controlled by the
-    :ref:`advance\_notices cron <cron-advanced-notice-label>`.
+    This script processes the message queue in the message_queue database
+    table. It sends out the messages in that queue and marks them
+    appropriately to indicate success or failure. It is recommended that
+    you run this regularly from cron, especially if you are using the
+    :ref:`advance_notices.pl <cron-advanced-notice-label>` script.
+
+    **PARAMETERS**
+
+    -  -u | --username
+
+       -  Username of the mail account used to send the notices.
+
+    -  -p | --password
+
+       -  Password of mail account used to send the notices.
+
+    -  -t | --type
+
+       -  If supplied, only processes this type of message. Possible values are
+
+          -  email
+
+          -  sms
+
+       -  Repeatable
+
+    -  -c | --code
+
+       -  If supplied, only processes messages with this
+          :ref:`letter code <existing-notices-and-slips-label>`.
+
+       -  Repeatable.
+
+    -  -l | --limit
+
+       -  The maximum number of messages to process for this run.
+
+    -  -m | --method
+
+       -  Authentication method required by SMTP server (see perldoc Sendmail.pm
+          for supported authentication types).
+
+    -  -h | --help
+
+       -  Help message.
+
+    -  -v | --verbose
+
+       -  Provides verbose output to STDOUT.
+
+    -  -w | --where
+
+       -  Filter messages to send with additional conditions in a where clause.
 
 .. _cron-advanced-notice-label:
 

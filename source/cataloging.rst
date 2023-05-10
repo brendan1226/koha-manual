@@ -5365,7 +5365,8 @@ Uses
 -  This field contains the total number of past and present holds on this item 
 
 -  The number of holds is used to 
-   :ref:`create a RSS feed<custom-rss-feeds-label>` for most reserved items
+   :ref:`create a RSS feed<custom-rss-feeds-label>` for items with the most
+   holds
    
 Display 
 

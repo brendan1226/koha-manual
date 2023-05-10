@@ -1495,7 +1495,7 @@ items
       preference.
 
 -  Next you can choose the delivery method for the overdue notice. You
-   can choose from Email, Phone (if you are using the :ref:`iTiva Talking
+   can choose from Email, Phone (if you are using the :ref:`i-tiva Talking
    Tech service <talkingtechitivaphonenotification-label>`), Print and SMS
    (if you have set your :ref:`SMSSendDriver <smssenddriver-label>`).
 
@@ -2630,7 +2630,11 @@ receipt:
       a WYSIWYG (what you see is what you get) editor) with the 
       :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
--  After filling in all of the fields, click 'Submit'
+-  After filling in all of the fields, click 'Save' at the top of the page.
+
+   -  Alternatively, click the arrow next to the 'Save' button and choose
+      'Save and continue editing' if you need to stay on this page to continue
+      editing the news item.
 
 Depending on your choice for the :ref:`NewsAuthorDisplay <newsauthordisplay-label>` system preference,
 you will also see the person who created the news item (this uses the logged in
@@ -2806,7 +2810,11 @@ To add content to the OPAC:
       a WYSIWYG (what you see is what you get) editor) with the 
       :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
--  After filling in all of the fields, click 'Submit'
+-  After filling in all of the fields, click 'Save' at the top of the page.
+
+   -  Alternatively, click the arrow next to the 'Save' button and choose
+      'Save and continue editing' if you need to stay on this page to continue
+      editing the news item.
 
 .. _additional-content-pages-label:
 
@@ -2881,7 +2889,11 @@ To add a new page:
       a WYSIWYG (what you see is what you get) editor) with the 
       :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
--  After filling in all of the fields, click 'Submit'
+-  After filling in all of the fields, click 'Save' at the top of the page.
+
+   -  Alternatively, click the arrow next to the 'Save' button and choose
+      'Save and continue editing' if you need to stay on this page to continue
+      editing the news item.
 
 -  In the table, a link will be generated for the OPAC or the staff interface 
    or both. Use this link in HTML customizations, news or system preferences 
@@ -2889,6 +2901,22 @@ To add a new page:
    :ref:`IntranetmainUserBlock<intranetmainuserblock-label>` so that the 
    patrons or staff members can access the new page.
 
+   .. Note::
+
+      To link to a specific page, use the code in the URL with the :code:`code=`
+      parameter. For example::
+
+       OPACBASEURL/cgi-bin/koha/opac-page.pl?code=staff_and_opac_42
+
+       STAFFCLIENTBASEURL/cgi-bin/koha/tools/page.pl?code=staff_and_opac_42
+
+      In multi-language installations, use the :code:`language=` parameter
+      followed by the language code to link to the page in a specific language.
+      For example::
+
+       OPACBASEURL/cgi-bin/koha/opac-page.pl?code=staff_and_opac_42&language=fr-CA
+
+       STAFFCLIENTBASEURL/cgi-bin/koha/tools/page.pl?code=staff_and_opac_42&language=fr-CA
 
 To use a custom page
 
@@ -2999,11 +3027,10 @@ adding the user to the right place to make the task scheduler work.
 
 .. _quote-of-the-day-(qotd)-editor-label:
 
-Edit quotes for QOTD feature
+Quote editor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
--  *Get there:* More > Tools > Additional Tools > Edit quotes for QOTD
-   feature
+-  *Get there:* More > Tools > Additional Tools > Quote editor
 
 This tool will allow you to add and edit quotes to show on the OPAC or the 
 staff interface.
@@ -3021,18 +3048,18 @@ In the OPAC, the quotes will appear above the 'OpacMainUserBlock'
 
 In the staff interface, the quotes will appear under the news on the left side. 
 
-|image1513|
+|staffnews|
 
 .. _add-a-quote-label:
 
-Add a quote
+Adding a quote
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To add a quote:
 
--  Click the 'New quote' button in the toolbar.
+-  Click the 'New quote' button in the toolbar at the top of the page.
 
-   |quotebuttons|
+   |qotdeditor|
    
 -  Fill out the form.
 
@@ -3050,11 +3077,11 @@ To add a quote:
 
 -  Click 'Submit' to save the new quote.
 
--  The new quote should now be visible in the list.
+The new quote should now be visible in the list.
 
 .. _import-quotes-label:
 
-Import quotes
+Importing quotes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 You can import a batch of quotes as a CSV file. Your file must contain two 
@@ -3065,9 +3092,9 @@ columns in the form: "source","text" with no header row.
    You will be prompted to confirm upload of files larger than 512KB.
 
 -  To start the import process click the 'Import quotes' button at the
-   top of the screen
+   top of the screen.
 
-   |quotebuttons|
+   |qotdeditor|
 
 -  Once on the import quotes screen you can browse your computer for the
    file you would like to import
@@ -3087,12 +3114,10 @@ columns in the form: "source","text" with no header row.
 
 -  Once you are satisfied with the quotes, click the 'Save quotes'
    button in the toolbar at the top and the quotes will be saved.
-   
-   |importquotebuttons|
 
 .. _edit-quote-label:
 
-Edit a quote
+Editing a quote
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To edit a quote, click on the 'Edit' button to the right of the quote.
@@ -3105,7 +3130,7 @@ Click 'Submit' to save the quote.
 
 .. _delete-quote-label:
 
-Delete a quote
+Deleting a quote
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To delete a quote, click on the 'Delete' button to the right of the quote.

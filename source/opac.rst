@@ -1483,7 +1483,7 @@ providers entered in administration <sms-cellular-providers-label>`.
 
 |image1029|
 
-If you are using the :ref:`Itiva Talking
+If you are using the :ref:`i-tiva Talking
 Tech <talkingtechitivaphonenotification-label>` service you will see an
 additional column to receive these messages via Phone.
 
@@ -1783,8 +1783,12 @@ Clicking any one of these links will open the purchase suggestion form.
 -  The 'Reason for suggestion' list can be edited by editing the OPAC\_SUG
    :ref:`authorized value list<authorized-values-label>`.
 
--  You can change the text at the top of the form using the
-   :ref:`HTML customizations tool <html-customizations-label>`
+If the item already exists in the catalog, the patron will see a message with
+what Koha thinks is the corresponding title. Matches are made on the title/
+author, ISBN or ISSN. If the title isn't what the patron is trying to suggest,
+they can click 'Confirm your suggestion', to suggest it anyway.
+
+|suggestionmatch|
 
 Once the form is submitted the purchase suggestion will appear in the
 :ref:`acquisitions module<managing-purchase-suggestions-label>` for the

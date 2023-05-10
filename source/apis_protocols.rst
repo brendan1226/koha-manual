@@ -497,7 +497,10 @@ sudo vi koha-conf.xml
 3 Scroll down to the line containing ‘<useldapserver>0</useldapserver>’ and change it to:
 <useldapserver>1</useldapserver>
 
-4 Then in the next line below write in the LDAP configurations below: Note all fields highlighted in yellow need to be replaced with the appropriate values for your organisations LDAP server.
+4 Then in the next line below write in the LDAP configurations below:
+
+.. There is no highlighting so I commented this note. CCLR 2023-05-09
+.. Note all fields highlighted in yellow need to be replaced with the appropriate values for your organisations LDAP server.
 
 ::
 
@@ -512,6 +515,8 @@ sudo vi koha-conf.xml
 	<pass><password></pass> <!-- This is password of the user account with permissions  to query the LDAP server-->
 
 	<replicate><either0or1></replicate> <!-- add new users from LDAP to Koha database -->
+
+  <welcome><either0or1></welcome> <!-- send new users the welcome email when added via replicate -->
 
 	<update><either0or1></update> <!-- update existing users in Koha database -->
 

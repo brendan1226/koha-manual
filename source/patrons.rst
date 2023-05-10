@@ -603,7 +603,7 @@ There will be an alert if the patron has checkouts, holds, fines or credits.
    |image1471|
 
 -  If a patron has existing holds on their account, the option to delete the 
-   patron is possible. The hold will be cancelled and moved to the old reserves 
+   patron is possible. The hold will be cancelled and moved to the old\_reserves 
    table. 
 
    |image1462|
@@ -1893,7 +1893,7 @@ Accounting
 
 The patron's complete accounting history will appear on the Accounting tab.
 The Accounting tab will show all types of charges and credits: overdue fines, 
-membership fees, rental fees, reserve fees and any other charge you may have 
+membership fees, rental fees, hold fees and any other charge you may have 
 for patrons.
 
 |image450|

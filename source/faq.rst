@@ -672,7 +672,7 @@ statistics table?
 
 .. _faq-reserves-table-label:
 
-Reserves table
+Reserves (holds) table
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 **Question**: What are the possible codes for the found field in the
@@ -689,7 +689,7 @@ reserves and old\_reserves tables?
 -  W = Waiting: the hold is linked to an item, is at the pickup
    library, and is waiting on the hold shelf
 
--  F = Finished: the reserve has been completed, and is done
+-  F = Finished: the hold has been completed, and is done
 
 .. _faq-reports-dictionary-table-label:
 

@@ -531,6 +531,9 @@ enabled, there will also be a link to
 
 |searchresults|
 
+There is the possibility to search within results. This search box will take the
+query and add it as a limit to the previous search.
+
 If :ref:`StaffHighlightedWords <StaffHighlightedWords-label>` is set to 'highlight', the search term(s) will be
 highlighted in yellow with red text in every record. You can remove the
 highlighting by clicking the 'Unhighlight' link at the top of the page.
