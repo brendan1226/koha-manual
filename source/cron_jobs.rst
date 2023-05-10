@@ -1728,6 +1728,44 @@ feature
 
 Frequency: monthly
 
+.. _cron-search-data-inconsistencies-label:
+
+Search for data inconsistencies
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/maintenance/search\_for\_data\_inconsistencies.pl
+
+Does: reveals problems in data, such as
+
+-  items without home or holding :ref:`library <libraries-label>`
+
+-  items without :ref:`item type <item-types-label>` or with invalid
+   :ref:`item type <item-types-label>`
+
+-  bibliographic records without :ref:`item type <item-types-label>` or with
+   invalid :ref:`item type <item-types-label>`
+
+-  bibliographic records with invalid MARCXML
+
+-  bibliographic records without biblionumber or biblioitemnumber in MARCXML
+
+-  bibliographic records without title
+
+-  invalid values in fields where the
+   :ref:`framework <marc-bibliographic-frameworks-label>` limits to an
+   :ref:`authorized value category <authorized-values-label>`
+
+-  authority records without :ref:`authority type <authority-types-label>` or
+   with invalid :ref:`authority type <authority-types-label>`
+
+-  patrons who are too old or too young for their
+   :ref:`category <patron-categories-label>`
+
+Some of these issues can cause problems in circulation or catalog search, so
+it's important that they be corrected.
+
+There is no suggested frequency. This is a tool to be used when needed.
+
 .. _cron-acquisitions-label:
 
 Acquisitions
