@@ -3918,6 +3918,8 @@ Cataloging guides
 Bibliographic record cataloging cheat sheet
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+This section is for MARC21.
+
 +-------+-------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Tag   | Label                               | Description                                                                                                                                          | Instructions                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 +=======+=====================================+======================================================================================================================================================+===================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================+
@@ -4028,24 +4030,28 @@ Koha-specific fields
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Koha uses three fields to store information specific to it.
 
-At the record level, :ref:`942<942-added-entry-elements-label>` is used to 
+At the record level, :ref:`942 (MARC21) or 942 and 099 (UNIMARC)<942-added-entry-elements-label>` is used to 
 store information such as record-level item type, record-level call number and 
 classification scheme.
 
-The item (holding) information is stored in 952 in MARC21 and 995 in UNIMARC.
+The item (holding) information is stored in :ref:`952 (MARC21) or 995 (UNIMARC) <952-location-item-information-label>`.
 
 System control numbers for Koha are stored in 
-:ref:`999<999-system-control-numbers-label>` in MARC21 and 090 in UNIMARC.
+:ref:`999 (MARC21) or 001 and 090 (UNIMARC)<999-system-control-numbers-label>`.
 
 .. _942-added-entry-elements-label:
 
-Added entry elements (942)
+Added entry elements (942 / 099)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. _9420-totalissues-label:
 
-942$0 - Koha issues (borrowed), all copies
+942$0 / 099$x - Koha issues (borrowed), all copies
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 942$0
+
+UNIMARC: 099$x
 
 This field contains the total number of issues/checkouts of all items of this 
 record. It is populated using the 
@@ -4064,9 +4070,13 @@ Indexed in: totalissues
 942$2 - Source of classification or shelving scheme
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$2
+
+UNIMARC: 942$2
+
 This field contains the source of classification used by the record's call 
-number (:ref:`942$h<942h-call-number-classification-part-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>`).
+number (:ref:`942$h <942h-call-number-classification-part-label>` and 
+:ref:`942$i<942i-call-number-item-part-label>` (MARC21)).
 
 There is a choice of :ref:`classification sources <classification-sources-label>` 
 as they are defined in administration. If no classification scheme is entered, 
@@ -4075,7 +4085,7 @@ preference.
 
 The source of classification will be used, along with the call number itself 
 (:ref:`942$h<942h-call-number-classification-part-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>`) to create the normalized call 
+:ref:`942$i<942i-call-number-item-part-label>` (MARC21)) to create the normalized call 
 number used when sorting by call number.
 
 Mapped to: biblioitems.cn\_source
@@ -4087,10 +4097,14 @@ Indexed in: cn-bib-source
 942$6 - Koha normalized classification for sorting 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$6
+
+UNIMARC: 942$6
+
 This field contains the normalized call number used for sorting, based on the 
 record-level call number 
 (:ref:`942$h<942h-call-number-classification-part-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>`) and the classification source 
+:ref:`942$i<942i-call-number-item-part-label>` (MARC21)) and the classification source 
 (:ref:`942$2 <9422-classification-source-label>`).
 
 Mapped to: biblioitems.cn\_sort
@@ -4106,11 +4120,15 @@ Indexed in: cn-bib-sort
 942$c - Koha item type
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$c
+
+UNIMARC: 942$c
+
 This field contains the record-level item type.
 
 The record-level item type is used in various places in Koha.
 
--  The value from 942$c is copied to 952$y as the default value when adding a 
+-  The value from 942$c is copied to :ref:`952$y (MARC21) or 995$r (UNIMARC) <952y-item-type-label>` as the default value when adding a 
    new item to that record
   
 -  The record-level item type can be used for the circulation rules if the
@@ -4144,6 +4162,10 @@ Indexed in: itemtype (mc-itemtype), itype (mc-itype)
 942$e - Edition
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$e
+
+UNIMARC: N/A
+
 This field contains the edition information.
 
 .. _942h-call-number-classification-part-label:
@@ -4151,9 +4173,13 @@ This field contains the edition information.
 942$h - Classification part
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$h
+
+UNIMARC: N/A
+
 This field contains classification part of the call number. It is used, along 
 with :ref:`942$2<9422-classification-source-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>` to create the normalized call 
+:ref:`942$i (MARC21)<942i-call-number-item-part-label>` to create the normalized call 
 number (:ref:`942$6<9426-normalized-classification-label>`) used when sorting by 
 call number.
 
@@ -4166,9 +4192,13 @@ Indexed in: cn-class
 942$i - Item part
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$i
+
+UNIMARC: N/A
+
 This field contains item part of the call number. It is used, along 
 with :ref:`942$2<9422-classification-source-label>` and 
-:ref:`942$h<942h-call-number-classification-part-label>` to create the 
+:ref:`942$h (MARC21)<942h-call-number-classification-part-label>` to create the 
 normalized call number (:ref:`942$6<9426-normalized-classification-label>`) used 
 when sorting by call number.
 
@@ -4181,6 +4211,10 @@ Indexed in: cn-item
 942$k - Call number prefix
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$k
+
+UNIMARC: N/A
+
 This field contains prefix to the call number.
 
 Mapped to: biblioitems.cn\_prefix
@@ -4192,6 +4226,10 @@ Indexed in: cn-prefix
 942$m - Call number suffix
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+MARC21: 942$m
+
+UNIMARC: N/A
+
 This field contains suffix to the call number.
 
 Mapped to: biblioitems.cn\_suffix
@@ -4200,8 +4238,12 @@ Indexed in: cn-suffix
 
 .. _942n-suppress-in-opac-label:
 
-942$n - Suppress in OPAC
+942$n / 955$n - Suppress in OPAC
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 942$n
+
+UNIMARC: 955$n
 
 If the :ref:`OpacSuppression <OpacSuppression-label>` system preference is set to 'hide', this field 
 indicates if the record should be hidden from the OPAC.
@@ -4216,8 +4258,12 @@ Indexed in: suppress
 
 .. _942s-serial-flag-label:
 
-942$s - Serial record flag
+942$s / 099$s - Serial record flag
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 942$s
+
+UNIMARC: 099$s
 
 This field is used by the serials module to indicate whether or not the record 
 is associated with a serial subscription.
@@ -4233,12 +4279,17 @@ Mapped to: biblio.serial
 Location and item information (952)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Koha uses field 952 to store item (holding) information.
+Koha uses field 952 to store item (holding) information in MARC21, and field
+995 in UNIMARC.
 
 .. _9520-withdrawn-status-label:
 
-952$0 - Withdrawn status
+952$0 / 995$0 - Withdrawn status
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$0
+
+UNIMARC: 995$0
 
 Uses
 
@@ -4296,8 +4347,12 @@ Indexed in: withdrawn
 
 .. _9521-lost-status-label:
 
-952$1 - Lost status
+952$1 / 995$2 - Lost status
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$1
+
+UNIMARC: 995$2
 
 Uses
 
@@ -4309,7 +4364,7 @@ Uses
    marked as unavailable.
 
 -  Marking an item lost while it is checked out can charge the replacement cost 
-   (:ref:`952$v<952v-replacement-cost-label>`) to the patron (see 
+   (:ref:`952$v (MARC21) or 995$g (UNIMARC)<952v-replacement-cost-label>`) to the patron (see 
    :ref:`WhenLostChargeReplacementFee <WhenLostChargeReplacementFee-label>`), as well as a processing fee (the 
    processing fee is set at the :ref:`item type<item-types-label>` level)
    
@@ -4369,17 +4424,21 @@ Indexed in: lost
 
 .. _9522-classification-source-label:
 
-952$2 - Source of classification or shelving scheme
+952$2 / 995$4 - Source of classification or shelving scheme
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$2
+
+UNIMARC: 995$4
 
 Uses 
 
 -  This field contains the source of classification used by the record's call 
-   number (:ref:`952$o<952o-callnumber-label>`).
+   number (:ref:`952$o (MARC21) or 995$k (UNIMARC)<952o-callnumber-label>`).
    
 -  The source of classification will be used, along with the call number itself 
-   (:ref:`952$o<952o-callnumber-label>`) to create the normalized call number 
-   (:ref:`952$6<9526-normalized-classification-label>`) used when sorting by 
+   (:ref:`952$o (MARC21) or 995$k (UNIMARC)<952o-callnumber-label>`) to create the normalized call number 
+   (:ref:`952$6 (MARC21) or 995$s (UNIMARC)<9526-normalized-classification-label>`) used when sorting by 
    call number.
 
 Values
@@ -4401,8 +4460,12 @@ Indexed in: classification-source
 
 .. _9523-materials-specified-label:
 
-952$3 - Materials specified
+952$3 / 995$l - Materials specified
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$3
+
+UNIMARC: 995$l (L)
 
 Uses 
 
@@ -4460,8 +4523,12 @@ Indexed in: materials-specified
 
 .. _9524-damaged-status-label:
 
-952$4 - Damaged status
+952$4 / 995$1 - Damaged status
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$4
+
+UNIMARC: 995$1
 
 Uses 
 
@@ -4517,8 +4584,12 @@ Indexed in: damaged
 
 .. _9525-use-restrictions-label:
 
-952$5 - Use restrictions
+952$5 / 995$3 - Use restrictions
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$5
+
+UNIMARC: 995$3
 
 Uses 
 
@@ -4571,8 +4642,12 @@ Indexed in: restricted
 
 .. _9526-normalized-classification-label:
 
-952$6 - Koha normalized classification for sorting 
+952$6 / 995$s - Koha normalized classification for sorting 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$6
+
+UNIMARC: 995$s
 
 .. Warning::
    
@@ -4582,8 +4657,8 @@ Uses
 
 -  This field contains the normalized call number used for sorting, based on the 
    item-level call number 
-   (:ref:`952$o<952o-callnumber-label>`) and the classification source 
-   (:ref:`952$2 <9522-classification-source-label>`).
+   (:ref:`952$o (MARC21) or 995$k (UNIMARC) <952o-callnumber-label>`) and the classification source 
+   (:ref:`952$2 (MARC21) or 995$4 (UNIMARC) <9522-classification-source-label>`).
 
 Display 
 
@@ -4596,8 +4671,12 @@ Indexed in: cn-sort
 
 .. _9527-notforloan-status-label:
 
-952$7 - Not for loan status
+952$7 / 995$o - Not for loan status
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$7
+
+UNIMARC: 995$o
 
 Uses 
 
@@ -4671,15 +4750,19 @@ Indexed in: notforloan
 
 .. _9528-collection-code-label:
 
-952$8 - Collection
+952$8 / 995$h - Collection
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$8
+
+UNIMARC: 995$h
 
 Uses 
 
 -  This field is used to set the collection of the item.
 
 -  Collections in Koha are used to group items in ways other than physically 
-   (the physical location can be stored in :ref:`952$c<952c-location-label>`). 
+   (the physical location can be stored in :ref:`952$c (MARC21) or 995$e (UNIMARC) <952c-location-label>`). 
    An example of a collection could be 'Local authors'.
    
 -  Collections can also be used to limit transfers in multi-branch systems (see 
@@ -4760,8 +4843,12 @@ Indexed in: collection-code
 
 .. _9529-itemnumber-label:
 
-952$9 - Itemnumber
+952$9 / 995$9 - Itemnumber
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$9
+
+UNIMARC: 995$9
 
 .. Warning::
    
@@ -4783,8 +4870,12 @@ Indexed in: itemnumber
 
 .. _952a-homebranch-label:
 
-952$a - Home library
+952$a / 995$b - Home library
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$a
+
+UNIMARC: 995$b
 
 **Required**
 
@@ -4877,8 +4968,12 @@ Indexed in: homelibrary
 
 .. _952b-holdingbranch-label:
 
-952$b - Current library
+952$b / 995$c - Current library
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$b
+
+UNIMARC: 995$c
 
 **Required**
 
@@ -4960,8 +5055,12 @@ Indexed in: holdinglibrary
 
 .. _952c-location-label:
 
-952$c - Shelving location
+952$c / 995$e - Shelving location
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$c
+
+UNIMARC: 995$e
 
 Uses
 
@@ -5063,8 +5162,12 @@ Indexed in: location
 
 .. _952d-date-acquired-label:
 
-952$d - Date acquired
+952$d / 995$5 - Date acquired
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$d
+
+UNIMARC: 995$5
 
 Uses 
 
@@ -5103,8 +5206,12 @@ Indexed in: date-of-acquisition
 
 .. _952e-source-acquisition-label:
 
-952$e - Source of acquisition
+952$e / 995$a - Source of acquisition
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$e
+
+UNIMARC: 995$a
 
 Uses 
 
@@ -5131,8 +5238,12 @@ Indexed in: acqsource
 
 .. _952f-coded-location-qualifier-label:
 
-952$f - Coded location qualifier
+952$f / 995$8 - Coded location qualifier
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$f
+
+UNIMARC: 995$8
 
 Uses 
 
@@ -5157,8 +5268,12 @@ Indexed in: coded-location-qualifier
 
 .. _952g-purchase-price-label:
 
-952$g - Cost, normal purchase price
+952$g / 995$p - Cost, normal purchase price
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$g
+
+UNIMARC: 995$p
 
 Uses 
 
@@ -5188,8 +5303,12 @@ Indexed in: price
 
 .. _952h-serial-enumeration-label:
 
-952$h - Serial enumeration / chronology
+952$h / 995$v - Serial enumeration / chronology
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$h
+
+UNIMARC: 995$v
 
 Uses 
 
@@ -5236,8 +5355,12 @@ Mapped to: items.enumchron
 
 .. _952i-inventory-number-label:
 
-952$i - Inventory number
+952$i / 995$j - Inventory number
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$i
+
+UNIMARC: 995$j
 
 Uses 
 
@@ -5246,7 +5369,7 @@ Uses
 .. Note::
   
    The inventory number is not Koha's internal itemnumber (which is stored in 
-   :ref:`952$9<9529-itemnumber-label>`)
+   :ref:`952$9 (MARC21) or 995$9 (UNIMARC) <9529-itemnumber-label>`)
    
 Values
 
@@ -5274,8 +5397,12 @@ Indexed in: number-local-acquisition
 
 .. _952j-shelving-control-number-label:
 
-952$j - Shelving control number
+952$j / 995$q - Shelving control number
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$j
+
+UNIMARC: 995$q
 
 Uses 
 
@@ -5300,8 +5427,12 @@ Indexed in: stack
 
 .. _952l-checkouts-label:
 
-952$l - Total checkouts
+952$l / 995$w - Total checkouts
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$l (L)
+
+UNIMARC: 995$w
 
 .. Warning::
    
@@ -5315,7 +5446,7 @@ Uses
 -  The number of issues is used to sort search results by popularity
 
 -  The number of issues for each item is used to update the total number of 
-   issues for the record (:ref:`942$0<9420-totalissues-label>`)
+   issues for the record (:ref:`942$0 (MARC21) or 099$x (UNIMARC) <9420-totalissues-label>`)
    
 Display 
 
@@ -5329,8 +5460,12 @@ Indexed in: issues
 
 .. _952m-renewals-label:
 
-952$m - Total renewals
+952$m / 995$x - Total renewals
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$m
+
+UNIMARC: 995$x
 
 .. Warning::
    
@@ -5353,8 +5488,12 @@ Indexed in: renewals
 
 .. _952n-holds-label:
 
-952$n - Total holds
+952$n / 995$t - Total holds
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$n
+
+UNIMARC: 995$t
 
 .. Warning::
    
@@ -5372,14 +5511,18 @@ Display
 
 -  This is not displayed either in the OPAC or in the staff interface.
 
-Mapped to: items.renewals
+Mapped to: items.reserves
 
-Indexed in: renewals
+Indexed in: reserves
 
 .. _952o-callnumber-label:
 
-952$o - Full call number
+952$o / 995$k - Full call number
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$o
+
+UNIMARC: 995$k
 
 Uses
 
@@ -5449,8 +5592,12 @@ Indexed in: local-classification
 
 .. _952p-barcode-label:
 
-952$p - Barcode
+952$p / 995$f - Barcode
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$p
+
+UNIMARC: 995$f
 
 **Required for circulation**
 
@@ -5497,8 +5644,12 @@ Indexed in: barcode
 
 .. _952q-datedue-label:
 
-952$q - Date due
+952$q / 995$n - Date due
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$q
+
+UNIMARC: 995$n
 
 .. Warning::
    
@@ -5522,8 +5673,12 @@ Indexed in: onloan
 
 .. _952r-date-last-seen-label:
 
-952$r - Date last seen
+952$r / 995$y - Date last seen
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$r
+
+UNIMARC: 995$y
 
 .. Warning::
    
@@ -5557,8 +5712,12 @@ Indexed in: datelastseen
 
 .. _952s-date-last-checked-out-label:
 
-952$s - Date last checked out
+952$s / 995$m - Date last checked out
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$s
+
+UNIMARC: 995$m
 
 .. Warning::
    
@@ -5590,8 +5749,12 @@ Indexed in: datelastborrowed
 
 .. _952t-copy-number-label:
 
-952$t - Copy number
+952$t / 995$6 - Copy number
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$t
+
+UNIMARC: 995$6
 
 Uses 
 
@@ -5637,8 +5800,12 @@ Indexed in: copynumber
 
 .. _952u-uri-label:
 
-952$u - URI
+952$u / 995$7 - URI
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$u
+
+UNIMARC: 995$7
 
 Uses 
 
@@ -5685,8 +5852,12 @@ Indexed in: uri
 
 .. _952v-replacement-cost-label:
 
-952$v - Cost, replacement price
+952$v / 995$g - Cost, replacement price
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$v
+
+UNIMARC: 995$g
 
 Uses 
 
@@ -5729,8 +5900,12 @@ Indexed in: replacementprice
 
 .. _952w-replacement-price-date-label:
 
-952$w - Price effective from
+952$w / 995$i - Price effective from
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$w
+
+UNIMARC: 995$i
 
 Uses 
 
@@ -5740,7 +5915,7 @@ Uses
    the acquisition date upon receiving
    
 -  If left empty, it will default to the acquisition date 
-   (:ref:`952$d<952d-date-acquired-label>`)
+   (:ref:`952$d (MARC21) or 995$5 (UNIMARC) <952d-date-acquired-label>`)
    
 Values
 
@@ -5757,8 +5932,12 @@ Indexed in: replacementpricedate
 
 .. _952x-non-public-note-label:
 
-952$x - Non-public note
+952$x / 995$z - Non-public note
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$x
+
+UNIMARC: 995$z
 
 Uses 
 
@@ -5791,8 +5970,12 @@ Mapped to: items.itemnotes\_nonpublic
 
 .. _952y-item-type-label:
 
-952$y - Koha item type
+952$y / 995$r - Koha item type
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$y
+
+UNIMARC: 995$r
 
 **Required**
 
@@ -5880,8 +6063,12 @@ Indexed in: itemtype (mc-itemtype), itype (mc-itype)
 
 .. _952z-public-note-label:
 
-952$z - Public note
+952$z / 995$u - Public note
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+MARC21: 952$z
+
+UNIMARC: 995$u
 
 Uses 
 
@@ -5929,20 +6116,24 @@ Indexed in: note
 System control numbers (999)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Koha stores its system control numbers in the 999 field in MARC21 and in the 090
-field in UNIMARC.
+Koha stores its system control numbers in the 999 field in MARC21 and in the 001
+and 090 field in UNIMARC.
 
 .. Note::
   
-   The itemnumber is stored in :ref:`952$9<9529-itemnumber-label>` (see above).
+   The itemnumber is stored in :ref:`952$9 (MARC21) or 995$9 (UNIMARC) <9529-itemnumber-label>` (see above).
 
 .. _999c-biblionumber-label:
 
-999$c - Biblionumber
+999$c / 001 - Biblionumber
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 The biblionumber is the internal number assigned to each record by Koha. It is 
 unique and cannot be reattributed even when the record is deleted.
+
+MARC21: 999$c
+
+UNIMARC: 001
 
 Mapped to: biblio.biblionumber
 
@@ -5952,17 +6143,17 @@ Indexed in: local-number (sn, biblionumber)
    
    This field should not be editable nor edited manually. 
    
-.. Note::
-  
-   In UNIMARC, the biblionumber is stored in the 090$9 subfield.
-   
 .. _999d-biblioitemnumber-label:
 
-999$d - Biblioitemnumber
+999$d / 090$a - Biblioitemnumber
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 The biblioitemnumber is the internal number assigned to each record by Koha. It 
 is unique and cannot be reattributed even when the record is deleted.
+
+MARC21: 999$d
+
+UNIMARC: 090$a
 
 Mapped to: biblioitems.biblioitemnumber
 
@@ -5971,11 +6162,6 @@ Indexed in: biblioitemnumber
 .. Warning::
       
    This field should not be editable nor edited manually.
-  
-.. Note::
-  
-   In UNIMARC, the biblioitemnumber is stored in the 090$a subfield.
-
 
 .. _material-type-cataloging-guide-label:
 
