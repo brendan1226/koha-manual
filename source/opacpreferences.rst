@@ -385,21 +385,30 @@ Description:
 .. _opacaddmastheadlibrarypulldown-label:
 
 OpacAddMastheadLibraryPulldown
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't add
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ a library select pulldown menu on the OPAC masthead.
+
+Default: Don't add
 
 Values:
 
 -  Add
 
-   |image65|
+-  Don't add
 
--  Don't Add
+Description:
 
-   |image66|
+-  When set to 'Add' this system preference will add a dropdown menu of
+   :ref:`libraries <libraries-label>` and
+   :ref:`library groups <library-groups-label>` in the simple search bar in the
+   OPAC.
+
+   |OpacAddMastheadLibraryPulldown|
+
+-  This will search for records that have items whose home library is the
+   selected library. It's the same as the
+   :ref:`library limit on the advanced search page <advanced-search-location-availability-label>`.
 
 .. _opacbaseurl-label:
 
@@ -2161,6 +2170,58 @@ Description:
 -  This system preference controls whether you present users of the public
    catalog with a 'Forgot your password' link or not. Learn more in the
    :ref:`OPAC section <resetting-your-password-label>` of this manual.
+
+.. _opacshowsavings-label:
+
+OPACShowSavings
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Calculate the amount a patron has 'saved' by using the library based on
+replacement prices, and display: \_\_\_
+
+Default: none
+
+Values (multi-select):
+
+-  [Select all]
+
+-  in user :ref:`summary box on OPAC homepage <your-account-label>` (the system
+   preference :ref:`OPACUserSummary <opacusersummary-label>` must be enabled)
+
+   |OPACShowSavings-summarybox|
+
+-  on patron's :ref:`'your summary' page <your-summary-label>`
+
+   |OPACShowSavings-yoursummary|
+
+-  on patron's :ref:`checkout history page <your-checkout-history-label>` (the
+   system preference :ref:`opacreadinghistory <opacreadinghistory-label>` must
+   be enabled)
+
+   |OPACShowSavings-checkouthistory|
+
+Description:
+
+-  This system preference will check the patron's checkout history, add the
+   replacement prices of all previously and currently checked out items, and
+   display the sum in the selected pages.
+
+.. Important::
+
+   The items' replacement prices are used to add up the savings. Make sure your
+   items have replacement prices before displaying this information.
+
+.. Warning::
+
+   If :ref:`checkout histories are anonymized <patrons-anonymize-bulk-delete-label>`
+   or if old checkouts are deleted through the
+   :ref:`cleanup\_database script <cron-clean-up-database-label>`, the savings
+   information will be inaccurate.
+
+.. Note::
+
+   If a patron checks out an item more than once, it will only be counted once
+   in the savings.
 
 .. _opactopissue-label:
 

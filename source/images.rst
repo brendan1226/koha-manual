@@ -294,10 +294,7 @@
         :alt: Delete selected box and button from the suggestion management tool
 
 .. |suggestionsfilters| image:: images/acquisitions/suggestionsfilters.png
-        :alt: Filters on bibliographic, suggestion or acquisition information for suggestions
-
-.. |suggestionsfiltersinformation| image:: images/acquisitions/suggestionsfiltersinformation.png
-        :alt: Filters on suggestion information, including archived suggestions, statuses, patrons, dates, etc.
+        :alt: Filters on bibliographic, suggestion or acquisition information for suggestions, and an option to include archived suggestions
 
 .. |suggestionspendingacqhome| image:: images/acquisitions/suggestionspendingacqhome.png
         :alt: Pending suggestions section on the acquisitions module home page
@@ -381,6 +378,15 @@
 .. |addauthcat| image:: images/admin/basicparams/addauthcat.png
         :alt: New authorized value category form
 
+.. |addlibgroup| image:: images/admin/basicparams/addlibgroup.png
+        :alt: New library group form
+
+.. |addlibrarytogroup| image:: images/admin/basicparams/addlibrarytogroup.png
+        :alt: The Add library button is pressed and a list of libraries is displayed
+
+.. |addsubgroup| image:: images/admin/basicparams/addsubgroup.png
+        :alt: New sub-group form
+
 .. |newauthvalue| image:: images/admin/basicparams/newauthvalue.png
         :alt: New authorized value form
 
@@ -396,11 +402,20 @@
 .. |cannotdeletelibrary| image:: images/admin/basicparams/cannotdeletelibrary.png
         :alt: Warning message saying "This library cannot be deleted. Patrons or items are still using it (4 patrons and 1243 items)."
 
+.. |deletegroupconfirm| image:: images/admin/basicparams/deletegroupconfirm.png
+        :alt: Confirmation pop-up when deleting a library group.
+
+.. |grouplists| image:: images/admin/basicparams/grouplists.png
+        :alt: Library groups page, with groups containing libraries
+
 .. |librarycontact| image:: images/admin/basicparams/librarycontact.png
         :alt: Second section of the new library form
 
 .. |librarydetails| image:: images/admin/basicparams/librarydetails.png
         :alt: Library details page
+
+.. |librarygroupsactions| image:: images/admin/basicparams/librarygroupsactions.png
+        :alt: The Actions button next to a library group is pressed, the options are Add sub-group, Edit, and Delete.
 
 .. |librarylist| image:: images/admin/basicparams/librarylist.png
         :alt: Table of existing libraries
@@ -1793,6 +1808,9 @@
 .. |opacmain| image:: images/opac/opacmain.png
         :alt: Main page of the OPAC
 
+.. |OpacAddMastheadLibraryPulldown| image:: images/opac/OpacAddMastheadLibraryPulldown.png
+        :alt: Library and library group dropdown menu in the simple search bar in the OPAC
+
 .. |OpacMySummaryNote| image:: images/opac/OpacMySummaryNote.png
         :alt: Top of the your summary page, under the title of the page, it is written Welcome Mary Burton, Click here if you're not Mary Burton and below that is a text that says This is OpacMySummaryNote.
 
@@ -1804,6 +1822,15 @@
 
 .. |opacsearchresults| image:: images/opac/opacsearchresults.png
         :alt: Search results list in the OPAC, facets are on the left
+
+.. |OPACShowSavings-checkouthistory| image:: images/opac/OPACShowSavings-checkouthistory.png
+        :alt: A message at the top of the 'Checkout history' page in the patron's account on the OPAC that reads "Congratulations, you have saved a total of $ 76.65 by using the library."
+
+.. |OPACShowSavings-summarybox| image:: images/opac/OPACShowSavings-summarybox.png
+        :alt: A small box with the number of checkouts, overdues, holds, pending charges and savings
+
+.. |OPACShowSavings-yoursummary| image:: images/opac/OPACShowSavings-yoursummary.png
+        :alt: A message at the top of the 'Your summary' page in the patron's account on the OPAC that reads "Congratulations, you have saved a total of $ 76.65 by using the library."
 
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
         :alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
@@ -2511,8 +2538,6 @@
 .. |image61| image:: images/admin/globalprefs/opaclanguagesdisplay.png
 .. |image63| image:: images/admin/globalprefs/hidelostitems.png
 .. |image64| image:: images/admin/globalprefs/LibraryName.png
-.. |image65| image:: images/admin/globalprefs/OpacAddMastheadLibraryPulldown-add.png
-.. |image66| image:: images/admin/globalprefs/OpacAddMastheadLibraryPulldown-dontadd.png
 .. |image67| image:: images/admin/globalprefs/OPACBaseURL.png
 .. |image75| image:: images/admin/globalprefs/OpacKohaUrl.png
 .. |image76| image:: images/admin/globalprefs/opacmaintenance.png
@@ -2534,12 +2559,8 @@
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
-.. |image123| image:: images/admin/basicparams/grouplists.png
-.. |image129| image:: images/admin/basicparams/addlibgroup.png
 .. |image130| image:: images/admin/basicparams/searchgroup.png
-.. |image131| image:: images/admin/basicparams/stafflibgroupsearch.png
 .. |image132| image:: images/admin/basicparams/groupproperties.png
-.. |image133| image:: images/admin/basicparams/addlibrarytogroup.png
 .. |image134| image:: images/admin/basicparams/itemtypes.png
         :alt: Item types table
 .. |image135| image:: images/admin/basicparams/additemtype.png
@@ -3190,9 +3211,6 @@
 .. |image1319| image:: images/appendix-oclc/oclcstatus.png
 .. |image1320| image:: images/appendix-oclc/oclcexportbatch.png
 .. |image1321| image:: images/appendix-oclc/oclcprocessbatch.png
-.. |image1323| image:: images/admin/basicparams/addsubgroup.png
-.. |image1324| image:: images/admin/basicparams/deletegroup.png
-.. |image1325| image:: images/admin/basicparams/deletegroupconfirm.png
 .. |image1326| image:: images/patrons/mergepatrons1.png
 .. |image1327| image:: images/patrons/mergepatrons2.png
 .. |image1328| image:: images/patrons/mergepatrons3.png

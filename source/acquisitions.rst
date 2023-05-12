@@ -71,6 +71,10 @@ contacts and ordering information.
          drop-down menu, :ref:`add values <add-new-authorized-value-label>` in
          the VENDOR\_TYPE :ref:`authorized value category <existing-values-label>`.
 
+   -  Aliases: add one or more aliases to a vendor as additional keywords to
+      search with in the :ref:`vendor search <vendor-search-label>`. For example,
+      the vendor 'American Library Association' could have the alias 'ALA'.
+
 -  Contacts: information regarding your contact(s) at the vendor's office
 
    |newvendor2|
@@ -151,7 +155,7 @@ Or in the 'Manage orders' box on the main acquisitions page.
 
 |manageorders|
 
-You can search for any part of the vendor's name.
+You can search for any part of the vendor's name, or their aliases.
 
 |vendorsearch|
 
@@ -524,10 +528,9 @@ to the 'Edit' button and choosing 'Archive'.
 |suggestionsarchive|
 
 Archived suggestions will disappear from the list, but they can be viewed by 
-checking the 'Include archived' checkbox in the 'Suggestion information' 
-filters.
+checking the 'Include archived' checkbox in the filters.
 
-|suggestionsfiltersinformation|
+|suggestionsfilters|
 
 Archived suggestions will have a the mention 'Archived' under the title 
 information when they are viewed.
@@ -1392,10 +1395,11 @@ You can edit the item if needed by clicking on the 'Edit' link. This will
 allow you to enter in accurate call numbers and barcodes if you'd like to
 do that at the point of receipt.
 
-You can also alter the cost information (replacement cost and actual cost).
-The values you enter there will automatically populate the item record by
-filling in subfield v (Cost, replacement price) and subfield g (Cost,
-normal purchase price) on the item record after saving.
+You can also alter the cost information (replacement cost, actual cost, and
+currency of the actual cost). The values you enter there will automatically
+populate the :ref:`'Cost, replacement price' subfield <952v-replacement-cost-label>`
+and the :ref:`'Cost, normal purchase price' subfield <952g-purchase-price-label>`
+in the item record after saving.
 
 If you chose to create your item when receiving the order, you will see
 the item creation form on the left side and the financial information on
@@ -1409,17 +1413,19 @@ the right side.
   in order to receive the order. You will not be able to simply change the
   'Quantity received' amount.
 
-You can alter the cost information (replacement cost and actual cost).
-The values you enter there will automatically populate the item record by
-filling in subfield v (Cost, replacement price) and subfield g (Cost,
-normal purchase price) on the item record after saving.
+You can alter the cost information (replacement cost, actual cost, and
+currency of the actual cost). The values you enter there will automatically
+populate the :ref:`'Cost, replacement price' subfield <952v-replacement-cost-label>`
+and the :ref:`'Cost, normal purchase price' subfield <952g-purchase-price-label>`
+in the item record after saving.
 
 Finally, if you chose to create your item when cataloging the record, you
 will only see the financial information on the right.
 
 |receiveitem|
 
-You can alter the cost information (replacement cost and actual cost).
+You can alter the cost information (replacement cost, actual cost, and
+currency of the actual cost).
 
 .. Note::
   

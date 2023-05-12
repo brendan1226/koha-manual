@@ -189,87 +189,119 @@ From the libraries table, click 'Edit' or 'Delete' to edit or delete a library.
 .. _library-groups-label:
 
 Library groups
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Library groups can serve four purposes: to limit access to patron data,
-to limit OPAC searches, to limit staff searches, and/or to define holds
-behavior.
+Library groups can serve various purposes: to limit access to patron data,
+to limit item modification, to limit OPAC or staff interface searches, or to
+define holds behavior.
 
--  *Get there:* More > Administration > Basic Parameters > Library groups
+-  *Get there:* More > Administration > Basic parameters > Library groups
 
 When visiting this page you are presented with a list of the groups
 that have already been added to the system.
 
-|image123|
+|grouplists|
 
 .. _adding-a-group-label:
 
 Adding a group
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Click the 'Add Group' button at the top of the screen
+To create a new library group,
 
-|image129|
+-  Click the 'Add group' button at the top of the screen.
 
-- Give the group a title and a description. Only the title is mandatory
-  as it will show up in the staff client and in the OPAC. The description
-  is only used in this page to give an idea of what the group is used for.
+   |addlibgroup|
 
-- You can limit staff from seeing other groups' patrons by checking the
-  box next to the 'Limit patron data access by group' option.
+   -  Title (required): give the group a title. This title will be displayed in
+      the :ref:`advanced search limit dropdown <advanced-search-location-availability-label>`.
 
-    **Note**
+   -  Description: optionally, enter a description for this group. The
+      description is only used in this page to give an idea of what the group is
+      used for.
 
-    This can be overridden with the :ref:`user permission view_borrower_infos_
-    from_any_libraries <patron-permissions-defined-label>`.
+   -  Features: check the use of this group
 
-- If you want the group to show up in the library pulldown menu at the
-  top of the OPAC (with :ref:`OpacAddMastheadLibraryPulldown <OpacAddMastheadLibraryPulldown-label>` set to 'Add')
-  and on the advanced search page you can check the 'Use for OPAC search
-  groups' box.
+      - Limit patron data access by group: this will limit staff members from
+        seeing other groups' patrons.
 
-- If you want the group to appear in the library pulldown in the staff
-  client advanced search, check the 'Use for staff search groups' box.
+        .. Note::
 
-|image131|
+           This can be overridden with the
+           :ref:`user permission view\_borrower\_infos\_from\_any\_libraries <patron-permissions-defined-label>`
+           (or the superlibrarian permission).
+
+   -  Limit item editing by group: this will limit staff members from editing
+      items from other groups' libraries.
+
+        .. Note::
+
+           This can be overridden with the
+           :ref:`user permission edit\_any\_item <patron-permissions-defined-label>`
+           (or the superlibrarian permission).
+
+   -  Use for OPAC search groups: this will make the group visible in the library
+      dropdown menu at the top of the OPAC (when the
+      :ref:`OpacAddMastheadLibraryPulldown <opacaddmastheadlibrarypulldown-label>`
+      system preference is set to 'Add') and on the
+      :ref:`advanced search page <advanced-search-location-availability-label>`.
+
+      |OpacAddMastheadLibraryPulldown|
+
+   -  Use for staff search groups: this will make the group visible in the library
+      dropdown menu in the staff interface advanced search.
+
+      |advancedsearch-location-availability|
+
+   -  Is local hold group: this will make this group a local hold group, which
+      can be used to add
+      :ref:`hold policies in the circulation rules <item-hold-policies-label>`
+      to limit patrons to placing holds on items within the group only.
+
+-  Click 'Save' to create the group.
 
 .. _adding-a-library-to-a-group-label:
-
-- If you want to use this group to define holds rules, check the ‘Is local
-  hold group’ box.
   
 Adding a library to a group
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Click on the 'Add library' button next to the group to add a library to
 this group. You will be presented with a list of the libraries that are
 not already in the group.
 
-|image133|
+|addlibrarytogroup|
 
 .. _adding-a-sub-group-label:
 
 Adding a sub-group
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If your system is very large, you can create sub-groups. Click on the
 'Actions' button next to the group and select the 'Add a sub-group'
-option. Fill in the title and the description (optional) of the sub-group.
+option.
+
+|librarygroupsactions|
+
+Fill in the title and the description (optional) of the sub-group.
 The features will be inherited from the parent group.
 
-|image1323|
+|addsubgroup|
 
 .. _deleting-a-group-label:
 
 Deleting a group
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To delete a group, click on the 'Actions' button next to the group and select
 the 'Delete' option.
 
-|image1324|
+|librarygroupsactions|
 
-|image1325|
+The system will ask to confirm the deletion.
+
+|deletegroupconfirm|
+
+Click 'Delete' to confirm and delete the group.
 
 .. _circulation-desks-label:
 

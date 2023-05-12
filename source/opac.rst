@@ -1027,6 +1027,12 @@ login fields.
 
 |OPACUserSummary|
 
+If :ref:`OPACShowSavings <opacshowsavings-label>` is set to
+display savings in the summary box, this summary section will also contain the
+savings the patron made by using the library rather than purchasing the items.
+
+|OPACShowSavings-summarybox|
+
 From any page on the OPAC, clicking on their name at the top right of the page 
 will bring a patron back to their account.
 
@@ -1087,6 +1093,12 @@ Content added there will appear above the patron's summary and below the
 welcome message.
 
 |OpacMySummaryNote|
+
+If :ref:`OPACShowSavings <opacshowsavings-label>` is set to
+display savings in the 'your summary' page, this section will also contain the
+savings the patron made by using the library rather than purchasing the items.
+
+|OPACShowSavings-yoursummary|
 
 If :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` set to 'Allow', patrons will be able to renew 
 their checkouts from the OPAC.
@@ -1371,6 +1383,12 @@ information via the 'your privacy' tab which will appear if you have the
 :ref:`OPACPrivacy <OPACPrivacy-label>` preference set to 'Allow.'
 
 |yourcheckouthistory|
+
+If :ref:`OPACShowSavings <opacshowsavings-label>` is set to
+display savings in the 'your summary' page, this section will also contain the
+savings the patron made by using the library rather than purchasing the items.
+
+|OPACShowSavings-checkouthistory|
 
 .. _your-privacy-label:
 

@@ -15,9 +15,26 @@ box at the top of the page in the staff interface.
 
 |searchboxintranet|
 
+.. Note::
+
+   If the :ref:`IntranetAddMastheadLibraryPulldown <intranetaddmastheadlibrarypulldown-label>`
+   system preference is set to 'Add', the basic search box in the staff interface
+   will include a choice of :ref:`library <libraries-label>`.
+
+   |searchbar-catalog-librarypulldown|
+
 In the OPAC, library patrons will see a search box at the top of most pages.
 
 |searchboxopac|
+
+.. Note::
+
+   If the :ref:`OpacAddMastheadLibraryPulldown <opacaddmastheadlibrarypulldown-label>`
+   system preference is set to 'Add', the basic search box in the OPAC will
+   include a choice of :ref:`library <libraries-label>` and
+   :ref:`library group <library-groups-label>`.
+
+   |OpacAddMastheadLibraryPulldown|
 
 To search, enter a word or multiple words in the search box.
 When no search index is specified, a keyword search is performed.

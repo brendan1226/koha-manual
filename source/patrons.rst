@@ -1043,6 +1043,12 @@ Patron permissions defined
       -  Ability to use the 'Delete all items' option found under the
          'Edit' menu in cataloging
 
+   -  Edit any item including items that would otherwise be restricted
+      (edit\_any\_item)
+
+      -  Ability to edit items belonging to libraries from other
+         :ref:`library groups <library-groups-label>`.
+
    -  Edit catalog (Modify bibliographic/holdings data) (edit\_catalogue)
 
       -  Ability to access all cataloging functions via the
