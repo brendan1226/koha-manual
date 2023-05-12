@@ -16,6 +16,29 @@ Logs can then be viewed in the :ref:`Log viewer tool<log-viewer-label>`.
 Debugging
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _actionlogstracedepth-label:
+
+ActionLogsTraceDepth
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When logging actions, store a stack trace that goes at most \_\_\_ levels
+deep.
+
+Default: 0
+
+Description:
+
+-  This system preference allows you to store in the action\_logs table the
+   information about where in Koha a particular :ref:`logged action <logging-label>`
+   was generated from, and how.
+
+-  Use 0 to deactivate this system preference.
+
+.. Note::
+
+   This information is only stored in the database, it is not visible in the
+   :ref:`log viewer tool <log-viewer-label>`.
+
 .. _dumpsearchquerytemplate-label:
 
 DumpSearchQueryTemplate
