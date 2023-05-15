@@ -1221,16 +1221,12 @@ Description:
 Privacy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _gdpr-policy-label:
+.. _privacypolicyconsent-label:
 
-GDPR\_Policy
+PrivacyPolicyConsent
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Set GDPR policy to \_\_\_ GDPR is the EU General Data Protection
-Regulation. When you enforce, patrons need to give consent before using the
-OPAC. If you set to permissive, Koha will warn but not enforce. NOTE: If you
-enable this you will also have to set the URL of your public privacy policy
-with the PrivacyPolicyURL setting.
+Asks: Set data privacy policy consent to \_\_\_
 
 Default: Disabled
 
@@ -1244,16 +1240,25 @@ Values:
 
 Description:
 
-- This system preference enables a GDPR consent form to appear on the OPAC when
-  a patron attempts to login. If this preference is set as Enforced then when a
-  patron attempts to log into the OPAC a GDPR consent form be presented to them.
-  The patron will have to provide consent to the library's GDPR policy before
-  they can gain access to their account details. If the patron does not consent
-  to the GDPR policy they will be logged out of their account. If the preference
-  is set to Permissive then the patron will be presented with the GDPR consent
-  form but they will not be required to give consent to access their patron
-  account. If the preference is set to Disabled then no GDPR consent form will
-  appear when patron logs into the OPAC.
+-  This system preference makes a privacy policy consent form appear on the OPAC
+   when a patron attempts to login. This can be used for GDPR or any other
+   legal requirement concerning obtaining user consent for data collection.
+
+-  If this system preference is set to 'Enforced', when a patron attempts to
+   log into the OPAC a privacy policy consent form will be presented to them.
+   The patron will have to provide consent to the library's privacy policy before
+   they can gain access to their account details. If the patron does not consent
+   to the privacy policy they will be logged out of their account.
+
+-  If this system preference is set to 'Permissive', the patron will see the
+   privacy policy consent form, but they will not be required to give consent to
+   access their patron account.
+
+-  If this system preference is set to 'Disabled', no privacy policy consent
+   form will appear when a patron logs into the OPAC.
+
+-  When set to 'Enforced' or 'Permissive', :ref:`PrivacyPolicyURL <privacy-policy-url-label>`
+   should contain a URL to the privacy policy.
 
 .. _privacy-policy-url-label:
 
@@ -1265,14 +1270,16 @@ messages about privacy and data protection.
 
 Default: blank
 
-   **Important**
+Description:
 
-   If you enforce GDPR policy, make sure that this page is not blocked.
+-  This system preference is used when
+   :ref:`PrivacyPolicyConsent <privacypolicyconsent-label>` is set to either
+   'Enforced' or 'Permissive'. It will add a link to your privacy policy to which
+   the patrons must consent.
 
-   **Note**
+.. Warning::
 
-   The URL is only displayed if :ref:`GDPR\_Policy <gdpr-policy-label>` 
-   is set.
+   If you enforce privacy policy, make sure that this page is not blocked.
 
 .. _unsubscribereflectiondelay-label:
 
@@ -1286,7 +1293,8 @@ remove anonymized patron accounts after \_\_\_ days.
 Description:
 
 -  This system preference is used to purge accounts of patrons who have opted 
-   out/refused consent in the GDPR consent form (see :ref:`GDPR\_Policy <gdpr-policy-label>`).
+   out/refused consent in the privacy policy consent form (see the
+   :ref:`PrivacyPolicy <privacypolicyconsent-label>` system preference).
 
 -  The first box is the number of days after which an opt-out patron's account 
    should be locked (equivalent of having entered the wrong password too many 
@@ -1367,7 +1375,9 @@ Default: 8
 Pseudonymization, PseudonymizationPatronFields and PseudonymizationTransactionFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ pseudonymization to comply with GDPR for personal information. Patrons and transactions will be copied to a separate table for statistics purpose.
+Asks: \_\_\_ pseudonymization to comply with data privacy policies and
+regulations like GDPR for managing personal information. Patrons and transactions
+will be copied to a separate table for statistics purpose.
 Use the following fields for patrons: \_\_\_
 And the following fields for the transactions: \_\_\_
 
