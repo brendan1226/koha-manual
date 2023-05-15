@@ -2878,9 +2878,6 @@ To add a new page:
 
          .. This currently doesn't work. See bug 32020.
 
-   -  Appear in position: this field does not affect pages, it is only used 
-      by other additional content
-
    -  You can enter the page title and content for each language installed 
 
 .. Note::
