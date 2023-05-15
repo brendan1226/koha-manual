@@ -3420,28 +3420,36 @@ To leave a message that the patron will be able to see in the OPAC, choose
 "OPAC - Patron's name" in the 'Add a message for' field. Enter your message 
 in the box, or choose a predefined message in the drop-down menu.
 
-|image1505|
+|opacmessage|
 
-     **Note**
+.. Note::
 
-     Predefined messages are added in the BOR\_NOTES 
-     :ref:`authorized value category <existing-values-label>`
+   Predefined messages are added in the BOR\_NOTES
+   :ref:`authorized value category <existing-values-label>`
 
 Once saved, the patron will be able to see the message in the 
 :ref:`'Your summary' section <your-summary-label>` of their online account.
 The patron will also be able to see the date on which the message was added as 
-well as the name of the branch.
+well as the name of the branch. They will have the option to dismiss the message.
+This will hide the message from their OPAC account and mark it as read, but it
+will not delete the message.
 
-|image1506|
+|opacmessage2|
 
 In the staff interface, OPAC messages are shown on the patron's detail page, 
 at the top of the page just under the row of action buttons.
 
-|image1507|
+|opacmessage3|
 
 It will also appear on the checkout page, to the right of the checkout box.
 
-|image1508|
+|opacmessage4|
+
+If the patron dismisses the message, a 'Read' mention with the date will appear
+next to the message in the staff interface to inform staff members that this
+message was read by the patron.
+
+|opacmessage-read|
 
 .. _advance-notices-and-hold-notices-label:
 

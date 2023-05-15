@@ -2071,6 +2071,21 @@
 .. |newpatron| image:: images/patrons/newpatron.png
         :alt: Drop down of patron categories when adding a new patron
 
+.. |opacmessage| image:: images/patrons/opacmessage.png
+        :alt: Pop-up modal for 'Add message' with the option 'Add a message for OPAC - Patron's name' chosen
+
+.. |opacmessage2| image:: images/patrons/opacmessage2.png
+        :alt: 'Messages for you' box in the patron's online account with a message reading "'Please bring a proof of address on your next visit to the library.' Written on 15/05/2023 by Centerville" and a dismiss button
+
+.. |opacmessage3| image:: images/patrons/opacmessage3.png
+        :alt: OPAC message appearing in the patron's detail page in the staff interface just under the edit buttons
+
+.. |opacmessage4| image:: images/patrons/opacmessage4.png
+        :alt: OPAC message appearing in the patron's checkout page to the right of the checkout box
+
+.. |opacmessage-read| image:: images/patrons/opacmessage-read.png
+        :alt: OPAC message appearing in the patron's detail page in the staff interface just under the edit buttons, next to the message, 'Read: 15/05/2023' is displayed
+
 .. |opacnote| image:: images/patrons/opacnote.png
         :alt: 'Messages for you' box in the patron's online account with a note saying 'This is an OPAC note'
 
@@ -3312,14 +3327,6 @@
         :alt: Example of a report result of Orders by fund
 .. |image1502| image:: images/tools/csvprofiles/addcsv-marc.png
         :alt: Add new CSV profile form filled with MARC information
-.. |image1505| image:: images/patrons/opacmessage.png
-        :alt: Pop-up modal for 'Add message' with the option 'Add a message for OPAC - Patron's name' chosen
-.. |image1506| image:: images/patrons/opacmessage2.png
-        :alt: 'Messages for you' box in the patron's online account with a message saying "'This is an OPAC message' written on 10/24/2020 by Centerville"
-.. |image1507| image:: images/patrons/opacmessage3.png
-        :alt: OPAC message appearing in the patron's detail page in the staff interface just under the edit buttons
-.. |image1508| image:: images/patrons/opacmessage4.png
-        :alt: OPAC message appearing in the patron's checkout page to the right of the checkout box
 .. |image1510| image:: images/admin/basicparams/parentitemtype.png
         :alt: Item types DVD and Blu-ray, where DVD is the parent of Blu-ray
 .. |image1511| image:: images/admin/patroncirc/parentitemtypecircrule.png

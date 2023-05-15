@@ -1097,6 +1097,13 @@ checked out with the overdue items highlighted in red.
 
 |yoursummary|
 
+:ref:`OPAC messages <opac-messages-label>` and :ref:`OPAC notes <opac-notes-label>`
+will be displayed at the top of this page. For OPAC messages, the patron will
+have the option to dismiss the message. This will hide the message from their
+OPAC account and mark it as read, but it will not delete the message.
+
+|opacmessage2|
+
 You can add content to this page with the
 :ref:`OpacMySummaryNote HTML customization location <html-customizations-label>`.
 Content added there will appear above the patron's summary and below the
