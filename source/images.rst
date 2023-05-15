@@ -170,6 +170,9 @@
 .. |newvendorbutton| image:: images/acquisitions/newvendorbutton.png
         :alt: New vendor button on the main page of the acquisitions module 
 
+.. |newvendor-interfaces| image:: images/acquisitions/newvendor-interfaces.png
+        :alt: Interfaces section of the new vendor form
+
 .. |noinvoicefiles| image:: images/acquisitions/noinvoicefiles.png
         :alt: A message says 'This invoice has no files attached.' above a form to upload files
 

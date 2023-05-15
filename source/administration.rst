@@ -1329,6 +1329,11 @@ is likely to use or that are used by the system.
       a category, an upload is considered temporary and may be removed during 
       automated cleanup.
 
+-  VENDOR\_INTERFACE\_TYPE
+
+   -  Values used as types of interfaces for :ref:`vendor <add-a-vendor-label>`
+      interfaces in the acquisitions module.
+
 -  VENDOR\_TYPE
 
    -  Values used to categorize :ref:`vendors <add-a-vendor-label>` in the

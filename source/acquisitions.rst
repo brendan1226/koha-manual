@@ -103,6 +103,46 @@ contacts and ordering information.
    -  You can add more than one contact per vendor by clicking on the 
       'Add another contact' button
 
+-  Interfaces: information regarding the vendor's website, software, or portal
+   that you use to manage orders or gather statistics from this vendor or
+   organisation. Entering an interface is not required, use this section only
+   to keep track of the information within Koha. To add a vendor interface,
+   click on 'Add another interface'.
+
+   |newvendor-interfaces|
+
+   -  Fill out the form (all fields are optional):
+
+      -  Name: enter the name of the interface, this will be visible in Koha.
+
+      -  Type: choose the interface type.
+
+         .. Note::
+
+            Values in this drop-down menu are managed in the
+            VENDOR\_INTERFACE\_TYPE
+            :ref:`authorized value category <existing-values-label>`.
+
+      -  URI: enter the interface's URL address.
+
+      -  Login: enter the username for the vendor interface.
+
+      -  Password: enter the password for the vendor interface.
+
+         .. Note::
+
+            The password entered here will be encrypted in the database.
+            It will not be shown by default in the vendor details page, there
+            will be a 'Show' link in place of the password which can be clicked
+            to display the password.
+
+      -  Account email: enter the email used for the account on this interface.
+
+      -  Notes: enter any notes regarding this interface.
+
+   -  Click 'Add another interface' if you need to add more than one interface
+      for this vendor.
+
 -  Ordering information: general billing information
 
    |newvendor3|
