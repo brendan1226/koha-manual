@@ -1990,7 +1990,7 @@ Items can be edited in several ways.
 
 -  Clicking 'Edit items' beside the item on the 'Items' tab
 
-   |image685|
+   |itemstab|
 
    Which will open up the editor on the item you'd like to edit
 
@@ -2027,25 +2027,22 @@ Items can be edited in several ways.
 .. _quick-item-status-updates-label:
 
 Quick item status updates
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Often circulation staff need to change the status of an item to Lost or
+Circulation staff often need to change the status of an item to Lost or
 Damaged. This doesn't require you to edit the entire item record.
-Instead clicking on the item barcode on the checkout summary or checkin
-history will bring you to an item summary. You can also get to the item
-summary by clicking on the Items tab to the left of the bib detail page.
+Instead, clicking on the item barcode on the checkout summary or checkin
+history will bring you to an :ref:`item summary <item-information-label>`. You
+can also get to the item summary by clicking on the Items tab to the left of
+the bibliographic record's detail page.
 
-|image689|
+|itemstab|
 
-From this view you can mark an item lost by choosing a lost status from
-the pull down and clicking the 'Set status' button.
+From this view, you can mark an item lost by choosing a lost status from
+the pull down and clicking the 'Set status' button. Same applies to the
+damaged and withdrawn statuses.
 
-|image690|
-
-You can also mark an item as damaged by choosing a damaged status from
-the pull down and clicking the 'Set status' button.
-
-|image691|
+|itemstab-statuses|
 
 .. _duplicating-items-label:
 
@@ -2481,27 +2478,52 @@ button. This will only delete the group, the items will remain, but ungrouped.
 .. _item-information-label:
 
 Item information
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To the left of every bibliographic record there is a tab to view the
-items.
+To the left of every bibliographic record there is a tab to view the items.
 
-|image693|
+|itemstab|
 
-Clicking that tab will give you basic information about the items. From here you can see basic information about the item such as the home library, item type, collection code, call number and replacement price. If the item is on loan, the loan details are displayed and you can click ‘View’ to see the details of any renewals.
+Clicking that tab will give you basic information about the items.
 
-You can also view and edit the status information. If an item is marked lost or withdrawn, you will see the date that status was applied.
+The 'Item information' section shows basic information about the item such as
+the home library, item type, collection code, call number, copy number,
+replacement price, and accompanying materials.
 
-|image1270|
+|itemstab-iteminformation|
 
-In the 'History' section you will see information about the check out
-history of the item and if you ordered the item via the acquisitions
-module then this section will include information about the order.
+The 'Statuses' section shows the current status of the item. If the item is on
+loan, the loan details are displayed. If the item was renewed, you can click
+'View' to see the details of any renewals, which include the date, the staff
+member who renewed the checkout, as well as if it was done manually or
+automatically (through the
+:ref:`automatic\_renewals.pl cronjob <cron-automatic-renewal-label>`).
 
-|image694|
+|itemstab-statuses|
 
-If the Order or Accession date is linked, clicking it will bring you to
-the acquisitions information for that item.
+You can also view and edit the status information in this section. If an item
+is marked lost, damaged or withdrawn, you will see the date that status was
+applied.
+
+|itemstab-statuses-lost|
+
+The 'Priority' section shows if the item is excluded from
+:ref:`local holds priority <localholdspriority-preferences-label>`.
+
+|itemstab-priority|
+
+The 'History' section shows information about the acquisition and check out
+history of the item. If you ordered the item through the
+:ref:`acquisitions module <acquisitions-label>`, this section will include the
+order date, vendor, accession (receiving) date and invoice number. Clicking the order or
+accession date will bring you to the acquisitions information for that item.
+This section also show the number of total checkouts (with a link to see the
+checkout history), the date last seen, the date last borrowed and last patron to
+borrow this item (if the :ref:`StoreLastBorrower <storelastborrower-label>`
+system preference is enabled), if the item was paid for by the patron, volume
+or serial number information, and public and non-public notes.
+
+|itemstab-history|
 
 .. _adding-cover-images-for-items-label:
 
@@ -2686,7 +2708,7 @@ the patron information depending on your settings), but each item also
 has its own circulation history page. To see this, click on the 'Items'
 tab to the left of the record you are viewing.
 
-|image700|
+|itemstab|
 
 Below the 'History' heading is a link to 'View item's checkout history,'
 clicking that will open up the item's history which will look slightly

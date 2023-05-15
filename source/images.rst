@@ -951,6 +951,24 @@
 .. |itemsinbatch| image:: images/cataloging/labelcreator/itemsinbatch.png
         :alt: Table showing items in a label batch
 
+.. |itemstab| image:: images/cataloging/itemstab.png
+        :alt: Item details page
+
+.. |itemstab-history| image:: images/cataloging/itemstab-history.png
+        :alt: History section of the item details page, showing the accession date, number of total checkouts with possibility of viewing the checkout history, date last seen, date last borrowed, public and non-public notes.
+
+.. |itemstab-iteminformation| image:: images/cataloging/itemstab-iteminformation.png
+        :alt: Item information section of the item details page, showing the item's home library, item type, call number, and replacement price.
+
+.. |itemstab-priority| image:: images/cataloging/itemstab-priority.png
+        :alt: Priority section of the item details page, showing if the item is excluded from local holds priority.
+
+.. |itemstab-statuses| image:: images/cataloging/itemstab-statuses.png
+        :alt: Statuses section of the item details page, showing the current library, checkout status, current renewals, lost status, damaged status, and withdrawn status
+
+.. |itemstab-statuses-lost| image:: images/cataloging/itemstab-statuses-lost.png
+        :alt: Statuses section of the item details page, showing the current status (lost), current library, checkout status, current renewals, lost status and lost date, damaged status, and withdrawn status
+
 .. |labelbatches| image:: images/cataloging/labelcreator/labelbatches.png
         :alt: Table of currently available label batches
 
@@ -2854,21 +2872,14 @@
 .. |image674| image:: images/cataloging/catalogsearch.png
 .. |image683| image:: images/cataloging/edititem.png
 .. |image684| image:: images/cataloging/edititemlink.png
-.. |image685| image:: images/cataloging/itemstab.png
 .. |image686| image:: images/cataloging/edititemlinkfromtab.png
 .. |image688| image:: images/cataloging/editwithitemchecks.png
-.. |image689| image:: images/cataloging/quickitemedit.png
-.. |image690| image:: images/cataloging/editloststatus.png
-.. |image691| image:: images/cataloging/editdamagedstatus.png
 .. |image692| image:: images/cataloging/edititemlink.png
-.. |image693| image:: images/cataloging/quickitemedit.png
-.. |image694| image:: images/cataloging/itemorderinfo.png
 .. |image695| image:: images/cataloging/attachitem.png
 .. |image696| image:: images/cataloging/attachitemform.png
 .. |image697| image:: images/cataloging/edititemstodelete.png
 .. |image698| image:: images/cataloging/deleteitemlink.png
 .. |image699| image:: images/cataloging/editwithitemchecks.png
-.. |image700| image:: images/cataloging/itemstab-long.png
 .. |image701| image:: images/cataloging/itemspecifichistory.png
 .. |image702| image:: images/cataloging/newauthtypes.png
 .. |image703| image:: images/cataloging/newauthrec.png
@@ -3185,8 +3196,6 @@
 .. |image1267| image:: images/cataloging/cnbrowser.png
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
-.. |image1270| image:: images/cataloging/itemstatuses.png
-
 .. |image1293| image:: images/reports/reportgroup.png
 .. |image1294| image:: images/reports/cacheexpiry.png
 .. |image1295| image:: images/opac/editadvanced.png
