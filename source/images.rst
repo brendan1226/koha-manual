@@ -686,14 +686,26 @@
 .. |opacSerialDefaultTab-subtab| image:: images/admin/globalprefs/opacSerialDefaultTab-subtab.png
         :alt: Example of a Subscription tab in the OPAC
 
+.. |prefsearch| image:: images/admin/globalprefs/prefsearch.png
+        :alt: System preferences search box in the main page of the administration module
+
 .. |Reference_NFL_Statuses-Available-for-reference| image:: images/admin/globalprefs/Reference_NFL_Statuses-Available-for-reference.png
         :alt: When the not for loan status is in the Reference_NFL_Statuses list, it will appear as 'Available for reference' in the OPAC. The image shows a search result in the OPAC with one item 'Available for reference' (in green text)
                                 
 .. |Reference_NFL_Statuses-Not-available| image:: images/admin/globalprefs/Reference_NFL_Statuses-Not-available.png
         :alt: When the not for loan status is NOT in the Reference_NFL_Statuses list, it will appear as 'Not available' in the OPAC. The image shows a search result in the OPAC with one item 'Not available' (in red text)
 
+.. |saveallprefs| image:: images/admin/globalprefs/saveallprefs.png
+        :alt: Screenshot of the Features system preferences for the Accounting section. There is a (modified) flag next to AutoCreditNumber and a button at the top of the table 'Save all Accounting preferences'
+
+.. |saveconfirmation| image:: images/admin/globalprefs/saveconfirmation.png
+        :alt: Screenshot of the Features system preferences for the Accounting section. There is an overlaid message reading 'Saved preference AutoCreditNumber'.
+
 .. |ShowReviewerPhoto| image:: images/admin/globalprefs/ShowReviewerPhoto.png
         :alt: A comment in the 'Recent comments' section, showing the title and bibliographic information, the comment, the date of the comment, the reviewer's name and their picture
+
+.. |sortprefs| image:: images/admin/globalprefs/sortprefs.png
+        :alt: Screenshot of the Features system preferences for the Accounting section. Preferences are in reverse alphabetical order.
 
 .. |SpineLabelShowPrintOnBibDetails| image:: images/admin/globalprefs/SpineLabelShowPrintOnBibDetails.png
         :alt: A holdings table in the catalog in the staff interface, the next to last column on the right is titled 'Spine label' and there is a 'Print button' label for each item in the table
@@ -2384,6 +2396,9 @@
 .. |searchbar-catalog-librarypulldown| image:: images/staffinterface/searchbar-catalog-librarypulldown.png
         :alt: Menu and search bar at the top of the page in the staff interface, the Search catalog option is selected, the mouse cursor is on  the settings icon and there is a library drop-down menu
 
+.. |searchbar-admin| image:: images/staffinterface/searchbar-admin.png
+        :alt: Menu and search bar at the top of the page in the administration module, the system preferences search option is selected by default, other options are checkout and search catalog
+
 .. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
         :alt: Menu and search bar at the top of the page in the staff interface
 
@@ -2510,13 +2525,6 @@
 
 .. MISC
 
-
-
-.. |image0| image:: images/admin/globalprefs/prefsearch.png
-.. |image1| image:: images/admin/globalprefs/prefsearch1.png
-.. |image2| image:: images/admin/globalprefs/saveallprefs.png
-.. |image3| image:: images/admin/globalprefs/saveconfirmation.png
-.. |image4| image:: images/admin/globalprefs/sortprefs.png
 .. |image5| image:: images/admin/globalprefs/Google/2newproject.png
 .. |image6| image:: images/admin/globalprefs/Google/3identity.png
 .. |image7| image:: images/admin/globalprefs/Google/4enable.png

@@ -979,9 +979,9 @@ Patron permissions defined
      -  The ability to access the :ref:`SMTP servers <smtp-servers-label>`
         section of the administration to add new SMTP servers.
 
-   -  Manage global system preferences (manage\_sysprefs)
+   -  Manage system preferences (manage\_sysprefs)
 
-      -  The ability to access the :ref:`global system preferences
+      -  The ability to access the :ref:`system preferences
          <administration-system-preferences-label>` in the administration module.
 
    -  Manage library transfer limits and transport cost matrix (manage\_transfers)
