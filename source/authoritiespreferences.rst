@@ -418,6 +418,56 @@ Description:
    This system preference requires that :ref:`AutoLinkBiblios <autolinkbiblios-label>`
    be set to "Do".
 
+.. _linkerconsiderthesaurus-label:
+
+LinkerConsiderThesaurus
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ compare the source for 6XX headings to the thesaurus source for
+authority records when linking.
+
+Default: Don't
+
+Values:
+
+-  Don't
+
+-  Do
+
+Description:
+
+-  This system preference is used to enable multiple thesauri support for
+   authorities.
+
+   -  The thesaurus used for the term is added to the authority record using
+      040$f.
+
+   -  In the bibliographic record, set the second indicator to 7 for 650 and
+      add the source to 650$2. For local terms, use 4 (Source not specified) as
+      the indicator.
+
+      Example for a bibliographic record::
+
+       650 _ 0 $a Feminism
+       650 _ 7 $a Feminism $2 sao
+       650 _ 7 $a Feminism $2 barn
+
+      The first example above is the LCSH term. The other two terms are from
+      sao (controlled Swedish subject heading system) and barn (Swedish children
+      subject heading system). These three are using the same TOPIC_TERM
+      Feminism, but they belong to different thesauri.
+
+.. Warning::
+
+   In existing systems, enabling this preference may require a reindex, and may
+   generate new authority records if :ref:`AutoCreateAuthorities <autocreateauthorities-label>`
+   is enabled.
+
+.. Note::
+
+   Support for multiple authority thesauri currently only works with
+   ElasticSearch.
+
 .. _linkerkeepstale-label:
 
 LinkerKeepStale
