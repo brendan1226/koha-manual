@@ -553,35 +553,7 @@ Description:
    :ref:`notices and slips<notices-and-slips-label>`
 
 -  The welcome notice is sent to the email address specified in the
-   :ref:`AutoEmailPrimaryAddress <AutoEmailPrimaryAddress-label>` preference.
-
-.. _autoemailprimaryaddress-label:
-
-AutoEmailPrimaryAddress
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Use \_\_\_ patron email address for sending out emails.
-
-Default: first valid
-
-Values:
-
--  alternate
-
--  cardnumber as
-
--  home
-
--  work
-
--  first valid
-
-Description:
-
--  If you choose 'first valid' as the value for AutoEmailPrimaryAddress
-   the system will check the email fields in this order: home, work,
-   then alternate. Otherwise the system will use the email address you
-   specify.
+   :ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference.
 
 .. _autorenewalnotices-label:
 
@@ -610,6 +582,39 @@ Description:
       The notice sent is based on the AUTO\_RENEWALS or AUTO\_RENEWALS\_DGST
       templates. The content of these notifications can be customized in the
       :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. _emailfieldprimary-label:
+
+EmailFieldPrimary
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use the patron's \_\_\_ for sending out email notices.
+
+Default: first valid email address
+
+Values:
+
+-  alternate email
+
+-  cardnumber
+
+-  primary email
+
+-  secondary email
+
+-  first valid email address
+
+Description:
+
+-  If you choose 'first valid' as the value for this system preference,
+   the system will check the email fields in this order: primary email,
+   secondary email, then alternate email. Otherwise the system will use the
+   email address you specify.
+
+-  This is used for all email notices, including
+   :ref:`welcome messages <autoemailnewuser-label>`),
+   :ref:`overdue notices <overdue-notice/status-triggers-label>`, and
+   :ref:`advance notices <enhancedmessagingpreferences-label>`, among others.
 
 .. _enhancedmessagingpreferences-label:
 
