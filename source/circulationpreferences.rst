@@ -1933,6 +1933,49 @@ Description:
 -  If you activate this preference, make sure to add a value in the 'Unseen 
    renewals allowed (count)' column of the 
 
+.. _updatenotforloanstatusoncheckout-label:
+
+UpdateNotForLoanStatusOnCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: This is a list of value pairs. When an item is checked out, if the
+not for loan value on the left matches the items not for loan value it
+will be updated to the right-hand value.
+
+Description:
+
+-  This system preference affects the item's 'not for loan' status
+   when the item is checked out.
+
+-  If the status value on the left of the colon (:) matches
+   the item's current status, it will be updated to match the status value
+   on the right of the colon (:).
+
+-  The values are the NOT\_LOAN :ref:`authorised values <existing-values-label>`.
+
+-  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be
+   available for loan
+
+-  This system preference can also be used to only display the not for loan
+   status. To do so, enter :code:`ONLYMESSAGE` on the right of the colon.
+   For example ::
+
+   -1: ONLYMESSAGE
+
+   This will simply show the label for -1 without changing the status.
+
+.. Warning::
+
+   Requires YAML syntax to work
+
+   This means
+
+   -  Make sure there is NO space between the first value and the colon
+
+   -  Make sure there IS a space between the colon and the second value
+
+   -  Make sure each pair is on its own line
+
 .. _usebranchtransferlimits-and-branchtransferlimitstype-label:
 
 UseBranchTransferLimits and BranchTransferLimitsType

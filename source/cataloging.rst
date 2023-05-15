@@ -4721,6 +4721,10 @@ Effects on circulation
 -  The :ref:`UpdateNotForLoanStatusOnCheckin <UpdateNotForLoanStatusOnCheckin-label>` system preference can be used to 
    automatically change not for loan values upon checkin
 
+-  The :ref:`UpdateNotForLoanStatusOnCheckout <updatenotforloanstatusoncheckout-label>`
+   system preference can be used to automatically change not for loan values
+   when checking out the item
+
 Values
 
 -  The not for loan status is numerical, '0' (or empty) means available. 
