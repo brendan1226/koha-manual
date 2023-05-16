@@ -216,7 +216,34 @@ groups.
 .. _report-writing-tips-label:
 
 Report writing tips
-'''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+**Autocomplete**
+
+When you start typing in the SQL field, autocomplete options will be displayed.
+
+|reportautocomplete|
+
+Use the arrows on your keyboard to choose the correct option and press 'Enter'
+or 'Tab' to insert it into your report.
+
+Autocomplete options include:
+
+-  SQL keywords such as SELECT, FROM, WHERE, etc.
+
+-  table names
+
+-  column names
+
+   .. Note::
+
+      To have suggestions for column names, you must type the table name first,
+      followed by a period, then start typing the column name.
+
+      For example, to have the suggestion for :code:`cardnumber`, you must type
+      :code:`borrowers.ca`.
+
+      |reportautocomplete-column|
 
 **Runtime parameters**
 

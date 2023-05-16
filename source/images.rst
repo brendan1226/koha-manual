@@ -2204,6 +2204,12 @@
 .. |newsql| image:: images/reports/newsql.png
         :alt: New report button is pressed and the options are New guided report and New SQL report
 
+.. |reportautocomplete| image:: images/reports/reportautocomplete.png
+        :alt: SQL field when creating a report from SQL, in the box, SEL is typed and a suggestion for SELECT is displayed
+
+.. |reportautocomplete-column| image:: images/reports/reportautocomplete-column.png
+        :alt: SQL field when creating a report from SQL, in the box, SELECT borrowers.ca is typed and suggestions for borrowers.cardnumber and borrowers.categorycode are displayed
+
 .. |reportfromsql| image:: images/reports/reportfromsql.png
         :alt: New report from SQL form
 
