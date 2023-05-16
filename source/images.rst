@@ -970,7 +970,7 @@
         :alt: Item details page
 
 .. |itemstab-history| image:: images/cataloging/itemstab-history.png
-        :alt: History section of the item details page, showing the accession date, number of total checkouts with possibility of viewing the checkout history, date last seen, date last borrowed, public and non-public notes.
+        :alt: History section of the item details page, showing the accession date, number of total checkouts with possibility of viewing the checkout history, date and time last seen, date last borrowed, public and non-public notes.
 
 .. |itemstab-iteminformation| image:: images/cataloging/itemstab-iteminformation.png
         :alt: Item information section of the item details page, showing the item's home library, item type, call number, and replacement price.
@@ -1374,7 +1374,7 @@
         :alt: 'Bundle contents' pop-up showing the barcode and title of each bundled item; there are two buttons: Close and Print
 
 .. |bundleditemlastseen| image:: images/circ/bundles/bundleditemlastseen.png
-        :alt: A section to manage the bundle is open under the bundle item, showing the attached items, a column status indicates 'Present' for all items except one, this one has 'Last seen' with a date
+        :alt: A section to manage the bundle is open under the bundle item, showing the attached items, a column status indicates 'Present' for all items except two, which have 'Last seen' with a date and 'Claims returned by' with the name of the last borrower
 
 .. |bundleditemnotforloan| image:: images/circ/bundles/bundleditemnotforloan.png
         :alt: Holdings tab in a detailed record in the staff interface, one of the items has the 'Added to bundle' not for loan status, the status column also shows which bundle this item is a part of with a link to the bundle
