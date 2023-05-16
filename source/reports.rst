@@ -252,60 +252,118 @@ might want to consider using runtime parameters to your query.
 Runtime parameters basically make a filter appear before the report
 is run to save your system resources.
 
-There is a specific syntax that Koha will understand as 'ask for
-values when running the report'. The syntax is <<Question to
-ask\|authorized\_value>>.
+Click the button 'Insert runtime parameter' and choose which parameter to add.
 
--  The << and >> are just delimiters. You must put << at the
-   beginning and >> at the end of your parameter
+|runtimeparameters|
 
--  The 'Question to ask' will be displayed on the left of the string
-   to enter.
+-  Authorized value: will display a drop down menu of the value descriptions
+   from the chosen :ref:`authorized value category <authorized-values-label>`.
+   The authorized value code will be inserted in the report when it is run.
 
--  The authorized\_value can be omitted if not applicable. If it
-   contains an authorized value category, 'branches', 'itemtype',
-   'categorycode', 'biblio\_framework', a list with the Koha authorized
-   values will be displayed instead of a free field.
+-  Bibliographic framework: will display a drop down menu of
+   :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>`.
+   The framework code will be inserted in the report when it is run.
 
-.. Note ::
+-  Classification sources: will display a drop down menu of
+   :ref:`classification sources <classification-sources-label>`. The
+   classification code will be inserted in the report when it is run.
+
+-  Date: will display a calendar to pick a date. The date in YYYY-MM-DD format
+   will be inserted in the report when it is run.
+
+-  Item types: will display a drop down menu of
+   :ref:`item types <item-types-label>`. The item type code will be inserted in
+   the report when it is run.
+
+-  Libraries: will display a drop down menu of :ref:`libraries <libraries-label>`.
+   The library code (branchcode) will be inserted in the report when it is run.
+
+-  List: will display a large text box in which the user can enter many values,
+   one per line. Those values will be inserted in the report, separated by
+   commas, when it is run.
+
+   .. Warning::
+
+      In the case of the list parameter, users must write one value per line.
+
+-  Patron categories: will display a drop down menu of
+   :ref:`patron categories <patron-categories-label>`. The category code will
+   be inserted in the report when it is run.
+
+-  Cash registers: will display a drop down menu of
+   :ref:`cash registers <cashregisters-label>`. The cash register's internal id
+   will be inserted in the report when it is run.
+
+-  Debit types: will display a drop down menu of
+   :ref:`debit types <debit-types-label>`. The debit type code will be inserted
+   in the report when it is run.
+
+-  Credit types: will display a drop down menu of
+   :ref:`credit types <credit-types-label>`. The credit type code will be
+   inserted in the report when it is run.
+
+-  Text field: will display an empty text field in which the user can enter any
+   text.
+
+   .. Note::
+
+      You have to put "%" in a text box to 'leave it blank'. Otherwise,
+      it literally looks for "" (empty string) as the value for the
+      field.
+
+      For example entering nothing for: "title=<<Enter title>>" will
+      display results with title='' (no title).
+
+      If you want to have to have something not mandatory, use
+      "title like <<Enter title>>" and enter a % at run time instead
+      of nothing.
+
+After you choose the type of runtime parameter, it will ask you for the parameter
+label. This is what the user will see as the label for the choice they have to
+make or text they have to enter.
+
+The syntax inserted into the report is :code:`<<Label\|authorized\_value>>`.
+
+-  The << and >> are just delimiters to indicate the start and end of the
+   runtime parameter.
+
+-  The label will be displayed on the left of the choice or value to enter.
+
+-  The authorized\_value can be omitted if not applicable. If it is absent, a
+   free text field will be displayed. If it contains an authorized code (see
+   table below), a drop down of the values will be displayed.
+
+.. Note::
+
+   You can write those in manually as well, you don't have to go through the
+   'Insert runtime parameter' button. As long as the syntax is correct, Koha
+   will interpret it as a runtime parameter.
+
+   List of parameters that can be used in runtime parameters
+
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | Parameter               | What the user sees                                | What gets inserted in query  |
+   +=========================+===================================================+==============================+
+   | date                    | date picker                                       | validly formatted date       |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | branches                | drop down of branch names                         | branch code                  |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | itemtypes               | drop down of item type names                      | item type                    |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | categorycode            | drop down of patron category descriptions         | borrower category code       |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | biblio\_framework       | drop down of MARC bibliographic frameworks        | framework code               |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | list                    | large text box                                    | comma separated values       |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | (auth-value-category)   | drop down of auth-value descriptions in category  | authorized value             |
+   +-------------------------+---------------------------------------------------+------------------------------+
+   | (nothing)               | text box                                          | entered text                 |
+   +-------------------------+---------------------------------------------------+------------------------------+
+
+.. Note::
 
    You can have more than one parameter in a given SQL query.
-
-.. Note ::
-
-   You have to put "%" in a text box to 'leave it blank'. Otherwise,
-   it literally looks for "" (empty string) as the value for the
-   field.
-   
-   For example entering nothing for: "title=<<Enter title>>" will
-   display results with title='' (no title).
-   
-   If you want to have to have something not mandatory, use
-   "title like <<Enter title>>" and enter a % at run time instead
-   of nothing.
-
-
-List of parameters that can be used in runtime parameters
-
-+-------------------------+---------------------------------------------------+------------------------------+
-| Parameter               | What the user sees                                | What gets inserted in query  |
-+=========================+===================================================+==============================+
-| date                    | date picker                                       | validly formatted date       |
-+-------------------------+---------------------------------------------------+------------------------------+
-| branches                | drop down of branch names                         | branch code                  |
-+-------------------------+---------------------------------------------------+------------------------------+
-| itemtypes               | drop down of item type names                      | item type                    |
-+-------------------------+---------------------------------------------------+------------------------------+
-| categorycode            | drop down of patron category descriptions         | borrower category code       |
-+-------------------------+---------------------------------------------------+------------------------------+
-| biblio\_framework       | drop down of MARC bibliographic frameworks        | framework code               |
-+-------------------------+---------------------------------------------------+------------------------------+
-| list                    | large text box                                    | comma separated values       |
-+-------------------------+---------------------------------------------------+------------------------------+
-| (auth-value-category)   | drop down of auth-value descriptions in category  | authorized value             |
-+-------------------------+---------------------------------------------------+------------------------------+
-| (nothing)               | text box                                          | entered text                 |
-+-------------------------+---------------------------------------------------+------------------------------+
 
 Example 1
 
@@ -363,7 +421,7 @@ Example 5
 
 |runtimeparameterex5|
 
-.. Warning ::
+.. Warning::
 
    In the case of the list parameter, users must write one value per line.
 

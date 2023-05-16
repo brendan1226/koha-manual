@@ -2234,6 +2234,9 @@
 .. |runtimeparameterex5| image:: images/reports/runtimeparameterex5.png
         :alt: When running the report, the user is asked to enter a list of values
 
+.. |runtimeparameters| image:: images/reports/runtimeparameters.png
+        :alt: The Insert runtime parameter button is pressed and the different options are shown
+
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
 
