@@ -492,6 +492,11 @@ hold, download the list contents, email the list or print the list out.
 
    |emailist|
 
+   .. Note::
+
+      The message sent when emailing the list is LIST, which can be customized
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 -  To print the contents of your list out click the 'Print list' link
 
 .. _managing-lists-label:
@@ -629,6 +634,11 @@ of the cart are several buttons.
 
       The cart can only be emailed by logged in users. This will prevent the
       cart email function from being used for spamming.
+
+   .. Note::
+
+      The message sent when emailing the cart is CART, which can be customized
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 -  Download: you can download the contents of the cart in several pre-defined
    formats or using a :ref:`CSV profile <csv-profiles-label>` that you defined

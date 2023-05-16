@@ -1629,6 +1629,19 @@ Patron permissions defined
       -  Library staff MUST have this permission in order to be attached as Agreement and 
          License Users on Agreement and License records
 
+-  Allow staff to change logged in library (loggedinlibrary)
+
+   -  The ability to change the library when
+      :ref:`logging into the staff interface <login-staff-label>`.
+
+   -  The ability to :ref:`set the library <set-library-label>` in the staff
+      interface.
+
+   .. Note::
+
+      Staff members who do not have this permission will only be able to log
+      into their home library.
+
 .. _patron-information-label:
 
 Patron information

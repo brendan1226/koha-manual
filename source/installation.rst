@@ -461,6 +461,8 @@ This page tells you if the circulation rule was created successfully, and that t
 2. **Circulation rule creation message:** Indicates if the circulation rule was created successfully.
 3. **Start using Koha:** Click to login to Koha using the Koha administrator account you created using the onboarding tool.
 
+.. _login-staff-label:
+
 Login to access staff interface
 _________________________________
 

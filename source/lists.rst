@@ -166,6 +166,11 @@ From this list of items you can perform several actions
 
 -  Send list: will send the list to the email address you enter
 
+   .. Note::
+
+      The message sent when emailing the list is LIST, which can be customized
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 -  Print list: will present you with a printable version of the list
 
 You can sort the columns by clicking on the column header.
@@ -206,6 +211,11 @@ From this list of items you can perform several actions
 -  'More details' will show more information about the items in the cart
 
 -  'Send' will send the list to the email address you enter
+
+   .. Note::
+
+      The message sent when emailing the cart is CART, which can be customized
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 -  'Download' will allow you to download the cart using one of 3 default
    formats or your :ref:`CSV profiles <csv-profiles-label>`

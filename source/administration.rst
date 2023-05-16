@@ -969,7 +969,7 @@ is likely to use or that are used by the system.
 
       You can change those to suit your organization's needs.
 
--  ILLSTATUS
+-  ILL\_STATUS\_ALIAS
 
    -  Interlibrary loan (ILL) request statuses used in the 
       :ref:`ILL module <ill-requests-label>`.

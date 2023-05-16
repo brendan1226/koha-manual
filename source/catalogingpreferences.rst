@@ -1103,6 +1103,33 @@ Description:
    -  When duplicating a record, 001 will not be copied to the new record. The
       biblionumber will be added to 001 upon saving the new record.
 
+.. _contentwarningfield-label:
+
+ContentWarningField
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use MARC field \_\_­\_ for storing content warnings.
+
+Default: none
+
+Description:
+
+-  This system preference is used to choose the MARC field that is used to
+   add content warnings to a bibliographic record.
+
+-  It is recommended to use a local notes field (599 in MARC21 for example).
+
+-  Make sure to :ref:`add the field in the MARC bibliographic framework <add-fields-to-frameworks-label>`
+   in order to be able to edit it.
+
+-  Subfield x will not appear in the OPAC. Use it to add non-public notes about
+   the content warning.
+
+-  Subfield u will be used as the URL for the field. Make sure to add http(s)://.
+   Subfield a (non repeatable) will be used as the text of the URL.
+
+-  All other subfields will be displayed in order.
+
 .. _defaultcountryfield008-label:
 
 DefaultCountryField008

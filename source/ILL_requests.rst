@@ -16,7 +16,7 @@ Before using the ILL requests module you will want to make sure that you have co
 
 The ILL requests module can be configured for different types of requests and workflows known as backends. Currently available backends are documented on the Koha community wiki at https://wiki.koha-community.org/wiki/ILL_backends. You will need to configure at least one backend.
 
-Next, set your :ref:`system preferences for interlibrary loans <interlibrary-loans-label>`.  
+Next, set your :ref:`system preferences for interlibrary loans <ill-system-preferences-label>`.
 
 Library staff responsible for ILL requests need the following permission set on their account: *ill: Create and modify Interlibrary loan requests*.
 

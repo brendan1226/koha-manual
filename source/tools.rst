@@ -722,6 +722,12 @@ Here are some of what those notices do:
 
          If you don't want to send this notice, simply delete it.
 
+-  CART
+
+   -  This notice is used when
+      :ref:`sending the cart by email from the OPAC <managing-the-cart-label>`
+      or when :ref:`sending the cart by email from the staff interface <cart-label>`.
+
 -  CANCEL\_HOLD\_ON\_LOST
 
    -  This notice is sent to a patron who placed a hold on an item and staff
@@ -991,6 +997,12 @@ Here are some of what those notices do:
 
          The option will only appear in the messaging preferences if the
          :ref:`ILLModule <illmodule-label>` system preference is enabled.
+
+-  LIST
+
+   -  This notice is used when
+      :ref:`sending a list by email from the OPAC <viewing-lists-contents-label>`
+      or when :ref:`sending a list by email from the staff interface <viewing-lists-label>`.
 
 -  MEMBERSHIP\_EXPIRY
 

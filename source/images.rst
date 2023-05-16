@@ -2791,7 +2791,6 @@
 .. |image566| image:: images/circ/itemtransferred.png
 .. |image567| image:: images/circ/itemintransit.png
 .. |image568| image:: images/circ/itemlocations.png
-.. |image569| image:: images/circ/mylibrary.png
 .. |image572| image:: images/circ/fastadd.png
 .. |image573| image:: images/circ/barcodefastadd.png
 .. |image574| image:: images/circ/fastaddbarcode.png

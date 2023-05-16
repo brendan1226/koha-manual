@@ -2111,22 +2111,35 @@ To transfer an item
 .. _set-library-label:
 
 Set library
------------------------------
+-------------------------------------------------------------------------------
 
-By default you will enter the staff client as if you are at your home
-library. This library will appear in the top right of the staff client.
+By default, you will enter the staff interface as if you are at your home
+library. This library will appear in the top right of the staff interface.
 
-|image569|
+|searchbar-checkout|
 
-This is the library that all circulation transactions will take place
-at. If you are at another library (or on a bookmobile) you will want to
-set your library before you start circulating items. To do this you can
-click 'Set' at the top right or on the Circulation page.
+This is the library where all circulation transactions will take place. If you
+are at another library (or on a bookmobile) you will need to set the library
+before you start circulating items. To do this, click on your username and
+logged in library at the top right and choose 'Set library' or click 'Set
+library' on the main circulation page.
+
+|circmenu|
+
+This will bring you to a page where you can choose at which library you are.
 
 |setlibrary|
 
-Once you have saved your changes you new library will appear in the top
-right.
+Once you save your changes, your new library will appear in the top right.
+
+.. Note::
+
+   Only staff with the loggedinlibrary (or superlibrarian)
+   :ref:`permission <patron-permissions-defined-label>` will be able to change
+   the library where they are logged in.
+
+   Staff members who do not have this permission will only be able to log
+   into their home library.
 
 .. _fast-add-cataloging-label:
 
