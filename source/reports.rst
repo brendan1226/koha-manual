@@ -113,7 +113,7 @@ reports based on your custom groups.
 .. _report-from-sql-label:
 
 Report from SQL
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 In addition to the report wizard, you have the option to write your own
 queries using SQL. To find reports written by other Koha users, visit
@@ -123,81 +123,95 @@ You can also find your database structure in
 `http://schema.koha-community.org <http://schema.koha-community.org/>`__.
 
 To add your query, click the link to 'Create from SQL' on the main
-reports module or the 'New report' button at the top of the 'Saved
-reports' page.
+reports module
 
-|image890|
+|reportsmain|
+
+or the 'New report' button at the top of the 'Saved reports' page.
+
+|newsql|
 
 Fill in the form presented
 
-|image891|
+|reportfromsql|
 
--  The 'Name' is what will appear on the Saved Reports page to help you
-   identify the report later. It will also be searchable using the
-   filters found the left of the Saved Reports page.
+-  Report name: the name is what will appear on the 'Saved reports' page to help
+   you identify the report later. It will also be searchable using the
+   filters found the left of the 'Saved reports' page.
 
--  You can use the 'Report group' to organize your reports so that you
-   can easily filter reports by groups. Report groups are set in the
-   `REPORT\_GROUP <#reportgroup>`__ authorized value category or can be
-   added on the fly when creating the report by choosing the 'or create'
-   radio button.
+-  Report group: you can use the 'Report group' to organize your reports in
+   tabs on the 'Saved reports' page. You can choose from the list of existing
+   groups, or create one on the fly by choosing the 'or create' radio button.
 
-   |image1293|
+   |reportgroup|
 
-   Report groups set up in the authorised value category
-   need to have unique authorised values and descriptions.
+   Report groups are set in the REPORT\_GROUP
+   :ref:`authorized value category <existing-values-label>`
 
-   -  **Note**
+   .. Warning::
 
-          If you're adding a report group on the fly, remember that you
-          code should be fewer than 10 characters and should not include
-          special characters or spaces.
+      If you're adding a report group on the fly, the code should not include
+      special characters or spaces.
 
--  You can use 'Report subgroup' to further organize your reports so
-   that you can easily filter reports by groups and subgroups. Report
-   subgroups are set in the `REPORT\_SUBGROUP <#reportsubgroup>`__
-   authorized value category or can be added on the fly when creating
-   the report by choosing the 'or create' radio button.  Report subgroups
-   are set up with unique values in 'Authorised value', and 'Description'.
-   The 'Description (OPAC)'' field needs to contain the authorised value for
-   the report group that the subgroup falls under.
+-  Report subgroup: if you chose a report group, this field will appear to
+   further organize your reports. Choose a subgroup from the list, or create
+   one on the fly by choosing the 'or create' radio button.
 
-   |image892|
+   Report subgroups are set in the REPORT\_SUBGROUP
+   :ref:`authorized value category <existing-values-label>`.
 
-   -  **Note**
+   .. Note::
 
-          If you're adding a report subgroup on the fly, remember that
-          you code should be fewer than 10 characters and should not
-          include special characters or spaces.
+      Report subgroups need to have unique values in 'Authorized value' and
+      'Description'. The 'Description (OPAC)' field needs to contain the
+      authorized value for the report group that the subgroup falls under.
 
--  'Report is public' should be left to the default of 'No' in most cases
-    especially if the report contains patron or other sensitive information.
-    A public report can be accessed using the
-    :ref:`JSON reports services <json-reports-services-label>` by anyone and without authentication.
+   .. Warning::
 
--  'Notes' will also appear on the saved reports page, this can be used
+      If you're adding a report subgroup on the fly, the code should not include
+      special characters or spaces.
+
+-  Report is public: this should be left to the default of 'No' in most cases,
+   especially if the report contains patron or other sensitive information.
+   A public report can be accessed using the
+   :ref:`JSON reports services <json-reports-services-label>` by anyone and
+   without authentication.
+
+-  Cache expiry: this field will only appear if your system administrator has
+   set up memcache on your server. This is related to public reports. If you
+   make the report public, it's constantly running and will cause a large load
+   on your system. Setting this value prevents that.
+
+-  Notes: notes will appear on the 'Saved reports' page, and can be used
    to provide more details about the report or tips on how to enter
-   values when it runs
+   values when it runs.
 
--  The type should always be 'Tabular' at this time since the other
-   formats have not been implemented
-
--  In the 'SQL' box you will type or paste the SQL for the report
-
-    **Note**
-
-    If your system administrator has set up memcache on your server you
-    might see one more option for the Cache expiry. This is related to
-    your public reports. If you make the report public then it's
-    constantly running and will cause a large load on your system.
-    Setting this value prevents that.
-
-    |image1294|
+-  SQL: type or paste the SQL for the report (see
+   :ref:`report writing tips <report-writing-tips-label>` below)
 
 Once everything is entered click the 'Save report' button and you'll be
-presented with options to run it. Once a report is saved you do not have
-to recreate it you can simply find it on the Saved Reports page and
-:ref:`run <running-custom-reports-label>` or :ref:`edit <edit-custom-reports-label>` it.
+presented with options to run it. From here, you can also
+:ref:`edit it <edit-custom-reports-label>`, :ref:`duplicate it <duplicate-report-label>`,
+or schedule it to be run later.
+
+Once a report is saved, you do not have to recreate it, it will appear on the
+'Saved reports' page with all other saved reports.
+
+|savedreports|
+
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: table_reports).
+
+From the 'Saved reports' page, you can :ref:`make edits <edit-custom-reports-label>`,
+:ref:`run the report <running-custom-reports-label>`, or schedule a time to
+run the report later. To find the report you created, you can sort by any of
+the columns by clicking the on the column header (creation date is the best to
+find the report you just added). You can also filter your results using the
+filter menu on the left or use the tabs to find reports based on your custom
+groups.
 
 .. _report-writing-tips-label:
 

@@ -2201,6 +2201,18 @@
 .. |lostitemsresult| image:: images/reports/lostitemsresult.png
         :alt: Results of lost item report
 
+.. |newsql| image:: images/reports/newsql.png
+        :alt: New report button is pressed and the options are New guided report and New SQL report
+
+.. |reportfromsql| image:: images/reports/reportfromsql.png
+        :alt: New report from SQL form
+
+.. |reportgroup| image:: images/reports/reportgroup.png
+        :alt: New report from SQL form, the group drop-down menu is open
+
+.. |reportsmain| image:: images/reports/reportsmain.png
+        :alt: Reports main page
+
 .. |runtimeparameterex1| image:: images/reports/runtimeparameterex1.png
         :alt: When running the report, the user is asked to choose a library from a drop-down menu and enter a surname in an input text field
 
@@ -2944,9 +2956,6 @@
 .. |image735| image:: images/coursereserves/courselinkopac.png
 .. |image736| image:: images/coursereserves/coursesopac.png
 .. |image737| image:: images/coursereserves/courseopac.png
-.. |image890| image:: images/reports/newsql.png
-.. |image891| image:: images/reports/reportfromsql.png
-.. |image892| image:: images/reports/reportsubgroup.png
 .. |image895| image:: images/reports/duplicatereport.png
 .. |image899| image:: images/reports/runreport.png
 .. |image900| image:: images/reports/reportparameters.png
@@ -3225,8 +3234,6 @@
 .. |image1267| image:: images/cataloging/cnbrowser.png
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
-.. |image1293| image:: images/reports/reportgroup.png
-.. |image1294| image:: images/reports/cacheexpiry.png
 .. |image1295| image:: images/opac/editadvanced.png
 .. |image1296| image:: images/opac/locationfacet.png
 .. |image1297| image:: images/opac/removefilter.png
