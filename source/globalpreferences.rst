@@ -44,15 +44,16 @@ administration section.
 
 .. Warning::
 
-   For libraries systems with unique URLs for each site the system
-   preference can be overridden by editing your koha-http.conf file
-   this has to be done by a system administrator or someone with access
-   to your system files. For example if all libraries but one want to
-   have search terms highlighted in results you set the
-   OpacHighlightedWords preference to 'Highlight' then edit the
-   koha-http.conf for the library that wants this turned off by adding
-   'SetEnv OVERRIDE\_SYSPREF\_OpacHighlightedWords "0"'. After
-   restarting the web server that one library will no longer see
+   For library systems with unique URLs for each site the system
+   preference can be overridden by editing your koha-http.conf file.
+   This has to be done by a system administrator or someone with access
+   to your system files. For example, if all libraries but one want to
+   have search terms highlighted in results, set the
+   :ref:`OpacHighlightedWords <opachighlightedwords-and-nothighlightedwords-label>`
+   system preference to 'Highlight', then edit the koha-http.conf for the
+   library that wants this turned off by adding
+   :code:`SetEnv OVERRIDE\_SYSPREF\_OpacHighlightedWords "0"`. After
+   restarting the web server, that one library will no longer see
    highlighted terms. Consult with your system administrator for more
    information.
 

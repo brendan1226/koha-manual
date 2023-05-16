@@ -2084,7 +2084,7 @@
         :alt: OPAC message appearing in the patron's checkout page to the right of the checkout box
 
 .. |opacmessage-read| image:: images/patrons/opacmessage-read.png
-        :alt: OPAC message appearing in the patron's detail page in the staff interface just under the edit buttons, next to the message, 'Read: 15/05/2023' is displayed
+        :alt: OPAC message appearing in the patron's detail page in the staff interface just under the edit buttons, 'Read: 15/05/2023' is displayed next to the message
 
 .. |opacnote| image:: images/patrons/opacnote.png
         :alt: 'Messages for you' box in the patron's online account with a note saying 'This is an OPAC note'
