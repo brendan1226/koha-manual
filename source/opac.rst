@@ -1389,15 +1389,13 @@ at the top right of the OPAC.
 
 .. _your-checkout-history-label:
 
-Your checkout history
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Checkout history
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Depending on your library's setting for
-:ref:`opacreadinghistory <opacreadinghistory-label>` your patrons may see the
-'your checkout history' tab next. This will show the patron their entire
-borrowing history unless they have asked the library to not keep that
-information via the 'your privacy' tab which will appear if you have the
-:ref:`OPACPrivacy <OPACPrivacy-label>` preference set to 'Allow.'
+If the :ref:`opacreadinghistory <opacreadinghistory-label>` system preference is
+set to 'Allow', patrons will have access to the 'Checkout history' tab. This
+will show the patron their entire borrowing history, unless they have asked the
+library to not keep that information via the :ref:`'Privacy' tab <your-privacy-label>`.
 
 |yourcheckouthistory|
 
