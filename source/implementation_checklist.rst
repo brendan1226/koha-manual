@@ -369,7 +369,7 @@ accounts.
    -  :ref:`borrowerRelationship <borrowerRelationship-label>` : Add or change borrower relationships 
       (child to adult and professional to organization)
 
-   -  :ref:`AutoEmailPrimaryAddress <AutoEmailPrimaryAddress-label>` : Determine if the patrons get an email 
+   -  :ref:`AutoEmailNewUser <autoemailnewuser-label>` : Determine if the patrons get an email
       confirming the creation of their account
 
    -  :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` : Decide if staff can choose from a 
