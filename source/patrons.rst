@@ -1991,9 +1991,9 @@ Actions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Action buttons will be available for the different account lines depending on 
-the users available permissions and the account type and status.
+the user's permissions and the account type and status.
 
--  A button to print a receipt or invoice for that line item
+-  A button to print or email a receipt or invoice for that line item
 
    .. Note::
 
