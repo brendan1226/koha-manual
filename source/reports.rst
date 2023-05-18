@@ -137,7 +137,7 @@ Fill in the form presented
 
 -  Report name: the name is what will appear on the 'Saved reports' page to help
    you identify the report later. It will also be searchable using the
-   filters found the left of the 'Saved reports' page.
+   filters found on the left of the 'Saved reports' page.
 
 -  Report group: you can use the 'Report group' to organize your reports in
    tabs on the 'Saved reports' page. You can choose from the list of existing
@@ -146,7 +146,7 @@ Fill in the form presented
    |reportgroup|
 
    Report groups are set in the REPORT\_GROUP
-   :ref:`authorized value category <existing-values-label>`
+   :ref:`authorized value category <existing-values-label>`.
 
    .. Warning::
 
@@ -187,7 +187,7 @@ Fill in the form presented
    values when it runs.
 
 -  SQL: type or paste the SQL for the report (see
-   :ref:`report writing tips <report-writing-tips-label>` below)
+   :ref:`report writing tips <report-writing-tips-label>` below).
 
 Once everything is entered click the 'Save report' button and you'll be
 presented with options to run it. From here, you can also
@@ -208,7 +208,7 @@ Once a report is saved, you do not have to recreate it, it will appear on the
 From the 'Saved reports' page, you can :ref:`make edits <edit-custom-reports-label>`,
 :ref:`run the report <running-custom-reports-label>`, or schedule a time to
 run the report later. To find the report you created, you can sort by any of
-the columns by clicking the on the column header (creation date is the best to
+the columns by clicking on the column header (creation date is the best to
 find the report you just added). You can also filter your results using the
 filter menu on the left or use the tabs to find reports based on your custom
 groups.
@@ -225,7 +225,8 @@ When you start typing in the SQL field, autocomplete options will be displayed.
 |reportautocomplete|
 
 Use the arrows on your keyboard to choose the correct option and press 'Enter'
-or 'Tab' to insert it into your report.
+or 'Tab' to insert it into your report, or simply click on the option to insert
+it.
 
 Autocomplete options include:
 
@@ -363,7 +364,7 @@ The syntax inserted into the report is :code:`<<Label\|authorized\_value>>`.
 
 .. Note::
 
-   You can have more than one parameter in a given SQL query.
+   You can have more than one runtime parameter in a given SQL query.
 
 Example 1
 

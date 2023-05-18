@@ -2517,7 +2517,7 @@ history of the item. If you ordered the item through the
 :ref:`acquisitions module <acquisitions-label>`, this section will include the
 order date, vendor, accession (receiving) date and invoice number. Clicking the order or
 accession date will bring you to the acquisitions information for that item.
-This section also show the number of total checkouts (with a link to see the
+This section also shows the number of total checkouts (with a link to see the
 checkout history), the date and time the item was last seen, the date it was
 last borrowed and the last patron to borrow this item (if the
 :ref:`StoreLastBorrower <storelastborrower-label>` system preference is enabled),
