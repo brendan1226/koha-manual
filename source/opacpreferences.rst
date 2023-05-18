@@ -116,6 +116,53 @@ Appearance
 
 These preferences control how things appear in the OPAC.
 
+.. _authorityxsltopacdetailsdisplay-label:
+
+AuthorityXSLTOpacDetailsDisplay
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Display authority details in the OPAC using the XSLT stylesheet at: \_\_\_
+
+Default: Empty
+
+Values:
+
+-  Leave empty to disable XSLT display
+
+-  Enter a path to an XSLT file
+
+   -  For example, :code:`/path/to/koha/and/your/stylesheet.xsl`
+
+-  Enter an URL to an external stylesheet
+
+   -  For example, http://mykohaopac.org/stylesheet.xsl
+
+Description:
+
+-  XSLT stylesheets allow for the customization of the details shown on
+   the screen when viewing an authority record. This system preference will
+   allow you to either use the default look that comes with Koha (no XSLT) or
+   design your own stylesheet.
+
+-  This system preference controls the display of the authority records
+   in the OPAC.
+
+-  In a multi-language system, you can enter :code:`{langcode}` in the internal
+   path or external URL to tell Koha to look in the right language folder
+
+   -  For example, :code:`http://mykohaopac.org/{langcode}/stylesheet.xsl`
+
+-  If you have different stylesheets for different authority types, use the
+   :code:`{authtypecode}` placeholder for the authority type code
+
+   -  For example, :code:`http://mykohaopac.org/{authtypecode}/stylesheet.xsl`
+
+See also:
+
+-  :ref:`AuthorityXSLTOpacResultsDisplay <authorityxsltopacresultsdisplay-label>`
+
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
+
 .. _authorityxsltopacresultsdisplay-label:
 
 AuthorityXSLTOpacResultsDisplay
