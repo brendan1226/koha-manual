@@ -3591,8 +3591,9 @@ To generate the overdue notices , you need to run the
 the notices or the :ref:`gather\_print\_notices.pl cronjob <cron-print-hold-notices-label>` 
 will gather them in a nice file you can print out and send out via regular mail.
 
-.. _patron-emailer-label:
+..
+ .. _patron-emailer-label:
 
-Custom emails
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ Custom emails
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
