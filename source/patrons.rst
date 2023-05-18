@@ -1826,16 +1826,17 @@ you need to put manually on a patron record.
 
 |addrestriction|
 
+-  Type: if the :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>`
+   system preference is enabled, you will have a choice of restriction types.
+   This list can be managed from the 
+   :ref:`patron restriction types administration page <patron-restriction-types-label>`
+
 -  Comment: enter a comment to explain the restriction
 
 -  Expiration: optionally enter an expiration date for this restriction. If
    there is no expiration date, the restriction will stay on the file until it
    is removed. If there is an expiration date, the restriction will
    automatically be removed.
-
-If you have enabled the :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>`
-preference, then you will have a select list of restriction types when attempting to 
-add a manual restriction.  This list can be managed from the administration :ref:`page <patron-restriction-types-label>`
 
 |patronrestrictions|
 
