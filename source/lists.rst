@@ -58,6 +58,10 @@ The new list form offers several options for creating your list:
       contents. And if the list is shared, the owner and sharers will have this
       ability.
 
+   -  Permitted staff only: this option will make the list content editable by
+      staff members with the edit\_public\_list\_contents
+      :ref:`permission <patron-permissions-defined-label>`.
+
    -  Staff only: this option will make the list editable by all staff members
       (users with the catalogue
       :ref:`permission <patron-permissions-defined-label>`).

@@ -1545,6 +1545,11 @@ Patron permissions defined
 
       -  The ability to delete public lists created by someone else
 
+   -  Edit public lists contents (edit\_public\_list\_contents)
+
+      -  The ability to change the contents of public lists that have the
+         "Permitted staff only" permission.
+
    -  Edit public lists (edit\_public\_lists)
 
       -  The ability to edit the name, settings, and permissions of a public
