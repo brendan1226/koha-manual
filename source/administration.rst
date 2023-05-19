@@ -6424,6 +6424,10 @@ To add a new field, first choose which table you want to add it to.
 
    |addfieldsorderbasket|
 
+-  Order lines (aqorders): a field added to aqorders will appear when
+   :ref:`adding orders to a basket <add-to-basket-label>` or editing orders in
+   open baskets.
+
 -  Invoices (aqinvoices): a field added to aqinvoices will appear when viewing
    an :ref:`invoice in the acquisitions module <invoices-label>`.
 

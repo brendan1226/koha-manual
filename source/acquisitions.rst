@@ -1111,6 +1111,9 @@ Accounting information.
    fund <add-a-fund-label>`, those values will appear in the two
    statistics fields.
 
+-  If you have :ref:`additional fields for order lines <additional-fields-label>`,
+   they will appear here.
+
 Once you have filled in all of the fields click 'Save' to add the item
 to your basket. If your price goes over the amount available in the fund
 you will be presented with a confirmation.
