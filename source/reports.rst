@@ -422,11 +422,11 @@ on your custom groups.
 From this list you can edit any custom report by clicking 'Actions' to
 the right of the report and choosing 'Edit' from the menu that appears.
 
-|image897|
+|editsavedreport|
 
-The form to edit the report will appear.
+The form to edit the report will appear. Use the "update button" to save your modifications or click on "update and run SQL" to save and display the report results.
 
-|image898|
+|updatesavedreport|
 
 .. _running-custom-reports-label:
 

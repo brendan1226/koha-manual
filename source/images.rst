@@ -2168,6 +2168,9 @@
 .. |batchitemmodificationwithreportresults| image:: images/reports/batchitemmodificationwithreportresults.png
         :alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item modification' is selected
 
+.. |editsavedreport| image:: images/reports/editsavedreport.png
+        :alt: "Edit" option of the report action button
+
 .. |guidedreportstep1| image:: images/reports/guided-report-step1.png
         :alt: First step of creating a guided report - choosing which module to work on and whether report is public or not
 
@@ -2216,6 +2219,9 @@
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
 
+.. |updatesavedreport| image:: images/reports/updatesavedreport.png
+        :alt: The edit report form with the 'update' button and 'save and run sql' button
+        
 .. SEARCHING
 
 .. |advancedsearch-date| image:: images/searching/advancedsearch-date.png
@@ -2942,8 +2948,6 @@
 .. |image891| image:: images/reports/reportfromsql.png
 .. |image892| image:: images/reports/reportsubgroup.png
 .. |image895| image:: images/reports/duplicatereport.png
-.. |image897| image:: images/reports/editreportoption.png
-.. |image898| image:: images/reports/editreport.png
 .. |image899| image:: images/reports/runreport.png
 .. |image900| image:: images/reports/reportparameters.png
 .. |image901| image:: images/reports/reportresults.png
