@@ -1173,21 +1173,6 @@ Description:
    the `LOST authorized value <#lost>`__ of 1 after the item is 30 days
    overdue.
 
-.. _holdsinnoissuescharge-label:
-
-HoldsInNoissuesCharge
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't include
-
-Asks: \_\_\_ hold charges when summing up charges for noissuescharge.
-
-Values:
-
--  Don't include
-
--  Include
-
 .. _homeorholdingbranch-label:
 
 HomeOrHoldingBranch
@@ -1314,33 +1299,6 @@ Description:
     If using automatic renewal notices your notice text should be updated to
     account for the new reason that renewals may be denied "item_denied_renewal".
 
-.. _maninvinnoissuescharge-label:
-
-ManInvInNoissuesCharge
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Include
-
-Asks: \_\_\_ custom debit types when summing up charges for
-noissuescharge.
-
-Values:
-
--  Don't include
-
--  Include
-
-Description:
-
--  This preference lets you decide if charges entered as manual invoices
-   are included when calculating the
-   :ref:`noissuescharge <noissuescharge-label>`. If this is set to 'Include' then
-   Koha will include all manual invoices when deciding if the patron
-   owes too much money to check anything else out of the library. If
-   it's set to 'Don't include' then Koha will ignore all manual invoice
-   charges when figuring out if the patron owes too much money to
-   checkout additional materials.
-
 .. _marklostitemsasreturned-label:
 
 MarkLostItemsAsReturned
@@ -1386,23 +1344,35 @@ than \_\_\_ USD in fines.
 .. _noissuescharge-label:
 
 noissuescharge
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Prevent patrons from checking out items if they have more than
+\_\_\_ {:ref:`currency <currencies-and-exchange-rates-label>`} in fines.
 
 Default: 5
-
-Asks: Prevent patrons from checking out books if they have more than
-\_\_\_ USD in fines.
 
 Description:
 
 -  This preference is the maximum amount of money owed to the library
-   before the user is banned from borrowing more items. Using the
-   :ref:`ManInvInNoissuesCharge <ManInvInNoissuesCharge-label>` and
-   :ref:`RentalsInNoissuesCharge <RentalsInNoissuesCharge-label>` preferences
-   you can control which types of charges are considered in this total.
-   This also coincides with :ref:`maxoutstanding <maxoutstanding-label>` that
-   limits patrons from placing holds when the maximum amount is owed to
-   the library.
+   before the user is banned from borrowing more items.
+
+-  By default, this includes all :ref:`debit types <debit-types-label>` (overdue
+   fines, account creation fees, hold fees, manual fees, rental fees, etc.), but
+   it's possible to exclude some or include custom manual debit type using the
+   'Included in noissuescharge' option when
+   :ref:`creating or editing a debit type <add-debit-type-label>`.
+
+See also:
+
+-  :ref:`maxoutstanding <maxoutstanding-label>`
+
+-  :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`
+
+-  :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+
+-  :ref:`AllFinesNeedOverride <allfinesneedoverride-label>`
+
+-  :ref:`AllowFineOverride <allowfineoverride-label>`
 
 .. _noissueschargeguarantees-label:
 
@@ -1808,31 +1778,6 @@ Description:
 -  If you are charging rental fees for items this preference will make
    it so that you can show (or not show) a confirmation before checking
    out an item that will incur a rental charge.
-
-.. _rentalsinnoissuescharge-label:
-
-RentalsInNoissuesCharge
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Include
-
-Asks: \_\_\_ rental charges when summing up charges for noissuescharge.
-
-Values:
-
--  Don't include
-
--  Include
-
-Description:
-
--  This preference lets you decide if rental charges are included when
-   calculating the :ref:`noissuescharge <noissuescharge-label>`. If this is set
-   to include then Koha will include all rental charges when deciding if
-   the patron owes too much money to check anything else out of the
-   library. If it's set to Don't include then Koha will ignore all
-   rental charges when figuring out if the patron owes too much money to
-   checkout additional materials.
 
 .. _returnbeforeexpiry-label:
 

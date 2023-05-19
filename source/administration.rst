@@ -3065,6 +3065,12 @@ To add a new debit type:
    -  Can be sold: check this box if this debit type can be used in the
       :ref:`point of sale <point-of-sale-label>`.
 
+   -  Included in noissuescharge: check this box if this debit type should be
+      included when calculating the amount owed by the patron for the
+      :ref:`noissuescharge <noissuescharge-label>` system preference. This
+      system preference is used to block checkouts when a patron owes over a
+      certain amount of money to the library.
+
    -  Libraries limitation: if necessary, select the libraries where this debit
       type can be used. Choosing 'All libraries' will make the debit type
       available everywhere.
