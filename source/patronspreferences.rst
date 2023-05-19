@@ -583,6 +583,29 @@ Description:
       templates. The content of these notifications can be customized in the
       :ref:`Notices and slips tool <notices-and-slips-label>`.
 
+.. _emailfieldprecedence-label:
+
+EmailFieldPrecedence
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When :ref:`EmailFieldPrimary <emailfieldprimary-label>` is set to 'first
+valid', check the patron email address fields in the following order and use
+the first valid email address found: \_\_\_
+
+Default: email\|emailpro\|B_email
+
+Values: any database field from the borrowers table, separated by pipes (\|).
+
+Description:
+
+-  This system preference is used to force the order in which email addresses
+   are checked when the :ref:`EmailFieldPrimary <emailfieldprimary-label>`
+   system preference is set to 'first valid'.
+
+-  Any field from the borrowers table in the database can be used, as long as
+   it contains an email address or is empty. Find the database columns in the
+   database schema: https://schema.koha-community.org/
+
 .. _emailfieldprimary-label:
 
 EmailFieldPrimary
@@ -607,9 +630,9 @@ Values:
 Description:
 
 -  If you choose 'first valid' as the value for this system preference,
-   the system will check the email fields in this order: primary email,
-   secondary email, then alternate email. Otherwise the system will use the
-   email address you specify.
+   the system will check the email fields in the order specified in the
+   :ref:`EmailFieldPrecedence <emailfieldprecedence-label>` system preference.
+   Otherwise, the system will use the email address you specify.
 
 -  This is used for all email notices, including
    :ref:`welcome messages <autoemailnewuser-label>`),
