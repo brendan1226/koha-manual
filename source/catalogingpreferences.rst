@@ -1358,6 +1358,57 @@ Description:
    :ref:`SubfieldsToUseWhenPrefill <SubfieldsToUseWhenPrefill-label>` you can
    control specifically which fields are prefilled.
 
+.. _stripwhitespacechars-label:
+
+StripWhitespaceChars
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ leading and trailing whitespace characters (including spaces, tabs,
+line breaks and carriage returns) and inner newlines from data fields when
+cataloguing bibliographic and authority records. The leader and control fields
+will not be affected.
+
+Default: Don't strip
+
+Values:
+
+-  Don't strip
+
+-  Strip
+
+Description:
+
+-  Sometimes, invisible characters are inadvertently added when copy-pasting
+   data from elsewhere and these can cause data discrepancies, when linking
+   authorities automatically for example.
+
+-  This system preference is used to automatically remove unwanted invisible
+   characters from fields when
+   :ref:`cataloging bibliographic records <basic-editor-cataloging-label>` or
+   :ref:`cataloging authority records <adding-authorities-label>`.
+
+-  When set to 'Strip', the following characters will be removed automatically
+
+   -  space at the beginning of the field
+
+   -  space at the end of the field
+
+   -  tabulation at the beginning of the field
+
+   -  tabulation at the end of the field
+
+   -  line break or carriage return at the beginning of the field
+
+   -  line break or carriage return within the field
+
+   -  line break of carriage return at the end of the field
+
+.. Note::
+
+   Only data fields (fields with subfields) are affected by this system
+   preference. The leader and control fields are not affected as they often must
+   contain spaces.
+
 .. _subfieldstoallowforrestrictedbatchmod-label:
 
 SubfieldsToAllowForRestrictedBatchmod
