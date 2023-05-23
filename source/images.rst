@@ -2032,6 +2032,9 @@
 .. |duplicatewarn| image:: images/patrons/duplicatewarn.png
         :alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record
 
+.. |guaranteecharges| image:: images/patrons/guaranteecharges.png
+        :alt: Guarantees' charges tab showing the patrons guarantees who have unpaid amounts, with links to their records
+
 .. |holdssummary| image:: images/patrons/holdssummary.png
         :alt: Table of patron's current holds
 

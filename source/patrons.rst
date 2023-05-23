@@ -1747,6 +1747,18 @@ go to the :ref:`accounting tab <fines-label>`.
 
 |image1360|
 
+Guarantees' charges
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This tab will appear if the patron has guarantees and those guarantees have
+unpaid charges in their account.
+
+The tab will show the guarantee's name and the total unpaid amount, without
+any details. To see details, go to the guarantee's
+:ref:`accounting tab <fines-label>`.
+
+|guaranteecharges|
+
 .. _holds-summary-label:
 
 Holds
