@@ -1358,8 +1358,8 @@ Description:
 
 -  By default, this includes all :ref:`debit types <debit-types-label>` (overdue
    fines, account creation fees, hold fees, manual fees, rental fees, etc.), but
-   it's possible to exclude some or include custom manual debit type using the
-   'Included in noissuescharge' option when
+   it's possible to exclude debit types or to include custom manual debit types
+   using the 'Included in noissuescharge' option when
    :ref:`creating or editing a debit type <add-debit-type-label>`.
 
 See also:
