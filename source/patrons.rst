@@ -3499,6 +3499,14 @@ It will also appear on the checkout page, to the right of the checkout box.
 
 |opacmessage4|
 
+If you need to edit the message, click the 'Edit' button next to the message,
+edit the text and click 'Save'.
+
+.. Warning::
+
+   If you edit a message that has been dismissed by the patron, it will stay
+   as 'Read' and the patron will not see your edit.
+
 If the patron dismisses the message, a 'Read' mention with the date will appear
 next to the message in the staff interface to inform staff members that this
 message was read by the patron.
