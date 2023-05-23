@@ -771,6 +771,96 @@ There are several messages that can appear when checking items in:
 
    |image539|
 
+.. _return-claim-label:
+
+Claiming an item as returned
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If the patron claims they returned something, you can mark that item as 'Claimed
+returned' and track those claims.
+
+In order to use this feature,
+
+-  :ref:`Add a new authorized value <add-new-authorized-value-label>` to the
+   LOST category to represent items claimed as returned.
+
+-  Enter the authorized value in the
+   :ref:`ClaimReturnedLostValue <claimreturnedlostvalue-label>` system preference
+   (this enables the return claims feature).
+
+-  Choose if a lost fee should be charged to the patron who claims an item as
+   returned set a value with the
+   :ref:`ClaimReturnedChargeFee <claimreturnedchargefee-label>` system preference
+   (the default is to ask if a lost fee should be charged).
+
+-  Optionally set a number be return claims a patron can make before a warning
+   appears in their record in the
+   :ref:`ClaimReturnedWarningThreshold <claimreturnedwarningthreshold-label>`
+   system preference.
+
+Once the feature is enabled, a button to 'Claim returned' will appear in the
+patron's checkouts tab.
+
+|checkoutsummary|
+
+To claim an item as returned,
+
+-  Click the 'Claim returned' button next to the checkout.
+
+-  In the pop-up, enter any notes about this claim.
+
+   |claimreturnedmodal|
+
+-  If the :ref:`ClaimReturnedChargeFee <claimreturnedchargefee-label>` system
+   preference is set to ask whether or not the lost fee should be charged to the
+   patron, there will be a checkbox to charge the fee.
+
+-  Click 'Make claim'.
+
+The claimed returned item will stay in the patron's checkouts, and its lost
+status will be updated. The claim will also appear in the
+:ref:`'Claims' tab <patron-return-claims-label>`.
+
+.. _resolve-return-claim-label:
+
+Resolving a return claim
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To resolve a claim,
+
+-  Go to the patron's record in the
+   :ref:`'Claims' tab <patron-return-claims-label>`.
+
+   |claims|
+
+-  Click 'Actions' next to the item and choose 'Resolve'.
+
+-  In the pop-up, choose a resolution and new lost status.
+
+   |resolveclaim|
+
+   -  Resolution: the resolution is the reason this claim is being closed.
+
+      .. Note::
+
+         The values are managed in the RETURN\_CLAIM\_RESOLUTION
+         :ref:`authorized value category <existing-values-label>`.
+
+   -  New item lost value: this is the new lost status for this item.
+
+      .. Note::
+
+         The values are managed in the LOST
+         :ref:`authorized value category <existing-values-label>`.
+
+-  Click 'Resolve claim'.
+
+The resolved claim will stay in the patron's record, unless they are purged
+by the :ref:`cleanup\_database.pl cron job <cron-clean-up-database-label>`
+after the number of days specified in the
+:ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>` system
+preference.
+
 .. _circulation-messages-label:
 
 Circulation messages

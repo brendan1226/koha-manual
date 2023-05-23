@@ -4308,19 +4308,11 @@ Description:
 Return claims
 ~~~~~~~~~~~~~~~~~
 
-The return claims feature tracks items that patrons claim to have returned.
+These system preferences are used by the :ref:`return claims <return-claim-label>`
+feature, where staff can mark checkouts as 'claimed returned' when a patron
+says they returned an item, and track those claims.
 
-To use this feature:
-
-1.  Add a new authorized value to the LOST category to represent items claimed as returned.
-
-2.  Enter the authorized value in the ClaimReturnedLostValue system preference - this enables the return claims feature.
-
-3.  Set a value for the ClaimReturnedChargeFee system preference - the default is ask if a lost fee should be charged.
-
-4.  Optional: Set a value for ClaimReturnedWarningThreshold system preference to alert librarians when a patron exceeds a set number of return claims.
-
-Returning a claimed item will notify the librarian that the item has a claim on it. The librarian can then mark checked out items as return claims from the checkout and patron details pages, and modify them from the new claims tab on these pages.
+.. _claimreturnedchargefee-label:
 
 ClaimReturnedChargeFee
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -4339,6 +4331,8 @@ Description:
 
 -  This preference allows a library to choose if a lost fee is charged at the time an item being claimed is returned. If set to ask, there is a checkbox to either charge or don’t charge per transaction. If set to charge, Koha will charge the patron the replacement price of the item. If set to don’t charge, Koha will not charge the patron.
 
+.. _claimreturnedlostvalue-label:
+
 ClaimReturnedLostValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -4348,6 +4342,8 @@ Description:
 
 -  Add a LOST authorized value - this enables the return claims feature. Add a new authorized value to the LOST category to represent the library's return claims.
 
+.. _claimreturnedwarningthreshold-label:
+
 ClaimReturnedWarningThreshold
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -4356,6 +4352,24 @@ Asks: Warn librarians that a patron has excessive return claims if the patron ha
 Description:
 
 -  Enter a number if a library would like to set a limit to the number of returns claims that the patron can have before showing a warning on the patron's screen.
+
+.. _cleanupdatabasereturnclaims-label:
+
+CleanUpDatabaseReturnClaims
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Remove resolved return claims older than \_\_\_ days.
+
+Default: (empty)
+
+Description:
+
+-  This system preference is used to delete
+   :ref:`resolved return claims <resolve-return-claim-label>`.
+
+-  This system preference requires the
+   :ref:`cleanup\_database.pl cron job <cron-clean-up-database-label>` with the
+   :code:`--return-claims` parameter.
 
 .. _sip2preferences-label:
 

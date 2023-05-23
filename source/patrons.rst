@@ -1818,6 +1818,23 @@ tab.
 
 |image1361|
 
+.. _patron-return-claims-label:
+
+Claims
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+If the patron has :ref:`claimed they returned items <return-claim-label>`, but
+those were not checked in, the claims will be shown in this tab. The number
+of resolved and unresolved claims will be displayed in the tab title. The first
+number, in green (or in gray if it's 0), represents the number of resolved
+claims and the second number, in yellow (or in gray if it's 0), represents the
+number of unresolved claims.
+
+|claims|
+
+From this tab, staff can edit claim notes and
+:ref:`resolve claims <resolve-return-claim-label>`.
+
 .. _patron-restrictions-label:
 
 Restrictions

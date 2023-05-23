@@ -1448,6 +1448,9 @@
 .. |claimedreturned| image:: images/circ/bundles/claimedreturned.png
         :alt: Warning message 'This item has been claimed as returned by' followed by the name and cardnumber of the patron and a button 'Resolve'
 
+.. |claimreturnedmodal| image:: images/circ/claimreturnedmodal.png
+        :alt: Claim returned pop-up modal asking to add notes and whether or not to charge lost fees
+
 .. |confirmbundlecontent| image:: images/circ/bundles/confirmbundlecontent.png
         :alt: Please confirm bundle contents for xxxx pop-up, the pop-up shows the list of items that should be in the bundle, showing the title, author, item type and barcode, with a field in which to scan the bundled items' barcodes. One barcode has already been scanned, and there is a message 'Verified' followed by the barcode, visually, the scanned item is in a different color in the list above
 
@@ -1621,6 +1624,9 @@
 
 .. |requestmanagement| image:: images/circ/articlerequests/requestmanagement.png
         :alt: Article requests table
+
+.. |resolveclaim| image:: images/circ/resolveclaim.png
+        :alt: Pop-up to resolve a return claim
 
 .. |returnrecall| image:: images/circ/recalls/returnrecall.png
         :alt: Pop up indicating the checked in item has been recalled
@@ -2028,6 +2034,9 @@
 
 .. |circulationhistory| image:: images/patrons/circHistory040123.png
         :alt: Table of patron's circulation history
+
+.. |claims| image:: images/patrons/claims.png
+        :alt: Patron's claims tab
 
 .. |duplicatewarn| image:: images/patrons/duplicatewarn.png
         :alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record

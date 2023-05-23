@@ -1649,6 +1649,12 @@ See http://schema.koha-community.org/ for the Koha database schema.
        
        -  Defaults to 30 days if no days specified.
 
+    -  --return-claims
+
+       -  Purge all :ref:`resolved return claims <resolve-return-claim-label>`
+          older than the number of days specified in the system preference
+          :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>`.
+
     -  --all-restrictions
        
        -  Purge all expired patrons restrictions from the borrower_debarments table.
