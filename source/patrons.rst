@@ -1702,56 +1702,72 @@ their guarantors additional information will appear on their record.
 
    |image444|
 
-.. _circulation-summary-label:
-
 If the age of the patron is outside the age range defined in their patron
 category a warning will appear on their record.
 
    |image1461|
 
+.. _circulation-summary-label:
+
 Circulation summary
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Below the patron's information on the details screen is a tabbed display
-of the items they have checked out, overdue, and on hold.
+of the items they have checked out, overdue, and on hold, among other things.
 
 Checkouts
-''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The first tab shows the items the patron currently has checked out.
+The first tab shows the items the patron currently has checked out. The number
+of current checkouts will de displayed in the tab title.
 
-|image445|
+|checkoutsummary|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: issues-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: issues-table, under Patrons).
+
+   Click 'Configure' at the top right of the table to access the administration
+   module directly.
 
 Relatives' checkouts
-''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If they have family at the library, staff can see what the other family
-members have checked out.
+members have checked out. The total number of checkouts among all family members
+will be displayed in the tab title.
 
-|image446|
+|relativecheckouts|
+
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: relatives-issues-table, under Patrons).
+
+   Click 'Configure' at the top right of the table to access the administration
+   module directly.
 
 Charges
-'''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 The Charges tab will only show in the patron accounts that have unpaid amounts 
-or unused credits.
+or unused credits. The total amount of unpaid charges or unused credits will be
+displayed in the tab title.
 
 The tab will show the total amount, without any details. To see the details, 
 go to the :ref:`accounting tab <fines-label>`.
 
-|image1360|
+|finescharges|
 
 Guarantees' charges
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This tab will appear if the patron has guarantees and those guarantees have
-unpaid charges in their account.
+unpaid charges in their account. The total amount owed by guarantees will be
+displayed in the tab title.
 
 The tab will show the guarantee's name and the total unpaid amount, without
 any details. To see details, go to the guarantee's
@@ -1762,33 +1778,33 @@ any details. To see details, go to the guarantee's
 .. _holds-summary-label:
 
 Holds
-'''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If the patron has holds, the number of holds will appear on this tab's
 title and the details will appear in the tab.
 
 |holdssummary|
 
-     **Note**
+.. Note::
 
-     The barcode and call number will only appear on item-level holds or
-     holds that have been confirmed. Record-level holds that are not
-     waiting to be picked up will not have barcodes or call numbers.
+   The barcode and call number will only appear on item-level holds or
+   holds that have been confirmed. Record-level holds that are not
+   waiting to be picked up will not have barcodes or call numbers.
 
 From here you can manage the patron's holds: change the pickup library,
 cancel or suspend holds.
 
-     **Note**
+.. Note::
 
-     You will only be able to suspend holds if the :ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>`
-     system preference is set to "Allow".
+   You will only be able to suspend holds if the :ref:`SuspendHoldsIntranet <SuspendHoldsIntranet-label>`
+   system preference is set to "Allow".
 
-     **Note**
+.. Note::
 
-     If, when suspending a hold, you want to be able to set a date at which to
-     automatically resume the hold, set the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
-     system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
-     job <cron-unsuspend-holds-label>` is activated.
+   If, when suspending a hold, you want to be able to set a date at which to
+   automatically resume the hold, set the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
+   system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
+   job <cron-unsuspend-holds-label>` is activated.
 
 .. _patron-recalls-label:
 
@@ -1797,7 +1813,7 @@ Recalls
 
 If :ref:`recalls are enabled<recalls-label>`, currently active
 :ref:`recalls requested by the patron<request-recalls-opac-label>` will appear
-in this tab.
+in this tab. The number of active recalls will be displayed in the tab title.
 
 |patronrecalls|
 
@@ -1807,16 +1823,17 @@ From here staff members can see the status of each recall and
 .. _article-requests-label:
 
 Article requests
-'''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If the :ref:`ArticleRequests <ArticleRequests-label>` system preference is enabled, and the circulation
 rules allow it, the patrons will be able to request articles, either through the
-OPAC or in the staff interface.
+OPAC or in the staff interface. The number of active requests will be displayed
+in the tab title.
 
 The details of the patron's request, and its status, are visible in this
 tab.
 
-|image1361|
+|articlerequests|
 
 .. _patron-return-claims-label:
 
@@ -1933,12 +1950,14 @@ cumulate their restriction periods or not through the
      renew their loans from the OPAC.
 
 Clubs
-'''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you use :ref:`patron clubs <patron-clubs-label>`, patrons will have a tab
-in their record indicating which club they are enrolled in, if any.
+in their record indicating which club they are enrolled in, if any. The first
+number in the tab title is the number of clubs in which the patron is enrolled,
+and the second number is the number of clubs the patron is not enrolled in.
 
-|image1362|
+|clubstab|
 
 .. _fines-label:
 

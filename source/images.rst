@@ -2017,6 +2017,9 @@
 .. |addrestriction| image:: images/patrons/addrestriction.png
         :alt: Form to add a restriction on the patron's file
 
+.. |articlerequests| image:: images/patrons/articlerequests.png
+        :alt: Article request tab in the patron record
+
 .. |cancelcharge| image:: images/patrons/cancelcharge.png
         :alt: A line in the patron's accounts for a manual fee, still unpaid. At the end of the line, there are buttons 'Print', 'Detail', 'Pay', 'Cancel charge', and 'Apply discount'
 
@@ -2025,6 +2028,9 @@
 
 .. |changetogive| image:: images/patrons/changetogive.png
         :alt: Pop-up window saying 'The amount collected is more than the outstanding charge The amount collected from the patron is higher than the amount to be paid. The change to give is 2.25. Confirm this payment?' with Yes and No buttons
+
+.. |checkoutsummary| image:: images/patrons/checkoutsummary.png
+        :alt: List of checkouts in a patron's record
 
 .. |chooseadultcategory| image:: images/patrons/chooseadultcategory.png
         :alt: Table to choose an adult category
@@ -2038,8 +2044,14 @@
 .. |claims| image:: images/patrons/claims.png
         :alt: Patron's claims tab
 
+.. |clubstab| image:: images/patrons/clubstab.png
+        :alt: Clubs tab in the patron's record
+
 .. |duplicatewarn| image:: images/patrons/duplicatewarn.png
         :alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record
+
+.. |finescharges| image:: images/patrons/finescharges.png
+        :alt: Charges tab showing the total owed
 
 .. |guaranteecharges| image:: images/patrons/guaranteecharges.png
         :alt: Guarantees' charges tab showing the patrons guarantees who have unpaid amounts, with links to their records
@@ -2151,6 +2163,9 @@
 
 .. |payselected-select| image:: images/patrons/payselected-select.png
         :alt: Make a payment tab in the patron's accounting section, two of the three charges are selected
+
+.. |relativescheckouts| image:: images/patrons/relativescheckouts.png
+        :alt: List of the patron's relatives' checkouts
 
 .. |SHOW_BCODEattribute| image:: images/patrons/SHOW_BCODEattribute.png
         :alt: Example of modifying patron attributes in a patron's file. The mouse cursor is on the 'Yes' option for "Show barcode on patron's checkouts in the OPAC"
@@ -2791,8 +2806,6 @@
 .. |image441| image:: images/patrons/patronpermissions.png
 .. |image443| image:: images/patrons/child.png
 .. |image444| image:: images/patrons/parent.png
-.. |image445| image:: images/patrons/checkoutsummary.png
-.. |image446| image:: images/patrons/relativecheckouts.png
 .. |image450| image:: images/patrons/patronaccount.png
 .. |image457| image:: images/patrons/reverselink.png
 .. |image458| image:: images/patrons/reversed.png
@@ -3305,9 +3318,6 @@
 .. |image1357| image:: images/coursereserves/additem.png
 .. |image1358| image:: images/coursereserves/batchadditems.png
 .. |image1359| image:: images/patrons/patrondetails.png
-.. |image1360| image:: images/patrons/finescharges.png
-.. |image1361| image:: images/patrons/articlerequests.png
-.. |image1362| image:: images/patrons/clubstab.png
 .. |image1364| image:: images/tools/patronclubs/newclubtemplate.png
 .. |image1365| image:: images/tools/patronclubs/newclubtemplate-clubfields.png
 .. |image1366| image:: images/tools/patronclubs/newclubtemplate-enrollmentfields.png
