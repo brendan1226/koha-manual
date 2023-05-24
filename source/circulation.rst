@@ -969,6 +969,12 @@ message will be displayed.
 
 |alreadyattached|
 
+If an item has an item-level hold, a warning message will be displayed. To
+add the item to the bundle anyway, click 'Ignore holds and add to bundle'. To
+cancel, click 'Close'.
+
+|itemonhold|
+
 If an item cannot be added to the bundle for any other reason a failure
 message will display.
 
