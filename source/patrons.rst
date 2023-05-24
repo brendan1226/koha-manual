@@ -2030,13 +2030,13 @@ The Accounting tab will show all types of charges and credits: overdue fines,
 membership fees, rental fees, hold fees and any other charge you may have 
 for patrons.
 
-|image450|
+|patronaccount|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: account-fines).
+   You can customize the columns of this table in the 
+   :ref:`'Table settings'<column-settings-label>` section of the 
+   Administration module (table id: account-fines).
 
 .. Note::
 
@@ -2072,6 +2072,9 @@ The Transactions tab will show you the following columns:
 
 -  Barcode: if the charge is linked to a particular item, the barcode is 
    displayed
+
+-  Call number: if the charge is linked to a particular item, the item's call
+   number is displayed
 
 -  Due date: if the charge is an overdue fine, the due date is displayed
 

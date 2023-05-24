@@ -2146,6 +2146,9 @@
 .. |opacnote| image:: images/patrons/opacnote.png
         :alt: 'Messages for you' box in the patron's online account with a note saying 'This is an OPAC note'
 
+.. |patronaccount| image:: images/patrons/patronaccount.png
+        :alt: Transactions tab in the patron's accounting tab in the staff interface
+
 .. |patronagelimit| image:: images/patrons/patronagelimit.png
         :alt: Warning 'The following fields are wrong. Please fix them. Patron's age is incorrect for their category. Ages allowed are 5-17.'
 
