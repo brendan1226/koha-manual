@@ -1606,7 +1606,7 @@ certificate that says the patron has no current checkouts and no holds.
 Patrons can request a discharge from the library by going to the 'Ask for
 discharge' tab in their online account.
 
-|dischargeopac|
+|dischargetab|
 
 From here they can request a discharge by clicking the 'Ask for a discharge'
 button. They will receive a confirmation of their request.

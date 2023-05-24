@@ -1763,7 +1763,7 @@
 .. |dischargedownload| image:: images/opac/dischargedownload.png
         :alt: Discharge tab in the patron account in the OPAC with a 'Get your discharge' link
 
-.. |dischargeopac| image:: images/opac/dischargeopac.png
+.. |dischargetab| image:: images/opac/dischargetab.png
         :alt: Discharge tab in the patron account in the OPAC
 
 .. |downloadcart| image:: images/opac/downloadcart.png
