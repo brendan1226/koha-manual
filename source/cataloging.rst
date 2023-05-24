@@ -195,8 +195,17 @@ cataloging
 
    |image636|
 
-   -  To move subfields in to the right order, click the up arrow to the
-      left of the field
+   -  To move subfields in the right order, drag and drop the subfields using
+      the handles on the right
+
+      |dragsubfield|
+
+      .. Note::
+
+         You can change the default order of the subfields in the
+         :ref:`bibliographic framework <marc-bibliographic-frameworks-label>`
+         by dragging and dropping the subfield tabs when
+         :ref:`editing subfields <edit-a-marc-subfield-label>`.
 
    -  To duplicate a subfield click on the clone icon (to remove a
       copied field, click the delete clone icon) to the right of the

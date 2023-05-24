@@ -3890,6 +3890,13 @@ constraints and Other options.
 
 -  To save your changes, click 'Save changes'.
 
+.. Tip::
+
+   You can drag and drop the subfield tabs to change the order in which they
+   appear when :ref:`cataloging with the basic editor <basic-editor-cataloging-label>`.
+
+   By default, they will appear in alphanumeric order (0-9, then a-z).
+
 .. _add-fields-to-frameworks-label:
 
 Adding fields to frameworks

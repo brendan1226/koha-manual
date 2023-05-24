@@ -903,6 +903,9 @@
 .. |detailsstagingjob| image:: images/cataloging/marcimport/detailsstagingjob.png
         :alt: Details of record staging background job
 
+.. |dragsubfield| image:: images/admin/cataloging/dragsubfield.png
+        :alt: Field 650, the mouse cursor is on the handle of the $x subfield, moving it above the $v subfield
+
 .. |editauthority| image:: images/cataloging/editauthority.png
         :alt: Authority editing form
 
