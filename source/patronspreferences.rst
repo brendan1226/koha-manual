@@ -442,20 +442,14 @@ Values:
 
 Description:
 
+-  Enabling this system preference will add the possibility of
+   :ref:`emitting a discharge from the patron record <patron-discharges-label>`
+   and :ref:`requesting a discharge from the OPAC <ask-for-a-discharge-label>`.
+
 -  A discharge is a certificate that says the patron has no current
-   checkouts, no holds and owes no money.
+   checkouts and no holds.
 
-       **Note**
-
-       In France a "quitus" ("discharge") is needed if you want to
-       register for an account in a library or a university.
-
-       **Note**
-
-       Academic libraries often require that you have a clear record at
-       the library before you can graduate.
-
-.. patrons-membership-expiry-prefs-label.
+.. _patrons-membership-expiry-prefs-label:
 
 Membership expiry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

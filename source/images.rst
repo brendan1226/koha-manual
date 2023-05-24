@@ -1760,6 +1760,12 @@
 .. |deletelist| image:: images/opac/deletelist.png
         :alt: Confirmation message when deleting a list: Are you sure you want to delete this list? Followed by the name of the list and the number of items in the list. The options are Yes, delete and No, do not delete.
 
+.. |dischargedownload| image:: images/opac/dischargedownload.png
+        :alt: Discharge tab in the patron account in the OPAC with a 'Get your discharge' link
+
+.. |dischargeopac| image:: images/opac/dischargeopac.png
+        :alt: Discharge tab in the patron account in the OPAC
+
 .. |downloadcart| image:: images/opac/downloadcart.png
         :alt: Options to download the contents of the cart: BibTeX, ISBD, MARC, RIS and custom CSV profiles
 
@@ -2046,6 +2052,24 @@
 
 .. |clubstab| image:: images/patrons/clubstab.png
         :alt: Clubs tab in the patron's record
+
+.. |dischargegenerate| image:: images/patrons/dischargegenerate.png
+        :alt: Generate discharge button
+
+.. |dischargehistory| image:: images/patrons/dischargehistory.png
+        :alt: A list of discharges for this patron, with date requested and date validated
+
+.. |dischargeimpossible| image:: images/patrons/dischargeimpossible.png
+        :alt: Message reading 'Cannot edit discharge: the patron has checked out items.'
+
+.. |dischargepending| image:: images/patrons/dischargepending.png
+        :alt: Table of pending discharge requests, with Allow button at the right of each
+
+.. |dischargerestrict| image:: images/patrons/dischargerestrict.png
+        :alt: Restrictions tab in the patron's record showing a discharge restriction
+
+.. |dischargestab| image:: images/patrons/dischargestab.png
+        :alt: Tabs on the left of a patron record in the staff interface, the Discharges tab is selected
 
 .. |duplicatewarn| image:: images/patrons/duplicatewarn.png
         :alt: 'Duplicate patron record' warning with options to view existing patron record, to edit existing record or to save as new record
@@ -2830,9 +2854,6 @@
 .. |image471| image:: images/patrons/patronfilestab.png
 .. |image472| image:: images/patrons/nopatronfiles.png
 .. |image473| image:: images/patrons/patronfileslist.png
-.. |image474| image:: images/patrons/generatedischarge.png
-.. |image475| image:: images/patrons/cantdischarge.png
-.. |image476| image:: images/patrons/dischargeletter.png
 .. |image477| image:: images/patrons/patronsearch.png
 .. |image478| image:: images/patrons/patronsearchexpand.png
 .. |image479| image:: images/patrons/patronfieldsearch.png
@@ -3100,8 +3121,6 @@
 .. |image1027| image:: images/opac/mymessages.png
 .. |image1028| image:: images/opac/OPACSMSSendDriver.png
 .. |image1029| image:: images/opac/smsopac.png
-.. |image1031| image:: images/opac/dischargeopac.png
-.. |image1032| image:: images/opac/dischargeopac-confirm.png
 .. |image1049| image:: images/searching/ex1.png
 .. |image1050| image:: images/searching/ex2.png
 .. |image1051| image:: images/searching/ex3.png
@@ -3255,11 +3274,6 @@
 .. |image1245| image:: images/tools/upload/uploadsearch.png
 .. |image1246| image:: images/circ/paypalpaid.png
 .. |image1247| image:: images/patrons/purchasesuggestions.png
-.. |image1248| image:: images/patrons/dischargepending.png
-.. |image1249| image:: images/patrons/dischargependingapprove.png
-.. |image1250| image:: images/patrons/discharge.png
-.. |image1251| image:: images/patrons/dischargerestrict.png
-.. |image1252| image:: images/patrons/dischargehistory.png
 .. |image1253| image:: images/patrons/patronsearchfilters.png
 .. |image1258| image:: images/circ/SpecifyReturnDate.png
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png

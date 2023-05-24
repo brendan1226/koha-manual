@@ -3107,66 +3107,84 @@ Learn more about :ref:`managing purchase suggestions <managing-purchase-suggesti
 .. _patron-discharges-label:
 
 Patron discharges
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 A discharge is a certificate that says the patron has no current
-checkouts, no holds and owe no money. To enable this option on the
-patron record you need to set the :ref:`useDischarge <useDischarge-label>`
-system preference to 'Allow'.
+checkouts and no holds. To enable this option on the patron record, set the
+:ref:`useDischarge <useDischarge-label>` system preference to 'Allow'.
 
-    **Note**
+.. Note::
 
-    In France a "quitus" ("discharge") is needed if you want to register
-    for an account in a library or a university.
+   In France, a "quitus" ("discharge") is needed if you want to register for an
+   account in a library or a university.
 
-    **Note**
+.. Note::
 
-    Academic libraries often require that you have a clear record at the
-    library before you can graduate.
+   Academic libraries often require that you have a clear record at the library
+   before you can graduate.
 
-Patrons can :ref:`request discharges via the OPAC <ask-for-a-discharge-label>`. Any
-pending discharges will be listed below the menu buttons on the main
-staff client page
+.. _emit-discharge-label:
 
-|image1248|
+Emitting a discharge
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Clicking the pending requests will open a screen where you can allow
-those discharges
+To generate a discharge for a specific patron, click the 'Discharges' tab
+on the left of the patron record.
 
-|image1249|
+|dischargestab|
 
-To generate a discharge for a specific patron click the 'Discharge' tab
-on the left of the patron record
+Or click on the 'More' button and choose 'Discharge'.
 
-|image1250|
+|moremenu|
 
-If the patron can have a discharge generated then it will have a button
+If the patron can have a discharge generated, it will have a button
 that says 'Generate discharge'
 
-|image474|
+|dischargegenerate|
 
-If not then you'll see an error explaining why you can't discharge the
-patron.
+If the patron has checkouts or holds, you'll see a message explaining why the
+patron cannot be discharged.
 
-|image475|
+|dischargeimpossible|
 
-Once the letter is generated you will have a PDF to download
+Once the letter is generated you will have a PDF to download.
 
-|image476|
+.. Note::
 
-    **Note**
+   You can customize this message in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   The letter code is DISCHARGE.
 
-    You can style the PDF using the :ref:`NoticeCSS <NoticeCSS-label>`
-    preference.
+.. Note::
 
-The patron will have a restriction added to their account
+   You can style the PDF using the :ref:`NoticeCSS <NoticeCSS-label>`
+   preference, or add inline CSS in the DISCHARGE letter in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
-|image1251|
+The patron will have a :ref:`restriction <patron-restrictions-label>` added to
+their account.
 
-And a history of discharges will be added to the 'Discharge'
-tab
+|dischargerestrict|
 
-|image1252|
+A history of discharges will be added to the 'Discharges' tab.
+
+|dischargehistory|
+
+.. _approve-discharge-label:
+
+Approving discharge requests
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Patrons can :ref:`request discharges via the OPAC <ask-for-a-discharge-label>`.
+Any pending discharges will be listed below the menu buttons on the main
+staff interface page, with other pending requests.
+
+|pendingrequests|
+
+Clicking the pending discharge request link will open a screen where you can
+approve those discharges by clicking 'Allow'.
+
+|dischargepending|
 
 .. _housebound-patrons-label:
 

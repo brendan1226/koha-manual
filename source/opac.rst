@@ -1597,20 +1597,24 @@ From here, patrons can view public lists and
 .. _ask-for-a-discharge-label:
 
 Ask for a discharge
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have enabled the :ref:`useDischarge <useDischarge-label>` preference then
-patrons will be able to request a discharge via the OPAC.
+If the :ref:`useDischarge <useDischarge-label>` system preference is enabled,
+patrons will be able to request a discharge via the OPAC. A discharge is a
+certificate that says the patron has no current checkouts and no holds.
 
-|image1312|
+Patrons can request a discharge from the library by going to the 'Ask for
+discharge' tab in their online account.
 
-From here patrons can request a discharge
+|dischargeopac|
 
-|image1031|
+From here they can request a discharge by clicking the 'Ask for a discharge'
+button. They will receive a confirmation of their request.
 
-And will receive confirmation of their request.
+Once the :ref:`discharge is approved by library staff <approve-discharge-label>`,
+the patron will see a download link to download a PDF of their discharge.
 
-|image1032|
+|dischargedownload|
 
 .. _your-routing-lists-label:
 
