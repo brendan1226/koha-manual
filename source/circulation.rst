@@ -789,11 +789,11 @@ In order to use this feature,
    (this enables the return claims feature).
 
 -  Choose if a lost fee should be charged to the patron who claims an item as
-   returned set a value with the
+   returned. Set a value in the
    :ref:`ClaimReturnedChargeFee <claimreturnedchargefee-label>` system preference
    (the default is to ask if a lost fee should be charged).
 
--  Optionally set a number be return claims a patron can make before a warning
+-  Optionally set a number of return claims a patron can make before a warning
    appears in their record in the
    :ref:`ClaimReturnedWarningThreshold <claimreturnedwarningthreshold-label>`
    system preference.
