@@ -1780,7 +1780,7 @@ Checkouts
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 The first tab shows the items the patron currently has checked out. The number
-of current checkouts will de displayed in the tab title.
+of current checkouts will be displayed in the tab title.
 
 |checkoutsummary|
 
@@ -1796,7 +1796,7 @@ of current checkouts will de displayed in the tab title.
 Relatives' checkouts
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If they have family at the library, staff can see what the other family
+If the patron has family at the library, staff can see what the other family
 members have checked out. The total number of checkouts among all family members
 will be displayed in the tab title.
 
