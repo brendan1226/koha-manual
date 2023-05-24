@@ -524,6 +524,67 @@ in the restricted message as well.
 
 |patronrestrictions-checkout|
 
+.. _internal-messages-label:
+
+Adding notes and messages to a patron record
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+You can leave notes in a patron record. There are several ways to do this:
+you can either add a circulation note or an internal message. These will not
+show in the OPAC for the patron to see. If you want the patron to see the notes
+and messages, use :ref:`OPAC notes <opac-notes-label>` and
+:ref:`OPAC messages <opac-messages-label>`.
+
+.. _circulation-notes-label:
+
+Circulation notes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Circulation notes are added to the patron's file through the
+:ref:`add patron form<add-a-new-patron-label>` or the
+:ref:`edit patron form <editing-patrons-label>`, in the 'Library set-up'
+section.
+
+|addlibsetup|
+
+In the staff interface, circulation notes will be in the 'Library use' section
+of the patron's file.
+
+|libraryusesection|
+
+.. _circulation-messages-label:
+
+Circulation messages
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Internal messages are added to the patron's file using the 'Add message' button.
+
+|patronedit|
+
+To leave an internal message, choose "Staff - Internal note" in the 'Add a
+message for' field. Enter your message in the box, or choose a predefined
+message in the drop-down menu.
+
+|internalnote|
+
+.. Note::
+
+   Predefined messages are added in the BOR\_NOTES
+   :ref:`authorized value category <existing-values-label>`
+
+Once saved, the internal message is shown in bold red on the patron's detail
+page in the staff interface, at the top of the page just under the row of action
+buttons.
+
+|internalnote2|
+
+It will also appear on the checkout page, to the right of the checkout box.
+
+|internalnote3|
+
+If you need to edit the message, click the 'Edit' button next to the message,
+edit the text and click 'Save'.
+
 .. _change-child-to-adult-label:
 
 Changing children to adults

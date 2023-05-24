@@ -629,12 +629,17 @@ is likely to use or that are used by the system.
 
 -  BOR\_NOTES
 
-   -  Values for pre-defined :ref:`patron messages <opac-messages-label>` that 
-      appear on the circulation screen and the patron's account on the OPAC. 
-      Write the message you want to appear in the Description field. Note that 
-      this field is limited to 200 characters.
+   -  Values for pre-defined :ref:`patron messages <opac-messages-label>` and
+      :ref:`circulation messages <circulation-messages-label>` that appear on
+      the circulation screen and the patron's account on the OPAC.
+
+   -  Write the message you want to appear in the 'Description' field.
 
       |bor_notes|
+
+   -  Note that this field is limited to 200 characters. However, the message
+      field in the patron record can hold more than that. Write the first 200
+      characters in the description and write the rest when adding the message.
 
 -  Bsort1
 

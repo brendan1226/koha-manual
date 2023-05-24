@@ -2059,6 +2059,15 @@
 .. |holdssummary| image:: images/patrons/holdssummary.png
         :alt: Table of patron's current holds
 
+.. |internalnote| image:: images/patrons/internalnote.png
+        :alt: Pop-up modal for 'Add message' with the option 'Add a message for Staff - Internal note' chosen
+
+.. |internalnote2| image:: images/patrons/internalnote2.png
+        :alt: Internal message appearing in the patron's detail page in the staff interface just under the edit buttons
+
+.. |internalnote3| image:: images/patrons/internalnote3.png
+        :alt: Internal message appearing in the patron's checkout page to the right of the checkout box
+
 .. |libraryusesection| image:: images/patrons/libraryusesection.png
         :alt: Library use section of the patron's detail page
 
@@ -2860,11 +2869,6 @@
 .. |image536| image:: images/circ/waitingstatus.png
 .. |image538| image:: images/circ/intransithold.png
 .. |image539| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
-.. |image540| image:: images/circ/bor_notes.png
-.. |image541| image:: images/circ/staffmessages.png
-.. |image542| image:: images/circ/leavecircmsg.png
-.. |image543| image:: images/circ/staffmessages.png
-.. |image544| image:: images/circ/opacmsg.png
 .. |image565| image:: images/circ/transfer.png
 .. |image566| image:: images/circ/itemtransferred.png
 .. |image567| image:: images/circ/itemintransit.png
