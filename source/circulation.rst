@@ -1043,6 +1043,10 @@ Checkin
 Check in bundles in the usual way from Circulation. You will then be
 prompted to verify the presence of each item that belongs in the bundle.
 
+If you need to skip the verification process, click the 'Confirm checkin without
+verifying bundle contents' button. You will be able to
+:ref:`verify the contents later <bundle-invetory-label>`.
+
 A list of the items currently attached to the bundle, and expected to be
 returned, will display at the top of the dialogue. Beneath the list will
 be a ‘Barcodes’ box where you are expected to scan the barcodes of the
@@ -1115,6 +1119,8 @@ You are required to add a resolution reason and can optionally change
 the lost value of the item.
 
 |resolvereturnclaim|
+
+.. _bundle-invetory-label:
 
 Inventory (checking bundle contents at any time)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
