@@ -169,11 +169,11 @@ The full list of installed ILL statuses are:
 Place request with partners
 -----------------------------
 
-If you have a network of partner libraries which permit ILL requests you can manage this through Koha. First you need to create your partner library accounts:
+If you have a network of partner libraries which permit ILL requests you can manage this through Koha. First, you need to create your partner library accounts:
 
--  You will need to set up a :ref:`patron category <patron-categories-label>` with the code ILLLIBS.
+-  Check you have a :ref:`patron category <patron-categories-label>` with the code IL. If you don't, simply :ref:`create one <adding-a-patron-category-label>` with this code. You may want to give it the description "Inter-Library Loan" and a category type of Organization.
 
--  You will need to create a patron account with this category for each partner library.
+-  You will need to create a patron account with this patron category for each partner library.
 
 -  Each library must have an email address as this will be the mechanism for sending the inter-library loan request.
 
