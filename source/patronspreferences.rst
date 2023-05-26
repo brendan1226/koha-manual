@@ -1474,7 +1474,7 @@ Description:
 
 -  Values in the pseudonymization tables are recorded "as they are" at the time of the transaction. These tables are not affected by the deletion of patrons or items.
 
--  Older entries in the pseudonymization tables can be deleted using the :ref:'clean up database script<cron-clean-up-database-label>'.
+-  Older entries in the pseudonymization tables can be deleted using the :ref:`clean up database script<cron-clean-up-database-label>`.
 
 .. Note ::
 
