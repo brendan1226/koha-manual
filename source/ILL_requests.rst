@@ -40,24 +40,26 @@ Create ILL requests
 
 *Get there:* More > ILL requests
 
-|image1386|
+|ILLbackendspickerstaff|
 
 -  Choose ‘New ILL request’ and then Freeform.
 
 .. Note::
    The images shown here are for the FreeFrom backend only.
 
-|image1387|
+|createILLstaff|
 
--  Enter a Type: Book, Article, Journal, Other.
+-  Select a Type: Book, Chapter, Journal, Journal article, Thesis, Conference, Other, Generic resource. 
 
--  In the next two sections enter as much as information as you can including chapter/article/part if applicable.
+-  A different set of fields will display for each type.
 
-|image1388|
+|createILLstaffbook|
 
--  Add custom fields, for example if you wished to add a note.
+-  Enter as much as information as you like.
 
--  Under the borrower options enter the library branch you would like the request to be sent to.
+-  Add custom fields, for example if you wished to add a note or if you are using the "Other" type of request.
+
+-  Under the patron options, enter the patron card number and the library associated with the request.
 
 Click on ‘Create’ and you will be shown a Request details summary page. 
 
@@ -66,7 +68,7 @@ Click on ‘Create’ and you will be shown a Request details summary page.
    with search results.  The user can click on a link to a relevant resource if found or proceed with the ILL request.  If no results are found 
    the ILL is completed in the usual way.
 
-You can now process your request as explained in Managing ILL requests section or return to the list of ILL requests.
+You can now :ref:`manage your request <managing-ILL-requests-label>` or return to the list of ILL requests by clicking "List requests".
 
 
 .. _viewing-ILL-requests-label:
@@ -74,22 +76,17 @@ You can now process your request as explained in Managing ILL requests section o
 Viewing ILL requests
 ------------------------
 
-From the main ILL requests screen you can view, filter and sort your ILL requests.  You can use the :ref:`ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` 
-preference to hide completed statuses by default.  You can also click on the ‘List requests’ button at any time to return to this list.
+From the main ILL requests screen you can view, filter and sort your ILL requests. Click on the ‘List requests’ button from other pages in the ILL module to return to this list.
 
-|image1435|
+|viewILLrequests|
 
-There is a large amount of data available in the Requests table so it is
-advisable to make use of :ref:`Table settings <column-settings-label>` section of the
-Administration module (table id: ill-requests) to view only the information you need.
-The first half of the table displays data related to the ILL item itself
-such as title, volume, page numbers.
+There is a large amount of data available in the Requests table; scroll right to see all the columns. You can customize the columns of this table in the :ref:`'Table settings'<column-settings-label>` section of the 
+Administration module (table id: ill-requests).
 
-|image1436|
+You can use the :ref:`ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` 
+preference to hide requests with completed statuses by default. Use the filters on the left of the page to display a subset of requests based on your chosen criteria.
 
-The second half of the table displays data related to the request such as notes
-and comments.
-
+|ILLrequestsfilters|
 
 .. _managing-ILL-requests-label:
 

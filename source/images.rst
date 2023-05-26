@@ -1683,6 +1683,21 @@
 
 .. ILL
 
+.. |createILLstaff| image:: images/illrequests/createILLstaff.png
+        :alt: New ILL request page, with no request type selected, showing a section to add custom fields and another for patron options.
+
+.. |createILLstaffbook| image:: images/illrequests/createILLstaffbook.png
+        :alt: Showing the top part of the new ILL request page with the type "Book" selected; a section for Book details is displayed.
+
+.. |ILLbackendspickerstaff| image:: images/illrequests/ILLformpickerstaff.png
+        :alt: The "New ILL request" button is clicked; a menu for picking a backend is displayed, with options for BLDSS and FreeForm.
+
+.. |ILLrequestsfilters| image:: images/illrequests/ILLrequestsfilters.png
+        :alt: ILL requests filters; shows options for keyword, status, date placed between, updated between, library, patron.
+
+.. |viewILLrequests| image:: images/illrequests/viewILLrequests.png
+        :alt: Part of the ILL module homepage, showing a list of ILL requests.
+
 .. INSTALLER
 
 .. INTRODUCTION
