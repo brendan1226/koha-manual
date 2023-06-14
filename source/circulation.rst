@@ -1238,10 +1238,21 @@ place a hold on.
       :ref:`expired holds <cron-expired-holds-label>` cron job set to run on a
       regular basis.
 
--  Hold next available item: check if the hold should on the next available
+-  Hold next available item: check if the hold should be on the next available
    item, if not, choose an item group in the 'Hold next available item from an
    item group' section or a specific item in the 'Place hold on a specific item'
    section below
+
+-  Holds to place (count): If 'Hold next available item' is checked and multiple
+   holds per record are allowed, you can enter a number in the 'Holds to place
+   (count)' text box to place that number of holds for the selected patron.
+
+   .. Note::
+
+      The 'Holds to place (count)' text box will only appear if the
+      :ref:`Circulation and Fines <defining-circulation-rules-label>` rules are
+      set to allow a 'Holds per record' limit that is greater than 1, but not
+      Unlimited, for this combination of item type and patron category.
 
 -  Non-priority hold: if you are placing a hold for internal purposes, such as
    checking for missing pages or needing to add a label, check the 'Non-priority

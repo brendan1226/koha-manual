@@ -2089,6 +2089,12 @@ item types to apply the rules to
    placed on hold at the same time by the same user. But for serials where items
    represent different issues more than one hold at the same time is fine.
 
+   **Note**
+
+   If this is set to a number that is greater than 1, but not Unlimited,
+   then staff will have the option of placing multiple holds at once when
+   placing a hold on the next available item in the :ref:`staff interface <placing-holds-in-staff-client-label>`
+
 -  Next you can decide how the availability of items influences the ability
    to place a hold. The 'On shelf holds allowed' option has three settings:
 
