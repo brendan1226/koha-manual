@@ -5160,7 +5160,7 @@ make sure that you have completed all of the set up.
 .. _currencies-and-exchange-rates-label:
 
 Currencies and exchange rates
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you place orders from more than one country you will want to input
 currency exchange rates so that your acquisitions module will properly
@@ -5169,29 +5169,141 @@ calculate totals.
 -  *Get there:* More > Administration > Acquisitions > Currencies and
    exchange rates
 
-|image212|
+|currencies|
 
-    **Note**
+.. Note::
 
-    This data is not automatically updated, so be sure to keep it up to
-    date so that your accounting is kept correct.
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: currency).
 
-     **Note**
+-  Currency: this is the code for the currency. For default currencies, the
+   ISO code is used as currency code (for example 'USD' for the US dollar).
+   The ISO code will be used when importing MARC files via the
+   :ref:`staging tools <stage-marc-records-for-import-label>`. The tool will
+   attempt to find and use the price of the currently active currency.
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: currency).
+-  Rate: the rate will be used to calculate the price in the active currency.
 
-The ISO code you enter will be used when importing MARC files via the
-staging tools, the tool will attempt to find and use the price of the
-currently active currency.
+   .. Note::
 
-The active currency is the main currency you use in your library. Your
-active currency will have a check mark in the 'Active' column. If you
-don't have an active currency you will see an error message telling you
-to choose an active currency.
+      This data is not automatically updated, so be sure to keep it up to
+      date so that your accounting is kept correct.
 
-|image213|
+-  Symbol: this is the symbol for the currency (for example, $ for USD, or €
+   for EUR).
+
+-  Last updated: this is the date when the currency was last updated in Koha.
+
+-  Active: the active currency is the main currency you use in your library. The
+   active currency will have a check mark in the 'Active' column. If you
+   don't have an active currency you will see an error message telling you
+   to choose an active currency.
+
+   |nocurrency|
+
+   The active currency must have a rate of 1. There can only be one active
+   currency.
+
+-  Archived: archived currencies will have 'Yes' in this column. Archived
+   currencies cannot be used in the acquisitions module.
+
+   .. Note::
+
+      It is currently not possible to manually archive currencies. Currencies
+      will be archived if Koha is updated and a currency that was used
+      previously in the acquisitions module was deleted.
+
+-  Actions: use the buttons to edit or delete currencies.
+
+   .. Note::
+
+      If a currency was used at least once, it will not be possible to delete
+      it.
+
+.. _add-currency-label:
+
+Adding a new currency
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If a currency that you use is not already in your system, you can create it.
+
+-  Click 'New currency'.
+
+|newcurrency|
+
+-  Fill out the form.
+
+   -  Currency: enter a code for the currency, this can be the ISO code, or
+      another code. This is what will be displayed in the
+      :ref:`acquisitions module <acquisitions-label>`.
+
+      .. Note::
+
+         If you decide to use a custom code here, make sure to fill out the
+         ISO code with the correct code for the currency. This will ensure that
+         prices are calculated according to the rate.
+
+      .. Note::
+
+         This field is limited to 10 characters.
+
+   -  Rate: enter the rate of this currency relative to your active currency.
+
+   -  Symbol: enter the symbol for the currency (for example, $ for USD, or €
+      for EUR).
+
+   -  ISO code: enter the ISO code for the currency (for example 'USD' for the
+      US dollar). This field is optional. If this field is empty, Koha will use
+      the currency code (above) as the ISO code for price calculations.
+
+   -  Last updated: this will be filled automatically with today's date, it is
+      not possible to manually change this date.
+
+   -  Space separation between symbol and value: if checked, Koha will display
+      the price with a space before the currency symbol (for example, 10.99 $
+      rather than 10.99$).
+
+   -  Active: check this box if this currency is the default currency used in
+      the acquisitions module. Note that there can only be one active currency
+      and that the active currency's rate must be 1.
+
+-  Click 'Submit'.
+
+.. _edit-currency-label:
+
+Editing a currency
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you often order from other countries, it will be necessary to update the
+exchange rate regularly in order to calculate the prices precisely.
+
+To edit an existing currency,
+
+-  Click the 'Edit' button to the right of the currency in the currencies table.
+
+-  Change the rate, or other value.
+
+   .. Note::
+
+      Note that the currency code and the last updated date cannot be edited.
+
+-  Click 'Submit'.
+
+.. _delete-currency-label:
+
+Deleting a currency
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If there are currencies that you never use, it is possible to delete them.
+
+From the currencies table, click the 'Delete' button to the right of the
+currency.
+
+.. Warning::
+
+   Currencies that have been used at least once in the
+   :ref:`acquisitions module <acquisitions-label>` cannot be deleted.
 
 .. _budgets-label:
 

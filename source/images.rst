@@ -582,6 +582,17 @@
 .. |startnewframework| image:: images/admin/cataloging/startnewframework.png
         :alt: Dropdown menu to choose on which existing framework to base the new framework
 
+.. ACQUISITION ADMINISTRATION
+
+.. |currencies| image:: images/admin/acquisitions/currencies.png
+        :alt: Table of currently defined currencies
+
+.. |newcurrency| image:: images/admin/acquisitions/newcurrency.png
+        :alt: Form to add a new currency
+
+.. |nocurrency| image:: images/admin/acquisitions/nocurrency.png
+        :alt: Warning message reading "No active currency is defined Please edit one currency and mark it as active."
+
 .. SYSTEM PREFERENCES
 
 .. |856imagemarc| image:: images/admin/globalprefs/856imagemarc.png
@@ -2761,8 +2772,6 @@
 .. |image209| image:: images/admin/cataloging/newmatchrule.png
 .. |image210| image:: images/admin/cataloging/samplematchrule.png
 .. |image211| image:: images/admin/cataloging/removematchcheck.png
-.. |image212| image:: images/admin/acquisitions/currencies.png
-.. |image213| image:: images/admin/acquisitions/nocurrency.png
 .. |image214| image:: images/admin/acquisitions/budgetslist.png
 .. |image215| image:: images/admin/acquisitions/newbudgetform.png
 .. |image216| image:: images/admin/acquisitions/budgetslist.png
