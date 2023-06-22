@@ -3659,11 +3659,11 @@ Description:
 .. _exportcirchistory-label:
 
 ExportCircHistory
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't show
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the export patron checkout history options.
+
+Default: Don't show
 
 Values:
 
@@ -3671,21 +3671,35 @@ Values:
 
 -  Show
 
+Description:
+
+-  This system preference enables the option to
+   :ref:`export patrons' checkouts <export-checkouts-label>` in MARC or CSV
+   format.
+
+.. Warning::
+
+   Contrary to what its name suggests, this option is not available for the
+   patrons' checkout history. It is only for current checkouts.
+
 .. _exportremovefields-label:
 
 ExportRemoveFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The following fields should be excluded from the patron checkout
-history CSV or iso2709 export \_\_\_
+Asks: The following fields should be excluded from the patron checkout history
+CSV or MARC (ISO 2709) export \_\_\_
 
 Description:
 
 -  This space separated list of fields (e.g. 100a 245b) will
-   automatically be excluded when exporting the patron's current
-   checkout history.
+   automatically be excluded when
+   :ref:`exporting the patron's current checkouts <export-checkouts-label>`.
 
-   |image38|
+   |ExportCircHistory|
+
+-  This system preference requires that
+   :ref:`ExportCircHistory <exportcirchistory-label>` be enabled.
 
 .. _filterbeforeoverduereport-label:
 

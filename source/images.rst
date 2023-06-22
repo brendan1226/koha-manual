@@ -1467,7 +1467,10 @@
         :alt: Recalls tab of a bibliographic record show all the existing recalls on this record, the Actions button is clicked and the mouse cursor is on the Cancel option.
 
 .. |exportcheckouts| image:: images/circ/exportcheckouts.png
-        :alt: Export checkouts options (Excel, CSV, copy or print)
+        :alt: Checkouts table in a patron's account, the table's export options are open (Excel, CSV, copy or print)
+
+.. |ExportCircHistory| image:: images/circ/ExportCircHistory.png
+        :alt: Checkouts table in a patron's account, the last column of the table is 'Export', and at the bottom of the table, there is an option to export checkouts and not export specific fields
 
 .. |holdconfirm| image:: images/circ/holdconfirm.png
         :alt: Hold found pop up message. The options are 'Confirm hold', 'Print slip and confirm' or 'Ignore'

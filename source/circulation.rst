@@ -199,12 +199,6 @@ in red in the checkout summary.
 
 |onsitecheckout|
 
-The 'Export' button at the top of the table allows you to export the patron's
-current checkouts in either Microsoft Excel or CSV format, or even copy or print
-their checkouts.
-
-|exportcheckouts|
-
 If there are notes on the patron record these will appear to the right
 of the checkout box
 
@@ -295,6 +289,61 @@ checked in today.
 
    The checkin slip uses the CHECKINSLIP notice. You can customize the notice
    in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. _export-checkouts-label:
+
+Exporting checkouts
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Other than :ref:`printing a receipt <printing-receipts-label>`, there are
+several ways to export a patron's checkouts.
+
+The 'Export' button at the top of the table allows you to export the patron's
+current checkouts in either Microsoft Excel or CSV format, or even copy or print
+their checkouts.
+
+|exportcheckouts|
+
+The CSV file exported this way will contain the columns of the table that are
+visible. You can click on the 'Columns' button and remove some columns first,
+if needed.
+
+If the :ref:`ExportCircHistory <exportcirchistory-label>` system preference is
+enabled, there will be an 'Export' column in the checkouts table. This is used
+to export the patron's current checkouts in either MARC or CSV format.
+
+|ExportCircHistory|
+
+To export checkouts this way,
+
+-  Select the checkouts to be exported using the checkboxes in the 'Export'
+   column.
+
+-  At the bottom of the table, choose the options for the export
+
+   -  Export checkouts using format
+
+      -  MARC with items: this will export the MARC records of the checked out
+         titles, including the item information.
+
+      -  MARC without items: this will export the MARC records of the checked
+         out titles.
+
+      -  CSV: this will export a CSV file of checked out titles. When this
+         option is selected, a new dropdown menu will appear to choose a
+         :ref:`CSV profiles <csv-profiles-label>`.
+
+   -  Export bundle contents: if the patron checked out a
+      :ref:`bundle <bundles-circulation-label>`, this option will export the
+      parent record as well as all the child records.
+
+   -  Don't export fields: optionally, you can enter MARC fields that are not to
+      be exported.
+
+      .. Note::
+
+         The default values in the "Don't export field" field are set in the
+         :ref:`ExportRemoveFields <exportremovefields-label>` system preference.
 
 .. _clear-patron-information-label:
 
