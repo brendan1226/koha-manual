@@ -1882,9 +1882,10 @@ the parts related to EDI or EDIFACT ordering to help those who are using EDI for
 
 EDI allows order files to be sent between vendors and Koha.  When the files are processed the order information is loaded directly into Koha.
 
-The full workflow is outlined below. 
+..
+ The full workflow is outlined below.
 
-|ediprocess|
+ |ediprocess|
 
 .. Note::
   
