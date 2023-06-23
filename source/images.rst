@@ -2688,7 +2688,6 @@
 .. |image33| image:: images/admin/globalprefs/CircAutocompl.png
 .. |image34| image:: images/admin/globalprefs/FilterBeforeOverdueReport.png
 .. |image35| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
-.. |image38| image:: images/admin/globalprefs/ExportRemoveFields.png
 .. |image39| image:: images/admin/globalprefs/ExportWithCsvProfile.png
 .. |image40| image:: images/admin/globalprefs/itemBarcodeFallbackSearch.png
 .. |image43| image:: images/admin/globalprefs/WaitingNotifyAtCheckin.png
