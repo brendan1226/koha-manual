@@ -5860,37 +5860,49 @@ To delete a fund,
 .. _budget-planning-label:
 
 Budget planning
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 When viewing the list of funds click the 'Planning' button and choose
 how you would like to plan to spend your budget.
 
-|image227|
+|planningpulldown|
 
-If you choose 'Plan by MONTHS' you will see the budgeted amount broken
-down by months:
+If you choose 'Plan by months' you will see the budgeted amount broken
+down by months.
 
-|image228|
+|planningbymonths|
 
-To hide some of the columns you can click the 'hide' link to the right
-(or below as in the screenshot above) the dates. To add more columns you
-can click the 'Show a column' link found below the 'Fund remaining'
-heading.
+On the left are filters that can be used to limit what is shown in the table.
 
-|image229|
+|planningfilters|
 
-From here you can plan your budget spending by manually entering values
+-  Select planning type: choose to plan by months, libraries, itemtypes, or any
+   authorized value category used as statistic 1 or 2 in the funds.
+
+-  Show my funds only: this will filter out funds of which you are not the owner.
+
+-  Show active funds only: this will filter out funds that have not been used
+   (no ordered amount).
+
+-  Show actual/estimated values: this will alter the table to show the ordered
+   amounts as well.
+
+To hide some of the columns, uncheck the boxes at the top of the table.
+
+From here, you can plan your budget spending by manually entering values
 or by clicking the 'Auto-fill row' button. If you choose to auto-fill
 the form the system will try to divide the amount accordingly, you may
 have to make some edits to split things more accurately.
 
-|image230|
+|autofill|
 
-Once your changes are made, click the 'Save' button. If you would like
-to export your data as a CSV file you can do so by entering a file name
-in the 'Output to a file named' field and clicking the 'Output' button.
+Once your changes are made, click the 'Save' button.
 
-|image231|
+To export your data as a CSV file, enter a file name in the
+'Output to a file named' field, in the 'Export' section on the left, and click
+the 'Submit' button.
+
+|planningcsv|
 
 .. _edi-accounts-label:
 

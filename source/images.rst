@@ -584,6 +584,9 @@
 
 .. ACQUISITION ADMINISTRATION
 
+.. |autofill| image:: images/admin/acquisitions/autofill.png
+        :alt: Table for planning fund spending by months, rows are funds, columns are the total amount for the fund, followed by a column for each month, and a column with the remaining amount in the fund. Each month was filled equally from the amount in the fund and the remaining amount is now 0.
+
 .. |budgetactions-addfund| image:: images/admin/acquisitions/budgetactions-addfund.png
         :alt: In the table of active budgets, the Actions button is open and the mouse cursor is on the Add fund option
 
@@ -658,6 +661,18 @@
 
 .. |nounreceivedorders| image:: images/admin/acquisitions/nounreceivedorders.png
         :alt: Message reading "There are no unreceived orders for this budget." with a link to go back.
+
+.. |planningbymonths| image:: images/admin/acquisitions/planningbymonths.png
+        :alt: Table for planning fund spending by months, rows are funds, columns are the total amount for the fund, followed by a column for each month, and a column with the remaining amount in the fund. Each row has two action buttons: Auto-fill row, and Clear.
+
+.. |planningcsv| image:: images/admin/acquisitions/planningcsv.png
+        :alt: The Export options for the budget planning, the fields are Output to a file named (set to Export by default), Into an application (set to CSV by default) and an unnamed field for the CSV separator (set to a comma by default).
+
+.. |planningfilters| image:: images/admin/acquisitions/planningfilters.png
+        :alt: Filtering options in the budget planning page. Options are planning type, show my funds only, show active funds only, and show actual/estimated values.
+
+.. |planningpulldown| image:: images/admin/acquisitions/planningpulldown.png
+        :alt: On the page for the list of funds in a budget, the Planning button is open and the options are: Plan by months, Plan by libraries, and Plan by item types
 
 .. |subfunds| image:: images/admin/acquisitions/subfunds.png
         :alt: List of funds in a budget, there are two funds, AV and PRINT; AV has three subfunds: DVD, AUDIOBOOK, and MUSIC; PRINT has two subfunds: PRINT-ADULT and PRINT-CHILD
@@ -2840,11 +2855,6 @@
 .. |image209| image:: images/admin/cataloging/newmatchrule.png
 .. |image210| image:: images/admin/cataloging/samplematchrule.png
 .. |image211| image:: images/admin/cataloging/removematchcheck.png
-.. |image227| image:: images/admin/acquisitions/planningpulldown.png
-.. |image228| image:: images/admin/acquisitions/planningbymonths.png
-.. |image229| image:: images/admin/acquisitions/addplanningcol.png
-.. |image230| image:: images/admin/acquisitions/autofill.png
-.. |image231| image:: images/admin/acquisitions/planningcsv.png
 .. |image232| image:: images/admin/additional/z39list.png
 .. |image233| image:: images/admin/additional/newz39.png
 .. |image234| image:: images/admin/additional/newsru.png
@@ -2852,7 +2862,6 @@
 .. |image236| image:: images/admin/additional/didyoumeandrag.png
 .. |image237| image:: images/admin/additional/didyoumeanopacexplode.png
 .. |image238| image:: images/admin/additional/didyoumeanopacauth.png
-
 .. |image248| image:: images/tools/patronlists/addpatrontolist.png
 .. |image255| image:: images/tools/importpatrons/importpatrons.png
 .. |image256| image:: images/tools/importpatrons/patronmatch.png
