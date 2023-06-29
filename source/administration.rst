@@ -5308,11 +5308,11 @@ currency.
 .. _budgets-label:
 
 Budgets
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Budgets are used for tracking accounting values related to acquisitions.
+Budgets are used for tracking accounting values related to :ref:`acquisitions <acquisitions-label>`.
 For example you could create a budget for the current year (ex. 2015)
-and then break that into :ref:`Funds <Funds-label>` for different areas of the
+and then break that into :ref:`funds <Funds-label>` for different areas of the
 library (ex. Books, Audio, etc).
 
 -  *Get there:* More > Administration > Acquisitions > Budgets
@@ -5320,91 +5320,168 @@ library (ex. Books, Audio, etc).
 When visiting the main budget administration you will see two tabs, one
 for active and one for inactive budgets.
 
-|image214|
+|budgetslist|
 
 .. _adding-budgets-label:
 
 Adding budgets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Budgets can either be created :ref:`from scratch <add-a-new-budget-label>`, by
-:ref:`duplicating the previous year's budget <duplicate-a-budget-label>` or by
-:ref:`closing a previous year's budget <close-a-budget-label>`.
+Budgets can either be created :ref:`from scratch <add-a-new-budget-label>` or by
+:ref:`duplicating the previous year's budget <duplicate-a-budget-label>`.
 
 .. _add-a-new-budget-label:
 
-Add a new budget
-''''''''''''''''''''''''''''''''''''
+Adding a new budget
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If you haven't used Koha before for acquisitions then you'll need to
-start fresh with a new budget. To add a new budget click the 'New
-budget' button.
+If you haven't used Koha before for acquisitions, you'll need to
+start fresh with a new budget.
 
-|image215|
+To add a new budget,
 
--  Choose the time period this budget is for, whether it's an academic
-   year, a fiscal year, a quarter, etc.
+-  Click the 'New budget' button.
 
--  The description should be something that will help you identify the
-   budget when ordering
+   |newbudgetform|
 
--  In the amount box do not use any symbols, simply enter the amount of
-   the budget with numbers and decimals.
+-  Fill out the form:
 
--  Marking a budget active makes it usable when placing orders in the
-   acquisitions module, even if the order is placed after the budget end
-   date. This will allow you to record orders that were places in a
-   previous budget period.
+   -  Start date (mandatory): choose the starting date for the time period this
+      budget is for. This can be the start of the calendar year, fiscal year,
+      academic year, quarter, etc.
 
--  Locking a budget means that funds will not be able to be modified by
-   librarians
+   -  End date (mandatory): choose the ending date for the time period this
+      budget is for.
 
-Once you have made your edits, click the 'Save changes' button. You will
-be brought to a list of your existing budgets.
+   -  Description (mandatory): enter a description for this budget. The
+      description should be something that will help you identify the budget
+      when ordering.
 
-|image216|
+   -  Total amount: enter the amount for the budget. Do not use any symbols,
+      simply enter the amount of the budget with numbers and decimals.
+
+   -  Make budget active: marking a budget as active makes it usable when
+      placing orders in the :ref:`acquisitions module <acquisitions-label>`,
+      even if the order is placed after the budget end date. This will allow
+      you to record orders that were placed in a previous budget period.
+
+   -  Lock budget: locking a budget means that funds will not be modifiable by
+      staff.
+
+-  Click 'Save'.
+
+You will be brought back to the list of existing budgets.
+
+Proceed to :ref:`add funds <add-a-fund-label>` to the budget.
 
 .. _duplicate-a-budget-label:
 
-Duplicate a budget
-'''''''''''''''''''''''''''''''''''''''''
+Duplicating a budget
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-To duplicate a budget from a previous year, click on the link for the
-budget name from the list of budgets
+At the end of the year, or the end of your budget period, you can duplicate the
+current budget. This will also duplicate all funds, so you don't have to start
+from scratch each year or period.
 
-|image217|
+To duplicate a budget,
 
-On the screen listing the budget breakdown click the 'Edit' button at the
-top and choose to 'Duplicate budget'
+-  From the list of budgets, click the 'Actions' button on the right.
 
-|image218|
+   |budgetslist|
 
-You can also click the 'Actions' button to the right of the budget and
-choose 'Duplicate'.
+-  Choose 'Duplicate'.
 
-|image1208|
+   |budgetactions-duplicate|
 
-In both cases you will be presented with a form where you simply need to
-enter the new start and end date and save the budget.
+Alternatively,
 
-|image219|
+-  From the list of budgets, click on the budget name.
 
-Check the box for 'Mark the original budget as inactive' if the original
-budget should no longer be used.
+   |budgetslist|
 
-Check the box for 'Set all funds to zero' if you wish the new budget to
-contain all the same fund structures as the previous budget but no
-allocations until you manually enter an amount in the fund.
+-  On the screen listing the budget breakdown, click the 'Edit' button at the
+   top and choose to 'Duplicate budget'.
 
-This will not only duplicate your budget, but all of the funds
+   |duplicatebudget|
+
+-  In both cases, you will be presented with a form to duplicate the budget.
+
+   |duplicatebudgetform|
+
+   -  Start date (mandatory): choose the starting date for the time period this
+      new budget is for.
+
+   -  End date (mandatory): choose the ending date for the time period this
+      budget is for.
+
+   -  Description (mandatory): enter a description for this new budget.
+
+   -  Change amounts by: by default, the total amount from the duplicated budget
+      and the original amounts for each fund will be used. However, if needed,
+      you can indicate to change the amounts by a percentage, that can be
+      positive or negative. For example, if your new budget was increase by 2%,
+      enter 2. Inversely, if your new budget was decreased by 2%, enter -2.
+
+   -  If amounts changed, round to a multiple of: if you entered a value in
+      'Change amounts by', Koha will calculate the amounts automatically. You
+      can force it to round down the amounts. For example, entering '100', will
+      round down the amounts to the hundreds (5542 will become 5500).
+
+   -  Mark the original budget as inactive: check this box if the original
+      budget should no longer be used, effective immediately. You can always
+      :ref:`edit the budget <edit-budget-label>` later to make it inactive.
+
+   -  Set all funds to zero: check this box if you wish the new budget to
+      contain all the same fund structures as the previous budget but no
+      allocations until you manually enter an amount in the fund.
+
+This will not only duplicate the budget, but all of the funds
 associated with that budget so that you can reuse budgets and funds from
-year to year and so that you can move unreceived orders and if desired
-unspent funds from a previous budget to the new budget.
+year to year.
+
+When the time comes, you can
+:ref:`close the previous budget <close-a-budget-label>` to move unreceived
+orders, and, if desired, unspent funds to the new budget.
+
+.. _edit-budget-label:
+
+Editing a budget
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You can edit existing budgets to make them inactive or lock them to prevent
+fund changes, for example.
+
+To edit a budget,
+
+-  From the list of budgets, click the 'Actions' button on the right.
+
+   |budgetslist|
+
+-  Choose 'Edit'.
+
+   |budgetactions-edit|
+
+Alternatively,
+
+-  From the list of budgets, click on the budget name.
+
+   |budgetslist|
+
+-  On the screen listing the budget breakdown, click the 'Edit' button at the
+   top and choose to 'Edit budget'
+
+   |editbudget|
+
+-  In both cases, you will be presented with a form to duplicate the budget.
+
+-  Make your changes (see the field descriptions above).
+
+-  Click 'Save'.
 
 .. _close-a-budget-label:
 
-Close a budget
-'''''''''''''''''''''''''''''''''
+Closing a budget
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Close a budget to move or roll over unreceived orders and if desired
 unspent funds from a previous budget to a new budget. Before closing
@@ -5412,35 +5489,47 @@ your budget you might want to :ref:`duplicate the previous year's
 budget <duplicate-a-budget-label>` so that you have somewhere for the
 unreceived orders to roll to.
 
-Find the previous budget with unreceived orders on the Active budgets or
-the Inactive budgets tab and select 'Close' under 'Actions'.
+To close a budget,
 
-    |image1209|
+-  From the list of budgets, click the 'Actions' button on the right.
 
-    **Note**
+   |budgetslist|
 
-    In order for the unreceived orders to be automatically moved to the
-    new budget, the fund structures in the previous budget must exist in
-    the new budget. Budgets without unreceived orders cannot be closed.
+-  Choose 'Close'
 
-When you select 'Close' you will be presented with a form.
+   |budgetactions-close|
 
-    |image1210|
+    .. Note::
 
-Use the 'Select a budget' drop down to choose the new budget for the
-unreceived orders.
+       Budgets without unreceived orders cannot be closed.
 
-Check the box for 'Move remaining unspent funds' to move the unspent
-amounts from the funds of the budget being closed to the selected
-budget.
+       |nounreceivedorders|
 
-Once you have made your choices, click the 'Move unreceived orders'
-button. You will be presented with a dialog box that says 'You have
+-  Fill out the form.
+
+   |closebudgetoptions|
+
+   -  Select a budget: choose the new budget for the unreceived orders from the
+      dropdown.
+
+      .. Note::
+
+         In order for the unreceived orders to be automatically moved to the
+         new budget, the fund structures in the previous budget must exist in
+         the new budget.
+
+   -  Move remaining unspent funds: check this box to move the unspent
+      amounts from the funds of the budget being closed to the selected
+      budget.
+
+-  Click the 'Move unreceived orders' button.
+
+You will be presented with a dialog box that says 'You have
 chosen to move all unreceived orders from 'Budget X' to 'Budget Y'. This
 action cannot be reversed. Do you wish to continue?' Budget X is the
 budget to be closed and Budget Y is the selected budget.
 
-    |image1211|
+|closewarning|
 
 If everything seems correct click 'OK' and the unreceived orders and, if
 selected, unspent funds will be moved.
@@ -5452,80 +5541,235 @@ there was a problem. For example, if the new budget does not contain a
 fund with the same name as the previous budget, the order will not be
 moved.
 
-|image220|
+|closereport|
+
+.. _delete-budget-label:
+
+Deleting a budget
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+In order to delete a budget, it must not have funds. Start by
+:ref:`deleting the funds <delete-fund-label>`.
+
+.. Warning::
+
+   **This cannot be undone.** Make sure you are certain this budget needs to be
+   deleted. You can :ref:`make it inactive <edit-budget-label>` or
+   :ref:`close it <close-a-budget-label>`, instead.
+
+To delete a budget,
+
+-  From the list of budgets, click the 'Actions' button on the right.
+
+   |budgetslist|
+
+-  Choose 'Delete'.
+
+   |budgetactions-delete|
+
+-  Click 'Yes, delete'.
+
+   |deletebudgetwarning|
 
 .. _funds-label:
 
 Funds
-~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Funds are divisions of a budget. For example you could have a budget for the
+current year (ex. 2015) and then break that into funds for different areas of
+the library (ex. Books, Audio, etc).
 
 -  *Get there:* More > Administration > Acquisitions > Funds
 
 .. _add-a-fund-label:
 
-Add a fund
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding a fund to a budget
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-A fund is added to a budget.
+A fund is added to a budget. Make sure to
+:ref:`add a budget <adding-budgets-label>` before adding funds.
 
-    **Important**
+.. Note::
 
-    A :ref:`budget <adding-budgets-label>` must be defined before a fund can be
-    created.
+   If a budget is locked, it will not be possible to add funds.
 
-To add a new fund click the 'New' button and then choose which budget you
-would like to add the fund to.
+To add a new fund,
 
-|image221|
+-  From the list of budgets, click the 'Actions' button on the right.
 
-In the form that appears you want to enter the basics about your fund.
+   |budgetslist|
 
-|image222|
+-  Choose 'Add fund'.
 
-The three first fields are required, the rest are optional
+   |budgetactions-addfund|
 
--  Fund code is a unique identifier for your fund
+Alternatively,
 
--  The fund name should be something that librarians will understand
+-  From the list of budgets, click on the budget name.
 
--  Amount should be entered with only numbers and decimals, no other
-   characters
+   |budgetslist|
 
--  Warning at (%) or Warning at (amount) can be filled in to make Koha
-   warn you before you spend a certain percentage or amount of your
-   budget. This will prevent you from overspending.
+-  On the screen listing the budget breakdown, click the 'New' button at the
+   top and choose the 'New fund for...' option.
 
--  You can choose to assign this fund to a librarian. Doing so will make
-   it so that only that librarian can make changes to the fund
+   |newfund|
 
--  Choose which library will be using this fund
+-  In both cases, you will be presented with a form to create the new fund.
 
--  You can restrict who can order from this fund by choosing either the
-   'owner', 'owner and users' or 'owner, users and library' from the
-   'Restrict access to' menu
+   |newfundform|
 
-   |image223|
+   -  Fund code (mandatory): enter a unique identifier for your fund.
 
-   -  **Important**
+   -  Fund name (mandatory): enter a name for the fund. This should be something
+      that staff will understand, as this is what will be displayed when ordering.
 
-          Without an owner, the access restriction will be ignored, be
-          sure to enter an owner as well as choose a restriction
+   -  Amount (mandatory): enter the amount with only numbers and decimals, no
+      other characters.
 
--  Notes are simply for any descriptive notes you might want to add so
-   that librarians know when to use this fund
+   -  Warning at (%): enter a percentage value to have Koha warn you when you
+      have spent this percentage of the fund, to prevent overspending. For
+      example, if you enter 90%, Koha will warn you for each order after 90%
+      of the fund is spent.
 
--  Planning categories are used for statistical purposes. If you will be
-   using the Asort1 and/or Asort2 authorized values lists to track your orders
-   you need to select them when setting up the fund.  Select the Asort1/Asort2
-   option from the dropdown lists for the Statistical 1 done on: and
-   Statistical 2 done on: fields.
+   -  Warning at (amount): same as above but for a specific amount of money
+      spent. For example, if you enter 5000, Koha will warn you for each order
+      after 5000 is spent in the fund.
 
--  To learn more about planning categories, check out the :ref:`Planning category FAQ <faq-planning-categories-label>`.
+   -  Owner: you can choose to assign this fund to a staff member.
 
-When complete, click 'Submit' and you will be brought to a list of all
-of the funds for the budget.
+      -  Click 'Select owner'.
 
-|image224|
+      -  Search for the staff member in the patron search form.
+
+         .. Note::
+
+            Only staff with superlibrarian or acquisitions permissions (or
+            budget_modify permission if granular permissions are enabled) are
+            returned in the search results.
+
+      -  Click 'Select' to the right of the staff member's result.
+
+      .. Note::
+
+         A fund can only have one owner.
+
+      .. Note::
+
+         In order to limit the use of this fund to the owner, you must choose
+         either 'Owner', 'Owner and users' or 'Owner, users and library' in the
+         'Restrict access to' field below. Otherwise, adding users will not
+         have any restricting effect. 
+
+      .. Note::
+
+         Staff members with the order\_manage\_all
+         :ref:`permission <patron-permissions-defined-label>` will be able to
+         use funds regardless of restrictions.
+
+         Make sure your staff doesn't have that permission if you want to
+         restrict access to funds. 
+
+   -  Users: you can also add users who will be able to spend in that fund.
+
+      .. Note::
+
+         In order to limit the use of this fund to the users, you must choose
+         either 'Owner and users' or 'Owner, users and library' in the
+         'Restrict access to' field below. Otherwise, adding users will not
+         have any restricting effect.
+
+      .. Note::
+
+         Staff members with the order\_manage\_all
+         :ref:`permission <patron-permissions-defined-label>` will be able to
+         use funds regardless of restrictions.
+
+         Make sure your staff doesn't have that permission if you want to
+         restrict access to funds.
+
+      -  Click 'Add users'
+
+      -  Search for the staff member in the patron search form.
+
+         .. Note::
+
+            Only staff with superlibrarian or acquisitions permissions (or
+            budget_modify permission if granular permissions are enabled) are
+            returned in the search results.
+
+      -  Click 'Add' to the right of the staff member's result.
+
+      .. Note::
+
+         You can add as many users as you need.
+
+      -  Click 'Close' once all the users have been added.
+
+   -  Library: If this fund is for a specific library, choose it here.
+
+      .. Note::
+
+         In order to limit the use of this fund to the library, you must choose
+         'Owner, users and library' in the 'Restrict access to' field below.
+         Otherwise, choosing a library will not have any restricting effect.
+
+      .. Note::
+
+         Staff members with the order\_manage\_all
+         :ref:`permission <patron-permissions-defined-label>` will be able to
+         use funds regardless of restrictions.
+
+         Make sure your staff doesn't have that permission if you want to
+         restrict access to funds.
+
+   -  Restrict access to: you can restrict who can order from this fund by
+      choosing either the 'owner', 'owner and users' or 'owner, users and
+      library'.
+
+      .. Warning::
+
+         Without an owner, the access restriction will be ignored, be
+         sure to enter an owner as well as choose a restriction.
+
+      .. Note::
+
+         Staff members with the order\_manage\_all
+         :ref:`permission <patron-permissions-defined-label>` will be able to
+         use funds regardless of restrictions.
+
+         Make sure your staff doesn't have that permission if you want to
+         restrict access to funds.
+
+   -  Notes: any descriptive notes about this fund.
+
+      .. Note::
+
+         Notes will only appear on this screen (when editing the fund).
+
+   -  Statistic 1 done on: this is used for statistical purposes. Choose an
+      :ref:`authorized value category <authorized-values-label>` from which to
+      choose values when placing orders using this fund. You will then be able
+      to :ref:`plan spending <budget-planning-label>` and
+      :ref:`report <reports-label>` on spending according to those categories.
+      The default authorized value category Asort1 is created specifically for
+      this purpose, but you can use any authorized value category in this field
+      (CCODE for example to plan spending according to collections).
+
+   -  Statistic 2 done on: same as above, for a second statistical category. The
+      default authorized value category Asort2 is created specifically for this
+      purpose, but you can use any authorized value category.
+
+      .. Note::
+
+      To learn more about planning categories, check out the
+      :ref:`Planning category FAQ <faq-planning-categories-label>`.
+
+-  Click 'Submit'.
+
+You will be brought to a list of all of the funds for the budget.
+
+|fundlist|
 
 The monetary columns in the fund table break down as follows:
 
@@ -5549,19 +5793,47 @@ The monetary columns in the fund table break down as follows:
 7. Total available is 1 - 3
 
 To the right of each fund you will find the 'Actions' button under which
-you will find the 'Edit,' 'Delete,' and 'Add child fund' options.
+you will find the 'Edit,' 'Delete,' and 'Add sub fund' options.
 
-|image225|
+|fundactions|
 
-A child fund simply a sub-fund of the fund listed. An example would be
+A sub fund is a more granular division of the fund. An example would be
 to have a fund for 'Fiction' and under that have a fund for 'New
 releases' and a fund for 'Science Fiction.' It is an optional way to
 further organize your finances.
 
-Funds with children will show with a small arrow to the left. Clicking
-that will show you the children funds.
+Funds with sub funds will show with a small arrow to the left. Clicking
+that will show you the sub funds.
 
-|image226|
+|subfunds|
+
+.. _delete-fund-label:
+
+Deleting funds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+It is possible to delete funds, if necessary.
+
+.. Warning::
+
+   Deleting a fund in which there are orders will delete those orders. Only
+   delete funds if you are certain it needs to be deleted. **It is not possible
+   to undo this.**
+
+To delete a fund,
+
+-  From the list of all funds, or from the list of funds of a specific budget,
+   click the 'Actions' button on the right.
+
+   |fundlist|
+
+-  Choose 'Delete'.
+
+   |fundactions-delete|
+
+-  Click 'Yes, delete this fund' in the warning message.
+
+   |deletefundwarning|
 
 .. _budget-planning-label:
 

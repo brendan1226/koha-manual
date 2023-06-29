@@ -584,14 +584,80 @@
 
 .. ACQUISITION ADMINISTRATION
 
+.. |budgetactions-addfund| image:: images/admin/acquisitions/budgetactions-addfund.png
+        :alt: In the table of active budgets, the Actions button is open and the mouse cursor is on the Add fund option
+
+.. |budgetactions-close| image:: images/admin/acquisitions/budgetactions-close.png
+        :alt: In the table of active budgets, the Actions button is open and the mouse cursor is on the Close option
+
+.. |budgetactions-delete| image:: images/admin/acquisitions/budgetactions-delete.png
+        :alt: In the table of active budgets, the Actions button is open and the mouse cursor is on the Delete option
+
+.. |budgetactions-duplicate| image:: images/admin/acquisitions/budgetactions-duplicate.png
+        :alt: In the table of active budgets, the Actions button is open and the mouse cursor is on the Duplicate option
+
+.. |budgetactions-edit| image:: images/admin/acquisitions/budgetactions-edit.png
+        :alt: In the table of active budgets, the Actions button is open and the mouse cursor is on the Edit option
+
+.. |budgetslist| image:: images/admin/acquisitions/budgetslist.png
+        :alt: Main page of bugdet administration, New budget button at the top, followed by two tabs, one for active budgets and the other for inactive budgets, the active budgets tab is selected and showing a table with budget information (budget name, start date, end date, and amount)
+
+.. |closebudgetoptions| image:: images/admin/acquisitions/closebudgetoptions.png
+        :alt: Form to close a budget, showing the number of unreceived orders in each fund, a dropdown menu to choose the budget where to move the unreceived orders, and the option to also move unspent amounts
+
+.. |closereport| image:: images/admin/acquisitions/closereport.png
+        :alt: Close budget report showing order numbers and 'Moved!' for each order in each fund
+
+.. |closewarning| image:: images/admin/acquisitions/closewarning.png
+        :alt: Warning message reading "You have chosen to move all unreceived orders from '2023' to '2024'. This action cannot be reversed. Do you wish to continue?"
+
 .. |currencies| image:: images/admin/acquisitions/currencies.png
         :alt: Table of currently defined currencies
+
+.. |deletebudgetwarning| image:: images/admin/acquisitions/deletebudgetwarning.png
+        :alt: Warning reading "Delete budget '2024'?", the options are "Yes, delete" and "No, do not delete"
+
+.. |deletefundwarning| image:: images/admin/acquisitions/deletefundwarning.png
+        :alt: Warning reading "Delete fund Audiovisual material? If you delete this fund, all orders linked to this fund will be deleted! Fund amount:	400,000.00", options are "Yes, delete this fund" and "No, do not delete"
+
+.. |duplicatebudget| image:: images/admin/acquisitions/duplicatebudget.png
+        :alt: The budget's fund details page, the Edit button is open and the mouse cursor is on the Duplicate budget option
+
+.. |duplicatebudgetform| image:: images/admin/acquisitions/duplicatebudgetform.png
+        :alt: Form to duplicate a budget
+
+.. |editbudget| image:: images/admin/acquisitions/editbudget.png
+        :alt: The budget's fund details page, the Edit button is open and the mouse cursor is on the Edit budget option
+
+.. |fundactions| image:: images/admin/acquisitions/fundactions.png
+        :alt: In the table of funds for a budget, the Actions button is open, options are Edit, Delete, and Add sub fund
+
+.. |fundactions-delete| image:: images/admin/acquisitions/fundactions-delete.png
+        :alt: In the table of funds for a budget, the Actions button is open and the mouse cursor is on the Delete option
+
+.. |fundlist| image:: images/admin/acquisitions/fundlist.png
+        :alt: List of funds in a budget
+
+.. |newbudgetform| image:: images/admin/acquisitions/newbudgetform.png
+        :alt: Form to add a new budget
 
 .. |newcurrency| image:: images/admin/acquisitions/newcurrency.png
         :alt: Form to add a new currency
 
+.. |newfund| image:: images/admin/acquisitions/newfund.png
+        :alt: The budget's fund details page, the New button is open and the mouse cursor is on the New fund option
+
+.. |newfundform| image:: images/admin/acquisitions/newfundform.png
+        :alt: Form to add a new fund
+
 .. |nocurrency| image:: images/admin/acquisitions/nocurrency.png
         :alt: Warning message reading "No active currency is defined. Please edit one currency and mark it as active."
+
+.. |nounreceivedorders| image:: images/admin/acquisitions/nounreceivedorders.png
+        :alt: Message reading "There are no unreceived orders for this budget." with a link to go back.
+
+.. |subfunds| image:: images/admin/acquisitions/subfunds.png
+        :alt: List of funds in a budget, there are two funds, AV and PRINT; AV has three subfunds: DVD, AUDIOBOOK, and MUSIC; PRINT has two subfunds: PRINT-ADULT and PRINT-CHILD
 
 .. SYSTEM PREFERENCES
 
@@ -2771,19 +2837,6 @@
 .. |image209| image:: images/admin/cataloging/newmatchrule.png
 .. |image210| image:: images/admin/cataloging/samplematchrule.png
 .. |image211| image:: images/admin/cataloging/removematchcheck.png
-.. |image214| image:: images/admin/acquisitions/budgetslist.png
-.. |image215| image:: images/admin/acquisitions/newbudgetform.png
-.. |image216| image:: images/admin/acquisitions/budgetslist.png
-.. |image217| image:: images/admin/acquisitions/budgetslist.png
-.. |image218| image:: images/admin/acquisitions/duplicatebudget.png
-.. |image219| image:: images/admin/acquisitions/duplicatestartend.png
-.. |image220| image:: images/admin/acquisitions/closereport.png
-.. |image221| image:: images/admin/acquisitions/newfund.png
-.. |image222| image:: images/admin/acquisitions/newfundform.png
-.. |image223| image:: images/admin/acquisitions/restrictfund.png
-.. |image224| image:: images/admin/acquisitions/fundlist.png
-.. |image225| image:: images/admin/acquisitions/fundactions.png
-.. |image226| image:: images/admin/acquisitions/childfunds.png
 .. |image227| image:: images/admin/acquisitions/planningpulldown.png
 .. |image228| image:: images/admin/acquisitions/planningbymonths.png
 .. |image229| image:: images/admin/acquisitions/addplanningcol.png
@@ -3282,10 +3335,6 @@
 .. |image1205| image:: images/admin/cataloging/itemsearchfields.png
 .. |image1206| image:: images/admin/cataloging/additemsearchfields.png
 .. |image1207| image:: images/admin/cataloging/customsearch.png
-.. |image1208| image:: images/admin/acquisitions/duplicateaction.png
-.. |image1209| image:: images/admin/acquisitions/closebudget.png
-.. |image1210| image:: images/admin/acquisitions/closebudgetoptions.png
-.. |image1211| image:: images/admin/acquisitions/closewarning.png
 .. |image1212| image:: images/admin/acquisitions/newedi.png
 .. |image1213| image:: images/admin/additional/alerts.png
 .. |image1214| image:: images/admin/additional/editalert.png
