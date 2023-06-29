@@ -632,6 +632,9 @@
 .. |fundactions| image:: images/admin/acquisitions/fundactions.png
         :alt: In the table of funds for a budget, the Actions button is open, options are Edit, Delete, and Add sub fund
 
+.. |fundactions-addsubfund| image:: images/admin/acquisitions/fundactions-addsubfund.png
+        :alt: In the table of all funds, the Actions button is open and the mouse cursor is on the Add sub fund option
+
 .. |fundactions-delete| image:: images/admin/acquisitions/fundactions-delete.png
         :alt: In the table of funds for a budget, the Actions button is open and the mouse cursor is on the Delete option
 

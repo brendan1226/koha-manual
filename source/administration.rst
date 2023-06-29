@@ -5797,10 +5797,32 @@ you will find the 'Edit,' 'Delete,' and 'Add sub fund' options.
 
 |fundactions|
 
+.. _add-sub-fund-label:
+
+Adding a sub fund
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 A sub fund is a more granular division of the fund. An example would be
 to have a fund for 'Fiction' and under that have a fund for 'New
 releases' and a fund for 'Science Fiction.' It is an optional way to
 further organize your finances.
+
+To add a sub fund to a fund,
+
+-  From the list of all funds, or from the list of funds of a specific budget,
+   click the 'Actions' button on the right.
+
+   |fundlist|
+
+-  Choose 'Add sub fund'.
+
+   |fundactions-addsubfund|
+
+-  Fill out the new sub fund form. Fields are the same as for
+   :ref:`adding a new fund <add-a-fund-label>`. The only difference is that the
+   form will state the 'parent' fund.
+
+-  Click 'Submit'.
 
 Funds with sub funds will show with a small arrow to the left. Clicking
 that will show you the sub funds.
