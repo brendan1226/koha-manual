@@ -5365,8 +5365,11 @@ To add a new budget,
       even if the order is placed after the budget end date. This will allow
       you to record orders that were placed in a previous budget period.
 
-   -  Lock budget: locking a budget means that funds will not be modifiable by
-      staff.
+   -  Lock budget: locking a budget means that you will not be able to
+      :ref:`add funds <add-a-fund-label>` or
+      :ref:`add sub funds <add-sub-fund-label>` to this budget, and you will
+      not be able to :ref:`plan spending <budget-planning-label>`. Lock the
+      budget once it is set as you wish.
 
 -  Click 'Save'.
 
@@ -5807,6 +5810,10 @@ to have a fund for 'Fiction' and under that have a fund for 'New
 releases' and a fund for 'Science Fiction.' It is an optional way to
 further organize your finances.
 
+.. Note::
+
+   If a budget is locked, it will not be possible to add sub funds.
+
 To add a sub fund to a fund,
 
 -  From the list of all funds, or from the list of funds of a specific budget,
@@ -5897,6 +5904,10 @@ have to make some edits to split things more accurately.
 |autofill|
 
 Once your changes are made, click the 'Save' button.
+
+.. Note::
+
+   If a budget is locked, it will not be possible to edit the values.
 
 To export your data as a CSV file, enter a file name in the
 'Output to a file named' field, in the 'Export' section on the left, and click
