@@ -591,7 +591,7 @@
         :alt: Form to add a new currency
 
 .. |nocurrency| image:: images/admin/acquisitions/nocurrency.png
-        :alt: Warning message reading "No active currency is defined Please edit one currency and mark it as active."
+        :alt: Warning message reading "No active currency is defined. Please edit one currency and mark it as active."
 
 .. SYSTEM PREFERENCES
 
