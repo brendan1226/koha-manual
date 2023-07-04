@@ -331,7 +331,7 @@ To export checkouts this way,
 
       -  CSV: this will export a CSV file of checked out titles. When this
          option is selected, a new dropdown menu will appear to choose a
-         :ref:`CSV profiles <csv-profiles-label>`.
+         :ref:`CSV profile <csv-profiles-label>`.
 
    -  Export bundle contents: if the patron checked out a
       :ref:`bundle <bundles-circulation-label>`, this option will export the
