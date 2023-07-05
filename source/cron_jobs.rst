@@ -37,9 +37,23 @@ commonly-used cron jobs.
 Cron jobs
 -------------------------
 
-The locations below assume a development install which puts the crons in misc/,
-if you have a standard install you may want to look in bin/ for these
-files if you cannot find them in misc/
+The locations in the documentation assume a development install where files are
+found in misc/ relative to the git root checkout. If you have installed using
+Debian packages or the standard install from source, you will want to look for
+files in /usr/share/koha/bin/.
+
+Other locations are possible with other installation methods. You can perform a
+simple find search if they are not located in these directories.
+
+.. Note::
+
+   For anyone with shell access using Debian packages, the following command is
+   an easy way to find files installed by a Debian package:
+
+   ``dpkg -L koha-common``
+
+   This provides a comprehensive listing of the files installed by the
+   koha-common package. You can then easily find the file from there.
 
 .. _cron-daily-backup-label:
 
