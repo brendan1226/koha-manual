@@ -5419,7 +5419,7 @@ Alternatively,
    -  Change amounts by: by default, the total amount from the duplicated budget
       and the original amounts for each fund will be used. However, if needed,
       you can indicate to change the amounts by a percentage, that can be
-      positive or negative. For example, if your new budget was increase by 2%,
+      positive or negative. For example, if your new budget was increased by 2%,
       enter 2. Inversely, if your new budget was decreased by 2%, enter -2.
 
    -  If amounts changed, round to a multiple of: if you entered a value in
