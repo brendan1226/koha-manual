@@ -1179,6 +1179,44 @@ Requires: :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
 
 Frequency: nightly
 
+
+    **PARAMETERS**
+
+       -  --man    Prints the manual page and exits.
+
+       -   -v      Verbose. Without this flag set, only fatal errors are reported.
+
+       -   -n      Do not send any email. Membership expiry notices that would have
+                   been sent to the patrons are printed to standard out.
+
+       -   -c      Confirm flag: Add this option. The script will only print a
+                   usage statement otherwise.
+
+       -   -branch Optional branchcode to restrict the cronjob to that branch.
+
+       -   -before Optional parameter to extend the selection with a number of days
+                   BEFORE the date set by the preference.
+
+       -   -after  Optional parameter to extend the selection with a number of days
+                   AFTER the date set by the preference.
+
+             e.g. --before 100 --after 100 will notify patrons who have accounts expiring within a date range
+                    of 100 days before and 100 days after the preference.
+
+
+       -   -where  Use this option to specify a condition. Add "me" (alias) followed by the column name from
+                   the borrowers table.
+
+             e.g. --where="me.categorycode !='YA'" will notify patrons from categories other than 'YA'
+
+                  --where="me.categorycode = 'S'"   will notify patrons from the category 'S' only
+
+                  --where 'me.lastseen IS NOT NULL' will only notify patrons who have been seen.
+
+       -   -letter Optional parameter to use another notice than the default:
+               MEMBERSHIP\_EXPIRY
+
+
 .. _cron-in-processing/book-cart-label:
 
 In processing/book cart
