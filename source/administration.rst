@@ -3793,6 +3793,8 @@ constraints and Other options.
 
          -  <<DD>> - the current day of month, 2 digits
 
+         -  <<YY>> - the current year, 2 digits
+
          -  <<YYYY>> - the current year, 4 digits
 
          -  <<USER>> - the username of the currently logged in user
