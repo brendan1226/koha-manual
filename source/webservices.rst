@@ -285,10 +285,9 @@ this:
 ILS-DI
 ------
 
-As of writing, the self documenting ILS-DI is the most complete interface and
-after it has been enabled as described in the
+As of writing, the self documenting ILS-DI is the most complete interface. After it has been enabled as described in the
 :ref:`ILS-DI system preferences <webservices-ils-di-system-preferences-label>`
-section. The documentation should be available at
+section, the documentation should be available at
 https://YOURKOHACATALOG/cgi-bin/koha/ilsdi.pl
 
 .. _json-reports-services-label:
