@@ -294,7 +294,7 @@ UNIMARCAuthorityField100
 Default: afrey50 ba0
 
 Asks: Use the following text for the contents of UNIMARC authority field
-100 position (fixed length data elements).
+100 position 08-35 (fixed length data elements).
 
     **Important**
 

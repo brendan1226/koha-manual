@@ -1112,7 +1112,7 @@ are the possible actions for each?
 
 -  RECALLS
 
-   -  Records changed to recalls
+   -  Records changes to recalls
 
    -  Possible actions
 
