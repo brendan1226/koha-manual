@@ -688,6 +688,9 @@
 .. |advancedMARCeditor-dontshow| image:: images/admin/globalprefs/advancedMARCeditor-dontshow.png
         :alt: The basic editor in cataloging, only the field numbers and subfield codes are shown next to the fields and subfields.
 
+.. |alphabetpatronbrowse| image:: images/admin/globalprefs/alphabet.png
+       :alt: On the Patrons module homepage, the alphabet is displayed next to the next "Browse by last name".
+
 .. |AuthDisplayHierarchy| image:: images/admin/globalprefs/AuthDisplayHierarchy.png
         :alt: In the authority record detail page in the staff interface, the broader and narrower terms are displayed in a tree
 
@@ -768,6 +771,9 @@
 
 .. |OpacFavicon| image:: images/admin/globalprefs/OpacFavicon.png
         :alt: A browser tab opened to the OPAC's main page, there is the little 'K' favicon followed by the page title 'Koha online catalog'
+
+.. |opaclanguagesdisplayfooter| image:: images/admin/globalprefs/opaclanguagesdisplay.png
+        :alt: Language selector in the footer of the Opac, with text: "Languages: English Español Français".
 
 .. |OpacNewsLibrarySelect| image:: images/admin/globalprefs/OpacNewsLibrarySelect.png
         :alt: A dropdown menu labeled 'Display news for' allows the OPAC user to choose which library for which to see news
@@ -2786,8 +2792,6 @@
 .. |image56| image:: images/admin/globalprefs/novelistside.png
 .. |image57| image:: images/admin/globalprefs/Overdrive.png
 .. |image59| image:: images/admin/globalprefs/TagsInputOnDetail.png
-.. |image60| image:: images/admin/globalprefs/alphabet.png
-.. |image61| image:: images/admin/globalprefs/opaclanguagesdisplay.png
 .. |image63| image:: images/admin/globalprefs/hidelostitems.png
 .. |image64| image:: images/admin/globalprefs/LibraryName.png
 .. |image67| image:: images/admin/globalprefs/OPACBaseURL.png
