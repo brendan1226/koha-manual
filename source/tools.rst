@@ -2605,7 +2605,7 @@ receipt:
 
    -  Library: choose the library for which this news item will be shown
 
-      - Prior to end users logging in to the OPAC only new items listed to
+      - Prior to end users logging in to the OPAC only news items listed to
         appear for 'All libraries' will display unless your system administrator
         has configured an 'OPAC_BRANCH_DEFAULT' override in virtual host
         configuration. See :ref:`installation <advanced-configurations-label>` for details.

@@ -2177,7 +2177,7 @@ Charging fines/fees
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Most fees and fines will be charged automatically if the :ref:`fines cron
-job <cron-fines-label>` is running.  Fines will also be charged when an overdue item is checked
+job <cron-fines-label>` is running. Fines will also be charged when an overdue item is checked
 in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system preference is enabled. 
 
 -  Fines will be charged based on your :ref:`circulation and fines

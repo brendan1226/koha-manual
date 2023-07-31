@@ -1338,7 +1338,7 @@ stating that they should contact the library for changes.
 Your tags
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If your library has :ref:`TagsEnabled <TagsEnabled-label>` set to 'Allowed' then
+If your library has :ref:`TagsEnabled <TagsEnabled-label>` set to 'Allow' then
 the next tab on the left will be 'your tags'. This tab will show patrons
 all of the tags in the system as a cloud and then all of the tags they
 have applied in a list format. From here patrons have the ability to
@@ -1373,7 +1373,7 @@ Your search history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you have your :ref:`EnableOpacSearchHistory <EnableOpacSearchHistory-label>`
-preference set to 'Allow' then your patrons can access their search
+preference set to 'Keep' then your patrons can access their search
 history via the 'your search history' tab.
 
 |image1021|
@@ -1634,7 +1634,7 @@ Your interlibrary loan requests
 
 If your library has the :ref:`ILLModule <ILLModule-label>` preference set to ‘Enable’ patrons
 will have the option to make ILL requests when logged in to their OPAC
-account.  From here they can view their existing requests and place new ones.
+account. From here they can view their existing requests and place new ones.
 
 |image1373|
 
