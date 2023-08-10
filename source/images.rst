@@ -570,11 +570,17 @@
 .. |multipleregexsplittingrule| image:: images/admin/cataloging/multipleregexsplittingrule.png
         :alt: The example above shown in the interface
 
+.. |newmatchrule| image:: images/admin/cataloging/newmatchrule.png
+        :alt: Add record matching rule form
+
 .. |newtagform| image:: images/admin/cataloging/newtagform.png
         :alt: Form to add a new MARC tag in a MARC bibliographic framework
 
 .. |otheroptions-authval-lang| image:: images/admin/cataloging/otheroptions-authval-lang.png
         :alt: Other options section of the subfield modification form in the MARC bibliographic framework; authorized value has the value LANG
+
+.. |samplematchrule| image:: images/admin/cataloging/samplematchrule.png
+        :alt: Add record matching rule form filled with the example data
 
 .. |searchfiltersadmin| image:: images/admin/cataloging/searchfiltersadmin.png
         :alt: Search filter administration page
@@ -2856,9 +2862,6 @@
         :alt: Classification sources, classification filing rules and classification splitting rules tables
 .. |image208| image:: images/admin/cataloging/addclasssource.png
         :alt: Form to add a new classification source
-.. |image209| image:: images/admin/cataloging/newmatchrule.png
-.. |image210| image:: images/admin/cataloging/samplematchrule.png
-.. |image211| image:: images/admin/cataloging/removematchcheck.png
 .. |image232| image:: images/admin/additional/z39list.png
 .. |image233| image:: images/admin/additional/newz39.png
 .. |image234| image:: images/admin/additional/newsru.png

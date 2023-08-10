@@ -4441,7 +4441,7 @@ To create a new matching rule :
 
 -  Click 'New record matching rule'
 
-   |image209|
+   |newmatchrule|
 
    -  Choose a unique name and enter it in the 'Matching rule code'
       field
@@ -4503,7 +4503,7 @@ To create a new matching rule :
 Sample bibliographic record matching rule: Control number
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-|image210|
+|samplematchrule|
 
 -  Match threshold: 100
 
@@ -4537,8 +4537,6 @@ Sample bibliographic record matching rule: Control number
 -  Normalization rule: None
 
 -  Required match checks: none (remove the blank one)
-
-   |image211|
    
 .. _record-overlay-rules-label:
 
