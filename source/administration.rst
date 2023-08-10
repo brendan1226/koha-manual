@@ -4507,36 +4507,36 @@ Sample bibliographic record matching rule: Control number
 
 -  Match threshold: 100
 
--  Record type: Bibliographic
+-  Record type: Bibliographic record
 
-   -  **Note**
+   .. Note::
 
-          If you'd like a rule to match on the 001 in authority records
-          you will need the repeat all of these values and change just
-          the record type to 'Authority record'
+      In order to match on the 001 in authority records, you will need to
+      create a second rule, repeating all of these values and change just
+      the record type to 'Authority record'.
 
 -  Matchpoints (just the one):
 
--  Search index: Control-number
+-  Search index: control-number
 
 -  Score: 100
 
 -  Tag: 001
 
-   -  **Note**
+   .. Note::
 
-          this field is for the control number assigned by the
-          organization creating, using, or distributing the record
+      In MARC21, this field is for the control number assigned by the
+      organization creating, using, or distributing the record.
 
 -  Subfields: empty
 
--  Offset: 0
+-  Offset: 0 or empty
 
--  Length: 0
+-  Length: 0 or empty
 
 -  Normalization rule: None
 
--  Required match checks: none (remove the blank one)
+-  Required match checks: none (click 'Remove this match check')
    
 .. _record-overlay-rules-label:
 
