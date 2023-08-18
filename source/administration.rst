@@ -3148,7 +3148,7 @@ are already defined in your system.
 
 You can see the default system credit types by clicking "Show all credit types".
 
-|image1475|
+|credittypes|
 
 
 You can go back to seeing only the manual credit types by clicking "Filter 

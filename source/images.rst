@@ -339,6 +339,9 @@
 .. |cashregisters| image:: images/admin/accounting/cashregisters.png
         :alt: List of cash registers
 
+.. |credittypes| image:: images/admin/accounting/credittypes.png
+        :alt: List of all credit types, including the default system credit types
+
 .. ADDITIONAL PARAMETERS
 
 .. |addcheck| image:: images/admin/additional/addcheck.png
@@ -3503,7 +3506,6 @@
 .. |image1470| image:: images/patrons/deletepatroncheckout.png
 .. |image1471| image:: images/patrons/deletepatroncredit.png
 .. |image1472| image:: images/admin/globalprefs/allowstafftosetvisibilityforguarantor.png
-.. |image1475| image:: images/admin/accounting/credittypes.png
 .. |image1476| image:: images/admin/accounting/newcredittype.png
         :alt: New credit type form
 .. |image1477| image:: images/admin/basicparams/newdesk.png
