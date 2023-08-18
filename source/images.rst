@@ -2410,6 +2410,9 @@
 .. |lostitems| image:: images/reports/lostitems.png
         :alt: Input for lost item report
 
+.. |holdstatsform| image:: images/reports/holdstatsform.png
+        :alt: Form for holds statistics
+
 .. |lostitemsresult| image:: images/reports/lostitemsresult.png
         :alt: Results of lost item report
 
@@ -3163,7 +3166,6 @@
 .. |image911| image:: images/reports/circresults.png
 .. |image912| image:: images/reports/inhouse.png 
 .. |image914| image:: images/reports/serialsresults.png
-.. |image915| image:: images/reports/holdstatsform.png
 .. |image916| image:: images/reports/holdstatsresults.png
 .. |image918| image:: images/reports/topcheckoutsresult.png
 .. |image919| image:: images/reports/topcircform.png
