@@ -763,7 +763,7 @@ cancelled and more at your library. From the form choose what value you
 want to display in the column and what value to show in the row. You can
 also choose from the filters on the far right of the form.
 
-|image915|
+|holdstatsform|
 
 If you choose to output to the browser your results will print to the
 screen.
