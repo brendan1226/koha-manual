@@ -816,7 +816,7 @@ Patrons with no checkouts
 This report will list for you the patrons in your system who haven't
 checked any items out.
 
-|image921|
+|patnocheckout|
 
 If you choose to output to the browser your results will print to the
 screen.
