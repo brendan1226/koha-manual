@@ -721,7 +721,7 @@ Using the Circulation statistics reporting wizard you can run reports on
 in house usage of items simply by choosing 'Local use' from the 'Type'
 pull down:
 
-|image912|
+|circform|
 
 .. _serials-statistics-label:
 
