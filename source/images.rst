@@ -336,6 +336,9 @@
 .. |addcashregister| image:: images/admin/accounting/addcashregister.png
         :alt: Add new cash register form
 
+.. |cashregisters| image:: images/admin/accounting/cashregisters.png
+        :alt: List of cash registers
+
 .. ADDITIONAL PARAMETERS
 
 .. |addcheck| image:: images/admin/additional/addcheck.png
@@ -3491,7 +3494,6 @@
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1447| image:: images/searching/itemsearchinmenu.png
-.. |image1450| image:: images/admin/accounting/cashregisters.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1459| image:: images/pointofsale/changeamount.gif
 .. |image1461| image:: images/circ/patronagecategory.png

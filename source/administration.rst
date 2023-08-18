@@ -3292,7 +3292,7 @@ one.
 
 Otherwise, you will see the list of all your cash registers.
 
-|image1450|
+|cashregisters|
 
 In the 'Actions' columns, you can choose to edit your cash registers, make one 
 of them default or remove the default status, and archive or restore an 
