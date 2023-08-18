@@ -2398,6 +2398,9 @@
 .. |guidedreportsave| image:: images/reports/guided-report-save.png
         :alt: Save custom report
 
+.. |catalog by itemtype| image:: images/reports/itemtotals.png
+        :alt: Catalog by item type
+
 .. |lostitemsresult| image:: images/reports/lostitemsresult.png
         :alt: Results of lost item report
 
@@ -3153,7 +3156,6 @@
 .. |image922| image:: images/reports/patnocheckout-results.png
 .. |image923| image:: images/reports/nocheckoutsform.png
 .. |image924| image:: images/reports/nocheckoutsresults.png
-.. |image925| image:: images/reports/itemtotals.png
 .. |image926| image:: images/reports/itemtotalsresults.png
 .. |image927| image:: images/reports/lostitems.png
 .. |image928| image:: images/reports/averloanform.png
