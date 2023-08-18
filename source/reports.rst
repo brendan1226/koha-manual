@@ -737,7 +737,7 @@ Serials statistics
 Using the form provided, choose how you would like to list the serials
 in your system.
 
-|image913|
+|serialsform|
 
 If you choose to output to the browser your results will print to the
 screen.
