@@ -912,7 +912,7 @@ Average loan time
 This report will list the average time items are out on loan based on
 the criteria you enter:
 
-|image928|
+|averloanform|
 
 If you choose to output to the browser your results will print to the
 screen.
