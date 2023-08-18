@@ -870,7 +870,7 @@ Lost items
 This report will allow you to generate a list of items that have been
 marked as Lost within the system
 
-|image927|
+|lostitems|
 
 Once you have chosen parameters, you will see the corresponding list of items.
 
