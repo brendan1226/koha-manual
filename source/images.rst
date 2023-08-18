@@ -2422,6 +2422,9 @@
 .. |patnocheckout| image:: images/reports/patnocheckout.png
         :alt: Report form for creating a report of patrons who have never checked out items
 
+.. |patronform| image:: images/reports/patronform.png
+        :alt: View of patron form for patron statistics
+
 .. |reportautocomplete| image:: images/reports/reportautocomplete.png
         :alt: SQL field when creating a report from SQL, in the box, SEL is typed and a suggestion for SELECT is displayed
 
@@ -3159,7 +3162,6 @@
 .. |image903| image:: images/reports/acqnumbers.png
 .. |image904| image:: images/reports/acqtotal.png
 .. |image905| image:: images/reports/acqamounts.png
-.. |image906| image:: images/reports/patronform.png
 .. |image907| image:: images/reports/patronresults.png
 .. |image908| image:: images/reports/catalogform.png
 .. |image909| image:: images/reports/catalogresults.png
