@@ -3310,7 +3310,7 @@ Adding a new cash register
 
 -  Click on 'New cash register'
 
-   |image1449|
+   |addcashregister|
 
 -  Give your cash register a name
 

@@ -331,7 +331,12 @@
 
 .. ADMINISTRATION
 
-        .. ADDITIONAL PARAMETERS
+.. ACCOUNTING ADMINISTRATION
+
+.. |addcashregister| image:: images/admin/accounting/addcashregister.png
+        :alt: Add new cash register form
+
+.. ADDITIONAL PARAMETERS
 
 .. |addcheck| image:: images/admin/additional/addcheck.png
         :alt: Add field form, filled with Check # as the Name, and Searchable is checked
@@ -3486,7 +3491,6 @@
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1447| image:: images/searching/itemsearchinmenu.png
-.. |image1449| image:: images/admin/accounting/addcashregister.png
 .. |image1450| image:: images/admin/accounting/cashregisters.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1459| image:: images/pointofsale/changeamount.gif
