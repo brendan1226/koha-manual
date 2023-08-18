@@ -2356,6 +2356,9 @@
 
 .. REPORTS
 
+.. |acqform| image:: images/reports/acqform.png
+        :alt: Using the form provided, choose which value you would like to appear in the column and which will appear in the row. 
+
 .. |batchitemdeletionwithreportresults| image:: images/reports/batchitemdeletionwithreportresults.png
         :alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item deletion' is selected
 
@@ -3126,7 +3129,6 @@
 .. |image899| image:: images/reports/runreport.png
 .. |image900| image:: images/reports/reportparameters.png
 .. |image901| image:: images/reports/reportresults.png
-.. |image902| image:: images/reports/acqform.png
 .. |image903| image:: images/reports/acqnumbers.png
 .. |image904| image:: images/reports/acqtotal.png
 .. |image905| image:: images/reports/acqamounts.png
