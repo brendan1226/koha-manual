@@ -2452,6 +2452,9 @@
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
 
+.. |serialsform| image:: images/reports/serialsform.png
+:alt:in the reports module, the form to launch statistics in the serials
+
 .. |updatesavedreport| image:: images/reports/updatesavedreport.png
         :alt: The edit report form with the 'update' button and 'save and run sql' button
         
@@ -3152,8 +3155,7 @@
 .. |image908| image:: images/reports/catalogform.png
 .. |image909| image:: images/reports/catalogresults.png
 .. |image911| image:: images/reports/circresults.png
-.. |image912| image:: images/reports/inhouse.png
-.. |image913| image:: images/reports/serialsform.png
+.. |image912| image:: images/reports/inhouse.png 
 .. |image914| image:: images/reports/serialsresults.png
 .. |image915| image:: images/reports/holdstatsform.png
 .. |image916| image:: images/reports/holdstatsresults.png
