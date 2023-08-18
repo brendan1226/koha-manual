@@ -2416,6 +2416,9 @@
 .. |newsql| image:: images/reports/newsql.png
         :alt: New report button is pressed and the options are New guided report and New SQL report
 
+.. |patnocheckout| image:: images/reports/patnocheckout.png
+        :alt: Report form for creating a report of patrons who have never checked out items
+
 .. |reportautocomplete| image:: images/reports/reportautocomplete.png
         :alt: SQL field when creating a report from SQL, in the box, SEL is typed and a suggestion for SELECT is displayed
 
@@ -3163,7 +3166,6 @@
 .. |image918| image:: images/reports/topcheckoutsresult.png
 .. |image919| image:: images/reports/topcircform.png
 .. |image920| image:: images/reports/topcircresults.png
-.. |image921| image:: images/reports/patnocheckout.png
 .. |image922| image:: images/reports/patnocheckout-results.png
 .. |image923| image:: images/reports/nocheckoutsform.png
 .. |image924| image:: images/reports/nocheckoutsresults.png
