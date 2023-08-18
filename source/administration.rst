@@ -3204,7 +3204,7 @@ To add a new credit type:
 
 -  Click 'New credit type'
 
-   |image1476|
+   |newcredittype|
 
    -  Enter a code (limited to 64 letters)
 
