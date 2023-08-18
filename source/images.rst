@@ -2458,6 +2458,9 @@
 .. |serialsform| image:: images/reports/serialsform.png
 :alt:in the reports module, the form to launch statistics in the serials
 
+.. |topcheckoutsform| image:: images/reports/topcheckoutsform.png
+        :alt: Form to select parameters to run Top checkouts report
+
 .. |updatesavedreport| image:: images/reports/updatesavedreport.png
         :alt: The edit report form with the 'update' button and 'save and run sql' button
         
@@ -3162,7 +3165,6 @@
 .. |image914| image:: images/reports/serialsresults.png
 .. |image915| image:: images/reports/holdstatsform.png
 .. |image916| image:: images/reports/holdstatsresults.png
-.. |image917| image:: images/reports/topcheckoutsform.png
 .. |image918| image:: images/reports/topcheckoutsresult.png
 .. |image919| image:: images/reports/topcircform.png
 .. |image920| image:: images/reports/topcircresults.png
