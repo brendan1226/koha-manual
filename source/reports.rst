@@ -780,7 +780,7 @@ Patrons with the most checkouts
 
 This report will simply list the patrons who have the most checkouts.
 
-|image917|
+|topcheckoutsform|
 
 If you choose to output to the browser your results will print to the
 screen.
