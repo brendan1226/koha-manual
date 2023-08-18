@@ -834,7 +834,7 @@ Items with no checkouts
 This report will list items in your collection that have never been
 checked out.
 
-|image923|
+|nocheckoutsform|
 
 If you choose to output to the browser your results will print to the
 screen.
