@@ -2365,6 +2365,9 @@
 .. |batchitemmodificationwithreportresults| image:: images/reports/batchitemmodificationwithreportresults.png
         :alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item modification' is selected
 
+.. |circform| image:: images/reports/circform.png
+        :alt: Using the circulation statistics reporting wizard
+
 .. |editsavedreport| image:: images/reports/editsavedreport.png
         :alt: "Edit" option of the report action button
 
@@ -3136,7 +3139,6 @@
 .. |image907| image:: images/reports/patronresults.png
 .. |image908| image:: images/reports/catalogform.png
 .. |image909| image:: images/reports/catalogresults.png
-.. |image910| image:: images/reports/circform.png
 .. |image911| image:: images/reports/circresults.png
 .. |image912| image:: images/reports/inhouse.png
 .. |image913| image:: images/reports/serialsform.png
