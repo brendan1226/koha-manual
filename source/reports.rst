@@ -595,7 +595,7 @@ Acquisitions statistics
 Using the form provided, choose which value you would like to appear in
 the column and which will appear in the row.
 
-|image902|
+|acqform|
 
 If you choose to output to the browser your results will print to the
 screen.
