@@ -852,7 +852,7 @@ Catalog by item type
 This report will list the total number of items of each item type per
 branch.
 
-|image925|
+|itemtotals|
 
 If you choose to output to the browser your results will print to the
 screen.
