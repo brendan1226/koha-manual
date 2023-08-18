@@ -2401,6 +2401,9 @@
 .. |catalog by itemtype| image:: images/reports/itemtotals.png
         :alt: Catalog by item type
 
+.. |catalog by itemtype results| image:: images/reports/itemtotalsresults.png
+        :alt: Catalog by item type results
+
 .. |lostitemsresult| image:: images/reports/lostitemsresult.png
         :alt: Results of lost item report
 
