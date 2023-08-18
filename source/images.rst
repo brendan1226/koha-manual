@@ -2357,7 +2357,10 @@
 .. REPORTS
 
 .. |acqform| image:: images/reports/acqform.png
-        :alt: Using the form provided, choose which value you would like to appear in the column and which will appear in the row. 
+        :alt: Using the form provided, choose which value you would like to appear in the column and which will appear in the row.
+
+.. |averloanform| image:: images/reports/averloanform.png
+        :alt: Wizard to generate report for average loan time, with options to select the report parameters (checkout date, patron category, item type...)
 
 .. |batchitemdeletionwithreportresults| image:: images/reports/batchitemdeletionwithreportresults.png
         :alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item deletion' is selected
@@ -3164,6 +3167,7 @@
 .. |image924| image:: images/reports/nocheckoutsresults.png
 .. |image926| image:: images/reports/itemtotalsresults.png
 .. |image928| image:: images/reports/averloanform.png
+.. |image927| image:: images/reports/lostitems.png
 .. |image929| image:: images/reports/avercheckout.png
 .. |image930| image:: images/reports/dict1.png
 .. |image931| image:: images/reports/dict2.png
