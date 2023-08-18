@@ -857,7 +857,7 @@ branch.
 If you choose to output to the browser your results will print to the
 screen.
 
-|image926|
+|itemtotalsresults|
 
 You can also choose to export to a file that you can manipulate to your
 needs.
