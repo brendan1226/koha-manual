@@ -2404,6 +2404,9 @@
 .. |catalog by itemtype results| image:: images/reports/itemtotalsresults.png
         :alt: Catalog by item type results
 
+.. |lostitems| image:: images/reports/lostitems.png
+        :alt: Input for lost item report
+
 .. |lostitemsresult| image:: images/reports/lostitemsresult.png
         :alt: Results of lost item report
 
@@ -3160,7 +3163,6 @@
 .. |image923| image:: images/reports/nocheckoutsform.png
 .. |image924| image:: images/reports/nocheckoutsresults.png
 .. |image926| image:: images/reports/itemtotalsresults.png
-.. |image927| image:: images/reports/lostitems.png
 .. |image928| image:: images/reports/averloanform.png
 .. |image929| image:: images/reports/avercheckout.png
 .. |image930| image:: images/reports/dict1.png
