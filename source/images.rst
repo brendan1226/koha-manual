@@ -689,7 +689,7 @@
         :alt: The basic editor in cataloging, only the field numbers and subfield codes are shown next to the fields and subfields.
 
 .. |alphabetpatronbrowse| image:: images/admin/globalprefs/alphabet.png
-       :alt: On the Patrons module homepage, the alphabet is displayed next to the next "Browse by last name".
+       :alt: On the Patrons module homepage, the alphabet is displayed next to "Browse by last name".
 
 .. |AuthDisplayHierarchy| image:: images/admin/globalprefs/AuthDisplayHierarchy.png
         :alt: In the authority record detail page in the staff interface, the broader and narrower terms are displayed in a tree
