@@ -398,6 +398,25 @@ Description:
    separate data. In many cases you will be able to change this option
    when exporting if you'd like.
 
+.. _emailoverduesnoemail-label:
+
+EmailOverduesNoEmail
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Default: don't send
+
+Asks: \_\_\_  overdue notices for patrons without email address to staff.
+
+Values:
+
+-  Don't send
+
+-  Send
+
+Description:
+
+-  If this system preference is enabled, overdue notices for patrons without an email address will be sent to staff.
+
 .. _kohaadminemailaddress-label:
 
 KohaAdminEmailAddress
