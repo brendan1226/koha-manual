@@ -66,7 +66,7 @@ The account(s) you define in the SIPconfig.xml file are simply account(s) permit
 1. Login id: This is the account username. - Modify this accordingly
 2. Password: Account password - Modify this accordingly
 3. Delimiter: The type of delimiter for account information - Leave as default
-4. error-detect -  Leave as default
+4. error-detect - Leave as default
 5. Institution: This is the branchcode for the library that the user belongs to. NOTE: This institution needs to be defined further down in the institution area of the SIPconfig.xml file and it must also exist in the Koha database. i.e. you need to create a library with the same branchcode in Koha staff interface.
 6. encoding: This is the standard used to encode the account data
 7.  Terminator: This needs to match the terminator value of the SIP2 server. - Modify this if you know the terminator value of the SIP2 server.
@@ -132,7 +132,7 @@ To find this information look at the service area at the top of the SIPconfig.xm
 
    e.g. *telnet localhost 8023*
 
-2. Now write in the username and password set in one of the accounts in the     SIPconfig.xml file.
+2. Now write in the username and password set in one of the accounts in the SIPconfig.xml file.
 
 3. Now you are connected to the SIP2 server you can start writing and sending request commands. The connection to the SIP2 server does time out fast so if haven’t finished writing and receiving commands simply write in:
 
@@ -174,7 +174,7 @@ Request message:
 
 |image1125|
 
-.. note:: Card retained is a single character field of either ‘Y’ or ‘N’  which tells the ACS that a card has been retained by the self checkout machine.
+.. note:: Card retained is a single character field of either ‘Y’ or ‘N’ which tells the ACS that a card has been retained by the self checkout machine.
 
 Response message:
 
@@ -368,7 +368,7 @@ Response message:
 
 **Renew all**
 
-This uses the request message prefix of 65 and the  response message prefix of 66.
+This uses the request message prefix of 65 and the response message prefix of 66.
 
 Request message:
 
@@ -461,7 +461,7 @@ Setting up LDAP (Lightweight Directory Access Protocol) for Koha allows you to s
 
 LDAP is a protocol used for file discovery over networks and network authentication.
 
-LDAP configurations are powerful allowing you to customise how Koha and LDAP interact. LDAP  can be configured so that new accounts created in LDAP can be synced down into the Koha database, additionally updates to the LDAP user account are synced down to the Koha database.
+LDAP configurations are powerful allowing you to customise how Koha and LDAP interact. LDAP can be configured so that new accounts created in LDAP can be synced down into the Koha database, additionally updates to the LDAP user account are synced down to the Koha database.
 
 However Koha cannot sync data up to the LDAP server, thus the data traffic when using LDAP is only one directional.
 
@@ -512,7 +512,7 @@ sudo vi koha-conf.xml
 
 	<user>cn=<nameofuser>, dc=<domaincontroller>,dc=<domaincontroller></user> <!--This is the username of user account with permissions to query the LDAP server -->
 
-	<pass><password></pass> <!-- This is password of the user account with permissions  to query the LDAP server-->
+	<pass><password></pass> <!-- This is password of the user account with permissions to query the LDAP server-->
 
 	<replicate><either0or1></replicate> <!-- add new users from LDAP to Koha database -->
 
@@ -563,7 +563,7 @@ ldapsearch -H ldaps://host.name  -s base -x  -w "" -d 1
 					Hostname can either be a alphanumerical name or it can be the LDAP server IP address (its optional to write port number). By default the ldaps default port number is 636, whilst ldap default port number is 389
 
 .. note:: Note about the replicate and update fields
-					The replicate  LDAP config field for LDAP in the koha-conf.xml file allow the Koha database to be added to with a new borrower account whenever a user logs into Koha (either the staff client or OPAC) with their LDAP username and password (assuming the same username and password does not already exist in the Koha database).
+					The replicate LDAP config field for LDAP in the koha-conf.xml file allow the Koha database to be added to with a new borrower account whenever a user logs into Koha (either the staff client or OPAC) with their LDAP username and password (assuming the same username and password does not already exist in the Koha database).
 
 					Whereas the update LDAP config field (in the same file allows) allows for user information in the LDAP database to be synced down to the Koha database.
 					e.g. if someone gets married and their surname changes then the new surname only needs to 	be updated in the existing LDAP database and that will be synced down to the Koha 	database automatically if the update configuration is set to 1.

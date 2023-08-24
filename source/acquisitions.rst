@@ -2146,7 +2146,7 @@ be collected and loaded to Koha. You will see the file listed in the
 the basket. 
 
 Once you have checked that the basket is correct you can click the 
-'Create EDIFACT order' button.  The process then completes as 
+'Create EDIFACT order' button. The process then completes as 
 for :ref:`Sending the EDIFACT order <sending-the_edifact-order-label>` above.
 
 .. _edi-invoicing-label:
@@ -2157,10 +2157,10 @@ EDI invoicing
 When the book vendor is done processing your files they can send an
 INVOICE file via EDI as well. The :ref:`EDI cron job <cron-edi-message-processing-label>` will grab
 invoice file, create an invoice on Koha and mark items found in the invoice as received and update your
-funds without any need for manual intervention.  As a final check the invoice can be reviewed and closed if all items have
+funds without any need for manual intervention. As a final check the invoice can be reviewed and closed if all items have
 been receipted correctly.
 
-INVOICE files can be viewed in the :ref:`EDIFACT messages <edifact-messages-label>`.  Processed files have the status 'Received'.
+INVOICE files can be viewed in the :ref:`EDIFACT messages <edifact-messages-label>`. Processed files have the status 'Received'.
 
 If you set the :ref:`EdifactInvoiceImport <EdifactInvoiceImport-label>` preference to 'Don't' you can load 
 invoice files manually.

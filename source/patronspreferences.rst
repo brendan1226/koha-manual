@@ -834,13 +834,13 @@ Description:
 SMSSendUsername, SMSSendPassword, and EmailSMSSendDriverFromAddress
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Define a username/login \_\_\_ and a password \_\_\_.  Override
+Asks: Define a username/login \_\_\_ and a password \_\_\_. Override
 from address with \_\_\_ for emails sent using "Email" send driver.
 
 Description:
 
 -  Some SMS gateway providers require username and password credentials
-   and these can be entered here.  Additionally, one specific email address
+   and these can be entered here. Additionally, one specific email address
    may be required as sender (from address) for all emails sent by the
    Email SMS send driver.
 
@@ -1333,7 +1333,7 @@ Security
 EnableExpiredPasswordReset
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_  the ability for patrons to directly reset their password when it
+Asks: \_\_\_ the ability for patrons to directly reset their password when it
 is expired.
 
 Default: Don't enable

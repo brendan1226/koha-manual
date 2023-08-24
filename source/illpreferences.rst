@@ -172,7 +172,7 @@ Asks: Send these ILL notices to staff when appropriate: \_\_\_
 
 Description:
 
--  You can configure which ILL notices should be sent to staff.  More details
+-  You can configure which ILL notices should be sent to staff. More details
    can be found in the :ref:`ILL email notifications <ILL-email-notification-label>`
    section.
 

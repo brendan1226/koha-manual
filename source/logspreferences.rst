@@ -718,7 +718,7 @@ RenewalLog
 
 Asks: \_\_\_ when items are renewed.
 
-Default:  Don't log
+Default: Don't log
 
 Values:
 

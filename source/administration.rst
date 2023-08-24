@@ -2596,7 +2596,7 @@ type' button at the top of the page
 
    -  You will first need to
       :ref:`add an authorized value list<add-new-authorized-value-category-label>`
-      for it to  appear in this menu
+      for it to appear in this menu
 
    .. Warning::
 
@@ -4960,7 +4960,7 @@ Appended
 Removed
   If the two records have common fields with the rule tag, the action
   configured for the "Removed" action is applied for fields found in original
-  record but not in incoming record.  If the action is "Remove" they will
+  record but not in incoming record. If the action is "Remove" they will
   removed from the original record, if "Skip" they will be kept.
 
 Deleted

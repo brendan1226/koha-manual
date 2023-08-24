@@ -720,7 +720,7 @@ Description:
 
    |multiplecoversopac|
 
--  This system preference requires that either one    or both of 
+-  This system preference requires that either one or both of 
    :ref:`LocalCoverImages <LocalCoverImages-label>` and
    :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` be set to 'Show'.
 

@@ -1282,7 +1282,7 @@ Values:
 Description:
 
 -  This system preference allows you to choose the type of hold information to
-   make available to patrons when logged in to their account on the OPAC.  If
+   make available to patrons when logged in to their account on the OPAC. If
    you select to include hold priority information the list of holds will
    initially be sorted by priority.
 
@@ -1304,8 +1304,8 @@ Values:
 Description:
 
 -  This system preference allows musical inscripts to be displayed in the detailed
-   view of a bibliographic record on the OPAC.  MARC data for the inscripts is
-   added to the 031 MARC21 tag of the record.  Audio clips can also be displayed 
+   view of a bibliographic record on the OPAC. MARC data for the inscripts is
+   added to the 031 MARC21 tag of the record. Audio clips can also be displayed 
    if the :ref:`OPACPlayMusicalInscripts <OPACPlayMusicalInscripts-label>` preference set to 'Play'.
 
 .. _opacshowrecentcomments-label:
@@ -1977,7 +1977,7 @@ Values:
 Description:
 
 -  With this preference enabled a new option 'Send to device' displays in the 
-   list of options on the OPAC details page.  When this link is clicked a 
+   list of options on the OPAC details page. When this link is clicked a 
    QR code will be displayed which can be scanned using a compatible device 
    in order to save the bibliographic details to that device.
 
@@ -2733,9 +2733,9 @@ Description:
     **Note**
 
     Generally you would set this system preference to align with
-    the :ref:`AccountAutoReconcile <AccountAutoReconcile-label>` system preference.  If you have
+    the :ref:`AccountAutoReconcile <AccountAutoReconcile-label>` system preference. If you have
     AccountAutoReconcile set to ‘Do’ you should leave this system preference as
-    ‘Include’.  If you have AccountAutoReconcile set to ‘Do not’ it would make
+    ‘Include’. If you have AccountAutoReconcile set to ‘Do not’ it would make
     sense to have this set as ‘Don’t include’.
 
 .. _opachiddenitems-label:

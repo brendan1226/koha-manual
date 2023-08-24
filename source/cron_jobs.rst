@@ -5,7 +5,7 @@
 Cron jobs and daemons
 =====================
 
-Koha is supported by a number of background tasks.  These tasks can either
+Koha is supported by a number of background tasks. These tasks can either
 be periodically executed tasks (cron jobs) or continuously running tasks called
 daemons.
 
@@ -22,7 +22,7 @@ Apache).
 
 Koha has many cron jobs in place that you can enable
 (search engine indexing, overdue notice generation, data
-cleanup and more), and a few daemons.  This chapter will explain those for you.
+cleanup and more), and a few daemons. This chapter will explain those for you.
 
 Crontab example
 -------------------------
@@ -114,7 +114,7 @@ Frequency suggestion: every x minutes, (between 5-15 minutes) depending
 on performance needs
 
     **Note**
-    On newer Koha installations, this cron job has been replaced by  the
+    On newer Koha installations, this cron job has been replaced by the
     :ref:`koha-indexer daemon <cron-koha-indexer-label>` which indexes new
     and modified Koha data every 30 seconds.
 
@@ -1204,7 +1204,7 @@ Frequency: nightly
 
              e.g. --where="me.categorycode !='YA'" will notify patrons from categories other than 'YA'
 
-                  --where="me.categorycode = 'S'"   will notify patrons from the category 'S' only
+                  --where="me.categorycode = 'S'" will notify patrons from the category 'S' only
 
                   --where 'me.lastseen IS NOT NULL' will only notify patrons who have been seen.
 

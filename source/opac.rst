@@ -1162,7 +1162,7 @@ If you would like your patrons to leave a note on an item they have checked out
 :ref:`AllowCheckoutNotes <allowcheckoutnotes-label>` preference must be set to allow.
 
 In the patron's summary of checkouts, there will be an added column
-to allow the patron to leave a note (for example:  missing first page, or DVD is
+to allow the patron to leave a note (for example: missing first page, or DVD is
 scratched).
 
 |AllowCheckoutNotes|
@@ -1645,7 +1645,7 @@ choose a request form.
 
     **Note**
 
-    The options displayed are dependent on your ILL configuration.  See the
+    The options displayed are dependent on your ILL configuration. See the
     ILL backends wiki page at https://wiki.koha-community.org/wiki/ILL_backends
     further explanation.
 
@@ -1657,21 +1657,21 @@ choose a request form.
 
 Complete the publication details as fully as possible. Depending on the
 form in use you may see the option to add Custom fields for additional
-information such as notes.  Destination branch is a required field, this
+information such as notes. Destination branch is a required field, this
 is the branch you would like the request to be sent to.
 
 |image1375|
 
 Click on 'Create' to submit your request to the library for processing.
 
-Your submitted request will be listed with a status of ‘New request’.  Once
+Your submitted request will be listed with a status of ‘New request’. Once
 processed the status will be updated to ‘Requested’.
 
 Click on ‘View’ to make changes or cancel your request.
 
 You cannot edit the form details but you can add a note to request a
 modification and then click on ‘Submit modifications’ at the bottom of
-the screen.  Your modification will be sent to the library for processing.
+the screen. Your modification will be sent to the library for processing.
 
 .. Note::
 

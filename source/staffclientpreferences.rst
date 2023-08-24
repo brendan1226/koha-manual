@@ -932,7 +932,7 @@ See also:
 IntranetAddMastheadLibraryPulldown
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_  a library select pulldown menu on the staff header search.
+Asks: \_\_\_ a library select pulldown menu on the staff header search.
 
 Values:
 

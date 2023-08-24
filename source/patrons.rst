@@ -2145,7 +2145,7 @@ the user's permissions and the account type and status.
 -  A button to pay against charges/debits with outstanding amounts
 
    -  This button will appear against any charge/debit with an outstanding
-      amount.  The subsequent page can be used to pay or writeoff the line
+      amount. The subsequent page can be used to pay or writeoff the line
       partially or in full with a `PAYMENT` or `WRITEOFF` line will being added.
 
 -  A button to issue a payout of credit
@@ -2851,7 +2851,7 @@ by clicking 'Void' to the right of the line
    |image457|
 
 -  Once clicked a new line item will be added to the account showing
-   the payment as ‘Voided’.  The payment line is added back to
+   the payment as ‘Voided’. The payment line is added back to
    the Pay fines tab as an outstanding charge.
 
    |image458|

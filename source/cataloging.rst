@@ -324,7 +324,7 @@ you will see red highlighting. To edit the record using only keyboard
 functions the Keyboard shortcuts button will inform you of the necessary
 commands.
 
-A clipboard is available to copy and paste text between fields.  See the image
+A clipboard is available to copy and paste text between fields. See the image
 and table below for the shortcuts used with the clipboard.
 
 |image645|
@@ -389,8 +389,8 @@ Advanced cataloging virtual keyboard
 
 |image1458|
 
-A virtual keyboard is available for adding diacritics and symbols.  Use the
-shortcut Shift-Ctrl-K to display the keyboard.  A 'Keyboard layouts' button will
+A virtual keyboard is available for adding diacritics and symbols. Use the
+shortcut Shift-Ctrl-K to display the keyboard. A 'Keyboard layouts' button will
 display at the top of the advanced editor that allows you to set the virtual
 keyboard layout for different languages.
 
@@ -1817,8 +1817,8 @@ to authorized value categories such as Shelving location (subfield$c) or Collect
 -  Click on this option to display a pop-up window where you can create you new authorized value.  
 
 -  The authorized value category will be pre-populated from the field you are using, for example LOC for Shelving location, CCODE 
-   for Collection code.  Take care when choosing your authorized value code.  Refer to the notes on :ref:`adding new authorized 
-   values <add-new-authorized-value-label>` for the correct format of these codes.  Use the Description field for the actual value that 
+   for Collection code. Take care when choosing your authorized value code. Refer to the notes on :ref:`adding new authorized 
+   values <add-new-authorized-value-label>` for the correct format of these codes. Use the Description field for the actual value that 
    will be displayed
 
 |addauthvalue|
@@ -2548,14 +2548,14 @@ to 'Show', you can upload cover images for individual item records from the
 
 Click Choose file to find the image file on your computer and then Upload file.
 
-On the next screen you are given the option to replace existing images.  You can then click on 
+On the next screen you are given the option to replace existing images. You can then click on 
 Process images.
 
 The image will display in a Cover image column in the holdings display.
 
 |itemcoverimagedisplay|
 
-To delete an image, click on the image in the holdings display.  You will see a greyed out copy of the 
+To delete an image, click on the image in the holdings display. You will see a greyed out copy of the 
 image with the option to delete.
 
 |itemcoverimagedelete|
@@ -3607,7 +3607,7 @@ record will be deleted.
 
 If you have two authority records for the same heading in different frameworks,
 you can merge them together by clicking the ‘Merge’ link, found in the actions
-menu, next to two results on an authority search.  For example, these authority
+menu, next to two results on an authority search. For example, these authority
 records using different frameworks can be merged.
 
 |MergeAutsDiffFrameworksScreenshot1| 
@@ -3623,7 +3623,7 @@ You will see that authority record listed at the top of the results.
 Next you need to select ‘Merge’ next to the second result you’d like to merge.
 
 You will be asked which of the two records you would like to keep as your
-primary record and which will be deleted after the merge.  You will also
+primary record and which will be deleted after the merge. You will also
 use the dropdown menu to pick which framework to use.
 
 |MergeAutsDiffFrameworksScreenshot4|

@@ -27,10 +27,10 @@ The ILL requests module uses system defined statuses. You can add custom statuse
 ILL email notifications
 -------------------------------------------------------------------------------
 
-Email notifications can be sent to ILL staff when a patron makes a request to modify or cancel an existing request.  The notice templates are 
-ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address can be configured per library.  If this is not set the :ref:`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will be used.
+Email notifications can be sent to ILL staff when a patron makes a request to modify or cancel an existing request. The notice templates are 
+ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED. The ILL staff email address can be configured per library. If this is not set the :ref:`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will be used.
 
-Notifications can also be sent to patrons for requests that are either available for pick-up or are unavailable and have been canceled.  The notice templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications are enabled from the :ref:`patron categories <patron-categories-label>` default patron messaging preferences.  You can customize the notice text for these notices in :ref:`Notices & slips <notices-and-slips-label>` in the Tools module.
+Notifications can also be sent to patrons for requests that are either available for pick-up or are unavailable and have been canceled. The notice templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications are enabled from the :ref:`patron categories <patron-categories-label>` default patron messaging preferences. You can customize the notice text for these notices in :ref:`Notices & slips <notices-and-slips-label>` in the Tools module.
 
 
 .. _create-ILL-requests-label:
@@ -65,7 +65,7 @@ Click on ‘Create’ and you will be shown a Request details summary page.
 
 .. Note::
    If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-label>` system preference and installed plugins for the staff interface you will be presented 
-   with search results.  The user can click on a link to a relevant resource if found or proceed with the ILL request.  If no results are found 
+   with search results. The user can click on a link to a relevant resource if found or proceed with the ILL request. If no results are found 
    the ILL is completed in the usual way.
 
 You can now :ref:`manage your request <managing-ILL-requests-label>` or return to the list of ILL requests by clicking "List requests".
@@ -98,7 +98,7 @@ status of the request you may see some or all of the following options:
 
 -  Edit request
 
-   -  you can edit the borrowernumber, biblionumber, branch and can add notes.  If you have added custom
+   -  you can edit the borrowernumber, biblionumber, branch and can add notes. If you have added custom
       ILL statuses you can also edit these.   
 -  Confirm request
 
@@ -122,7 +122,7 @@ status of the request you may see some or all of the following options:
 -  Edit item metadata
 
    -  Dependent on the backend used for the request you may be able to edit,
-      add or delete some or all of the request metadata.  For example, if the
+      add or delete some or all of the request metadata. For example, if the
       metadata has originated from a requester using the FreeForm backend this
       may need to be edited, whereas metadata from an external recognized source
       such as BLDSS should not.     
@@ -142,7 +142,7 @@ status of the request you may see some or all of the following options:
       requests view.
 -  Checkout 
 
-   -  This option is only available if you have the :ref:`CirculateILL <CirculateILL-label>` preference enabled.  See the  
+   -  This option is only available if you have the :ref:`CirculateILL <CirculateILL-label>` preference enabled. See the 
       :ref:`Circulating ILL materials <circulating-ILL-material-label>` section.
 
 
@@ -199,10 +199,10 @@ To checkout an item:
 
 -  Click on the Checkout button.
 
--  Select an item type when prompted.  An item is created automatically which is attached to the biblio record that was created for the 
-   request.  The barcode of the item is in the format ILL-requestid.  
+-  Select an item type when prompted. An item is created automatically which is attached to the biblio record that was created for the 
+   request. The barcode of the item is in the format ILL-requestid.  
 
--  Next, at the patron checkout screen select a due date.  If you do not select a due date the relevant circulation rule will be used to calculate 
+-  Next, at the patron checkout screen select a due date. If you do not select a due date the relevant circulation rule will be used to calculate 
    the due date.
 
 -  Once the item is checked out the status of the request is changed to 'Checked out' and after it has been checked in the status updates 

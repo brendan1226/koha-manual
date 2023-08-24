@@ -1197,7 +1197,7 @@
         :alt: A staged record with two matches, each has it's radio button and it's diff view link
 
 .. |MergeAutsDiffFrameworksScreenshot1| image:: images/cataloging/MergeAutsDiffFrameworksScreenshot1.png 
-        :alt: Screenshot of authority search        results for Ahab, Captain, the top one a Topical Term and the bottom one a Personal Name
+        :alt: Screenshot of authority search results for Ahab, Captain, the top one a Topical Term and the bottom one a Personal Name
                                 
 .. |MergeAutsDiffFrameworksScreenshot2| image:: images/cataloging/MergeAutsDiffFrameworksScreenshot2.png 
         :alt: Same screenshot showing the opened Edit menu with Merge selected
