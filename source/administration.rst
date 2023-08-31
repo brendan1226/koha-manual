@@ -5765,8 +5765,8 @@ Alternatively,
 
       .. Note::
 
-      To learn more about planning categories, check out the
-      :ref:`Planning category FAQ <faq-planning-categories-label>`.
+         To learn more about planning categories, check out the
+         :ref:`Planning category FAQ <faq-planning-categories-label>`.
 
 -  Click 'Submit'.
 
