@@ -910,6 +910,15 @@
 .. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
         :alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
 
+.. |attachitem| image:: images/cataloging/attachitem.png
+        :alt: Detailed record, mouse cursor is on the 'Attach item' option in the 'Edit' menu
+
+.. |attachitemform| image:: images/cataloging/attachitemform.png
+        :alt: Field to input an item's barcode to attach it to the record
+
+.. |attachlastitem| image:: images/cataloging/attachlastitem.png
+        :alt: Warning reading 'The record Shakespeare's sonnets / has 0 attached items.', with an optional button to delete the record
+
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
         :alt: Form to export authority records
 
@@ -3134,8 +3143,6 @@
 .. |image686| image:: images/cataloging/edititemlinkfromtab.png
 .. |image688| image:: images/cataloging/editwithitemchecks.png
 .. |image692| image:: images/cataloging/edititemlink.png
-.. |image695| image:: images/cataloging/attachitem.png
-.. |image696| image:: images/cataloging/attachitemform.png
 .. |image697| image:: images/cataloging/edititemstodelete.png
 .. |image698| image:: images/cataloging/deleteitemlink.png
 .. |image699| image:: images/cataloging/editwithitemchecks.png
