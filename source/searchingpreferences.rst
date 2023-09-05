@@ -102,15 +102,20 @@ Description:
    If cross_fields is enabled, the keyword search will return results where the
    search terms appear in any index.
 
-   For example, a keyword search for "king grass" with Elasticsearch 6 will
-   return the following results
+   .. Note::
 
-   ElasticsearchCrossFields disabled
-   The Island of the Grass King by Nancy Willard (grass in title/king in title)
+      For example, a keyword search for "king grass" with Elasticsearch 6 will
+      return the following results
 
-   ElasticsearchCrossFields enabled
-   The Island of the Grass King by Nancy Willard (grass in title/king in title)
-   In the tall grass by Stephen King (grass in title/king in author)
+      With ElasticsearchCrossFields disabled:
+
+       - *The Island of the Grass King* by Nancy Willard (grass in title/king in title)
+
+      With ElasticsearchCrossFields enabled:
+
+       - *The Island of the Grass King* by Nancy Willard (grass in title/king in title)
+
+       - *In the tall grass* by Stephen King (grass in title/king in author)
 
 -  Visit https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields
    for more information on this option.
