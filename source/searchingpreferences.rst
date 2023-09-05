@@ -94,6 +94,24 @@ Description:
    option is enabled. As this option only works with ES6 and above, this system
    preference should be disabled if using an older version.
 
+-  The cross_fields option is used in keyword searches to search across all
+   fields. In Koha, keyword searches are not searches in a specific 'keyword'
+   index, but rather a search across all searchable indexes. With Elasticsearch
+   6, if cross_fields is disabled, the keyword search will return results where
+   the search terms all appear in the same index (for example, the 'title' index).
+   If cross_fields is enabled, the keyword search will return results where the
+   search terms appear in any index.
+
+   For example, a keyword search for "king grass" with Elasticsearch 6 will
+   return the following results
+
+   ElasticsearchCrossFields disabled
+   The Island of the Grass King by Nancy Willard (grass in title/king in title)
+
+   ElasticsearchCrossFields enabled
+   The Island of the Grass King by Nancy Willard (grass in title/king in title)
+   In the tall grass by Stephen King (grass in title/king in author)
+
 -  Visit https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields
    for more information on this option.
 
