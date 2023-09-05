@@ -2491,7 +2491,7 @@
         :alt: List of saved reports, "All" tab is selected
 
 .. |serialsform| image:: images/reports/serialsform.png
-:alt:in the reports module, the form to launch statistics in the serials
+        :alt: In the reports module, the form to launch statistics in the serials
 
 .. |topcheckoutsform| image:: images/reports/topcheckoutsform.png
         :alt: Form to select parameters to run Top checkouts report
