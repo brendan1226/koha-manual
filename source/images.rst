@@ -2392,7 +2392,7 @@
         :alt: In the report results, the 'Batch operations with X visible records' menu is open and the 'Batch item modification' is selected
 
 .. |circform| image:: images/reports/circform.png
-        :alt: Using the circulation statistics reporting wizard
+        :alt: Circulation statistics reporting wizard, with options to select the report parameters
 
 .. |editsavedreport| image:: images/reports/editsavedreport.png
         :alt: "Edit" option of the report action button
@@ -2424,10 +2424,13 @@
 .. |guidedreportsave| image:: images/reports/guided-report-save.png
         :alt: Save custom report
 
-.. |catalog by itemtype| image:: images/reports/itemtotals.png
+.. |inhouse| image:: images/reports/inhouse.png
+        :alt: Circulation statistics reporting wizard with Type drop-down menu open and "Local use" highlighted.
+
+.. |itemtotals| image:: images/reports/itemtotals.png
         :alt: Catalog by item type
 
-.. |catalog by itemtype results| image:: images/reports/itemtotalsresults.png
+.. |itemtotalsresults| image:: images/reports/itemtotalsresults.png
         :alt: Catalog by item type results
 
 .. |lostitems| image:: images/reports/lostitems.png
@@ -3190,7 +3193,6 @@
 .. |image908| image:: images/reports/catalogform.png
 .. |image909| image:: images/reports/catalogresults.png
 .. |image911| image:: images/reports/circresults.png
-.. |image912| image:: images/reports/inhouse.png 
 .. |image914| image:: images/reports/serialsresults.png
 .. |image916| image:: images/reports/holdstatsresults.png
 .. |image918| image:: images/reports/topcheckoutsresult.png

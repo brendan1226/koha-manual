@@ -678,7 +678,7 @@ Circulation statistics
 Using the form provided, choose which value you would like to appear in
 the column and which will appear in the row.
 
-|image910|
+|circform|
 
 If you choose to output to the browser your results will print to the
 screen.
@@ -721,7 +721,7 @@ Using the Circulation statistics reporting wizard you can run reports on
 in house usage of items simply by choosing 'Local use' from the 'Type'
 pull down:
 
-|circform|
+|inhouse|
 
 .. _serials-statistics-label:
 
