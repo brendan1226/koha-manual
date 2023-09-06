@@ -23,20 +23,26 @@ metadata. Note that this means that there are no live search requests to
 the Data Providers; rather, services are based on the harvested data via
 OAI-PMH.
 
+Learn more about OAI-PMH at: http://www.openarchives.org/pmh/
+
 Koha at present can only act as a Data Provider. It can not harvest from
 other repositories. The biggest stumbling block to having Koha harvest
 from other repositories is that MARC is the only metadata format that
 Koha indexes natively.
 
+To enable OAI-PMH in Koha edit the :ref:`OAI-PMH <oai-pmh-pref-label>` preference.
+Once enabled you can visit http://YOURKOHACATALOG/cgi-bin/koha/oai.pl to
+see your file.
+
 By default Koha won't include item information in OAI-PMH result sets,
 but they can be added by using the include_items option in the a
 configuration file linked from :ref:`OAI-PMH:ConfFile <oai-pmh-conffile-label>`.
 
-Learn more about OAI-PMH at: http://www.openarchives.org/pmh/
-
-To enable OAI-PMH in Koha edit the :ref:`OAI-PMH <oai-pmh-pref-label>` preference.
-Once enabled you can visit http://YOURKOHACATALOG/cgi-bin/koha/oai.pl to
-see your file.
+Note that the sample conf file below contains both marc21 and marcxml, because
+marc21 is the metadata prefix recommended by the
+`OAI-PMH guidelines <https://www.openarchives.org/OAI/2.0/guidelines-marcxml.htm>`_
+while marcxml was the only one in the sample before Koha 23.11 (and support for
+marc21 was added in Koha 17.05).
 
 .. _sample-oai-conf-file-label:
 
@@ -51,8 +57,13 @@ Sample OAI conf file
       metadataNamespace: http://veryspecial.tamil.fr/vs/format-pivot/1.1/vs
       schema: http://veryspecial.tamil.fr/vs/format-pivot/1.1/vs.xsd
       xsl_file: /usr/local/koha/xslt/vs.xsl
+    marc21:
+       metadataPrefix: marc21
+       metadataNamespace: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim
+       schema: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd
+       include_items: 1
     marcxml:
-       metadataPrefix: marxml
+       metadataPrefix: marcxml
        metadataNamespace: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim
        schema: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd
        include_items: 1
