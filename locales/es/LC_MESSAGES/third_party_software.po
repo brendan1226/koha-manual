@@ -1,47 +1,56 @@
-# Compendium of es.
+# Spanish translations for Koha Manual package.
+# Copyright (C) 2018, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2019.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-es\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:49-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2020-07-15 23:25+0000\n"
+"Last-Translator: Héctor Castro <hector.hecaxmmx@gmail.com>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
-"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1594855530.697145\n"
+"X-Pootle-Path: /es/manual22.11/third_party_software.po\n"
+"X-Pootle-Revision: 1\n"
 
-#: ../../source/third_party_software.rst:4
+#: ../../source/third_party_software.rst:6
 msgid "Using third party software with Koha"
 msgstr ""
 
-#: ../../source/third_party_software.rst:9
+#: ../../source/third_party_software.rst:11
 msgid "MarcEdit"
 msgstr "MarcEdit"
 
-#: ../../source/third_party_software.rst:11
+#: ../../source/third_party_software.rst:13
 msgid ""
 "Many libraries like to use MarcEdit for modifications or data cleanup. If "
 "you'd like to do this you will need to download it at: http://marcedit."
 "reeset.net/"
 msgstr ""
 
-#: ../../source/third_party_software.rst:15
+#: ../../source/third_party_software.rst:17
 msgid "**Important**"
 msgstr "**Importante**"
 
-#: ../../source/third_party_software.rst:17
+#: ../../source/third_party_software.rst:19
 msgid ""
 "Many of the actions described in this chapter can be done in Koha using :ref:"
 "`Marc Modification Templates <marc-modification-templates-label>`, but this "
 "section is here for those who are used to MarcEdit."
 msgstr ""
 
-#: ../../source/third_party_software.rst:24
+#: ../../source/third_party_software.rst:26
 msgid "Adding a prefix to call numbers"
 msgstr "Agregar un prefijo a las signaturas topográficas"
 
-#: ../../source/third_party_software.rst:26
+#: ../../source/third_party_software.rst:28
 msgid ""
 "When bringing data into Koha, you may want to first clean it up. One common "
 "action among Koha users is to add a prefix to the call number."
@@ -50,29 +59,29 @@ msgstr ""
 "primero. Algo común entre los usuarios de Koha es añadir un prefijo a la "
 "signatura topográfica."
 
-#: ../../source/third_party_software.rst:29
+#: ../../source/third_party_software.rst:31
 msgid "Open MarcEdit"
 msgstr "Abrir MarcEdit"
 
-#: ../../source/third_party_software.rst:31
+#: ../../source/third_party_software.rst:33
 #, fuzzy
 msgid "|image1089|"
-msgstr "|image108|"
+msgstr "|image1089|"
 
-#: ../../source/third_party_software.rst:33
+#: ../../source/third_party_software.rst:35
 msgid "Click 'MarcEditor'"
 msgstr "Haga clic en 'MarcEditor'"
 
-#: ../../source/third_party_software.rst:35
+#: ../../source/third_party_software.rst:37
 msgid "Go to Tools > Edit Subfield Data"
 msgstr "Ir a Tools > Edit Subfield Data"
 
-#: ../../source/third_party_software.rst:37
+#: ../../source/third_party_software.rst:39
 #, fuzzy
 msgid "|image1090|"
-msgstr "|image109|"
+msgstr "|image1090|"
 
-#: ../../source/third_party_software.rst:39
+#: ../../source/third_party_software.rst:41
 msgid ""
 "To prepend data the special character is: ^b  To simply prepend data to the "
 "beginning of a subfield, add ^b to the Field Data: textbox and the data to "
@@ -82,12 +91,12 @@ msgstr ""
 "datos al principio de un subcampo, agregar ^b al Campo de datos: cuadro de "
 "texto y los datos que se incluirán al dar a Replace"
 
-#: ../../source/third_party_software.rst:43
+#: ../../source/third_party_software.rst:45
 #, fuzzy
 msgid "|image1091|"
-msgstr "|image109|"
+msgstr "|image1091|"
 
-#: ../../source/third_party_software.rst:45
+#: ../../source/third_party_software.rst:47
 msgid ""
 "To prepend data to the beginning of the subfield while replacing a text "
 "string, add ^b[string to replace] to the Field Data textbox and the data to "
@@ -97,11 +106,11 @@ msgstr ""
 "de texto, agregue ^b[cadena a reemplazar] al cuadro de texto Field Data y "
 "los datos que se agregarán en el cuadro de texto Replace With."
 
-#: ../../source/third_party_software.rst:52
+#: ../../source/third_party_software.rst:54
 msgid "Importing Excel data into Koha"
 msgstr "Importando datos de Excel en Koha"
 
-#: ../../source/third_party_software.rst:54
+#: ../../source/third_party_software.rst:56
 msgid ""
 "Suppose you have records of your library in excel data sheet format and want "
 "them to import into Koha. But how will you do this? Koha will not let you "
@@ -116,58 +125,58 @@ msgstr ""
 "Excel en Koha fácilmente. En primer lugar, vamos a convertir el archivo de "
 "Excel en un archivo Marc y luego importarlo a Koha."
 
-#: ../../source/third_party_software.rst:61
+#: ../../source/third_party_software.rst:63
 msgid "Follow the given steps to import your excel records into Koha"
 msgstr ""
 "Siga los pasos que se indican para importar sus archivos de Excel en Koha"
 
-#: ../../source/third_party_software.rst:66
+#: ../../source/third_party_software.rst:68
 msgid "Converting from Excel format into .mrk format"
 msgstr "Convirtiendo desde el formato de Excel al formato .mrk"
 
-#: ../../source/third_party_software.rst:68
+#: ../../source/third_party_software.rst:70
 msgid ""
 "First, we will convert excel format into .mrk format. For this we will use "
 "MarcEdit. You can download it from http://marcedit.reeset.net/"
 msgstr ""
 
-#: ../../source/third_party_software.rst:71
+#: ../../source/third_party_software.rst:73
 msgid "Now open it and select Add-ins-->Delimited Text Translator."
 msgstr "Ahora ábralo y seleccione Add-ins-->Delimited Text Translator."
 
-#: ../../source/third_party_software.rst:73
+#: ../../source/third_party_software.rst:75
 #, fuzzy
 msgid "|image1092|"
-msgstr "|image109|"
+msgstr "|image1092|"
 
-#: ../../source/third_party_software.rst:75
+#: ../../source/third_party_software.rst:77
 msgid "Click Next when the following window appears."
 msgstr "Haga clic en Next cuando aparezca la siguiente ventana."
 
-#: ../../source/third_party_software.rst:77
+#: ../../source/third_party_software.rst:79
 #, fuzzy
 msgid "|image1093|"
-msgstr "|image109|"
+msgstr "|image1093|"
 
-#: ../../source/third_party_software.rst:79
+#: ../../source/third_party_software.rst:81
 msgid "Browse for your excel file."
 msgstr "Busque su archivo Excel."
 
-#: ../../source/third_party_software.rst:81
+#: ../../source/third_party_software.rst:83
 #, fuzzy
 msgid "|image1094|"
-msgstr "|image109|"
+msgstr "|image1094|"
 
-#: ../../source/third_party_software.rst:83
+#: ../../source/third_party_software.rst:85
 msgid "Locate your excel file by choosing the format Excel File(\\*.xls)."
 msgstr ""
 
-#: ../../source/third_party_software.rst:85
+#: ../../source/third_party_software.rst:87
 #, fuzzy
 msgid "|image1095|"
-msgstr "|image109|"
+msgstr "|image1095|"
 
-#: ../../source/third_party_software.rst:87
+#: ../../source/third_party_software.rst:89
 msgid ""
 "Similarly, fill all the other entries such as Output File, Excel Sheet Name "
 "and check UTF-8 Encoded (if required) and Click Next."
@@ -175,12 +184,12 @@ msgstr ""
 "Del mismo modo, cumplimente el resto de entradas como Output File, Excel "
 "Sheet Name y marque codificación UTF-8 (si es necesario) y haga clic en Next."
 
-#: ../../source/third_party_software.rst:90
+#: ../../source/third_party_software.rst:92
 #, fuzzy
 msgid "|image1096|"
-msgstr "|image109|"
+msgstr "|image1096|"
 
-#: ../../source/third_party_software.rst:92
+#: ../../source/third_party_software.rst:94
 msgid ""
 "Now you will be prompted for mapping the fields to recognise the fields by "
 "standard marc format."
@@ -188,7 +197,7 @@ msgstr ""
 "Ahora se le pedirá el mapeo de los campos con los campos de formato MARC "
 "estándar."
 
-#: ../../source/third_party_software.rst:95
+#: ../../source/third_party_software.rst:97
 msgid ""
 "Suppose for Field 0 that is first column I entered Map to: 022$a( Valid ISSN "
 "for the continuing resource) and then click on Apply."
@@ -196,17 +205,17 @@ msgstr ""
 "Suponga que para el Campo 0 que es la primera columna Mapee a: 022$a ( un "
 "ISSN válido para el recurso continuo) y luego haga clic en Apply."
 
-#: ../../source/third_party_software.rst:98
+#: ../../source/third_party_software.rst:100
 #, fuzzy
 msgid "|image1097|"
-msgstr "|image109|"
+msgstr "|image1097|"
 
-#: ../../source/third_party_software.rst:100
-#: ../../source/third_party_software.rst:272
+#: ../../source/third_party_software.rst:102
+#: ../../source/third_party_software.rst:275
 msgid "**Note**"
 msgstr "**Nota**"
 
-#: ../../source/third_party_software.rst:102
+#: ../../source/third_party_software.rst:104
 msgid ""
 "You can customize Indicators and all other things, for more information on "
 "marc21 format visit the `official library of congress site <http://www.loc."
@@ -216,27 +225,27 @@ msgstr ""
 "formato marc21 visite `official library of congress site <http://www.loc.gov/"
 "marc/bibliographic/>`__."
 
-#: ../../source/third_party_software.rst:106
+#: ../../source/third_party_software.rst:108
 msgid "Similarly map all other fields and then Click on Finish."
 msgstr "Del mismo modo mapee todos los demás campos y haga clic en Finalizar."
 
-#: ../../source/third_party_software.rst:108
+#: ../../source/third_party_software.rst:110
 #, fuzzy
 msgid "|image1098|"
-msgstr "|image109|"
+msgstr "|image1098|"
 
-#: ../../source/third_party_software.rst:110
+#: ../../source/third_party_software.rst:112
 msgid ""
 "And then a window will appear indicating that your Marc Text File(\\*.mrk) "
 "has been created."
 msgstr ""
 
-#: ../../source/third_party_software.rst:113
+#: ../../source/third_party_software.rst:115
 #, fuzzy
 msgid "|image1099|"
-msgstr "|image109|"
+msgstr "|image1099|"
 
-#: ../../source/third_party_software.rst:115
+#: ../../source/third_party_software.rst:117
 msgid ""
 "Click Close and we have created a .mrk file from .xls file in this step. You "
 "can view the file by double clicking on it."
@@ -244,11 +253,11 @@ msgstr ""
 "Haga clic en Cerrar y hemos creado un archivo. mrk de. xls en este paso. "
 "Puede ver el archivo haciendo doble clic sobre él."
 
-#: ../../source/third_party_software.rst:121
+#: ../../source/third_party_software.rst:123
 msgid "Convert .mrk file to .mrc"
 msgstr "Convertir archivo .mrk a .mrc"
 
-#: ../../source/third_party_software.rst:123
+#: ../../source/third_party_software.rst:125
 msgid ""
 "We will convert .mrk file that we have created in the above step into raw "
 "Marc format that can be directly imported into Koha."
@@ -256,132 +265,133 @@ msgstr ""
 "Vamos a convertir el archivo .mrk que hemos creado en el paso anterior en "
 "formato Marc puro que se puede importar directamente en Koha."
 
-#: ../../source/third_party_software.rst:126
+#: ../../source/third_party_software.rst:128
 msgid "For this again open MarcEdit and Select MARC Tools."
 msgstr "Para esto de nuevo abra MarcEdit y seleccione MARC Tools."
 
-#: ../../source/third_party_software.rst:128
+#: ../../source/third_party_software.rst:130
 #, fuzzy
 msgid "|image1100|"
-msgstr "|image110|"
+msgstr "|image1100|"
 
-#: ../../source/third_party_software.rst:130
+#: ../../source/third_party_software.rst:132
 msgid "Next Select MarcMaker to convert .mrk file into .mrc format."
 msgstr ""
 "A continuación seleccione MarcMaker para convertir un archivo .mrk a uno con "
 "formato .mrc."
 
-#: ../../source/third_party_software.rst:132
+#: ../../source/third_party_software.rst:134
 #, fuzzy
 msgid "|image1101|"
-msgstr "|image110|"
+msgstr "|image1101|"
 
-#: ../../source/third_party_software.rst:134
+#: ../../source/third_party_software.rst:136
 msgid "Locate your input file and name your output file. Then Click Execute."
 msgstr ""
 "Localice el archivo de entrada y el nombre de archivo de salida. Luego haga "
 "clic en Execute."
 
-#: ../../source/third_party_software.rst:136
+#: ../../source/third_party_software.rst:138
 #, fuzzy
 msgid "|image1102|"
-msgstr "|image110|"
+msgstr "|image1102|"
 
-#: ../../source/third_party_software.rst:138
+#: ../../source/third_party_software.rst:140
 msgid "And it will show you the Result."
 msgstr "Y se le mostrará el Resultado."
 
-#: ../../source/third_party_software.rst:140
+#: ../../source/third_party_software.rst:142
 #, fuzzy
 msgid "|image1103|"
-msgstr "|image110|"
+msgstr "|image1103|"
 
-#: ../../source/third_party_software.rst:142
+#: ../../source/third_party_software.rst:144
 msgid "Click Close and now we have raw Marc records with us (.mrc file)."
 msgstr ""
 "Haga clic en Cerrar y ahora tenemos registros MARC nativos ( archivos .mrc)."
 
-#: ../../source/third_party_software.rst:147
+#: ../../source/third_party_software.rst:149
 msgid "Import .mrc into Koha"
 msgstr "Importar .mrc a Koha"
 
-#: ../../source/third_party_software.rst:149
+#: ../../source/third_party_software.rst:151
 msgid ""
-"More information on importing records into Koha can be found in the ':ref:"
-"`Stage MARC Records for Import`' section of this manual."
+"More information on importing records into Koha can be found in the :ref:"
+"`Stage MARC records for import <stage-marc-records-for-import-label>` "
+"section of this manual."
 msgstr ""
 
-#: ../../source/third_party_software.rst:152
+#: ../../source/third_party_software.rst:155
 msgid "Finally we will import above created .mrc file into Koha."
 msgstr "Por último vamos a importar el archivo anterior .mrc a Koha."
 
-#: ../../source/third_party_software.rst:154
+#: ../../source/third_party_software.rst:157
 msgid "Click on Tools in your Koha staff client."
 msgstr "Haga clic en Herramientas en la interfaz de administración de Koha."
 
-#: ../../source/third_party_software.rst:156
+#: ../../source/third_party_software.rst:159
 #, fuzzy
 msgid "|image1104|"
-msgstr "|image110|"
+msgstr "|image1104|"
 
-#: ../../source/third_party_software.rst:158
+#: ../../source/third_party_software.rst:161
 msgid "Next Click on Stage MARC Records for Import."
 msgstr "A continuación haga clic en Registros MARC preparados para importar"
 
-#: ../../source/third_party_software.rst:160
+#: ../../source/third_party_software.rst:163
 #, fuzzy
 msgid "|image1105|"
-msgstr "|image110|"
+msgstr "|image1105|"
 
-#: ../../source/third_party_software.rst:162
+#: ../../source/third_party_software.rst:165
 msgid ""
 "After this, choose your previously created .mrc file and click on Upload."
 msgstr "Después elija el archivo creado previamente .mrc y haga clic en Subir."
 
-#: ../../source/third_party_software.rst:165
+#: ../../source/third_party_software.rst:168
 #, fuzzy
 msgid "|image1106|"
-msgstr "|image110|"
+msgstr "|image1106|"
 
-#: ../../source/third_party_software.rst:167
+#: ../../source/third_party_software.rst:170
 msgid ""
 "You can also add comment about file and finally click on Stage For Import."
 msgstr ""
 "También puede agregar un comentario sobre del archivo y, finalmente, haga "
 "clic en Preparado para la importación."
 
-#: ../../source/third_party_software.rst:170
+#: ../../source/third_party_software.rst:173
 #, fuzzy
 msgid "|image1107|"
-msgstr "|image110|"
+msgstr "|image1107|"
 
-#: ../../source/third_party_software.rst:172
+#: ../../source/third_party_software.rst:175
 msgid "When the import is done, you will get a result something like this"
 msgstr "Cuando la importación este hecha, obtendrá un resultado como este"
 
-#: ../../source/third_party_software.rst:174
+#: ../../source/third_party_software.rst:177
 #, fuzzy
 msgid "|image1108|"
-msgstr "|image110|"
+msgstr "|image1108|"
 
-#: ../../source/third_party_software.rst:176
+#: ../../source/third_party_software.rst:179
 msgid "Next, click on Manage staged records."
 msgstr "A continuación, haga clic en gestionar registros preparados."
 
-#: ../../source/third_party_software.rst:178
+#: ../../source/third_party_software.rst:181
 msgid "Here you can even change matching rules."
 msgstr "Aquí usted puede incluso cambiar las reglas de la importación."
 
-#: ../../source/third_party_software.rst:180
+#: ../../source/third_party_software.rst:183
 #, fuzzy
 msgid "|image1109|"
-msgstr "|image110|"
+msgstr "|image1109|"
 
-#: ../../source/third_party_software.rst:182
+#: ../../source/third_party_software.rst:185
 msgid "Click on Import this batch into catalog when you are done."
 msgstr "Haga clic en Importar por lotes a este catálogo cuando haya terminado."
 
-#: ../../source/third_party_software.rst:184
+#: ../../source/third_party_software.rst:187
 msgid ""
 "Thats it. After all the records get imported, check Status and it should "
 "read \"imported\""
@@ -389,27 +399,28 @@ msgstr ""
 "Eso es todo. Después de que todos los registros se hayan importado, "
 "compruebe el estado y debería leerse \"importado\""
 
-#: ../../source/third_party_software.rst:187
+#: ../../source/third_party_software.rst:190
 #, fuzzy
 msgid "|image1110|"
-msgstr "|image110|"
+msgstr "|image1110|"
 
-#: ../../source/third_party_software.rst:189
+#: ../../source/third_party_software.rst:192
 msgid "You can even undo the Import operation."
 msgstr "Incluso puede deshacer la operación de importación."
 
-#: ../../source/third_party_software.rst:191
+#: ../../source/third_party_software.rst:194
 msgid "And within few minutes, we have imported around 10,000 records in Koha"
 msgstr ""
 "Y en algunos minutos, hemos importado alrededor de 10.000 registros a Koha"
 
-#: ../../source/third_party_software.rst:196
+#: ../../source/third_party_software.rst:199
 msgid "OCLC Connexion Gateway"
 msgstr "OCLC Connexion Gateway"
 
-#: ../../source/third_party_software.rst:198
+#: ../../source/third_party_software.rst:201
+#, fuzzy
 msgid ""
-"Koha can be set to work with the OCLC Connextion Gateway. This allows "
+"Koha can be set to work with the OCLC Connexion Gateway. This allows "
 "libraries to use OCLC Connexion as their cataloging tool and simply send "
 "those records to Koha with a single click. The following instructions will "
 "help you set up the OCLC Connexion Gateway, if you have a system "
@@ -422,11 +433,11 @@ msgstr ""
 "OCLC Connextion, si usted tiene un administrador de sistemas tendrá que "
 "consultar con ellos en este proceso."
 
-#: ../../source/third_party_software.rst:207
+#: ../../source/third_party_software.rst:210
 msgid "Setting up OCLC service on Koha"
 msgstr "Configurando el servicio OCLC en Koha"
 
-#: ../../source/third_party_software.rst:209
+#: ../../source/third_party_software.rst:212
 msgid ""
 "First, you'll need to create a file somewhere on your system with "
 "configuration information.  You could put this anywhere that is visible to "
@@ -436,21 +447,21 @@ msgstr ""
 "la información de configuración. Usted podrá colocar esto en cualquier lugar "
 "el cual será visible por la cuenta que ejecutará el servicio."
 
-#: ../../source/third_party_software.rst:213
+#: ../../source/third_party_software.rst:216
 msgid "The file contains 11 lines. The first 6 will be about your Koha system:"
 msgstr ""
 "El archivo contiene 11 líneas. Las primeras 6 serán acerca de sus sistema "
 "Koha:"
 
-#: ../../source/third_party_software.rst:224
+#: ../../source/third_party_software.rst:227
 msgid "The remaining lines describe how to do the staging:"
 msgstr "Las líneas restantes describen cómo hacer la puesta en escena:"
 
-#: ../../source/third_party_software.rst:234
+#: ../../source/third_party_software.rst:237
 msgid "A sample file would look like this:"
 msgstr "Un archivo de ejemplo luciría como este:"
 
-#: ../../source/third_party_software.rst:250
+#: ../../source/third_party_software.rst:253
 msgid ""
 "When choosing an 'import\\_mode' if you use \"direct\" then the staged "
 "record will be immediately imported into Koha, and should be searchable "
@@ -459,7 +470,7 @@ msgid ""
 "Records <staged-marc-record-management-label>` tool to finish the import."
 msgstr ""
 
-#: ../../source/third_party_software.rst:256
+#: ../../source/third_party_software.rst:259
 msgid ""
 "If you import multiple records, they'll be in the same batch, until that "
 "batch is imported, then a new batch will be created."
@@ -467,35 +478,38 @@ msgstr ""
 "Si importa múltiples registros, entrarán en el mismo lote, hasta que ese "
 "lote sea importado, a continuación se creará un nuevo lote."
 
-#: ../../source/third_party_software.rst:259
+#: ../../source/third_party_software.rst:262
 msgid "In \"direct\" mode, each record will be in its' own batch."
 msgstr "En modo \"direct\", cada registro entrará en su propio lote."
 
-#: ../../source/third_party_software.rst:261
+#: ../../source/third_party_software.rst:264
 msgid "To start the service, run the script:"
 msgstr "Para iniciar el servicio, ejecute el script:"
 
-#: ../../source/third_party_software.rst:270
+#: ../../source/third_party_software.rst:273
 msgid "Setting up your OCLC desktop client"
 msgstr "Configurar el cliente de escritorio de OCLC"
 
-#: ../../source/third_party_software.rst:274
+#: ../../source/third_party_software.rst:277
 msgid "Screenshots are OCLC Connexion Client v.2.50, Koha v.3.12"
 msgstr ""
 "La captura de pantalla muestra la OCLC Connexion Client v.2.50, Koha v.3.12"
 
-#: ../../source/third_party_software.rst:276
+#: ../../source/third_party_software.rst:279
 msgid ""
 "To set up the OCLC Connexion desktop client to connect to Koha, go to Tools "
 "> Options, then choose the Export tab."
 msgstr ""
+"Para configurar el cliente del escritorio de OCLC Connexion para conectar "
+"con Koha, diríjase a Herramientas > Opciones, después elija la pestaña "
+"Exportar."
 
-#: ../../source/third_party_software.rst:279
+#: ../../source/third_party_software.rst:282
 #, fuzzy
 msgid "|image1317|"
-msgstr "|image131|"
+msgstr "|image1317|"
 
-#: ../../source/third_party_software.rst:281
+#: ../../source/third_party_software.rst:284
 msgid ""
 "Click the \"Create...\" button to set up a new destination, then choose "
 "\"OCLC Gateway Export\" and click OK."
@@ -503,48 +517,48 @@ msgstr ""
 "Haga clic en el botón \"Crear ...\" para configurar un nuevo destino, a "
 "continuación, seleccione \"Exportar Gateway OCLC\" y haga clic en OK."
 
-#: ../../source/third_party_software.rst:284
+#: ../../source/third_party_software.rst:287
 msgid "Enter the following information:"
 msgstr "Ingrese la siguiente información:"
 
-#: ../../source/third_party_software.rst:286
+#: ../../source/third_party_software.rst:289
 msgid ""
 "\"Host Name:\" Your catalog’s appropriate IP address (from your :ref:`config "
 "file above <setting-up-oclc-service-on-koha-label>`)"
 msgstr ""
 
-#: ../../source/third_party_software.rst:289
+#: ../../source/third_party_software.rst:292
 msgid ""
 "\"Port:\" Your catalog's appropriate port number (from your :ref:`config "
 "file above <setting-up-oclc-service-on-koha-label>`)"
 msgstr ""
 
-#: ../../source/third_party_software.rst:292
+#: ../../source/third_party_software.rst:295
 msgid "\"Login ID:\" The cataloger's Koha login"
 msgstr "\"Login ID:\" El usuario Koha del catalogador"
 
-#: ../../source/third_party_software.rst:294
+#: ../../source/third_party_software.rst:297
 msgid "\"Password:\" The cataloger's Koha password"
 msgstr "\"Password:\" La clave Koha del catalogador"
 
-#: ../../source/third_party_software.rst:296
+#: ../../source/third_party_software.rst:299
 msgid "\"Notify Host Before Disconnect\" = checked,"
 msgstr "\"Notify Host Before Disconnect\" = chequeado,"
 
-#: ../../source/third_party_software.rst:298
+#: ../../source/third_party_software.rst:301
 msgid "\"Timeout\" = 100, \"Retries\" = 3, \"Delay\" = 0 (zero),"
 msgstr "\"Timeout\" = 100, \"Retries\" = 3, \"Delay\" = 0 (cero),"
 
-#: ../../source/third_party_software.rst:300
+#: ../../source/third_party_software.rst:303
 msgid "\"Send Local System Logon ID Password\" = checked."
 msgstr "\"Send Local System Logon ID Password\" = chequeado."
 
-#: ../../source/third_party_software.rst:302
+#: ../../source/third_party_software.rst:305
 #, fuzzy
 msgid "|image1111|"
-msgstr "|image111|"
+msgstr "|image1111|"
 
-#: ../../source/third_party_software.rst:304
+#: ../../source/third_party_software.rst:307
 msgid ""
 "Select \"OK\" when finished, and you should see your new \"Gateway Export\" "
 "option listed (The catalog's IP address and port are blacked out in the "
@@ -554,11 +568,11 @@ msgstr ""
 "\"Gateway Export\" listada (La dirección IP y el puerto están bloqueados en "
 "la siguiente captura de pantalla)"
 
-#: ../../source/third_party_software.rst:308
+#: ../../source/third_party_software.rst:311
 msgid "Gateway Export Added"
 msgstr "Gateway Export agregado"
 
-#: ../../source/third_party_software.rst:310
+#: ../../source/third_party_software.rst:313
 msgid ""
 "Click on \"Record Characteristics\" and make sure that the bibliographic "
 "records are using MARC21, UTF-8 Unicode, and click OK to save."
@@ -567,11 +581,11 @@ msgstr ""
 "bibliográficos utilizan MARC21, UTF-8 Unicode, y haga clic en Aceptar para "
 "guardar."
 
-#: ../../source/third_party_software.rst:314
+#: ../../source/third_party_software.rst:317
 msgid "Record Characteristics"
 msgstr "Características del registro"
 
-#: ../../source/third_party_software.rst:316
+#: ../../source/third_party_software.rst:319
 msgid ""
 "You should be ready to go!  To export a record from OCLC Connexion Client to "
 "Koha, just press F5 while the record is on-screen.  The export dialog will "
@@ -588,21 +602,21 @@ msgstr ""
 "incluyendo su número biblio, y una dirección URL que puede copiar en su "
 "navegador web para acceder directamente al registro."
 
-#: ../../source/third_party_software.rst:326
+#: ../../source/third_party_software.rst:329
 msgid "Using the OCLC Connexion Gateway"
 msgstr "Utilizando el OCLC Connexion Gateway"
 
-#: ../../source/third_party_software.rst:328
+#: ../../source/third_party_software.rst:331
 msgid "Records can be exported from Connexion either in a batch or one by one."
 msgstr ""
 "Los Registros pueden ser exportados desde el Connexion ya sea en lote o uno "
 "por uno."
 
-#: ../../source/third_party_software.rst:333
+#: ../../source/third_party_software.rst:336
 msgid "Exporting records one by one"
 msgstr "Exportando registros uno por uno"
 
-#: ../../source/third_party_software.rst:335
+#: ../../source/third_party_software.rst:338
 msgid ""
 "To export bibliographic records one by one, be sure your \"Batch\" options "
 "are correct: from the \"Tools\" menu, select \"Options\", and select the "
@@ -610,12 +624,12 @@ msgid ""
 "\"Bibliographic Record Export\" should be unchecked"
 msgstr ""
 
-#: ../../source/third_party_software.rst:340
+#: ../../source/third_party_software.rst:343
 #, fuzzy
 msgid "|image1318|"
-msgstr "|image131|"
+msgstr "|image1318|"
 
-#: ../../source/third_party_software.rst:342
+#: ../../source/third_party_software.rst:345
 msgid ""
 "When ready to export, from the \"Action\" menu, select \"Export\" or use the "
 "F5 key. You will see a screen similar to the following if the import is "
@@ -623,36 +637,36 @@ msgid ""
 "resulting URL into your Koha catalog to see the new record."
 msgstr ""
 
-#: ../../source/third_party_software.rst:347
-#: ../../source/third_party_software.rst:352
+#: ../../source/third_party_software.rst:350
+#: ../../source/third_party_software.rst:355
 #, fuzzy
 msgid "|image1319|"
-msgstr "|image131|"
+msgstr "|image1319|"
 
-#: ../../source/third_party_software.rst:349
+#: ../../source/third_party_software.rst:352
 msgid ""
 "If the record was overlaid, you will see a message to that effect in the "
 "\"OCLC Gateway Export Status\" window"
 msgstr ""
 
-#: ../../source/third_party_software.rst:357
+#: ../../source/third_party_software.rst:360
 msgid "Exporting records in a batch"
 msgstr "Exportando registro en lote"
 
-#: ../../source/third_party_software.rst:359
+#: ../../source/third_party_software.rst:362
 msgid ""
 "To export bibliographic records in a batch, be sure your \"Batch\" options "
 "are correct: from the \"Tools\" menu, select \"Options\", and select the "
 "\"Batch\" tab. In the \"Perform local actions in batch\" area, "
-"\"Bibliographic Record Export\" should be checkedOCLC"
+"\"Bibliographic Record Export\" should be checked"
 msgstr ""
 
-#: ../../source/third_party_software.rst:364
+#: ../../source/third_party_software.rst:367
 #, fuzzy
 msgid "|image1320|"
-msgstr "|image132|"
+msgstr "|image1320|"
 
-#: ../../source/third_party_software.rst:366
+#: ../../source/third_party_software.rst:369
 msgid ""
 "When a record is ready to export, from the \"Action\" menu, select \"Export"
 "\" or use the F5 key, and it’s export status will be \"ready.\""
@@ -661,18 +675,18 @@ msgstr ""
 "seleccione \"Export\" o utilice la tecla F5, y el estado de exportación debe "
 "estar en \"ready\"."
 
-#: ../../source/third_party_software.rst:369
+#: ../../source/third_party_software.rst:372
 msgid ""
 "When ready to export the batch, from the \"Batch\" menu, select \"Process "
 "batch\" and check the appropriate \"Path\" and \"Export\" boxes"
 msgstr ""
 
-#: ../../source/third_party_software.rst:372
+#: ../../source/third_party_software.rst:375
 #, fuzzy
 msgid "|image1321|"
-msgstr "|image132|"
+msgstr "|image1321|"
 
-#: ../../source/third_party_software.rst:374
+#: ../../source/third_party_software.rst:377
 msgid ""
 "The export will begin, and the bib records will be exported & imported into "
 "Koha one by one; you will see \"OCLC Gateway Export Status\" windows, as "
@@ -683,25 +697,25 @@ msgid ""
 "(depending on your Client options for that)."
 msgstr ""
 
-#: ../../source/third_party_software.rst:385
+#: ../../source/third_party_software.rst:388
 msgid "Items in OCLC"
 msgstr "Ejemplares en OCLC"
 
-#: ../../source/third_party_software.rst:387
+#: ../../source/third_party_software.rst:390
 msgid ""
 "If you'd like to create your item records in OCLC you can do so by addding a "
-"952 for each item to the bib record you're cataloging. The :ref:`Item/"
-"Holdings Cataloging Guide <item/holdings-record-cataloging-guide-label>` "
+"952 for each item to the bib record you're cataloging. The :ref:`location "
+"and item information <952-location-item-information-label>` cataloging guide "
 "will break down what subfields you can use in the 952, but at the minimum "
 "you want to have subfield 2, a, b, and y on your items."
 msgstr ""
 
-#: ../../source/third_party_software.rst:393
+#: ../../source/third_party_software.rst:396
 msgid ""
 "952 \\\\\\\\$2CLASSIFICATION$aHOMEBRANCHCODE$bHOLDINGBRANCHCODE$yITEMTYPECODE"
 msgstr ""
 
-#: ../../source/third_party_software.rst:396
+#: ../../source/third_party_software.rst:399
 msgid ""
 "The subfield 2 holds the classification code. This can be ddc for Dewey or "
 "lcc for Library of Congress or z for Custom. Other classification sources "
@@ -709,56 +723,57 @@ msgid ""
 "label>` area in administration"
 msgstr ""
 
-#: ../../source/third_party_software.rst:401
+#: ../../source/third_party_software.rst:404
 msgid ""
 "Subfield a is your home library and needs to be the code for your home "
 "library, not the library name. You can find these codes in the :ref:"
-"`Libraries & Groups` administration area."
+"`Libraries <libraries-label>` administration area."
 msgstr ""
 
-#: ../../source/third_party_software.rst:405
+#: ../../source/third_party_software.rst:408
 msgid ""
 "Subfield b is your holding library and needs to be the code for your holding "
 "library, not the library name. You can find these codes in the :ref:"
-"`Libraries & Groups` administration area."
+"`Libraries <libraries-label>` administration area."
 msgstr ""
 
-#: ../../source/third_party_software.rst:409
+#: ../../source/third_party_software.rst:412
 msgid ""
 "Subfield y is your item type code. It needs to be the code, not the item "
 "type name. You can find these codes in the :ref:`Item Types <item-types-"
 "label>` administration area."
 msgstr ""
 
-#: ../../source/third_party_software.rst:413
+#: ../../source/third_party_software.rst:416
 msgid "952 \\\\\\\\$2ddc$aMAIN$bMAIN$yBOOK"
 msgstr ""
 
-#: ../../source/third_party_software.rst:415
+#: ../../source/third_party_software.rst:418
 msgid ""
 "In addition to these required fields you can enter any other subfield you'd "
 "like. Most libraries will enter a call number in subfield o and a barcode in "
-"subfield p as well. Review the :ref:`Item/Holdings Cataloging Guide <item/"
-"holdings-record-cataloging-guide-label>` for a full list of subfields and "
-"values."
+"subfield p as well. Review the :ref:`Location and item information <952-"
+"location-item-information-label>` cataloging guide for a full list of "
+"subfields and values."
 msgstr ""
 
-#: ../../source/third_party_software.rst:423
+#: ../../source/third_party_software.rst:425
 msgid "Talking Tech"
 msgstr "Talking Tech"
 
-#: ../../source/third_party_software.rst:425
+#: ../../source/third_party_software.rst:427
 msgid ""
 "Talking Tech I-tiva is a third party, proprietary, product that libraries "
 "can subscribe to. Learn more here: http://www.talkingtech.com/solutions/"
 "library."
 msgstr ""
 
-#: ../../source/third_party_software.rst:432
-msgid "Installation and Setup Instructions"
+#: ../../source/third_party_software.rst:434
+#, fuzzy
+msgid "Installation and setup instructions"
 msgstr "Instrucciones de instalación y configuración"
 
-#: ../../source/third_party_software.rst:434
+#: ../../source/third_party_software.rst:436
 msgid ""
 "Be sure you've run installer/data/mysql/atomicupdate/Bug-4246-Talking-Tech-"
 "itiva-phone-notifications.pl to install the required data pack (new syspref, "
@@ -769,40 +784,44 @@ msgstr ""
 "paquetes de datos (new syspref, notice placeholders and messaging transport "
 "preferences)"
 
-#: ../../source/third_party_software.rst:439
+#: ../../source/third_party_software.rst:441
 #, fuzzy
 msgid ""
-"To use, :ref:`TalkingTechItivaPhoneNotification` syspref must be turned on."
+"To use, :ref:`TalkingTechItivaPhoneNotification "
+"<talkingtechitivaphonenotification-label>` system preference must be turned "
+"on."
 msgstr ""
 "Debe habilitar la preferencia TalkingTechItivaPhoneNotification para poder "
 "utilizar las plantillas del teléfono."
 
-#: ../../source/third_party_software.rst:443
+#: ../../source/third_party_software.rst:445
 msgid ""
 "If you wish to process PREOVERDUE or RESERVES messages, you'll need the :ref:"
-"`EnhancedMessagingPreferences` system preference turned on, and patrons to "
-"have filled in a preference for receiving these notices by phone."
+"`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system "
+"preference turned on, and patrons to have filled in a preference for "
+"receiving these notices by phone."
 msgstr ""
 
-#: ../../source/third_party_software.rst:448
+#: ../../source/third_party_software.rst:450
 msgid ""
-"For OVERDUE messages, overdue notice triggers must be configured under Koha -"
-"> Tools -> :ref:`Overdue Notice Triggers <overdue-notice/status-triggers-"
-"label>`. Either branch-specific triggers or the default level triggers may "
-"be used (script will select whichever is appropriate)."
+"For OVERDUE messages, overdue notice triggers must be configured under More "
+"> Tools > :ref:`Overdue notice/status triggers <overdue-notice/status-"
+"triggers-label>`. Either branch-specific triggers or the default level "
+"triggers may be used (script will select whichever is appropriate)."
 msgstr ""
-
-#: ../../source/third_party_software.rst:456
-msgid "Sending Notices File"
-msgstr "Enviando archivo de avisos"
 
 #: ../../source/third_party_software.rst:458
+#, fuzzy
+msgid "Sending notices file"
+msgstr "Enviando archivo de avisos"
+
+#: ../../source/third_party_software.rst:460
 msgid ""
-"Add the :ref:`TalkingTech\\_itiva\\_outbound.pl <sending-notices-file-"
+"Add the :ref:`TalkingTech\\_itiva\\_outbound.pl <cron-sending-notices-file-"
 "label>` script to your crontab"
 msgstr ""
 
-#: ../../source/third_party_software.rst:461
+#: ../../source/third_party_software.rst:463
 msgid ""
 "Add an FTP/SFTP or other transport method to send the output file to the I-"
 "tiva server"
@@ -810,22 +829,23 @@ msgstr ""
 "Agregar un FTP/SFTP u otro método de transporte para enviar un archivo de "
 "salida al servidor I-tiva"
 
-#: ../../source/third_party_software.rst:464
+#: ../../source/third_party_software.rst:466
 msgid ""
 "If you wish, archive the sent notices file in another directory after sending"
 msgstr ""
 "Si lo desea, guarde los archivos de avisos enviados en otro directorio "
 "después del envío."
 
-#: ../../source/third_party_software.rst:467
+#: ../../source/third_party_software.rst:469
 msgid "Run TalkingTech\\_itiva\\_outbound.pl --help for more information"
 msgstr ""
 
-#: ../../source/third_party_software.rst:472
-msgid "Receiving Results File"
+#: ../../source/third_party_software.rst:474
+#, fuzzy
+msgid "Receiving results file"
 msgstr "Recepción de archivo de resultados"
 
-#: ../../source/third_party_software.rst:474
+#: ../../source/third_party_software.rst:476
 msgid ""
 "Add an FTP/SFTP or other transport method to send the Results file to a "
 "known directory on your Koha server"
@@ -833,19 +853,19 @@ msgstr ""
 "Agregar un FTP/SFTP u otro método de transporte para enviar el archivo de "
 "resultados a un directorio conocido en su servidor Koha"
 
-#: ../../source/third_party_software.rst:477
+#: ../../source/third_party_software.rst:479
 msgid ""
-"Add the :ref:`TalkingTech\\_itiva\\_inbound.pl <receiving-notices-file-"
+"Add the :ref:`TalkingTech\\_itiva\\_inbound.pl <cron-receiving-notices-file-"
 "label>` script to your crontab, aimed at that directory"
 msgstr ""
 
-#: ../../source/third_party_software.rst:480
+#: ../../source/third_party_software.rst:482
 msgid ""
 "If you wish, archive the results file in another directory after processing"
 msgstr ""
 "Si desea, guarde el archivo de resultados en otro directorio después de su "
 "procesamiento"
 
-#: ../../source/third_party_software.rst:483
+#: ../../source/third_party_software.rst:485
 msgid "Run TalkingTech\\_itiva\\_inbound.pl --help for more information"
 msgstr ""

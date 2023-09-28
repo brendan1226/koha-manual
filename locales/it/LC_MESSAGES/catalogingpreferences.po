@@ -1,0 +1,1913 @@
+# Italian translations for Koha Manual package.
+# Copyright (C) 2020, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-03-01 20:19-0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Pootle-Path: /it/manual22.11/catalogingpreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/catalogingpreferences.rst:6
+msgid "Cataloging"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Cataloging"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:14
+msgid "Display"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:19
+msgid "AcquisitionDetails"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:21
+msgid ""
+"Asks: \\_\\_\\_ acquisition details on the bibliographic record detail page."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:23
+#: ../../source/catalogingpreferences.rst:80
+#: ../../source/catalogingpreferences.rst:781
+msgid "Default: Show"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:25
+#: ../../source/catalogingpreferences.rst:82
+#: ../../source/catalogingpreferences.rst:133
+#: ../../source/catalogingpreferences.rst:188
+#: ../../source/catalogingpreferences.rst:263
+#: ../../source/catalogingpreferences.rst:337
+#: ../../source/catalogingpreferences.rst:385
+#: ../../source/catalogingpreferences.rst:491
+#: ../../source/catalogingpreferences.rst:518
+#: ../../source/catalogingpreferences.rst:588
+#: ../../source/catalogingpreferences.rst:744
+#: ../../source/catalogingpreferences.rst:783
+#: ../../source/catalogingpreferences.rst:813
+#: ../../source/catalogingpreferences.rst:843
+#: ../../source/catalogingpreferences.rst:869
+#: ../../source/catalogingpreferences.rst:953
+#: ../../source/catalogingpreferences.rst:1036
+#: ../../source/catalogingpreferences.rst:1114
+#: ../../source/catalogingpreferences.rst:1193
+#: ../../source/catalogingpreferences.rst:1336
+#: ../../source/catalogingpreferences.rst:1363
+msgid "Values:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:27
+#: ../../source/catalogingpreferences.rst:84
+#: ../../source/catalogingpreferences.rst:785
+#: ../../source/catalogingpreferences.rst:871
+#: ../../source/catalogingpreferences.rst:1365
+msgid "Don't show"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:29
+#: ../../source/catalogingpreferences.rst:86
+#: ../../source/catalogingpreferences.rst:787
+#: ../../source/catalogingpreferences.rst:873
+#: ../../source/catalogingpreferences.rst:1367
+msgid "Show"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:31
+#: ../../source/catalogingpreferences.rst:49
+#: ../../source/catalogingpreferences.rst:88
+#: ../../source/catalogingpreferences.rst:148
+#: ../../source/catalogingpreferences.rst:168
+#: ../../source/catalogingpreferences.rst:209
+#: ../../source/catalogingpreferences.rst:220
+#: ../../source/catalogingpreferences.rst:243
+#: ../../source/catalogingpreferences.rst:275
+#: ../../source/catalogingpreferences.rst:325
+#: ../../source/catalogingpreferences.rst:345
+#: ../../source/catalogingpreferences.rst:360
+#: ../../source/catalogingpreferences.rst:395
+#: ../../source/catalogingpreferences.rst:473
+#: ../../source/catalogingpreferences.rst:503
+#: ../../source/catalogingpreferences.rst:524
+#: ../../source/catalogingpreferences.rst:554
+#: ../../source/catalogingpreferences.rst:572
+#: ../../source/catalogingpreferences.rst:609
+#: ../../source/catalogingpreferences.rst:647
+#: ../../source/catalogingpreferences.rst:684
+#: ../../source/catalogingpreferences.rst:728
+#: ../../source/catalogingpreferences.rst:750
+#: ../../source/catalogingpreferences.rst:789
+#: ../../source/catalogingpreferences.rst:849
+#: ../../source/catalogingpreferences.rst:875
+#: ../../source/catalogingpreferences.rst:902
+#: ../../source/catalogingpreferences.rst:925
+#: ../../source/catalogingpreferences.rst:965
+#: ../../source/catalogingpreferences.rst:990
+#: ../../source/catalogingpreferences.rst:1013
+#: ../../source/catalogingpreferences.rst:1042
+#: ../../source/catalogingpreferences.rst:1068
+#: ../../source/catalogingpreferences.rst:1099
+#: ../../source/catalogingpreferences.rst:1130
+#: ../../source/catalogingpreferences.rst:1150
+#: ../../source/catalogingpreferences.rst:1174
+#: ../../source/catalogingpreferences.rst:1199
+#: ../../source/catalogingpreferences.rst:1223
+#: ../../source/catalogingpreferences.rst:1249
+#: ../../source/catalogingpreferences.rst:1272
+#: ../../source/catalogingpreferences.rst:1369
+msgid "Description:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:33
+msgid ""
+"This system preference controls whether a tab will show on the detail page "
+"in the staff interface that includes detailed acquisitions information for "
+"the title. This tab will include links to order information stored in the "
+"acquisitions module."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:38
+msgid "|AcquisitionDetails|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:43
+msgid "AuthoritySeparator"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:45
+msgid "Asks: Separate main entry and subdivisions with \\_\\_\\_."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:47
+msgid "Default: --"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:51
+msgid ""
+"This system preference allows you to choose the character or characters that "
+"is used to separate the main entry and the subdivisions in authorities."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:54
+msgid "For example, -- will make authorities appear like this:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:56
+msgid "Cats--Fiction"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:58
+msgid ""
+"This is used for non-XSLT views only. Whether or not you use XSLT views is "
+"determined by the following system preferences:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:61
+msgid ":ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:63
+msgid ":ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:65
+msgid ":ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:67
+msgid ":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:69
+msgid ":ref:`XSLTListsDisplay <XSLTListsDisplay-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:71
+msgid ":ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:76
+msgid "hide\\_marc"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:78
+msgid ""
+"Asks: \\_\\_\\_ MARC tag numbers, subfield codes and indicators in MARC "
+"views."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:90
+msgid ""
+"This system preference can be used to hide the MARC tag numbers and "
+"indicators in the staff interface and OPAC MARC views."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:93
+msgid ""
+"When set to 'Show', the MARC view of a bibliographic record will display the "
+"MARC field numbers and indicators."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:96
+#: ../../source/catalogingpreferences.rst:107
+msgid "In the MARC view of the staff interface:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:98
+msgid "|hide_marc-show-staff|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:100
+#: ../../source/catalogingpreferences.rst:111
+msgid "In the MARC view of the OPAC:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:102
+msgid "|hide_marc-show-opac|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:104
+msgid ""
+"When set to \"Don't show\", the MARC view of a bibliographic record will "
+"only display the field name."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:109
+msgid "|hide_marc-dontshow-staff|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:113
+msgid "|hide_marc-dontshow-opac|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:117
+msgid ""
+"Contrary to the description, the subfield codes are not affected by this "
+"system preference."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:122
+msgid "This system preference only affects the bibliographic record display."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:127
+msgid "IntranetBiblioDefaultView"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:129
+msgid "Default: ISBD form"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:131
+msgid "Asks: By default, display bibliographic records in \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:135
+msgid ""
+"ISBD form -- displays records in the staff interface in the old card catalog "
+"format"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:138
+msgid "See :ref:`ISBD <ISBD-label>` preference for more information"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:140
+msgid ""
+"Labelled MARC form -- displays records in the staff interface in MARC with "
+"text labels to explain the different fields"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:143
+msgid "MARC form -- displays records in the staff interface in MARC"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:145
+msgid ""
+"normal form -- visual display in the staff interface (for the average person)"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:150
+msgid ""
+"This setting determines the bibliographic record display when searching the "
+"catalog on the staff interface. This setting does not affect the display in "
+"the OPAC which is changed using the :ref:`BiblioDefaultView "
+"<BiblioDefaultView-label>` preference under the OPAC preference tab. This "
+"setting changes the look of the record when first displayed. The MARC and "
+"ISBD views can still be seen by clicking in the sidebar."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:161
+msgid "ISBD"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:163
+msgid ""
+"Default: See `ISBD view configuration <https://wiki.koha-community.org/wiki/"
+"ISBD_view_configuration>` on the wiki."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:166
+msgid "Asks: Use the following as the ISBD template:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:170
+msgid ""
+"This determines how the ISBD information will display in the staff client. "
+"Elements in the list can be reordered to produce a different ISBD view. "
+"ISBD, the International Standard Bibliographic Description, was first "
+"introduced by IFLA (International Federation of Library Associations) in "
+"1969 in order to provide guidelines for descriptive cataloging. The purpose "
+"of ISBD is to aid the international exchange of bibliographic records for a "
+"variety of materials."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:182
+msgid "LabelMARCView"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:184
+msgid "Default: Don't"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:186
+msgid ""
+"Asks: \\_\\_\\_ collapse repeated tags of the same type into one tag entry."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:190
+msgid ""
+"Do -- will combine all identical tag numbers under one heading in the MARC "
+"view in the OPAC and Staff Client"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:193
+msgid "|image17|"
+msgstr "|image17|"
+
+#: ../../source/catalogingpreferences.rst:195
+msgid ""
+"Don't -- will list all of the tags individually in the MARC view in the OPAC "
+"and Staff Client"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:198
+msgid "|image18|"
+msgstr "|image18|"
+
+#: ../../source/catalogingpreferences.rst:203
+msgid "MARCFieldDocURL"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:205
+msgid "Default: blank"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:207
+msgid ""
+"Asks: Use \\_\\_\\_ as the URL for MARC field documentation. Possible "
+"substitutions are {MARC} (marc flavour, eg. \"MARC21\" or \"UNIMARC\"), "
+"{FIELD} (field number, eg. \"000\" or \"048\"), {LANG} (user language, eg. "
+"\"en\" or \"fi-FI\"). If left empty, the format documentation on http://loc."
+"gov (MARC21) or http://archive.ifla.org (UNIMARC) is used. For example "
+"http://fielddoc.example.com/?marc={MARC}&field={FIELD}&language={LANG}"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:211
+msgid ""
+"This system preference lets you choose the source of the MARC documentation "
+"available through the \"?\" next to MARC fields."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:216
+msgid "MergeReportFields"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:218
+msgid "Asks: \\_\\_\\_ fields to display for deleted records after merge"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:222
+msgid ""
+"When merging records together you can receive a report of the merge process "
+"once it's done, this preference lets you set the default values for this "
+"report."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:226
+msgid "Example: '001,245ab,600' displays:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:228
+msgid "value of 001"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:230
+msgid "subfields a and b of fields 245"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:232
+msgid "all subfields of fields 600"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:237
+msgid "NotesToHide"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:239
+msgid ""
+"Asks: Don't show these \\_\\_\\_ note fields in title notes separator (OPAC "
+"record details) and in the description separator (Staff client record "
+"details)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:245
+msgid ""
+"This system preference lets you define which of your note fields are hidden "
+"from the title notes (OPAC) and descriptions (Staff) tabs. Enter the values "
+"as a comma separated list. For example to hide the local note and the "
+"bibliography note in MARC21 enter 504, 590."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:253
+msgid ""
+"OpacSuppression, OpacSuppressionByIPRange, OpacSuppressionRedirect, and "
+"OpacSuppressionMessage"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:258
+msgid "OpacSuppression"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:259
+msgid ""
+"Asks: \\_\\_\\_ bibliographic records marked as suppressed from OPAC search "
+"results."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:261
+msgid "Default: Don't hide"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:265
+msgid "Don't hide"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:267
+msgid ""
+"Will show records in OPAC search results even if they are marked as "
+"suppressed"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:270
+msgid "Hide"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:272
+msgid ""
+"Will not show records in OPAC search results if they're marked as suppressed"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:277
+msgid ""
+"This system preference controls hiding of bibliographic records in the OPAC. "
+"Enter \"1\" in the field mapped to the suppress index (942$n in MARC21, no "
+"official field in UNIMARC) in each bibliographic record you want to hide "
+"from the OPAC. The indexer then hides it from display in OPAC but will still "
+"display it in the staff interface."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:285
+msgid ""
+"An :ref:`authorized value <authorized-values-label>` should be set for the "
+"MARC21 942$n field (or the equivalent UNIMARC field) to eliminate errors. "
+"You can use the YES\\_NO authorized value category, or create a new one "
+"titled SUPPRESS, for example, with a value of 0 for don't suppress and 1 for "
+"suppress."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:293
+msgid ""
+"If this preference is set to 'hide' and you have the 942$n field set to 1, "
+"it will hide the entire bibliographic record, not just an individual item."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:298
+msgid ""
+"Suppressed records will show a note in the staff interface indicating that "
+"they are suppressed from view in the OPAC."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:301
+msgid "|suppressedstaff|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:303
+msgid ""
+"This note can be styled by using the :ref:`IntranetUserCSS <IntranetUserCSS-"
+"label>` preference to stand out more if you'd like."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:306
+msgid "|suppressedstyled|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:308
+msgid ""
+"Fot the example above, the following snippet was added to :ref:"
+"`IntranetUserCSS <IntranetUserCSS-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:321
+msgid "OpacSuppressionByIPRange"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:322
+msgid ""
+"Asks: Restrict the suppression to IP addresses outside of the IP range \\_\\_"
+"\\_ (Leave blank if not used. Define a range like 192.168..)"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:327
+msgid ""
+"If you want to further control suppression you can set an IP address range "
+"to still show suppressed items to. Define a range like 192.168.. If you "
+"don't want to limit suppression in this way, leave the IP field blank."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:334
+msgid "OpacSuppressionRedirect"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:335
+msgid "Asks: Redirect the opac detail page for suppressed records to \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:339
+msgid "the 404 error page ('Not found')."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:341
+msgid "an explanatory page ('This record is blocked')."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:343
+msgid "Default: an explanatory page ('This record is blocked')"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:347
+msgid ""
+"This system preference lets you decide what the patrons will see in the OPAC "
+"when a record is suppressed. You can either show the patron a 404 error page "
+"or an explanatory page when they try to see a suppressed record. You can "
+"change the message of the explanatory page with the :ref:"
+"`OpacSuppressionMessage <OpacSuppressionMessage-label>` system preference."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:356
+msgid "OpacSuppressionMessage"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:357
+msgid ""
+"Asks: Display the following message on the redirect page for suppressed "
+"bibliographic records \\_\\_\\_."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:362
+msgid ""
+"If you chose to show an explanatory page when a patron tries to access a "
+"suppressed bibliographic record, you can customize the message with HTML."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:368
+msgid ""
+"ShowComponentRecords, MaxComponentRecords, ComponentSortField, and "
+"ComponentSortOrder"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:369
+msgid ""
+"These preferences determine whether or not children records, or component "
+"records, are displayed in the host record's detail page."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:372
+msgid ""
+"This is especially useful for cataloging music, but it can be used in any "
+"situation where there is a host record, such a cataloging serials or kits."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:378
+msgid "ShowComponentRecords"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:380
+msgid ""
+"Asks: Show a list of component records, as linked via field 773, in \\_\\_"
+"\\_ record detail pages."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:383
+msgid "Default: no"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:387
+msgid "both staff interface and OPAC"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:389
+msgid "no"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:391
+msgid "OPAC"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:393
+msgid "staff interface"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:397
+msgid "This is the main switch for the display of component records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:399
+msgid "If set to 'no', the display is disabled."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:401
+msgid ""
+"If set to 'staff interface' (or 'both staff interface and OPAC'), the "
+"component records will appear in the host record's detail page in the staff "
+"interface, under the 'Components' tab."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:405
+msgid "|ShowComponentRecordsStaffInterface|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:407
+msgid ""
+"If set to 'OPAC' (or 'both staff interface and OPAC'), the component records "
+"will appear in the host record's detail page in the OPAC, under the "
+"'Components' tab."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:411
+msgid "|ShowComponentRecordsOPAC|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:413
+msgid ""
+"Components to be displayed are found using the host record's control number "
+"(001) in the child record's 773$w subfield, regardless of the :ref:"
+"`UseControlNumber <UseControlNumber-label>` system preference."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:417
+msgid "For example, the host record is"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:425
+msgid "The component record is"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:437
+msgid ""
+"773$w must contain the control number of the host record, with or without "
+"the control number identifier."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:440
+msgid "Both of these will work"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:446
+msgid "or"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:454
+msgid ""
+"This feature only works with MARC21. UNIMARC is not supported at this time."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:458
+msgid ""
+"This system preference does not work with :ref:`EasyAnalyticalRecords "
+"<EasyAnalyticalRecords-label>`."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:462
+msgid ""
+"This system preference does not work with :ref:`UseControlNumber "
+"<UseControlNumber-label>`."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:467
+msgid "MaxComponentRecords"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:469
+msgid "Asks: A maximum of \\_\\_\\_ records will be displayed."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:471
+msgid "Default: 300"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:475
+msgid ""
+"This system preference determines how many component records are displayed "
+"in the 'Components' tab, both in the staff interface and in the OPAC."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:478
+msgid ""
+"If the host record has more components than the system preference dictates, "
+"there will be a link at the end to display the remaining records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:484
+msgid "ComponentSortField"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:486
+msgid ""
+"Asks: By default, sort component results in the staff interface by \\_\\_"
+"\\_, (:ref:`ComponentSortOrder <ComponentSortOrder-label>`)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:489
+msgid "Default: title"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:493
+msgid "date added"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:495
+msgid "author"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:497
+msgid "call number"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:499
+msgid "date of publication"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:501
+msgid "title"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:505
+msgid ""
+"This system preference, along with :ref:`ComponentSortOrder "
+"<ComponentSortOrder-label>`, determines how the component records are sorted "
+"in the 'Components' tab."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:511
+msgid "ComponentSortOrder"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:513
+msgid ""
+"Asks: By default, sort component results in the staff interface by (:ref:"
+"`ComponentSortField <ComponentSortField-label>`), \\_\\_\\_."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:516
+msgid "Default: ascending"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:520
+msgid "ascending"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:522
+msgid "descending"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:526
+msgid ""
+"This system preference, along with :ref:`ComponentSortField "
+"<ComponentSortField-label>`, determines how the component records are sorted "
+"in the 'Components' tab."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:532
+msgid "SeparateHoldings and SeparateHoldingsBranch"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:534
+msgid "SeparateHoldings default: Don't separate"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:536
+msgid "SeparateHoldingsBranch default: home library"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:538
+msgid ""
+"Asks: \\_\\_\\_ items display into two tabs, where the first tab contains "
+"items whose \\_\\_\\_ is the logged in user's library. The second tab will "
+"contain all other items."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:542
+msgid "SeparateHoldings values:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:544
+msgid "Don't separate"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:546
+msgid "Separate"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:548
+msgid "SeparateHoldingsBranch values:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:550
+msgid "holding library"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:552
+msgid "home library"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:556
+msgid ""
+"This system preference lets you decide if you would like to have the holding "
+"information on the bibliographic detail page in the staff interface split in "
+"to multiple tabs. The default is to show all holdings on one tab."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:561
+msgid "|image19|"
+msgstr "|image19|"
+
+#: ../../source/catalogingpreferences.rst:566
+msgid "URLLinkText"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:568
+msgid "Default: Online Resource"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:570
+msgid "Asks: Show \\_\\_\\_ as the text of links embedded in MARC records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:574
+msgid ""
+"If the 856 field does not have a subfield 3 or y defined, the OPAC will say "
+"'Click here to access online.^ If you would like the field to say something "
+"else enter that in this field."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:581
+msgid "UseControlNumber"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:583
+msgid "Default: Don't use"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:585
+msgid ""
+"Asks: \\_\\_\\_ record control number ($w subfields) and control number "
+"(001) for linking of bibliographic records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:590
+msgid "Don't use"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:592
+msgid ""
+"When clicking on links to titles that appear next to 'Continues' and "
+"'Continued by' in the detail display Koha will perform a title search"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:596
+msgid "Use"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:598
+msgid ""
+"When clicking on links to titles that appear next to 'Continues' and "
+"'Continued by' in the detail display Koha will perform a control number "
+"(MARC field 001) search"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:602
+#: ../../source/catalogingpreferences.rst:1135
+#: ../../source/catalogingpreferences.rst:1268
+msgid "**Important**"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:604
+msgid ""
+"Unless you are going in and manually changing 773$w to match your rigorously-"
+"defined bibliographic relationships, you should set this preference to "
+"\"Don't use\" and instead set :ref:`EasyAnalyticalRecords "
+"<EasyAnalyticalRecords-label>` to \"Display\""
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:611
+msgid ""
+"If you have a serial called \"Journal of Interesting Things\" which has a "
+"separate record from when it was called \"Transactions of the Interesting "
+"Stuff Society,\" you could add linking fields to indicate the relationship "
+"between the two records. UseControlNumber allows you to use your local "
+"accession numbers for those links. In MARC21, the relevant sections of the "
+"two records might look like this:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:630
+msgid ""
+"With UseControlNumber set to 'Use', the 78x links will use the Control "
+"Numbers is subfield $w, instead of doing a title search on \"Journal of "
+"Interesting Things\" and \"Transactions of the Interesting Stuff Society\" "
+"respectively."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:638
+msgid "Exporting"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:643
+msgid "BibtexExportAdditionalFields"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:645
+msgid "Asks: Include following fields when exporting BibTeX"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:649
+msgid ""
+"Use one line per tag in the format BT\\_TAG: TAG$SUBFIELD ( e.g. lccn: "
+"010$a )"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:652
+msgid ""
+"To specify multiple marc tags/subfields as targets for a repeating BibTex "
+"tag, use the following format: BT\\_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] "
+"( e.g. notes: [501$a, 505$g] )"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:656
+msgid ""
+"All values of repeating tags and subfields will be printed with the given "
+"BibTeX tag."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:659
+msgid ""
+"Use ^@^ ( with quotes ) as the BT\\_TAG to replace the bibtex record type "
+"with a field value of your choosing."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:664
+#: ../../source/catalogingpreferences.rst:701
+#: ../../source/catalogingpreferences.rst:714
+msgid "Requires YAML syntax to work"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:666
+#: ../../source/catalogingpreferences.rst:703
+msgid "This means"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:668
+#: ../../source/catalogingpreferences.rst:705
+msgid "Make sure there is NO space between the field name and the colon"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:670
+#: ../../source/catalogingpreferences.rst:707
+msgid "Make sure there IS a space between the colon and the value"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:672
+#: ../../source/catalogingpreferences.rst:709
+msgid ""
+"If there are more than one values for the same field, put them in square "
+"brakets, separated by comma and space"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:675
+#: ../../source/catalogingpreferences.rst:712
+msgid "Make sure each pair is on its own line"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:680
+msgid "RisExportAdditionalFields"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:682
+msgid "Asks: Include following fields when exporting RIS"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:686
+msgid ""
+"Use one line per tag in the format RIS\\_TAG: TAG$SUBFIELD ( e.g. LC: 010$a )"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:689
+msgid ""
+"To specificy multiple marc tags/subfields as targets for a repeating RIS "
+"tag, use the following format: RIS\\_TAG: [TAG2$SUBFIELD1, TAG2$SUBFIELD2] "
+"( e.g. NT: [501$a, 505$g] )"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:693
+msgid ""
+"All values of repeating tags and subfields will be printed with the given "
+"RIS tag."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:696
+msgid ""
+"Use of TY ( record type ) as a key will *replace* the default TY with the "
+"field value of your choosing."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:719
+msgid "Importing"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:724
+msgid "AdditionalFieldsInZ3950ResultSearch"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:726
+msgid ""
+"Asks: Display the MARC field/subfields \\_\\_\\_ in the 'Additional fields' "
+"column of Z39.50 search results (use comma as delimiter e.g.: \"001, 082$ab, "
+"090$ab\")."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:730
+msgid ""
+"This system preference lets you define additional fields and subfields to "
+"display on the Z39.50 result list."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:735
+msgid "AggressiveMatchOnISBN"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:737
+#: ../../source/catalogingpreferences.rst:763
+#: ../../source/catalogingpreferences.rst:1331
+msgid "Default: don't"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:739
+msgid ""
+"Asks: When matching on ISBN with the record import tool, \\_\\_\\_ attempt "
+"to match aggressively by trying all variations of the ISBNs in the imported "
+"record as a phrase in the ISBN fields of already cataloged records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:746
+#: ../../source/catalogingpreferences.rst:1338
+msgid "do"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:748
+#: ../../source/catalogingpreferences.rst:1340
+msgid "don't"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:752
+msgid ""
+"This system preference allows you to choose to alter the ISBN matching rule "
+"used when staging records for import to be more aggressive. This means that "
+"all text will be stripped from the ISBN field so that a pure number match is "
+"possible. If this preference is set to \"Don't\" then Koha will find a match "
+"only if the ISBN fields are identical."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:761
+msgid "AggressiveMatchOnISSN"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:765
+msgid ""
+"Asks: When matching on ISSN with the record import tool, \\_\\_\\_ attempt "
+"to match aggressively by trying all variations of the ISSNs in the imported "
+"record as a phrase in the ISSN fields of already cataloged records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:772
+msgid "Interface"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:777
+msgid "advancedMARCeditor"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:779
+msgid ""
+"Asks: \\_\\_\\_ descriptions of fields and subfields in the MARC editor."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:791
+msgid ""
+"This system preference determines whether or not MARC field names will be "
+"present when editing or creating MARC records."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:794
+msgid ""
+"When set to 'Show', the field and subfield names appear next to the field "
+"and subfield numbers and codes."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:797
+msgid "|catalogingform|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:799
+msgid ""
+"When set to \"Don't show\", only the field numbers and subfield codes are "
+"displayed."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:802
+msgid "|advancedMARCeditor-dontshow|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:807
+msgid "DefaultClassificationSource"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:809
+msgid "Default: Dewey Decimal System"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:811
+msgid "Asks: Use \\_\\_\\_ as the default classification source."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:815
+msgid "ANSCR (Sound Recordings)"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:817
+msgid "Dewey Decimal Classification"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:819
+msgid "Library of Congress Classification"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:821
+msgid "Other/Generic Classification Scheme"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:823
+msgid "SuDoc Classification (U.S. GPO)"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:825
+msgid "Universal Decimal Classification"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:827
+#: ../../source/catalogingpreferences.rst:907
+#: ../../source/catalogingpreferences.rst:998
+#: ../../source/catalogingpreferences.rst:1021
+#: ../../source/catalogingpreferences.rst:1063
+#: ../../source/catalogingpreferences.rst:1161
+#: ../../source/catalogingpreferences.rst:1229
+#: ../../source/catalogingpreferences.rst:1256
+msgid "**Note**"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:829
+msgid ""
+"Adding another classification under Administration > Classification Sources "
+"will make it show up in this list as well."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:835
+msgid "DefaultSaveRecordFileID"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:837
+msgid ""
+"Asks: When saving in a MARC/MARCXML file in the advanced cataloging editor "
+"or exporting from the detail page in the staff interface, use the \\_\\_\\_ "
+"in the file name."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:841
+msgid "Default: bibliographic record number"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:845
+msgid "bibliographic record number"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:847
+msgid "control number"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:851
+msgid ""
+"This system preference determines what is the default file name that is used "
+"when downloading a MARC record."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:854
+msgid ""
+"Choosing 'bibliographic record number' will result in a file name like "
+"bib-123456.mrc where 123456 is the biblionumber."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:857
+msgid ""
+"Choosing 'contol number' will result in a file name like record-123456.mrc "
+"where 123456 is the record control number (in MARC21, this is the 001 field)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:863
+msgid "EasyAnalyticalRecords"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:865
+msgid "Asks: \\_\\_\\_ easy ways to create analytical record relationships."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:867
+#: ../../source/catalogingpreferences.rst:1361
+msgid "Default: Don't show"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:877
+msgid ""
+"An analytic entry in a catalog is one that describes a part of a larger work "
+"that is also described in the catalog. In bibliographic cataloging, analytic "
+"entries may be made for chapters in books or special issues of articles in "
+"periodicals. In archival cataloging, analytic entries may be made for series "
+"or items within a collection. This feature in Koha allows for an :ref:`easy "
+"way of linking analytic entries to the host records<easy-analytics-label>`, "
+"and this system preference adds several new menu options to the staff "
+"cataloging detail pages to allow that to happen."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:889
+msgid ""
+"If you decide to use this feature, make sure that the :ref:`UseControlNumber "
+"<UseControlNumber-label>` system preference is set to \"Don't use\". "
+"Otherwise, the \"Show analytics\" links in the staff interface and the OPAC "
+"will be broken."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:896
+msgid "EnableAdvancedCatalogingEditor"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:898
+msgid "Default: Don't enable"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:900
+msgid "Asks: \\_\\_\\_ the advanced cataloging editor."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:904
+msgid ""
+"This system preference will allow you to choose between a basic editor and a "
+"advanced editor for cataloging."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:909
+msgid ""
+"This feature does not currently include any support for UNIMARC or NORMARC "
+"fixed fields."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:915
+msgid "Record structure"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:920
+msgid "AlternateHoldingsField and AlternateHoldingsSeparator"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:922
+msgid ""
+"Asks: Display MARC subfield \\_\\_\\_ as holdings information for records "
+"that do not have items, with the subfields separated by \\_\\_\\_."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:927
+msgid ""
+"Sometimes libraries migrate to Koha with their holding info in the 852 field "
+"(OCLC holdings information field) and choose not to transfer that "
+"information into the 952 (Koha holdings information field) because they "
+"don't plan on circulating those items. For those libraries or other "
+"libraries that have data in the 852 fields of their records that they want "
+"to display, these preferences let you choose to display holdings info from a "
+"field other than the 952 field. The AlternateHoldingsField preference can "
+"contain multiple subfields to look in; for instance 852abhi would look in "
+"852 subfields a, b, h, and i."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:938
+msgid ""
+"With AlternateHoldingsField set to 852abhi and AlternateHoldingsSeparator "
+"set to a space the holdings would look like the following:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:942
+msgid "|image22|"
+msgstr "|image22|"
+
+#: ../../source/catalogingpreferences.rst:947
+msgid "autoBarcode"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:949
+msgid "Default: generated in the form <branchcode>yymm0001"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:951
+msgid "Asks: Barcodes are \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:955
+msgid "generated in the form <branchcode>yymm0001"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:957
+msgid "generated in the form <year>-0001, <year>-0002"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:959
+msgid "generated in the form 1, 2, 3"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:961
+msgid "incremental EAN-13 barcodes"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:963
+msgid "not generated automatically"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:967
+msgid ""
+"This setting is for libraries wishing to generate barcodes from within Koha "
+"(as opposed to scanning in pre-printed barcodes or manually assigning them). "
+"The default behavior makes it so that when you click in the barcode field "
+"(952$p in MARC21) it will populate with the automatic barcode you have "
+"chosen. If you would rather it only enter an automatic barcode when you "
+"click on the plugin (the ... to the right of the field) you can change the "
+"plugin used for that field in the framework. Set the plugin for 952$p (if "
+"using MARC21 or equivalent field mapped to items.barcode in your local MARC "
+"format) for your frameworks to barcode\\_manual.pl instead of barcode.pl. "
+"Learn more about editing frameworks under the :ref:`MARC Bibliographic "
+"Frameworks <marc-bibliographic-frameworks-label>` section of this manual."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:983
+msgid "DefaultCountryField008"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:985
+msgid "Default: Empty defaults to xxu for United States"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:987
+msgid ""
+"Asks: Fill in the default country code for field 008 Range 15-17 of MARC21 - "
+"Place of publication, production, or execution. \\_\\_\\_."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:992
+msgid ""
+"This system preference will allow you to set the country code for your "
+"MARC21 008 field by default. If this is left empty it will default to United "
+"States (xxu). See the `MARC Code List for Countries <http://www.loc.gov/marc/"
+"countries/countries_code.html>`__ for additional values for this preference."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1000
+#: ../../source/catalogingpreferences.rst:1023
+#: ../../source/catalogingpreferences.rst:1163
+msgid ""
+"This system preference won't have any effect if your records are in UNIMARC."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1006
+msgid "DefaultLanguageField008"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1008
+msgid "Default: Empty defaults to eng"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1010
+msgid ""
+"Asks: Fill in the default language for field 008 Range 35-37 of MARC21 "
+"records \\_\\_\\_."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1015
+msgid ""
+"This system preference will allow you to set the language for your MARC21 "
+"008 field by default. If this is left empty it will default to English "
+"(eng). See the `MARC Code List for Languages <http://www.loc.gov/marc/"
+"languages/language_code.html>`__ for additional values for this preference."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1029
+msgid "item-level\\_itypes"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1031
+msgid "Default: specific item"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1033
+msgid ""
+"Asks: Use the item type of the \\_\\_\\_ as the authoritative item type (for "
+"determining circulation and fines rules, etc)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1038
+msgid "bibliographic record"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1040
+msgid "specific item"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1044
+msgid ""
+"This system preference determines whether the item type Koha uses for "
+"issuing rules will be an attribute of the bibliographic record or the item "
+"record. Most libraries refer to the item record for item types. It also "
+"determines if the item type icon appears on the OPAC search results. If you "
+"have the preference set to 'bibliographic record' then Koha displays the "
+"item type icon on the search results to the left of the result info."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1052
+msgid "|image23|"
+msgstr "|image23|"
+
+#: ../../source/catalogingpreferences.rst:1057
+msgid "itemcallnumber"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1059
+msgid "Default: 082ab"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1061
+msgid "Asks: Map the MARC subfield to an item's callnumber."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1065
+msgid ""
+"This can contain multiple subfields to look in; for instance 082ab would "
+"look in 082 subfields a and b."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1070
+msgid ""
+"This setting determines which MARC field will be used to determine the call "
+"number that will be entered into item records automatically (952$o). The "
+"value is set by providing the MARC field code (050, 082, 090, 852 are all "
+"common in MARC21) and the subfield codes without the delimiters ($a, $b "
+"would be ab)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1076
+msgid ""
+"The field can also contain several MARC fields in priority order. For "
+"example, 082ab,050ab,080ab,090ab will look in priority in 082ab, if 082 is "
+"not filled in, it will look in 050ab, etc."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1080
+msgid ""
+"**Important** When entering more than one MARC field, separate them with a "
+"comma, but do not put spaces after the commas."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1084
+#: ../../source/catalogingpreferences.rst:1217
+#: ../../source/catalogingpreferences.rst:1243
+msgid "Examples:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1086
+msgid "Dewey: 082ab or 092ab; LOC: 050ab or 090ab; from the item record: 852hi"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1092
+msgid ""
+"MarcFieldForCreatorId, MarcFieldForCreatorName, MarcFieldForModifierId, "
+"MarcFieldForModifierName"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1094
+msgid ""
+"Asks: Store record's creator borrowernumber in MARC subfield \\_\\_\\_ and "
+"record's creator name in MARC subfield \\_\\_\\_ Store record's last "
+"modifier borrowernumber in MARC subfield \\_\\_\\_ and record's last "
+"modifier name in MARC subfield \\_\\_\\_ NOTE: Use a dollar sign between "
+"field and subfield like 123$a."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1101
+msgid ""
+"This system preference allows you to define which MARC subfields to use to "
+"automatically save the details of the logged in user.  You can save details "
+"for the record creator and the most recent modifier."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1108
+msgid "marcflavour"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1110
+msgid "Default: MARC21"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1112
+msgid "Asks: Interpret and store MARC records in the \\_\\_\\_ format."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1116
+msgid "MARC21"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1118
+msgid ""
+"The standard style for the US, Canada, Australia, New Zealand, United "
+"Kingdom, Germany and other countries"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1121
+msgid "UNIMARC"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1123
+msgid ""
+"The standard style used in France, Italy, Portugal, Russia, and other "
+"countries"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1126
+msgid "NORMARC"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1128
+msgid "The standard style for Norway"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1132
+msgid ""
+"This system preference defines global MARC style (MARC21, UNIMARC or "
+"NORMARC) used for encoding."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1137
+msgid ""
+"Changing the value of this preference will not convert your records from one "
+"MARC style to an other."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1143
+msgid "MARCOrgCode"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1145
+msgid "Default: OSt"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1147
+msgid ""
+"Asks: Fill in the MARC organization code \\_\\_\\_ by default in new MARC21 "
+"records (leave blank to disable)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1152
+msgid ""
+"The MARC Organization Code is used to identify libraries with holdings of "
+"titles and more."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1155
+msgid ""
+"Learn more and find your library's MARC21 code on the `MARC Code list for "
+"Organizations <http://www.loc.gov/marc/organizations/orgshome.html>`__ or in "
+"Canada on the `Canadian Symbols Directory <http://www.collectionscanada.gc."
+"ca/illcandir-bin/illsear/l=0/c=1>`__."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1169
+msgid "NewItemsDefaultLocation"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1171
+msgid ""
+"Asks: When items are created, give them the temporary location of \\_\\_\\_ "
+"(should be a location code, or blank to disable)."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1176
+msgid "This allows you to set a specific location for all new items."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1178
+msgid ""
+"Make sure to use location codes, from the :ref:`LOC authorized values "
+"list<existing-values-label>`"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1181
+msgid ""
+"You can use the :ref:`UpdateItemLocationOnCheckin "
+"<UpdateItemLocationOnCheckin-label>` system preference along with this one "
+"to update the location upon checkin"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1187
+msgid "PrefillItem"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1189
+msgid "Default: the new item is not prefilled with last created item values."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1191
+msgid "Asks: When a new item is added \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1195
+msgid "the new item is not prefilled with last created item values."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1197
+msgid "the new item is prefilled with last created item values."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1201
+msgid ""
+"This system preference controls the behavior used when adding new items. "
+"Using the options here you can choose to have your next new item prefill "
+"with the values used in the last item was added to save time typing values "
+"or to have the item form appear completely blank. Using :ref:"
+"`SubfieldsToUseWhenPrefill <SubfieldsToUseWhenPrefill-label>` you can "
+"control specifically which fields are prefilled."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1211
+msgid "SubfieldsToAllowForRestrictedBatchmod"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1213
+msgid ""
+"Asks: Define a list of subfields for which editing is authorized when `items"
+"\\_batchmod\\_restricted <#items_batchmod_restricted>`__ permission is "
+"enabled, separated by spaces. \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1219
+#: ../../source/catalogingpreferences.rst:1245
+msgid "UNIMARC: \"995$f 995$h 995$j\""
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1221
+#: ../../source/catalogingpreferences.rst:1247
+msgid "MARC21: \"952$a 952$b 952$c\""
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1225
+msgid ""
+"This system preference lets you define what fields can be edited via the :"
+"ref:`batch item modification tool <batch-item-modification-label>` if the "
+"items\\_batchmod\\_restricted permission is enabled."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1231
+msgid ""
+"The FA framework is excluded from the permission. If the pref is empty, no "
+"fields are restricted."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1237
+msgid "SubfieldsToAllowForRestrictedEditing"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1239
+msgid ""
+"Asks: Define a list of subfields for which editing is authorized when edit"
+"\\_items\\_restricted permission is enabled, separated by spaces. \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1251
+msgid ""
+"This system preference lets you define what fields can be edited via "
+"cataloging if the `edit\\_items\\_restricted <#edit_items_restricted>`__ "
+"permission is enabled"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1258
+msgid ""
+"The Fast Add (FA) framework is excluded from the permission. If the pref is "
+"empty, no fields are restricted."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1264
+msgid "SubfieldsToUseWhenPrefill"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1266
+msgid "Asks: Define a list of subfields to use when prefilling items \\_\\_\\_"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1270
+msgid "Separate values with a space."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1274
+msgid ""
+"When the :ref:`PrefillItem <PrefillItem-label>` preference is set to prefill "
+"item values with those from the last added item, this preference can control "
+"which fields are prefilled (and which are not). Enter a space separated list "
+"of fields that you would like to prefill when adding a new item."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1283
+msgid "UNIMARCField100Language"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1285
+msgid "Default: fre"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1287
+msgid ""
+"Asks: Use the language (ISO 690-2) \\_\\_\\_ as default language in the "
+"UNIMARC field 100 when creating a new record or in the field plugin."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1293
+msgid "z3950NormalizeAuthor and z3950AuthorAuthFields"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1295
+msgid "Defaults: Don't copy and 701,702,700"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1297
+msgid ""
+"Asks: \\_\\_\\_ authors from the UNIMARC \\_\\_\\_ tags (separated by "
+"commas) to the correct author tags when importing a record using Z39.50."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1300
+msgid "Description for z3950NormalizeAuthor:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1302
+msgid ""
+"This system preference allows for 'Personal Name Authorities' to replace "
+"authors as the bibliographic authority. This system preference should only "
+"be considered by libraries using UNIMARC."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1306
+msgid "Values for z3950NormalizeAuthor:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1308
+msgid "Copy"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1310
+msgid "Don't copy"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1312
+msgid "Description for z3950AuthorAuthFields:"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1314
+msgid ""
+"This system preference defines which MARC fields will be used for 'Personal "
+"Name Authorities' to replace authors as the bibliographic authorities. This "
+"system preference only applies to those using UNIMARC encoding. The MARC "
+"fields selected here will only be used if 'z3950NormalizeAuthor' is set to "
+"\"Copy\". The default field are 700, 701, and 702."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1324
+msgid "Spine labels"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1329
+msgid "SpineLabelAutoPrint"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1333
+msgid ""
+"Asks: When using the quick spine label printer, \\_\\_\\_ automatically pop "
+"up a print dialog."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1345
+msgid "SpineLabelFormat"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1347
+msgid "Default: <itemcallnumber><copynumber>"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1349
+msgid ""
+"Asks: Include the following fields on a quick-printed spine label: (Enter in "
+"columns from the bibliographic, biblioitems or items tables, surrounded by < "
+"and >.)"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1356
+msgid "SpineLabelShowPrintOnBibDetails"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1358
+msgid ""
+"Asks: \\_\\_\\_ buttons on the bibliographic details page to print item "
+"spine labels."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1371
+msgid ""
+"If set to 'Show', there will be a 'Print label' button in the holdings table "
+"in the staff interface for each item."
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1374
+msgid "|SpineLabelShowPrintOnBibDetails|"
+msgstr ""
+
+#: ../../source/catalogingpreferences.rst:1376
+msgid ""
+"This button opens the :ref:`Quick spine label creator tool<quick-spine-label-"
+"creator-label>`."
+msgstr ""
+
+#~ msgid "|image1180|"
+#~ msgstr "|image1180|"
+
+#~ msgid "|image15|"
+#~ msgstr "|image15|"
+
+#~ msgid "|image16|"
+#~ msgstr "|image16|"
+
+#~ msgid "|image20|"
+#~ msgstr "|image20|"
+
+#~ msgid "|image21|"
+#~ msgstr "|image21|"
+
+#~ msgid "|image24|"
+#~ msgstr "|image24|"
+
+#~ msgid "|image1181|"
+#~ msgstr "|image1181|"
+
+#~ msgid "|image1182|"
+#~ msgstr "|image1182|"

@@ -1,15 +1,17 @@
 # Compendium of de.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-de\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:49-0300\n"
+"PO-Revision-Date: 2021-05-25 18:27-0300\n"
 "Language-Team: Koha Translation Team \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Pootle-Path: /de/manual22.11/license.po\n"
+"X-Pootle-Revision: 1\n"
 
 #: ../../source/license.rst:2
 msgid "GNU General Public License version 3"
@@ -30,8 +32,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/license.rst:11
+#, fuzzy
 msgid "**Preamble**"
-msgstr ""
+msgstr "**Beispiel**"
 
 #: ../../source/license.rst:13
 msgid ""
@@ -123,8 +126,9 @@ msgid ""
 msgstr ""
 
 #: ../../source/license.rst:74
+#, fuzzy
 msgid "**TERMS AND CONDITIONS**"
-msgstr ""
+msgstr "**BESCHREIBUNG**"
 
 #: ../../source/license.rst:76
 #, fuzzy
@@ -194,7 +198,7 @@ msgstr ""
 #: ../../source/license.rst:115
 #, fuzzy
 msgid "**1. Source Code.**"
-msgstr "Quelle des Codes"
+msgstr "Quellcode"
 
 #: ../../source/license.rst:117
 msgid ""
@@ -254,7 +258,7 @@ msgstr ""
 #: ../../source/license.rst:156
 #, fuzzy
 msgid "**2. Basic Permissions.**"
-msgstr "Benutzerberechtigungen"
+msgstr "Berechtigungen"
 
 #: ../../source/license.rst:158
 msgid ""
@@ -515,7 +519,7 @@ msgstr ""
 #: ../../source/license.rst:345
 #, fuzzy
 msgid "**7. Additional Terms.**"
-msgstr "Zusatzfelder"
+msgstr "Weitere Werkzeuge"
 
 #: ../../source/license.rst:347
 msgid ""

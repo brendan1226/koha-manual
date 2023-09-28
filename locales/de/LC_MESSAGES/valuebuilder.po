@@ -1,0 +1,103 @@
+# Compendium of de.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-01 09:08+0000\n"
+"Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /de/manual22.11/valuebuilder.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1690880895.295822\n"
+
+#: ../../source/valuebuilder.rst:6
+msgid "Cataloguing plugins (value builders)"
+msgstr "Katalogisierungsplugins (Value Builders)"
+
+#: ../../source/valuebuilder.rst:8
+msgid ""
+"With value builders you can enhance your cataloguing with additional "
+"features like validation, link creation, auto-generation of numbers etc."
+msgstr ""
+"Mit den Katalogisierungsplugins können Sie die den Standardeditor für die "
+"Katalogisierung um weitere Funktionalitäten wie Validierung, Verlinkung und "
+"automatische Generierung von Nummern etc. erweitern."
+
+#: ../../source/valuebuilder.rst:11
+msgid ""
+"A value builder is a perl script that, within a MARC framework, is linked to "
+"a certain subfield in bibliographic records, authority records or items."
+msgstr ""
+"Ein Katalogisierungsplugin ist ein Perl-Skript, das, innerhalb eines MARC "
+"Frameworks, mit einem bestimmten Unterfeld im Titel, Normsatz oder Exemplar "
+"verknüpft ist."
+
+#: ../../source/valuebuilder.rst:16
+msgid ""
+"Cataloguing plugins are not to be confused with :ref:`Koha plugins <plugin-"
+"system-label>`"
+msgstr ""
+"Katalogisierungsplugins sind etwas anderes als :ref:`Koha Plugins <plugin-"
+"system-label>`."
+
+#: ../../source/valuebuilder.rst:22
+msgid "Set up"
+msgstr "Konfiguration"
+
+#: ../../source/valuebuilder.rst:24
+msgid "*Get there:* Administration > MARC bibliographic framework"
+msgstr "*Pfad in Koha:* Administration > Bibliografische MARC Frameworks"
+
+#: ../../source/valuebuilder.rst:26
+msgid ""
+"To use a value builder in your MARC framework, navigate to Administration > "
+"MARC bibliographic framework and then to the MARC structure of the desired "
+"framework."
+msgstr ""
+"Um ein Katalogisierungsplugin im MARC-Framework einzurichten, rufen Sie "
+"zunächst unter Administration > Bibliografische MARC-Framworkds die MARC-"
+"Struktur des gewünschten Frameworks auf."
+
+#: ../../source/valuebuilder.rst:30
+msgid ""
+"Search for or browse to a field, and choose 'Edit subfields' from its "
+"'Actions' menu. Go to the subfield's tab, and choose the relevant entry from "
+"the drop down list at \"plugin\"."
+msgstr ""
+"Suchen oder navigieren Sie zum gewünschten Feld und wählen Sie \"Unterfelder "
+"bearbeiten\" aus dem Menü Aktionen aus. Wechseln Sie auf den Reiter des "
+"gewünschten Unterfelds und wählen Sie den relevanten Eintrag aus der "
+"Auswahlliste für Plugins aus."
+
+#: ../../source/valuebuilder.rst:35
+msgid "Example"
+msgstr "Beispiel"
+
+#: ../../source/valuebuilder.rst:37
+msgid "Adding the call number browser to the items editor:"
+msgstr "Aktivieren des Signaturenbrowsers in der Exemplarbearbeitung:"
+
+#: ../../source/valuebuilder.rst:39
+msgid "In your MARC framework, go to field 952 and edit subfield o."
+msgstr ""
+"Gehen Sie zu Feld 952 und bearbeiten Sie Unterfeld o innerhalb des MARC-"
+"Frameworks."
+
+#: ../../source/valuebuilder.rst:40
+msgid "Choose cn_browser.pl from the 'Plugin' list."
+msgstr "Wählen Sie cn_browser.pl aus der Pluginliste aus."
+
+#: ../../source/valuebuilder.rst:41
+msgid "Save your changes."
+msgstr "Speichern Sie Ihre Änderungen ab."
+
+#: ../../source/valuebuilder.rst:43
+msgid "|image1518|"
+msgstr "|image1518|"

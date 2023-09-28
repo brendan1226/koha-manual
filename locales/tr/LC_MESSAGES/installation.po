@@ -1,45 +1,54 @@
 # Compendium of tr.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-tr\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:53-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2022-09-19 23:12-0300\n"
+"PO-Revision-Date: 2018-10-30 11:35+0000\n"
+"Last-Translator: Onur Erdem <onurerdem@sdu.edu.tr>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: application/x-publican; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-
-#: ../../source/installation.rst:4
-msgid "Introduction to the Koha Installation Process"
-msgstr "Koha Kurulum Süreci'ne Giriş"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /tr/manual22.11/installation.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1540899358.893896\n"
 
 #: ../../source/installation.rst:6
-msgid "This is the Koha Installation Manual"
-msgstr "Bu Koha Kurulum Kılavuzudur"
+#, fuzzy
+msgid "Introduction to the Koha installation process"
+msgstr "Koha Kurulum Süreci'ne Giriş"
 
 #: ../../source/installation.rst:8
-msgid "The Koha Library Management System installation process uses 2 tools:"
-msgstr "Koha Kütüphane Yönetim Sistemi kurulum işlemi 2 araç kullanmaktadır:"
+#, fuzzy
+msgid "This is the Koha installation manual."
+msgstr "Bu Koha Kurulum Kılavuzudur"
 
 #: ../../source/installation.rst:10
+#, fuzzy
+msgid "The Koha installation process uses 2 tools:"
+msgstr "Koha Kütüphane Yönetim Sistemi kurulum işlemi 2 araç kullanmaktadır:"
+
+#: ../../source/installation.rst:12 ../../source/installation.rst:35
 msgid "Web installer"
 msgstr "Web yükleyicisi"
 
-#: ../../source/installation.rst:11 ../../source/installation.rst:320
+#: ../../source/installation.rst:13 ../../source/installation.rst:288
 msgid "Onboarding tool"
 msgstr "Onboarding aracı"
 
-#: ../../source/installation.rst:13
+#: ../../source/installation.rst:15
 msgid "This documentation will outline both of these tools."
 msgstr "Bu dokümantasyon, bu araçların her ikisini de özetleyecektir."
 
-#: ../../source/installation.rst:16
+#: ../../source/installation.rst:18
 msgid "What is the Koha web installer?"
 msgstr "Koha web yükleyicisi nedir?"
 
-#: ../../source/installation.rst:17
+#: ../../source/installation.rst:19
 msgid ""
 "The web installer sets up the database tables that store the all the data "
 "you work with in Koha, for example the library branches, patrons and items."
@@ -48,7 +57,7 @@ msgstr ""
 "veritabanı tablolarını kurar, örneğin kütüphane birimleri, kullanıcılar ve "
 "materyaller."
 
-#: ../../source/installation.rst:19
+#: ../../source/installation.rst:21
 msgid ""
 "The web installer starts with a login screen for you to enter the database "
 "administrator account credentials."
@@ -56,21 +65,23 @@ msgstr ""
 "Web yükleyicisi, veritabanı yöneticisi hesap kimlik bilgilerini girmeniz "
 "için bir giriş ekranıyla başlar."
 
-#: ../../source/installation.rst:21
+#: ../../source/installation.rst:23
+#, fuzzy
 msgid ""
 "The installer will then create the tables and fill the tables with data. The "
 "next step in the process is to set up a few mandatory first use settings, "
-"via the Onboarding tool."
+"via the onboarding tool."
 msgstr ""
 "Yükleyici daha sonra tabloları oluşturacak ve tabloları veri ile "
 "dolduracaktır. İşlemdeki bir sonraki adım, Onboarding aracı aracılığıyla "
 "birkaç zorunlu ilk kullanım ayarlarını yapmaktır."
 
-#: ../../source/installation.rst:25
-msgid "What is the Koha Onboarding tool?"
+#: ../../source/installation.rst:26
+#, fuzzy
+msgid "What is the Koha onboarding tool?"
 msgstr "Koha Onboarding aracı nedir?"
 
-#: ../../source/installation.rst:27
+#: ../../source/installation.rst:28
 msgid ""
 "The onboarding tool makes sure you have at least one library, patron "
 "category, patron, item type and circulation rule before you start using Koha."
@@ -79,7 +90,7 @@ msgstr ""
 "kullanıcı kategorisi, kullanıcı, materyal türü ve dolaşım kuralına sahip "
 "olmanızı sağlar."
 
-#: ../../source/installation.rst:29
+#: ../../source/installation.rst:30
 msgid ""
 "If you installed sample data for library, patron category, and/or item type "
 "then the screens to create these will be skipped."
@@ -87,7 +98,7 @@ msgstr ""
 "Kütüphane, kullanıcı kategorisi ve/veya materyal türü için örnek veri "
 "yüklediyseniz, bunları oluşturmak için olan ekranlar atlanır."
 
-#: ../../source/installation.rst:31
+#: ../../source/installation.rst:32
 msgid ""
 "You will, however, always have to create a patron (to log into the staff "
 "interface at the end of the onboarding tool) and a circulation rule."
@@ -96,32 +107,25 @@ msgstr ""
 "sonunda personel arayüzüne giriş yapmak için) ve dolaşım kuralı "
 "oluşturmalısınız."
 
-#: ../../source/installation.rst:35
-msgid "Web Installer"
-msgstr "Web yükleyicisi"
-
-#: ../../source/installation.rst:38
+#: ../../source/installation.rst:38 ../../source/installation.rst:46
 msgid "Web installer login"
 msgstr "Web yükleyicisi oturum açma"
 
 #: ../../source/installation.rst:40
-msgid "**Web Installer login**"
+#, fuzzy
+msgid "**Web installer login**"
 msgstr "**Web yükleyicisi otorum açma**"
 
-#: ../../source/installation.rst:43
+#: ../../source/installation.rst:42
 msgid ""
 "This login screen is the first screen that appears when installing Koha."
 msgstr "Bu oturum açma ekranı, Koha kurulurken görünen ilk ekrandır."
 
-#: ../../source/installation.rst:45
+#: ../../source/installation.rst:44
 msgid "|image1152|"
 msgstr "|image1152|"
 
 #: ../../source/installation.rst:48
-msgid "Web Installer login"
-msgstr "Web yükleyicisi girişi"
-
-#: ../../source/installation.rst:50
 msgid ""
 "**Koha version name**: This will display whatever Koha version number you "
 "are installing."
@@ -129,7 +133,7 @@ msgstr ""
 "**Koha sürüm adı**: Bu, kurmakta olduğunuz Koha sürüm numarasını "
 "gösterecektir."
 
-#: ../../source/installation.rst:52
+#: ../../source/installation.rst:50
 msgid ""
 "**Username**: This is database administrator username which is "
 "*koha_kohadev* by default."
@@ -137,7 +141,7 @@ msgstr ""
 "**Kullanıcı adı**: Bu, varsayılan olarak *koha_kohadev* olan veritabanı "
 "yöneticisi kullanıcı adıdır."
 
-#: ../../source/installation.rst:54
+#: ../../source/installation.rst:52
 msgid ""
 "**Password**: This is the database administrator password which is "
 "*password* by default."
@@ -145,38 +149,39 @@ msgstr ""
 "**Şifre**: Bu varsayılan olarak *password* olan veritabanı yöneticisi "
 "şifresidir."
 
-#: ../../source/installation.rst:56
+#: ../../source/installation.rst:54
 msgid "*Log in*: Select this button to login"
 msgstr "*Oturum aç* Oturum açmak için bu butonu seçin"
 
-#: ../../source/installation.rst:60
+#: ../../source/installation.rst:57
 msgid "Language picker"
 msgstr "Dil seçici"
 
-#: ../../source/installation.rst:62
-msgid "**Installer Start screen**"
+#: ../../source/installation.rst:59
+#, fuzzy
+msgid "**Installer start screen**"
 msgstr "**Yükleyici Başlangıç ekranı**"
 
-#: ../../source/installation.rst:65
+#: ../../source/installation.rst:61
 msgid "This is the first screen of the web installer."
 msgstr "Bu, web yükleyicisinin ilk ekranıdır."
 
-#: ../../source/installation.rst:67
+#: ../../source/installation.rst:63
 msgid "|image1166|"
 msgstr "|image1166|"
 
-#: ../../source/installation.rst:69
+#: ../../source/installation.rst:65
 msgid "Web installer start screen"
 msgstr "Web yükleyicisi başlangıç ekranı"
 
-#: ../../source/installation.rst:71
+#: ../../source/installation.rst:67
 msgid ""
 "*Language picker* dropdown box: This is specifying the language you want "
 "Koha to be in."
 msgstr ""
 "*Dil seçici* açılır kutusu: Koha'da olmasını istediğiniz dili belirtir."
 
-#: ../../source/installation.rst:74
+#: ../../source/installation.rst:70
 msgid ""
 "Installing other languages that have translations for the installer (DE or "
 "FR, for example) will allow those languages to be used for the web installer."
@@ -184,7 +189,7 @@ msgstr ""
 "Yükleyiciye çevirileri olan diğer dillerin yüklenmesi (örneğin DE veya FR) "
 "bu dillerin web yükleyicisi için kullanılmasına izin verecektir."
 
-#: ../../source/installation.rst:76
+#: ../../source/installation.rst:72
 msgid ""
 "Click the *Continue to the next step* button to load the next stage of the "
 "web installer."
@@ -192,11 +197,12 @@ msgstr ""
 "Web yükleyicisinin bir sonraki aşamasını yüklemek için *Sonraki adıma devam "
 "et* butonuna tıklayın."
 
-#: ../../source/installation.rst:80
-msgid "Installer Perl Modules Installed"
+#: ../../source/installation.rst:75
+#, fuzzy
+msgid "Installer perl modules installed"
 msgstr "Yükleyici Perl Modülleri Yüklendi"
 
-#: ../../source/installation.rst:82
+#: ../../source/installation.rst:77
 msgid ""
 "This screen tells you that the installer has all the dependencies it needs, "
 "to create the database in the next screen."
@@ -204,15 +210,15 @@ msgstr ""
 "Bu ekran, veritabanını bir sonraki ekranda oluşturmak için yükleyicinin "
 "ihtiyaç duyduğu tüm bağımlılıkları bildirir."
 
-#: ../../source/installation.rst:84
+#: ../../source/installation.rst:79
 msgid "|image1167|"
 msgstr "|image1167|"
 
-#: ../../source/installation.rst:86
+#: ../../source/installation.rst:81
 msgid "Perl modules installed"
 msgstr "Perl modülleri kuruldu"
 
-#: ../../source/installation.rst:89
+#: ../../source/installation.rst:83
 msgid ""
 "Click on the *Continue to the next step* button to load the next stage of "
 "the web installer."
@@ -220,11 +226,11 @@ msgstr ""
 "Web yükleyicisinin bir sonraki aşamasını yüklemek için *Sonraki adıma devam "
 "et* butonuna tıklayın."
 
-#: ../../source/installation.rst:93
-msgid "Database Settings"
-msgstr "Veritabanı Ayarları"
+#: ../../source/installation.rst:86 ../../source/installation.rst:95
+msgid "Database settings"
+msgstr "Veritabanı ayarları"
 
-#: ../../source/installation.rst:95
+#: ../../source/installation.rst:88
 msgid ""
 "This screen informs you of the database settings and asks you to confirm "
 "them by clicking the *Continue to the next step* button."
@@ -232,7 +238,7 @@ msgstr ""
 "Bu ekran, veritabanı ayarlarını size bildirir ve *Sonraki adıma devam et* "
 "butonunu tıklayarak bunları onaylamanızı ister."
 
-#: ../../source/installation.rst:99
+#: ../../source/installation.rst:91
 msgid ""
 "For the majority of users these settings should be correct, if not then you "
 "should contact your support provider."
@@ -240,43 +246,41 @@ msgstr ""
 "Kullanıcıların çoğunluğu için bu ayarlar doğru olmalıdır, aksi halde destek "
 "sağlayıcınıza başvurmanız gerekir."
 
-#: ../../source/installation.rst:103
+#: ../../source/installation.rst:93
 msgid "|image1168|"
 msgstr "|image1168|"
 
-#: ../../source/installation.rst:105
-msgid "Database settings"
-msgstr "Veritabanı ayarları"
-
-#: ../../source/installation.rst:108
-msgid "**Database Settings:** Check these database settings are correct."
+#: ../../source/installation.rst:97
+#, fuzzy
+msgid "**Database settings:** Check these database settings are correct."
 msgstr ""
 "**Veritabanı Ayarları** Veritabanı ayarlarının doğruluğunu kontrol edin."
 
-#: ../../source/installation.rst:109
+#: ../../source/installation.rst:98
 msgid ""
 "Click the *Continue to the next step* button to confirm the database settings"
 msgstr ""
 "Veritabanı ayarlarını onaylamak için *Sonraki adıma devam et* butonunu "
 "tıklayın"
 
-#: ../../source/installation.rst:113
-msgid "**Connection Established**"
+#: ../../source/installation.rst:102
+#, fuzzy
+msgid "**Connection established**"
 msgstr "**Bağlantı Kuruldu**"
 
-#: ../../source/installation.rst:116
+#: ../../source/installation.rst:104
 msgid "After you click the *Next* button the database connection is confirmed:"
 msgstr "*İleri* butonuna tıkladıktan sonra veritabanı bağlantısı doğrulanır:"
 
-#: ../../source/installation.rst:118
+#: ../../source/installation.rst:106
 msgid "|image1169|"
 msgstr "|image1169|"
 
-#: ../../source/installation.rst:120
+#: ../../source/installation.rst:108
 msgid "Database connection established"
 msgstr "Veritabanı bağlantısı kuruldu"
 
-#: ../../source/installation.rst:122
+#: ../../source/installation.rst:110
 msgid ""
 "**Connection established message:** This informs you that the database has "
 "been successfully created."
@@ -284,12 +288,12 @@ msgstr ""
 "**Bağlantı kuruldu iletisi** Bu, veritabanının başarıyla oluşturulduğunu "
 "bildirir."
 
-#: ../../source/installation.rst:123 ../../source/installation.rst:138
+#: ../../source/installation.rst:111 ../../source/installation.rst:124
 msgid "Click the *Continue to the next step* button to load the next stage"
 msgstr ""
 "Bir sonraki aşamayı yüklemek için *Sonraki adıma devam et* butonuna tıklayın"
 
-#: ../../source/installation.rst:125
+#: ../../source/installation.rst:113
 msgid ""
 "If you have database connection difficulties here, the installer will not "
 "proceed. Double check the connection information in your koha-conf.xml file, "
@@ -300,11 +304,11 @@ msgstr ""
 "Koha-conf.xml dosyanızdaki bağlantı bilgilerini bir kez daha kontrol edin ve "
 "veritabanındaki izinlerin ve kimlik bilgilerinin doğru olduğunu doğrulayın."
 
-#: ../../source/installation.rst:130
+#: ../../source/installation.rst:116
 msgid "Ready to fill tables with data"
 msgstr "Tabloları veri ile doldurmaya hazır"
 
-#: ../../source/installation.rst:132
+#: ../../source/installation.rst:118
 msgid ""
 "This screen is informing you everything is set up for you to create the "
 "database tables in the next screen."
@@ -312,50 +316,50 @@ msgstr ""
 "Bu ekran, bir sonraki ekranda veritabanı tablolarını oluşturmanız için her "
 "şeyin hazırlandığını bildirmektedir."
 
-#: ../../source/installation.rst:134
+#: ../../source/installation.rst:120
 msgid "|image1170|"
 msgstr "|image1170|"
 
-#: ../../source/installation.rst:136
+#: ../../source/installation.rst:122
 msgid "Database ready for data"
 msgstr "Veritabanı veri için hazır"
 
-#: ../../source/installation.rst:141
+#: ../../source/installation.rst:127
 msgid "This step can take some time. Please be patient."
 msgstr "Bu adım biraz zaman alabilir. Lütfen sabırlı olun."
 
-#: ../../source/installation.rst:145 ../../source/installation.rst:149
+#: ../../source/installation.rst:130 ../../source/installation.rst:134
 msgid "Database tables created"
 msgstr "Veri tabanı tabloları oluşturuldu"
 
-#: ../../source/installation.rst:147
+#: ../../source/installation.rst:132
 msgid "|image1171|"
 msgstr "|image1171|"
 
-#: ../../source/installation.rst:151 ../../source/installation.rst:163
+#: ../../source/installation.rst:136 ../../source/installation.rst:147
 msgid "Click the *Continue to the next step* button"
 msgstr "*Sonraki adıma devam et* butonuna tıklayın"
 
-#: ../../source/installation.rst:155 ../../source/installation.rst:161
+#: ../../source/installation.rst:139 ../../source/installation.rst:145
 msgid "Ready for basic configurations"
 msgstr "Temel yapılandırmalara hazır"
 
-#: ../../source/installation.rst:157
+#: ../../source/installation.rst:141
 msgid ""
 "This screen leads onto installing basic configurations necessary to use Koha."
 msgstr ""
 "Bu ekran, Koha'yı kullanmak için gerekli olan temel yapılandırmaların "
 "yüklenmesini sağlamaktadır."
 
-#: ../../source/installation.rst:159
+#: ../../source/installation.rst:143
 msgid "|image1172|"
 msgstr "|image1172|"
 
-#: ../../source/installation.rst:167 ../../source/installation.rst:173
+#: ../../source/installation.rst:150 ../../source/installation.rst:156
 msgid "Select MARC flavour"
 msgstr "MARC tercihinizi seçin"
 
-#: ../../source/installation.rst:169
+#: ../../source/installation.rst:152
 msgid ""
 "You must choose your MARC flavour (format you want the bibliographic "
 "(catalog) records to be stored in the database) on this screen:"
@@ -363,11 +367,11 @@ msgstr ""
 "Bu ekranda MARC tercihinizi (bibliyografik (katalog) kayıtların "
 "veritabanında saklanmasını istediğiniz format) seçmeniz gerekir:"
 
-#: ../../source/installation.rst:171
+#: ../../source/installation.rst:154
 msgid "|image1173|"
 msgstr "|image1173|"
 
-#: ../../source/installation.rst:175
+#: ../../source/installation.rst:158
 msgid ""
 "**Unimarc:** This is frequently used in European countries (except for the "
 "UK) such as Italy."
@@ -375,7 +379,7 @@ msgstr ""
 "**Unimarc:** Bu, sıklıkla Avrupa ülkeleri (İngiltere hariç), örneğin "
 "İtalya'da kullanılır."
 
-#: ../../source/installation.rst:177
+#: ../../source/installation.rst:160
 msgid ""
 "**MARC21:** Selected by default, as it is more commonly used globally than "
 "UNIMARC."
@@ -383,15 +387,15 @@ msgstr ""
 "**MARC21:** UNIMARC'dan daha genel olarak kullanıldığı için varsayılan "
 "olarak seçilmiştir."
 
-#: ../../source/installation.rst:179
+#: ../../source/installation.rst:162
 msgid "Click the *Continue to the next step* button to confirm your choices"
 msgstr "Seçiminizi onaylamak için *Sonraki adıma devam et* butonuna tıklayın"
 
-#: ../../source/installation.rst:184
+#: ../../source/installation.rst:165
 msgid "MARC21 and UNIMARC setup"
 msgstr "MARC21 ve UNIMARC kurulumu"
 
-#: ../../source/installation.rst:186
+#: ../../source/installation.rst:167
 msgid ""
 "In the previous screen you either choose MARC21 or UNIMARC as your MARC "
 "flavour. This page outlines both."
@@ -399,17 +403,18 @@ msgstr ""
 "Önceki ekranda MARC tercihiniz olarak MARC21 veya UNIMARC'ı seçtiniz. Bu "
 "sayfada her ikisi de özetlenmektedir."
 
-#: ../../source/installation.rst:189 ../../source/installation.rst:194
+#: ../../source/installation.rst:170 ../../source/installation.rst:174
 msgid "MARC21 setup"
 msgstr "MARC21 kurulumu"
 
-#: ../../source/installation.rst:192
+#: ../../source/installation.rst:172
 msgid "|image1174|"
 msgstr "|image1174|"
 
-#: ../../source/installation.rst:196
+#: ../../source/installation.rst:176
+#, fuzzy
 msgid ""
-"**Default MARC21 Standard Authority Types:** An authority type is a template "
+"**Default MARC21 standard authority types:** An authority type is a template "
 "of an authority record (stores the search fields used to search an "
 "institutions catalog for an item). This option will install sample authority "
 "types."
@@ -419,19 +424,18 @@ msgstr ""
 "aramak için kullanılan arama alanlarını saklar). Bu seçenek örnek otorite "
 "türlerini yükleyecektir."
 
-#: ../../source/installation.rst:198
-#, fuzzy
+#: ../../source/installation.rst:178
 msgid ""
 "**Default MARC21 bibliographic framework:** Following on from the MARC21 "
 "selection in the previous screen selecting this checkbox (and the *Import* "
 "button) will actually setup the MARC21 bibliographic framework as the "
 "desired MARC flavour."
 msgstr ""
-"**Varsayılan MACR21 bibliyografik çerçevesi:** Bir önceki ekrandaki MARC21 "
+"**Varsayılan MARC21 bibliyografik çerçevesi:** Bir önceki ekrandaki MARC21 "
 "seçiminden sonra, bu onay kutusunun (ve *İçe Aktar* düğmesinin) seçilmesi, "
 "fiilen MARC21 bibliyografik çerçevesini istenen MARC tercihi olarak ayarlar."
 
-#: ../../source/installation.rst:200
+#: ../../source/installation.rst:180
 msgid ""
 "**Selected matching rules for MARC21 bibliographic records:** The MARC21 "
 "matching rules are used to find all the information about specific "
@@ -441,9 +445,10 @@ msgstr ""
 "eşleştirme kuralları, otorite türü arama değerlerini kullanarak belirli "
 "bibliyografik kayıtlarla ilgili tüm bilgileri bulmak için kullanılır."
 
-#: ../../source/installation.rst:202
+#: ../../source/installation.rst:182
+#, fuzzy
 msgid ""
-"**'FA', a 'Fast Add' minimal MARC21 framework suitable for ILL, or on the "
+"**'FA', a 'fast add' minimal MARC21 framework suitable for ILL, or on the "
 "fly cataloging:** The FA MARC framework displays fewer fields, and allows "
 "for faster cataloguing on the fly. Select this checkbox to install this "
 "minimal framework."
@@ -453,7 +458,7 @@ msgstr ""
 "anında daha hızlı kataloglama yapılmasına izin verir. Bu minimum çerçeveyi "
 "yüklemek için bu onay kutusunu seçin."
 
-#: ../../source/installation.rst:204
+#: ../../source/installation.rst:184
 msgid ""
 "**Sample MARC21 bibliographic frameworks for some common types of "
 "bibliographic material:** This installs the template you will use to create "
@@ -463,7 +468,7 @@ msgstr ""
 "bibliyografik çerçeveleri:** Bu, materyaller oluşturmak için kullanacağınız "
 "şablonu yükler."
 
-#: ../../source/installation.rst:206
+#: ../../source/installation.rst:186
 msgid ""
 "**Default Koha system authorised values:** This installs mandatory "
 "authorised values that every Koha installation needs."
@@ -471,7 +476,7 @@ msgstr ""
 "**Varsayılan Koha sistemi otorite değerleri:** Bu, her Koha kurulumunun "
 "gerektirdiği zorunlu otorite değerleri yükler."
 
-#: ../../source/installation.rst:208
+#: ../../source/installation.rst:188
 msgid ""
 "**Default classification sources and filling rules:** This will insert "
 "several common library classification sources such as dewey decimal."
@@ -479,11 +484,12 @@ msgstr ""
 "**Varsayılan sınıflandırma kaynakları ve doldurma kuralları:** Bu, dewey "
 "ondalık sistemi gibi birkaç ortak kütüphane sınıflandırma kaynağını ekler."
 
-#: ../../source/installation.rst:210
+#: ../../source/installation.rst:190
+#, fuzzy
 msgid ""
-"**Defines default message transports for email and sms:** This provides the "
+"**Defines default message transports for email and SMS:** This provides the "
 "option to the user of being able to change how the library contacts them. "
-"They can choose from the following: email address, printed message, sms, or "
+"They can choose from the following: email address, printed message, SMS, or "
 "phone call. Notices will not work without these."
 msgstr ""
 "**E-posta ve sms için varsayılan ileti aktarımlarını tanımlar: * Bu, "
@@ -492,7 +498,7 @@ msgstr ""
 "basılı mesaj, sms veya telefon görüşmesi. Bildirimler bunlar olmaksızın "
 "çalışmaz."
 
-#: ../../source/installation.rst:212
+#: ../../source/installation.rst:192
 msgid ""
 "**Patron attributes:** This does not install any data, and it needs to be "
 "removed."
@@ -500,7 +506,7 @@ msgstr ""
 "**Kullanıcı nitelikleri:** Bu, herhangi bir veri yüklemez ve kaldırılması "
 "gerekir."
 
-#: ../../source/installation.rst:214
+#: ../../source/installation.rst:194
 msgid ""
 "**Sample frequencies for subscriptions:** For items that arrive on a regular "
 "and predictable basis (e.g. monthly magazines), installing sample "
@@ -512,7 +518,7 @@ msgstr ""
 "öngörülebilir temellerde (ör. Aylık dergiler) gelen örnek frekansların "
 "yüklenmesi yararlıdır."
 
-#: ../../source/installation.rst:216
+#: ../../source/installation.rst:196
 msgid ""
 "**Sample notices:** This inserts sample notices into the database, meaning "
 "all you have to do is customize these sample notices before you use them. "
@@ -522,19 +528,20 @@ msgstr ""
 "gereken tek şey, bu örnek uyarıları kullanmadan önce özelleştirmektir. "
 "Bunları elle oluşturmak çok zaman alıcı ve hataya meyilli olabilir."
 
-#: ../../source/installation.rst:218
+#: ../../source/installation.rst:198
+#, fuzzy
 msgid ""
 "**Defines default messages for the enhanced messaging configuration:** The "
 "enhanced messaging configuration lets the user choose what messages they "
 "receive from the institution. Selecting this will insert sample message "
-"types for the Due, Predue, and Advance notice message types."
+"types for the due, predue, and advance notice message types."
 msgstr ""
 "**Gelişmiş mesajlaşma konfigürasyonu için varsayılan mesajlar tanımlar:** "
 "Gelişmiş mesajlaşma konfigürasyonu, kullanıcıya kurumdan hangi mesajları "
 "seçeceğini sağlar. Bunu seçerseniz, Due, Predue ve Advance notice mesaj "
 "türleri için örnek ileti türleri eklenir."
 
-#: ../../source/installation.rst:220
+#: ../../source/installation.rst:200
 msgid ""
 "**Defines default message transports for sending item due messages and "
 "advance notice messages through email and SMS:** This inserts the SMS and "
@@ -545,7 +552,7 @@ msgstr ""
 "SMS ve e-posta taşıma türlerini ekler. E-posta veya SMS ile bildirim "
 "göndermek istiyorsanız zorunludur"
 
-#: ../../source/installation.rst:222
+#: ../../source/installation.rst:202
 msgid ""
 "**Sample numbering patterns for subscriptions:** This option will install "
 "sample numbering patterns, saving you having to manually insert them for "
@@ -555,7 +562,7 @@ msgstr ""
 "numaralandırma düzenlerini yükleyerek dergi ve diğer süreli yayınlar için "
 "manuel olarak eklemek zorunda kalmazsınız."
 
-#: ../../source/installation.rst:224
+#: ../../source/installation.rst:204
 msgid ""
 "**Some basic default authorised values for library locations, item lost "
 "status, etc. You can change these at any time after installation:** This "
@@ -568,17 +575,18 @@ msgstr ""
 "değerleri, kütüphane veya diğer objeler oluşturulmadan önce belirtilen "
 "ölçütlerle eşleştiğinden emin olmak için yükler."
 
-#: ../../source/installation.rst:226
+#: ../../source/installation.rst:206
+#, fuzzy
 msgid ""
 "**CSV profiles:** Using Koha you can export items. The CSV profile defines "
-"how you want to export the item(s). CSV/Tab exports will not work without "
+"how you want to export the item(s). CSV/tab exports will not work without "
 "these."
 msgstr ""
 "** CSV profilleri: ** Koha'yı kullanarak materyalleri dışa aktarabilirsiniz. "
 "CSV profili, materyalleri nasıl dışa aktarmak istediğinizi tanımlar. Bunlar "
 "olmadan CSV/Sekme aktarımları çalışmaz."
 
-#: ../../source/installation.rst:228
+#: ../../source/installation.rst:208
 msgid ""
 "**Coded values conforming to the Z39.71-2006 holdings statements for "
 "bibliographic items:** Not required to use Koha. A holding statement tells "
@@ -592,8 +600,7 @@ msgstr ""
 "bulunduğu konumu söyler. Seçildiğinde, holding bildirimlerindeki materyaller "
 "için örnek kod değerleri yüklenecektir."
 
-#: ../../source/installation.rst:230
-#, fuzzy
+#: ../../source/installation.rst:210
 msgid ""
 "**MARC code list for relators:** Not required to use Koha. A relator is a "
 "person who was involved in the development of the item (e.g. author). "
@@ -601,14 +608,15 @@ msgid ""
 msgstr ""
 "**Relatörler için MARC kod listeleri:** Koha'yı kullanmak için zorunlu "
 "değildir. Bir relatör, materyalin geliştirilmesinde yer almış bir kişidir "
-"(ör. yazar). Bunu seçerseniz, örnek relatör kayıtları veritabanına eklenir."
+"(ör. yazar). Bunu seçerek örnek relatör kayıtlarını veritabanına ekleyeceğiz."
 
-#: ../../source/installation.rst:232
+#: ../../source/installation.rst:212
+#, fuzzy
 msgid ""
 "**Some basic currencies with USA dollar as default for ACQ module:** Install "
 "US dollar, Great British Pound, Canadian Dollar and Euro currencies. Set the "
 "US dollar as the default acquisition currency. Not installing these will "
-"mean that a currency will need to be defined before Acquisitions can be used."
+"mean that a currency will need to be defined before acquisitions can be used."
 msgstr ""
 "**ACQ modülü için varsayılan olarak ABD Doları ile bazı temel para birimleri:"
 "**ABD doları, İngiliz Sterlini, Kanada Doları ve Euro para birimlerini "
@@ -616,30 +624,30 @@ msgstr ""
 "Bunları yüklememek, sağlama kullanılmadan önce bir para biriminin "
 "tanımlanması gerekeceği anlamına gelir."
 
-#: ../../source/installation.rst:234
-#, fuzzy
+#: ../../source/installation.rst:214
 msgid ""
 "**Useful patron attribute types:** Not required to use Koha. Patrons have a "
 "barcode which identifies them. By clicking this checkbox you are making sure "
 "that this patron barcode is displayed on the patron summary screen."
 msgstr ""
-"**Faydalı kullanıcı öznitelik türleri:** Koha'yı kullanmak için zorunlu "
+"**Faydalı kullanıcı özellik özellikleri:** Koha'yı kullanmak için gerekli "
 "değildir. Kullanıcıların kendilerini tanımlayan bir barkodu vardır. Bu onay "
-"kutusunu tıkladığınızda, kullanıcının özet ekranında bu kullanıcının "
-"barkodunun görüntülendiğinden emin olun."
+"kutusunu tıkladığınızda, bu kullanıcı barkodunun kullanıcı özet ekranında "
+"göründüğünden emin olursunuz."
 
-#: ../../source/installation.rst:236
+#: ../../source/installation.rst:216
+#, fuzzy
 msgid ""
 "**Sample patron types and categories:** Not required to use Koha. Selecting "
 "this will install sample patron categories into the database. This will mean "
-"the Create patron category step in the onboarding tool is skipped."
+"the create patron category step in the onboarding tool is skipped."
 msgstr ""
 "**Örnek kullanıcı türleri ve kategorileri:** Koha'yı kullanmak için zorunlu "
 "değildir. Bu seçildiğinde, örnek kullanıcı kategorileri veritabanına "
 "yüklenir. Bu, onboarding aracında Kullanıcı kategorisi oluştur adımı atlanır "
 "anlamına gelir."
 
-#: ../../source/installation.rst:238
+#: ../../source/installation.rst:218
 msgid ""
 "**Sample label and patron card data:** Not required to use Koha, but "
 "recommended for most new installs. Selecting this will install sample data "
@@ -651,7 +659,7 @@ msgstr ""
 "etiketler ve kullanıcı kartları için örnek veriler yüklenecek ve gelecekte "
 "bir etiket ve kullanıcı kartı oluşturmayı kolaylaştıracaktır."
 
-#: ../../source/installation.rst:240
+#: ../../source/installation.rst:220
 msgid ""
 "**Sample holidays: Sunday, Christmas, New Year’s** Not required to use Koha. "
 "Selecting this will insert sample repeatable public holidays (e.g. "
@@ -661,21 +669,23 @@ msgstr ""
 "değildir. Bunu seçerseniz, veritabanına örnek tekrarlanabilir resmi tatiller "
 "(örneğin Noel) eklenecektir."
 
-#: ../../source/installation.rst:242
+#: ../../source/installation.rst:222
+#, fuzzy
 msgid ""
 "**A set of default item types:** Not required for Koha. Selecting this will "
-"insert sample item type data into the database, meaning Create Item type "
+"insert sample item type data into the database, meaning the create item type "
 "step in the onboarding tool will be skipped."
 msgstr ""
 "**Varsayılan materyal türleri seti: ** Koha için zorunlu değildir. Bunu "
 "seçerseniz örnek materyal türü verileri veritabanına eklenir, yani "
 "Yerleştirme aracındaki Materyal Oluşturma adımı atlanır."
 
-#: ../../source/installation.rst:244
+#: ../../source/installation.rst:224
+#, fuzzy
 msgid ""
-"**Sample Libraries:** Not required for Koha. Selecting this will insert "
+"**Sample libraries:** Not required for Koha. Selecting this will insert "
 "sample libraries into the database. Developers will often want this for demo "
-"or development purposes. Selecting this means the Create library step in the "
+"or development purposes. Selecting this means the create library step in the "
 "onboarding tool will be skipped."
 msgstr ""
 "**Örnek Kütüphaneler:** Koha için zorunlu değildir. Bu seçildiğinde, örnek "
@@ -683,7 +693,7 @@ msgstr ""
 "geliştirme amaçlı olarak kullanmak isteyeceklerdir. Bu seçildiğinde, yer "
 "işareti oluşturma aracındaki Kütüphane oluşturma adımı atlanacak demektir."
 
-#: ../../source/installation.rst:246
+#: ../../source/installation.rst:226
 msgid ""
 "**Sample news items:** Not required for Koha. Selecting this will insert "
 "sample news items that are displayed on the OPAC (Online Public Access "
@@ -693,7 +703,7 @@ msgstr ""
 "(Çevrimiçi Toplu Erişim Kataloğu) ve personel istemcisinde görüntülenen "
 "örnek haber öğeleri veritabanına eklenir."
 
-#: ../../source/installation.rst:248
+#: ../../source/installation.rst:228
 msgid ""
 "**Sample patrons:** Not required for Koha. Patrons are the people who use "
 "the Koha Library Management System, for example: library users and staff. "
@@ -706,7 +716,7 @@ msgstr ""
 "kullanıcı eklenecektir. Geliştiriciler genellikle bunu demo veya geliştirme "
 "amaçlı olarak kullanmak isteyeceklerdir."
 
-#: ../../source/installation.rst:250
+#: ../../source/installation.rst:230
 msgid ""
 "**Sample quotes:** Not required for Koha. Quotes of the day can be displayed "
 "to library users on the OPAC (Online Public Access Catalog) interface. "
@@ -717,7 +727,7 @@ msgstr ""
 "kullanıcılarına gösterilebilir. Bunu seçerseniz, kütüphaneyle ilgili birkaç "
 "örnek alıntı yükleyeceksiniz."
 
-#: ../../source/installation.rst:252
+#: ../../source/installation.rst:232
 msgid ""
 "**Allow access to the following servers to search and download record "
 "information:** Not required to use Koha, but recommended for most new "
@@ -734,47 +744,53 @@ msgstr ""
 "Bu, tüm kayıt bilgilerini manuel olarak girme ihtiyacını ortadan kaldıracak "
 "veya işlemi hızlandıracaktır."
 
-#: ../../source/installation.rst:254
+#: ../../source/installation.rst:234
 msgid ""
 "Click the *Import* button to install the default and selected data values."
 msgstr ""
 "Varsayılan ve seçili veri değerlerini yüklemek için *İçe Aktar* butonuna "
 "tıklayın."
 
-#: ../../source/installation.rst:259 ../../source/installation.rst:273
-msgid "Unimarc setup"
-msgstr "Unimarc kurulumu"
+#: ../../source/installation.rst:237 ../../source/installation.rst:248
+#, fuzzy
+msgid "UNIMARC setup"
+msgstr "MARC21 kurulumu"
 
-#: ../../source/installation.rst:262
+#: ../../source/installation.rst:239
+#, fuzzy
 msgid ""
-"There are only 2 data values in the Unimarc advanced setup which are unique:"
+"There are only two data values in the UNIMARC advanced setup which are "
+"unique:"
 msgstr "Unimarc gelişmiş kurulumunda özgün olan sadece 2 veri değeri vardır:"
 
-#: ../../source/installation.rst:264
-msgid "Authority Structure for UNIMARC in English"
+#: ../../source/installation.rst:241
+#, fuzzy
+msgid "Authority structure for UNIMARC in English"
 msgstr "İngilizce UNIMARC için Otorite Yapısı"
 
-#: ../../source/installation.rst:265
+#: ../../source/installation.rst:242
 msgid "Default UNIMARC bibliographic framework in English"
 msgstr "Varsayılan UNIMARC bibliyografik çerçevesi İngilizce'dir"
 
-#: ../../source/installation.rst:268
+#: ../../source/installation.rst:244
+#, fuzzy
 msgid ""
-"Optional values are the same for both Unimarc and MARC21, therefore their "
+"Optional values are the same for both UNIMARC and MARC21, therefore their "
 "definition will not be repeated."
 msgstr ""
 "İsteğe bağlı değerler hem Unimarc hem de MARC21 için aynıdır, bu nedenle "
 "tanımları tekrar edilmeyecektir."
 
-#: ../../source/installation.rst:271
+#: ../../source/installation.rst:246
 msgid "|image1175|"
 msgstr "|image1175|"
 
-#: ../../source/installation.rst:275
+#: ../../source/installation.rst:250
+#, fuzzy
 msgid ""
 "*Authority structure for UNIMARC in English:* Authority records store the "
 "search terms used to find items in the database. Unlike MARC21, when using "
-"Unimarc the authority structure needs to be compatible with Unimarc. "
+"UNIMARC the authority structure needs to be compatible with UNIMARC. "
 "Selecting this option makes it compatible."
 msgstr ""
 "*İngilizce UNIMARC için otorite yapısı:* Otorite kayıtları, veritabanında "
@@ -782,39 +798,41 @@ msgstr ""
 "olarak, Unimarc'ı kullanırken, otorite yapısı Unimarc ile uyumlu olmalıdır. "
 "Bu seçeneğin seçilmesi uyumlu hale getirir."
 
-#: ../../source/installation.rst:277
+#: ../../source/installation.rst:252
+#, fuzzy
 msgid ""
 "*Default UNIMARC bibliographic framework in English:* In the previous screen "
-"you clicked to use the Unimarc flavour, now by selecting this option you are "
+"you clicked to use the UNIMARC flavour, now by selecting this option you are "
 "confirming you want to use that framework."
 msgstr ""
 "*Varsayılan UNIMARC bibliyografik çerçevesi İngilizce:* Bir önceki ekranda "
 "Unimarc tercihini kullanmak için tıkladınız, şimdi bu seçeneği seçerek bu "
 "çerçeveyi kullanmak istediğinizi onaylıyorsunuz."
 
-#: ../../source/installation.rst:279
+#: ../../source/installation.rst:254
 msgid "Click the *Import* button to install the sample data"
 msgstr "Örnek veriyi kurmak için *İçe aktar* butonuna toklayın"
 
-#: ../../source/installation.rst:285 ../../source/installation.rst:291
+#: ../../source/installation.rst:257 ../../source/installation.rst:263
 msgid "Selected data added"
 msgstr "Seçili veri eklendi"
 
-#: ../../source/installation.rst:287
+#: ../../source/installation.rst:259
+#, fuzzy
 msgid ""
 "After you have clicked the *Import* button in either the MARC21 or UNIMARC "
-"setup screen this screen will appear. It shows you if the selected/default  "
+"setup screen this screen will appear. It shows you if the selected/default "
 "data values were successfully inserted into the database."
 msgstr ""
 "MARC21 veya UNIMARC kurulum ekranında *İçe Aktar* butonuna tıkladıktan sonra "
 "bu ekran belirecektir. Seçili/varsayılan veri değerlerinin veritabanına "
 "başarıyla eklenip eklenmediğini gösterir."
 
-#: ../../source/installation.rst:289
+#: ../../source/installation.rst:261
 msgid "|image1176|"
 msgstr "|image1176|"
 
-#: ../../source/installation.rst:293
+#: ../../source/installation.rst:265
 msgid ""
 "**Optional data added:** If you selected an optional data value then it will "
 "be displayed here. If you did not choose any optional data value then the "
@@ -824,19 +842,20 @@ msgstr ""
 "o zaman burada görüntülenecektir. İsteğe bağlı bir veri değeri seçmediyseniz "
 "**isteğe bağlı veri eklendi** başlığı görüntülenmez."
 
-#: ../../source/installation.rst:295
+#: ../../source/installation.rst:267
+#, fuzzy
 msgid ""
-"**Mysql data added:** These data values will always be installed and "
+"**MySQL data added:** These data values will always be installed and "
 "consequently displayed on this screen."
 msgstr ""
 "**Mysql verisi eklendi:** Bu veri değerleri her zaman kurulacak ve sonuç "
 "olarak ekranda görüntülenecektir."
 
-#: ../../source/installation.rst:297
+#: ../../source/installation.rst:269
 msgid "**Mandatory data added:** Same as above."
 msgstr "**Zorunlu veri eklendi** Yukarıdakiyle aynı."
 
-#: ../../source/installation.rst:299
+#: ../../source/installation.rst:271
 msgid ""
 "**Installation message:** Tells you if the Koha database was successfully "
 "created ready for you to use the onboarding tool."
@@ -844,7 +863,7 @@ msgstr ""
 "**Kurulum mesajı:** Koha veritabanının, yerleştirme aracını kullanmanız için "
 "hazır bir şekilde oluşturulduğunu size söyler."
 
-#: ../../source/installation.rst:301
+#: ../../source/installation.rst:273
 msgid ""
 "Click the *Set up some of Koha's basic requirements* button to go to a "
 "redirection screen, which in turn will take you to the onboarding tool."
@@ -853,11 +872,11 @@ msgstr ""
 "gereksinimlerini* ayarla butonuna tıklayın, böylece yerleştirme aracına "
 "yönlendirilirsiniz."
 
-#: ../../source/installation.rst:306 ../../source/installation.rst:312
+#: ../../source/installation.rst:276 ../../source/installation.rst:282
 msgid "Redirect to onboarding tool"
 msgstr "Yerleştirme aracına yeniden yönlendir"
 
-#: ../../source/installation.rst:308
+#: ../../source/installation.rst:278
 msgid ""
 "If you wait for around 10 seconds this screen should redirect you to the "
 "onboarding tool start screen."
@@ -865,11 +884,11 @@ msgstr ""
 "Yaklaşık 10 saniye beklerseniz bu ekran, sizi yerleştirme aracı başlangıç "
 "ekranına yeniden yönlendirecektir."
 
-#: ../../source/installation.rst:310
+#: ../../source/installation.rst:280
 msgid "|image1177|"
 msgstr "|image1177|"
 
-#: ../../source/installation.rst:316
+#: ../../source/installation.rst:285
 msgid ""
 "If after waiting you are not redirected select the link pointed out by the "
 "arrow in the above screenshot."
@@ -877,11 +896,11 @@ msgstr ""
 "Bekledikten sonra yeniden yönlendirilmiyorsa, yukarıdaki ekran "
 "görüntüsündeki oku işaret eden bağlantıyı seçin."
 
-#: ../../source/installation.rst:323
+#: ../../source/installation.rst:291
 msgid "Create a library"
 msgstr "Bir kütüphane oluştur"
 
-#: ../../source/installation.rst:324
+#: ../../source/installation.rst:292
 msgid ""
 "The installer will prompt to create the first library or branch if the "
 "sample libraries were not installed."
@@ -889,7 +908,7 @@ msgstr ""
 "Örnek kütüphaneler yüklenmemişse, yükleyici ilk kütüphaneyi veya birimi "
 "oluşturmak ister."
 
-#: ../../source/installation.rst:326
+#: ../../source/installation.rst:294
 msgid ""
 "A library in Koha is the digital representation of a \"physical\" place. "
 "More libraries can be added later by going to Administration -> Libraries "
@@ -899,51 +918,52 @@ msgstr ""
 "etmektir. Ardından daha fazla kütüphane Yönetim -> Kütüphaneler ve gruplara "
 "giderek eklenebilir."
 
-#: ../../source/installation.rst:328
+#: ../../source/installation.rst:296
 msgid "|image1153|"
 msgstr "|image1153|"
 
-#: ../../source/installation.rst:330
+#: ../../source/installation.rst:298
 msgid "Create library"
 msgstr "Kütüphane oluştur"
 
-#: ../../source/installation.rst:333
+#: ../../source/installation.rst:300
 msgid "**Library code:** code consisting of up to 10 letters."
 msgstr "**Kütüphane kodu:** 10 harften oluşan kod."
 
-#: ../../source/installation.rst:334
+#: ../../source/installation.rst:301
 msgid "**Name:** Official name of the library, as it is commonly known."
 msgstr "**Adı:** Yaygın olarak bilindiği şekliyle kütüphanenin resmi adı."
 
-#: ../../source/installation.rst:335
+#: ../../source/installation.rst:302
+#, fuzzy
 msgid ""
 "**Create more libraries:** If more libraries are required, or changes need "
-"to be made to this freshly created library, go to Administration->Libraries "
-"and groups"
+"to be made to this freshly created library, go to Administration -> "
+"Libraries and groups"
 msgstr ""
 "**Daha fazla kütüphane oluştur:** Daha fazla kütüphane gerekiyorsa veya yeni "
 "oluşturulan kütüphanede değişiklikler yapılması gerekiyorsa, Yönetim-> "
 "Kütüphaneler ve gruplara gidin"
 
-#: ../../source/installation.rst:336
+#: ../../source/installation.rst:303
 msgid "Click the *Submit* button to create a library."
 msgstr "Bir kütüphane oluşturmak için *Gönder* butonuna tıklayın."
 
-#: ../../source/installation.rst:339 ../../source/installation.rst:388
-#: ../../source/installation.rst:431 ../../source/installation.rst:461
-#: ../../source/installation.rst:531
+#: ../../source/installation.rst:305 ../../source/installation.rst:351
+#: ../../source/installation.rst:390 ../../source/installation.rst:418
+#: ../../source/installation.rst:478
 msgid "For example:"
 msgstr "Örneğin:"
 
-#: ../../source/installation.rst:341
+#: ../../source/installation.rst:307
 msgid "|image1154|"
 msgstr "|image1154|"
 
-#: ../../source/installation.rst:343
+#: ../../source/installation.rst:309
 msgid "Create library example"
 msgstr "Kütüphane örneği oluştur"
 
-#: ../../source/installation.rst:346
+#: ../../source/installation.rst:311
 msgid ""
 "**Library code:** The regular expression that filters the acceptable inputs "
 "for library code only accepts up to 10 letters."
@@ -951,11 +971,11 @@ msgstr ""
 "**Kütüphane kodu:** Kütüphane kodu için kabul edilebilir girdileri "
 "filtreleyen düzenli ifade, yalnızca en fazla 10 harf kabul eder."
 
-#: ../../source/installation.rst:351 ../../source/installation.rst:366
+#: ../../source/installation.rst:314 ../../source/installation.rst:329
 msgid "Create a patron category"
 msgstr "Bir kullanıcı kategorisi oluştur"
 
-#: ../../source/installation.rst:353
+#: ../../source/installation.rst:316
 msgid ""
 "All patrons in Koha must have a patron category. The patron category is like "
 "a jelly mold; multiple individual patron accounts can share common "
@@ -969,73 +989,74 @@ msgstr ""
 "gibi ortak özellikleri paylaşabilir. Koha, kullanıcıları eklemek için en az "
 "bir kullanıcı kategorisi gerektirir."
 
-#: ../../source/installation.rst:355
+#: ../../source/installation.rst:318
 msgid "A patron category requires:"
 msgstr "Bir kullanıcı kategorisi şunları gerektirir:"
 
-#: ../../source/installation.rst:357
+#: ../../source/installation.rst:320
 msgid "Category code"
 msgstr "Kategori kodu"
 
-#: ../../source/installation.rst:358 ../../source/installation.rst:449
+#: ../../source/installation.rst:321 ../../source/installation.rst:406
 msgid "Description"
 msgstr "Tanım"
 
-#: ../../source/installation.rst:359
+#: ../../source/installation.rst:322
 msgid "Overdue notice required"
 msgstr "Gecikme bildirimi gerekli"
 
-#: ../../source/installation.rst:360
+#: ../../source/installation.rst:323
 msgid "Category type"
 msgstr "Kategori türü"
 
-#: ../../source/installation.rst:361
+#: ../../source/installation.rst:324
 msgid "Default privacy"
 msgstr "Ön tanımlı gizlilik"
 
-#: ../../source/installation.rst:362
+#: ../../source/installation.rst:325
 msgid "Enrolment period: In months OR Until date"
 msgstr "Kayıt dönemi: Aylar VEYA belirli bir tarihe kadar"
 
-#: ../../source/installation.rst:364
+#: ../../source/installation.rst:327
 msgid "|image1155|"
 msgstr "|image1155|"
 
-#: ../../source/installation.rst:368
-#, fuzzy
+#: ../../source/installation.rst:331
 msgid ""
 "**Library creation message:** Indicates whether the library was created "
 "successfully."
 msgstr ""
 "**Kütüphane oluşturma mesajı:** Kütüphanenin başarılı bir şekilde "
-"oluşturulup oluşturulmadığını belirtir"
+"oluşturulup oluşturulmadığını gösterir."
 
-#: ../../source/installation.rst:370
+#: ../../source/installation.rst:333
 msgid "**Category code:** Code consisting of up to 10 letters."
 msgstr "**Kategori kodu:** 10 harften oluşan kod."
 
-#: ../../source/installation.rst:372
+#: ../../source/installation.rst:335
 msgid "**Description:** Sentence describing what the patron category is."
 msgstr "**Açıklama:** Kullanıcı kategorisinin ne olduğunu açıklayan cümle."
 
-#: ../../source/installation.rst:374
+#: ../../source/installation.rst:337
+#, fuzzy
 msgid ""
-"*Overdue notice required* dropdown button: Set by default to 'No'. This "
+"*Overdue notice required* dropdown button: Set by default to 'no'. This "
 "specifies if you want the patron category to receive overdue notices."
 msgstr ""
 "*Gecikme bildirimi gerekli* açılır düğmesi: Varsayılan olarak 'Hayır' olarak "
 "ayarlayın. Bu, kullanıcı kategorisinin gecikme bildirimlerini almasını "
 "isteyip istemediğinizi belirtir."
 
-#: ../../source/installation.rst:376
+#: ../../source/installation.rst:339
 msgid "**Category type:** This makes the category created a staff member."
 msgstr ""
 "**Kategori türü:** Bu, kategorinin bir personel kullanıcı oluşturmasını "
 "sağlar."
 
-#: ../../source/installation.rst:378
+#: ../../source/installation.rst:341
+#, fuzzy
 msgid ""
-"**Default privacy:** Set by default to 'Default'. The Default privacy "
+"**Default privacy:** Set by default to 'default'. The Default privacy "
 "controls the amount of time that the reading history of the patron is stored "
 "for."
 msgstr ""
@@ -1043,17 +1064,19 @@ msgstr ""
 "Varsayılan gizlilik, kullanıcıların okuma geçmişinin saklandığı süreyi "
 "kontrol eder."
 
-#: ../../source/installation.rst:380
+#: ../../source/installation.rst:343
+#, fuzzy
 msgid ""
-"**Enrolment period-In months:** This is the number of months that the "
+"**Enrolment period - in months:** This is the number of months that the "
 "patrons created from this patron category are enrolled for."
 msgstr ""
 "**Kayıt süresi-Aylar:** Bu kullanıcı kategorisinde oluşturulan "
 "kullanıcıların kaydolduğu ay sayısıdır."
 
-#: ../../source/installation.rst:382
+#: ../../source/installation.rst:345
+#, fuzzy
 msgid ""
-"**Enrolment period-Until date:** Select a date from the interactive "
+"**Enrolment period - until date:** Select a date from the interactive "
 "datepicker calendar icon which appears when you click on this input box. The "
 "date you choose will be the enrolment end date for patrons created from this "
 "patron category."
@@ -1063,29 +1086,28 @@ msgstr ""
 "Seçtiğiniz tarih bu kullanıcı kategorisinden oluşturulan kullanıcıların "
 "kayıt bitiş tarihidir."
 
-#: ../../source/installation.rst:384
-#, fuzzy
+#: ../../source/installation.rst:347
 msgid ""
 "**Path to create patron category:** More patron categories can be created or "
 "altered by going to Administration -> Patron categories."
 msgstr ""
-"**Kullanıcı kategorisi oluşturmak için yol: ** Yönetim -> Kullanıcı "
+"**Kullanıcı kategorisi oluşturmanın yolu ** Yönetim -> Kullanıcı "
 "kategorileri bölümüne giderek daha fazla kullanıcı kategorisi "
-"oluşturulabilir veya değiştirilebilir"
+"oluşturulabilir veya değiştirilebilir."
 
-#: ../../source/installation.rst:386
+#: ../../source/installation.rst:349
 msgid "Click the *Submit* button to create the patron category."
 msgstr "Kullanıcı kategorisini oluşturmak için *Gönder* butonuna tıklayın."
 
-#: ../../source/installation.rst:390
+#: ../../source/installation.rst:353
 msgid "|image1156|"
 msgstr "|image1156|"
 
-#: ../../source/installation.rst:396 ../../source/installation.rst:414
+#: ../../source/installation.rst:356 ../../source/installation.rst:374
 msgid "Create a patron"
 msgstr "Bir kullanıcı oluştur"
 
-#: ../../source/installation.rst:398
+#: ../../source/installation.rst:358
 msgid ""
 "A superlibrarian patron user is required to log into the Koha staff "
 "interface, once the onboarding process has been completed."
@@ -1093,7 +1115,7 @@ msgstr ""
 "Yerleştirme işi bir kez tamamlandıktan sonra, bir superlibrarian "
 "kullanıcının Koha personel arayüzünde oturum açması gerekir."
 
-#: ../../source/installation.rst:400
+#: ../../source/installation.rst:360
 msgid ""
 "It is very important to document the username and password created here as "
 "they are the account credentials required to login as an administrator "
@@ -1103,43 +1125,44 @@ msgstr ""
 "çünkü Koha'ya yönetici (superlibrarian) olarak giriş yapmak için gerekli "
 "olan hesap kimlik bilgileri bunlardır."
 
-#: ../../source/installation.rst:402
+#: ../../source/installation.rst:362
 msgid "You will need to input/select:"
 msgstr "Şu bilgileri girmeniz/seçmeniz gerekecek:"
 
-#: ../../source/installation.rst:404
+#: ../../source/installation.rst:364
 msgid "Surname"
 msgstr "Soyadı"
 
-#: ../../source/installation.rst:405
-msgid "First Name"
+#: ../../source/installation.rst:365
+#, fuzzy
+msgid "First name"
 msgstr "Adı"
 
-#: ../../source/installation.rst:406
+#: ../../source/installation.rst:366
 msgid "Card number"
 msgstr "Kart numarası"
 
-#: ../../source/installation.rst:407
+#: ../../source/installation.rst:367
 msgid "Library"
 msgstr "Kütüphane"
 
-#: ../../source/installation.rst:408
+#: ../../source/installation.rst:368
 msgid "Patron category"
 msgstr "Kullanıcı kategorisi"
 
-#: ../../source/installation.rst:409
+#: ../../source/installation.rst:369
 msgid "Username"
 msgstr "Kullanıcı adı"
 
-#: ../../source/installation.rst:410
+#: ../../source/installation.rst:370
 msgid "Password"
 msgstr "Şifre"
 
-#: ../../source/installation.rst:412
+#: ../../source/installation.rst:372
 msgid "|image1157|"
 msgstr "|image1157|"
 
-#: ../../source/installation.rst:416
+#: ../../source/installation.rst:376
 msgid ""
 "**Patron category creation message:** This indicates that if the patron "
 "category was created successfully."
@@ -1147,19 +1170,20 @@ msgstr ""
 "**Kullanıcı kategorisi oluşturma mesajı:** Bu, kullanıcı kategorisinin "
 "başarılı bir şekilde oluşturulduğunu gösterir."
 
-#: ../../source/installation.rst:417
+#: ../../source/installation.rst:377
 msgid "**Surname:** Surname, or something descriptive"
 msgstr "**Soyadı:** Soyadı veya açıklayıcı bir şey"
 
-#: ../../source/installation.rst:418
+#: ../../source/installation.rst:378
 msgid "**First name:** First name, or something descriptive"
 msgstr "**Adı:** Adı, veya açıklayıcı bir şey"
 
-#: ../../source/installation.rst:419
-msgid "**Card Number:** This number must be unique"
+#: ../../source/installation.rst:379
+#, fuzzy
+msgid "**Card number:** This number must be unique"
 msgstr "**Kart Numarası** Bu numaranın benzersiz olması gerekir"
 
-#: ../../source/installation.rst:420
+#: ../../source/installation.rst:380
 msgid ""
 "*Library* dropdown box: If a library has been created using this onboarding "
 "tool, it will be the only option. Otherwise select a random library from the "
@@ -1169,7 +1193,7 @@ msgstr ""
 "oluşturulduysa, tek seçenek bu olacaktır. Aksi takdirde, web yükleyicisi "
 "tarafından yüklenen örnek kütüphanelerden rastgele bir kütüphane seçin."
 
-#: ../../source/installation.rst:421
+#: ../../source/installation.rst:381
 msgid ""
 "*Patron category* dropdown box: If a patron category was created using this "
 "onboarding tool, it will be the only option. Otherwise select the *Staff* "
@@ -1179,7 +1203,7 @@ msgstr ""
 "kullanıcı kategorisi oluşturulduysa, tek seçenek bu olacaktır. Aksi takdirde "
 "*Personel* kullanıcı kategorisini seçin."
 
-#: ../../source/installation.rst:422
+#: ../../source/installation.rst:382
 msgid ""
 "**Superlibrarian permission:** This non-editable setting allows access to "
 "all librarian and web based Koha administration tasks in the staff "
@@ -1191,7 +1215,7 @@ msgstr ""
 "sağlar. Bu kullanıcı herhangi bir Koha'da en yetkili kullanıcıdır, bu "
 "nedenle kimlik bilgilerini de koruyun."
 
-#: ../../source/installation.rst:423
+#: ../../source/installation.rst:383
 msgid ""
 "**Username:** The username to log into the staff interface and OPAC (Online "
 "Patron Access Catalogue) with."
@@ -1199,7 +1223,7 @@ msgstr ""
 "**Kullanıcı Adı:** Kullanıcı arayüzü ve OPAC (Online Kullanıcı Erişim "
 "Kataloğu) ile oturum açmak için kullanıcı adı."
 
-#: ../../source/installation.rst:424
+#: ../../source/installation.rst:384
 msgid ""
 "**Password:** A password consisting of letters, numbers, and spaces only "
 "which is greater than 8 characters."
@@ -1207,43 +1231,46 @@ msgstr ""
 "**Şifre: ** 8 karakterden uzun, yalnızca büyük harf, rakam ve boşluklardan "
 "oluşan bir şifre."
 
-#: ../../source/installation.rst:425
+#: ../../source/installation.rst:385
 msgid "**Confirm password:** Repeat the above password again"
 msgstr "**Şifreyi onaylayın:** Yukarıdaki şifreyi tekrar girin"
 
-#: ../../source/installation.rst:426
+#: ../../source/installation.rst:386
 msgid "Click the *Submit* button to create the patron account"
 msgstr "Kullanıcı hesabı oluşturmak için *Gönder* butonuna tıklayın"
 
-#: ../../source/installation.rst:427
+#: ../../source/installation.rst:387
+#, fuzzy
 msgid ""
 "**Path to create patron:** Patron's can be created or altered by going to "
-"Patrons->New patron"
+"Patrons -> New patron"
 msgstr ""
 "**Kullanıcı oluştur için gidiş yolu:** Kullanıcılar, Kullanıcılar->Yeni "
 "kullanıcı yolu izlenerek oluşturulabilir veya değiştirilebilir"
 
-#: ../../source/installation.rst:428
+#: ../../source/installation.rst:388
+#, fuzzy
 msgid ""
-"**Assign patron permissions:** After creating a patron go More->Set "
+"**Assign patron permissions:** After creating a patron go More -> Set "
 "permissions to assign permissions."
 msgstr ""
 "**Kullanıcı izinleri atama:** Kullanıcı oluşturduktan sonra izinleri atamak "
 "için Daha fazla->İzinleri ayarla yolunu izleyin."
 
-#: ../../source/installation.rst:433
+#: ../../source/installation.rst:392
 msgid "|image1158|"
 msgstr "|image1158|"
 
-#: ../../source/installation.rst:435
+#: ../../source/installation.rst:394
 msgid "Create a patron example"
 msgstr "Bir kullanıcı örneği oluştur"
 
-#: ../../source/installation.rst:440
-msgid "Create a Item type"
+#: ../../source/installation.rst:397
+#, fuzzy
+msgid "Create an item type"
 msgstr "Bir materyal türü oluştur"
 
-#: ../../source/installation.rst:442
+#: ../../source/installation.rst:399
 msgid ""
 "If you did not install sample item types in the web installer then this "
 "screen will be displayed."
@@ -1251,7 +1278,7 @@ msgstr ""
 "Web yükleyicisine örnek materyal türleri yüklemediyseniz, bu ekran "
 "görüntülenir."
 
-#: ../../source/installation.rst:444
+#: ../../source/installation.rst:401
 msgid ""
 "As with the patron category the item type is basically a template which you "
 "use to make multiple items with common characteristics."
@@ -1260,23 +1287,23 @@ msgstr ""
 "özelliklere sahip birden çok materyal yapmak için kullandığınız bir "
 "şablondur."
 
-#: ../../source/installation.rst:446
+#: ../../source/installation.rst:403
 msgid "You need to input:"
 msgstr "Girmeniz gerekenler:"
 
-#: ../../source/installation.rst:448
+#: ../../source/installation.rst:405
 msgid "Item type code"
 msgstr "Materyal türü kodu"
 
-#: ../../source/installation.rst:451
+#: ../../source/installation.rst:408
 msgid "|image1159|"
 msgstr "|image1159|"
 
-#: ../../source/installation.rst:453
+#: ../../source/installation.rst:410
 msgid "Create item type"
 msgstr "Materyal türü oluştur"
 
-#: ../../source/installation.rst:455
+#: ../../source/installation.rst:412
 msgid ""
 "**Administrator account creation message:** Indicates if the administrator "
 "patron was created successfully"
@@ -1284,15 +1311,15 @@ msgstr ""
 "**Yönetici hesabı oluşturma mesajı:** Yönetici kullanıcının başarıyla "
 "oluşturulduğunu gösterir"
 
-#: ../../source/installation.rst:456
+#: ../../source/installation.rst:413
 msgid "**Item type code:** Code consisting of up to 10 letters"
 msgstr "**Materyal türü kodu:** 10 harfden oluşan kod"
 
-#: ../../source/installation.rst:457
+#: ../../source/installation.rst:414
 msgid "**Description:** Sentence describing what the item type is."
 msgstr "**Açıklama:** Materyal türünün ne olduğunu açıklayan cümle."
 
-#: ../../source/installation.rst:458
+#: ../../source/installation.rst:415
 msgid ""
 "**Path to create item type:** Item types can be created or altered by going "
 "to Administrator->Item types"
@@ -1300,30 +1327,32 @@ msgstr ""
 "**Materyal türü oluştur için gidiş yolu** Materyal türleri, Yönetici-"
 ">Materyal türleri yolu izlenerek oluşturulabilir veya değiştirilebilir"
 
-#: ../../source/installation.rst:459
+#: ../../source/installation.rst:416
 msgid "Click the *Submit* button to create the item type"
 msgstr "Materyal türünü oluşturmak için *Gönder* butonuna tıklayın"
 
-#: ../../source/installation.rst:463
+#: ../../source/installation.rst:420
 msgid "|image1160|"
 msgstr "|image1160|"
 
-#: ../../source/installation.rst:465
+#: ../../source/installation.rst:422
 msgid "Create item type example"
 msgstr "Materyal türü örneği oluştur"
 
-#: ../../source/installation.rst:468
+#: ../../source/installation.rst:424
+#, fuzzy
 msgid ""
-"The regular expression filtering Item Type code input will only accept "
+"The regular expression filtering item type code input will only accept "
 "letters."
 msgstr ""
 "Normal ifade filtreleme Materyal Türü kod girişi yalnızca harf kabul eder."
 
-#: ../../source/installation.rst:474
-msgid "Create a Circulation Rule"
-msgstr "Bir dolaşım kuralı oluştur"
+#: ../../source/installation.rst:427
+#, fuzzy
+msgid "Create a circulation rule"
+msgstr "Dolaşım kuralı oluştur"
 
-#: ../../source/installation.rst:476
+#: ../../source/installation.rst:429
 msgid ""
 "This screen will always be displayed no matter what sample data you "
 "installed with the web installer."
@@ -1331,7 +1360,7 @@ msgstr ""
 "Web yükleyicisi ile hangi örnek verileri yüklediğinize bakılmaksızın bu "
 "ekran her zaman görüntülenir."
 
-#: ../../source/installation.rst:478
+#: ../../source/installation.rst:431
 msgid ""
 "Here you are creating a rule which applies the pre-defined organisational "
 "decisions of your library as to what restrictions you place on patrons "
@@ -1341,19 +1370,19 @@ msgstr ""
 "ödünç alan kullanıcılara hangi kısıtlamaları uyguladığınız konusunda "
 "uyarlayan bir kural oluşturuyoruz."
 
-#: ../../source/installation.rst:480
+#: ../../source/installation.rst:433
 msgid "|image1161|"
 msgstr "|image1161|"
 
-#: ../../source/installation.rst:482
+#: ../../source/installation.rst:435
 msgid "Create circulation rule"
 msgstr "Dolaşım kuralı oluştur"
 
-#: ../../source/installation.rst:486
+#: ../../source/installation.rst:438
 msgid "Numbers are the only valid input for all input fields in this form."
 msgstr "Numaralar, bu formdaki tüm girdi alanlarının tek geçerli girdisidir."
 
-#: ../../source/installation.rst:488
+#: ../../source/installation.rst:440
 msgid ""
 "**Item type creation message:** Indicates if the item type was created "
 "successfully"
@@ -1361,10 +1390,11 @@ msgstr ""
 "**Materyal türü oluşturma mesajı:** Materyal türünün başarılı bir şekilde "
 "oluşturulup oluşturulmadığını gösterir"
 
-#: ../../source/installation.rst:489
+#: ../../source/installation.rst:441
+#, fuzzy
 msgid ""
 "*Library branch* dropdown box: This is the library (or libraries) you want "
-"to apply the circulation rule to. By default it is set to *All*, however you "
+"to apply the circulation rule to. By default it is set to *all*, however you "
 "can select a singular library to apply the rule to from the dropdown box."
 msgstr ""
 "*Kütüphane birimi açılır kutusu:* Bu, dolaşım kuralını uygulamak istediğiniz "
@@ -1372,10 +1402,11 @@ msgstr ""
 "ayarlanır, ancak kuralı açılır kutudan uygulamak için tekil bir kütüphane "
 "seçebilirsiniz."
 
-#: ../../source/installation.rst:490
+#: ../../source/installation.rst:442
+#, fuzzy
 msgid ""
 "*Patron categories* dropdown box: This is the patron categories you want to "
-"apply the circulation rule to. As with *Library branch* it is set to *All* "
+"apply the circulation rule to. As with *library branch* it is set to *all* "
 "by default but more options are avaliable."
 msgstr ""
 "*Kullanıcı kategorileri* açılır kutusu: Bu, dolaşım kuralını uygulamak "
@@ -1383,17 +1414,18 @@ msgstr ""
 "varsayılan olarak *Tümü* olarak ayarlanır, ancak daha fazla seçenek "
 "mevcuttur."
 
-#: ../../source/installation.rst:491
+#: ../../source/installation.rst:443
+#, fuzzy
 msgid ""
 "*Item type* dropdown box: This is the item types that you want the "
 "circulation rule to apply to. Again more options are avaliable than the "
-"default selected *All* option."
+"default selected *all* option."
 msgstr ""
 "*Materyal türü* açılır kutusu: Bu, dolaşım kuralı'nın uygulanmasını "
 "istediğiniz materyal türleridir. Yine varsayılan olarak seçilen *Tümü* "
 "seçeneğinden daha fazla seçenek mevcuttur."
 
-#: ../../source/installation.rst:492
+#: ../../source/installation.rst:444
 msgid ""
 "**Current checkouts allowed:** This is the number of items allowed from the "
 "selected library, for selected patron categories and of the selected item "
@@ -1403,7 +1435,7 @@ msgstr ""
 "kategorileri ve seçili materyal türü için, seçilen kütüphaneden izin verilen "
 "materyal sayısıdır. Varsayılan olarak 50 olarak ayarlayın."
 
-#: ../../source/installation.rst:493
+#: ../../source/installation.rst:445
 msgid ""
 "**Loan period:** Number of days or hours that an item is allowed out for. "
 "Set to 14 by default."
@@ -1411,33 +1443,36 @@ msgstr ""
 "**Ödünç süresi:** Bir materyalin dışarıya çıkmasına izin verilen gün veya "
 "saat sayısı. Varsayılan olarak 14 olarak ayarlayın."
 
-#: ../../source/installation.rst:494
+#: ../../source/installation.rst:446
+#, fuzzy
 msgid ""
-"*Units* dropdown box: Set by default to *Days*, the unit selecting in this "
-"field is applied to the numerical values written into **Loan Period** and "
-"**Renewals Period**"
+"*Units* dropdown box: Set by default to *aays*, the unit selecting in this "
+"field is applied to the numerical values written into **loan period** and "
+"**renewals period**"
 msgstr ""
 "*Birimler* açılır kutusu: Varsayılan olarak *Gün* olarak ayarlayın, bu "
 "alanda seçilen birim, **Ödünç Süresi ** ve **Yenileme Süresi** içine "
 "yazılmış sayısal değerlere uygulanır."
 
-#: ../../source/installation.rst:495
+#: ../../source/installation.rst:447
+#, fuzzy
 msgid ""
-"**Renewals Allowed:** Number of times a item can be renewed. Set to 10 by "
+"**Renewals allowed:** Number of times a item can be renewed. Set to 10 by "
 "default."
 msgstr ""
 "**İzin verilen yenileme:** Bir materyalin süresinin kaç kere "
 "uzatılabileceğidir. Varsayılan olarak 10 olarak ayarlayın."
 
-#: ../../source/installation.rst:496
+#: ../../source/installation.rst:448
+#, fuzzy
 msgid ""
-"**Renewals Period:** Number of days or hours that a renewal lasts for. Set "
+"**Renewals period:** Number of days or hours that a renewal lasts for. Set "
 "to 14 by default."
 msgstr ""
 "**Yenileme Süresi:** Süre uzatımının sürdüğü gün veya saat sayısı. "
 "Varsayılan olarak 14 olarak ayarlayın."
 
-#: ../../source/installation.rst:497
+#: ../../source/installation.rst:449
 msgid ""
 "*On shelf holds allowed* dropdown box: If items can be held whilst they are "
 "on the shelf."
@@ -1445,23 +1480,24 @@ msgstr ""
 "*Raftaki materyalleri ayırtma izinleri* açılır kutusu: Materyaller rafta "
 "iken ayırtma yapılıp yapılmayacağı."
 
-#: ../../source/installation.rst:498
+#: ../../source/installation.rst:450
 msgid ""
 "**Path to create circulation rule:** Circulation rules can be created or "
-"altered by going to Administration -> Circulation and fine rules"
+"altered by going to Administration -> Circulation and fines rules"
 msgstr ""
-"**Dolaşım kuralına gidiş yolu:** Dolaşım kuralları, Yönetim -> Dolaşım ve "
-"ceza kuralları yolu izlenerek oluşturulabilir ve değiştirilebilir"
+"**Dolaşım kuralı oluşturmak için gidiş yolu:** Dolaşım kuralları, Yönetim -> "
+"Dolaşım ve ceza kuralları yolu izlenerek oluşturulabilir ve değiştirilebilir"
 
-#: ../../source/installation.rst:499
-msgid "Click the *Submit* button to create the circulation rule."
+#: ../../source/installation.rst:451
+#, fuzzy
+msgid "Click the *submit* button to create the circulation rule."
 msgstr "Dolaşım kuralı oluşturmak için *Gönder* butonuna tıklayın."
 
-#: ../../source/installation.rst:504
+#: ../../source/installation.rst:454
 msgid "Onboarding tool complete"
 msgstr "Yerleştirme aracı tamamlandı"
 
-#: ../../source/installation.rst:506
+#: ../../source/installation.rst:456
 msgid ""
 "This page tells you if the circulation rule was created successfully, and "
 "that the Koha installation is complete"
@@ -1469,16 +1505,16 @@ msgstr ""
 "Bu sayfa, dolaşım kuralının başarılı bir şekilde oluşturulup "
 "oluşturulmadığını ve Koha kurulumunun tamamlandığını bildirir"
 
-#: ../../source/installation.rst:508
+#: ../../source/installation.rst:458
 msgid "|image1162|"
 msgstr "|image1162|"
 
-#: ../../source/installation.rst:511
+#: ../../source/installation.rst:460
 msgid ""
 "**Web installer message:** Indicates if the web installation is complete"
 msgstr "**Web yükleyici mesajı:** Web kurulumunun tamamlandığını gösterir"
 
-#: ../../source/installation.rst:512
+#: ../../source/installation.rst:461
 msgid ""
 "**Circulation rule creation message:** Indicates if the circulation rule was "
 "created successfully."
@@ -1486,7 +1522,7 @@ msgstr ""
 "**Dolaşım kuralı oluşturma mesajı:** Dolaşım kuralının başarılı bir şekilde "
 "oluşturulup oluşturulmadığını gösterir."
 
-#: ../../source/installation.rst:513
+#: ../../source/installation.rst:462
 msgid ""
 "**Start using Koha:** Click to login to Koha using the Koha administrator "
 "account you created using the onboarding tool."
@@ -1495,11 +1531,11 @@ msgstr ""
 "oluşturduğunuz Koha yönetici hesabını kullanarak Koha'ya giriş yapmak için "
 "tıklayın."
 
-#: ../../source/installation.rst:518
+#: ../../source/installation.rst:465
 msgid "Login to access staff interface"
 msgstr "Personel arayüzüne erişmek için oturum açın"
 
-#: ../../source/installation.rst:520
+#: ../../source/installation.rst:467
 msgid ""
 "You have now finished using the onboarding tool and can log into the staff "
 "interface using the patron account credentials you created in the onboarding "
@@ -1509,27 +1545,28 @@ msgstr ""
 "oluşturduğunuz kullanıcı hesabı kimlik bilgilerini kullanarak personel "
 "arayüzüne giriş yapabilirsiniz."
 
-#: ../../source/installation.rst:522
+#: ../../source/installation.rst:469
 msgid "|image1163|"
 msgstr "|image1163|"
 
-#: ../../source/installation.rst:524
+#: ../../source/installation.rst:471
 msgid "Login screen"
 msgstr "Giriş Ekranı"
 
-#: ../../source/installation.rst:526
+#: ../../source/installation.rst:473
 msgid "**Username:** Enter the username you created for the patron"
 msgstr "**Kullanıcı adı:** Kullanıcı için oluşturduğunuz kullanıcı adını girin"
 
-#: ../../source/installation.rst:527
+#: ../../source/installation.rst:474
 msgid "**Password:** Enter the password you created"
 msgstr "**Şifre:** Oluşturduğunuz şifreyi girin"
 
-#: ../../source/installation.rst:528
+#: ../../source/installation.rst:475
+#, fuzzy
 msgid ""
 "**Library:** This is the library staff interface you want to log into. The "
-"options are either: *My library* or the library you installed/created. "
-"Leaving the default selected option of *My library* is fine to log in with "
+"options are either: *my library* or the library you installed/created. "
+"Leaving the default selected option of *my library* is fine to log in with "
 "first time."
 msgstr ""
 "**Kütüphane:** Bu, oturum açmak istediğiniz kütüphane ara yüzüdür. "
@@ -1537,34 +1574,80 @@ msgstr ""
 "*Kütüphanem* opsiyonunun varsayılan olarak seçili bırakılması ilk kez giriş "
 "yapmak için iyidir."
 
-#: ../../source/installation.rst:529
-msgid "Click the *Login* button to access the staff interface"
+#: ../../source/installation.rst:476
+#, fuzzy
+msgid "Click the *login* button to access the staff interface"
 msgstr "Personel arayüzüne erişmek için *Oturum aç* butonuna tıklayın"
 
-#: ../../source/installation.rst:533
+#: ../../source/installation.rst:480
 msgid "|image1164|"
 msgstr "|image1164|"
 
-#: ../../source/installation.rst:535
+#: ../../source/installation.rst:482
 msgid "Login example"
 msgstr "Oturum açma örneği"
 
-#: ../../source/installation.rst:539 ../../source/installation.rst:546
+#: ../../source/installation.rst:485 ../../source/installation.rst:491
 msgid "Staff interface"
 msgstr "Personel arayüzü"
 
-#: ../../source/installation.rst:542
+#: ../../source/installation.rst:487
 msgid "The staff interface should now appear"
 msgstr "Personel arayüzü şimdi görünmelidir"
 
-#: ../../source/installation.rst:544
+#: ../../source/installation.rst:489
 msgid "|image1165|"
 msgstr "|image1165|"
 
-#: ../../source/installation.rst:550
+#: ../../source/installation.rst:494
 msgid ""
 "For more information about how to use the staff interface, please visit "
 "`<https://koha-community.org/documentation/>`_"
 msgstr ""
 "Personel arayüzünü kullanma hakkında daha fazla bilgi için lütfen `<https://"
 "koha-community.org/documentation/>`_ adresini ziyaret ediniz"
+
+#: ../../source/installation.rst:499
+#, fuzzy
+msgid "Advanced configurations"
+msgstr "Temel yapılandırmalara hazır"
+
+#: ../../source/installation.rst:502
+msgid "VirtualHost overrides"
+msgstr ""
+
+#: ../../source/installation.rst:504
+msgid ""
+"Koha allows for the override of some system settings at a VirtualHost level."
+msgstr ""
+
+#: ../../source/installation.rst:507
+msgid "OPAC_BRANCH_DEFAULT"
+msgstr ""
+
+#: ../../source/installation.rst:509
+msgid ""
+"The `OPAC_BRANCH_DEFAULT` directive can be used to specify the default "
+"branch for anonymous users of the OPAC."
+msgstr ""
+
+#: ../../source/installation.rst:516
+msgid ""
+"Note: This override affects which `News` and `HTML Customisation` blocks a "
+"user will see prior to logging in to the OPAC."
+msgstr ""
+
+#~ msgid "Web Installer"
+#~ msgstr "Web yükleyicisi"
+
+#~ msgid "Web Installer login"
+#~ msgstr "Web yükleyicisi girişi"
+
+#~ msgid "Database Settings"
+#~ msgstr "Veritabanı Ayarları"
+
+#~ msgid "Unimarc setup"
+#~ msgstr "Unimarc kurulumu"
+
+#~ msgid "Create a Circulation Rule"
+#~ msgstr "Bir dolaşım kuralı oluştur"

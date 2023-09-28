@@ -1,0 +1,607 @@
+# Compendium of de.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-01 13:57+0000\n"
+"Last-Translator: Christian Stelzenmüller <christian.stelzenmueller@bsz-bw.de>"
+"\n"
+"Language-Team: Koha Translation Team\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1690898221.332814\n"
+"X-Pootle-Path: /de/manual22.11/ILL_requests.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/ILL_requests.rst:6
+msgid "ILL requests / Interlibrary loans"
+msgstr "Fernleihbestellungen / Fernleihen"
+
+#: ../../source/ILL_requests.rst:8
+msgid ""
+"The ILL (Interlibrary loans) requests module adds the ability to request and "
+"manage loans or copies of material from external sources. Patrons can submit "
+"a request via the OPAC from the :ref:`your interlibrary loan requests <your-"
+"interlibrary-loan-requests-label>` tab of their account.  Library staff can "
+"then review and process those requests.  Alternatively staff can place "
+"requests themselves from the staff client."
+msgstr ""
+"Das Fernleihmodul bietet die Möglichkeit, Ausleihen oder Fotokopien von "
+"Materialien bei externen Bibliotheken zu bestellen und diese Bestellungen zu "
+"verwalten. Dazu schickt der/die BibliotheksbenutzerIn über den Reiter :ref:"
+"`Fernleihbestellungen <your-interlibrary-loan-requests-label>` im OPAC die "
+"Bestellung zur weiteren Bearbeitung an das Bibliothekspersonal. Alternativ "
+"können Bestellungen vom Bibliothekspersonal selbst über die Dienstoberfläche "
+"angelegt werden."
+
+#: ../../source/ILL_requests.rst:13
+msgid "Set up"
+msgstr "Konfiguration"
+
+#: ../../source/ILL_requests.rst:15
+msgid ""
+"Before using the ILL requests module you will want to make sure that you "
+"have completed all of the set up."
+msgstr ""
+"Vor der Nutzung des Fernleihmoduls muss die Grundkonfiguration abgeschlossen "
+"sein."
+
+#: ../../source/ILL_requests.rst:17
+msgid ""
+"The ILL requests module can be configured for different types of requests "
+"and workflows known as backends. Currently available backends are documented "
+"on the Koha community wiki at https://wiki.koha-community.org/wiki/"
+"ILL_backends. You will need to configure at least one backend."
+msgstr ""
+"Das Fernleihmodul kann für verschiedene Arten von Fernleihbestellungen und "
+"Arbeitsabläufe eingerichtet werden, welche als Backends bezeichnet werden. "
+"Aktuell verfügbare Backends sind im Koha Community Wiki unter https://wiki."
+"koha-community.org/wiki/ILL_backends dokumentiert. Sie müssen mindestens ein "
+"Backend konfigurieren."
+
+#: ../../source/ILL_requests.rst:19
+msgid ""
+"Next, set your :ref:`system preferences for interlibrary loans <interlibrary-"
+"loans-label>`."
+msgstr ""
+"Konfigurieren Sie als nächstes die :ref:`Systemparameter für die Fernleihe "
+"<interlibrary-loans-label>`."
+
+#: ../../source/ILL_requests.rst:21
+msgid ""
+"Library staff responsible for ILL requests need the following permission set "
+"on their account: *ill: Create and modify Interlibrary loan requests*."
+msgstr ""
+"Bibliotheksmitarbeitende, die Fernleihbestellungen bearbeiten, benötigen "
+"dazu die folgende Berechtigung: *Fernleihbestellungen erfassen und verwalten "
+"(ill)*."
+
+#: ../../source/ILL_requests.rst:23
+msgid ""
+"The ILL requests module uses system defined statuses. You can add custom "
+"statuses to match your ILL workflow as ILLSTATUS :ref:`authorized values "
+"<authorized-values-label>`."
+msgstr ""
+"Das Fernleihmodul verwendet vom System voreingestellte Status. Sie können "
+"eigene, auf Ihren Fernleih-Workflow abgestimmte Status als :ref:`Normierten "
+"Wert <authorized-values-label>` ILLSTATUS definieren."
+
+#: ../../source/ILL_requests.rst:28
+msgid "ILL email notifications"
+msgstr "E-Mail-Benachrichtigungen für die Fernleihe"
+
+#: ../../source/ILL_requests.rst:30
+msgid ""
+"Email notifications can be sent to ILL staff when a patron makes a request "
+"to modify or cancel an existing request.  The notice templates are "
+"ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address "
+"can be configured per library.  If this is not set the :ref:"
+"`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will "
+"be used."
+msgstr ""
+"Es kann eine E-Mail-Benachrichtigung an das Bibliothekspersonal geschickt "
+"werden, wenn ein Benutzer eine Fernleihbestellung ändert oder storniert.  "
+"Die Templates für diese Benachrichtigungen sind ILL_REQUEST_MODIFIED und "
+"ILL_REQUEST_CANCEL.  Die E-Mail-Adresse für die zuständigen Kollegen kann je "
+"Bibliothek konfiguriert werden.  Wenn dies nicht der Fall ist, wird die "
+"Adresse aus dem Systemparameter :ref:`ILLDefaultStaffEmail "
+"<ILLDefaultStaffEmail-label>` verwendet."
+
+#: ../../source/ILL_requests.rst:33
+msgid ""
+"Notifications can also be sent to patrons for requests that are either "
+"available for pick-up or are unavailable and have been canceled.  The notice "
+"templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications "
+"are enabled from the :ref:`patron categories <patron-categories-label>` "
+"default patron messaging preferences.  You can customize the notice text for "
+"these notices in :ref:`Notices & slips <notices-and-slips-label>` in the "
+"Tools module."
+msgstr ""
+"Benachrichtigungen können auch an die Benutzer*innen geschickt werden, wenn "
+"die Fernleihbestellung eingetroffen ist oder storniert werden musste. Die "
+"Templates sind ILL_PICKUP_READY und ILL_REQUEST_UNAVAIL. Die "
+"voreingestellten Benachrichtigungseinstellungen können unter :ref:"
+"`Benutzertypen <patron-categories-label>` könfiguriert werden. Anpassungen "
+"an den Benachrichtigungen können Sie unter :ref:`Benachrichtigungen und "
+"Quittungen <notices-and-slips-label>` im Modul Werkzeuge vornehmen."
+
+#: ../../source/ILL_requests.rst:39
+msgid "Create ILL requests"
+msgstr "Fernleihbestellungen anlegen"
+
+#: ../../source/ILL_requests.rst:41
+msgid "*Get there:* More > ILL requests"
+msgstr "*Pfad in Koha:* Mehr > Fernleihbestellungen"
+
+#: ../../source/ILL_requests.rst:43
+msgid "|image1386|"
+msgstr "|image1386|"
+
+#: ../../source/ILL_requests.rst:45
+msgid "Choose ‘New ILL request’ and then Freeform."
+msgstr "Wählen Sie 'Neue Fernleihbestellung' und dann Freeform."
+
+#: ../../source/ILL_requests.rst:48
+msgid "The images shown here are for the FreeFrom backend only."
+msgstr "Die hier gezeigten Bilder beziehen sich nur auf das FreeForm-Backend."
+
+#: ../../source/ILL_requests.rst:50
+msgid "|image1387|"
+msgstr "|image1387|"
+
+#: ../../source/ILL_requests.rst:52
+msgid "Enter a Type: Book, Article, Journal, Other."
+msgstr "Einen Typ eingeben: Buch, Artikel, Zeitschrift, Anderes."
+
+#: ../../source/ILL_requests.rst:54
+msgid ""
+"In the next two sections enter as much as information as you can including "
+"chapter/article/part if applicable."
+msgstr ""
+"In den folgenden beiden Abschnitten geben Sie so viele Informationen wie "
+"möglich ein, u.a. Kapitel/Artikel/Teil, falls zutreffend."
+
+#: ../../source/ILL_requests.rst:56
+msgid "|image1388|"
+msgstr "|image1388|"
+
+#: ../../source/ILL_requests.rst:58
+msgid "Add custom fields, for example if you wished to add a note."
+msgstr ""
+"Fügen Sie eigene Felder hinzu, z.B., falls gewünscht, ein Feld für Notizen."
+
+#: ../../source/ILL_requests.rst:60
+msgid ""
+"Under the borrower options enter the library branch you would like the "
+"request to be sent to."
+msgstr ""
+"Bei den Benutzeroptionen geben Sie die Bibliothek an, an welche die "
+"Bestellung geschickt werden soll."
+
+#: ../../source/ILL_requests.rst:62
+msgid "Click on ‘Create’ and you will be shown a Request details summary page."
+msgstr ""
+"Klicken Sie auf \"Neu\" und Sie sehen eine Detailansicht für die "
+"Fernleihbestellung."
+
+#: ../../source/ILL_requests.rst:65
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` system preference and installed plugins for the staff interface you "
+"will be presented with search results.  The user can click on a link to a "
+"relevant resource if found or proceed with the ILL request.  If no results "
+"are found the ILL is completed in the usual way."
+msgstr ""
+"Wenn Sie den Systemparameter :ref:`ILLCheckAvailability "
+"<ILLCheckAvailability-label>` aktiviert und die entsprechenden Plugins in "
+"der Dienstoberfläche installiert haben, erhalten Sie Suchergebnisse.  Der "
+"Benutzer kann dann einen relevanten Treffer auswählen oder mit der "
+"Fernleihbestellung fortfahren.  Wenn keine Treffer gefunden wurden, wird die "
+"Fernleihbestellung in der üblichen Weise durchgeführt."
+
+#: ../../source/ILL_requests.rst:69
+msgid ""
+"You can now process your request as explained in Managing ILL requests "
+"section or return to the list of ILL requests."
+msgstr ""
+"Sie können nun mit der Bearbeitung der Bestellung fortfahren, wie es im "
+"Abschnitt \"Fernleihbestellungen verwalten\" beschrieben ist oder zur List "
+"der Fernleihen zurückkehren."
+
+#: ../../source/ILL_requests.rst:75
+msgid "Viewing ILL requests"
+msgstr "Fernleihbestellungen anzeigen"
+
+#: ../../source/ILL_requests.rst:77
+msgid ""
+"From the main ILL requests screen you can view, filter and sort your ILL "
+"requests.  You can use the :ref:`ILLHiddenRequestStatuses "
+"<ILLHiddenRequestStatuses-label>` preference to hide completed statuses by "
+"default.  You can also click on the ‘List requests’ button at any time to "
+"return to this list."
+msgstr ""
+"Auf der Startseite der Fernleihe können Sie die Fernleihestellungen "
+"anzeigen, filtern und sortieren.  Sie können über den Systemparameter :ref:`"
+"ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` festlegen, ob die "
+"Status abgeschlossener Fernleihbestellungen in der Voreinstellung "
+"ausgeblendet werden.  Sie können über die Schaltfläche \""
+"Fernleihbestellungen\" zu jeder Zeit zu dieser Liste zurückkehren."
+
+#: ../../source/ILL_requests.rst:80
+msgid "|image1435|"
+msgstr "|image1435|"
+
+#: ../../source/ILL_requests.rst:82
+msgid ""
+"There is a large amount of data available in the Requests table so it is "
+"advisable to make use of :ref:`Table settings <column-settings-label>` "
+"section of the Administration module (table id: ill-requests) to view only "
+"the information you need. The first half of the table displays data related "
+"to the ILL item itself such as title, volume, page numbers."
+msgstr ""
+"In der Tabelle der Bestellungen werden sehr viele Informationen angezeigt, "
+"daher ist es ratsam von der :ref:`Tabellenkonfiguration <column-settings-"
+"label>` Gebrauch zu machen, um nur die benötigten Informationen anzuzeigen. "
+"Die erste Hälfte der Tabelle zeigt Informationen zum bestellten Titel, wie "
+"Titel, Bandangabe, Seitenzahlen."
+
+#: ../../source/ILL_requests.rst:88
+msgid "|image1436|"
+msgstr "|image1436|"
+
+#: ../../source/ILL_requests.rst:90
+msgid ""
+"The second half of the table displays data related to the request such as "
+"notes and comments."
+msgstr ""
+"Die zweite Hälfte der Tabelle zeigt die Daten zur Bestellung, wie Hinweise "
+"und Kommentare."
+
+#: ../../source/ILL_requests.rst:97
+msgid "Managing ILL requests"
+msgstr "Fernleihbestellungen verwalten"
+
+#: ../../source/ILL_requests.rst:99
+msgid ""
+"Click on the ‘Manage request’ button in the final column. Depending on the "
+"current status of the request you may see some or all of the following "
+"options:"
+msgstr ""
+"Klicken Sie auf die Schaltfläche \"Bestellung verwalten\" in der letzten "
+"Spalte. Abhängig vom aktuellen Status der Bestellung sehen Sie einige oder "
+"alle der folgenden Optionen:"
+
+#: ../../source/ILL_requests.rst:102
+msgid "Edit request"
+msgstr "Bestellung bearbeiten "
+
+#: ../../source/ILL_requests.rst:104
+msgid ""
+"you can edit the borrowernumber, biblionumber, branch and can add notes.  If "
+"you have added custom ILL statuses you can also edit these."
+msgstr ""
+"Sie können die Benutzernummer, die Titelsatznummer, die Bibliothek und die "
+"Notizen bearbeiten. Wenn Sie benutzerdefinierte Fernleihstatus konfiguriert "
+"haben, können Sie auch diese bearbeiten."
+
+#: ../../source/ILL_requests.rst:106
+msgid "Confirm request"
+msgstr "Bestellung bestätigen"
+
+#: ../../source/ILL_requests.rst:108
+msgid ""
+"place the request with a document supply service using a backend such as "
+"BLDSS."
+msgstr ""
+"die Bestellung bei einem Dokumentenlieferdienst aufgeben, z.B. über das "
+"BLDSS-Backend."
+
+#: ../../source/ILL_requests.rst:109 ../../source/ILL_requests.rst:170
+msgid "Place request with partners"
+msgstr "Bestellung bei Fernleihpartnern"
+
+#: ../../source/ILL_requests.rst:111
+msgid ""
+"place the request via email with a :ref:`partner library <place-request-with-"
+"partners-label>`"
+msgstr ""
+"die Bestellung über E-Mail bei einer :ref:`Partner-Bibliothek <place-request-"
+"with-partners-label>` aufgeben"
+
+#: ../../source/ILL_requests.rst:112
+msgid "Switch provider"
+msgstr "Fernleihanbieter wechseln"
+
+#: ../../source/ILL_requests.rst:114
+msgid "this allows you to move the request to a different provider (backend)."
+msgstr ""
+"Dies erlaubt es die Bestellung zu einem anderen Fernleihanbieter (Backend) "
+"zu verschieben."
+
+#: ../../source/ILL_requests.rst:115
+msgid "Delete"
+msgstr "Löschen"
+
+#: ../../source/ILL_requests.rst:117
+msgid ""
+"fully delete the request. Details of deleted requests are not retained in "
+"Koha."
+msgstr ""
+"vollständige Löschung der Bestellung. Die Details gelöschter Bestellungen "
+"sind dann nicht mehr in Koha abrufbar."
+
+#: ../../source/ILL_requests.rst:118
+msgid "Revert request"
+msgstr "Bestellung rückgängig machen"
+
+#: ../../source/ILL_requests.rst:120
+msgid ""
+"following a status of ‘Requested’ or ‘Requested from partners’ library staff "
+"can cancel the request from the external source. The status reverts to ‘New’"
+msgstr ""
+"nach den Status 'Bestellt' oder 'Bei Partnern bestellt' kann "
+"Bibliothekspersonal eine Bestellung stornieren. Der Status ändert sich dann "
+"zu 'Neu'"
+
+#: ../../source/ILL_requests.rst:122
+msgid "Mark completed"
+msgstr "Als erledigt markieren"
+
+#: ../../source/ILL_requests.rst:124
+msgid "used when the ILL request has been fulfilled."
+msgstr "wird verwendet, wenn die Bestellung erfüllt wurde."
+
+#: ../../source/ILL_requests.rst:125
+msgid "Edit item metadata"
+msgstr "Metadaten bearbeiten"
+
+#: ../../source/ILL_requests.rst:127
+msgid ""
+"Dependent on the backend used for the request you may be able to edit, add "
+"or delete some or all of the request metadata.  For example, if the metadata "
+"has originated from a requester using the FreeForm backend this may need to "
+"be edited, whereas metadata from an external recognized source such as BLDSS "
+"should not."
+msgstr ""
+"Abhängig vom verwendeten Backend können Sie die Metadaten ganz oder "
+"teilweise bearbeiten, verändern oder löschen. Zum Beispiel ist es möglich "
+"die Metadaten für eine Bestellung durch das FreeForm-Backend zu bearbeiten, "
+"während diese für eine Bestellung durch das BLDSS-Backend nicht verändert "
+"werden können."
+
+#: ../../source/ILL_requests.rst:132
+msgid "Display supplier metadata"
+msgstr "Vollständige Metadaten des Anbieters anzeigen"
+
+#: ../../source/ILL_requests.rst:134
+msgid ""
+"Displays any extra metadata that might have been provided by your ILL "
+"supplier that has not been included in the standard request fields."
+msgstr ""
+"Zeigt alle zusätzlichen Metadaten die durch den Provider bereit gestellt "
+"wurden und nicht in die Standardbestellfelder übertragen wurden."
+
+#: ../../source/ILL_requests.rst:136
+msgid "ILL request log"
+msgstr "Protokoll der Fernleihbestellung"
+
+#: ../../source/ILL_requests.rst:138
+msgid "Displays a history of changes made to the request."
+msgstr "Zeigt eine Historie der Änderungen an einer Bestellung."
+
+#: ../../source/ILL_requests.rst:139
+msgid "Comments"
+msgstr "Kommentare"
+
+#: ../../source/ILL_requests.rst:141
+msgid ""
+"It is possible to add comments to an ILL request and these can be used by "
+"ILL staff to keep track of work undertaken. Comments are read only and are "
+"stored in chronological order. They display the borrower details and date of "
+"the comment. If present, the number of comments is displayed in the List "
+"requests view."
+msgstr ""
+"Es ist möglich Kommentare zu Fernleihbestellungen zu erfassen und so den "
+"Überblick über einzelne Arbeitsschritte zu behalten. Kommentare können nicht "
+"nachträglich bearbeitet werden und werden in chronologischer Reihenfolge "
+"gespeichert. Sie enthalten Informationen zum Benutzer und das Datum des "
+"Kommentars. Wenn es Kommentare gibt, wird deren Anzahl in der Liste der "
+"Fernleihbestellungen angezeigt."
+
+#: ../../source/ILL_requests.rst:146
+msgid "Checkout"
+msgstr "Ausleihe"
+
+#: ../../source/ILL_requests.rst:148
+msgid ""
+"This option is only available if you have the :ref:`CirculateILL "
+"<CirculateILL-label>` preference enabled.  See the :ref:`Circulating ILL "
+"materials <circulating-ILL-material-label>` section."
+msgstr ""
+"Diese Option ist nur dann verfügbar, wenn Sie den Systemparameter :ref:`"
+"CirculateILL <CirculateILL-label>`aktiviert haben.  Weiteres finden Sie im "
+"Abschnitt :ref:`Ausleihe von Fernleihen <circulating-ILL-material-label>`."
+
+#: ../../source/ILL_requests.rst:153
+msgid "Request statuses"
+msgstr "Bestellstatus"
+
+#: ../../source/ILL_requests.rst:155
+msgid "The full list of installed ILL statuses are:"
+msgstr "Die vollständige Liste aller installierten Fernleihstatus:"
+
+#: ../../source/ILL_requests.rst:157
+msgid "New request"
+msgstr "Neue Bestellung"
+
+#: ../../source/ILL_requests.rst:158
+msgid "Requested"
+msgstr "Angefragt"
+
+#: ../../source/ILL_requests.rst:159
+msgid "Requested from partners"
+msgstr "Von Partnern angefordert"
+
+#: ../../source/ILL_requests.rst:160
+msgid "Request reverted"
+msgstr "Bestellung zurückgesetzt"
+
+#: ../../source/ILL_requests.rst:161
+msgid ""
+"Cancellation requested – a patron has requested cancellation from the OPAC."
+msgstr ""
+"Stornierung gewünscht - ein Benutzer hat vom OPAC ausgehend die Stornierung "
+"der Fernleihbestellung beantragt"
+
+#: ../../source/ILL_requests.rst:162
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: ../../source/ILL_requests.rst:163
+msgid "Checked out"
+msgstr "Ausgeliehen"
+
+#: ../../source/ILL_requests.rst:164
+msgid "Returned to library"
+msgstr "Zurückgegeben"
+
+#: ../../source/ILL_requests.rst:172
+msgid ""
+"If you have a network of partner libraries which permit ILL requests you can "
+"manage this through Koha. First you need to create your partner library "
+"accounts:"
+msgstr ""
+"Wenn Sie ein Netzwerk von Partnerbibliotheken für die Fernleihe haben, "
+"können Sie diese über Koha verwalten. Zuerst müssen Sie Konten für die "
+"Partnerbibliotheken anlegen:"
+
+#: ../../source/ILL_requests.rst:174
+msgid ""
+"You will need to set up a :ref:`patron category <patron-categories-label>` "
+"with the code ILLLIBS."
+msgstr ""
+"Sie müssen dazu einen :ref:`Benutzertyp <patron-categories-label>` mit dem "
+"in der koha-conf.xml definierten Benutzertypcode anlegen."
+
+#: ../../source/ILL_requests.rst:176
+msgid ""
+"You will need to create a patron account with this category for each partner "
+"library."
+msgstr ""
+"Für jede Partnerbibliothek müssen Sie nun ein Konto mit diesem Benutzertyp "
+"anlegen."
+
+#: ../../source/ILL_requests.rst:178
+msgid ""
+"Each library must have an email address as this will be the mechanism for "
+"sending the inter-library loan request.  The notice template is "
+"ILL_PARTNER_REQ and the text can be customized from :ref:`Notices & slips "
+"<notices-and-slips-label>` in the Tools module."
+msgstr ""
+"Für jede Bibliothek muss eine E-Mail-Adresse erfasst werden, damit die "
+"Fernleihbestellung verschickt werden kann. Das Template für die "
+"Benachrichtigung ist ILL_PARTNER_REQ und der Text kann über das Werkzeug :"
+"ref:`Benachrichtigungen und Quittungen <notices-and-slips-label>` angepasst "
+"werden."
+
+#: ../../source/ILL_requests.rst:181
+msgid ""
+"You can now use the 'Place request with partners' option when processing "
+"requests."
+msgstr ""
+"Sie können dann die \"Bestellung bei Fernleihpartnern\"-Option verwenden, "
+"wenn Sie Bestellungen bearbeiten."
+
+#: ../../source/ILL_requests.rst:184
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` preference enabled you can use plugins to search the catalogs of "
+"your partner libraries using Z39.50 prior to confirming the request with a "
+"partner."
+msgstr ""
+"Wenn Sie den Systemparameter :ref:`ILLCheckAvailability "
+"<ILLCheckAvailability-label>`aktiviert haben, können Sie Plugins verwenden, "
+"um vor der Bestätigung der Bestellung mit Z9.50 in den Katalogen Ihrer "
+"Fernleihpartner zu suchen."
+
+#: ../../source/ILL_requests.rst:190
+msgid "Circulating ILL materials"
+msgstr "Ausleihe von Fernleihen"
+
+#: ../../source/ILL_requests.rst:192
+msgid ""
+"If you have enabled the :ref:`CirculateILL <CirculateILL-label>` preference "
+"you can checkout ILL items directly from the ILL request."
+msgstr ""
+"Wenn Sie den Systemparameter :ref:`CirculateILL <CirculateILL-label>`"
+"aktiviert haben, können Sie Fernleihexemplare direkt aus der "
+"Fernleihbestellung heraus ausleihen."
+
+#: ../../source/ILL_requests.rst:194
+msgid ""
+"When you create a *Book* type request a brief catalog record is created "
+"automatically based on the Fast Add MARC framework. Once a request has a "
+"suitable status, a Checkout button is displayed on the Manage request "
+"toolbar. Clicking this will enable the user to check out the item either to "
+"the user who made the request or an in-house statistical patron."
+msgstr ""
+"Wenn Sie eine Fernleihbestellung für ein *Buch* anlegen, wird automatisch "
+"eine Schnellaufnahme basierend auf dem MARC-Framework für Schnellaufnahmen "
+"(FA) angelegt. Sobald die Bestellung den passenden Status erreicht, wird "
+"eine Schaltfläche \"Ausleihe\" in der Menüleiste für die Fernleihbestellung "
+"angezeigt. Über diese ist es möglich das Medium an den Besteller oder an "
+"einen statistischen Benutzer auszuleihen."
+
+#: ../../source/ILL_requests.rst:197
+msgid "To checkout an item:"
+msgstr "Um ein Exemplare auszuleihen:"
+
+#: ../../source/ILL_requests.rst:199
+msgid "Click on the Checkout button."
+msgstr "Klicken Sie auf die Schaltfläche \"Ausleihe\"."
+
+#: ../../source/ILL_requests.rst:201
+msgid ""
+"Select an item type when prompted.  An item is created automatically which "
+"is attached to the biblio record that was created for the request.  The "
+"barcode of the item is in the format ILL-requestid."
+msgstr ""
+"Wählen Sie einen Medientyp aus, wenn Sie dazu aufgefordert werden. Es wird "
+"automatisch ein Exemplar angelegt und an den zuvor angelegten Titel "
+"angehängt. Der Barcode des Exemplars hat das Format ILL-Identnummer der "
+"Bestellung."
+
+#: ../../source/ILL_requests.rst:204
+msgid ""
+"Next, at the patron checkout screen select a due date.  If you do not select "
+"a due date the relevant circulation rule will be used to calculate the due "
+"date."
+msgstr ""
+"Als nächstes Wählen Sie ein Fälligkeitsdatum für den Benutzer aus. Wenn Sie "
+"kein Fälligkeitsdatum auswählen, wird des über die relevante Ausleihregel "
+"berechnet."
+
+#: ../../source/ILL_requests.rst:207
+msgid ""
+"Once the item is checked out the status of the request is changed to "
+"'Checked out' and after it has been checked in the status updates to "
+"'Returned to library'."
+msgstr ""
+"Sobald das Exemplare ausgeliehen wurde, ändert sich der Status der "
+"Bestellung auf \"Ausgeliehen\", nach der Rückgabe dann automatisch auf "
+"\"Zurückgegeben\"."
+
+#: ../../source/ILL_requests.rst:210
+msgid ""
+"Bibliographic records created as part of an ILL request will have an extra "
+"tab in the holdings table for that allows you to link back to the request in "
+"the ILL module."
+msgstr ""
+"Titeldatensätze die als Teil einer Fernleihbestellung angelegt wurden, haben "
+"einen zusätzlichen Reiter in der Exemplartabelle über den zurück auf die "
+"Fernleihbestellung im Fernleihmodul verlinkt wird."

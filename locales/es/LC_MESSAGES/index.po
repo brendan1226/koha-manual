@@ -1,26 +1,27 @@
-# Compendium of es.
+# Spanish translations for Koha Manual package.
+# Copyright (C) 2018, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2019.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-es\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:49-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2020-04-03 01:16-0300\n"
+"PO-Revision-Date: 2020-05-29 18:40+0000\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
-"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /es/manual22.11/index.po\n"
+"X-Pootle-Revision: 1\n"
 
 #: ../../source/index.rst:3
-#, fuzzy
-msgid "Koha 18.05 Manual (en)"
-msgstr "Manual de Koha 17.11 (es)"
-
-#: ../../source/index.rst
-msgid "Author"
-msgstr "Autor"
+msgid "Koha |release| Manual (en)"
+msgstr "Koha |release| Manual (es)"
 
 #: ../../source/index.rst:5
-#, fuzzy
-msgid "The Koha Community"
-msgstr "Nicole C. Engard y la comunidad de Koha"
+msgid "Author: The Koha Community"
+msgstr "Autor: la comunidad de Koha"

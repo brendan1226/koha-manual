@@ -1,0 +1,687 @@
+# Compendium of cs.
+msgid ""
+msgstr ""
+"Project-Id-Version: compendium-cs\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:24-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../source/authoritiespreferences.rst:6
+msgid "Authorities"
+msgstr "Autority"
+
+#: ../../source/authoritiespreferences.rst:8
+#, fuzzy
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Authorities"
+msgstr "*Naleznete zde*: Více > Administrace > Společná nastavení systému"
+
+#: ../../source/authoritiespreferences.rst:14
+msgid "General"
+msgstr "Blíže neurčeno"
+
+#: ../../source/authoritiespreferences.rst:19
+msgid "AuthDisplayHierarchy"
+msgstr "AuthDisplayHierarchy"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:21
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ broader term/narrower term hierarchies when viewing "
+"authorities."
+msgstr "hierarchii rozšířených/zúžených termínů při prohlížení autorit."
+
+#: ../../source/authoritiespreferences.rst:23
+#, fuzzy
+msgid "Default: Don't show"
+msgstr "Výchozí: Neužívat"
+
+#: ../../source/authoritiespreferences.rst:25
+#: ../../source/authoritiespreferences.rst:145
+#: ../../source/authoritiespreferences.rst:160
+#: ../../source/authoritiespreferences.rst:192
+#: ../../source/authoritiespreferences.rst:258
+#: ../../source/authoritiespreferences.rst:303
+#: ../../source/authoritiespreferences.rst:333
+#: ../../source/authoritiespreferences.rst:355
+#: ../../source/authoritiespreferences.rst:425
+msgid "Values:"
+msgstr "Hodnoty:"
+
+#: ../../source/authoritiespreferences.rst:27
+#, fuzzy
+msgid "Don't show"
+msgstr "Nepoužívat"
+
+#: ../../source/authoritiespreferences.rst:29
+msgid "Show"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:31
+#: ../../source/authoritiespreferences.rst:98
+#: ../../source/authoritiespreferences.rst:121
+#: ../../source/authoritiespreferences.rst:171
+#: ../../source/authoritiespreferences.rst:221
+#: ../../source/authoritiespreferences.rst:242
+#: ../../source/authoritiespreferences.rst:270
+#: ../../source/authoritiespreferences.rst:309
+#: ../../source/authoritiespreferences.rst:339
+#: ../../source/authoritiespreferences.rst:377
+#: ../../source/authoritiespreferences.rst:394
+#: ../../source/authoritiespreferences.rst:431
+msgid "Description:"
+msgstr "Popis:"
+
+#: ../../source/authoritiespreferences.rst:33
+msgid ""
+"When set to 'Show' broader and narrower 'See also' references will be "
+"displayed in a tree at the top of the record in both the staff interface and "
+"the OPAC."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:37
+#, fuzzy
+msgid "|AuthDisplayHierarchy|"
+msgstr "AuthDisplayHierarchy"
+
+#: ../../source/authoritiespreferences.rst:39
+msgid ""
+"For MARC21, in order for this display to appear, the records must have 5XX "
+"with the relationship code in $w and the authority number (authid) in $9."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:44
+msgid ""
+"The relationship codes in $w can be found on the Library of Congress website "
+"under `Tracings and references-General information <https://www.loc.gov/marc/"
+"authority/adtracing.html>`_"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:47
+msgid "g - Broader term"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:49
+msgid "h - Narrower term"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:51
+msgid ""
+"For example, the records in the above screenshot have the following "
+"information::"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:80
+msgid ""
+"The relationships must be bidirectional, meaning the broader term must "
+"reference the narrower term and the narrower term must reference the broader "
+"term."
+msgstr ""
+
+# U této položky menu se hodnota title a textu odkazu liší, v českém překladu jsem to sjednotil na "Autority"
+#: ../../source/authoritiespreferences.rst:87
+#, fuzzy
+msgid "AuthorityControlledIndicators"
+msgstr "Autority"
+
+#: ../../source/authoritiespreferences.rst:89
+msgid ""
+"Asks: Use the following text to edit how authority records control "
+"indicators of attached biblio fields (and possibly subfield $2). Lines "
+"starting with a comment symbol (#) are skipped. Each line should be of the "
+"form: (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|"
+"auth2|thesaurus|some_value). Here auth1 and auth2 refer to the indicators of "
+"the authority record, tag is a biblio field number or an asterisk (*), and "
+"some_value is a fixed value (one character). The MARC21 option thesaurus "
+"refers to indicators controlled by authority field 008/11 and 040$f."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:100
+#, fuzzy
+msgid "Used when merging authorities."
+msgstr "Hledání Autorit"
+
+#: ../../source/authoritiespreferences.rst:102
+msgid ""
+"Controls how the indicators of linked authority records affect the "
+"corresponding biblio indicators. Currently, the default value is fine-tuned "
+"for MARC21 and copies the authority indicators for UNIMARC."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:106
+msgid ""
+"For example, a MARC21 field 100 in a biblio record should pick its first "
+"indicator from the linked authority record. The second indicator is not "
+"controlled by the authority. This report supports such MARC conventions."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:113
+#, fuzzy
+msgid "AuthorityMergeLimit"
+msgstr "Autoritní"
+
+#: ../../source/authoritiespreferences.rst:115
+msgid ""
+"Asks: When modifying an authority record, do not update attached "
+"bibliographic records if the number exceeds \\_\\_\\_ records. (Above this "
+"limit, the :ref:`merge_authority cron job<cron-update-authorities-label>` "
+"will update them.)"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:119
+msgid "Default: 50"
+msgstr "Výchozí: 50"
+
+#: ../../source/authoritiespreferences.rst:123
+msgid ""
+"This system preference determines the maximum number of bibliographic "
+"records that can be updated when an authority record changes."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:126
+#, fuzzy
+msgid ""
+"This helps prevent overusing resources if an authority record is linked to "
+"many bibliographic records."
+msgstr ""
+"Toto nastavení řídí výchozí hodnotu v poli 008 autoritního záznamu. Nemá "
+"vliv na bibliografické záznamy. "
+
+#: ../../source/authoritiespreferences.rst:129
+msgid ""
+"Make sure to enable the :ref:`merge_authority cron job<cron-update-"
+"authorities-label>` to catch the updates that wouldn't otherwise be "
+"transferred to bibliographic records."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:136
+#, fuzzy
+msgid "AuthorityMergeMode"
+msgstr "Záznam autority"
+
+#: ../../source/authoritiespreferences.rst:138
+#, fuzzy
+msgid "Default: loose"
+msgstr "Výchozí: Použít"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:140
+#, fuzzy
+msgid ""
+"Asks: When updating biblio records from an attached authority record "
+"(\"merging\"), handle subfields of relevant biblio record fields in \\_\\_"
+"\\_ mode. In strict mode subfields that are not found in the authority "
+"record, are deleted. Loose mode will keep them. Loose mode is the historical "
+"behavior and still the default."
+msgstr ""
+"Ve striktním módu jsou nenalezená podpole smazána. Ve volném módu jsou "
+"taková podpole zachována. Volný mód je považovaný za tradiční chování a je "
+"výchozí volbou."
+
+#: ../../source/authoritiespreferences.rst:147
+#, fuzzy
+msgid "loose"
+msgstr "Vybrat"
+
+#: ../../source/authoritiespreferences.rst:149
+#, fuzzy
+msgid "strict"
+msgstr "Omezit"
+
+#: ../../source/authoritiespreferences.rst:154
+msgid "AutoCreateAuthorities"
+msgstr "AutoCreateAuthorities"
+
+#: ../../source/authoritiespreferences.rst:156
+msgid "Default: do not generate"
+msgstr "Výchozí: Negenerovat"
+
+#: ../../source/authoritiespreferences.rst:158
+msgid ""
+"Asks: When editing records, \\_\\_\\_ authority records that are missing."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:162
+msgid "do not generate"
+msgstr "negenerovat"
+
+#: ../../source/authoritiespreferences.rst:164
+msgid "generate"
+msgstr "generovat"
+
+#: ../../source/authoritiespreferences.rst:166
+#: ../../source/authoritiespreferences.rst:215
+#: ../../source/authoritiespreferences.rst:236
+#: ../../source/authoritiespreferences.rst:389
+msgid "**Important**"
+msgstr "**Důležité**"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:168
+#, fuzzy
+msgid ""
+"`BiblioAddsAuthorities <#biblioaddsauthorities>`__ must be set to \"allow\" "
+"for this to have any effect"
+msgstr ""
+"chybějící autoritní záznamy (aby toto nastavení fungovalo, musí být "
+"BiblioAddsAuthorities nastaveno na \"povolit\")."
+
+#: ../../source/authoritiespreferences.rst:173
+msgid ""
+"When this and `BiblioAddsAuthorities <#biblioaddsauthorities>`__ are both "
+"turned on, automatically create authority records for headings that don't "
+"have any authority link when cataloging. When BiblioAddsAuthorities is on "
+"and AutoCreateAuthorities is turned off, do not automatically generate "
+"authority records, but allow the user to enter headings that don't match an "
+"existing authority. When BiblioAddsAuthorities is off, this has no effect."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:184
+msgid "BiblioAddsAuthorities"
+msgstr "BiblioAddsAuthorities"
+
+#: ../../source/authoritiespreferences.rst:186
+msgid "Default: allow"
+msgstr "Výchozí: povolit"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:188
+#, fuzzy
+msgid ""
+"Asks: When editing records, \\_\\_\\_ them to automatically create new "
+"authority records if needed, rather than having to reference existing "
+"authorities."
+msgstr ""
+"automatické vytvoření nové autority, pokud neexistuje, místo napojení na již "
+"existující autortní zázam."
+
+#: ../../source/authoritiespreferences.rst:194
+msgid "allow"
+msgstr "povolit"
+
+#: ../../source/authoritiespreferences.rst:196
+msgid ""
+"This setting allows you to type values in the fields controlled by "
+"authorities and then adds a new authority if one does not exist"
+msgstr ""
+"Toto nastavení povoluje vložit hodnoty do polí vázaných na autority a potom "
+"přidat novou autoritu, pokud tato neexistuje"
+
+#: ../../source/authoritiespreferences.rst:199
+msgid "don't allow"
+msgstr "nepovolit"
+
+#: ../../source/authoritiespreferences.rst:201
+msgid ""
+"This setting will lock the authority controlled fields, forcing you to "
+"search for an authority versus allowing you to type the information in "
+"yourself."
+msgstr ""
+"Toto nastavení zamkne pole vázané na autoritu, a tím vás nutí autoritu "
+"vyhledat, na rozdíl od povolení vložit vlastní informace."
+
+#: ../../source/authoritiespreferences.rst:208
+msgid "MARCAuthorityControlField008"
+msgstr "MARCAuthorityControlField008"
+
+#: ../../source/authoritiespreferences.rst:210
+msgid "Default: \\|\\| aca\\|\\|aabn \\| a\\|a d"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:212
+msgid ""
+"Asks: Use the following text for the contents of MARC21 authority control "
+"field 008 position 06-39 (fixed length data elements)."
+msgstr ""
+"Text: Použít následující text pro obsah pole 008 autoritního záznamu MARC v "
+"pozicích 06-39 (pole pevné délky)."
+
+#: ../../source/authoritiespreferences.rst:217
+msgid ""
+"Do not include the date (position 00-05) in this preference, Koha will "
+"calculate automatically and put that in before the values in this preference."
+msgstr ""
+"Nezahrnovat datum (pozice 00-05) v tomto nastavení. Koha datum automaticky "
+"vypočte a vloží ho před hodnoty v tomto nastavení."
+
+#: ../../source/authoritiespreferences.rst:223
+msgid ""
+"This preference controls the default value in the 008 field on Authority "
+"records. It does not effect bibliographic records."
+msgstr ""
+"Toto nastavení řídí výchozí hodnotu v poli 008 autoritního záznamu. Nemá "
+"vliv na bibliografické záznamy. "
+
+#: ../../source/authoritiespreferences.rst:229
+msgid "UNIMARCAuthorityField100"
+msgstr "UNIMARCAuthorityField100"
+
+#: ../../source/authoritiespreferences.rst:231
+msgid "Default: afrey50 ba0"
+msgstr "Výchozí: afrey50 ba0"
+
+#: ../../source/authoritiespreferences.rst:233
+msgid ""
+"Asks: Use the following text for the contents of UNIMARC authority field 100 "
+"position (fixed length data elements)."
+msgstr ""
+"Text: Použít následující text pro obsah pole 008 autoritního záznamu MARC v "
+"pozicích 06-39 (pole pevné délky)."
+
+#: ../../source/authoritiespreferences.rst:238
+msgid ""
+"Do not include the date (position 00-07) in this preference, Koha will "
+"calculate automatically and put that in before the values in this preference."
+msgstr ""
+"Nezahrnovat datum (pozice 00-07) v tomto nastavení. Koha datum automaticky "
+"vypočte a vloží ho před hodnoty v tomto nastavení."
+
+#: ../../source/authoritiespreferences.rst:244
+msgid ""
+"This preference controls the default value in the 100 field on Authority "
+"records cataloged in UNIMARC. It does not effect bibliographic records."
+msgstr ""
+"Toto nastavení řídí výchozí hodnotu v poli 100 autoritního záznamu při "
+"katalogizaci v UNIMARC.  Nemá to žádný vliv na bibliografické záznamy."
+
+#: ../../source/authoritiespreferences.rst:251
+msgid "UseAuthoritiesForTracings"
+msgstr "UseAuthoritiesForTracings"
+
+#: ../../source/authoritiespreferences.rst:253
+msgid "Default: Don't use"
+msgstr "Výchozí: Neužívat"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:255
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ authority record numbers instead of text strings for "
+"searches from subject tracings."
+msgstr ""
+"při propojování autorit čísla autoritních záznamů místo textových řetězců."
+
+#: ../../source/authoritiespreferences.rst:260
+msgid "Don't use"
+msgstr "Nepoužívat"
+
+#: ../../source/authoritiespreferences.rst:262
+msgid ""
+"Search links look for subject/author keywords (example: opac-search.pl?q=su:"
+"Business%20networks)"
+msgstr ""
+"Vyhledávací linky hledají hesla z věcné klasifikace a z autorů (např. opac-"
+"search.pl?q=su:Business%20networks)"
+
+#: ../../source/authoritiespreferences.rst:265
+msgid "Use"
+msgstr "Použít"
+
+#: ../../source/authoritiespreferences.rst:267
+msgid ""
+"Search links look for an authority record (example: opac-search.pl?q=an:354)"
+msgstr ""
+"Vyhledávací linky pro pro autoritní záznamy (např. opac-search.pl?q=an:354)"
+
+#: ../../source/authoritiespreferences.rst:272
+msgid ""
+"For libraries that have authority files, they may want to make it so that "
+"when a link to an authorized subject or author is clicked on the OPAC or "
+"staff client it takes the searcher only to a list of results with that "
+"authority record. Most libraries do not have complete authority files and so "
+"setting this preference to 'Don't use' will allow searchers to click on "
+"links to authors and subject headings and perform a keyword search against "
+"those fields, finding all possible relevant results instead."
+msgstr ""
+"Pro knihovny, které mají soubory autorit, můžete to udělat tak, že když je "
+"kliknuto na odkaz na věcnou nebo jmennou  autoritu na OPACu nebo "
+"zaměstnaneckém intranetu,  zobrazí hledajícímu se pouze seznam těchto "
+"autoritních záznamů. Většina knihoven nemá kompletní autoritní záznamy, a "
+"tak toto nastavení  \"Nepoužívat\" umožní hledajícím kliknout na odkazy na "
+"autory a předmětová hesla a tak provést vyhledávání v těchto polích, a místo "
+"toho najít všechny možné relevantní výsledky."
+
+#: ../../source/authoritiespreferences.rst:284
+msgid "Linker"
+msgstr "Spojovač"
+
+#: ../../source/authoritiespreferences.rst:286
+msgid ""
+"These preferences will control how Koha links bibliographic records to "
+"authority records. All bibliographic records added to Koha after these "
+"preferences are set will link automatically to authority records, for "
+"records added before these preferences are set there is a script (misc/link"
+"\\_bibs\\_to\\_authorities.pl) that your system administrator can run to "
+"link records together."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:296
+msgid "CatalogModuleRelink"
+msgstr "CatalogModuleRelink"
+
+#: ../../source/authoritiespreferences.rst:298
+#: ../../source/authoritiespreferences.rst:328
+msgid "Default: Do not"
+msgstr "Výchozí: Ne"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:300
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ automatically relink headings that have previously been "
+"linked when saving records in the cataloging module."
+msgstr ""
+"při ukládání katalogizačních záznamů automaticky znovu ta záhlaví, která již "
+"byla dříve propojena."
+
+#: ../../source/authoritiespreferences.rst:305
+#: ../../source/authoritiespreferences.rst:335
+#: ../../source/authoritiespreferences.rst:427
+msgid "Do"
+msgstr "Ano"
+
+#: ../../source/authoritiespreferences.rst:307
+#: ../../source/authoritiespreferences.rst:337
+#: ../../source/authoritiespreferences.rst:429
+msgid "Do not"
+msgstr "Ne"
+
+#: ../../source/authoritiespreferences.rst:311
+msgid ""
+"Longtime users of Koha don't expect the authority and bib records to link "
+"consistently. This preference makes it possible to disable authority "
+"relinking in the cataloging module only (i.e. relinking is still possible if "
+"link\\_bibs\\_to\\_authorities.pl is run). Note that though the default "
+"behavior matches the previous behavior of Koha (retaining links to outdated "
+"authority records), it does not match the intended behavior (updating biblio/"
+"authority link after bibliographic record is edited). Libraries that want "
+"the intended behavior of authority control rather than the way Koha used to "
+"handle linking should set CatalogModuleRelink to 'Do'. Once setting this to "
+"'Do' the following preferences can also be set."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:326
+msgid "LinkerKeepStale"
+msgstr "LinkerKeepStale"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:330
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ keep existing links to authority records for headings where "
+"the linker is unable to find a match."
+msgstr ""
+"propojení na autoritní záznamy, pokud se nepodaří odpovídající záznam již "
+"nalézt."
+
+#: ../../source/authoritiespreferences.rst:341
+msgid ""
+"When set to 'Do', the linker will never remove a link to an authority "
+"record, though, depending on the value of :ref:`LinkerRelink <LinkerRelink-"
+"label>`, it may change the link."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:348
+msgid "LinkerModule"
+msgstr "LinkerModule"
+
+#: ../../source/authoritiespreferences.rst:350
+msgid "Default: Default"
+msgstr "Výchozi: Výchozí"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:352
+#, fuzzy
+msgid ""
+"Asks: Use the \\_\\_\\_ linker module for matching headings to authority "
+"records."
+msgstr "pro přiřazení záhlaví k autoritním záznamům."
+
+#: ../../source/authoritiespreferences.rst:357
+msgid "Default"
+msgstr "Výchozí"
+
+#: ../../source/authoritiespreferences.rst:359
+msgid ""
+"Retains Koha's previous behavior of only creating links when there is an "
+"exact match to one and only one authority record; if the :ref:`LinkerOptions "
+"<LinkerOptions-label>` preference is set to 'broader\\_headings', it will "
+"try to link headings to authority records for broader headings by removing "
+"subfields from the end of the heading"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:366
+msgid "First match"
+msgstr "První shoda"
+
+#: ../../source/authoritiespreferences.rst:368
+msgid ""
+"Creates a link to the first authority record that matches a given heading, "
+"even if there is more than one authority record that matches"
+msgstr ""
+"Vytvoří propojení na první autoritní záznam který souhlasí se záhlavím, i "
+"když je více takových autoritních záznamů, které se shodují se záhlavím  "
+
+#: ../../source/authoritiespreferences.rst:372
+msgid "Last match"
+msgstr "Poslední shoda"
+
+#: ../../source/authoritiespreferences.rst:374
+msgid ""
+"Creates a link to the last authority record that matches a given heading, "
+"even if there is more than one record that matches"
+msgstr ""
+"Vytvoří propojení na poslední záznam který souhlasí se záhlavím, i když je "
+"více takových autoritních záznamů, které se shodují se záhlavím"
+
+#: ../../source/authoritiespreferences.rst:379
+msgid ""
+"This preference tells Koha which match to use when searching for authority "
+"matches when saving a record."
+msgstr ""
+"Toto systémové nastavení říká která shoda se použije při vyhledání autority, "
+"když se záznam ukládá. "
+
+#: ../../source/authoritiespreferences.rst:385
+msgid "LinkerOptions"
+msgstr "LinkerOptions"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:387
+#, fuzzy
+msgid "Asks: Set the following options for the authority linker \\_\\_\\_"
+msgstr "Nastavení propojovacího modulu autorit"
+
+#: ../../source/authoritiespreferences.rst:391
+msgid ""
+"This feature is experimental and shouldn't be used in a production "
+"environment until further expanded upon."
+msgstr ""
+"Tato vlastnost je experimentální a neměla by být použita v produkčním "
+"prostředí, dokud nebude dále propracována."
+
+#: ../../source/authoritiespreferences.rst:396
+msgid ""
+"This is a pipe separated (\\|) list of options. At the moment, the only "
+"option available is \"broader\\_headings.\" With this option set to \"broader"
+"\\_headings\", the linker will try to match the following heading as follows:"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:405
+msgid ""
+"First: Camins-Esakov, Jared--Coin collections--Catalogs--Early works to 1800"
+msgstr ""
+"První: Camins-Esakov, Jared--Coin collections--Catalogs--Early works to 1800"
+
+#: ../../source/authoritiespreferences.rst:408
+msgid "Next: Camins-Esakov, Jared--Coin collections--Catalogs"
+msgstr "Další: Camins-Esakov, Jared--Coin collections--Catalogs"
+
+#: ../../source/authoritiespreferences.rst:410
+msgid "Next: Camins-Esakov, Jared--Coin collections"
+msgstr "Další: Camins-Esakov, Jared--Coin collections"
+
+#: ../../source/authoritiespreferences.rst:412
+msgid ""
+"Next: Camins-Esakov, Jared (matches! if a previous attempt had matched, it "
+"would not have tried this)"
+msgstr ""
+"Další: Camins-Esakov, Jared (shoda! jestliže předchozí pokus nalezl shodu, "
+"nebylo by toto zkoušeno)"
+
+#: ../../source/authoritiespreferences.rst:418
+msgid "LinkerRelink"
+msgstr "LinkerRelink"
+
+#: ../../source/authoritiespreferences.rst:420
+msgid "Default: Do"
+msgstr "Výchozí: Ano"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:422
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ relink headings that have previously been linked to "
+"authority records."
+msgstr "propojení záhlaví, která byla již propojena na záznamy autorit."
+
+#: ../../source/authoritiespreferences.rst:433
+msgid ""
+"When set to 'Do', the linker will confirm the links for headings that have "
+"previously been linked to an authority record when it runs, correcting any "
+"incorrect links it may find. When set to 'Do not', any heading with an "
+"existing link will be ignored, even if the existing link is invalid or "
+"incorrect."
+msgstr ""
+"Při nastavení na \"Ano\", linker bude potvrzovat odkazy pro záhlaví, které "
+"byly dříve spojeny s autoritními záznamy za běhu, a opravovat chybná "
+"propojení, která nalezne. Když je nastaveno na \"Ne\", bude kteréhokoli "
+"záhlaví s existující vazbou na autority ignorováno, a to i v případě, že "
+"stávající vazba je neplatný nebo nesprávná."
+
+#~ msgid "Default: Don't display"
+#~ msgstr "Výchozí: Nezobrazovat"
+
+#~ msgid "Display"
+#~ msgstr "Zobrazit"
+
+#~ msgid "|image14|"
+#~ msgstr "|image14|"
+
+#~ msgid "Don't display"
+#~ msgstr "Nezobrazovat"
+
+#~ msgid ""
+#~ "If your authority records includes 5xx fields with linked references to "
+#~ "broader and/or narrower see also references this preference will turn on "
+#~ "a display of those authorities at the top of the record."
+#~ msgstr ""
+#~ "Jestliže vaše autoritní záznamy mají pole 5XX s odkazy na širší nebo užší "
+#~ "termín \"viz též\", toto systémové nastavení způsobí zobrazení těchto "
+#~ "autorit na vrcholu záznamu."

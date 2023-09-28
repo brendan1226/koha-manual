@@ -1,0 +1,471 @@
+# Compendium of ar.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:25-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Pootle-Path: /ar/manual22.11/serialspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/serialspreferences.rst:6
+msgid "Serials"
+msgstr "الدوريات"
+
+#: ../../source/serialspreferences.rst:8
+#, fuzzy
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Serials"
+msgstr "للوصول: المزيد > الإدارة > تفضيلات النظام العامة"
+
+# Serials
+#: ../../source/serialspreferences.rst:13
+#, fuzzy
+msgid "makePreviousSerialAvailable"
+msgstr "أعمل"
+
+# Serials
+#: ../../source/serialspreferences.rst:15
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ previous serial automatically available when receiving a new "
+"serial issue. The previous issue can also be set to another item type when "
+"receiving a new one. Please note that the :ref:`item-level\\_itypes <item-"
+"level\\_itypes-label>` system preference must be set to specific item."
+msgstr ""
+"الدورية السابقة تلقائياً متاحة عند استلام عدد دورية جديد. كما يمكن أيضاً ضبط "
+"العدد السابق لنوع مادة آخر عند استلام عدد جديد. يرجى ملاحظة أنه يجب ضبط "
+"التفضيل item-level_itypes إلى مادة محددة."
+
+#: ../../source/serialspreferences.rst:21
+#, fuzzy
+msgid "Default: Don't make"
+msgstr "الافتراضي: لا تنقُل"
+
+#: ../../source/serialspreferences.rst:23
+#: ../../source/serialspreferences.rst:50
+#: ../../source/serialspreferences.rst:116
+#: ../../source/serialspreferences.rst:137
+#: ../../source/serialspreferences.rst:160
+#: ../../source/serialspreferences.rst:192
+#: ../../source/serialspreferences.rst:264
+msgid "Values:"
+msgstr "القيم:"
+
+#: ../../source/serialspreferences.rst:25
+#, fuzzy
+msgid "Don't make"
+msgstr "لا تنقُل"
+
+#: ../../source/serialspreferences.rst:27
+#, fuzzy
+msgid "Make"
+msgstr "تقدم بـِ "
+
+#: ../../source/serialspreferences.rst:29
+#: ../../source/serialspreferences.rst:70
+#: ../../source/serialspreferences.rst:87
+#: ../../source/serialspreferences.rst:143
+#: ../../source/serialspreferences.rst:166
+#: ../../source/serialspreferences.rst:178
+#: ../../source/serialspreferences.rst:198
+#: ../../source/serialspreferences.rst:218
+#: ../../source/serialspreferences.rst:220
+#: ../../source/serialspreferences.rst:244
+#: ../../source/serialspreferences.rst:274
+msgid "Description:"
+msgstr "وصف:"
+
+#: ../../source/serialspreferences.rst:31
+msgid ""
+"If this preference is enabled, the not for loan status and the item type of "
+"the previous issue will be automatically changed when :ref:`receiving a new "
+"issue<receive-issues-label>`."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:35
+msgid ""
+"The item type of new issues and item type for previous issues are set when :"
+"ref:`creating the serial subscription<add-a-subscription-label>`."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:38
+msgid ""
+"This is useful for libraries that don't circulate the latest issue of a "
+"serial, but circulate previous issues."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:44
+msgid "opacSerialDefaultTab"
+msgstr "opacSerialDefaultTab"
+
+# OPAC > Appearance
+#: ../../source/serialspreferences.rst:46
+#, fuzzy
+msgid "Asks: Show \\_\\_\\_ as default tab for serials in OPAC."
+msgstr "الصيغة: عرض \\_\\_\\_ كاسم المكتبة في الأوباك."
+
+#: ../../source/serialspreferences.rst:48
+#, fuzzy
+msgid "Default: subscriptions tab"
+msgstr "الأفتراضي:  تبويب الاشتراكات"
+
+#: ../../source/serialspreferences.rst:52
+#, fuzzy
+msgid "holdings tab"
+msgstr "تبويب المقتنيات"
+
+#: ../../source/serialspreferences.rst:54
+msgid ""
+"The holdings tab is the one that shows items attached to the bibliographic "
+"record. It is the one shown for records with no subscriptions attached."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:57
+#, fuzzy
+msgid "serial collection tab"
+msgstr " تبويب مجموعة الدورية"
+
+#: ../../source/serialspreferences.rst:61
+#, fuzzy
+msgid ""
+"Please note that the serial collection tab is currently available only for "
+"systems using the UNIMARC standard."
+msgstr ""
+" الرجاء ملاحظة أن تبويب مجموعة الدورية متاح خاليا فقط لـأستخدام أنظمة "
+"UNIMARC القياسية."
+
+#: ../../source/serialspreferences.rst:64
+#, fuzzy
+msgid "|opacSerialDefaultTab-colltab|"
+msgstr "opacSerialDefaultTab"
+
+#: ../../source/serialspreferences.rst:66
+#, fuzzy
+msgid "subscriptions tab"
+msgstr "الاشتراكات"
+
+#: ../../source/serialspreferences.rst:68
+#, fuzzy
+msgid "|opacSerialDefaultTab-subtab|"
+msgstr "opacSerialDefaultTab"
+
+#: ../../source/serialspreferences.rst:72
+msgid ""
+"This system preference allows you to choose which tab user will see first "
+"when viewing a bibliographic record with a subscription attached in the OPAC."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:75
+msgid ""
+"When using the subscription tab, you can choose how many issues to show with "
+"the :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` "
+"system preference."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:81
+msgid "OPACSerialIssueDisplayCount"
+msgstr "OPACSerialIssueDisplayCount"
+
+# Serials
+#: ../../source/serialspreferences.rst:83
+msgid "Asks: Show the \\_\\_\\_ previous issues of a serial on the OPAC."
+msgstr "الصيغة: عرض الأعداد \\_\\_\\_ السابقة من دورية في الأوباك."
+
+#: ../../source/serialspreferences.rst:85
+#: ../../source/serialspreferences.rst:216
+msgid "Default: 3"
+msgstr "الافتراضي: 3"
+
+#: ../../source/serialspreferences.rst:89
+msgid ""
+"This preference allows the administrator to select the number of recent "
+"issues for each serial which appear in the OPAC when the serial is accessed. "
+"This is just the default value, patrons can always click to see a full list "
+"of serials."
+msgstr ""
+"هذا التفضيل يسمح للمدمير بتحديد عدد من المسائل الأخيرة لكل الدورية والتي "
+"تظهر في الأوباك عند الوصول إلى الدورية. هذه ليست سوى القيمة الافتراضية، انقر "
+"فوق المستفيدين يمكن دائما رؤية قائمة كاملة من الدوريات."
+
+#: ../../source/serialspreferences.rst:96
+#: ../../source/serialspreferences.rst:229
+msgid ""
+"This does not affect the number of items shown in the 'Holdings' tab if you "
+"create items for issues. It only affects the number of issues displayed in "
+"the 'Subscriptions' tab."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:100
+msgid ""
+"You can choose which tab users see first with the :ref:`opacSerialDefaultTab "
+"<opacSerialDefaultTab-label>` system preference."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:103
+#: ../../source/serialspreferences.rst:233
+#, fuzzy
+msgid ""
+"The number of issues shown can also be set for individual subscriptions "
+"when :ref:`creating or editing serial subscriptions<add-a-subscription-"
+"label>`."
+msgstr ""
+"يمنح القدرة على :ref:`تحرير اشتراكات دوريات حالية <edit-subscription-label>`"
+
+#: ../../source/serialspreferences.rst:109
+#, fuzzy
+msgid "PreserveSerialNotes"
+msgstr "ملاحظات الحفظ"
+
+# Serials
+#: ../../source/serialspreferences.rst:111
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ prefill the notes from the last 'Arrived' serial when "
+"generating the next 'Expected' issue."
+msgstr ""
+"ملء الملاحظات مسبقًا من آخر دورية 'وصلت' عند توليد العدد التالي 'المتوقع'"
+
+#: ../../source/serialspreferences.rst:114
+msgid "Default: Do"
+msgstr "الإفتراضي: إفعل"
+
+#: ../../source/serialspreferences.rst:118
+msgid "Don't"
+msgstr "لا تنفذ"
+
+#: ../../source/serialspreferences.rst:120
+msgid "Do"
+msgstr "نفذ"
+
+#: ../../source/serialspreferences.rst:122
+msgid "Description"
+msgstr "الوصف"
+
+#: ../../source/serialspreferences.rst:124
+msgid ""
+"This system preference allows you to choose whether or not you want to copy "
+"notes from the previous issue of a serial to a new issue, when :ref:"
+"`receiving a new issue<receive-issues-label>`, saving time for staff."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:131
+msgid "RenewSerialAddsSuggestion"
+msgstr "RenewSerialAddsSuggestion"
+
+# Serials
+#: ../../source/serialspreferences.rst:133
+msgid ""
+"Asks: \\_\\_\\_ a suggestion for a biblio when its attached serial is "
+"renewed."
+msgstr ""
+"الصيغة: \\_\\_\\_اقتراح للتسجيلة البيبلوغرافية عند تجديد الدورية المرفقة بها."
+
+#: ../../source/serialspreferences.rst:135
+msgid "Default: Don't add"
+msgstr "الافتراضي: عدم إضافة"
+
+#: ../../source/serialspreferences.rst:139
+msgid "Don't add"
+msgstr "عدم إضافة"
+
+#: ../../source/serialspreferences.rst:141
+msgid "Add"
+msgstr "إضافة"
+
+#: ../../source/serialspreferences.rst:145
+#, fuzzy
+msgid ""
+"If set to 'Add', this preference will automatically add a serial to the :ref:"
+"`purchase suggestions page in the acquisitions module<managing-purchase-"
+"suggestions-label>` when :ref:`clicking the 'renew' option on a serial "
+"subscription<renewing-serials-label>`. If you don't use the :ref:"
+"`acquisitions module<acquisitions-label>` to manage serials purchases it's "
+"best to leave this set as 'Don't add'."
+msgstr ""
+"إذا تم تعيينها إلى \"إضافة\"، وهذا التفضيل سوف تلقائيا يضيف إلى الدورية "
+"لأقتراح شراء المقنيات عند النقر على خيار \"تجديد\". إذا كنت لا تستخدم وحدة "
+"المقتنيات لإدارة مشتريات الدورية أنه من الأفضل أن تترك هذه المجموعة باسم "
+"\"لا تقم بإضافة\"."
+
+#: ../../source/serialspreferences.rst:154
+msgid "RoutingListAddReserves"
+msgstr "RoutingListAddReserves"
+
+# Serials
+#: ../../source/serialspreferences.rst:156
+msgid "Asks: \\_\\_\\_ received serials on hold if they are on a routing list."
+msgstr "الصيغة: \\_\\_\\_ الدوريات المستلمة في الحجز إذا كانت في قائمة تمرير."
+
+#: ../../source/serialspreferences.rst:158
+#, fuzzy
+msgid "Default: Don't place"
+msgstr "الافتراضي: لا تعرض"
+
+#: ../../source/serialspreferences.rst:162
+msgid "Place"
+msgstr "ضع"
+
+#: ../../source/serialspreferences.rst:164
+msgid "Don't place"
+msgstr "لا تضع"
+
+#: ../../source/serialspreferences.rst:168
+msgid ""
+"When using the :ref:`routing list feature<routingserials-label>`, items for "
+"issues to be routed can be placed on hold for each user on the routing list."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:174
+msgid "RoutingListNote"
+msgstr "RoutingListNote"
+
+#: ../../source/serialspreferences.rst:176
+msgid "Asks: Include following note on all routing lists"
+msgstr "المطلوب: تتضمن الملاحظة التالية على جميع قوائم التوجيه:"
+
+#: ../../source/serialspreferences.rst:180
+#, fuzzy
+msgid ""
+"Text entered in this box will appear below the :ref:`routing list "
+"information<routingserials-label>`."
+msgstr "والنص المدخل في هذا المربع سوف يظهر أسفل قائمة معلومات التوجيه."
+
+#: ../../source/serialspreferences.rst:186
+msgid "RoutingSerials"
+msgstr "RoutingSerials"
+
+# Serials
+#: ../../source/serialspreferences.rst:188
+#, fuzzy
+msgid "Asks: \\_\\_\\_ the routing list feature in the serials module."
+msgstr "خاصية قائمة التمرير في نظام الدوريات الفرعي"
+
+#: ../../source/serialspreferences.rst:190
+msgid "Default: Use"
+msgstr "الإفتراضي: إستخدم"
+
+#: ../../source/serialspreferences.rst:194
+msgid "Don't use"
+msgstr "لا تستخدم"
+
+#: ../../source/serialspreferences.rst:196
+msgid "Use"
+msgstr "استخدم"
+
+#: ../../source/serialspreferences.rst:200
+#, fuzzy
+msgid ""
+"This preference determines if serials routing lists are enabled or disabled "
+"for the library. When set to 'Use', serials routing is enabled and a serial "
+"can be directed through a list of people by identifying who should receive "
+"it next. The list of people can be established for each serial to be passed "
+"using the Serials module. This preference can be used to ensure each person "
+"who needs to see a serial when it arrives at the library will get it. Learn "
+"more in the :ref:`routing list <create-a-routing-list-label>` section of "
+"this manual."
+msgstr ""
+"يحدد هذا التفضيل ما إذا كانت قوائم تمرير الدوريات مفعلة أم معطلة للمكتبة. "
+"عند الضبط إلى \"إضافة\"، يتم تفعيل تمرير السلاسل ويمكن تمرير الدورية عبر "
+"قائمة الأشخاص عن طريق تحديد من يجب أن يستلمها بعد ذلك. يمكن إنشاء قائمة "
+"بالأشخاص لكل دورية يتم تمريرها باستخدام نظام الدوريات الفرعي. يمكن استخدام "
+"هذا التفضيل لضمان حصول كل شخص يحتاج إلى رؤية الدورية عند وصولها إلى المكتبة. "
+"تعرف على المزيد في قسم  : ref: \"قائمة التمرير<create-a-routing-list-label>"
+"\" من هذا الدليل."
+
+#: ../../source/serialspreferences.rst:212
+msgid "StaffSerialIssueDisplayCount"
+msgstr "StaffSerialIssueDisplayCount"
+
+# Serials
+#: ../../source/serialspreferences.rst:214
+#, fuzzy
+msgid ""
+"Asks: Show the \\_\\_\\_ previous issues of a serial on the staff interface."
+msgstr "الصيغة: عرض الأعداد \\_\\_\\_ السابقة من دورية في برنامج العميل."
+
+#: ../../source/serialspreferences.rst:222
+#, fuzzy
+msgid ""
+"This preference allows the administrator to select the number of recent "
+"issues for each serial which appear in the staff interface when the serial "
+"is accessed. This is just the default value, staff members can always click "
+"to see a full list of serials."
+msgstr ""
+"هذا التفضيل يسمح للمدير لتحديد عدد من الأعداد الأخيرة لكل دورية والتي تظهر "
+"في عميل الموظفين عند الوصول إلى الدورية. هذه ليست سوى القيمة الافتراضية، "
+"يمكن للموظفين النقر دائما للاطلاع على قائمة كاملة من الدوريات."
+
+#: ../../source/serialspreferences.rst:239
+msgid "SubscriptionDuplicateDroppedInput"
+msgstr "SubscriptionDuplicateDroppedInput"
+
+# Serials
+#: ../../source/serialspreferences.rst:241
+msgid ""
+"Asks: List of fields which must not be rewritten when a subscription is "
+"duplicated (Separated by pipe \\|) \\_\\_\\_"
+msgstr ""
+"الصيغة: قائمة الحقول التي لا يجب إعادة كتابتها عند تكرار اشتراك (مفصولة "
+"بعلامة \\| ) \\_\\_\\_ "
+
+#: ../../source/serialspreferences.rst:246
+msgid ""
+"When duplicating a subscription (new as duplicate) sometimes you don't want "
+"all of the fields duplicated. Using this preference you can list the fields "
+"thatyou don't want to be duplicated. These field names come from the "
+"subscription table in the Koha database. Learn what fields are in that table "
+"on the `Koha DB Schema <http://schema.koha-community.org/master/tables/"
+"subscription.html>`__ site."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:257
+msgid "SubscriptionHistory"
+msgstr "SubscriptionHistory"
+
+# Serials
+#: ../../source/serialspreferences.rst:259
+msgid ""
+"Asks: When showing the subscription information for a bibliographic record, "
+"preselect \\_\\_\\_ view of serial issues."
+msgstr ""
+"الصيغة: عند إظهار معلومات الإشتراك للتسجيلة البيبليوغرافية، ققم باختيار عرض "
+"\\_\\_\\_ مسبقًا لأعداد الدورية."
+
+#: ../../source/serialspreferences.rst:262
+#, fuzzy
+msgid "Default: brief history"
+msgstr "الافتراضي: تأريخ كامل"
+
+#: ../../source/serialspreferences.rst:266
+msgid "brief history"
+msgstr "مختصر التأريخ"
+
+#: ../../source/serialspreferences.rst:268
+#, fuzzy
+msgid "|SubscriptionHistory-brief|"
+msgstr "SubscriptionHistory"
+
+#: ../../source/serialspreferences.rst:270
+msgid "full history"
+msgstr "تأريخ كامل"
+
+#: ../../source/serialspreferences.rst:272
+#, fuzzy
+msgid "|SubscriptionHistory-full|"
+msgstr "SubscriptionHistory"
+
+#: ../../source/serialspreferences.rst:276
+msgid ""
+"This preference determines what information appears in the OPAC when the "
+"user clicks the 'more details' option. The 'brief' option displays a one-"
+"line summary of the volume and issue numbers of all issues of that serial "
+"held by the library. The 'full' option displays a more detailed breakdown of "
+"issues per year, including information such as the issue date and the status "
+"of each issue."
+msgstr ""

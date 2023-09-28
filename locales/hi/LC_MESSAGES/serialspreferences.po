@@ -1,0 +1,490 @@
+# Compendium of hi.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:29-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Pootle-Path: /hi/manual22.11/serialspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/serialspreferences.rst:6
+msgid "Serials"
+msgstr "धारावाहिक"
+
+#: ../../source/serialspreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Serials"
+msgstr "*वहां जाएं* अधिक> प्रशासन> वैश्विक सिस्टम प्राथमिकताएँ > सीरियल"
+
+# Serials
+#: ../../source/serialspreferences.rst:13
+msgid "makePreviousSerialAvailable"
+msgstr "makePreviousSerialAvailable"
+
+#: ../../source/serialspreferences.rst:15
+msgid ""
+"Asks: \\_\\_\\_ previous serial automatically available when receiving a new "
+"serial issue. The previous issue can also be set to another item type when "
+"receiving a new one. Please note that the :ref:`item-level\\_itypes <item-"
+"level\\_itypes-label>` system preference must be set to specific item."
+msgstr ""
+"पूछता है: \\_\\_\\_ एक नया धारावाहिक मुद्दा प्राप्त करते समय पिछले सीरियल स्वचालित रूप "
+"से उपलब्ध है। नया मुद्दा प्राप्त करते समय पिछली समस्या को किसी अन्य आइटम प्रकार पर भी "
+"सेट किया जा सकता है। कृपया ध्यान दें कि :ref:`item-level\\_itypes <item-level"
+"\\_itypes-label> विशिष्ट आइटम पर सेट होना चाहिए."
+
+#: ../../source/serialspreferences.rst:21
+msgid "Default: Don't make"
+msgstr "डिफ़ॉल्ट: मत बनाओ"
+
+#: ../../source/serialspreferences.rst:23
+#: ../../source/serialspreferences.rst:50
+#: ../../source/serialspreferences.rst:116
+#: ../../source/serialspreferences.rst:137
+#: ../../source/serialspreferences.rst:160
+#: ../../source/serialspreferences.rst:192
+#: ../../source/serialspreferences.rst:264
+msgid "Values:"
+msgstr "मानः"
+
+#: ../../source/serialspreferences.rst:25
+msgid "Don't make"
+msgstr "मत बनाओ"
+
+#: ../../source/serialspreferences.rst:27
+msgid "Make"
+msgstr "बनाओ"
+
+#: ../../source/serialspreferences.rst:29
+#: ../../source/serialspreferences.rst:70
+#: ../../source/serialspreferences.rst:87
+#: ../../source/serialspreferences.rst:143
+#: ../../source/serialspreferences.rst:166
+#: ../../source/serialspreferences.rst:178
+#: ../../source/serialspreferences.rst:198
+#: ../../source/serialspreferences.rst:218
+#: ../../source/serialspreferences.rst:220
+#: ../../source/serialspreferences.rst:244
+#: ../../source/serialspreferences.rst:274
+msgid "Description:"
+msgstr "विवरण:"
+
+#: ../../source/serialspreferences.rst:31
+msgid ""
+"If this preference is enabled, the not for loan status and the item type of "
+"the previous issue will be automatically changed when :ref:`receiving a new "
+"issue<receive-issues-label>`."
+msgstr ""
+"यदि यह वरीयता सक्षम है, तो ऋण की स्थिति के लिए नहीं और पिछले अंक के आइटम प्रकार को "
+"स्वचालित रूप से बदल दिया जाएगा जब :ref:`एक नया इश्यू प्राप्त करना<receive-issues-"
+"label>`."
+
+#: ../../source/serialspreferences.rst:35
+msgid ""
+"The item type of new issues and item type for previous issues are set when :"
+"ref:`creating the serial subscription<add-a-subscription-label>`."
+msgstr ""
+"नए मुद्दों का आइटम प्रकार और पिछले मुद्दों के लिए आइटम प्रकार सेट किए जाते हैं जब :ref:"
+"`सीरियल सदस्यता बना रहा है<add-a-subscription-label>`."
+
+#: ../../source/serialspreferences.rst:38
+msgid ""
+"This is useful for libraries that don't circulate the latest issue of a "
+"serial, but circulate previous issues."
+msgstr ""
+"यह पुस्तकालयों के लिए उपयोगी है जो धारावाहिक के नवीनतम अंक को प्रसारित नहीं करते हैं, "
+"बल्कि पिछले इश्यू को प्रसारित करते हैं।"
+
+# Serials
+#: ../../source/serialspreferences.rst:44
+msgid "opacSerialDefaultTab"
+msgstr "opacSerialDefaultTab"
+
+#: ../../source/serialspreferences.rst:46
+msgid "Asks: Show \\_\\_\\_ as default tab for serials in OPAC."
+msgstr "पूछता है: दिखाएँ \\_\\_\\_ ओपेक में धारावाहिकों के लिए डिफ़ॉल्ट टैब के रूप में."
+
+#: ../../source/serialspreferences.rst:48
+msgid "Default: subscriptions tab"
+msgstr "डिफ़ॉल्ट: सदस्यता टैब"
+
+#: ../../source/serialspreferences.rst:52
+msgid "holdings tab"
+msgstr "होल्डिंग्स टैब"
+
+#: ../../source/serialspreferences.rst:54
+msgid ""
+"The holdings tab is the one that shows items attached to the bibliographic "
+"record. It is the one shown for records with no subscriptions attached."
+msgstr ""
+"होल्डिंग्स टैब वह है जो ग्रंथ सूची से जुड़ी वस्तुओं को दिखाता है। यह रिकॉर्ड के लिए दिखाया "
+"गया है जिसमें कोई सदस्यता संलग्न नहीं है।"
+
+#: ../../source/serialspreferences.rst:57
+msgid "serial collection tab"
+msgstr "सीरियल संग्रह टैब"
+
+#: ../../source/serialspreferences.rst:61
+msgid ""
+"Please note that the serial collection tab is currently available only for "
+"systems using the UNIMARC standard."
+msgstr ""
+"कृपया ध्यान दें कि सीरियल कलेक्शन टैब वर्तमान में केवल यूनिमाक मानक का उपयोग करने वाले "
+"सिस्टम के लिए उपलब्ध है."
+
+#: ../../source/serialspreferences.rst:64
+msgid "|opacSerialDefaultTab-colltab|"
+msgstr "|opacSerialDefaultTab-colltab|"
+
+#: ../../source/serialspreferences.rst:66
+msgid "subscriptions tab"
+msgstr "सदस्यताएँ टैब"
+
+#: ../../source/serialspreferences.rst:68
+msgid "|opacSerialDefaultTab-subtab|"
+msgstr "|opacSerialDefaultTab-subtab|"
+
+#: ../../source/serialspreferences.rst:72
+msgid ""
+"This system preference allows you to choose which tab user will see first "
+"when viewing a bibliographic record with a subscription attached in the OPAC."
+msgstr ""
+"यह सिस्टम वरीयता आपको यह चुनने की अनुमति देती है कि ओपेक में संलग्न सदस्यता के साथ एक ग्रंथ "
+"सूची को देखते समय उपयोगकर्ता किस टैब को पहले देखेगा।"
+
+#: ../../source/serialspreferences.rst:75
+#, fuzzy
+msgid ""
+"When using the subscription tab, you can choose how many issues to show with "
+"the :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` "
+"system preference."
+msgstr ""
+"सदस्यता टैब का उपयोग करते समय, आप :ref:`OPACSerialIssueDisplayCount` सिस्टम "
+"वरीयता के साथ कितने इश्यू को चुन सकते हैं।"
+
+# Serials
+#: ../../source/serialspreferences.rst:81
+msgid "OPACSerialIssueDisplayCount"
+msgstr "OPACSerialIssueDisplayCount"
+
+# Serials
+#: ../../source/serialspreferences.rst:83
+msgid "Asks: Show the \\_\\_\\_ previous issues of a serial on the OPAC."
+msgstr "पूछता है: ओपेक पर सीरियल के पिछले अंक \\_\\_\\_ दिखाएं."
+
+#: ../../source/serialspreferences.rst:85
+#: ../../source/serialspreferences.rst:216
+msgid "Default: 3"
+msgstr "डिफ़ॉल्ट: 3"
+
+#: ../../source/serialspreferences.rst:89
+msgid ""
+"This preference allows the administrator to select the number of recent "
+"issues for each serial which appear in the OPAC when the serial is accessed. "
+"This is just the default value, patrons can always click to see a full list "
+"of serials."
+msgstr ""
+"यह वरीयता व्यवस्थापक प्रत्येक धारावाहिक जो ओपेक में दिखाई देते हैं जब सीरियल पहुँचा है के "
+"लिए हाल के मुद्दों की संख्या का चयन करने के लिए अनुमति देता है. यह सिर्फ डिफ़ॉल्ट मान है, "
+"संरक्षक हमेशा धारावाहिकों की एक पूरी सूची देखने के लिए क्लिक कर सकते हैं."
+
+#: ../../source/serialspreferences.rst:96
+#: ../../source/serialspreferences.rst:229
+msgid ""
+"This does not affect the number of items shown in the 'Holdings' tab if you "
+"create items for issues. It only affects the number of issues displayed in "
+"the 'Subscriptions' tab."
+msgstr ""
+"यदि आप मुद्दों के लिए आइटम बनाते हैं, तो 'होल्डिंग्स' टैब में दिखाए गए आइटम की संख्या को "
+"प्रभावित नहीं करता है। यह केवल 'सदस्यता' टैब में प्रदर्शित मुद्दों की संख्या को प्रभावित "
+"करता है।"
+
+#: ../../source/serialspreferences.rst:100
+#, fuzzy
+msgid ""
+"You can choose which tab users see first with the :ref:`opacSerialDefaultTab "
+"<opacSerialDefaultTab-label>` system preference."
+msgstr ""
+"आप चुन सकते हैं कि कौन से टैब उपयोगकर्ता पहले :ref:`opacSerialDefaultTab` सिस्टम "
+"वरीयता के साथ देखते हैं।"
+
+#: ../../source/serialspreferences.rst:103
+#: ../../source/serialspreferences.rst:233
+msgid ""
+"The number of issues shown can also be set for individual subscriptions "
+"when :ref:`creating or editing serial subscriptions<add-a-subscription-"
+"label>`."
+msgstr ""
+"दिखाए गए इश्यू की संख्या को व्यक्तिगत सदस्यता के लिए भी सेट किया जा सकता है जब :ref:"
+"`सीरियल सब्सक्रिप्शन बनाना या संपादित करना<add-a-subscription-label>`."
+
+#: ../../source/serialspreferences.rst:109
+msgid "PreserveSerialNotes"
+msgstr "PreserveSerialNotes"
+
+#: ../../source/serialspreferences.rst:111
+msgid ""
+"Asks: \\_\\_\\_ prefill the notes from the last 'Arrived' serial when "
+"generating the next 'Expected' issue."
+msgstr ""
+"पूछते हैं: \\_\\_\\_ अगले 'अपेक्षित' अंक को बनाते समय अंतिम 'आगमन' सीरियल से नोटों को "
+"प्रीफ़िल करें."
+
+#: ../../source/serialspreferences.rst:114
+msgid "Default: Do"
+msgstr "डिफ़ॉल्ट: करें"
+
+#: ../../source/serialspreferences.rst:118
+msgid "Don't"
+msgstr "नही करना"
+
+#: ../../source/serialspreferences.rst:120
+msgid "Do"
+msgstr "करें"
+
+#: ../../source/serialspreferences.rst:122
+msgid "Description"
+msgstr "विवरण"
+
+#: ../../source/serialspreferences.rst:124
+msgid ""
+"This system preference allows you to choose whether or not you want to copy "
+"notes from the previous issue of a serial to a new issue, when :ref:"
+"`receiving a new issue<receive-issues-label>`, saving time for staff."
+msgstr ""
+"यह सिस्टम वरीयता आपको यह चुनने की अनुमति देती है कि आप धारावाहिक के पिछले अंक से नोटों "
+"को एक नए अंक में कॉपी करना चाहते हैं या नहीं, जब :ref:`एक नया अंक प्राप्त करना "
+"<receive-issues-label>`, कर्मचारियों के लिए समय की बचत। ।"
+
+# Serials
+#: ../../source/serialspreferences.rst:131
+msgid "RenewSerialAddsSuggestion"
+msgstr "RenewSerialAddsSuggestion"
+
+# Serials
+#: ../../source/serialspreferences.rst:133
+msgid ""
+"Asks: \\_\\_\\_ a suggestion for a biblio when its attached serial is "
+"renewed."
+msgstr ""
+"पूछता है: \\_\\_\\_ एक बिब्लियों के लिए एक सुझाव जब उसकी संलग्न धारावाहिक नवीनीकरण "
+"हो."
+
+#: ../../source/serialspreferences.rst:135
+msgid "Default: Don't add"
+msgstr "डिफ़ॉल्ट: जोड़े नही"
+
+#: ../../source/serialspreferences.rst:139
+msgid "Don't add"
+msgstr "जोड़ न करें"
+
+#: ../../source/serialspreferences.rst:141
+msgid "Add"
+msgstr "जोड़ना"
+
+#: ../../source/serialspreferences.rst:145
+msgid ""
+"If set to 'Add', this preference will automatically add a serial to the :ref:"
+"`purchase suggestions page in the acquisitions module<managing-purchase-"
+"suggestions-label>` when :ref:`clicking the 'renew' option on a serial "
+"subscription<renewing-serials-label>`. If you don't use the :ref:"
+"`acquisitions module<acquisitions-label>` to manage serials purchases it's "
+"best to leave this set as 'Don't add'."
+msgstr ""
+"यदि 'ऐड' में सेट किया जाता है, तो यह वरीयता स्वतः ही धारावाहिक को :ref:`अधिग्रहण के "
+"सुझाव पृष्ठ को अधिग्रहण मॉड्यूल में जोड़ देगी <managing-purchase-suggestions-label> "
+"`जब :ref:`नवीनीकरण' विकल्प पर क्लिक करें एक सीरियल सदस्यता पर <renewing-serials-"
+"label> `। यदि आप you का उपयोग नहीं करते हैं :ref:`अधिग्रहण मॉड्यूल <acquisitions-"
+"label>` धारावाहिकों की खरीद के प्रबंधन के लिए इस सेट को 'डोन्ट ऐड' के रूप में छोड़ना सबसे "
+"अच्छा है।"
+
+# Serials
+#: ../../source/serialspreferences.rst:154
+msgid "RoutingListAddReserves"
+msgstr "RoutingListAddReserves"
+
+# Serials
+#: ../../source/serialspreferences.rst:156
+msgid "Asks: \\_\\_\\_ received serials on hold if they are on a routing list."
+msgstr "पूछता है: \\_\\_\\_ यदि वे रूटिंग सूची में हैं तो होल्डिंग पर सीरियल प्राप्त करें."
+
+#: ../../source/serialspreferences.rst:158
+msgid "Default: Don't place"
+msgstr "डिफ़ॉल्ट: जगह नहीं है"
+
+#: ../../source/serialspreferences.rst:162
+msgid "Place"
+msgstr "v रखना, स्थापन करना,n जगह, स्थान"
+
+#: ../../source/serialspreferences.rst:164
+msgid "Don't place"
+msgstr "न रखें"
+
+#: ../../source/serialspreferences.rst:168
+msgid ""
+"When using the :ref:`routing list feature<routingserials-label>`, items for "
+"issues to be routed can be placed on hold for each user on the routing list."
+msgstr ""
+"जब :ref:`राउटिंग लिस्ट फीचर <routingserials-label>` का उपयोग करते समय, राउड की "
+"जाने वाली समस्याओं के लिए राउटिंग लिस्ट पर प्रत्येक यूजर के लिए आइटम होल्ड पर रखे जा सकते "
+"हैं।"
+
+#: ../../source/serialspreferences.rst:174
+msgid "RoutingListNote"
+msgstr "RoutingListNote"
+
+# Serials
+#: ../../source/serialspreferences.rst:176
+msgid "Asks: Include following note on all routing lists"
+msgstr "पूछता है: सभी रूटिंग सूचियों पर निम्नलिखित नोट शामिल करें"
+
+#: ../../source/serialspreferences.rst:180
+msgid ""
+"Text entered in this box will appear below the :ref:`routing list "
+"information<routingserials-label>`."
+msgstr ""
+"इस बॉक्स में दर्ज किया गया पाठ नीचे दिखाई देगा :ref:`रूटिंग सूची की "
+"जानकारी<routingserials-label>`."
+
+#: ../../source/serialspreferences.rst:186
+msgid "RoutingSerials"
+msgstr "RoutingSerials"
+
+#: ../../source/serialspreferences.rst:188
+msgid "Asks: \\_\\_\\_ the routing list feature in the serials module."
+msgstr "पूछता है: \\_\\_\\_ सीरियल मॉड्यूल में रूटिंग सूची सुविधा।"
+
+#: ../../source/serialspreferences.rst:190
+msgid "Default: Use"
+msgstr "डिफ़ॉल्ट: उपयोग करें"
+
+#: ../../source/serialspreferences.rst:194
+msgid "Don't use"
+msgstr "उपयोग नहीं करें"
+
+#: ../../source/serialspreferences.rst:196
+msgid "Use"
+msgstr "उपयोग"
+
+#: ../../source/serialspreferences.rst:200
+msgid ""
+"This preference determines if serials routing lists are enabled or disabled "
+"for the library. When set to 'Use', serials routing is enabled and a serial "
+"can be directed through a list of people by identifying who should receive "
+"it next. The list of people can be established for each serial to be passed "
+"using the Serials module. This preference can be used to ensure each person "
+"who needs to see a serial when it arrives at the library will get it. Learn "
+"more in the :ref:`routing list <create-a-routing-list-label>` section of "
+"this manual."
+msgstr ""
+"यह प्राथमिकता निर्धारित करती है कि लायब्रेरी के लिए अनुक्रमित रूटिंग सूचियाँ सक्षम या "
+"अक्षम हैं या नहीं। जब and उपयोग ’के लिए सेट किया जाता है, धारावाहिक मार्ग को सक्षम "
+"किया जाता है और एक धारावाहिक को लोगों की एक सूची के माध्यम से निर्देशित किया जा सकता "
+"है ताकि यह पता लगाया जा सके कि इसे कौन प्राप्त करना चाहिए। धारावाहिक मॉड्यूल का "
+"उपयोग करके पारित होने वाले प्रत्येक धारावाहिक के लिए लोगों की सूची स्थापित की जा सकती "
+"है। इस वरीयता का उपयोग प्रत्येक व्यक्ति को यह सुनिश्चित करने के लिए किया जा सकता है कि "
+"पुस्तकालय में आने पर उसे एक धारावाहिक देखने की आवश्यक ता है। इस :ref:`मार्ग सूची <create-"
+"a-routing-list-label>` इस मैनुअल के अनुभाग में और जानें।"
+
+# Serials
+#: ../../source/serialspreferences.rst:212
+msgid "StaffSerialIssueDisplayCount"
+msgstr "StaffSerialIssueDisplayCount"
+
+#: ../../source/serialspreferences.rst:214
+msgid ""
+"Asks: Show the \\_\\_\\_ previous issues of a serial on the staff interface."
+msgstr "पूछता है: स्टाफ इंटरफेस पर \\_\\_\\_ धारावाहिक के पिछले अंक दिखाएं."
+
+#: ../../source/serialspreferences.rst:222
+msgid ""
+"This preference allows the administrator to select the number of recent "
+"issues for each serial which appear in the staff interface when the serial "
+"is accessed. This is just the default value, staff members can always click "
+"to see a full list of serials."
+msgstr ""
+"यह वरीयता व्यवस्थापक प्रत्येक धारावाहिक के लिए हाल के मुद्दों जो स्टाफ क्लाइंट में दिखाई देते "
+"हैं जब सीरियल पहुँचा है की संख्या का चयन करने के लिए अनुमति देता है. यह सिर्फ डिफ़ॉल्ट मान, "
+"स्टाफ के सदस्यों को हमेशा धारावाहिकों की एक पूरी सूची देखने के लिए क्लिक कर सकते है."
+
+#: ../../source/serialspreferences.rst:239
+msgid "SubscriptionDuplicateDroppedInput"
+msgstr "SubscriptionDuplicateDroppedInput"
+
+# Serials
+#: ../../source/serialspreferences.rst:241
+msgid ""
+"Asks: List of fields which must not be rewritten when a subscription is "
+"duplicated (Separated by pipe \\|) \\_\\_\\_"
+msgstr ""
+"पूछता है: फ़ील्ड की सूची जब सदस्यता को डुप्लिकेट किया जाता है, तब इसे फिर से लिखा नहीं "
+"जाना चाहिए (पाइप द्वारा अलग \\|) \\_\\_\\_"
+
+#: ../../source/serialspreferences.rst:246
+msgid ""
+"When duplicating a subscription (new as duplicate) sometimes you don't want "
+"all of the fields duplicated. Using this preference you can list the fields "
+"thatyou don't want to be duplicated. These field names come from the "
+"subscription table in the Koha database. Learn what fields are in that table "
+"on the `Koha DB Schema <http://schema.koha-community.org/master/tables/"
+"subscription.html>`__ site."
+msgstr ""
+"जब एक सदस्यता (डुप्लिकेट के रूप में नया) दोहराते हैं तो कभी-कभी आप सभी फ़ील्ड को डुप्लिकेट "
+"नहीं चाहते हैं इस वरीयता का उपयोग करके आप उन क्षेत्रों को सूचीबद्ध कर सकते हैं, जिन्हें आप "
+"डुप्लिकेट नहीं करना चाहते हैं। ये फ़ील्ड नाम Koha डेटाबेस में सदस्यता तालिका से आते हैं। जानें कि "
+"कोहा डीबी स्कीमा पर उस तालिका में कौन से फ़ील्ड हैं <http://schema.koha-community."
+"org/master/tables/subscription.html>`__ site."
+
+#: ../../source/serialspreferences.rst:257
+msgid "SubscriptionHistory"
+msgstr "SubscriptionHistory"
+
+# Serials
+#: ../../source/serialspreferences.rst:259
+msgid ""
+"Asks: When showing the subscription information for a bibliographic record, "
+"preselect \\_\\_\\_ view of serial issues."
+msgstr ""
+"पूछता है: एक ग्रंथ सूची के लिए सदस्यता की जानकारी दिखाते समय, धारावाहिक इश्यू के \\_\\_"
+"\\_ दृश्य का चयन करें."
+
+#: ../../source/serialspreferences.rst:262
+msgid "Default: brief history"
+msgstr "डिफ़ॉल्ट: संक्षिप्त इतिहास"
+
+#: ../../source/serialspreferences.rst:266
+msgid "brief history"
+msgstr "संक्षिप्त इतिहास"
+
+#: ../../source/serialspreferences.rst:268
+msgid "|SubscriptionHistory-brief|"
+msgstr "|SubscriptionHistory-brief|"
+
+#: ../../source/serialspreferences.rst:270
+msgid "full history"
+msgstr "पूर्ण इतिहास"
+
+#: ../../source/serialspreferences.rst:272
+msgid "|SubscriptionHistory-full|"
+msgstr "|SubscriptionHistory-full|"
+
+#: ../../source/serialspreferences.rst:276
+msgid ""
+"This preference determines what information appears in the OPAC when the "
+"user clicks the 'more details' option. The 'brief' option displays a one-"
+"line summary of the volume and issue numbers of all issues of that serial "
+"held by the library. The 'full' option displays a more detailed breakdown of "
+"issues per year, including information such as the issue date and the status "
+"of each issue."
+msgstr ""
+"यह प्राथमिकता निर्धारित करती है कि जब उपयोगकर्ता 'अधिक विवरण' विकल्प पर क्लिक करता "
+"है तो ओपीएसी में कौन सी जानकारी दिखाई देती है। 'संक्षिप्त' विकल्प पुस्तकालय द्वारा रखे गए "
+"उस धारावाहिक के सभी मुद्दों की मात्रा और अंक संख्या का एक-लाइन सारांश प्रदर्शित करता है। "
+"'पूर्ण' विकल्प प्रति वर्ष मुद्दों का अधिक विस्तृत विराम प्रदर्शित करता है, जिसमें सूचना "
+"दिनांक और प्रत्येक अंक की स्थिति जैसी जानकारी शामिल है।"

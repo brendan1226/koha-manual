@@ -1,31 +1,40 @@
-# Compendium of es.
+# Spanish translations for Koha Manual package.
+# Copyright (C) 2018, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2019.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-es\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:49-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-12-01 18:13+0000\n"
+"Last-Translator: Tomás Cohen Arazi <tomascohen@gmail.com>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
-"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /es/manual22.11/extending_koha.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1638382390.797017\n"
 
-#: ../../source/extending_koha.rst:4
+#: ../../source/extending_koha.rst:6
 msgid "Extending Koha"
 msgstr "Extendiendo Koha"
 
-#: ../../source/extending_koha.rst:6
+#: ../../source/extending_koha.rst:8
 msgid ""
 "This chapter shows how you can add various enhancements and customizations "
 "in and around Koha by using mostly the existing configuration options."
 msgstr ""
 
-#: ../../source/extending_koha.rst:12
+#: ../../source/extending_koha.rst:14
 msgid "Amazon lookup script for Koha libraries"
 msgstr "Script de búsqueda en Amazon para bibliotecas Koha"
 
-#: ../../source/extending_koha.rst:14
+#: ../../source/extending_koha.rst:16
 msgid ""
 "We order most of our materials from Amazon, so I've been looking for a "
 "convenient way to tell if a book under consideration is in our catalog "
@@ -35,24 +44,24 @@ msgstr ""
 "buscando una manera conveniente de saber si un libro que se esté "
 "considerando adquirir ya está en nuestro catálogo."
 
-#: ../../source/extending_koha.rst:18
+#: ../../source/extending_koha.rst:20
 msgid "Greasemonkey & a custom user script fit the bill nicely:"
 msgstr ""
 
-#: ../../source/extending_koha.rst:20
+#: ../../source/extending_koha.rst:22
 #, fuzzy
 msgid "https://addons.mozilla.org/en-US/firefox/addon/748"
 msgstr "https://addons.mozilla.org/en/firefox/addon/koct/"
 
-#: ../../source/extending_koha.rst:22
+#: ../../source/extending_koha.rst:24
 msgid "http://userscripts.org/scripts/show/56847"
 msgstr ""
 
-#: ../../source/extending_koha.rst:24
+#: ../../source/extending_koha.rst:26
 msgid "A few caveats:"
 msgstr "Algunas advertencias:"
 
-#: ../../source/extending_koha.rst:26
+#: ../../source/extending_koha.rst:28
 msgid ""
 "Like most scripts, this one was designed to work with Firefox; I haven't "
 "explored getting it to work with other browsers."
@@ -60,7 +69,7 @@ msgstr ""
 "Como la mayoría de los scripts, éste fue diseñado para funcionar con "
 "Firefox; no he probado su funcionamiento con otros navegadores."
 
-#: ../../source/extending_koha.rst:29
+#: ../../source/extending_koha.rst:31
 msgid ""
 "I'm not a JavaScript programmer -- this was adapted from others' work. Just "
 "a few lines would have to be changed to get the script to work with your "
@@ -70,7 +79,7 @@ msgstr ""
 "otros. Solo unas pocas líneas tendría que cambiarse para obtener un script "
 "que trabaje con su catálogo."
 
-#: ../../source/extending_koha.rst:33
+#: ../../source/extending_koha.rst:35
 msgid ""
 "It depends on the existence of ISBN for the item in question, so movies, "
 "older books, etc. would not work."
@@ -78,19 +87,19 @@ msgstr ""
 "Depende  de la existencia de ISBN para el ítem en cuestión, por lo que no "
 "funciona para películas, libros antiguos, etc."
 
-#: ../../source/extending_koha.rst:36
+#: ../../source/extending_koha.rst:38
 msgid ""
-"Others have added all sorts of bells & whistles: XISBN lookups to search for "
-"related titles, custom messages based on the status of items (on order, on "
-"hold, etc.), ... just search the UserScripts site for Amazon + library. For "
-"a later date!"
+"Others have added all sorts of bells & whistles: custom messages based on "
+"the status of items (on order, on hold, etc.), ... just search the "
+"UserScripts site for Amazon + library. For a later date!"
 msgstr ""
 
-#: ../../source/extending_koha.rst:44
-msgid "Keyword Clouds"
+#: ../../source/extending_koha.rst:45
+#, fuzzy
+msgid "Keyword clouds"
 msgstr "Nubes de palabras clave"
 
-#: ../../source/extending_koha.rst:46
+#: ../../source/extending_koha.rst:47
 msgid ""
 "In addition to the traditional tag cloud available in Koha, there is a way "
 "to generate clouds for popular subjects within Koha."
@@ -98,10 +107,10 @@ msgstr ""
 "Además de la tradicional nube de etiquetas disponible en Koha, existe una "
 "forma de generar nubes de materias comunes en de Koha."
 
-#: ../../source/extending_koha.rst:49
+#: ../../source/extending_koha.rst:50
 msgid ""
-"The :ref:`Author/Subject Cloud cron job <subject/author-clouds-label>` is "
-"used to help with this process. This cron job sends its output to files."
+"The :ref:`Author/Subject Cloud cron job <cron-subject/author-clouds-label>` "
+"is used to help with this process. This cron job sends its output to files."
 msgstr ""
 
 #: ../../source/extending_koha.rst:52
@@ -118,8 +127,7 @@ msgid ""
 "kind of subjects, classifications, etc. And since it works on zebra indexes, "
 "it is quick, even on large DBs. Tags clouds are sent to files. It's up to "
 "library webmaster to deal with those files in order to include them in :ref:"
-"`OPACMainUserBlock <opacmainuserblock-label>`, or include them into their "
-"library CMS."
+"`OPACMainUserBlock <news-label>`, or include them into their library CMS."
 msgstr ""
 
 #: ../../source/extending_koha.rst:63
@@ -133,7 +141,8 @@ msgstr ""
 "integración en widgets de navegación o en determinadas páginas."
 
 #: ../../source/extending_koha.rst:70
-msgid "Newest Titles Pulldown"
+#, fuzzy
+msgid "Newest titles pulldown"
 msgstr "Desplegable de nuevos títulos"
 
 #: ../../source/extending_koha.rst:72
@@ -300,9 +309,10 @@ msgstr ""
 "imágenes."
 
 #: ../../source/extending_koha.rst:181
+#, fuzzy
 msgid ""
 "Second, we need to configure the plugin. The plugin configuration is a "
-"single text area that uses YAML ( actually, it’s JSON, whcih is a subset of "
+"single text area that uses YAML ( actually, it’s JSON, which is a subset of "
 "YAML ) to store the configuration options. In this example it looks like "
 "this:"
 msgstr ""
@@ -381,12 +391,12 @@ msgstr ""
 #: ../../source/extending_koha.rst:233
 msgid ""
 "The final step is to put your selector element somewhere in your public "
-"catalog. In this example, I put the following in the system preference "
-"OpacMainUserBlock:"
+"catalog. In this example, I put the following in the display location "
+"OpacMainUserBlock (see :ref:`the news tool <news-label>`):"
 msgstr ""
 "El último paso es colocar su elemento selector en alguna parte en su "
-"catálogo público. En este ejemplo, es puesto en la siguiente preferencia de "
-"sistema OpacMainUserBlock:"
+"catálogo público. En este ejemplo, yo he puesto lo siguiente en la pantalla "
+"de localidad OpacMainUserBlock (see :ref:'the news tool <news-label>'):"
 
 #: ../../source/extending_koha.rst:241
 msgid ""
@@ -399,10 +409,11 @@ msgstr ""
 #: ../../source/extending_koha.rst:246
 #, fuzzy
 msgid "|image1316|"
-msgstr "|image131|"
+msgstr "|image1316|"
 
 #: ../../source/extending_koha.rst:251
-msgid "Cataloging and Searching by Color"
+#, fuzzy
+msgid "Cataloging and searching by color"
 msgstr "Catalogando y buscando por color"
 
 #: ../../source/extending_koha.rst:253
@@ -431,7 +442,7 @@ msgstr ""
 #, fuzzy
 msgid ""
 "If you would like to choose the colors manually you can do that via the :ref:"
-"`Authorized Values` administration area."
+"`Authorized values <authorized-values-label>` administration area."
 msgstr ""
 "Los límites de transferencia se establecen sobre la base de los códigos de "
 "colección que se han aplicado a través del área de administración con el uso "
@@ -440,13 +451,13 @@ msgstr ""
 #: ../../source/extending_koha.rst:313
 #, fuzzy
 msgid "|image1118|"
-msgstr "|image111|"
+msgstr "|image1118|"
 
 #: ../../source/extending_koha.rst:315
 msgid ""
 "Next you'll want to :ref:`update the frameworks <marc-bibliographic-"
 "frameworks-label>` so that the 952$8 (if you're using collection code) label "
-"to says Color."
+"says 'Color'."
 msgstr ""
 
 #: ../../source/extending_koha.rst:318
@@ -465,347 +476,19 @@ msgstr ""
 
 #: ../../source/extending_koha.rst:323
 #, fuzzy
-msgid ":ref:`IntranetUserJS`"
-msgstr "IntranetUserCSS"
+msgid ":ref:`IntranetUserJS <IntranetUserJS-label>`"
+msgstr ":ref:`IntranetUserJS`"
 
 #: ../../source/extending_koha.rst:332
 #, fuzzy
-msgid ":ref:`OPACUserJS`"
+msgid ":ref:`OPACUserJS <OPACUserJS-label>`"
 msgstr "OPACUserCSS"
 
-#: ../../source/extending_koha.rst:345
-msgid "Using Koha as a Content Management System (CMS)"
-msgstr "Utilizando Koha como un sistema de gestión de contenidos (CMS)"
-
-#: ../../source/extending_koha.rst:350
-msgid "Setup"
-msgstr "Configuración"
-
-#: ../../source/extending_koha.rst:352
-msgid ""
-"These are instructions for taking a default install of Koha and allowing it "
-"to function as a little content management system. This will allow a library "
-"to publish an arbitrary number of pages based on a template. This example "
-"uses the template for the main opac page, but you could just as well use any "
-"template you wish with a bit more editing. This may be appropriate if you "
-"have a small library, want to allow librarians to easily add pages, and do "
-"not want to support a complete CMS."
-msgstr ""
-"Estas son las instrucciones para que una instalación por defecto de Koha "
-"pueda funcionar como un pequeño sistema de gestión de contenidos. Esto "
-"permitirá a una biblioteca publicar un número arbitrario de páginas basadas "
-"en una plantilla. En este ejemplo se utiliza la plantilla para la página "
-"principal del OPAC, pero se puede utilizar también cualquier otra plantilla "
-"que se desee con un poco más de edición. Puede ser adecuado para una "
-"biblioteca pequeña que quiera que los bibliotecarios agreguen páginas "
-"fácilmente y no quieran instalar un CMS completo."
-
-#: ../../source/extending_koha.rst:360
-msgid ""
-"Copy /usr/share/koha/opac/cgi-bin/opac/opac-main.pl to /usr/share/koha/opac/"
-"cgi-bin/opac/pages.pl (in the same directory)"
-msgstr ""
-"Copiar /usr/share/koha/opac/cgi-bin/opac/opac-main.pl a /usr/share/koha/opac/"
-"cgi-bin/opac/pages.pl (en el mismo directorio)"
-
-#: ../../source/extending_koha.rst:363
-msgid "Edit pages.pl in an editor"
-msgstr "Editar pages.pl en un editor"
-
-#: ../../source/extending_koha.rst:365
-msgid "At approximately line 33 change this code:"
-msgstr "Aproximadamente en la línea 33 cambie este código:"
-
-#: ../../source/extending_koha.rst:371
-msgid "To this code:"
-msgstr "Por este código:"
-
-#: ../../source/extending_koha.rst:377
-msgid "At approximately line 62 after this code:"
-msgstr "Aproximadamente en la línea 62 después de este código:"
-
-#: ../../source/extending_koha.rst:388
-msgid "Add these lines:"
-msgstr "Agregar estas líneas:"
-
-#: ../../source/extending_koha.rst:396
-msgid ""
-"Note pages.pl file must have Webserver user execution permissions, you can "
-"use `chmod <http://en.wikipedia.org/wiki/Chmod>`__ command if you are "
-"actually logged in as such user:"
-msgstr ""
-"Dese cuenta que el archivo pages.pl debe tener permisos de ejecución del "
-"usuario Webserver, puede utilizar el comando `chmod <http://en.wikipedia.org/"
-"wiki/Chmod>`__ si usted esta actualmente conectado como tal usuario:"
-
-#: ../../source/extending_koha.rst:404
-#, fuzzy
-msgid ""
-"In the browser go to Home > Administration > System Preferences > Local Use "
-"and add a New Preference called \"page\\_test\""
-msgstr ""
-"Ir a: Más > Administración > Preferencias globales del sistema > Uso local"
-
-#: ../../source/extending_koha.rst:407
-msgid "Fill it out as so"
-msgstr "Llénela de esta forma"
-
-#: ../../source/extending_koha.rst:409
-msgid "Explanation: test page for pages tiny cms"
-msgstr "Explicación: página de prueba para las páginas del diminuto cms"
-
-#: ../../source/extending_koha.rst:411
-#, fuzzy
-msgid "Variable: page\\_test"
-msgstr "Variable: "
-
-#: ../../source/extending_koha.rst:413
-msgid "Value: Lorem ipsum"
-msgstr "Valor: Lorem ipsum"
-
-#: ../../source/extending_koha.rst:415
-msgid ""
-"Click the TextArea link (or enter \"TextArea\" into the input field below it)"
-msgstr ""
-"Haga clic en el enlace TextArea (o escriba \"TextArea\" en el campo de "
-"entrada por debajo de él)"
-
-#: ../../source/extending_koha.rst:418
-msgid "variable options (last field): 80\\|50"
-msgstr ""
-
-#: ../../source/extending_koha.rst:420
-msgid ""
-"In a browser go to http://youraddress/cgi-bin/koha/pages.pl?p=test The page "
-"should come up with the words \"Lorem ipsum\" in the main content area of "
-"the page. (replace \"youraddress\" with localhost, 127.0.0.1, or your domain "
-"name depending on how you have Apache set up.)"
-msgstr ""
-"En un navegador vaya a http://youraddress/cgi-bin/koha/pages.pl?p=test La "
-"página debería aparecer con las palabras \"Lorem ipsum\" en el área de "
-"contenido principal de la página. (Reemplace \"youraddress\" con localhost, "
-"127.0.0.1, o su nombre de dominio en función de cómo haya configurado "
-"Apache.)"
-
-#: ../../source/extending_koha.rst:426
-msgid ""
-"To add more pages simply create a system preference where the title begins "
-"with \"page\\_\" followed by any arbitrary letters. You can add any markup "
-"you want as the value of the field. Reference the new page by changing the "
-"value of the \"p\" parameter in the URL."
-msgstr ""
-
-#: ../../source/extending_koha.rst:431
-msgid ""
-"To learn more visit the Koha wiki page on this topic: http://wiki.koha-"
-"community.org/wiki/Koha_as_a_CMS"
-msgstr ""
-
-#: ../../source/extending_koha.rst:437
-msgid "Editing the pages template"
-msgstr "Editando las páginas plantilla (template)"
-
-#: ../../source/extending_koha.rst:439
-msgid ""
-"Copy /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/opac-main.tt "
-"to /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
-msgstr ""
-"Copiar /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/opac-main."
-"tt a /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
-
-#: ../../source/extending_koha.rst:444
-msgid ""
-"Edit /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
-msgstr ""
-"Editar /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
-
-#: ../../source/extending_koha.rst:447
-msgid "At approximately line 61, change this:"
-msgstr "Aproximadamente en la línea 61, cambie esto:"
-
-#: ../../source/extending_koha.rst:453
-msgid "To this:"
-msgstr "A esto:"
-
-#: ../../source/extending_koha.rst:459
-msgid ""
-"Remark: You may wish to disable your News block of these CMS style pages e."
-"g. when you do not want it displayed on the CMS style pages or where the "
-"News block is long enough that it actually makes the 'page\\_test' include "
-"scroll outside the default viewport dimensions. In that case, remove the "
-"following code from your pages.tt template."
-msgstr ""
-
-#: ../../source/extending_koha.rst:483
-msgid "Troubleshooting"
-msgstr "Solución de problemas"
-
-#: ../../source/extending_koha.rst:485
-#, fuzzy
-msgid ""
-"If you have problems check file permissions on pages.pl and pages.tt. They "
-"should have the same user and group as other Koha files like opac-main.pl."
-msgstr ""
-"If you have problems check file permissions on pages.pl and pages.tmpl. They "
-"should have the same user and group as other Koha files like opac-main.pl."
-
-#: ../../source/extending_koha.rst:492
-msgid "Bonus Points"
-msgstr "Puntos de Bonus"
-
-#: ../../source/extending_koha.rst:494
-msgid ""
-"Instead of using the address http://youraddress/cgi-bin/koha/pages.pl?p=test "
-"you can shorten it to http://youraddress/pages.pl?p=test Just open up /etc/"
-"koha/koha-httpd.conf and add the follow at about line 13:"
-msgstr ""
-"En vez de utilizar la dirección http://youraddress/cgi-bin/koha/pages.pl?"
-"p=test puede acortarla a http://youraddress/pages.pl?p=test solamente abra /"
-"etc/koha/koha-httpd.conf y agregue lo siguiente cerca de la línea 13:"
-
-#: ../../source/extending_koha.rst:503
-msgid "Then restart Apache."
-msgstr "A continuación, reinicie Apache."
-
-#: ../../source/extending_koha.rst:508
-msgid "Usage"
-msgstr "Utilización"
-
-#: ../../source/extending_koha.rst:510
-msgid ""
-"After setting up Koha as a CMS you can create new pages following these "
-"instructions:"
-msgstr ""
-"Después de configurar Koha como CMS puede crear nuevas páginas siguiendo "
-"estas instrucciones:"
-
-#: ../../source/extending_koha.rst:516
-msgid "Adding Pages"
-msgstr "Agregar páginas"
-
-#: ../../source/extending_koha.rst:518
-msgid "To add a new page you need to add a system preference under Local Use."
-msgstr ""
-"Para agregar una nueva página es necesario añadir una preferencia del "
-"sistema en Uso Local."
-
-#: ../../source/extending_koha.rst:520
-msgid ""
-"Get there: More > Administration > Global System Preferences > Local Use"
-msgstr ""
-"Ir a: Más > Administración > Preferencias globales del sistema > Uso local"
-
-#: ../../source/extending_koha.rst:523
-msgid "Click 'New Preference'"
-msgstr "Haga clic en 'Nueva preferencia'"
-
-#: ../../source/extending_koha.rst:525
-msgid "Enter in a description in the Explanation field"
-msgstr "Introduzca una descripción en el campo Explicación"
-
-#: ../../source/extending_koha.rst:527
-#, fuzzy
-msgid "Enter a value that starts with 'page\\_' in the Variable field"
-msgstr "Teclee en el campo Valor comenzando con HTML"
-
-#: ../../source/extending_koha.rst:529
-msgid "Enter starting HTML in the Value field"
-msgstr "Teclee en el campo Valor comenzando con HTML"
-
-#: ../../source/extending_koha.rst:531
-#, fuzzy
-msgid "|image1076|"
-msgstr "|image107|"
-
-#: ../../source/extending_koha.rst:533
-msgid "Set the Variable Type to Textarea"
-msgstr "Establezca el tipo de variable a Textarea"
-
-#: ../../source/extending_koha.rst:535
-msgid ""
-"Set the Variable options to something like 20\\|20 for 20 rows and 20 columns"
-msgstr ""
-
-#: ../../source/extending_koha.rst:538
-#, fuzzy
-msgid "|image1077|"
-msgstr "|image107|"
-
-#: ../../source/extending_koha.rst:543
-msgid "Viewing your page"
-msgstr "Viendo su página"
-
-#: ../../source/extending_koha.rst:545
-msgid ""
-"You can view your new page at http://YOUR-OPAC/cgi-bin/koha/pages.pl?"
-"p=PAGENAME where PAGENAME is the part you entered after 'page\\_' in the "
-"Variable field."
-msgstr ""
-
-#: ../../source/extending_koha.rst:551
-#, fuzzy
-msgid "**Example**"
-msgstr "Ejemplo"
-
-#: ../../source/extending_koha.rst:553
-msgid ""
-"This process can be used to create recommended reading lists within Koha. So "
-"once the code changes have been made per the instructions on 'Koha as a CMS' "
-"you go through the 'Adding a New Page' instructions above to great a page "
-"for 'Recommended Reading Lists'"
-msgstr ""
-"Este proceso puede ser usado para crear listas de lecturas recomendadas en "
-"Koha. Así cuando hemos configurado Koha para ser usado como CMS podemos ir a "
-"'Agregar una nueva página' para hacer una 'Listas de lecturas recomendadas'"
-
-#: ../../source/extending_koha.rst:558
-#, fuzzy
-msgid "|image1078|"
-msgstr "|image107|"
-
-#: ../../source/extending_koha.rst:560
-msgid ""
-"Next we need to create pages for our various classes (or categories). To do "
-"this, return to the 'Adding a New Page' section and create a preference for "
-"the first class."
-msgstr ""
-"Lo siguiente que necesitamos es crear páginas para nuestras diferentes "
-"clases (o categorías). Para ello, vuelva a la sección 'Agregar una nueva "
-"página' y cree una preferencia para la primera clase."
-
-#: ../../source/extending_koha.rst:564
-#, fuzzy
-msgid "|image1079|"
-msgstr "|image107|"
-
-#: ../../source/extending_koha.rst:566
-msgid ""
-"Next you'll want to link your first page to your new second page, go to the "
-"page\\_recommend preference and click 'Edit.' Now you want to edit the HTML "
-"to include a link to your newest page:"
-msgstr ""
-
-#: ../../source/extending_koha.rst:570
-#, fuzzy
-msgid "|image1080|"
-msgstr "|image108|"
-
-#: ../../source/extending_koha.rst:574
-#, fuzzy
-msgid "**Live Examples**"
-msgstr "Ejemplos en vivo"
-
-#: ../../source/extending_koha.rst:576
-msgid ""
-"The Crawford Library at Dallas Christian College is using this method for "
-"their recommended reading lists: http://opac.dallas.edu/"
-msgstr ""
-
-#: ../../source/extending_koha.rst:580
+#: ../../source/extending_koha.rst:344
 msgid "Koha search on your site"
 msgstr "Búsqueda Koha en su sitio"
 
-#: ../../source/extending_koha.rst:582
+#: ../../source/extending_koha.rst:346
 msgid ""
 "Often you'll want to add a Koha search box to your library website. To do "
 "so, just copy and paste the following code in to your library website and "
@@ -815,3 +498,245 @@ msgstr ""
 "la biblioteca. Para ello, basta con copiar y pegar el siguiente código en su "
 "sitio web de la biblioteca y actualizar la porción de SUCATALOGO con la URL "
 "de su catálogo y ya estará listo."
+
+#~ msgid "Using Koha as a Content Management System (CMS)"
+#~ msgstr "Utilizando Koha como un sistema de gestión de contenidos (CMS)"
+
+#~ msgid "Setup"
+#~ msgstr "Configuración"
+
+#~ msgid ""
+#~ "These are instructions for taking a default install of Koha and allowing "
+#~ "it to function as a little content management system. This will allow a "
+#~ "library to publish an arbitrary number of pages based on a template. This "
+#~ "example uses the template for the main opac page, but you could just as "
+#~ "well use any template you wish with a bit more editing. This may be "
+#~ "appropriate if you have a small library, want to allow librarians to "
+#~ "easily add pages, and do not want to support a complete CMS."
+#~ msgstr ""
+#~ "Estas son las instrucciones para que una instalación por defecto de Koha "
+#~ "pueda funcionar como un pequeño sistema de gestión de contenidos. Esto "
+#~ "permitirá a una biblioteca publicar un número arbitrario de páginas "
+#~ "basadas en una plantilla. En este ejemplo se utiliza la plantilla para la "
+#~ "página principal del OPAC, pero se puede utilizar también cualquier otra "
+#~ "plantilla que se desee con un poco más de edición. Puede ser adecuado "
+#~ "para una biblioteca pequeña que quiera que los bibliotecarios agreguen "
+#~ "páginas fácilmente y no quieran instalar un CMS completo."
+
+#~ msgid ""
+#~ "Copy /usr/share/koha/opac/cgi-bin/opac/opac-main.pl to /usr/share/koha/"
+#~ "opac/cgi-bin/opac/pages.pl (in the same directory)"
+#~ msgstr ""
+#~ "Copiar /usr/share/koha/opac/cgi-bin/opac/opac-main.pl a /usr/share/koha/"
+#~ "opac/cgi-bin/opac/pages.pl (en el mismo directorio)"
+
+#~ msgid "Edit pages.pl in an editor"
+#~ msgstr "Editar pages.pl en un editor"
+
+#~ msgid "At approximately line 33 change this code:"
+#~ msgstr "Aproximadamente en la línea 33 cambie este código:"
+
+#~ msgid "To this code:"
+#~ msgstr "Por este código:"
+
+#~ msgid "At approximately line 62 after this code:"
+#~ msgstr "Aproximadamente en la línea 62 después de este código:"
+
+#~ msgid "Add these lines:"
+#~ msgstr "Agregar estas líneas:"
+
+#~ msgid ""
+#~ "Note pages.pl file must have Webserver user execution permissions, you "
+#~ "can use `chmod <http://en.wikipedia.org/wiki/Chmod>`__ command if you are "
+#~ "actually logged in as such user:"
+#~ msgstr ""
+#~ "Dese cuenta que el archivo pages.pl debe tener permisos de ejecución del "
+#~ "usuario Webserver, puede utilizar el comando `chmod <http://en.wikipedia."
+#~ "org/wiki/Chmod>`__ si usted esta actualmente conectado como tal usuario:"
+
+#~ msgid ""
+#~ "In the browser go to Home > Administration > System Preferences > Local "
+#~ "Use and add a New Preference called \"page\\_test\""
+#~ msgstr ""
+#~ "En el navegador diríjase a Inicio &gt; Administración &gt; Preferencias "
+#~ "globales del sistema &gt; Uso local y agregue una Nueva Preferencia "
+#~ "llamada \"page\\_test\""
+
+#~ msgid "Fill it out as so"
+#~ msgstr "Llénela de esta forma"
+
+#~ msgid "Explanation: test page for pages tiny cms"
+#~ msgstr "Explicación: página de prueba para las páginas del diminuto cms"
+
+#~ msgid "Variable: page\\_test"
+#~ msgstr "Variable: page\\_test"
+
+#~ msgid "Value: Lorem ipsum"
+#~ msgstr "Valor: Lorem ipsum"
+
+#~ msgid ""
+#~ "Click the TextArea link (or enter \"TextArea\" into the input field below "
+#~ "it)"
+#~ msgstr ""
+#~ "Haga clic en el enlace TextArea (o escriba \"TextArea\" en el campo de "
+#~ "entrada por debajo de él)"
+
+#~ msgid ""
+#~ "In a browser go to http://youraddress/cgi-bin/koha/pages.pl?p=test The "
+#~ "page should come up with the words \"Lorem ipsum\" in the main content "
+#~ "area of the page. (replace \"youraddress\" with localhost, 127.0.0.1, or "
+#~ "your domain name depending on how you have Apache set up.)"
+#~ msgstr ""
+#~ "En un navegador vaya a http://youraddress/cgi-bin/koha/pages.pl?p=test La "
+#~ "página debería aparecer con las palabras \"Lorem ipsum\" en el área de "
+#~ "contenido principal de la página. (Reemplace \"youraddress\" con "
+#~ "localhost, 127.0.0.1, o su nombre de dominio en función de cómo haya "
+#~ "configurado Apache.)"
+
+#~ msgid "Editing the pages template"
+#~ msgstr "Editando las páginas plantilla (template)"
+
+#~ msgid ""
+#~ "Copy /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/opac-main."
+#~ "tt to /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
+#~ msgstr ""
+#~ "Copiar /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/opac-"
+#~ "main.tt a /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/"
+#~ "pages.tt"
+
+#~ msgid ""
+#~ "Edit /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
+#~ msgstr ""
+#~ "Editar /usr/share/koha/opac/htdocs/opac-tmpl/bootstrap/en/modules/pages.tt"
+
+#~ msgid "At approximately line 61, change this:"
+#~ msgstr "Aproximadamente en la línea 61, cambie esto:"
+
+#~ msgid "To this:"
+#~ msgstr "A esto:"
+
+#~ msgid "Troubleshooting"
+#~ msgstr "Solución de problemas"
+
+#, fuzzy
+#~ msgid ""
+#~ "If you have problems check file permissions on pages.pl and pages.tt. "
+#~ "They should have the same user and group as other Koha files like opac-"
+#~ "main.pl."
+#~ msgstr ""
+#~ "If you have problems check file permissions on pages.pl and pages.tmpl. "
+#~ "They should have the same user and group as other Koha files like opac-"
+#~ "main.pl."
+
+#, fuzzy
+#~ msgid "Bonus points"
+#~ msgstr "Puntos de Bonus"
+
+#~ msgid ""
+#~ "Instead of using the address http://youraddress/cgi-bin/koha/pages.pl?"
+#~ "p=test you can shorten it to http://youraddress/pages.pl?p=test Just open "
+#~ "up /etc/koha/koha-httpd.conf and add the follow at about line 13:"
+#~ msgstr ""
+#~ "En vez de utilizar la dirección http://youraddress/cgi-bin/koha/pages.pl?"
+#~ "p=test puede acortarla a http://youraddress/pages.pl?p=test solamente "
+#~ "abra /etc/koha/koha-httpd.conf y agregue lo siguiente cerca de la línea "
+#~ "13:"
+
+#~ msgid "Then restart Apache."
+#~ msgstr "A continuación, reinicie Apache."
+
+#~ msgid "Usage"
+#~ msgstr "Utilización"
+
+#~ msgid ""
+#~ "After setting up Koha as a CMS you can create new pages following these "
+#~ "instructions:"
+#~ msgstr ""
+#~ "Después de configurar Koha como CMS puede crear nuevas páginas siguiendo "
+#~ "estas instrucciones:"
+
+#, fuzzy
+#~ msgid "Adding pages"
+#~ msgstr "Agregar páginas"
+
+#~ msgid ""
+#~ "To add a new page you need to add a system preference under Local Use."
+#~ msgstr ""
+#~ "Para agregar una nueva página es necesario añadir una preferencia del "
+#~ "sistema en Uso Local."
+
+#, fuzzy
+#~ msgid ""
+#~ "Get there: More > Administration > Global system preferences > Local use"
+#~ msgstr ""
+#~ "Ir a: Más > Administración > Preferencias globales del sistema > Uso local"
+
+#, fuzzy
+#~ msgid "Click 'New preference'"
+#~ msgstr "Haga clic en 'Nueva preferencia'"
+
+#~ msgid "Enter in a description in the Explanation field"
+#~ msgstr "Introduzca una descripción en el campo Explicación"
+
+#~ msgid "Enter a value that starts with 'page\\_' in the Variable field"
+#~ msgstr "Introduzca un valor que comience con 'page\\_' en el campo Variable"
+
+#~ msgid "Enter starting HTML in the Value field"
+#~ msgstr "Teclee en el campo Valor comenzando con HTML"
+
+#, fuzzy
+#~ msgid "|image1076|"
+#~ msgstr "|image1076|"
+
+#, fuzzy
+#~ msgid "Set the Variable type to Textarea"
+#~ msgstr "Establezca el tipo de variable a Textarea"
+
+#, fuzzy
+#~ msgid "|image1077|"
+#~ msgstr "|image1077|"
+
+#~ msgid "Viewing your page"
+#~ msgstr "Viendo su página"
+
+#, fuzzy
+#~ msgid "**Example**"
+#~ msgstr "Ejemplo"
+
+#, fuzzy
+#~ msgid ""
+#~ "This process can be used to create recommended reading lists within Koha. "
+#~ "So once the code changes have been made per the instructions on 'Koha as "
+#~ "a CMS' you go through the 'Adding a new page' instructions above to great "
+#~ "a page for 'Recommended reading lists'"
+#~ msgstr ""
+#~ "Este proceso puede ser usado para crear listas de lecturas recomendadas "
+#~ "en Koha. Así cuando hemos configurado Koha para ser usado como CMS "
+#~ "podemos ir a 'Agregar una nueva página' para hacer una 'Listas de "
+#~ "lecturas recomendadas'"
+
+#, fuzzy
+#~ msgid "|image1078|"
+#~ msgstr "|image1078|"
+
+#, fuzzy
+#~ msgid ""
+#~ "Next we need to create pages for our various classes (or categories). To "
+#~ "do this, return to the 'Adding a new page' section and create a "
+#~ "preference for the first class."
+#~ msgstr ""
+#~ "Lo siguiente que necesitamos es crear páginas para nuestras diferentes "
+#~ "clases (o categorías). Para ello, vuelva a la sección 'Agregar una nueva "
+#~ "página' y cree una preferencia para la primera clase."
+
+#, fuzzy
+#~ msgid "|image1079|"
+#~ msgstr "|image1079|"
+
+#, fuzzy
+#~ msgid "|image1080|"
+#~ msgstr "|image1080|"
+
+#, fuzzy
+#~ msgid "**Live examples**"
+#~ msgstr "Ejemplos en vivo"

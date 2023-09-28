@@ -1,0 +1,564 @@
+# Compendium of hi.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-17 04:23+0000\n"
+"Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1692246215.309121\n"
+"X-Pootle-Path: /hi/manual22.11/ILL_requests.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/ILL_requests.rst:6
+msgid "ILL requests / Interlibrary loans"
+msgstr "ILL अनुरोध / इंटरलाइब्रेरी ऋण"
+
+#: ../../source/ILL_requests.rst:8
+msgid ""
+"The ILL (Interlibrary loans) requests module adds the ability to request and "
+"manage loans or copies of material from external sources. Patrons can submit "
+"a request via the OPAC from the :ref:`your interlibrary loan requests <your-"
+"interlibrary-loan-requests-label>` tab of their account.  Library staff can "
+"then review and process those requests.  Alternatively staff can place "
+"requests themselves from the staff client."
+msgstr ""
+"ILL (इंटरलाइब्रेरी लोन) अनुरोध मॉड्यूल बाहरी स्रोतों से ऋण या सामग्री की प्रतियों का "
+"अनुरोध और प्रबंधन करने की क्षमता जोड़ता है। संरक्षक ओपेक के माध्यम से अपने खाते के <your-"
+"interlibrary-loan-requests-label>' टैब से एक अनुरोध सबमिट कर सकते हैं। वैकल्पिक रूप से "
+"कर्मचारी स्वयं स्टाफ क्लाइंट से अनुरोध कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:13
+msgid "Set up"
+msgstr "सेट अप"
+
+#: ../../source/ILL_requests.rst:15
+msgid ""
+"Before using the ILL requests module you will want to make sure that you "
+"have completed all of the set up."
+msgstr ""
+"ILLअनुरोध मॉड्यूल का उपयोग करने से पहले आप यह सुनिश्चित करना चाहेंगे कि आपने सभी सेट अप "
+"पूरा कर लिया है।"
+
+#: ../../source/ILL_requests.rst:17
+msgid ""
+"The ILL requests module can be configured for different types of requests "
+"and workflows known as backends. Currently available backends are documented "
+"on the Koha community wiki at https://wiki.koha-community.org/wiki/"
+"ILL_backends. You will need to configure at least one backend."
+msgstr ""
+"ILLअनुरोध मॉड्यूल बैकेंड के रूप में ज्ञात विभिन्न प्रकार के अनुरोधों और वर्कफ़्लोज़ के लिए "
+"कॉन्फ़िगर किया जा सकता है। वर्तमान में उपलब्ध बैकएंड कोहा समुदाय wiki पर https://wiki."
+"koha-community.org/wiki/ILL_backends. पर प्रलेखित हैं। आपको कम से कम एक बैकएंड को "
+"कॉन्फ़िगर करना होगा।"
+
+#: ../../source/ILL_requests.rst:19
+msgid ""
+"Next, set your :ref:`system preferences for interlibrary loans <interlibrary-"
+"loans-label>`."
+msgstr ""
+"अगला, अपना सेट करें :ref:`इंटरलाइब्रेरी लोन के लिए सिस्टम प्राथमिकताएँ <interlibrary-"
+"loans-label>`."
+
+#: ../../source/ILL_requests.rst:21
+msgid ""
+"Library staff responsible for ILL requests need the following permission set "
+"on their account: *ill: Create and modify Interlibrary loan requests*."
+msgstr ""
+"ILL अनुरोधों के लिए जिम्मेदार लाइब्रेरी स्टाफ को अपने खाते पर निम्नलिखित अनुमति की "
+"आवश्यकता होती है: * बीमार: ऋण अनुरोधों को बनाएं और संशोधित करें *।"
+
+#: ../../source/ILL_requests.rst:23
+msgid ""
+"The ILL requests module uses system defined statuses. You can add custom "
+"statuses to match your ILL workflow as ILLSTATUS :ref:`authorized values "
+"<authorized-values-label>`."
+msgstr ""
+"ILL अनुरोध मॉड्यूल सिस्टम परिभाषित स्टेटस का उपयोग करता है। आप ILLSTATUSAT के रूप में "
+"अपने ILL वर्कफ़्लो से मिलान करने के लिए कस्टम स्टेटस जोड़ सकते हैं: Ref: `अधिकृत मान "
+"<authorized-values-label>`।"
+
+#: ../../source/ILL_requests.rst:28
+msgid "ILL email notifications"
+msgstr "ILL ईमेल सूचनाएँ"
+
+#: ../../source/ILL_requests.rst:30
+msgid ""
+"Email notifications can be sent to ILL staff when a patron makes a request "
+"to modify or cancel an existing request.  The notice templates are "
+"ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address "
+"can be configured per library.  If this is not set the :ref:"
+"`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will "
+"be used."
+msgstr ""
+"ईमेल सूचनाएं ILL कर्मचारियों को भेजी जा सकती हैं जब एक संरक्षक किसी मौजूदा अनुरोध को "
+"संशोधित या रद्द करने का अनुरोध करता है.  नोटिस टेम्प्लेट हैं ILL_REQUEST_CANCEL और "
+"ILL_REQUEST_MODIFIED.  ILL कर्मचारी ईमेल पता प्रति लाइब्रेरी कॉन्फ़िगर किया जा सकता "
+"है.  यदि यह सेट नहीं किया गया है:  :ref:`ILLDefaultStaffEmail "
+"<ILLDefaultStaffEmail-label>` सिस्टम वरीयता का उपयोग किया जाएगा."
+
+#: ../../source/ILL_requests.rst:33
+msgid ""
+"Notifications can also be sent to patrons for requests that are either "
+"available for pick-up or are unavailable and have been canceled.  The notice "
+"templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications "
+"are enabled from the :ref:`patron categories <patron-categories-label>` "
+"default patron messaging preferences.  You can customize the notice text for "
+"these notices in :ref:`Notices & slips <notices-and-slips-label>` in the "
+"Tools module."
+msgstr ""
+"संरक्षकों को उन अनुरोधों के लिए भी सूचनाएं भेजी जा सकती हैं जो या तो पिकअप के लिए उपलब्ध "
+"हैं या अनुपलब्ध हैं और रद्द कर दिए गए हैं।  नोटिस टेम्प्लेट ILL_PICKUP_READY और "
+"ILL_REQUEST_UNAVAIL हैं।  सूचनाएं :ref:`संरक्षक श्रेणियों <patron-categories-label>` "
+"डिफ़ॉल्ट संरक्षक संदेश प्राथमिकताओं से सक्षम हैं।  आप टूल मॉड्यूल में इन नोटिसों के लिए नोटिस "
+"टेक्स्ट को :ref:`नोटिस और स्लिप <notices-and-slips-label>` में कस्टमाइज़ कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:39
+msgid "Create ILL requests"
+msgstr "ILL अनुरोध बनाएँ"
+
+#: ../../source/ILL_requests.rst:41
+msgid "*Get there:* More > ILL requests"
+msgstr "* वहां जाओ: * अधिक>ILL अनुरोध"
+
+#: ../../source/ILL_requests.rst:43
+msgid "|image1386|"
+msgstr "|image1386|"
+
+#: ../../source/ILL_requests.rst:45
+msgid "Choose ‘New ILL request’ and then Freeform."
+msgstr "'नया ILL अनुरोध' चुनें और फिर फ्रीफ़ॉर्म करें।"
+
+#: ../../source/ILL_requests.rst:48
+msgid "The images shown here are for the FreeFrom backend only."
+msgstr "यहां दिखाई गई छवियां केवल फ़्रीफ्रॉम बैकएंड के लिए हैं।"
+
+#: ../../source/ILL_requests.rst:50
+msgid "|image1387|"
+msgstr "|image1387|"
+
+#: ../../source/ILL_requests.rst:52
+msgid "Enter a Type: Book, Article, Journal, Other."
+msgstr "एक प्रकार दर्ज करें: पुस्तक, लेख, जर्नल, अन्य।"
+
+#: ../../source/ILL_requests.rst:54
+msgid ""
+"In the next two sections enter as much as information as you can including "
+"chapter/article/part if applicable."
+msgstr ""
+"अगले दो खंडों में उतनी ही जानकारी दर्ज करें जितनी आप अध्याय/लेख/भाग को लागू कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:56
+msgid "|image1388|"
+msgstr "|image1388|"
+
+#: ../../source/ILL_requests.rst:58
+msgid "Add custom fields, for example if you wished to add a note."
+msgstr "कस्टम फ़ील्ड जोड़ें, उदाहरण के लिए यदि आप एक नोट जोड़ना चाहते हैं।"
+
+#: ../../source/ILL_requests.rst:60
+msgid ""
+"Under the borrower options enter the library branch you would like the "
+"request to be sent to."
+msgstr "उधारकर्ता विकल्पों के तहत पुस्तकालय की शाखा में प्रवेश करें जिसे आप भेजना चाहते हैं।"
+
+#: ../../source/ILL_requests.rst:62
+msgid "Click on ‘Create’ and you will be shown a Request details summary page."
+msgstr "'निर्मित करें' पर क्लिक करें और आप एक अनुरोध का विवरण सारांश पृष्ठ दिखाया जाएगा।"
+
+#: ../../source/ILL_requests.rst:65
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` system preference and installed plugins for the staff interface you "
+"will be presented with search results.  The user can click on a link to a "
+"relevant resource if found or proceed with the ILL request.  If no results "
+"are found the ILL is completed in the usual way."
+msgstr ""
+"यदि आपने you को सक्षम किया है :ref:`ILLCheckAvailability "
+"<ILLCheckAvailability-label>` सिस्टम वरीयता और स्थापित इंटरफ़ेस के लिए आपके "
+"द्वारा प्रस्तुत किए गए स्टाफ इंटरफ़ेस के लिए प्लगइन्स। can यदि उपयोगकर्ता "
+"ILL अनुरोध के साथ पाया या आगे बढ़े तो एक प्रासंगिक संसाधन के लिंक पर क्लिक "
+"कर सकता है ।  यदि कोई परिणाम नहीं मिले तो ILL सामान्य तरीके से पूरा हो जाता "
+"है।"
+
+#: ../../source/ILL_requests.rst:69
+msgid ""
+"You can now process your request as explained in Managing ILL requests "
+"section or return to the list of ILL requests."
+msgstr ""
+"अब आप अपने अनुरोध को संसाधित कर सकते हैं जैसा कि ILL अनुरोध अनुभाग को प्रबंधित करने या "
+"ILL अनुरोधों की सूची में वापस करने के लिए समझाया गया है।"
+
+#: ../../source/ILL_requests.rst:75
+msgid "Viewing ILL requests"
+msgstr "ILL के अनुरोधों को देखना"
+
+#: ../../source/ILL_requests.rst:77
+msgid ""
+"From the main ILL requests screen you can view, filter and sort your ILL "
+"requests.  You can use the :ref:`ILLHiddenRequestStatuses "
+"<ILLHiddenRequestStatuses-label>` preference to hide completed statuses by "
+"default.  You can also click on the ‘List requests’ button at any time to "
+"return to this list."
+msgstr ""
+"मुख्य ILL अनुरोध स्क्रीन से आप अपने ILLअनुरोधों को देख सकते हैं, फ़िल्टर कर "
+"सकते हैं और सॉर्ट कर सकते हैं.  आप उपयोग कर सकते हैं :ref:`"
+"ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` डिफ़ॉल्ट रूप से "
+"पूर्ण स्थितियों को छिपाने की वरीयता.  आप इस सूची में लौटने के लिए किसी भी "
+"समय ’सूची अनुरोधों’ बटन पर भी क्लिक कर सकते हैं."
+
+#: ../../source/ILL_requests.rst:80
+msgid "|image1435|"
+msgstr "|image1435|"
+
+#: ../../source/ILL_requests.rst:82
+msgid ""
+"There is a large amount of data available in the Requests table so it is "
+"advisable to make use of :ref:`Table settings <column-settings-label>` "
+"section of the Administration module (table id: ill-requests) to view only "
+"the information you need. The first half of the table displays data related "
+"to the ILL item itself such as title, volume, page numbers."
+msgstr ""
+"अनुरोध तालिका में बड़ी मात्रा में डेटा उपलब्ध है, इसलिए यह सलाह दी जाती है कि देखने के लिए "
+"व्यवस्थापन मॉड्यूल के : ref:` तालिका सेटिंग्स <column-settings-label>` अनुभाग का "
+"उपयोग करें (तालिका आईडी: ill-requests) केवल वही जानकारी जो आपको चाहिए। तालिका "
+"का पहला भाग आईएलएल आइटम से संबंधित डेटा प्रदर्शित करता है जैसे शीर्षक, वॉल्यूम, पेज नंबर।"
+
+#: ../../source/ILL_requests.rst:88
+msgid "|image1436|"
+msgstr "|image1436|"
+
+#: ../../source/ILL_requests.rst:90
+msgid ""
+"The second half of the table displays data related to the request such as "
+"notes and comments."
+msgstr ""
+"तालिका का दूसरा भाग अनुरोध से संबंधित डेटा प्रदर्शित करता है जैसे नोट्स और टिप्पणियां।"
+
+#: ../../source/ILL_requests.rst:97
+msgid "Managing ILL requests"
+msgstr "ILL अनुरोधों का प्रबंधन"
+
+#: ../../source/ILL_requests.rst:99
+msgid ""
+"Click on the ‘Manage request’ button in the final column. Depending on the "
+"current status of the request you may see some or all of the following "
+"options:"
+msgstr ""
+"अंतिम कॉलम में ‘मैनेज रिक्वेस्ट’ बटन पर क्लिक करें। अनुरोध की वर्तमान स्थिति के आधार पर आप "
+"निम्नलिखित विकल्पों में से कुछ या सभी देख सकते हैं:"
+
+#: ../../source/ILL_requests.rst:102
+msgid "Edit request"
+msgstr "अनुरोध संपादित करें"
+
+#: ../../source/ILL_requests.rst:104
+msgid ""
+"you can edit the borrowernumber, biblionumber, branch and can add notes.  If "
+"you have added custom ILL statuses you can also edit these."
+msgstr ""
+"आप उधारकर्तासंख्या, biblioनंबर, शाखा को संपादित कर सकते हैं और नोट्स जोड़ सकते हैं।  यदि "
+"आपने कस्टम ILL स्टेटस जोड़े हैं तो आप इन्हें भी संपादित कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:106
+msgid "Confirm request"
+msgstr "अनुरोध की पुष्टि करें"
+
+#: ../../source/ILL_requests.rst:108
+msgid ""
+"place the request with a document supply service using a backend such as "
+"BLDSS."
+msgstr "बीएलडीएसएस जैसे बैकएंड का उपयोग करके दस्तावेज़ आपूर्ति सेवा के साथ अनुरोध रखें।"
+
+#: ../../source/ILL_requests.rst:109 ../../source/ILL_requests.rst:170
+msgid "Place request with partners"
+msgstr "भागीदारों के साथ अनुरोध रखें"
+
+#: ../../source/ILL_requests.rst:111
+msgid ""
+"place the request via email with a :ref:`partner library <place-request-with-"
+"partners-label>`"
+msgstr ""
+"अनुरोध को ईमेल के माध्यम से a: Ref: `साथी लाइब्रेरी में रखें <place-request-with-"
+"partners-label>`"
+
+#: ../../source/ILL_requests.rst:112
+msgid "Switch provider"
+msgstr "प्रदाता को स्विच करें"
+
+#: ../../source/ILL_requests.rst:114
+msgid "this allows you to move the request to a different provider (backend)."
+msgstr "यह आपको अनुरोध को एक अलग प्रदाता (बैकएंड) में स्थानांतरित करने की अनुमति देता है।"
+
+#: ../../source/ILL_requests.rst:115
+msgid "Delete"
+msgstr "मिटाना"
+
+#: ../../source/ILL_requests.rst:117
+msgid ""
+"fully delete the request. Details of deleted requests are not retained in "
+"Koha."
+msgstr "अनुरोध को पूरी तरह से हटा दें। हटाए गए अनुरोधों का विवरण कोह में बरकरार नहीं है।"
+
+#: ../../source/ILL_requests.rst:118
+msgid "Revert request"
+msgstr "अनुरोध वापस करें"
+
+#: ../../source/ILL_requests.rst:120
+msgid ""
+"following a status of ‘Requested’ or ‘Requested from partners’ library staff "
+"can cancel the request from the external source. The status reverts to ‘New’"
+msgstr ""
+"अनुरोधित ’या library भागीदारों की लाइब्रेरी कर्मचारियों से अनुरोध की स्थिति के बाद "
+"बाहरी स्रोत से अनुरोध को रद्द कर सकते हैं। स्थिति 'नई' के लिए बदल जाती है"
+
+#: ../../source/ILL_requests.rst:122
+msgid "Mark completed"
+msgstr "मार्क पूरा"
+
+#: ../../source/ILL_requests.rst:124
+msgid "used when the ILL request has been fulfilled."
+msgstr "उपयोग किया जाता है जब ILL अनुरोध पूरा हो गया है।"
+
+#: ../../source/ILL_requests.rst:125
+msgid "Edit item metadata"
+msgstr "मेटाडाटा आइटम संपादन"
+
+#: ../../source/ILL_requests.rst:127
+msgid ""
+"Dependent on the backend used for the request you may be able to edit, add "
+"or delete some or all of the request metadata.  For example, if the metadata "
+"has originated from a requester using the FreeForm backend this may need to "
+"be edited, whereas metadata from an external recognized source such as BLDSS "
+"should not."
+msgstr ""
+"अनुरोध के लिए उपयोग किए गए बैकएंड पर निर्भर आप कुछ या सभी अनुरोध मेटाडेटा को संपादित, "
+"जोड़ या हटा सकते हैं।  उदाहरण के लिए, यदि मेटाडेटा फ्रीफॉर्म बैकएंड का उपयोग करने वाले "
+"किसी अनुरोधकर्ता से उत्पन्न हुआ है, तो इसे संपादित करने की आवश्यकता हो सकती है, जबकि "
+"बाहरी मान्यता प्राप्त स्रोत जैसे बीएलडीएसएस से मेटाडेटा नहीं होना चाहिए।"
+
+#: ../../source/ILL_requests.rst:132
+msgid "Display supplier metadata"
+msgstr "प्रदायक मेटाडेटा प्रदर्शित करें"
+
+#: ../../source/ILL_requests.rst:134
+msgid ""
+"Displays any extra metadata that might have been provided by your ILL "
+"supplier that has not been included in the standard request fields."
+msgstr ""
+"किसी भी अतिरिक्त मेटाडेटा को प्रदर्शित करता है जो आपके ILL आपूर्तिकर्ता द्वारा प्रदान "
+"किया गया हो सकता है जो मानक अनुरोध क्षेत्रों में शामिल नहीं किया गया है।"
+
+#: ../../source/ILL_requests.rst:136
+msgid "ILL request log"
+msgstr "आईएलएल अनुरोध लॉग"
+
+#: ../../source/ILL_requests.rst:138
+msgid "Displays a history of changes made to the request."
+msgstr "अनुरोध में किए गए परिवर्तनों का इतिहास प्रदर्शित करता है।"
+
+#: ../../source/ILL_requests.rst:139
+msgid "Comments"
+msgstr "टिप्पणियाँ"
+
+#: ../../source/ILL_requests.rst:141
+msgid ""
+"It is possible to add comments to an ILL request and these can be used by "
+"ILL staff to keep track of work undertaken. Comments are read only and are "
+"stored in chronological order. They display the borrower details and date of "
+"the comment. If present, the number of comments is displayed in the List "
+"requests view."
+msgstr ""
+"एक ILL अनुरोध पर टिप्पणी जोड़ना संभव है और इन्हें ILL कर्मचारियों द्वारा काम के काम पर "
+"नज़र रखने के लिए उपयोग किया जा सकता है। टिप्पणियाँ केवल पढ़ी जाती हैं और कालानुक्रमिक "
+"क्रम में संग्रहीत की जाती हैं। वे उधारकर्ता विवरण और टिप्पणी की तारीख प्रदर्शित करते हैं। "
+"यदि मौजूद है, तो टिप्पणियों की संख्या सूची अनुरोधों के दृश्य में प्रदर्शित होती है।"
+
+#: ../../source/ILL_requests.rst:146
+msgid "Checkout"
+msgstr "चेकआउट"
+
+#: ../../source/ILL_requests.rst:148
+msgid ""
+"This option is only available if you have the :ref:`CirculateILL "
+"<CirculateILL-label>` preference enabled.  See the :ref:`Circulating ILL "
+"materials <circulating-ILL-material-label>` section."
+msgstr ""
+"यह विकल्प केवल तभी उपलब्ध है जब आपके पास :ref:`CirculateILL <CirculateILL-"
+"label>` वरीयता सक्षम हो।देखें : ref:` परिसंचारी ILL सामग्री <circulating-ILL-"
+"material-label>` खंड।"
+
+#: ../../source/ILL_requests.rst:153
+msgid "Request statuses"
+msgstr "अनुरोध की स्थिति"
+
+#: ../../source/ILL_requests.rst:155
+msgid "The full list of installed ILL statuses are:"
+msgstr "स्थापित ILL स्थितियों की पूरी सूची इस प्रकार है:"
+
+#: ../../source/ILL_requests.rst:157
+msgid "New request"
+msgstr "नया अनुरोध"
+
+#: ../../source/ILL_requests.rst:158
+msgid "Requested"
+msgstr "अनुरोध किया"
+
+#: ../../source/ILL_requests.rst:159
+msgid "Requested from partners"
+msgstr "भागीदारों से अनुरोध किया"
+
+#: ../../source/ILL_requests.rst:160
+msgid "Request reverted"
+msgstr "अनुरोध वापस लिया गया"
+
+#: ../../source/ILL_requests.rst:161
+msgid ""
+"Cancellation requested – a patron has requested cancellation from the OPAC."
+msgstr "अनुरोध रद्द - एक संरक्षक ने ओपेक से रद्द करने का अनुरोध किया है."
+
+#: ../../source/ILL_requests.rst:162
+msgid "Completed"
+msgstr "पूर्ण"
+
+#: ../../source/ILL_requests.rst:163
+msgid "Checked out"
+msgstr "चेकआउट"
+
+#: ../../source/ILL_requests.rst:164
+msgid "Returned to library"
+msgstr "पुस्तकालय में लौट आया"
+
+#: ../../source/ILL_requests.rst:172
+msgid ""
+"If you have a network of partner libraries which permit ILL requests you can "
+"manage this through Koha. First you need to create your partner library "
+"accounts:"
+msgstr ""
+"यदि आपके पास साझेदार पुस्तकालयों का एक नेटवर्क है जो ILL अनुरोधों की अनुमति देता है तो आप "
+"कोहा के माध्यम से इसे प्रबंधित कर सकते हैं. आपको अपने साथी पुस्तकालय खाते बनाने की आवश्यकता "
+"है:"
+
+#: ../../source/ILL_requests.rst:174
+msgid ""
+"You will need to set up a :ref:`patron category <patron-categories-label>` "
+"with the code ILLLIBS."
+msgstr ""
+"आपको कोड ILLLIBS के साथ एक : Ref: `संरक्षक श्रेणी <patron-categories-label>` सेट "
+"करना होगा।"
+
+#: ../../source/ILL_requests.rst:176
+msgid ""
+"You will need to create a patron account with this category for each partner "
+"library."
+msgstr ""
+"आपको प्रत्येक भागीदार लाइब्रेरी के लिए इस श्रेणी के साथ एक संरक्षक खाता बनाना होगा।"
+
+#: ../../source/ILL_requests.rst:178
+msgid ""
+"Each library must have an email address as this will be the mechanism for "
+"sending the inter-library loan request.  The notice template is "
+"ILL_PARTNER_REQ and the text can be customized from :ref:`Notices & slips "
+"<notices-and-slips-label>` in the Tools module."
+msgstr ""
+"प्रत्येक पुस्तकालय में एक ईमेल पता होना चाहिए क्योंकि यह अंतर-पुस्तकालय ऋण अनुरोध भेजने का "
+"तंत्र होगा।  नोटिस टेम्प्लेट ILL_PARTNER_REQ है और टेक्स्ट को टूल्स मॉड्यूल में :ref:`नोटिस "
+"और स्लिप <notices-and-slips-label>` से कस्टमाइज़ किया जा सकता है।"
+
+#: ../../source/ILL_requests.rst:181
+msgid ""
+"You can now use the 'Place request with partners' option when processing "
+"requests."
+msgstr ""
+"प्रसंस्करण अनुरोधों के दौरान आप 'पार्टनर के साथ प्लेस अनुरोध' विकल्प का उपयोग कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:184
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` preference enabled you can use plugins to search the catalogs of "
+"your partner libraries using Z39.50 prior to confirming the request with a "
+"partner."
+msgstr ""
+"यदि आपने :ref:`ILLCheckAvailability <ILLCheckAvailability-label>` वरीयता सक्"
+"षम को सक्षम किया है, तो आप किसी पार्टनर के साथ अनुरोध की पुष्टि करने से पहले "
+"Z39.50 का उपयोग करके अपने पार्टनर लाइब्रेरी के कैटलॉग को खोजने के लिए प्लगइन्"
+"स का उपयोग कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:190
+msgid "Circulating ILL materials"
+msgstr "ILL सामग्री का प्रसार"
+
+#: ../../source/ILL_requests.rst:192
+msgid ""
+"If you have enabled the :ref:`CirculateILL <CirculateILL-label>` preference "
+"you can checkout ILL items directly from the ILL request."
+msgstr ""
+"यदि आपने :ref:`CirculateILL <CirculateILL-label>` वरीयता को सक्षम कर दिया है"
+", तो आप ILL अनुरोध से सीधे ILL आइटम चेकआउट कर सकते हैं।"
+
+#: ../../source/ILL_requests.rst:194
+msgid ""
+"When you create a *Book* type request a brief catalog record is created "
+"automatically based on the Fast Add MARC framework. Once a request has a "
+"suitable status, a Checkout button is displayed on the Manage request "
+"toolbar. Clicking this will enable the user to check out the item either to "
+"the user who made the request or an in-house statistical patron."
+msgstr ""
+"जब आप एक *पुस्तक* प्रकार का अनुरोध बनाते हैं तो फास्ट ऐड मार्क फ्रेमवर्क के आधार पर एक "
+"संक्षिप्त कैटलॉग रिकॉर्ड अपने आप बन जाता है। एक बार अनुरोध की उपयुक्त स्थिति हो जाने पर, "
+"अनुरोध प्रबंधित करें टूलबार पर एक चेकआउट बटन प्रदर्शित होता है। इसे क्लिक करने से "
+"उपयोगकर्ता या तो अनुरोध करने वाले उपयोगकर्ता या इन-हाउस सांख्यिकीय संरक्षक को आइटम की "
+"जांच करने में सक्षम होगा।"
+
+#: ../../source/ILL_requests.rst:197
+msgid "To checkout an item:"
+msgstr "किसी आइटम की जांच करने के लिए:"
+
+#: ../../source/ILL_requests.rst:199
+msgid "Click on the Checkout button."
+msgstr "चेकआउट बटन पर क्लिक करें।"
+
+#: ../../source/ILL_requests.rst:201
+msgid ""
+"Select an item type when prompted.  An item is created automatically which "
+"is attached to the biblio record that was created for the request.  The "
+"barcode of the item is in the format ILL-requestid."
+msgstr ""
+"जब संकेत किया जाता है तो आइटम प्रकार का चयन करें। कोई आइटम स्वचालित रूप से बनाया जाता "
+"है जो अनुरोध के लिए बनाए गए biblio रिकॉर्ड से जुड़ा होता है। आइटम का बारकोड ILL-"
+"requestid प्रारूप में होता है।"
+
+#: ../../source/ILL_requests.rst:204
+msgid ""
+"Next, at the patron checkout screen select a due date.  If you do not select "
+"a due date the relevant circulation rule will be used to calculate the due "
+"date."
+msgstr ""
+"इसके बाद, संरक्षक चेकआउट स्क्रीन पर एक नियत तारीख का चयन करें।  यदि आप नियत तारीख का "
+"चयन नहीं करते हैं तो संबंधित संचलन नियम का उपयोग नियत तारीख की गणना के लिए किया "
+"जाएगा।"
+
+#: ../../source/ILL_requests.rst:207
+msgid ""
+"Once the item is checked out the status of the request is changed to "
+"'Checked out' and after it has been checked in the status updates to "
+"'Returned to library'."
+msgstr ""
+"एक बार आइटम की जाँच करने के बाद अनुरोध की स्थिति को 'चेक आउट' में बदल दिया जाता है और "
+"उसके बाद स्थिति अद्यतन में 'लाइब्रेरी में लौटाया' गया है।"
+
+#: ../../source/ILL_requests.rst:210
+msgid ""
+"Bibliographic records created as part of an ILL request will have an extra "
+"tab in the holdings table for that allows you to link back to the request in "
+"the ILL module."
+msgstr ""
+"ILL अनुरोध के हिस्से के रूप में बनाए गए ग्रंथ सूची रिकॉर्ड में आपके पास ILL मॉड्यूल में अनुरोध "
+"करने के लिए लिंक को जोड़ने की अनुमति देने वाली तालिका में एक अतिरिक्त टैब होगा।"

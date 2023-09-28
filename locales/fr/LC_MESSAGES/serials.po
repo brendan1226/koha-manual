@@ -1,279 +1,864 @@
 # Compendium of fr.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-fr\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:50-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-31 09:17+0000\n"
+"Last-Translator: Mathieu Saby <mathieu.saby@univ-rennes2.fr>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr/manual22.11/serials.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1693473436.278833\n"
 
-#: ../../source/serials.rst:4
+#: ../../source/serials.rst:6
 msgid "Serials"
 msgstr "Périodiques"
 
-#: ../../source/serials.rst:6
+#: ../../source/serials.rst:8
 msgid ""
-"Serials actions can be accessed by going to the More menu at the top of your "
-"screen and choosing Serials or by clicking Serials on the main Koha staff "
-"client page. The Serials module in Koha is used for keeping track of "
-"journals, newspapers and other items that come on a regular schedule. As "
-"with all modules, make sure you go through the related :ref:`Implementation "
-"Checklist <serials-configuration-label>` before using the Serials module."
+"Serials actions can be accessed by going to the 'More' menu at the top of "
+"your screen and choosing 'Serials' or by clicking 'Serials' on the main Koha "
+"staff interface page. The serials module in Koha is used for keeping track "
+"of journals, newspapers and other items that come on a regular schedule."
 msgstr ""
 "Le module de gestion des périodiques est accessible en choisissant "
-"Périodiques à partir du menu Plus en haut de l'écran. Il est également "
+"Périodiques à partir du menu 'Plus' en haut de l'écran. Il est également "
 "possible d'y accéder en cliquant sur le module Périodiques sur la page "
 "d'accueil de l'interface professionnelle de Koha. Le module Périodiques dans "
 "Koha est utilisé pour suivre la réception des magazines, journaux et tous "
-"autres documents arrivant de façon régulière. Comme pour tous les modules, "
-"assurez vous de consulter la :ref:`liste d'implémentation appropriée "
-"<serials-configuration-label>`avant d'utiliser le module Périodiques."
+"autres documents arrivant de façon régulière."
 
-#: ../../source/serials.rst:14
+#: ../../source/serials.rst:13
+msgid ""
+"As with all modules, make sure you go through the related :ref:"
+"`implementation checklist <serials-configuration-label>` and :ref:`system "
+"preferences<serials-system-preferences-label>` before using the serials "
+"module."
+msgstr ""
+"Comme pour tous les modules, assurez-vous d'avoir consulté la :ref:'liste de "
+"contrôle d'implémentation <serials-configuration-label>' et :"
+"ref:'préférences système <serials-system-preferences-label>' liées avant "
+"d'utiliser le module des périodiques."
+
+#: ../../source/serials.rst:18
 msgid "*Get there:* More > Serials"
-msgstr "*Aller à :* Plus &gt; Périodiques"
+msgstr "*Aller à :* Plus > Périodiques"
 
-#: ../../source/serials.rst:19
-msgid "Manage Serial Frequencies"
+#: ../../source/serials.rst:23
+msgid "Manage serial frequencies"
 msgstr "Gérer les périodicités des périodiques"
 
-#: ../../source/serials.rst:21
+#: ../../source/serials.rst:25
 msgid ""
 "Koha keeps a record of publication frequencies for easy management and "
 "duplication."
 msgstr ""
-"Koha conserve un enregistrement des fréquences de publication pour en "
-"faciliter l'utilisation et la duplication."
+"Koha conserve un enregistrement de la périodicité des publications pour "
+"faciliter leur gestion et leur duplication."
 
-#: ../../source/serials.rst:24
+#: ../../source/serials.rst:28
 msgid "*Get there:* More > Serials > Manage frequencies"
-msgstr "*Aller à :* Plus &gt; Périodiques &gt; Gestion des périodicités"
+msgstr "*Aller à :* Plus > Périodiques > Gestion des périodicités"
 
-#: ../../source/serials.rst:26
+#: ../../source/serials.rst:30
 msgid ""
-"From this page you can view all of the existing frequencies in your system"
+"From this page you can view all of the existing frequencies in your system."
 msgstr ""
-"Depuis cette page, vous pouvez voir toutes les périodicités qui existent "
-"dans votre système"
+"Sur cette page, vous pouvez voir toutes les périodicités qui existent dans "
+"votre système."
 
-#: ../../source/serials.rst:29
-msgid "|image738|"
-msgstr "|image738|"
+#: ../../source/serials.rst:32
+msgid "|frequencies|"
+msgstr "|frequencies|"
 
-#: ../../source/serials.rst:31
-msgid "and create new ones."
-msgstr "et en ajouter de nouvelles."
+#: ../../source/serials.rst:34
+msgid "You can edit, delete and create new ones."
+msgstr "Vous pouvez les modifier, en supprimer ou en ajouter de nouvelles."
 
-#: ../../source/serials.rst:33
-msgid "|image739|"
-msgstr "|image739|"
+#: ../../source/serials.rst:39
+msgid "Adding a frequency"
+msgstr "Ajouter une périodicité"
 
-#: ../../source/serials.rst:38
-msgid "Manage Serial Numbering Patterns"
+#: ../../source/serials.rst:41
+msgid "To add a new frequency, click on the 'New frequency' button."
+msgstr ""
+"Pour créer une nouvelle périodicité, cliquer sur le bouton 'Nouvelle "
+"périodicité'."
+
+#: ../../source/serials.rst:43
+msgid "|newfrequency|"
+msgstr "|newfrequency|"
+
+#: ../../source/serials.rst:45
+msgid ""
+"Description: this is the name that will appear in the drop-down menu when "
+"creating a new serial subscription; make sure it is descriptive"
+msgstr ""
+"Description : c'est le nom qui apparaîtra dans le menu déroulant lors de la "
+"création d'un nouvel abonnement; assurez-vous de sa pertinence"
+
+#: ../../source/serials.rst:48
+msgid ""
+"Unit: this is the unit used for counting the cycle of publication. Choose "
+"either none (for irregular frequencies), day, week, month, or year."
+msgstr ""
+"Unité : c'est l'unité utilisée pour mesurer le cycle de publication. "
+"Choisissez entre aucune (périodicité irrégulière), jour, semaine, mois ou "
+"année."
+
+#: ../../source/serials.rst:51
+msgid ""
+"Issues per unit: this is how many issues are published during the unit "
+"chosen above (this will usually be 1)."
+msgstr ""
+"Fascicules par unité : combien de fascicules seront publiés durant l'unité "
+"choisie au-dessus (en général, 1)."
+
+#: ../../source/serials.rst:54
+msgid ""
+"Units per issue: this is how many units must we count until the next issue "
+"is published."
+msgstr ""
+"Unités par fascicule : combien d'unités doit-on attendre avant la "
+"publication du prochain fascicule."
+
+#: ../../source/serials.rst:57 ../../source/serials.rst:159
+msgid ""
+"Display order: this is the display order in the drop-down menu when :ref:"
+"`creating a new subscription<add-a-subscription-label>` (you may want to put "
+"the most used frequencies at the top and the less frequent at the bottom; "
+"the top-most position is 0). Several frequencies can have the same display "
+"order value. If this is the case, they will appear in the order they were "
+"created."
+msgstr ""
+"Ordre d'affichage : c'est l'ordre dans lequel s'affichent les options du "
+"menu déroulant lors de la :ref:'création d'un nouvel abonnement <add-a-"
+"subscription-label>' (vous souhaiterez peut-être placer la périodicité la "
+"plus courante en tête et la plus rare en fin de liste; la première position "
+"est 0). Plusieurs périodicités peuvent avoir le même rang. Si c'est le cas, "
+"elles apparaîtront dans l'ordre de leur création."
+
+#: ../../source/serials.rst:66
+msgid ""
+"To understand 'issues per unit' versus 'units per issue' you can read it as "
+"'<*issues* per unit> issue(s) every <*units* per issues> <unit>'. For "
+"example, a biweekly frenquency (every two weeks) would be '1 issue every 2 "
+"weeks'. So 'issues per unit' would be 1 and 'units per issue' would be 2. "
+"See below for more examples."
+msgstr ""
+"Pour mieux saisir la différence entre 'fascicules par unité' et 'unités par "
+"fascicule', vous pouvez lire comme cela : '<*fascicules* par unité> "
+"fascicule(s) par <*unités* par fascicule> <unité>'. Par exemple, une "
+"périodicité bimensuelle (toutes les 2 semaines) serait '1 fascicule chaque 2 "
+"semaines'. Donc, 'fascicule par unité' serait 1 et 'unités par fascicule' "
+"serait 2. Voir ci dessous pour plus d'exemples."
+
+#: ../../source/serials.rst:72 ../../source/serials.rst:151
+#: ../../source/serials.rst:286
+msgid "**Examples**"
+msgstr "**Exemples**"
+
+#: ../../source/serials.rst:74
+msgid "Here are some examples for most common serial publication frequencies."
+msgstr "Voici quelques exemples des périodicités les plus usitées."
+
+#: ../../source/serials.rst:77
+msgid "Frequency"
+msgstr "Périodicité"
+
+#: ../../source/serials.rst:77
+msgid "Unit"
+msgstr "Unité"
+
+#: ../../source/serials.rst:77
+msgid "Issues per unit"
+msgstr "Fascicules par unité"
+
+#: ../../source/serials.rst:77
+msgid "Units per issue"
+msgstr "Unités par fascicule"
+
+#: ../../source/serials.rst:79
+msgid "Daily (\"1 issue every 1 day\")"
+msgstr "Quotidien (\"1 fascicule tous les 1 jour\")"
+
+#: ../../source/serials.rst:79
+msgid "Day"
+msgstr "Jour"
+
+#: ../../source/serials.rst:79 ../../source/serials.rst:81
+#: ../../source/serials.rst:83 ../../source/serials.rst:85
+#: ../../source/serials.rst:87 ../../source/serials.rst:89
+#: ../../source/serials.rst:91 ../../source/serials.rst:93
+#: ../../source/serials.rst:95 ../../source/serials.rst:97
+#: ../../source/serials.rst:99 ../../source/serials.rst:210
+#: ../../source/serials.rst:224 ../../source/serials.rst:248
+#: ../../source/serials.rst:297 ../../source/serials.rst:299
+#: ../../source/serials.rst:318 ../../source/serials.rst:320
+#: ../../source/serials.rst:322 ../../source/serials.rst:338
+#: ../../source/serials.rst:340 ../../source/serials.rst:358
+#: ../../source/serials.rst:360 ../../source/serials.rst:362
+msgid "1"
+msgstr "1"
+
+#: ../../source/serials.rst:81
+msgid "Three times per week (\"3 issues every 1 week\")"
+msgstr "Trois fois par semaine (\"3 fascicules toutes les 1 semaine\")"
+
+#: ../../source/serials.rst:81 ../../source/serials.rst:83
+#: ../../source/serials.rst:85 ../../source/serials.rst:87
+msgid "Week"
+msgstr "Semaine"
+
+#: ../../source/serials.rst:81 ../../source/serials.rst:93
+#: ../../source/serials.rst:214 ../../source/serials.rst:228
+#: ../../source/serials.rst:252 ../../source/serials.rst:344
+msgid "3"
+msgstr "3"
+
+#: ../../source/serials.rst:83
+msgid "Semiweekly (\"2 issues every 1 week\")"
+msgstr "Bihebdomadaire (\"2 fascicules toutes les 1 semaine\")"
+
+#: ../../source/serials.rst:83 ../../source/serials.rst:87
+#: ../../source/serials.rst:91 ../../source/serials.rst:99
+#: ../../source/serials.rst:212 ../../source/serials.rst:226
+#: ../../source/serials.rst:250
+msgid "2"
+msgstr "2"
+
+#: ../../source/serials.rst:85
+msgid "Weekly (\"1 issue every 1 week\")"
+msgstr "Hebdomadaire (\"1 fascicule toutes les 1 semaine\")"
+
+#: ../../source/serials.rst:87
+msgid "Biweekly (\"1 issue every 2 weeks\")"
+msgstr "Bimensuelle (\"1 fascicule toutes les 2 semaines\")"
+
+#: ../../source/serials.rst:89
+msgid "Monthly (\"1 issue every 1 month\")"
+msgstr "Mensuel (\"1 fascicule tous les 1 mois\")"
+
+#: ../../source/serials.rst:89 ../../source/serials.rst:91
+#: ../../source/serials.rst:93 ../../source/serials.rst:95
+#: ../../source/serials.rst:295
+msgid "Month"
+msgstr "Mois"
+
+#: ../../source/serials.rst:91
+msgid "Bimonthly (\"1 issue every 2 months\")"
+msgstr "Bimestriel (\"1 fascicule tous les 2 mois\")"
+
+#: ../../source/serials.rst:93
+msgid "Quarterly (\"1 issue every 3 months\")"
+msgstr "Trimestriel (\"1 fascicule tous les 3 mois\")"
+
+#: ../../source/serials.rst:95
+msgid "Semiannual (\"1 issue every 6 months\")"
+msgstr "Semestriel (\"1 fascicule tous les 6 mois\")"
+
+#: ../../source/serials.rst:95 ../../source/serials.rst:220
+#: ../../source/serials.rst:234
+msgid "6"
+msgstr "6"
+
+#: ../../source/serials.rst:97
+msgid "Annual (\"1 issue every 1 year\")"
+msgstr "Annuel (\"1 fascicule tous les 1 an\")"
+
+#: ../../source/serials.rst:97 ../../source/serials.rst:99
+#: ../../source/serials.rst:295 ../../source/serials.rst:336
+msgid "Year"
+msgstr "Année"
+
+#: ../../source/serials.rst:99
+msgid "Biennal (\"1 issue every 2 years\")"
+msgstr "Bisannuel (\"1 fascicule tous les 2 ans\")"
+
+#: ../../source/serials.rst:105
+msgid "Manage serial numbering patterns"
 msgstr "Gestion des modèles de numérotation des périodiques"
 
-#: ../../source/serials.rst:40
+#: ../../source/serials.rst:107
 msgid ""
-"Everytime you create a new numbering pattern in serials you can save it for "
-"later use. These patters are accessible via the Manage numbering patterns "
+"Every time you create a new numbering pattern in serials you can save it for "
+"later use. These patterns are accessible via the 'Manage numbering patterns' "
 "page."
 msgstr ""
 "Chaque fois que vous créez un nouveau modèle de numérotation pour les "
 "périodiques vous pouvez les sauvegarder pour une utilisation ultérieure. Ces "
 "modèles sont accessibles sur la page de Gestion des modèles de numérotation."
 
-#: ../../source/serials.rst:44
+#: ../../source/serials.rst:111
 msgid "*Get there:* More > Serials > Manage numbering patterns"
-msgstr ""
-"*Aller à :* Plus &gt; Périodiques &gt; Gestion des modèles de numérotation"
+msgstr "*Aller à :* Plus > Périodiques > Gestion des modèles de numérotation"
 
-#: ../../source/serials.rst:46
+#: ../../source/serials.rst:113
 msgid ""
 "This page will list for you the numbering patterns you have saved in the "
-"past as well as a few canned patterns."
+"past as well as a few basic patterns."
 msgstr ""
 "Cette page vous affichera les modèles de numérotation que vous avez "
-"enregistrés dans le passé, ainsi que quelques modèles en réserve."
+"enregistrés dans le passé, ainsi que quelques modèles de base."
 
-#: ../../source/serials.rst:49
-msgid "|image740|"
-msgstr "|image740|"
+#: ../../source/serials.rst:116
+msgid "|numpatterns|"
+msgstr "|numpatterns|"
 
-#: ../../source/serials.rst:51
-msgid "**Note**"
-msgstr "**Note**"
-
-#: ../../source/serials.rst:53
+#: ../../source/serials.rst:119
 msgid ""
-"If you have upgraded from a previous version of Koha you will see 'Backup "
-"patterns' listed for patterns used in version before Koha 3.14. This is how "
-"Koha saved your old numbering patterns. You can edit these to give them more "
-"meaningful names from here."
+"If you have upgraded from an old version of Koha (before 3.14) you will see "
+"'Backup patterns' listed for patterns. This is how Koha saved your old "
+"numbering patterns. You can edit these to give them more meaningful names "
+"from here."
 msgstr ""
 "Si vous avez effectué une migration d'une ancienne version de Koha à une "
-"récente, vous verrez \"Modèles sauvegardés\" qui concerne les modèles "
+"récente, vous verrez \"Modèles sauvegardés\" qui concernent les modèles "
 "utilisés dans les versions antérieures à 3.14. C'est là où Koha a sauvegardé "
 "tous les anciens modèles de numérotation. Vous pouvez les modifier ici en "
 "leur donnant des noms plus significatifs."
 
-#: ../../source/serials.rst:58
-msgid ""
-"It will also allow you to create a new numbering pattern without first "
-"adding a subscription. To add new new pattern click 'New numbering pattern' "
-"at the top of the list of patterns."
+#: ../../source/serials.rst:127
+msgid "Adding a numbering pattern"
+msgstr "Ajouter un modèle de numérotation"
+
+#: ../../source/serials.rst:129
+msgid "To add new new pattern click the 'New numbering pattern' button."
 msgstr ""
-"Cela vous permet aussi de créer un nouveau modèle de numérotation sans avoir "
-"à ajouter un abonnement. Pour ajouter de nouveaux modèles, cliquez sur "
-"\"Nouveau modèle de numérotation\" en haut de la liste."
+"Pour ajouter un nouveau modèle de numérotation, cliquer sur le bouton "
+"'Nouveau modèle de numérotation'."
 
-#: ../../source/serials.rst:62
-msgid "|image741|"
-msgstr "|image741|"
+#: ../../source/serials.rst:131
+msgid "|newnumpattern|"
+msgstr "|newnumpattern|"
 
-#: ../../source/serials.rst:67
-msgid "Custom Subscription Fields"
-msgstr "Zone personnalisée d'abonnement"
-
-#: ../../source/serials.rst:69
+#: ../../source/serials.rst:133
 msgid ""
-"This module will allow you to add custom fields to your serial subscriptions "
-"for reporting and searching."
+"Name: this is the name that will appear in the drop-down menu when :ref:"
+"`creating a new serial subscription<add-a-subscription-label>`; make sure it "
+"is descriptive."
 msgstr ""
-"Ce module vous permet d'ajouter des zones personnalisées á vos abonnements "
-"de périodique pour la recherche et les rapports."
+"Nom : c'est le nom qui apparaîtra dans le menu déroulant lors de :ref:'la "
+"création d'un nouvel abonnement<add-a-subscription-label>'; assurez-vous de "
+"sa pertinence."
 
-#: ../../source/serials.rst:72
-msgid "*Get there:* Serials > Add subscription fields"
-msgstr "*Aller à :* Périodiques &gt; Ajouter des champs dans les abonnements"
-
-#: ../../source/serials.rst:74
+#: ../../source/serials.rst:137
 msgid ""
-"To add custom fields simply click the 'Add subscription fields' link on the "
-"left of the Serial page and choose the 'New field' button"
+"Description: this is to further describe the numbering pattern; this does "
+"not appear when creating a new subscription, it only displays in the :ref:"
+"`numbering patterns table (see above)<manage-serial-numbering-patterns-"
+"label>`."
 msgstr ""
-"Pour ajouter des champs personnalisés, cliquez sur le lien \"Ajouter des "
-"champs dans les abonnements\" qui se trouve dans le menu de gauche de la "
-"page des Périodiques, puis choisissez le bouton \"Nouveaux champs\""
+"Description : voila un complément de description du modèle de numérotation; "
+"ce dernier n'apparaît pas lors de la création d'un nouvel abonnement mais "
+"s'affiche dans la :ref:'table des modèles de numérotation (voir ci-"
+"dessous)<manage-serial-numbering-patterns-label>'."
 
-#: ../../source/serials.rst:77
-msgid "|image1271|"
-msgstr "|image1271|"
-
-#: ../../source/serials.rst:79
+#: ../../source/serials.rst:141
 msgid ""
-"The form that appears will ask for either an authorized value or a marc "
-"field to populate the field with"
+"Numbering formula: this is what is used to create the number for each issue. "
+"You can use up to three variables {X}, {Y}, and {Z} (see below). Along with "
+"the variables, you can enter any text you want to have appear in the issue "
+"number. You must also include any spaces you want to see in the issue "
+"numbers. The text will stay the same for each issue and the variables will "
+"vary."
 msgstr ""
-"Dans le formulaire qui apparait, il faudra saisir soit une valeur autorisée "
-"soit une zone MARC pour remplir le champ"
+"Formule de numérotation : ceci est utilisé pour créer le numéro pour chaque "
+"fascicule. Vous pouvez utiliser jusqu'à 3 variables {X}, {Y}, et {Z} (voir "
+"ci-dessous). Autour de ces variables, vous pouvez saisir n'importe quel "
+"texte que vous souhaitez voit apparaître dans le numéro du fascicule. Vous "
+"pouvez aussi inclure les espaces que vous voulez dans ces numéros. Le texte "
+"sera le même pour chaque fascicule, les variables seules seront modifiées."
 
-#: ../../source/serials.rst:82
-msgid "|image1272|"
-msgstr "|image1272|"
+#: ../../source/serials.rst:149
+msgid "The variables must be in capital letters and between curly brackets."
+msgstr "Les variables doivent être en lettres capitales et entre accolades."
 
-#: ../../source/serials.rst:84
+#: ../../source/serials.rst:153
+msgid "Vol. {X} No {Y}"
+msgstr "Vol. {X} No {Y}"
+
+#: ../../source/serials.rst:155
+msgid "Issue {X}"
+msgstr "Fascicule {X}"
+
+#: ../../source/serials.rst:157
+msgid "{X} {Y}"
+msgstr "{X} {Y}"
+
+#: ../../source/serials.rst:166
+msgid "In the table, you need to enter the parameters for each variable."
+msgstr ""
+"Dans le tableau, vous devez saisir les paramètres pour chaque variable."
+
+#: ../../source/serials.rst:168
 msgid ""
-"For example you might want to track which department you're ordering for or "
-"the collection code for this serial"
+"Label: this is simply a name for the variable, it is not used anywhere else, "
+"but it helps identify what the variable is supposed to be."
 msgstr ""
-"Par exemple vous pouvez vouloir suivre pour quelle entité vous passez une "
-"commande ou le code collection du périodique"
+"Label : c'est tout simplement un nom pour la variable, il ne sera pas "
+"utilisé ailleurs mais il facilite la compréhension de ce à quoi la variable "
+"correspond."
 
-#: ../../source/serials.rst:87
-msgid "|image1273|"
-msgstr "|image1273|"
+#: ../../source/serials.rst:172
+msgid "Add: how many numbers or units are added to the variable."
+msgstr ""
 
-#: ../../source/serials.rst:89
+#: ../../source/serials.rst:174
 msgid ""
-"This data will then show when you are adding a subscriptionAdd field value"
+"Each: the numbers or units added to the variable are added each how many "
+"issues."
 msgstr ""
-"Ces données seront maintenant visibles quand vous ajouterez un abonnement"
 
-#: ../../source/serials.rst:92 ../../source/serials.rst:301
-msgid "|image1274|"
-msgstr "|image1274|"
-
-#: ../../source/serials.rst:94
-msgid "and when you view the subscription"
-msgstr "et quand vous consultez l'abonnement"
-
-#: ../../source/serials.rst:96
-msgid "|image1275|"
-msgstr "|image1275|"
-
-#: ../../source/serials.rst:98
+#: ../../source/serials.rst:177
 msgid ""
-"and when you search subscriptions (if you chose to make it 'searchable')"
+"Set back to: this is used for cyclic numbering; enter the starting number."
 msgstr ""
-"et lorsque vous recherchez des abonnements (si vous décidez de les rendre "
-"\"interrogeables\")"
+"Retourner à : ceci est utilisé pour la numérotation cyclique; saisir le "
+"numéro de départ."
 
-#: ../../source/serials.rst:101
-msgid "|image1276|"
-msgstr "|image1276|"
+#: ../../source/serials.rst:179
+msgid ""
+"When more than: this is used for cyclic numbering; enter the last number."
+msgstr ""
+"Quand supérieur à : ceci est utilisé pour la numérotation cyclique; saisir "
+"le dernier numéro."
 
-#: ../../source/serials.rst:106
-msgid "Add a subscription"
+#: ../../source/serials.rst:183
+msgid ""
+"When filling out these four parameter ('add', 'each', 'set back to' and "
+"'when more than'), work column by column and read it as a sentence: \"Add 1 "
+"Every 1 issue, set back to 1 when greater than 10\"."
+msgstr ""
+
+#: ../../source/serials.rst:187
+msgid ""
+"Formatting: this is used if, instead of numbers, you want words to appear in "
+"your issue number. You can choose"
+msgstr ""
+
+#: ../../source/serials.rst:190
+msgid "Name of day (Monday, Tuesday, Wednesday, etc.)"
+msgstr "Nom du jour (Lundi, Mardi, Mercredi, etc.)"
+
+#: ../../source/serials.rst:192
+msgid "Name of day (abbreviated) (Mon, Tue, Wed, etc.)"
+msgstr "Nom du jour (abrégé) (Lun, Mar, Mer, etc.)"
+
+#: ../../source/serials.rst:194
+msgid "Name of month (January, February, March, etc.)"
+msgstr "Nom du mois (Janvier, Février, Mars, etc.)"
+
+#: ../../source/serials.rst:196
+msgid "Name of month (abbreviated) (Jan, Feb, Mar, etc.)"
+msgstr "Nom du mois (abrégé) (Janvier, Février, Mars, etc.)"
+
+#: ../../source/serials.rst:198
+msgid "Name of season (Spring, Summer, Fall, Winter)"
+msgstr "Nom de la saison (Printemps, Été, Automne, Hiver)"
+
+#: ../../source/serials.rst:200
+msgid "Name of season (abbreviated) (Spr, Sum, Fal, Win)"
+msgstr "Nom de la saison (abrégé) (Prtps, Été, Aut, Hiv)"
+
+#: ../../source/serials.rst:204
+msgid ""
+"When filling out the table, you must always use numbers, even to represent "
+"names of days, months or seasons. Here are the equivalent for each"
+msgstr ""
+
+#: ../../source/serials.rst:208
+msgid "Days"
+msgstr "Jours"
+
+#: ../../source/serials.rst:208
+msgid "Sunday"
+msgstr "Dimanche"
+
+#: ../../source/serials.rst:208 ../../source/serials.rst:222
+#: ../../source/serials.rst:246 ../../source/serials.rst:301
+#: ../../source/serials.rst:322 ../../source/serials.rst:342
+#: ../../source/serials.rst:362
+msgid "0"
+msgstr "0"
+
+#: ../../source/serials.rst:210
+msgid "Monday"
+msgstr "Lundi"
+
+#: ../../source/serials.rst:212
+msgid "Tuesday"
+msgstr "Mardi"
+
+#: ../../source/serials.rst:214
+msgid "Wednesday"
+msgstr "Mercredi"
+
+#: ../../source/serials.rst:216
+msgid "Thursday"
+msgstr "Jeudi"
+
+#: ../../source/serials.rst:216 ../../source/serials.rst:230
+#: ../../source/serials.rst:340
+msgid "4"
+msgstr "4"
+
+#: ../../source/serials.rst:218
+msgid "Friday"
+msgstr "Vendredi"
+
+#: ../../source/serials.rst:218 ../../source/serials.rst:232
+msgid "5"
+msgstr "5"
+
+#: ../../source/serials.rst:220
+msgid "Saturday"
+msgstr "Samedi"
+
+#: ../../source/serials.rst:222
+msgid "Months"
+msgstr "Mois"
+
+#: ../../source/serials.rst:222
+msgid "January"
+msgstr "Janvier"
+
+#: ../../source/serials.rst:224
+msgid "February"
+msgstr "Février"
+
+#: ../../source/serials.rst:226
+msgid "March"
+msgstr "Mars"
+
+#: ../../source/serials.rst:228
+msgid "April"
+msgstr "Avril"
+
+#: ../../source/serials.rst:230
+msgid "May"
+msgstr "Mai"
+
+#: ../../source/serials.rst:232
+msgid "June"
+msgstr "Juin"
+
+#: ../../source/serials.rst:234
+msgid "July"
+msgstr "Juillet"
+
+#: ../../source/serials.rst:236
+msgid "August"
+msgstr "Août"
+
+#: ../../source/serials.rst:236
+msgid "7"
+msgstr "7"
+
+#: ../../source/serials.rst:238
+msgid "September"
+msgstr "Septembre"
+
+#: ../../source/serials.rst:238
+msgid "8"
+msgstr "8"
+
+#: ../../source/serials.rst:240
+msgid "October"
+msgstr "Octobre"
+
+#: ../../source/serials.rst:240
+msgid "9"
+msgstr "9"
+
+#: ../../source/serials.rst:242
+msgid "November"
+msgstr "Novembre"
+
+#: ../../source/serials.rst:242
+msgid "10"
+msgstr "10"
+
+#: ../../source/serials.rst:244
+msgid "December"
+msgstr "Décembre"
+
+#: ../../source/serials.rst:244 ../../source/serials.rst:303
+msgid "11"
+msgstr "11"
+
+#: ../../source/serials.rst:246
+msgid "Seasons"
+msgstr "Saisons"
+
+#: ../../source/serials.rst:246
+msgid "Spring"
+msgstr "Printemps"
+
+#: ../../source/serials.rst:248
+msgid "Summer"
+msgstr "Été"
+
+#: ../../source/serials.rst:250
+msgid "Fall"
+msgstr "Automne"
+
+#: ../../source/serials.rst:252
+msgid "Winter"
+msgstr "Hiver"
+
+#: ../../source/serials.rst:255
+msgid ""
+"Before you save your numbering pattern, you can test it to make sure it "
+"behaves as you intend."
+msgstr ""
+"Avant de sauvegarder votre modèle de numérotation, vous pouvez le tester "
+"afin de vous assurer qu'il produira ce que vous attendez."
+
+#: ../../source/serials.rst:258
+msgid "Frequency: choose a frequency that fits with your numbering pattern."
+msgstr ""
+"Périodicité : choisir la fréquence qui correspond à votre modèle de "
+"numérotation."
+
+#: ../../source/serials.rst:260
+msgid "First issue publication date: choose a date where your test will start."
+msgstr ""
+"Date de publication du premier fascicule : choisissez une date de départ "
+"pour votre test."
+
+#: ../../source/serials.rst:262
+msgid ""
+"Subscription length: enter a number of issues, weeks or months to test your "
+"numbering pattern; if the numbering pattern is cyclic, it is recommended to "
+"try at least two cycles to see the change in cycles and make sure it behaves "
+"correctly."
+msgstr ""
+"Durée de l'abonnement : saisissez le nombre de fascicules, semaines ou mois "
+"pour tester votre modèle de numérotation; si le modèle de numérotation suit "
+"un cycle, il est recommandé de tester au moins deux de ces cycles pour "
+"vérifier les changements et s'assurer que le modèle s'applique correctement."
+
+#: ../../source/serials.rst:267 ../../source/serials.rst:547
+msgid ""
+"Locale: if using names of days, months or season, you can choose the "
+"language in which these names will be displayed."
+msgstr ""
+"Paramètres régionaux : pour l'utilisation de jours, mois ou saison, vous "
+"pouvez choisir la langue d'affichage de ces noms."
+
+#: ../../source/serials.rst:272 ../../source/serials.rst:552
+msgid "Locale doesn't currently work well with season names."
+msgstr "Les paramètres régionaux ne gèrent pas très bien les noms des saisons."
+
+#: ../../source/serials.rst:274
+msgid "Next enter the parameters for your variables."
+msgstr "Ensuite, saisissez les valeurs de vos variables."
+
+#: ../../source/serials.rst:276 ../../source/serials.rst:558
+#, fuzzy
+msgid ""
+"Begins with: enter the first value for each variable, these should be the "
+"values of the issue entered in 'First issue publication date' above."
+msgstr ""
+"Commencez par le numéro du fascicule que vous avez en main, dont vous avez "
+"entré la date dans le champ 'Date de parution du premier fascicule'."
+
+#: ../../source/serials.rst:279 ../../source/serials.rst:561
+msgid ""
+"Inner counter: enter how many issues have already passed in the cycle, so "
+"that Koha can calculate when to cycle back."
+msgstr ""
+"Compteur interne : saisissez combien de fascicules sont déjà sortis ce "
+"cycle, afin que Koha puisse calculer quand repartir sur un nouveau cycle."
+
+#: ../../source/serials.rst:282
+msgid ""
+"Click 'Test pattern' to see the results. If the result is what you expected, "
+"you can save your numbering pattern. If the results does not match your "
+"expectations, go back and tweak the parameters and test again."
+msgstr ""
+"Cliquez sur 'Tester le modèle' pour voir les résultats. S'ils correspondent "
+"à votre attente, vous pouvez sauvegarder votre modèle de numérotation. Si "
+"les résultats ne correspondent pas aux attentes, revenez en arrière et "
+"modifiez vos paramètres avant d'essayer à nouveau."
+
+#: ../../source/serials.rst:288
+msgid "Month and year for monthly serials"
+msgstr "Mois et année pour les mensuels"
+
+#: ../../source/serials.rst:290 ../../source/serials.rst:331
+msgid "Numbering formula: {X} {Y}"
+msgstr "Formule de numérotation : {X} {Y}"
+
+#: ../../source/serials.rst:293 ../../source/serials.rst:314
+#: ../../source/serials.rst:334 ../../source/serials.rst:354
+msgid "X"
+msgstr "X"
+
+#: ../../source/serials.rst:293 ../../source/serials.rst:314
+#: ../../source/serials.rst:334 ../../source/serials.rst:354
+msgid "Y"
+msgstr "Y"
+
+#: ../../source/serials.rst:293 ../../source/serials.rst:314
+#: ../../source/serials.rst:334 ../../source/serials.rst:354
+msgid "Z"
+msgstr "Z"
+
+#: ../../source/serials.rst:295 ../../source/serials.rst:316
+#: ../../source/serials.rst:336 ../../source/serials.rst:356
+msgid "Label"
+msgstr ""
+
+#: ../../source/serials.rst:297 ../../source/serials.rst:318
+#: ../../source/serials.rst:338 ../../source/serials.rst:358
+msgid "Add"
+msgstr "Ajouter"
+
+#: ../../source/serials.rst:299 ../../source/serials.rst:320
+#: ../../source/serials.rst:340 ../../source/serials.rst:360
+msgid "Every"
+msgstr "Chaque"
+
+#: ../../source/serials.rst:299 ../../source/serials.rst:320
+#: ../../source/serials.rst:324
+msgid "12"
+msgstr "12"
+
+#: ../../source/serials.rst:301 ../../source/serials.rst:322
+#: ../../source/serials.rst:342 ../../source/serials.rst:362
+msgid "Set back to"
+msgstr "Retourner à"
+
+#: ../../source/serials.rst:303 ../../source/serials.rst:324
+#: ../../source/serials.rst:344 ../../source/serials.rst:364
+msgid "When more than"
+msgstr "Quand supérieur à"
+
+#: ../../source/serials.rst:303 ../../source/serials.rst:324
+#: ../../source/serials.rst:344 ../../source/serials.rst:364
+msgid "99999"
+msgstr "99999"
+
+#: ../../source/serials.rst:305 ../../source/serials.rst:326
+#: ../../source/serials.rst:346 ../../source/serials.rst:366
+msgid "Formatting"
+msgstr ""
+
+#: ../../source/serials.rst:305
+msgid "Name of month"
+msgstr "Nom du mois"
+
+#: ../../source/serials.rst:309
+msgid "Volume and number for monthly serials"
+msgstr "Volume et numéro pour les mensuels"
+
+#: ../../source/serials.rst:311 ../../source/serials.rst:351
+msgid "Numbering formula: Vol.{X} No.{Y}"
+msgstr "Formule de numérotation : Vol.{X} No.{Y}"
+
+#: ../../source/serials.rst:316 ../../source/serials.rst:356
+msgid "Volume"
+msgstr "Volume"
+
+#: ../../source/serials.rst:316 ../../source/serials.rst:356
+msgid "Number"
+msgstr "Numéro"
+
+#: ../../source/serials.rst:329
+msgid "Season and year for quarterly serials"
+msgstr "Saison et année pour les trimestriels"
+
+#: ../../source/serials.rst:336
+msgid "Season"
+msgstr "Saison"
+
+#: ../../source/serials.rst:346
+msgid "Name of season"
+msgstr "Nom de la saison"
+
+#: ../../source/serials.rst:349
+msgid "Volume and number for weekly serials"
+msgstr "Volume et numéro pour les hebdomadaires"
+
+#: ../../source/serials.rst:360 ../../source/serials.rst:364
+msgid "52"
+msgstr "52"
+
+#: ../../source/serials.rst:371
+#, fuzzy
+msgid ""
+"`Find more numbering patterns on Koha's wiki <https://wiki.koha-community."
+"org/wiki/Serial_Pattern_Library>`__."
+msgstr ""
+"Cliquez sur \"Enregistrer abonnement\" pour sauvegarder les informations "
+"saisies. `Voir des exemples de périodiques dans la Bibliothèque de Modèle de "
+"Périodiques sur le wiki <https://wiki.koha-community.org/wiki/"
+"Serial_Pattern_Library>`__."
+
+#: ../../source/serials.rst:377
+msgid "Adding a subscription"
 msgstr "Ajouter un abonnement"
 
-#: ../../source/serials.rst:108
+#: ../../source/serials.rst:379
 msgid ""
 "Subscriptions can be added by clicking the 'New' button on any bibliographic "
-"record"
+"record and choosing 'New subscription'"
 msgstr ""
-"Vous pouvez ajouter des abonnements en cliquant sur le bouton \"Nouveau\" "
-"depuis n'importe quelle notice bibliographique"
+"Vous pouvez ajouter des abonnements en cliquant sur le bouton 'Ajouter' "
+"depuis n'importe quelle notice bibliographique et choisissant 'Nouvel "
+"abonnement'"
 
-#: ../../source/serials.rst:111
-msgid "|image742|"
-msgstr "|image742|"
+#: ../../source/serials.rst:382
+msgid "|newsubfromrecord|"
+msgstr "|newsubfromrecord|"
 
-#: ../../source/serials.rst:113
-msgid "Or by visiting the Serials module and clicking 'New Subscription'"
+#: ../../source/serials.rst:384
+msgid "Or click the 'New subscription' button in the serials module"
 msgstr ""
-"Ou en allant sur le module Périodiques et en cliquant sur \"Nouvel abonnement"
-"\""
 
-#: ../../source/serials.rst:115
-msgid "|image743|"
-msgstr "|image743|"
+#: ../../source/serials.rst:386 ../../source/serials.rst:835
+msgid "|serialsmodule|"
+msgstr "|serialsmodule|"
 
-#: ../../source/serials.rst:117
+#: ../../source/serials.rst:388
+#, fuzzy
 msgid ""
 "If you are entering a new subscription from the Serials module you will be "
 "presented with a blank form (if creating new from a bibliographic record the "
-"form will include the bib info)."
+"form will include the record number info)."
 msgstr ""
 "Si vous ajoutez un abonnement à partir du module Périodiques, vous arriverez "
 "sur un formulaire vide (prérempli en cas d'abonnement créé à partir d'une "
 "notice bibliographique existante)."
 
-#: ../../source/serials.rst:121
-msgid "|image744|"
-msgstr "|image744|"
+#: ../../source/serials.rst:392
+msgid "|addsub|"
+msgstr "|addsub|"
 
-#: ../../source/serials.rst:123
-msgid "'Librarian' field will show the logged in librarian's username"
-msgstr "'Bibliothécaire' affiche l'identifiant du bibliothécaire connecté."
-
-#: ../../source/serials.rst:125
+#: ../../source/serials.rst:394
 msgid ""
-"'Vendor' can be found by either searching vendors entered via the "
-"`Acquisitions module <#acqmodule>`__ or entering the vendor ID number"
+"Vendor: can be found by either searching vendors entered via the :ref:"
+"`Acquisitions module <acquisitions-label>` or manually entering the vendor "
+"ID number"
 msgstr ""
-"\"Fournisseur\" peut être trouvé soit en cherchant les fournisseurs saisis "
-"via le `module Acquisitions <#acqmodule>`__soit en entrant directement "
-"l'identifiant du fournisseur"
+"Fournisseur : peut être trouvé soit en cherchant les fournisseurs saisis via "
+"le :ref:`module Acquisitions <acquisitions-label>' soit en entrant "
+"directement l'identifiant du fournisseur"
 
-#: ../../source/serials.rst:128
+#: ../../source/serials.rst:398
 msgid "Vendor information is not required"
 msgstr "L'information sur le fournisseur n'est pas requise."
 
-#: ../../source/serials.rst:130
+#: ../../source/serials.rst:400
 msgid ""
 "In order to claim missing and late issues you need to enter vendor "
 "information"
@@ -281,73 +866,105 @@ msgstr ""
 "Pour réclamer les fascicules manquants ou en retard, vous devez entrer les "
 "informations sur le fournisseur."
 
-#: ../../source/serials.rst:133
-msgid "|image745|"
-msgstr "|image745|"
+#: ../../source/serials.rst:403
+msgid "|vendorwarning|"
+msgstr "|vendorwarning|"
 
-#: ../../source/serials.rst:135
-msgid "'Biblio' is the MARC record you'd like to link this subscription to"
+#: ../../source/serials.rst:405
+#, fuzzy
+msgid ""
+"Record: the biblionumber of the MARC record you'd like to link this "
+"subscription to"
 msgstr ""
 "'Biblio' est la notice MARC à laquelle vous souhaitez lier cet abonnement"
 
-#: ../../source/serials.rst:137
+#: ../../source/serials.rst:408
+msgid ""
+"If you created a new subscription from a bibliographic record, the "
+"biblionumber and the title will already be filled in"
+msgstr ""
+
+#: ../../source/serials.rst:411
+msgid ""
+"You can search for an existing record by clicking on the 'Search for record' "
+"link below the boxes"
+msgstr ""
+
+#: ../../source/serials.rst:414
+msgid ""
+"If there is no existing bibliographic record for this subscription, you can "
+"create one by clicking on the 'Create record' link below the boxes"
+msgstr ""
+
+#: ../../source/serials.rst:417
+msgid ""
+"You can also manually enter the biblionumber for a record in the first box"
+msgstr ""
+
+#: ../../source/serials.rst:420
 #, fuzzy
 msgid ""
-"This can be done by searching for an existing record by clicking on the "
-"'Search for Biblio' link below the boxes or by entering the bib number for a "
-"record in the first box. Only if you search will the field between the "
-"parenthesis be filled in."
-msgstr ""
-"Cela peut être réalisé en cherchant une notice : vous cliquez sur Rechercher "
-"la notice sous la boîte de saisie ; ou bien en entrant directement le numéro "
-"d'une notice."
-
-#: ../../source/serials.rst:142
-msgid ""
-"Next you can choose whether a new item is created when receiving an issue "
-"(if you barcode issues you'll want to create an item at this time)"
+"Next you can choose whether a new item is created when receiving an issue"
 msgstr ""
 "Vous pouvez ensuite choisir si un nouvel exemplaire est créé lorsque vous "
 "bulletinez un fascicule (si vous scannez le code à barres des fascicules, "
 "vous créerez un exemplaire cette fois)"
 
-#: ../../source/serials.rst:146
+#: ../../source/serials.rst:425
 msgid ""
-"In order to determine how to handle irregularities in your subscription "
-"answer 'When there is an irregular issue', if the numbers are always "
-"sequential you'll want to pick 'Keep issue number'"
+"If you add barcodes to issues or if your circulate them, choose to create an "
+"item upon reception"
+msgstr ""
+
+#: ../../source/serials.rst:428
+#, fuzzy
+msgid ""
+"When there is an irregular issue: choose how to handle irregularities in "
+"your subscription, by either skipping the issue number or keeping the issue "
+"number"
 msgstr ""
 "Pour déterminer comment traiter des irrégularités dans votre abonnement "
 "répondez \"Lors d'une publication irrégulière\", si les numéros sont "
 "toujours séquentiels vous voudrez choisir '\"Garder le numéro de publication"
 "\""
 
-#: ../../source/serials.rst:150
+#: ../../source/serials.rst:434
+msgid "If the numbers are always sequential, choose 'Keep issue number'"
+msgstr ""
+
+#: ../../source/serials.rst:436
+#, fuzzy
 msgid ""
-"Checking the 'Manual history' box will allow you to enter serials outside "
-"the prediction pattern once the subscription is saved by going to the "
-"'Planning' tab on the subscription detail page."
+"Manual history: if checked, you will be able to enter serials outside the "
+"prediction pattern once the subscription is saved. For example, 'The library "
+"has issues from June 1974 to December 1996'. To do so, go to the 'Planning' "
+"tab on the subscription detail page once the subscription is saved and click "
+"'Edit history'."
 msgstr ""
 "En cochant la case 'Historique manuel', vous pourrez saisir les périodiques "
 "ne se conformant pas au prévisionnel de bulletinage, ceci une fois que "
 "l'abonnement est enregistré en allant sur l'onglet 'Calendrier' de la page "
 "de détails de l'abonnement."
 
-#: ../../source/serials.rst:154
-msgid "|image1277|"
-msgstr "|image1277|"
+#: ../../source/serials.rst:442
+msgid "|subscriptionplanning|"
+msgstr "|subscriptionplanning|"
 
-#: ../../source/serials.rst:156
-msgid "'Call Number' is for your item's call number or call number prefix"
+#: ../../source/serials.rst:444
+#, fuzzy
+msgid ""
+"Call number: your item's call number or call number prefix, this will be "
+"copied to items if they are created upon receiving."
 msgstr ""
 "'Numéro de cote' fait référence au numéro de cote de l'exemplaire ou au "
 "préfixe de la cote"
 
-#: ../../source/serials.rst:158
-msgid "'Library' is the branch that owns this subscription."
+#: ../../source/serials.rst:447
+#, fuzzy
+msgid "Library: the branch that owns this subscription."
 msgstr "\"Site\" est le site qui possède cet abonnement."
 
-#: ../../source/serials.rst:160
+#: ../../source/serials.rst:449
 msgid ""
 "If more than one library subscribes to this serial you will need to create a "
 "subscription for each library"
@@ -355,87 +972,144 @@ msgstr ""
 "Si plus d'un site à un abonnement à ce périodique, il faut créer un "
 "abonnement par site."
 
-#: ../../source/serials.rst:163
+#: ../../source/serials.rst:452
+#, fuzzy
 msgid ""
-"This can be done easily by using the 'Edit as New (Duplicate)' option found "
+"This can be done easily by using the 'Edit as new (duplicate)' option found "
 "on the subscription information page and changing only the 'Library' field"
 msgstr ""
 "Cela peut être réalisé facilement en utilisant l'option 'Modifier' > "
 "'Dupliquer' sur la page d'information de l'abonnement, puis en ne changeant "
 "que le contenu du champ 'Site'."
 
-#: ../../source/serials.rst:167
-msgid "|image746|"
-msgstr "|image746|"
+#: ../../source/serials.rst:456
+msgid "|newasduplicate|"
+msgstr "|newasduplicate|"
 
-#: ../../source/serials.rst:169
+#: ../../source/serials.rst:458
+#, fuzzy
 msgid ""
-"Use the 'Public Note' for any notes you would like to appear in the OPAC for "
-"the patrons"
+"Public note: any notes you would like to appear in the OPAC for the patrons"
 msgstr ""
 "Utilisez Note OPAC pour toute information que vous voulez montrer au public "
 "à l'OPAC."
 
-#: ../../source/serials.rst:172
+#: ../../source/serials.rst:460
+#, fuzzy
 msgid ""
-"'Nonpublic Note' should be used for notes that are only visible to the "
-"librarians via the staff client"
+"Nonpublic note: should be used for notes that are only visible to staff "
+"members via the staff interface"
 msgstr ""
 "'Note privée' est utilisée pour les notes qui sont montrées uniquement aux "
 "bibliothécaires dans l'interface professionnelle."
 
-#: ../../source/serials.rst:175
+#: ../../source/serials.rst:463
 msgid ""
-"The 'Patron notification' option lets you pick a notice to send to patrons "
-"who subscribe to updates on this serial via the OPAC."
+"Patron notification: you can pick a notice to send to patrons who subscribe "
+"to updates on this serial via the OPAC."
 msgstr ""
-"L'option \"Notifications de l'adhérent\" vous permet de définir une "
+"L'option \"Notifications des adhérents\" vous permet de définir une "
 "notification à envoyer aux adhérents qui y ont souscrit via l'OPAC, pour les "
 "avertir de la parution des nouveaux fascicules de périodiques."
 
-#: ../../source/serials.rst:178
+#: ../../source/serials.rst:466
+#, fuzzy
 msgid ""
-"For this option to appear you need to make sure that you have a Routing List "
-"notice set up in the :ref:`Notices Tool <notices-&-slips-label>`"
+"For this option to appear you need to make sure that you have a 'Serials "
+"(new issue)'-type notice set up in the :ref:`'Notices and slips' tool "
+"<notices-and-slips-label>`"
 msgstr ""
 "Pour que cette option apparaisse, vous devez vous assurer d'avoir défini une "
 "notification \"Liste de routage\" dans :ref:`l'outil de gestion des "
 "notifications <notices-&-slips-label>`"
 
-#: ../../source/serials.rst:181
-msgid "'Location' is for the shelving location"
-msgstr "'Localisation', valeur de la localisation à la bibliothèque"
-
-#: ../../source/serials.rst:183
+#: ../../source/serials.rst:470
 msgid ""
-"The 'Grace period' is the number of days before an issue is automatically "
-"moved from 'Expected' status to 'Waiting' and how many days before an issue "
-"is automatically moved from 'Waiting' status to 'Late'"
+"Location: the shelving location, this will be copied to items if they are "
+"created upon receiving."
 msgstr ""
-"La 'Période de grâce' définit le nombre de jours au bout desquels le statut "
-"d'un fascicule passe automatiquement de 'Attendu' à 'En attente', puis de "
-"'En attente' à 'En retard'"
 
-#: ../../source/serials.rst:188
+#: ../../source/serials.rst:473
 msgid ""
-"The Staff and OPAC Display options allow you to control how many issues "
-"appear by default on bibliographic records in the Staff Client and the OPAC"
+"Item type: if creating items upon reception, choose the item type of the "
+"items created."
 msgstr ""
-"Les options d'affichage OPAC et Bibliothécaires permettent de contrôler "
-"combien de fascicules apparaissent par défaut avec les notices "
-"bibliographiques à l'OPAC et dans l'interface professionnelle"
 
-#: ../../source/serials.rst:192
+#: ../../source/serials.rst:476
 msgid ""
-"If no values are entered in these fields, they will use the :ref:"
-"`OPACSerialIssueDisplayCount` and :ref:`StaffSerialIssueDisplayCount` system "
-"preference values"
+"Item type for older issues: if creating items upon reception, choose the "
+"item type that will be assigned to previous issues when receiving new "
+"issues. This will only appear only if the :ref:`makePreviousSerialAvailable "
+"<makePreviousSerialAvailable-label>` is enabled."
 msgstr ""
-"S'il n'y a aucune valeur dans ces champs, les valeurs définies dans les "
-"préférences systèmes :ref:`OPACSerialIssueDisplayCount` et :ref:"
-"`StaffSerialIssueDisplayCount` seront utilisées"
+"Type de document des anciens numéros : s'il y a création d'exemplaires à la "
+"réception, choisissez le type de document qui sera affecté aux numéros "
+"précédents lors de la réception de nouveaux numéros. Ceci ne s'affichera que "
+"si :ref:`makePreviousSerialAvailable <makePreviousSerialAvailable-label>` "
+"est activée."
 
-#: ../../source/serials.rst:197
+#: ../../source/serials.rst:481
+msgid ""
+"Grace period: the number of days before an issue is automatically moved from "
+"'Expected' status to 'Late'. This mechanism requires that the :ref:"
+"`SerialsUpdate.pl cron job <cron-serials-update-label>` is set up to run "
+"regularly."
+msgstr ""
+"Période de grâce : définit le nombre de jours au bout desquels le statut "
+"d'un fascicule passe automatiquement de \"Attendu\" à \"En retard\". Ce "
+"fonctionnement suppose que le cron job :ref:`SerialsUpdate.pl <cron-serials-"
+"update-label>` soit paramétré pour s'exécuter régulièrement."
+
+#: ../../source/serials.rst:486
+msgid ""
+"Number of issues to display to staff: this allows you to control how many "
+"issues appear by default in the staff interface catalog, in the "
+"'Subscriptions' tab of the bibliographic record."
+msgstr ""
+"Nombre de fascicules à afficher dans l'interface professionnelle : ceci "
+"permet de contrôler combien de fascicules apparaissent par défaut dans le "
+"catalogue de l'interface professionnelle, dans l'onglet 'Abonnements' de la "
+"notice bibliographique."
+
+#: ../../source/serials.rst:490
+msgid ""
+"If this is left empty, the value of the :ref:`StaffSerialIssueDisplayCount "
+"<StaffSerialIssueDisplayCount-label>` system preference will be used."
+msgstr ""
+"S'il n'y a aucune valeur dans ce champ, la valeur définie dans la préférence "
+"système :ref:`StaffSerialIssueDisplayCount <StaffSerialIssueDisplayCount-"
+"label>` sera utilisée."
+
+#: ../../source/serials.rst:495 ../../source/serials.rst:508
+msgid ""
+"This does not affect the number of items shown in the 'Holdings' tab if you "
+"create items for issues. It only affects the number of issues displayed in "
+"the 'Subscriptions' tab."
+msgstr ""
+"Cela n'affecte pas le nombre d’exemplaires affichés dans l'onglet "
+"'Exemplaires' si vous créez des exemplaires pour les numéros. Cela affecte "
+"uniquement le nombre de fascicules affichés dans l'onglet 'Abonnements'."
+
+#: ../../source/serials.rst:499
+msgid ""
+"Number of issues to display to the public: this allows you to control how "
+"many issues appear by default in the OPAC, in the 'Subscriptions' tab in "
+"bibliographic records"
+msgstr ""
+"Nombre de fascicules à afficher au public : ceci permet de contrôler combien "
+"de fascicules apparaissent par défaut à l'OPAC, dans l'onglet 'Abonnements' "
+"des notices bibliographiques"
+
+#: ../../source/serials.rst:503
+msgid ""
+"If this is left empty, the value of the :ref:`OPACSerialIssueDisplayCount "
+"<OPACSerialIssueDisplayCount-label>` system preference will be used."
+msgstr ""
+"S'il n'y a aucune valeur dans ce champ, la valeur définie dans la préférence "
+"système :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-"
+"label>` sera utilisée."
+
+#: ../../source/serials.rst:512
 msgid ""
 "Once that data is filled in you can click 'Next' to enter the prediction "
 "pattern information."
@@ -443,208 +1117,97 @@ msgstr ""
 "Une fois les données remplies, vous pouvez cliquez sur \"Suivant\" pour "
 "saisir les informations du Prévisionnel de bulletinage."
 
-#: ../../source/serials.rst:200
-msgid "|image747|"
-msgstr "|image747|"
+#: ../../source/serials.rst:515
+msgid "|addsub2|"
+msgstr "|addsub2|"
 
-#: ../../source/serials.rst:202
+#: ../../source/serials.rst:517
+#, fuzzy
 msgid ""
-"In 'First issue publication date' you want to enter the date of the issue "
-"you have in your hand, the date from which the prediction pattern will start"
+"First issue publication date: enter the date of the issue you have in your "
+"hand, the date from which the prediction pattern will start"
 msgstr ""
 "Dans 'Date de parution du premier fascicule', entrez la date du fascicule "
 "que vous avez en main, qui servira de point de départ au prévisionnel de "
 "bulletinage."
 
-#: ../../source/serials.rst:206
+#: ../../source/serials.rst:520
 msgid ""
-"There are several pre-defined options for the 'Frequency' of publication all "
-"of which are visible alongside your own custom frequencies by visiting ':ref:"
-"`Manage frequencies <manage-serial-frequencies-label>`'"
+"Frequency: choose the frequency of your serial. There are several pre-"
+"defined options all of which are visible alongside your own custom "
+"frequencies in ':ref:`manage frequencies <manage-serial-frequencies-"
+"label>`'. If the frequency you are looking for is not there, you can :ref:"
+"`add a custom frequency<adding-serial-frequency-label>`."
 msgstr ""
-"Il y a plusieurs options pré-définies de \"Périodicité\" de publication qui "
-"sont toutes visibles parmi vos propres périodicités si vous allez dans ':ref:"
-"`Gestion des périodicités <manage-serial-frequencies-label>`'"
+"Périodicité : choisissez la périodicité de votre périodique. Il y a "
+"plusieurs options pré-définies et toutes sont visibles parmi vos propres "
+"périodicités si vous allez dans ':ref:`Gestion des périodicités <manage-"
+"serial-frequencies-label>`'. Si la périodicité que vous cherchez n'y est "
+"pas, vous pouvez :ref:'ajouter une périodicité personnalisée <adding-serial-"
+"frequency-label>'."
 
-#: ../../source/serials.rst:210
+#: ../../source/serials.rst:526
 msgid ""
-"Without periodicy: some very specific (usually high level science journals) "
-"don't have a true periodicity. When you subscribe to the title, you "
-"subscribe for 6 issues, which can arrive in 1 year... or 2... There is no "
-"regularity or known schedule."
+"Subscription length: enter the number of issues, weeks, or months in the "
+"subscription. This is also used for setting up renewal alerts."
 msgstr ""
-"Sans périodicité : certains abonnements (souvent des revues scientifiques de "
-"haut niveau) n'ont pas de périodicité. Quand vous vous abonnez à ce type de "
-"revue, vous demandez à recevoir six fascicules par exemple, qui peuvent "
-"aussi bien arriver dans un an, deux ans, ou plus encore. Il n'y a pas de "
-"régularité ni de calendrier de parution."
-
-#: ../../source/serials.rst:215
-msgid "Unknown select this if none of the other choices are relevant"
-msgstr ""
-"Inconnu : à sélectionner si aucun des autres choix proposés n'est pertinent."
-
-#: ../../source/serials.rst:217
-msgid ""
-"Irregular: The journal is not \"regular\" but has a periodicity. You know "
-"that it comes out on January, then in October and December, it is irregular, "
-"but you know when it's going to arrive."
-msgstr ""
-"Irrégulier : Le périodique ne paraît pas régulièrement mais a une "
-"périodicité. Vous savez qu'il y a un numéro de janvier, octobre et décembre, "
-"par exemple, mais les fascicules arrivent ensuite irrégulièrement."
-
-#: ../../source/serials.rst:221
-msgid "2/day: Twice daily"
-msgstr "2 par jour : Biquotidien"
-
-#: ../../source/serials.rst:223
-msgid "1/day: Daily"
-msgstr "1 par jour : Quotidien"
-
-#: ../../source/serials.rst:225
-msgid "3/week: Three times a week"
-msgstr "3 par semaine : Trihebdomadaire"
-
-#: ../../source/serials.rst:227
-msgid "1/week: Weekly"
-msgstr "1 par semaine : Hebdomadaire"
-
-#: ../../source/serials.rst:229
-msgid "1/ 2 weeks: Twice monthly (fortnightly)"
-msgstr "1 toutes les 2 semaines : Bimensuel"
-
-#: ../../source/serials.rst:231
-msgid "1/ 3 weeks: Tri-weekly"
-msgstr "1 toutes les 3 semaines : Trihebdomadaire"
-
-#: ../../source/serials.rst:233
-msgid "1/month: Monthly"
-msgstr "1 par mois : Mensuel"
-
-#: ../../source/serials.rst:235
-msgid "1/ 2 months (6/year): Bi-monthly"
-msgstr "1 tous les 2 mois (6 par an) : Bimestriel"
-
-#: ../../source/serials.rst:237
-msgid "1/ 3 months (1/quarter): Quarterly"
-msgstr "1 tous les 3 mois (4 par an) : Trimestriel"
-
-#: ../../source/serials.rst:239
-msgid ""
-"1/quarter (seasonal) : Quarterly related to seasons (ie. Summer, Autumn, "
-"Winter, Spring)"
-msgstr ""
-"1 par trimestre (4 saisons) : Trimestriel paraissant chaque saison (été, "
-"automne, hiver, printemps)"
-
-#: ../../source/serials.rst:242
-msgid "2/year: Half yearly"
-msgstr "2 par an : Biannuel, semestriel"
-
-#: ../../source/serials.rst:244
-msgid "1/year: Annual"
-msgstr "1 par an : Annuel"
-
-#: ../../source/serials.rst:246
-msgid "1/ 2 years: Bi-annual"
-msgstr "1 tous les 2 ans : Bisannuel"
-
-#: ../../source/serials.rst:248
-msgid ""
-"'Subscription length' is the number of issues or months in the subscription. "
-"This is also used for setting up renewal alerts"
-msgstr ""
-"'Durée d'abonnement' indique le nombre de fascicules ou de mois de "
+"Durée d'abonnement : saisir le nombre de fascicules, semaines ou mois de "
 "l'abonnement. On l'utilise également pour paramétrer les alertes de "
 "renouvellement."
 
-#: ../../source/serials.rst:251
+#: ../../source/serials.rst:529
 msgid ""
-"'Subscription start date' is the date at which the subscription begins. This "
-"is used for setting up renewal alerts"
+"Subscription start date: this is the date at which the subscription begins. "
+"This is used for setting up renewal alerts."
 msgstr ""
-"'Date de début de l'abonnement' est la date laquelle l'abonnement commence. "
-"On l'utilise pour paramétrer les alertes de renouvellement."
+"Date de début de l'abonnement : c'est la date à laquelle l'abonnement "
+"commence. On l'utilise pour paramétrer les alertes de renouvellement."
 
-#: ../../source/serials.rst:254
+#: ../../source/serials.rst:532
 msgid ""
-"'Subscription end date' should only be entered for subscriptions that have "
-"ended (if you're entering in a backlog of serials)"
+"Subscription end date: this should only be entered for subscriptions that "
+"have ended (if you're entering in a backlog of serials)."
 msgstr ""
-"'Date de fin de l'abonnement' ne doit être saisie que pour les abonnements "
-"qui sont terminés (si vous entrez rétrospectivement vos périodiques)."
+"'Date de fin de l'abonnement' : ceci ne doit être saisi que pour les "
+"abonnements qui sont terminés (si vous entrez rétrospectivement vos "
+"périodiques)."
 
-#: ../../source/serials.rst:257
+#: ../../source/serials.rst:535
+#, fuzzy
 msgid ""
-"'Numbering pattern' will help you determine how the numbers are printed for "
-"each issue. Patterns entered here are saved and editable at any time by "
-"visiting ':ref:`Manage numbering patterns <manage-serial-numbering-patterns-"
-"label>`'"
+"Numbering pattern: choose how issues are numbered. The options here are the "
+"ones in the :ref:`manage numbering patterns <manage-serial-numbering-"
+"patterns-label>` section."
 msgstr ""
 "\"Modèle de numérotation\" vous aidera à déterminer comment les numéros sont "
 "générés pour chaque fascicule. Les modèles saisis ici sont enregistrés et "
 "modifiables à tout moment en consultant ':ref:`Gestion des modèles de "
 "numérotation <manage-serial-numbering-patterns-label>`'"
 
-#: ../../source/serials.rst:262
+#: ../../source/serials.rst:539
 msgid ""
-"Start with the numbering on the issue you have in hand, the numbering that "
-"matches the date you entered in the 'First issue publication' field"
+"If the numbering pattern you need has not been created yet, you can create a "
+"new one by clicking on 'Show advanced pattern' and then 'Modify pattern'. "
+"This is be the same as :ref:`adding a numbering pattern<adding-serial-"
+"numbering-pattern-label>` (see section above)."
 msgstr ""
-"Commencez par le numéro du fascicule que vous avez en main, dont vous avez "
-"entré la date dans le champ 'Date de parution du premier fascicule'."
 
-#: ../../source/serials.rst:266
-msgid ""
-"You can choose to create your own numbering pattern by choosing 'None of the "
-"above' and clicking the 'Show/Hide Advanced Pattern' button at the bottom of "
-"the form"
-msgstr ""
-"Vous pouvez créer votre propre modèle de numérotation en choisissant Aucun "
-"de ci-dessus et en cliquant sur  le bouton Afficher/masquer le prévisionnel "
-"avancé en bas du formulaire."
+#: ../../source/serials.rst:545
+msgid "|advancedpattern|"
+msgstr "|advancedpattern|"
 
-#: ../../source/serials.rst:270
-msgid "|image748|"
-msgstr "|image748|"
-
-#: ../../source/serials.rst:272
-msgid ""
-"The 'Locale' option is useful when you want to display days, month or "
-"season. For example, if you have a German serial, you can use the German "
-"locale option to display days, etc. in German."
-msgstr ""
-"L'option 'Paramètres régionaux' est utile lorsque vous voulez afficher les "
-"jours, mois ou saison dans la langue du fascicule. Par exemple, si vous avez "
-"un périodique allemand, vous pouvez utiliser l'option 'Paramètres régionaux' "
-"pour afficher les jours etc. en allemand."
-
-#: ../../source/serials.rst:276
-msgid "Once a 'Numbering pattern' is chosen the number formula will appear."
+#: ../../source/serials.rst:554
+#, fuzzy
+msgid "Once a 'Numbering pattern' is chosen the numbering table will appear."
 msgstr ""
 "Une fois qu'un \"Modèle de numérotation\" est choisi, la formule de "
 "numérotation apparaîtra."
 
-#: ../../source/serials.rst:279
-msgid "|image1278|"
-msgstr "|image1278|"
+#: ../../source/serials.rst:556
+msgid "|numberonly|"
+msgstr "|numberonly|"
 
-#: ../../source/serials.rst:281
-msgid ""
-"The 'Begins with' number is the number of the issue you're holding in your "
-"hand."
-msgstr ""
-"Le numéro 'Commence avec' est le numéro du fascicule que vous avez en main."
-
-#: ../../source/serials.rst:284
-msgid ""
-"The 'Inner counter' is used to tell Koha where the \"receiving cycle\" starts"
-msgstr ""
-"Le \"Compteur interne\" est utilisé dans Koha pour dire quand \"le cycle de "
-"bulletinage\" commence"
-
-#: ../../source/serials.rst:287
+#: ../../source/serials.rst:564
 msgid ""
 "For example: If the first issue to receive is \"vol. 4, no. 1, iss. 796\", "
 "you need to set up \"inner counter = 0\" But if it's \"vol. 4, no. 2, iss. "
@@ -655,7 +1218,7 @@ msgstr ""
 "4, no. 2, iss. 797\", le Compteur interne devra être \"1\"."
 
 # do not change simple or double quotes it may break JavaScript
-#: ../../source/serials.rst:291
+#: ../../source/serials.rst:568
 msgid ""
 "After filling in this data click the 'Test prediction pattern' button to see "
 "what issues the system will generate, if there are irregularities you can "
@@ -666,36 +1229,114 @@ msgstr ""
 "générer. S'il y a des irrégularités, vous pouvez choisir quels fascicules "
 "n'existent pas dans la liste affichée."
 
-#: ../../source/serials.rst:296
-msgid "|image749|"
-msgstr "|image749|"
+#: ../../source/serials.rst:573
+msgid "|predictionpattern|"
+msgstr "|predictionpattern|"
 
-#: ../../source/serials.rst:298
+#: ../../source/serials.rst:575
 msgid ""
-"If you have added a :ref:`custom subscription field <custom-subscription-"
-"fields-label>`, it will be editable above the buttons at the bottom of the "
-"screen"
+"If you have added :ref:`custom fields <additional-fields-label>`, they will "
+"be editable above the buttons at the bottom of the screen"
 msgstr ""
-"Si vous avez ajouté une :ref:`zone personnalisée d'abonnement <custom-"
-"subscription-fields-label>`, elle sera maintenant modifiable au-dessus des "
-"boutons au bas de l'écran"
+"Si vous avez ajouté un :ref:`champ personnalisé <additional-fields-label>`, "
+"il sera modifiable au-dessus des boutons au bas de l'écran"
 
-#: ../../source/serials.rst:303
+#: ../../source/serials.rst:578
+msgid "Click 'Save subscription' to save the information you have entered."
+msgstr ""
+
+#: ../../source/serials.rst:582
 #, fuzzy
 msgid ""
-"Click 'Save Subscription' to save the information you have entered. `Find "
-"sample serial examples in the Serial Pattern Library on the wiki <https://"
-"wiki.koha-community.org/wiki/Serial_Pattern_Library>`__."
+"`Find sample serial examples in the serial pattern library on the wiki "
+"<https://wiki.koha-community.org/wiki/Serial_Pattern_Library>`__."
 msgstr ""
-"Cliquez sur 'Enregistrer abonnement' pour sauvegarder les informations "
-"saisies. `Voir des exemples d'abonnement de périodiques dans l'appendice "
-"<#sampleserialsapp>`__."
+"Cliquez sur \"Enregistrer abonnement\" pour sauvegarder les informations "
+"saisies. `Voir des exemples de périodiques dans la Bibliothèque de Modèle de "
+"Périodiques sur le wiki <https://wiki.koha-community.org/wiki/"
+"Serial_Pattern_Library>`__."
 
-#: ../../source/serials.rst:309
-msgid "Receive Issues"
+#: ../../source/serials.rst:587
+msgid "Editing a subscription"
+msgstr "Modifier un abonnement"
+
+#: ../../source/serials.rst:589
+msgid ""
+"To edit a subscription, click on 'Edit' and 'Edit subscription' from the "
+"subscription page. This will take you back to the same form as the one used "
+"when :ref:`creating a new subscription <add-a-subscription-label>`."
+msgstr ""
+
+#: ../../source/serials.rst:593
+msgid "|editsubscription|"
+msgstr "|editsubscription|"
+
+#: ../../source/serials.rst:595
+msgid ""
+"You can also batch edit subscriptions. To do so, search for the "
+"subscriptions you want to change. In the results, check the boxes next to "
+"the subscriptions to edit. The link 'Edit selected serials' will appear."
+msgstr ""
+
+#: ../../source/serials.rst:599 ../../source/serials.rst:951
+msgid "|serialsearchresults|"
+msgstr "|serialsearchresults|"
+
+#: ../../source/serials.rst:601
+msgid "From there, you can change:"
+msgstr ""
+
+#: ../../source/serials.rst:603
+msgid "the vendor"
+msgstr ""
+
+#: ../../source/serials.rst:605
+#, fuzzy
+msgid "the shelving location"
+msgstr "'Localisation', valeur de la localisation à la bibliothèque"
+
+#: ../../source/serials.rst:607
+msgid "the library"
+msgstr ""
+
+#: ../../source/serials.rst:609
+msgid "the item type"
+msgstr "le type de document"
+
+#: ../../source/serials.rst:611
+msgid "the public note"
+msgstr ""
+
+#: ../../source/serials.rst:613
+msgid "the nonpublic note"
+msgstr ""
+
+#: ../../source/serials.rst:615
+msgid "whether or not to create an item when receiving an issue"
+msgstr ""
+
+#: ../../source/serials.rst:617
+#, fuzzy
+msgid "the expiration date"
+msgstr "Vérifier dates d'expiration"
+
+#: ../../source/serials.rst:619
+msgid "any :ref:`custom fields <additional-fields-label>`"
+msgstr ""
+
+#: ../../source/serials.rst:621
+msgid "|editbatch|"
+msgstr "|editbatch|"
+
+#: ../../source/serials.rst:625
+msgid "Leave the field unchanged to keep the original values."
+msgstr ""
+
+#: ../../source/serials.rst:630
+msgid "Receiving issues"
 msgstr "Bulletiner les fascicules"
 
-#: ../../source/serials.rst:311
+#: ../../source/serials.rst:632
 msgid ""
 "Issues can be marked as received from several locations. To find a "
 "subscription, use the search box at the top of the Serials page to search "
@@ -706,86 +1347,88 @@ msgstr ""
 "page Périodiques pour rechercher le périodique que vous souhaitez "
 "bulletiner :"
 
-#: ../../source/serials.rst:315
-msgid "|image750|"
-msgstr "|image750|"
+#: ../../source/serials.rst:636 ../../source/serials.rst:935
+msgid "|subsearch|"
+msgstr "|subsearch|"
 
-#: ../../source/serials.rst:317
+#: ../../source/serials.rst:638
+#, fuzzy
 msgid ""
-"From the search results you can click the 'Serial Receive' link or you can "
+"From the search results you can click the 'Serial receive' buton or you can "
 "click on the subscription title and then click the 'Receive' button."
 msgstr ""
 "Dans la page de résultat, vous pouvez cliquer sur Bulletiner ou bien sur le "
 "titre du périodique puis sur le bouton Bulletiner dans la page suivante."
 
-#: ../../source/serials.rst:320
-msgid "|image751|"
-msgstr "|image751|"
+#: ../../source/serials.rst:641 ../../source/serials.rst:692
+#: ../../source/serials.rst:719 ../../source/serials.rst:770
+#: ../../source/serials.rst:840 ../../source/serials.rst:901
+msgid "|subscriptiondetails|"
+msgstr "|subscriptiondetails|"
 
-#: ../../source/serials.rst:322
+#: ../../source/serials.rst:643
 msgid ""
-"The final way to receive serials is from the 'Serial Collection' page. To "
+"The final way to receive serials is from the 'Serial collection' page. To "
 "the left of the Subscription summary page there is a menu with a link to "
-"'Serial Collection'"
+"'Serial collection'"
 msgstr ""
 "La dernière possibilité pour réceptionner les fascicules est d'utiliser la "
 "page 'État de collection'. Sur la gauche de la page avec les Informations "
 "d'abonnement vous trouvez un menu avec un lien vers 'État de collection'"
 
-#: ../../source/serials.rst:326
-msgid "|image752|"
-msgstr "|image752|"
-
-#: ../../source/serials.rst:328
+#: ../../source/serials.rst:647
 msgid ""
-"From the page that opens up you can click 'Edit Serial' with the issue you "
-"want to receive checked."
+"From the page that opens up, check the issue(s) you want to receive (the "
+"expected ones should be checked by default) and click 'Edit serials'."
 msgstr ""
-"Dans la page qui s'ouvre vous pouvez cliquer sur Modifier périodique avec le "
-"fascicule que vous voulez bulletiner."
 
-#: ../../source/serials.rst:331
-msgid "|image753|"
-msgstr "|image753|"
+#: ../../source/serials.rst:650 ../../source/serials.rst:697
+msgid "|serialcollection|"
+msgstr "|serialcollection|"
 
-#: ../../source/serials.rst:333
+#: ../../source/serials.rst:652
 msgid "All three of these options will open up the issue receive form:"
 msgstr ""
 "Ces trois possibilités vont ouvrir le formulaire de réception d'un "
 "fascicule :"
 
-#: ../../source/serials.rst:335
-msgid "|image754|"
-msgstr "|image754|"
+#: ../../source/serials.rst:654
+msgid "|receiveissue|"
+msgstr "|receiveissue|"
 
-#: ../../source/serials.rst:337
+#: ../../source/serials.rst:656
+#, fuzzy
 msgid ""
-"Choose 'Arrived' from the status pull down to mark a serial as received."
+"Choose 'Arrived' from the status drop-down menu to mark an issue as received."
 msgstr ""
 "Choisissez 'Arrivé' dans le liste Statut pour marquer le fascicule comme reçu"
 
-#: ../../source/serials.rst:340
+#: ../../source/serials.rst:659
+#, fuzzy
 msgid ""
 "If you have decided to have an item record created for each issue an :ref:"
-"`item add form <adding-items-label>` will appear after choosing 'Arrived'"
+"`item add form <adding-items-label>` will appear after choosing 'Arrived'. "
+"You can add multiple copies using the 'Number of copies to be made of this "
+"item' option at the bottom of the form."
 msgstr ""
 "Si vous avez décidé de créer un exemplaire pour chaque fascicule, un :ref:"
 "`formulaire d'ajout d'exemplaire <adding-items-label>` s'affichera après "
 "avoir sélectionné \"Arrivé\""
 
-#: ../../source/serials.rst:343
-msgid "|image755|"
-msgstr "|image755|"
+#: ../../source/serials.rst:664
+msgid "|serialitem|"
+msgstr "|serialitem|"
 
-#: ../../source/serials.rst:345
+#: ../../source/serials.rst:666
+#, fuzzy
 msgid ""
 "If your issue has a supplemental issue with it, fill in the Supplemental "
-"Issue information."
+"issue information."
 msgstr ""
 "Si votre fascicule a un supplément, remplissez la zone Fascicule "
 "supplémentaire."
 
-#: ../../source/serials.rst:348
+#: ../../source/serials.rst:669
 msgid ""
 "Key the entire numbering in the box after \"Supplemental issue\" no "
 "numbering will be inherited/auto-filled from the main issue, and exactly "
@@ -800,7 +1443,7 @@ msgstr ""
 "périodique de la notice d'exemplaire [MARC21 952$h] (si vous créez des "
 "notices d'exemplaire)."
 
-#: ../../source/serials.rst:354
+#: ../../source/serials.rst:675
 msgid ""
 "E.g., key this in its entirety if it's what you would like displayed: \"v.69 "
 "no.3 (Mar. 2015) suppl.\""
@@ -808,7 +1451,7 @@ msgstr ""
 "Par exemple, saisissez ceci dans son intégralité si c'est que vous souhaitez "
 "afficher: \"v.69 no.3 (Mar. 2015) suppl.\""
 
-#: ../../source/serials.rst:357
+#: ../../source/serials.rst:678
 msgid ""
 "If you have decided to have an item record created for each issue an :ref:"
 "`item add form <adding-items-label>` will appear for your supplement and for "
@@ -818,142 +1461,175 @@ msgstr ""
 "`formulaire d'ajout d'exemplaire <adding-items-label>` s'affichera pour le "
 "hors-série et le fascicule lui-même"
 
-#: ../../source/serials.rst:361
+#: ../../source/serials.rst:682
 msgid "Once you have entered your info you can click 'Save'"
 msgstr "Quand vous avez saisi les données utiles, cliquez 'Sauvegarder'"
 
-#: ../../source/serials.rst:363
+#: ../../source/serials.rst:687
+msgid "Serial collection"
+msgstr "État de collection"
+
+#: ../../source/serials.rst:689
 msgid ""
-"If you are receiving multiple issues at once, or have marked an issue as "
-"'Late' or 'Missing' there you can click the 'Generate Next' button below the "
-"list of issues."
+"Each subscription has a Serial collection page available from the main "
+"Serials menu."
 msgstr ""
-"Si vous bulletinez plusieurs fascicules à la fois ou si le dernier fascicule "
-"attendu a du retard, vous pouvez cliquer sur Générer le suivant afin de "
-"créer le fascicule suivant."
+"Chaque abonnement a une page Etat de collection disponible à partir du menu "
+"Périodiques."
 
-#: ../../source/serials.rst:367
-msgid "|image756|"
-msgstr "|image756|"
-
-#: ../../source/serials.rst:369
+#: ../../source/serials.rst:694
 msgid ""
-"Clicking this button will generate the next issue for you and mark the "
-"previously expected issue as 'Late' automatically. You can then check the "
-"'Edit' box to the right of each issue and edit the status on multiple issues "
-"at once."
+"From this page you can manage additional tasks related to subscription "
+"issues such as receiving multiple issues and editing."
+msgstr ""
+
+#: ../../source/serials.rst:699
+#, fuzzy
+msgid ""
+"Clicking the Generate next button will generate the next issue for you and "
+"mark the previously expected issue as ‘Late’ automatically."
 msgstr ""
 "En cliquant sur ce bouton, vous générez le prochain fascicule et vous "
 "marquez comme En retard le fascicule précédent. Vous pouvez cocher les "
 "boîtes dans la colonne Modifier afin d'appliquer un changement de statut à "
 "plusieurs fascicules à la fois."
 
-#: ../../source/serials.rst:377
-msgid "Create a Routing List"
-msgstr "Créer une Liste de routage"
+#: ../../source/serials.rst:702
+msgid ""
+"Check the box in the Edit column for one or more previous issues and then "
+"click the Edit serials button. This will bring you to the same screen as "
+"when you are :ref:`receiving issues<receive-issues-label>`. From there, you "
+"can edit the numbering, dates, status, and add notes."
+msgstr ""
 
-#: ../../source/serials.rst:379
+#: ../../source/serials.rst:710
+msgid "Creating a routing list"
+msgstr "Créer une liste de routage"
+
+#: ../../source/serials.rst:712
 msgid ""
 "A routing list is a list of people who receive the serial before it goes to "
-"the shelf. To enable routing lists you want to set your :ref:"
-"`RoutingSerials` preference to 'Add'."
+"the shelf. To enable routing lists, set your :ref:`RoutingSerials "
+"<RoutingSerials-label>` preference to 'Use'."
 msgstr ""
 "Une liste de routage contient la liste des personnes qui vont recevoir le "
 "périodique avant qu'il ne soit placé en rayon. Pour activer cette liste de "
-"routage, vous devez paramétrer votre préférence système :ref:"
-"`RoutingSerials` à \"Utiliser\"."
+"routage, vous devez paramétrer votre préférence système :ref:`RoutingSerials "
+"<RoutingSerials-label>' sur 'Utiliser'."
 
-#: ../../source/serials.rst:383
+#: ../../source/serials.rst:716
+#, fuzzy
 msgid ""
 "When on the subscription page you will see a link to the left that reads "
-"'Create Routing List' or 'Edit Routing List'"
+"'Create routing list' or 'Edit routing list'"
 msgstr ""
 "Sur la page de l'abonnement, vous verrez un lien sur la gauche \"Créer une "
 "liste de routage\" ou \"Modifier la liste de routage\""
 
-#: ../../source/serials.rst:386
-msgid "|image757|"
-msgstr "|image757|"
-
-#: ../../source/serials.rst:388
+#: ../../source/serials.rst:721
+#, fuzzy
 msgid ""
-"Clicking that link will bring you to the menu to add a new routing list."
+"Clicking that link will bring you to the form to add a new routing list."
 msgstr ""
 "En cliquant sur ce lien, vous obtenez le menu pour ajouter une nouvelle "
 "liste de routage."
 
-#: ../../source/serials.rst:390
-msgid "|image758|"
-msgstr "|image758|"
+#: ../../source/serials.rst:723
+msgid "|createroutinglist|"
+msgstr "|createroutinglist|"
 
-#: ../../source/serials.rst:392
+#: ../../source/serials.rst:725
+#, fuzzy
 msgid ""
-"From here you want to click 'Add recipients' in order to add people to the "
-"routing list. In the menu that appears you can filter patrons by part of "
-"their name, their library and/or patron category."
+"From here, click 'Add recipients' to add users to the routing list. In the "
+"menu that appears you can filter patrons by part of their name, their "
+"library, or their patron category."
 msgstr ""
 "À partir de là, vous cliquez sur Ajouter des destinataires afin d'ajouter "
 "des personnes à la liste de routage. Dans le menu qui s'affiche, vous pouvez "
 "filtrer les adhérents sur une partie de leur nom, leur site de rattachement "
 "et leur catégorie."
 
-#: ../../source/serials.rst:396
-msgid "|image759|"
-msgstr "|image759|"
+#: ../../source/serials.rst:729
+msgid "|addtorouting|"
+msgstr "|addtorouting|"
 
-#: ../../source/serials.rst:398
+#: ../../source/serials.rst:731
+#, fuzzy
 msgid ""
-"Clicking 'Add' to the right of each name will add them to the routing list. "
-"When you have chosen all of the people for the list, click the 'Close' link "
-"to be redirected to the routing list."
+"Click 'Add' to the right of each name to add them to the routing list. When "
+"you have chosen all of the people for the list, click the 'Close' button to "
+"be redirected to the routing list."
 msgstr ""
 "Cliquez sur 'Ajouter' à droite du nom des personnes que vous souhaitez "
 "ajouter à la liste de routage. Quand vous avez choisi toutes les personnes "
 "que vous voulez, cliquez sur le lien 'Fermer'. Vous serez redirigé sur la "
 "liste de routage."
 
-#: ../../source/serials.rst:402
-msgid "|image760|"
-msgstr "|image760|"
+#: ../../source/serials.rst:735
+msgid "|editroutinglist|"
+msgstr "|editroutinglist|"
 
-#: ../../source/serials.rst:404
+#: ../../source/serials.rst:737
 msgid ""
-"If the list looks the way you expect it to, then click 'Save'. Next you will "
-"be brought to a preview of the routing list. To print the list click 'Save "
-"and preview routing slip.' This will open a printable version of the list."
+"From this form, you can play with the order of the users and add notes. If "
+"you always add the same note, you can enter it in the :ref:`RoutingListNote "
+"<RoutingListNote-label>` system preference."
+msgstr ""
+"A partir de ce formulaire, vous pouvez modifier l'ordre des utilisateurs et "
+"ajouter des notes. Si vous ajoutez toujours la même note, vous pouvez la "
+"saisir dans la préférence système :ref:`RoutingListNote <RoutingListNote-"
+"label>'."
+
+#: ../../source/serials.rst:741
+msgid "If the list looks the way you expect it to, click 'Save'."
+msgstr ""
+
+#: ../../source/serials.rst:743
+#, fuzzy
+msgid ""
+"Next, you will be brought to a preview of the routing list. To print the "
+"list click 'Save and preview routing slip.' This will open a printable "
+"version of the list."
 msgstr ""
 "Si la liste vous convient, cliquez sur Enregistrer. Vous êtes amené sur une "
 "page d'aperçu de la liste de routage. Pour imprimez la liste, cliquez "
 "Enregistrer et aperçu de la liste. Une version imprimable de la liste "
 "s'affichera."
 
-#: ../../source/serials.rst:409
-msgid "|image761|"
-msgstr "|image761|"
+#: ../../source/serials.rst:747
+msgid "|previewroutinglist|"
+msgstr "|previewroutinglist|"
 
-#: ../../source/serials.rst:411
+#: ../../source/serials.rst:749
 msgid ""
-"If :ref:`RoutingListAddReserves` is set to on then patrons listed in the "
-"routing list will automatically be added to the holds list for the issue."
+"If :ref:`RoutingListAddReserves <RoutingListAddReserves-label>` is enabled, "
+"patrons listed in the routing list will automatically be added to the holds "
+"list for the issue."
 msgstr ""
-"Si la préférence système :ref:`RoutingListAddReserves` est activée, les "
-"membres de la liste de routage seront ajoutés automatiquement à la liste de "
-"réservation du fascicule."
+"Si la préférence système :ref:`RoutingListAddReserves "
+"<RoutingListAddReserves-label>` est activée, les membres de la liste de "
+"routage seront ajoutés automatiquement à la liste de réservation du "
+"fascicule."
 
-#: ../../source/serials.rst:415
+#: ../../source/serials.rst:752
 msgid ""
-"To see a list of all of the routing lists a specific patron is on visit the :"
-"ref:`Routing Lists tab <routing-lists-label>` on their patron record."
+"To see a list of all of the routing lists for a specific patron is visit "
+"the :ref:`routing lists tab <routing-lists-label>` on their patron record. "
+"Patrons are able to see a list of their own routing lists when logged into "
+"the OPAC in the :ref:`your routing lists <your-routing-lists-label>` tab."
 msgstr ""
 "Pour voir toutes les listes de routage d'un adhérent en particulier, cliquer "
-"sur :ref:`l'onglet 'Listes de routage' <routing-lists-label>` depuis sa "
-"fiche d'adhérent."
+"sur :ref:`l'onglet Listes de routage <routing-lists-label>` depuis sa fiche "
+"d'adhérent. Les adhérents peuvent voir leurs listes de routages, quand ils "
+"sont identifiés à l'OPAC, sur l'onglet :ref:`Vos listes de routage <your-"
+"routing-lists-label>`."
 
-#: ../../source/serials.rst:421
-msgid "Subscriptions in Staff Client"
-msgstr "Abonnements dans l'Interface professionnelle"
+#: ../../source/serials.rst:760
+msgid "Subscriptions in the staff interface"
+msgstr "Les abonnements dans l'interface professionnelle"
 
-#: ../../source/serials.rst:423
+#: ../../source/serials.rst:762
 msgid ""
 "Subscription information will appear on bibliographic records under the "
 "'Subscriptions' tab"
@@ -961,95 +1637,107 @@ msgstr ""
 "Toutes les informations de l'abonnement seront affichées dans les notices "
 "bibliographiques dans l'onglet \"Abonnements\""
 
-#: ../../source/serials.rst:426
-msgid "|image762|"
-msgstr "|image762|"
+#: ../../source/serials.rst:765
+msgid "|subinfoonbib|"
+msgstr "|subinfoonbib|"
 
-#: ../../source/serials.rst:428
+#: ../../source/serials.rst:767
 msgid ""
-"Clicking the 'Subscription Details' link will take you to the Subscription "
-"summary page in the staff client."
+"Clicking the 'Subscription details' link will take you to the Subscription "
+"summary page in the staff interface."
 msgstr ""
-"Si vous cliquez sur le lien \"Détails de l'abonnement\", vous serez dirigé "
+"Si vous cliquez sur le lien 'Détails de l'abonnement', vous serez dirigé "
 "vers la page du résumé de l'abonnement dans l'interface professionnelle."
 
-#: ../../source/serials.rst:431
-msgid "|image763|"
-msgstr "|image763|"
-
-#: ../../source/serials.rst:433
+#: ../../source/serials.rst:772
 msgid ""
-"If you are using the `Acquisitions <#acqmodule>`__ module to keep `track of "
-"serial subscriptions <#ordersubscription>`__ you will see that info before "
-"your subscription details."
+"If you are using the :ref:`acquisitions <acquisitions-label>` module to keep "
+"track of :ref:`serial subscriptions <order-from-a-serial-subscription-"
+"label>` you will see an extra 'Acquisition details' tab in your subscription "
+"details."
 msgstr ""
-"Si vous utilisez le module `Acquisitions <#acqmodule>`__ pour avoir un "
-"`suivi des abonnements périodiques <#ordersubscription>`__, vous verrez ces "
-"informations en premier."
+"Si vous utilisez le module :ref:'Acquisitions <acquisitions-label>' pour "
+"avoir un suivi des :ref:'abonnements de périodiques <order-from-a-serial-"
+"subscription-label>' vous verrez un onglet supplémentaire 'Détails de "
+"l'acquisition' dans les détails de votre abonnement."
 
-#: ../../source/serials.rst:437
-msgid "|image764|"
-msgstr "|image764|"
+#: ../../source/serials.rst:776
+msgid "|subdetails|"
+msgstr "|subdetails|"
 
-#: ../../source/serials.rst:442
-msgid "Subscriptions in OPAC"
+#: ../../source/serials.rst:780
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: orders)."
+msgstr ""
+"Vous pouvez personnaliser les colonnes de ce tableau dans la section :"
+"ref:'Configurer les colonnes <column-settings-label>' du module "
+"Administration (référence du tableau : orders)."
+
+#: ../../source/serials.rst:787
+msgid "Subscriptions in the OPAC"
 msgstr "Les abonnements dans l'OPAC"
 
-#: ../../source/serials.rst:444
+#: ../../source/serials.rst:789
 msgid ""
-"When viewing the subscription in the OPAC there will be several options."
+"When viewing the subscription in the OPAC there will be several options. You "
+"can choose which tab appears by default with the :ref:`opacSerialDefaultTab "
+"<opacSerialDefaultTab-label>` system preference."
 msgstr ""
-"Lorsque vous consultez un abonnement dans l'OPAC, plusieurs options "
-"s'offrent à vous."
 
-#: ../../source/serials.rst:446
+#: ../../source/serials.rst:793
 msgid ""
-"Like in the staff client, there will be a Subscriptions tab on the "
+"Like in the staff interface, there will be a Subscriptions tab on the "
 "bibliographic record."
 msgstr ""
 "Comme dans l'interface professionnelle, il y a un onglet Abonnement dans la "
 "notice bibliographique."
 
-#: ../../source/serials.rst:449
-msgid "|image765|"
-msgstr "|image765|"
+#: ../../source/serials.rst:796
+msgid "|subopac|"
+msgstr "|subopac|"
 
-#: ../../source/serials.rst:451
+#: ../../source/serials.rst:798
 msgid ""
-"Under this tab will appear the number of issues you chose when setting up "
-"the subscription or in your :ref:`OPACSerialIssueDisplayCount` system "
+"Under this tab will appear the number of issues you chose when :ref:`setting "
+"up the subscription <add-a-subscription-label>` or in your :ref:"
+"`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` system "
 "preference. Clicking the 'More details' link will provide you with "
 "additional information about the serial history. You can set the default "
-"view of a serial in the OPAC with the :ref:`SubscriptionHistory` system "
-"preference."
+"view of the serial history in the OPAC with the :ref:`SubscriptionHistory "
+"<SubscriptionHistory-label>` system preference."
 msgstr ""
-"Dans cet onglet apparaîtra le nombre de fascicules choisi lors du "
-"paramétrage de l'abonnement ou du nombre défini dans votre préférence "
-"système :ref:`OPACSerialIssueDisplayCount`. Si vous cliquez sur le lien "
-"\"Plus de détails\", vous aurez des informations complémentaires concernant "
-"l'historique de l'abonnement. Vous pouvez définir l'affichage par défaut "
-"d'un périodique dans l'OPAC avec la préférence système :ref:"
-"`SubscriptionHistory`."
+"Dans cet onglet apparaîtront le nombre de fascicules choisi lors du :ref:"
+"'paramétrage de l'abonnement <add-a-subscription-label>' ou dans la "
+"préférence système :ref:'OPACSerialIssueDisplayCount' "
+"<OPACSerialIssueDisplayCount-label>. Si vous cliquez sur le lien 'Plus de "
+"détails', vous aurez des informations complémentaires concernant "
+"l'historique de l'abonnement. Vous pouvez définir l'affichage par défaut de "
+"l'historique d'un abonnement à l'OPAC avec la préférence système :ref:"
+"'SubscriptionHistory <SubscriptionHistory-label>'."
 
-#: ../../source/serials.rst:459
+#: ../../source/serials.rst:805
+#, fuzzy
 msgid ""
-"There are two views, compact and full. The compact serial subscription will "
-"show basic information regarding the subscription"
+"There are two views, brief and full. The brief serial subscription history "
+"will show basic information regarding the subscription."
 msgstr ""
 "Il y a deux modes de présentation : la présentation synthétique et la "
 "présentation complète. La présentation partielle affiche les informations "
 "basiques de l'abonnement du périodique"
 
-#: ../../source/serials.rst:462
-msgid "|image766|"
-msgstr "|image766|"
+#: ../../source/serials.rst:808
+msgid "|SubscriptionHistory-brief|"
+msgstr "|SubscriptionHistory-brief|"
 
-#: ../../source/serials.rst:464
+#: ../../source/serials.rst:810
+#, fuzzy
 msgid ""
-"From this compact display patrons can subscribe to be notified of new issues "
+"From this brief display patrons can subscribe to be notified of new issues "
 "as they are released by clicking the 'Subscribe to email notifications of "
-"new issues' button. For this link to appear you will want to have chosen to "
-"notify patrons :ref:`on the subscription <add-a-subscription-label>` itself."
+"new issues' button. This link will only appear if you have chosen to notify "
+"patrons when :ref:`creating the subscription <add-a-subscription-label>`."
 msgstr ""
 "A partir de cet affichage partiel, les adhérents peuvent s'abonner pour "
 "recevoir les notifications avertissant de la parution des nouveaux "
@@ -1058,11 +1746,7 @@ msgstr ""
 "ayez choisi de notifier les adhérents `sur l'abonnement <add-a-subscription-"
 "label>` lui-même."
 
-#: ../../source/serials.rst:470
-msgid "|image767|"
-msgstr "|image767|"
-
-#: ../../source/serials.rst:472
+#: ../../source/serials.rst:816
 msgid ""
 "You can see those who subscribe to new issue alerts by going to the "
 "subscription page in the staff client and looking on the right of the "
@@ -1072,11 +1756,11 @@ msgstr ""
 "en vous rendant sur la page de l'abonnement dans l'interface professionnelle "
 "et en regardant dans la colonne de droite de l'onglet \"Information\"."
 
-#: ../../source/serials.rst:476
-msgid "|image1279|"
-msgstr "|image1279|"
+#: ../../source/serials.rst:820
+msgid "|subscriptiondetailsinfo|"
+msgstr "|subscriptiondetailsinfo|"
 
-#: ../../source/serials.rst:478
+#: ../../source/serials.rst:822
 msgid ""
 "Whereas the full view shows extensive details, broken out by year, regarding "
 "the subscription"
@@ -1084,51 +1768,46 @@ msgstr ""
 "Alors que la présentation complète vous montre plus de détails sur "
 "l'abonnement, ventilés par année"
 
-#: ../../source/serials.rst:481
-msgid "|image768|"
-msgstr "|image768|"
+#: ../../source/serials.rst:825
+msgid "|SubscriptionHistory-full|"
+msgstr "|SubscriptionHistory-full|"
 
-#: ../../source/serials.rst:486
-msgid "Claim Late Serials"
-msgstr "Réclamation des fascicules en retard"
+#: ../../source/serials.rst:830
+msgid "Claiming late issues"
+msgstr "Réclamer des fascicules en retard"
 
-#: ../../source/serials.rst:488
+#: ../../source/serials.rst:832
+#, fuzzy
 msgid ""
 "Koha can send email messages to your serial vendors if you have late issues. "
-"To the left of the main serials page there is a link to 'Claims'"
+"To the left of the main serials page there is a link to 'Claims'."
 msgstr ""
 "Koha peut envoyer des courriels à vos fournisseurs de périodiques quand vous "
 "avez des fascicules en retard. Il y a à cet effet sur la gauche de la page "
 "principale du module Périodiques un lien Réclamations."
 
-#: ../../source/serials.rst:491
-msgid "|image769|"
-msgstr "|image769|"
-
-#: ../../source/serials.rst:493
+#: ../../source/serials.rst:837
 msgid ""
 "The links to claims also appears to the left of the subscription detail page"
 msgstr ""
 "Les liens pour les réclamations apparaissent sur la gauche de la page de "
 "détail de l'abonnement"
 
-#: ../../source/serials.rst:496
-msgid "|image770|"
-msgstr "|image770|"
-
-#: ../../source/serials.rst:498
+#: ../../source/serials.rst:842
 msgid ""
 "If you don't have a claim notice defined yet you will see a warning message "
-"that you need to first define a notice."
+"that you need to first define a notice in the :ref:`Notices and slips "
+"tool<notices-and-slips-label>`."
 msgstr ""
-"Un message d'avertissement s'affiche si vous n'avez pas encore défini de "
-"notification de réclamation."
+"Si vous n'avez pas encore défini de notification de réclamation, un message "
+"vous informera que vous devez le faire dans l'outil :ref:'Notifications et "
+"Tickets <notices-and-slips-label>'."
 
-#: ../../source/serials.rst:501
-msgid "|image771|"
-msgstr "|image771|"
+#: ../../source/serials.rst:846
+msgid "|noclaimnotice|"
+msgstr "|noclaimnotice|"
 
-#: ../../source/serials.rst:503
+#: ../../source/serials.rst:848
 msgid ""
 "Clicking 'Claims' will open a report that will ask you to choose from your "
 "various serial vendors to generate claims for late issues."
@@ -1136,11 +1815,11 @@ msgstr ""
 "En cliquant sur Réclamation, vous serez amené sur un rapport vous demandant "
 "de choisir un fournisseur pour qui générer des réclamations."
 
-#: ../../source/serials.rst:506
-msgid "|image772|"
-msgstr "|image772|"
+#: ../../source/serials.rst:851
+msgid "|serialclaims|"
+msgstr "|serialclaims|"
 
-#: ../../source/serials.rst:508
+#: ../../source/serials.rst:853
 msgid ""
 "From the list of late issues you can choose which ones you want to send a "
 "claim email to by clicking the checkbox to the left of late issue, choosing "
@@ -1151,33 +1830,41 @@ msgstr ""
 "de réclamation. Vous choisissez le modèle de notification à utiliser. Puis "
 "vous cliquez sur le bouton Envoyer une notification."
 
-#: ../../source/serials.rst:516
-msgid "Check Serial Expiration"
-msgstr "Vérifier dates d'expiration"
+#: ../../source/serials.rst:858
+msgid ""
+"You can also export the results to a CSV file by choosing a :ref:`CSV "
+"profile <csv-profiles-label>` and clicking 'Download selected claims'."
+msgstr ""
 
-#: ../../source/serials.rst:518
+#: ../../source/serials.rst:865
+msgid "Checking serial expiration"
+msgstr "Vérifier l'expiration d'un périodique"
+
+#: ../../source/serials.rst:867
 msgid ""
 "When adding serials you enter a subscription length, using the check "
 "expiration tool you can see when your subscriptions are about to expire. To "
-"use the tool click the link to 'Check expiration' on the serials menu."
+"use the tool, click the link to 'Check expiration' on the serials menu."
 msgstr ""
 "Dans la fiche d'un périodique, vous définissez une durée d'abonnement. Avec "
 "l'outil d'expiration, vous pouvez voir quels abonnements sont sur le point "
 "d'expirer. Pour utiliser cet outil, cliquez sur Vérifier les dates "
 "d'expiration dans le menu des Périodiques."
 
-#: ../../source/serials.rst:523
-msgid "|image773|"
-msgstr "|image773|"
+#: ../../source/serials.rst:872
+msgid "|subexpiresearch|"
+msgstr "|subexpiresearch|"
 
-#: ../../source/serials.rst:525
+#: ../../source/serials.rst:874
+#, fuzzy
 msgid ""
-"In the form that appears you need to enter at least a date to search by."
+"In the form that appears you need to enter at least a date to search by. You "
+"can also search by title, ISBN or library."
 msgstr ""
 "Dans le formulaire qui s'affiche, entrez au moins une date sur laquelle "
 "faire la recherche."
 
-#: ../../source/serials.rst:527
+#: ../../source/serials.rst:877
 msgid ""
 "In your results you will see all subscriptions that will expire before the "
 "date you entered. From there you can choose to view the subscription further "
@@ -1187,15 +1874,29 @@ msgstr ""
 "A partir de là, vous pouvez voir le détail d'un abonnement ou bien le "
 "renouveler en un clic."
 
-#: ../../source/serials.rst:531
-msgid "|image774|"
-msgstr "|image774|"
+#: ../../source/serials.rst:881
+msgid "|subscriptionexpiration|"
+msgstr "|subscriptionexpiration|"
 
-#: ../../source/serials.rst:536
-msgid "Renewing Serials"
-msgstr "Renouvellement des abonnements des périodiques"
+#: ../../source/serials.rst:883
+msgid ""
+"If there is more than one subscription, you can check the boxes and click on "
+"'Renew selected subscriptions' to renew all the serials. The serials will be "
+"renewed for the same amount of time as their previous subscription (i.e. if "
+"the last subscription for that serial lasted one year, the serial will be "
+"renewed for one year; if the last subscription was for 16 issues, it will be "
+"renewed for another 16 issues)."
+msgstr ""
 
-#: ../../source/serials.rst:538
+#: ../../source/serials.rst:890
+msgid "|batchrenew|"
+msgstr "|batchrenew|"
+
+#: ../../source/serials.rst:895
+msgid "Renewing subscriptions"
+msgstr "Renouveler des abonnements de périodiques"
+
+#: ../../source/serials.rst:897
 msgid ""
 "If your serial subscription has expired you won't be able to receive issues. "
 "To renew your subscription you can click the 'Renew' button at the top of "
@@ -1205,60 +1906,75 @@ msgstr ""
 "fascicules. Pour renouveler votre abonnement, vous pouvez cliquer sur le "
 "bouton 'Renouveler' en haut de la page de détails de l'abonnement."
 
-#: ../../source/serials.rst:542
-msgid "|image775|"
-msgstr "|image775|"
-
-#: ../../source/serials.rst:544
-msgid ""
-"Another option is to click the 'Renew' link to the right of the subscription "
-"on the Serial Collection page."
-msgstr ""
-"L'autre option est de cliquer sur le lien \"Renouveler\" à droite de "
-"l'abonnement sur la page État de Collection."
-
-#: ../../source/serials.rst:547
-msgid "|image776|"
-msgstr "|image776|"
-
-#: ../../source/serials.rst:549
+#: ../../source/serials.rst:903
 #, fuzzy
 msgid ""
-"Once you click the 'Renew' link or button you will be presented with renewal "
-"options."
+"Once you click the 'Renew' button you will be presented with renewal options."
 msgstr ""
-"Une fois que vous avez cliqué sur le lien ou le bouton \"Renouveler\", les "
+"Une fois que vous avez cliqué sur le lien ou le bouton « Renouveler », les "
 "options de renouvellement s'afficheront."
 
-#: ../../source/serials.rst:552
-msgid "|image777|"
-msgstr "|image777|"
+#: ../../source/serials.rst:906
+msgid "|subscriptionrenewal|"
+msgstr "|subscriptionrenewal|"
 
-#: ../../source/serials.rst:554
-msgid "The start date should be the date your subscription period starts."
+#: ../../source/serials.rst:908
+#, fuzzy
+msgid "Start date: enter the date your subscription period starts."
 msgstr ""
 "La date de début sera la date à laquelle la période de votre abonnement "
 "commence."
 
-#: ../../source/serials.rst:556
+#: ../../source/serials.rst:910
 msgid ""
-"For the subscription length you'll want to fill in one of the three fields "
-"presented: Number of num (issues), Number of months or Number of weeks."
+"Subscription length: enter the number of issues, weeks or months your "
+"subscription lasts"
 msgstr ""
-"Pour la durée de votre abonnement, vous devrez remplir un des trois champs "
-"affichés: Nombre de numéros (de fascicules), Nombre de mois ou Nombre de "
-"semaines."
+"Durée d'abonnement : saisir le nombre de fascicules, de semaines ou de mois "
+"que durera votre abonnement"
 
-#: ../../source/serials.rst:560
-msgid "Finally enter any notes you might have about this renewal."
+#: ../../source/serials.rst:913
+msgid ""
+"Library: enter the library for which this subscription is, this will only "
+"appear if :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` "
+"is set to 'Add'"
 msgstr ""
-"Pour finir, vous pouvez rédiger des notes concernant ce renouvellement."
+"Site : saisissez la bibliothèque pour laquelle est cet abonnement; ceci "
+"n'apparaîtra que si :ref:'RenewSerialAddsSuggestion "
+"<RenewSerialAddsSuggestion-label>' est paramétrée sur 'Ajouter'"
 
-#: ../../source/serials.rst:565
-msgid "Searching Serials"
+#: ../../source/serials.rst:916
+msgid ""
+"Note for the librarian that will manage your renewal request: enter any "
+"notes you might have about this renewal. This will only appear if :ref:"
+"`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` is set to 'Add'"
+msgstr ""
+"Note pour les bibliothécaires gérant la demande de renouvellement : "
+"saisissez toutes les notes que vous pouvez avoir à propos de ce "
+"renouvellement. Ceci n'apparaîtra que si :ref:'RenewSerialAddsSuggestion "
+"<RenewSerialAddsSuggestion-label>' est paramétrée sur 'Ajouter'"
+
+#: ../../source/serials.rst:920
+msgid "Click 'Submit'."
+msgstr ""
+
+#: ../../source/serials.rst:922
+msgid ""
+"If your :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` "
+"system preference is enabled, renewing a subscription will create a purchase "
+"suggestion in the :ref:`acquisitions module<acquisitions-label>` so that "
+"your acquisitions staff can manage it."
+msgstr ""
+"Si votre préférence système :ref:'RenewSerialAddsSuggestion "
+"<RenewSerialAddsSuggestion-label>' est activée, renouveler un abonnement "
+"créera une suggestion d'achat dans le :ref:'module Acquisitions<acquisitions-"
+"label>' pour que les acquéreurs puissent la gérer."
+
+#: ../../source/serials.rst:930
+msgid "Searching serials"
 msgstr "Recherche de périodiques"
 
-#: ../../source/serials.rst:567
+#: ../../source/serials.rst:932
 msgid ""
 "Once in the Serials module there is basic search box at the top that you can "
 "use to find subscriptions using any part of the ISSN and/or title."
@@ -1267,24 +1983,28 @@ msgstr ""
 "pouvez utiliser pour rechercher des abonnements en utilisant une partie de "
 "l'ISSN et/ou du titre."
 
-#: ../../source/serials.rst:570
-msgid "|image778|"
-msgstr "|image778|"
-
-#: ../../source/serials.rst:572
+#: ../../source/serials.rst:937
 msgid ""
-"You can also click the 'Advanced Search' link to the right of the 'Submit' "
+"You can also click the 'Advanced search' link to the right of the 'Submit' "
 "button to do a more thorough search of your serials."
 msgstr ""
-"Vous pouvez également cliquer sur le lien \"Recherche avancée\" à droite du "
-"bouton \"Valider\" pour effectuer une recherche plus approfondie des "
-"abonnements."
+"Vous pouvez également cliquer sur le lien 'Recherche avancée' à droite du "
+"bouton 'Valider' pour effectuer une recherche plus approfondie sur vos "
+"périodiques."
 
-#: ../../source/serials.rst:575
-msgid "|image779|"
-msgstr "|image779|"
+#: ../../source/serials.rst:940
+msgid "|advancedserialsearch|"
+msgstr "|advancedserialsearch|"
 
-#: ../../source/serials.rst:577
+#: ../../source/serials.rst:944
+msgid ""
+"If you have :ref:`additional fields<additional-fields-label>` that are "
+"searchable, they will appear in this form."
+msgstr ""
+"Si vous avez :ref:'ajouté des champs <additional-fields-"
+"label>`interrogeables, ils apparaîtront dans ce formulaire."
+
+#: ../../source/serials.rst:947
 msgid ""
 "From your results you can filter by using the search boxes at the bottom of "
 "each column and adjust the number of results using the toolbar at the top of "
@@ -1294,6 +2014,420 @@ msgstr ""
 "situées en bas de chaque colonne, et ajuster le nombre de résultats en "
 "utilisant la barre d'outil en haut des résultats."
 
-#: ../../source/serials.rst:581
-msgid "|image780|"
-msgstr "|image780|"
+#~ msgid "|image738|"
+#~ msgstr "|image738|"
+
+#~ msgid "|image739|"
+#~ msgstr "|image739|"
+
+#~ msgid "|image740|"
+#~ msgstr "|image740|"
+
+#~ msgid "**Note**"
+#~ msgstr "**Note**"
+
+#~ msgid ""
+#~ "It will also allow you to create a new numbering pattern without first "
+#~ "adding a subscription. To add new new pattern click 'New numbering "
+#~ "pattern' at the top of the list of patterns."
+#~ msgstr ""
+#~ "Cela vous permet aussi de créer un nouveau modèle de numérotation sans "
+#~ "avoir à ajouter un abonnement. Pour ajouter de nouveaux modèles, cliquez "
+#~ "sur \"Nouveau modèle de numérotation\" en haut de la liste."
+
+#~ msgid "|image741|"
+#~ msgstr "|image741|"
+
+#~ msgid "|image742|"
+#~ msgstr "|image742|"
+
+#, fuzzy
+#~ msgid "Or by visiting the Serials module and clicking 'New subscription'"
+#~ msgstr ""
+#~ "Ou en allant sur le module Périodiques et en cliquant sur \"Nouvel "
+#~ "abonnement\""
+
+#~ msgid "|image743|"
+#~ msgstr "|image743|"
+
+#~ msgid "|image744|"
+#~ msgstr "|image744|"
+
+#~ msgid "'Librarian' field will show the logged in librarian's username"
+#~ msgstr "'Bibliothécaire' affiche l'identifiant du bibliothécaire connecté."
+
+#~ msgid "|image745|"
+#~ msgstr "|image745|"
+
+#, fuzzy
+#~ msgid ""
+#~ "This can be done by searching for an existing record by clicking on the "
+#~ "'Search for record' link below the boxes or by entering the biblionumber "
+#~ "for a record in the first box. Only if you search will the field between "
+#~ "the parenthesis be filled in."
+#~ msgstr ""
+#~ "Pour faire cela, cherchez une notice existante en cliquant sur le lien « "
+#~ "Rechercher la notice » sous la boîte de saisie ou en saisissant le numéro "
+#~ "de notice dans la première boîte. La boîte entre parenthèses ne se "
+#~ "remplira que si vous effectuez une recherche."
+
+#~ msgid "|image1277|"
+#~ msgstr "|image1277|"
+
+#~ msgid "|image746|"
+#~ msgstr "|image746|"
+
+#~ msgid "'Location' is for the shelving location"
+#~ msgstr "'Localisation', valeur de la localisation à la bibliothèque"
+
+#~ msgid "|image747|"
+#~ msgstr "|image747|"
+
+#~ msgid ""
+#~ "Without periodicy: some very specific (usually high level science "
+#~ "journals) don't have a true periodicity. When you subscribe to the title, "
+#~ "you subscribe for 6 issues, which can arrive in 1 year... or 2... There "
+#~ "is no regularity or known schedule."
+#~ msgstr ""
+#~ "Sans périodicité : certains abonnements (souvent des revues scientifiques "
+#~ "de haut niveau) n'ont pas de périodicité. Quand vous vous abonnez à ce "
+#~ "type de revue, vous demandez à recevoir six fascicules par exemple, qui "
+#~ "peuvent aussi bien arriver dans un an, deux ans, ou plus encore. Il n'y a "
+#~ "pas de régularité ni de calendrier de parution."
+
+#~ msgid "Unknown select this if none of the other choices are relevant"
+#~ msgstr ""
+#~ "Inconnu : à sélectionner si aucun des autres choix proposés n'est "
+#~ "pertinent."
+
+#~ msgid ""
+#~ "Irregular: The journal is not \"regular\" but has a periodicity. You know "
+#~ "that it comes out on January, then in October and December, it is "
+#~ "irregular, but you know when it's going to arrive."
+#~ msgstr ""
+#~ "Irrégulier : Le périodique ne paraît pas régulièrement mais a une "
+#~ "périodicité. Vous savez qu'il y a un numéro de janvier, octobre et "
+#~ "décembre, par exemple, mais les fascicules arrivent ensuite "
+#~ "irrégulièrement."
+
+#~ msgid "2/day: Twice daily"
+#~ msgstr "2 par jour : Biquotidien"
+
+#~ msgid "1/day: Daily"
+#~ msgstr "1 par jour : Quotidien"
+
+#~ msgid "3/week: Three times a week"
+#~ msgstr "3 par semaine : Trihebdomadaire"
+
+#~ msgid "1/week: Weekly"
+#~ msgstr "1 par semaine : Hebdomadaire"
+
+#~ msgid "1/ 2 weeks: Twice monthly (fortnightly)"
+#~ msgstr "1 toutes les 2 semaines : Bimensuel"
+
+#~ msgid "1/ 3 weeks: Tri-weekly"
+#~ msgstr "1 toutes les 3 semaines : Trihebdomadaire"
+
+#~ msgid "1/month: Monthly"
+#~ msgstr "1 par mois : Mensuel"
+
+#~ msgid "1/ 2 months (6/year): Bi-monthly"
+#~ msgstr "1 tous les 2 mois (6 par an) : Bimestriel"
+
+#~ msgid "1/ 3 months (1/quarter): Quarterly"
+#~ msgstr "1 tous les 3 mois (4 par an) : Trimestriel"
+
+#~ msgid ""
+#~ "1/quarter (seasonal) : Quarterly related to seasons (ie. Summer, Autumn, "
+#~ "Winter, Spring)"
+#~ msgstr ""
+#~ "1 par trimestre (4 saisons) : Trimestriel paraissant chaque saison (été, "
+#~ "automne, hiver, printemps)"
+
+#~ msgid "2/year: Half yearly"
+#~ msgstr "2 par an : Biannuel, semestriel"
+
+#~ msgid "1/year: Annual"
+#~ msgstr "1 par an : Annuel"
+
+#~ msgid "1/ 2 years: Bi-annual"
+#~ msgstr "1 tous les 2 ans : Bisannuel"
+
+#, fuzzy
+#~ msgid ""
+#~ "You can choose to create your own numbering pattern by choosing 'None of "
+#~ "the above' and clicking the 'Show/hide advanced pattern' button at the "
+#~ "bottom of the form"
+#~ msgstr ""
+#~ "Vous pouvez créer votre propre modèle de numérotation en choisissant "
+#~ "Aucun de ci-dessus et en cliquant sur  le bouton Afficher/masquer le "
+#~ "prévisionnel avancé en bas du formulaire."
+
+#~ msgid "|image748|"
+#~ msgstr "|image748|"
+
+#~ msgid ""
+#~ "The 'Locale' option is useful when you want to display days, month or "
+#~ "season. For example, if you have a German serial, you can use the German "
+#~ "locale option to display days, etc. in German."
+#~ msgstr ""
+#~ "L'option 'Paramètres régionaux' est utile lorsque vous voulez afficher "
+#~ "les jours, mois ou saison dans la langue du fascicule. Par exemple, si "
+#~ "vous avez un périodique allemand, vous pouvez utiliser l'option "
+#~ "'Paramètres régionaux' pour afficher les jours etc. en allemand."
+
+#~ msgid "|image1278|"
+#~ msgstr "|image1278|"
+
+#~ msgid ""
+#~ "The 'Begins with' number is the number of the issue you're holding in "
+#~ "your hand."
+#~ msgstr ""
+#~ "Le numéro 'Commence avec' est le numéro du fascicule que vous avez en "
+#~ "main."
+
+#~ msgid ""
+#~ "The 'Inner counter' is used to tell Koha where the \"receiving cycle\" "
+#~ "starts"
+#~ msgstr ""
+#~ "Le \"Compteur interne\" est utilisé dans Koha pour dire quand \"le cycle "
+#~ "de bulletinage\" commence"
+
+#~ msgid "|image749|"
+#~ msgstr "|image749|"
+
+#~ msgid "|image1274|"
+#~ msgstr "|image1274|"
+
+#~ msgid "|image1376|"
+#~ msgstr "|image1376|"
+
+#~ msgid "|image1377|"
+#~ msgstr "|image1377|"
+
+#~ msgid "|image1378|"
+#~ msgstr "|image1378|"
+
+#~ msgid "|image750|"
+#~ msgstr "|image750|"
+
+#~ msgid "|image751|"
+#~ msgstr "|image751|"
+
+#~ msgid "|image752|"
+#~ msgstr "|image752|"
+
+#, fuzzy
+#~ msgid ""
+#~ "From the page that opens up you can click 'Edit serial' with the issue "
+#~ "you want to receive checked."
+#~ msgstr ""
+#~ "Dans la page qui s'ouvre vous pouvez cliquer sur Modifier périodique avec "
+#~ "le fascicule que vous voulez bulletiner."
+
+#~ msgid "|image753|"
+#~ msgstr "|image753|"
+
+#~ msgid "|image754|"
+#~ msgstr "|image754|"
+
+#~ msgid "|image755|"
+#~ msgstr "|image755|"
+
+#~ msgid "|image1437|"
+#~ msgstr "|image1437|"
+
+#~ msgid "|image1438|"
+#~ msgstr "|image1438|"
+
+#~ msgid "|image1439|"
+#~ msgstr "|image1439|"
+
+#~ msgid "|image757|"
+#~ msgstr "|image757|"
+
+#~ msgid "|image758|"
+#~ msgstr "|image758|"
+
+#~ msgid "|image759|"
+#~ msgstr "|image759|"
+
+#~ msgid "|image760|"
+#~ msgstr "|image760|"
+
+#~ msgid "|image761|"
+#~ msgstr "|image761|"
+
+#~ msgid "|image762|"
+#~ msgstr "|image762|"
+
+#~ msgid "|image763|"
+#~ msgstr "|image763|"
+
+#~ msgid "|image764|"
+#~ msgstr "|image764|"
+
+#~ msgid ""
+#~ "When viewing the subscription in the OPAC there will be several options."
+#~ msgstr ""
+#~ "Lorsque vous consultez un abonnement dans l'OPAC, plusieurs options "
+#~ "s'offrent à vous."
+
+#~ msgid "|image765|"
+#~ msgstr "|image765|"
+
+#~ msgid "|image766|"
+#~ msgstr "|image766|"
+
+#~ msgid "|image767|"
+#~ msgstr "|image767|"
+
+#~ msgid "|image1279|"
+#~ msgstr "|image1279|"
+
+#~ msgid "|image768|"
+#~ msgstr "|image768|"
+
+#~ msgid "|image769|"
+#~ msgstr "|image769|"
+
+#~ msgid "|image770|"
+#~ msgstr "|image770|"
+
+#~ msgid "|image771|"
+#~ msgstr "|image771|"
+
+#~ msgid "|image772|"
+#~ msgstr "|image772|"
+
+#~ msgid "|image773|"
+#~ msgstr "|image773|"
+
+#~ msgid "|image774|"
+#~ msgstr "|image774|"
+
+#~ msgid "|image1356|"
+#~ msgstr "|image1356|"
+
+#~ msgid "|image775|"
+#~ msgstr "|image775|"
+
+#, fuzzy
+#~ msgid ""
+#~ "Another option is to click the 'Renew' link to the right of the "
+#~ "subscription on the Serial collection page."
+#~ msgstr ""
+#~ "L'autre option est de cliquer sur le lien \"Renouveler\" à droite de "
+#~ "l'abonnement sur la page État de Collection."
+
+#~ msgid "|image776|"
+#~ msgstr "|image776|"
+
+#~ msgid "|image777|"
+#~ msgstr "|image777|"
+
+#, fuzzy
+#~ msgid ""
+#~ "For the subscription length you'll want to fill in one of the three "
+#~ "fields presented: Number of issues, Number of months or Number of weeks."
+#~ msgstr ""
+#~ "Pour la durée de votre abonnement, vous devrez remplir un des trois "
+#~ "champs affichés: Nombre de numéros (de fascicules), Nombre de mois ou "
+#~ "Nombre de semaines."
+
+#~ msgid "|image778|"
+#~ msgstr "|image778|"
+
+#~ msgid "|image779|"
+#~ msgstr "|image779|"
+
+#~ msgid "|image780|"
+#~ msgstr "|image780|"
+
+#, fuzzy
+#~ msgid ""
+#~ "If you are receiving multiple issues at once, or have marked an issue as "
+#~ "'Late' or 'Missing' there you can click the 'Generate next' button below "
+#~ "the list of issues."
+#~ msgstr ""
+#~ "Si vous bulletinez plusieurs fascicules à la fois ou si le dernier "
+#~ "fascicule attendu a du retard, vous pouvez cliquer sur Générer le suivant "
+#~ "afin de créer le fascicule suivant."
+
+#~ msgid "|image756|"
+#~ msgstr "|image756|"
+
+#~ msgid ""
+#~ "This module will allow you to add custom fields to your serial "
+#~ "subscriptions for reporting and searching."
+#~ msgstr ""
+#~ "Ce module vous permet d'ajouter des zones personnalisées á vos "
+#~ "abonnements de périodique pour la recherche et les rapports."
+
+#~ msgid "*Get there:* Serials > Add subscription fields"
+#~ msgstr "*Aller à :* Périodiques > Ajouter des champs dans les abonnements"
+
+#, fuzzy
+#~ msgid ""
+#~ "To add custom fields simply click the 'Add subscription fields' link on "
+#~ "the left of the Serial page and choose the 'New fields' button"
+#~ msgstr ""
+#~ "Pour ajouter des champs personnalisés, cliquez sur le lien \"Ajouter des "
+#~ "champs dans les abonnements\" qui se trouve dans le menu de gauche de la "
+#~ "page des Périodiques, puis choisissez le bouton \"Nouveaux champs\""
+
+#~ msgid "|image1271|"
+#~ msgstr "|image1271|"
+
+#, fuzzy
+#~ msgid ""
+#~ "The form that appears will ask for either an authorized value or a MARC "
+#~ "field to populate the field with"
+#~ msgstr ""
+#~ "Dans le formulaire qui apparait, il faudra saisir soit une valeur "
+#~ "autorisée soit une zone MARC pour remplir le champ"
+
+#~ msgid "|image1272|"
+#~ msgstr "|image1272|"
+
+#, fuzzy
+#~ msgid ""
+#~ "You might want to track which department you're ordering this serial for"
+#~ msgstr ""
+#~ "Par exemple vous pouvez vouloir suivre pour quelle entité vous passez une "
+#~ "commande ou le code collection du périodique"
+
+#~ msgid "|image1273|"
+#~ msgstr "|image1273|"
+
+#, fuzzy
+#~ msgid ""
+#~ "When you view the subscription, the field will appear under 'Additional "
+#~ "fields'."
+#~ msgstr ""
+#~ "Lorsque vous consultez un abonnement dans l'OPAC, plusieurs options "
+#~ "s'offrent à vous."
+
+#~ msgid "|image1275|"
+#~ msgstr "|image1275|"
+
+#~ msgid "|image1276|"
+#~ msgstr "|image1276|"
+
+#, fuzzy
+#~ msgid "|image1380|"
+#~ msgstr "|image1380|"
+
+#~ msgid ""
+#~ "This data will then show when you are adding a subscriptionAdd field value"
+#~ msgstr ""
+#~ "Ces données seront maintenant visibles quand vous ajouterez un abonnement"
+
+#~ msgid "and when you view the subscription"
+#~ msgstr "et quand vous consultez l'abonnement"
+
+#~ msgid ""
+#~ "and when you search subscriptions (if you chose to make it 'searchable')"
+#~ msgstr ""
+#~ "et lorsque vous recherchez des abonnements (si vous décidez de les rendre "
+#~ "\"interrogeables\")"

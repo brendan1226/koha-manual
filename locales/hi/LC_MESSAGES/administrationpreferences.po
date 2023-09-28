@@ -1,0 +1,1533 @@
+# Compendium of hi.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-21 09:18+0000\n"
+"Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1692609507.790903\n"
+"X-Pootle-Path: /hi/manual22.11/administrationpreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/administrationpreferences.rst:6
+msgid "Administration"
+msgstr "प्रशासन"
+
+#: ../../source/administrationpreferences.rst:8
+msgid "These preferences are general settings for your system."
+msgstr "ये प्राथमिकताएं आपके सिस्टम के लिए सामान्य सेटिंग्स हैं."
+
+#: ../../source/administrationpreferences.rst:10
+msgid ""
+"*Get there:* More > Administration > Global system preferences > "
+"Administration"
+msgstr "* वहां जाएं: * अधिक> प्रशासन> वैश्विक प्रणाली प्राथमिकताएं> प्रशासन"
+
+#: ../../source/administrationpreferences.rst:13
+msgid "OrderPriceRounding"
+msgstr "OrderPriceRounding"
+
+#: ../../source/administrationpreferences.rst:15
+msgid ""
+"This system preference allows you to choose between using the precise value "
+"or a rounded value when charging fees."
+msgstr ""
+"यह प्रणाली वरीयता आपको शुल्क चार्ज करते समय सटीक मूल्य या एक गोल मूल्य का उपयोग करने के "
+"बीच चयन करने की अनुमति देती है।"
+
+#: ../../source/administrationpreferences.rst:20
+msgid "CAS authentication"
+msgstr "सीएएस प्रमाणीकरण"
+
+#: ../../source/administrationpreferences.rst:22
+msgid ""
+"The Central Authentication Service (CAS) is a single sign-on protocol for "
+"the web. If you don't know what this is, leave these preferences set to "
+"their defaults."
+msgstr ""
+"केंद्रीय प्रमाणन सेवा (कैस) वेब के लिए एक एकल साइन-ऑन प्रोटोकॉल है. यदि आप नहीं जानते कि "
+"यह क्या है, इन वरीयताओं को उनकी चूक के लिए सेट छोड़ दें."
+
+#: ../../source/administrationpreferences.rst:29
+msgid "casAuthentication"
+msgstr "casAuthentication"
+
+#: ../../source/administrationpreferences.rst:31
+msgid "Default: Don't use"
+msgstr "डिफ़ॉल्ट: प्रयोग नही करें"
+
+# Administration > CAS authentication
+#: ../../source/administrationpreferences.rst:33
+msgid "Asks: \\_\\_\\_ CAS for login authentication."
+msgstr "पूछे: \\_\\_\\_ लॉगिन प्रमाणीकरण के लिए कैस."
+
+#: ../../source/administrationpreferences.rst:38
+msgid "casLogout"
+msgstr "casLogout"
+
+# Administration > CAS authentication
+#: ../../source/administrationpreferences.rst:40
+msgid "Asks: Logout of CAS when logging out of Koha: \\_\\_\\_"
+msgstr "पूछते हैं: कोहा से लॉग आउट करते समय सीएएस का लॉगआउट:\\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:42
+#: ../../source/administrationpreferences.rst:153
+#: ../../source/administrationpreferences.rst:564
+#: ../../source/administrationpreferences.rst:609
+msgid "Default: No"
+msgstr "डिफ़ॉल्ट: नही"
+
+#: ../../source/administrationpreferences.rst:44
+#: ../../source/administrationpreferences.rst:164
+#: ../../source/administrationpreferences.rst:187
+#: ../../source/administrationpreferences.rst:291
+#: ../../source/administrationpreferences.rst:319
+#: ../../source/administrationpreferences.rst:340
+#: ../../source/administrationpreferences.rst:361
+#: ../../source/administrationpreferences.rst:381
+#: ../../source/administrationpreferences.rst:431
+#: ../../source/administrationpreferences.rst:505
+#: ../../source/administrationpreferences.rst:539
+#: ../../source/administrationpreferences.rst:566
+#: ../../source/administrationpreferences.rst:615
+#: ../../source/administrationpreferences.rst:631
+#: ../../source/administrationpreferences.rst:661
+#: ../../source/administrationpreferences.rst:709
+#: ../../source/administrationpreferences.rst:734
+#: ../../source/administrationpreferences.rst:762
+#: ../../source/administrationpreferences.rst:822
+#: ../../source/administrationpreferences.rst:860
+msgid "Values:"
+msgstr "मानः"
+
+#: ../../source/administrationpreferences.rst:46
+#: ../../source/administrationpreferences.rst:166
+#: ../../source/administrationpreferences.rst:568
+#: ../../source/administrationpreferences.rst:617
+msgid "No"
+msgstr "नहीं"
+
+#: ../../source/administrationpreferences.rst:48
+#: ../../source/administrationpreferences.rst:168
+#: ../../source/administrationpreferences.rst:570
+#: ../../source/administrationpreferences.rst:619
+msgid "Yes"
+msgstr "हाँ"
+
+#: ../../source/administrationpreferences.rst:50
+#: ../../source/administrationpreferences.rst:123
+#: ../../source/administrationpreferences.rst:138
+#: ../../source/administrationpreferences.rst:170
+#: ../../source/administrationpreferences.rst:193
+#: ../../source/administrationpreferences.rst:211
+#: ../../source/administrationpreferences.rst:230
+#: ../../source/administrationpreferences.rst:254
+#: ../../source/administrationpreferences.rst:276
+#: ../../source/administrationpreferences.rst:299
+#: ../../source/administrationpreferences.rst:325
+#: ../../source/administrationpreferences.rst:346
+#: ../../source/administrationpreferences.rst:367
+#: ../../source/administrationpreferences.rst:395
+#: ../../source/administrationpreferences.rst:411
+#: ../../source/administrationpreferences.rst:437
+#: ../../source/administrationpreferences.rst:456
+#: ../../source/administrationpreferences.rst:470
+#: ../../source/administrationpreferences.rst:485
+#: ../../source/administrationpreferences.rst:511
+#: ../../source/administrationpreferences.rst:545
+#: ../../source/administrationpreferences.rst:572
+#: ../../source/administrationpreferences.rst:637
+#: ../../source/administrationpreferences.rst:673
+#: ../../source/administrationpreferences.rst:687
+#: ../../source/administrationpreferences.rst:768
+#: ../../source/administrationpreferences.rst:782
+#: ../../source/administrationpreferences.rst:803
+#: ../../source/administrationpreferences.rst:836
+#: ../../source/administrationpreferences.rst:882
+#: ../../source/administrationpreferences.rst:902
+msgid "Description:"
+msgstr "विवरण:"
+
+#: ../../source/administrationpreferences.rst:52
+msgid ""
+"CAS single logout means that a user gets logged out not only from the CAS "
+"server but also from all visited CAS client applications when logged out in "
+"one of them or after reaching a timeout."
+msgstr ""
+"सीएएस एकल लॉगआउट का अर्थ है कि उपयोगकर्ता न केवल सीएएस सर्वर से लॉग आउट हो जाता है "
+"बल्कि सभी विज़िट किए गए सीएएस क्लाइंट अनुप्रयोगों से भी लॉग आउट हो जाता है जब उनमें से "
+"एक में लॉग आउट हो जाता है या टाइमआउट तक पहुंचने के बाद।"
+
+#: ../../source/administrationpreferences.rst:56
+msgid "**Note**"
+msgstr "**नोट**"
+
+#: ../../source/administrationpreferences.rst:58
+msgid ""
+"The CAS server has to be set up to allow single logout for this to take "
+"effect, otherwise the behavior will remain unchanged"
+msgstr ""
+"इसके लिए एकल लॉगआउट को प्रभावी करने के लिए सीएएस सर्वर स्थापित किया जाना चाहिए, "
+"अन्यथा व्यवहार अपरिवर्तित रहेगा"
+
+#: ../../source/administrationpreferences.rst:64
+msgid "casServerUrl"
+msgstr "casServerUrl"
+
+# Administration > CAS authentication
+#: ../../source/administrationpreferences.rst:66
+msgid "Asks: The CAS Authentication Server can be found at \\_\\_\\_"
+msgstr "पूछे: कैस प्रमाणीकरण सर्वर पाया जा सकता है पर  \\_\\_\\_"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:71
+msgid "Google OpenID Connect"
+msgstr "गूगल OpenID कनेक्ट"
+
+#: ../../source/administrationpreferences.rst:73
+msgid ""
+"Visit the `Google Developers Console <https://console.developers.google.com/"
+">`__ to obtain OAuth 2.0 credentials such as a client ID and client secret "
+"that are known to both Google and your application."
+msgstr ""
+"गूगल डेवलपर कंसोल <https://console.developers.google.com/>`__ पर जाएं, OAuth 2.0 "
+"प्रमाण-पत्र प्राप्त करने के लिए जैसे क्लाइंट आईडी और क्लाइंट रहस्य जो गूगल और आपके एप्लिकेशन "
+"दोनों के लिए जाने जाते हैं।"
+
+#: ../../source/administrationpreferences.rst:78
+msgid "|image1179|"
+msgstr "|image1179|"
+
+#: ../../source/administrationpreferences.rst:80
+msgid ""
+"Create a project, and give it some details to help you identify it later"
+msgstr "एक प्रोजेक्ट बनाएं, और इसे बाद में पहचानने में आपकी सहायता के लिए कुछ विवरण दें"
+
+#: ../../source/administrationpreferences.rst:83
+msgid "|image5|"
+msgstr "|image5|"
+
+#: ../../source/administrationpreferences.rst:85
+msgid "Next search for the Google Identity and Access Management API"
+msgstr "Google पहचान और एक्सेस प्रबंधन API के लिए अगली खोज"
+
+#: ../../source/administrationpreferences.rst:87
+msgid "|image6|"
+msgstr "|image6|"
+
+#: ../../source/administrationpreferences.rst:89
+msgid "Enable the Google Identity and Access Management API"
+msgstr "Google पहचान और एक्सेस प्रबंधन API सक्षम करें"
+
+#: ../../source/administrationpreferences.rst:91
+msgid "|image7|"
+msgstr "|image7|"
+
+#: ../../source/administrationpreferences.rst:93
+msgid "Go to 'Credentials' and set the OAuth cosent screen values"
+msgstr "'प्रमाण पत्र' पर जाएं और OAuth कोसेंट स्क्रीन मान सेट करें"
+
+#: ../../source/administrationpreferences.rst:95
+msgid "|image8|"
+msgstr "|image8|"
+
+#: ../../source/administrationpreferences.rst:97
+msgid "Next choose to 'Create credentials' from the 'Credentials' page"
+msgstr "इसके बाद 'प्रमाण-पत्र' पृष्ठ से 'प्रमाण-पत्र बनाएं' चुनें"
+
+#: ../../source/administrationpreferences.rst:99
+msgid "|image9|"
+msgstr "|image9|"
+
+#: ../../source/administrationpreferences.rst:101
+msgid ""
+"Choose 'Web application' from the 'Application type' menu and fill in the "
+"form presented"
+msgstr "'एप्लिकेशन प्रकार' मेनू से 'वेब एप्लिकेशन' चुनें और प्रस्तुत फॉर्म भरें"
+
+#: ../../source/administrationpreferences.rst:104
+msgid "|image10|"
+msgstr "|image10|"
+
+#: ../../source/administrationpreferences.rst:106
+msgid "Set 'Authorized JavaScript origins' to your OPACBaseURL"
+msgstr "अपने OPACBaseURL में 'अधिकृत जावास्क्रिप्ट उत्पत्ति' सेट करें"
+
+#: ../../source/administrationpreferences.rst:108
+msgid ""
+"Change the 'Authorized Redirect URIs' to http://YOUROPAC/cgi-bin/koha/svc/"
+"auth/googleopenidconnect"
+msgstr ""
+"'अधिकृत रीडायरेक्ट यूआरआई' को बदलें http://YOUROPAC/cgi-bin/koha/svc/auth/"
+"googleopenidconnect"
+
+#: ../../source/administrationpreferences.rst:111
+msgid ""
+"You will be presented with your values for your client ID and your client "
+"secret after saving"
+msgstr ""
+"सहेजने के बाद आपको अपने क्लाइंट आईडी और आपके क्लाइंट रहस्य के लिए अपने मूल्य प्रस्तुत किए जाएंगे"
+
+#: ../../source/administrationpreferences.rst:114
+msgid "|image11|"
+msgstr "|image11|"
+
+#: ../../source/administrationpreferences.rst:119
+msgid "GoogleOAuth2ClientID"
+msgstr "GoogleOAuth2ClientID"
+
+#: ../../source/administrationpreferences.rst:121
+msgid "Asks: Google OAuth2 Client ID: \\_\\_\\_"
+msgstr "पूछता है: Google OAuth2 क्लाइंट आईडी: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:125
+#: ../../source/administrationpreferences.rst:140
+msgid ""
+"Enter the client ID provided when setting up the Google API (see :ref:"
+"`Google OpenID Connect<google-openid-connect-label>` above)"
+msgstr ""
+"Google API सेट करते समय प्रदान की गई क्लाइंट आईडी दर्ज करें (देखें :ref:`Google OpenID "
+"Connect<google-openid-connect-label>` ऊपर)"
+
+#: ../../source/administrationpreferences.rst:128
+msgid ""
+"You will also need to enter the client secret in :ref:"
+"`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>` and enable :ref:"
+"`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` to use Google Open ID in "
+"the OPAC."
+msgstr ""
+"आपको OPAC में Google Open ID का उपयोग करने के लिए "
+":ref:`GoogleOAuth2ClientSecret<GoogleOAuth2ClientSecret-label>` में क्लाइंट "
+"सीक्रेट दर्ज करना होगा और :ref:`GoogleOpenIDConnect<GoogleOpenIDConnect-"
+"label>` को सक्षम करना होगा।"
+
+#: ../../source/administrationpreferences.rst:134
+msgid "GoogleOAuth2ClientSecret"
+msgstr "GoogleOAuth2ClientSecret"
+
+#: ../../source/administrationpreferences.rst:136
+msgid "Asks: Google OAuth2 Client Secret: \\_\\_\\_"
+msgstr "पूछता है: Google OAuth2 क्लाइंट सीक्रेट: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:143
+msgid ""
+"You will also need to enter the client secret in :ref:`GoogleOAuth2ClientID "
+"<GoogleOAuth2ClientID-label>` and enable :ref:`GoogleOpenIDConnect "
+"<GoogleOpenIDConnect-label>` to use Google Open ID in the OPAC."
+msgstr ""
+"आपको OPAC में Google Open ID का उपयोग करने के लिए :ref:`GoogleOAuth2ClientID"
+"`<GoogleOAuth2ClientID-label> में क्लाइंट सीक्रेट दर्ज करना होगा और सक्षम "
+":ref:`GoogleOpenIDConnect<GoogleOpenIDConnect-label>` करना होगा।"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:149
+msgid "GoogleOpenIDConnect"
+msgstr "GoogleOpenIDConnect"
+
+# Administration > Mozilla Persona
+#: ../../source/administrationpreferences.rst:151
+msgid "Asks: Use Google OpenID Connect login in the OPAC: \\_\\_\\_"
+msgstr "पूछता है: OPAC में Google OpenID Connect लॉगिन का उपयोग करें: \\_\\_\\_"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:157
+msgid ""
+"You will need to select OAuth2 when creating an app in the google cloud "
+"console, and set the web origin to your\\_opac\\_url and the redirect url to "
+"your\\_opac\\_url/cgi-bin/koha/svc/auth/googleopenidconnect ."
+msgstr ""
+"Google क्लाउड कंसोल में ऐप बनाने के लिए आपको OAuth2 का चयन करना होगा, और वेब मूल को "
+"सेट करना होगा your\\_opac\\_url और रीडायरेक्ट url को your\\_opac\\_url/cgi-bin/"
+"koha/svc/auth/googleopenidconnect ."
+
+#: ../../source/administrationpreferences.rst:162
+msgid "|image12|"
+msgstr "|image12|"
+
+#: ../../source/administrationpreferences.rst:172
+msgid ""
+"This system preference enables the ability to connect to the OPAC using "
+"Google OpenID Connect."
+msgstr ""
+"यह सिस्टम वरीयता Google OpenID Connect का उपयोग करके OPAC से कनेक्ट करने की क्षमता "
+"को सक्षम करती है।"
+
+#: ../../source/administrationpreferences.rst:175
+msgid ""
+"Make sure to also configure :ref:`GoogleOAuth2ClientID <GoogleOAuth2ClientID-"
+"label>` and :ref:`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>`"
+msgstr ""
+"कॉन्फ़िगर करना भी सुनिश्चित करें :ref:`GoogleOAuth2ClientID"
+"<GoogleOAuth2ClientID-label>` और :ref:`GoogleOAuth2ClientSecret"
+"<GoogleOAuth2ClientSecret-label>`"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:181
+msgid "GoogleOpenIDConnectAutoRegister"
+msgstr "GoogleOpenIDConnectAutoRegister"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:183
+msgid ""
+"Asks: \\_\\_\\_ patrons logging in with Google Open ID to automatically "
+"register."
+msgstr ""
+"पूछता है: \\_\\_\\_ Google ओपन आईडी के साथ लॉग इन करने वाले संरक्षक स्वचालित रूप से "
+"पंजीकरण करने के लिए।"
+
+#: ../../source/administrationpreferences.rst:185
+msgid "Default: Don't Allow"
+msgstr "डिफ़ॉल्ट: अनुमति न दें"
+
+#: ../../source/administrationpreferences.rst:189
+#: ../../source/administrationpreferences.rst:509
+msgid "Don't Allow"
+msgstr "अनुमति नहीं दें"
+
+#: ../../source/administrationpreferences.rst:191
+#: ../../source/administrationpreferences.rst:507
+msgid "Allow"
+msgstr "अनुमति दें"
+
+#: ../../source/administrationpreferences.rst:195
+msgid ""
+"When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` is enabled, this "
+"system preference enables the automatic creation of patrons in Koha when "
+"they log in using Google OpenID Connect."
+msgstr ""
+"जब :ref:`GoogleOpenIDConnect<GoogleOpenIDConnect-label>` सक्षम है, तो यह सिस्"
+"टम वरीयता कोहा में संरक्षकों के स्वत: निर्माण को सक्षम करती है जब वे Google "
+"OpenID Connect का उपयोग करके लॉग इन करते हैं।"
+
+#: ../../source/administrationpreferences.rst:199
+msgid ""
+"Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch "
+"<GoogleOpenIDConnectDefaultBranch-label>` and :ref:"
+"`GoogleOpenIDConnectDefaultCategory <GoogleOpenIDConnectDefaultCategory-"
+"label>` to set the default library and category code for those patrons "
+"created automatically."
+msgstr ""
+"स्वचालित रूप से बनाए गए उन संरक्षकों के लिए डिफ़ॉल्ट शाखा और श्रेणी कोड सेट "
+"करने के लिए  :ref:`GoogleOpenIDConnectDefaultBranch"
+"<GoogleOpenIDConnectDefaultBranch-label>` और "
+":ref:`GoogleOpenIDConnectDefaultCategory<GoogleOpenIDConnectDefaultCategory-"
+"label>` भरना सुनिश्चित करें।"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:206
+msgid "GoogleOpenIDConnectDefaultBranch"
+msgstr "GoogleOpenIDConnectDefaultBranch"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:208
+msgid ""
+"Asks: Use this branchcode when automatically registering a Google OpenID "
+"patron: \\_\\_\\_"
+msgstr ""
+"पूछता है: Google OpenID संरक्षक को स्वचालित रूप से पंजीकृत करते समय इस शाखा कोड का "
+"उपयोग करें: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:213
+msgid ""
+"When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:"
+"`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` "
+"are enabled, this system preference determines the default home library for "
+"those patrons created automatically."
+msgstr ""
+"जब :ref:`GoogleOpenIDConnect<GoogleOpenIDConnect-label>` और "
+":ref:`GoogleOpenIDConnectAutoRegister<GoogleOpenIDConnectAutoRegister-label>`"
+" सक्षम होते हैं, तो यह सिस्टम वरीयता स्वचालित रूप से बनाए गए संरक्षकों के लि"
+"ए डिफ़ॉल्ट होम शाखा निर्धारित करती है।"
+
+#: ../../source/administrationpreferences.rst:217
+msgid ""
+"Enter a branchcode. Branchcodes can be found in the :ref:"
+"`libraries<libraries-label>` section of the administration module."
+msgstr ""
+"एक शाखा कोड दर्ज करें। ब्रांच कोड प्रशासन मॉड्यूल के  :ref:`पुस्तकालयों<libraries-"
+"label>` अनुभाग में पाए जा सकते हैं।"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:220
+msgid ""
+"Make sure to fill out :ref:`GoogleOpenIDConnectDefaultCategory "
+"<GoogleOpenIDConnectDefaultCategory-label>` also."
+msgstr ""
+":ref:`GoogleOpenIDConnectDefaultCategory<GoogleOpenIDConnectDefaultCategory-"
+"label>` भी भरना सुनिश्चित करें।"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:225
+msgid "GoogleOpenIDConnectDefaultCategory"
+msgstr "GoogleOpenIDConnectDefaultCategory"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:227
+msgid ""
+"Asks: Use this category code when automatically registering a Google OpenID "
+"patron: \\_\\_\\_"
+msgstr ""
+"पूछता है: Google OpenID संरक्षक को स्वचालित रूप से पंजीकृत करते समय इस श्रेणी कोड का "
+"उपयोग करें: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:232
+msgid ""
+"When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:"
+"`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` "
+"are enabled, this system preference determines the default patron category "
+"for those patrons created automatically."
+msgstr ""
+"जब :ref:`GoogleOpenIDConnect<GoogleOpenIDConnect-label>` और "
+":ref:`GoogleOpenIDConnectAutoRegister<GoogleOpenIDConnectAutoRegister-label>`"
+" सक्षम हैं, यह प्रणाली वरीयता उन संरक्षकों के लिए डिफ़ॉल्ट संरक्षक श्रेणी "
+"निर्धारित करती है जो स्वचालित रूप से बनाए गए हैं।"
+
+#: ../../source/administrationpreferences.rst:236
+msgid ""
+"Enter a category code. Category codes can be found in the :ref:`patron "
+"categories<patron-categories-label>` section of the administration module."
+msgstr ""
+"एक श्रेणी कोड दर्ज करें। श्रेणी कोड प्रशासन मॉड्यूल के  :ref:`संरक्षक श्रेणियों<patron-"
+"categories-label>` अनुभाग में पाए जा सकते हैं।"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:240
+msgid ""
+"Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch "
+"<GoogleOpenIDConnectDefaultBranch-label>` also."
+msgstr ""
+":ref:`GoogleOpenIDConnectDefaultBranch<GoogleOpenIDConnectDefaultBranch-"
+"label>` भी भरना सुनिश्चित करें।"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:245
+msgid "GoogleOpenIDConnectDomain"
+msgstr "GoogleOpenIDConnectDomain"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:247
+msgid ""
+"Asks: Restrict Google OpenID Connect to this domain (or subdomain of this "
+"domain): \\_\\_\\_"
+msgstr ""
+"पूछता है: Google OpenID को प्रतिबंधित करें इस डोमेन से कनेक्ट करें (या इस डोमेन का उप "
+"डोमेन): \\_\\_\\_"
+
+# Administration > Google OpenID Connect
+#: ../../source/administrationpreferences.rst:252
+msgid "Leave blank for all google domains"
+msgstr "सभी गूगल डोमेन के लिए खाली छोड़ दो"
+
+#: ../../source/administrationpreferences.rst:256
+msgid "This system preference limits the log in of patrons to certain domains."
+msgstr "यह सिस्टम वरीयता कुछ डोमेन में संरक्षक के लॉग इन को सीमित करती है।"
+
+#: ../../source/administrationpreferences.rst:261
+msgid "Interface options"
+msgstr "इंटरफ़ेस विकल्प"
+
+#: ../../source/administrationpreferences.rst:263
+msgid "These preference are related to your Koha interface"
+msgstr "ये प्राथमिकताएं आपके कोहा इंटरफ़ेस करने के लिए संबंधित हैं"
+
+#: ../../source/administrationpreferences.rst:268
+msgid "AddressForFailedOverdueNotices"
+msgstr "AddressForFailedOverdueNotices"
+
+#: ../../source/administrationpreferences.rst:270
+msgid "Default: Blank"
+msgstr "डिफ़ॉल्ट: खाली"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:272
+msgid ""
+"Asks: Email address failed overdue notices are sent to: \\_\\_\\_ If left "
+"empty then it will fallback to the first defined address in the following "
+"list: Library ReplyTo, Library Email, ReplytoDefault and "
+"KohaAdminEmailAddress."
+msgstr ""
+"पूछता है: ईमेल पता विफल अतिदेय नोटिस भेजा जाता है: \\_\\_\\_ यदि खाली छोड़ दिया "
+"जाता है तो यह निम्नलिखित सूची में पहले परिभाषित पते पर वापस आ जाएगा: लाइब्रेरी रिप्लाई "
+"टू, लाइब्रेरी ईमेल, रिप्लाईटोडिफॉल्ट और कोहाएडमिन ईमेल एड्रेस।"
+
+#: ../../source/administrationpreferences.rst:278
+msgid ""
+"This system preference controls where the summarized overdue email for "
+"patrons without email addresses is sent to."
+msgstr ""
+"यह सिस्टम वरीयता नियंत्रित करती है कि बिना ईमेल पते वाले संरक्षकों के लिए "
+"सारांशित अतिदेय ईमेल कहां भेजा जाता है।"
+
+#: ../../source/administrationpreferences.rst:284
+msgid "DebugLevel"
+msgstr "DebugLevel"
+
+#: ../../source/administrationpreferences.rst:286
+msgid "Default: lots of"
+msgstr "डिफ़ॉल्ट: बहुत सारा"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:288
+msgid ""
+"Asks: Show \\_\\_\\_ debugging information in the browser when an internal "
+"error occurs."
+msgstr ""
+"पूछता है: दिखाएँ \\_\\_\\_ ब्राउज़र में जानकारी डिबगिंग एक आंतरिक त्रुटि तब होती है जब."
+
+#: ../../source/administrationpreferences.rst:293
+msgid "lots of - will show as much information as possible"
+msgstr "बहुत - जितना संभव हो उतना जानकारी दिखाएगा"
+
+#: ../../source/administrationpreferences.rst:295
+msgid "no - will only show basic error messages"
+msgstr "नहीं - केवल बुनियादी त्रुटि संदेश दिखाएगा"
+
+#: ../../source/administrationpreferences.rst:297
+msgid "some - will show only some of the information available"
+msgstr "कुछ - केवल जानकारी उपलब्ध कुछ दिखाएगा"
+
+#: ../../source/administrationpreferences.rst:301
+msgid ""
+"This system preference determines how much information will be sent to the "
+"user's screen when the system encounters an error. The most detail will be "
+"sent when the value level is set at 2, some detail will be sent when the "
+"value is set at 1, and only a basic error message will display when the "
+"value is set at 0. This setting is especially important when a system is new "
+"and the administration is interested in working out the bugs (errors or "
+"problems) quickly. Having detailed error messages makes quick fixes more "
+"likely in problem areas."
+msgstr ""
+"यह सिस्टम वरीयता निर्धारित करता है कितना जानकारी उपयोगकर्ता के स्क्रीन के लि"
+"ए भेजा जाएगा जब सिस्टम किसी त्रुटि का सामना. सबसे अधिक विस्तार जब मूल्य स्तर "
+"2 पर सेट किया जाता है, कुछ विस्तार से जब मान 1 पर सेट किया जाता है के लिए "
+"भेजा जाएगा, और केवल एक बुनियादी त्रुटि संदेश जब मान 0 पर सेट है यह सेटिंग "
+"विशेष रूप से महत्वपूर्ण है जब प्रदर्शित करेगा भेजा जाएगा एक सिस्टम नया है और "
+"प्रशासन जल्दी से कीड़े (त्रुटियों या समस्याओं) बाहर काम करने में रुचि रखता है"
+". विस्तृत त्रुटि संदेशों होने की समस्या क्षेत्रों में जल्दी सुधार और अधिक "
+"होने की संभावना है."
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:313
+msgid "DefaultToLoggedInLibraryCircRules"
+msgstr "DefaultToLoggedInLibraryCircRules"
+
+#: ../../source/administrationpreferences.rst:315
+#: ../../source/administrationpreferences.rst:335
+#: ../../source/administrationpreferences.rst:356
+msgid "Default: all libraries"
+msgstr "डिफ़ॉल्ट: सभी पुस्तकालय"
+
+#: ../../source/administrationpreferences.rst:317
+msgid ""
+"Asks: When editing circulation rules show \\_\\_\\_ the rules by default."
+msgstr ""
+"पूछते हैं: परिसंचरण नियमों को संपादित करते समय \\_\\_\\_ डिफ़ॉल्ट रूप से नियम दिखाते हैं।"
+
+#: ../../source/administrationpreferences.rst:321
+#: ../../source/administrationpreferences.rst:342
+#: ../../source/administrationpreferences.rst:363
+msgid "all libraries"
+msgstr "सभी पुस्तकालय "
+
+#: ../../source/administrationpreferences.rst:323
+#: ../../source/administrationpreferences.rst:344
+#: ../../source/administrationpreferences.rst:365
+msgid "logged in library's"
+msgstr "पुस्तकालय में लॉग इन"
+
+#: ../../source/administrationpreferences.rst:327
+msgid ""
+"This system preference controls the default value in the library pull down "
+"found at the top of the :ref:`circulation and fines rules <circulation-and-"
+"fines-rules-label>`."
+msgstr ""
+"यह वरीयता शाखा के डिफ़ॉल्ट मान को नियंत्रित करती है जो नीचे के शीर्ष पर पाई "
+"जाती है :ref:`परिसंचरण और जुर्माना नियम<circulation-and-fines-rules-label>'।"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:333
+msgid "DefaultToLoggedInLibraryNoticesSlips"
+msgstr "DefaultToLoggedInLibraryNoticesSlips"
+
+#: ../../source/administrationpreferences.rst:337
+msgid ""
+"Asks: When editing notices and slips show the \\_\\_\\_ notices and slips by "
+"default."
+msgstr ""
+"पूछते हैं: नोटिस और पर्ची संपादित करते समय \\_\\_\\_ नोटिस और डिफ़ॉल्ट रूप से पर्ची "
+"दिखाते हैं।"
+
+#: ../../source/administrationpreferences.rst:348
+msgid ""
+"This system preference controls the default value in the library pull down "
+"found at the top of the :ref:`notices and slips <notices-and-slips-label>` "
+"tool."
+msgstr ""
+"यह सिस्टम वरीयता लाइब्रेरी में डिफ़ॉल्ट मान को नियंत्रित करता है। :ref:`नोटि"
+"स और पर्ची <notices-and-slips-label>` उपकरण."
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:354
+msgid "DefaultToLoggedInLibraryOverdueTriggers"
+msgstr "DefaultToLoggedInLibraryOverdueTriggers"
+
+#: ../../source/administrationpreferences.rst:358
+msgid ""
+"Asks: When editing overdue notice/status triggers show the \\_\\_\\_ rules "
+"by default."
+msgstr ""
+"Asks: अतिदेय नोटिस / स्थिति ट्रिगर्स संपादित करते समय डिफ़ॉल्ट रूप से \\_\\_\\_ नियम "
+"दिखाते हैं।"
+
+#: ../../source/administrationpreferences.rst:369
+msgid ""
+"This system preference controls the default value in the library pull down "
+"found at the top of the :ref:`overdue notice/status triggers <overdue-notice/"
+"status-triggers-label>`."
+msgstr ""
+"यह वरीयता शाखा के डिफ़ॉल्ट मान को नियंत्रित करती है जो नीचे के शीर्ष पर पाई "
+"जाती है :ref:`ओवरड्यू नोटिस / स्टेटस ट्रिगर'।<overdue-notice/status-triggers-"
+"label>"
+
+#: ../../source/administrationpreferences.rst:375
+msgid "CSVDelimiter"
+msgstr "सीएसवीडेलिमिटर"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:377
+msgid "Asks: Default separator for columns in an exported CSV file: \\_\\_\\_."
+msgstr ""
+"पूछता है: निर्यात की गई सीएसवी फ़ाइल में कॉलम के लिए डिफ़ॉल्ट विभाजक: \\_\\_\\_."
+
+#: ../../source/administrationpreferences.rst:379
+msgid "Default: semicolons"
+msgstr "डिफाल्ट: सेमीकॉलम"
+
+#: ../../source/administrationpreferences.rst:383
+msgid "#'s"
+msgstr "#'s"
+
+#: ../../source/administrationpreferences.rst:385
+msgid "backslashes"
+msgstr "बैकस्लैश"
+
+#: ../../source/administrationpreferences.rst:387
+msgid "commas"
+msgstr "अल्पविराम"
+
+#: ../../source/administrationpreferences.rst:389
+msgid "semicolons"
+msgstr "अर्द्ध विराम"
+
+#: ../../source/administrationpreferences.rst:391
+msgid "slashes"
+msgstr "स्लैश"
+
+#: ../../source/administrationpreferences.rst:393
+msgid "tabs"
+msgstr "टैब्स"
+
+#: ../../source/administrationpreferences.rst:397
+msgid ""
+"This system preference determines how reports exported from Koha will "
+"separate data. In many cases you will be able to change this option when "
+"exporting if you'd like."
+msgstr ""
+"यह प्रणाली वरीयता यह निर्धारित करती है कि कोहा से निर्यात की गई रिपोर्ट डेटा "
+"कैसे अलग करेगी। कई मामलों में आप चाहें तो निर्यात करते समय इस विकल्प को बदल "
+"सकेंगे।"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:404
+msgid "KohaAdminEmailAddress"
+msgstr "KohaAdminEmailAddress"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:406
+msgid ""
+"This is the default 'From' address for emails unless there is one for the "
+"particular library, and is referred to when an internal error occurs."
+msgstr ""
+"यह ईमेल के लिए 'पते से डिफ़ॉल्ट' है जब तक कि किसी विशेष पुस्तकालय के लिए एक "
+"न हो, और जब एक आंतरिक त्रुटि होती है तो उसे संदर्भित किया जाता है।"
+
+#: ../../source/administrationpreferences.rst:409
+msgid "Asks: Use \\_\\_\\_ as the email address for the administrator of Koha."
+msgstr "पूछता है: प्रयोग करें \\_\\_\\_ कोहा के व्यवस्थापक के लिए ईमेल पते के रूप में."
+
+#: ../../source/administrationpreferences.rst:413
+msgid ""
+"This system preference allows one email address to be used in warning "
+"messages set to the OPAC. If no email address is set for the library this "
+"address will receive messages from patrons regarding modification requests, "
+"purchase suggestions, and questions or information regarding overdue "
+"notices. It is recommended that a email address that can be accessed by "
+"multiple staff members be used for this purpose so that if one librarian is "
+"out the others can address these requests. This email address can be changed "
+"when needed."
+msgstr ""
+"यह प्रणाली वरीयता एक ईमेल पते को ओपेक को सेट चेतावनी संदेशों में उपयोग करने "
+"की अनुमति देती है। यदि लाइब्रेरी के लिए कोई ईमेल पता सेट नहीं किया गया है, तो"
+" यह पता संशोधन अनुरोधों, खरीद सुझावों और अतिदेय नोटिस के बारे में प्रश्न या "
+"जानकारी के बारे में संरक्षक से संदेश प्राप्त करेगा। यह अनुशंसा की जाती है कि "
+"एक ईमेल पता जिसे कई स्टाफ सदस्यों द्वारा एक्सेस किया जा सकता है, इस उद्देश्य "
+"के लिए उपयोग किया जाए ताकि यदि एक लाइब्रेरियन बाहर हो तो अन्य इन अनुरोधों को "
+"संबोधित कर सकें। जरूरत पड़ने पर इस ईमेल पते को बदला जा सकता है।"
+
+#: ../../source/administrationpreferences.rst:425
+msgid "noItemTypeImages"
+msgstr "noItemTypeImages"
+
+#: ../../source/administrationpreferences.rst:427
+msgid "Asks: \\_\\_\\_ itemtype icons in the staff interface."
+msgstr "पूछता है: \\_\\_\\_ itemtype आइकन स्टाफ इंटरफ़ेस में "
+
+#: ../../source/administrationpreferences.rst:429
+msgid "Default: Show"
+msgstr "डिफ़ॉल्ट: दिखाएँ"
+
+#: ../../source/administrationpreferences.rst:433
+msgid "Don't show"
+msgstr "नहीं दिखाएं "
+
+#: ../../source/administrationpreferences.rst:435
+msgid "Show"
+msgstr "दिखाएँ"
+
+#: ../../source/administrationpreferences.rst:439
+msgid ""
+"This system preference allows the system administrator to determine if users "
+"will be able to set and see an item type icon in the catalog in the staff "
+"interface."
+msgstr ""
+"यह सिस्टम वरीयता सिस्टम व्यवस्थापक को यह निर्धारित करने की अनुमति देती है कि "
+"क्या उपयोगकर्ता स्टाफ इंटरफ़ेस में कैटलॉग में एक आइटम प्रकार आइकन सेट और देख "
+"पाएंगे।"
+
+#: ../../source/administrationpreferences.rst:442
+msgid ""
+"If images of item types are disabled, text labels for item types will still "
+"appear in the staff interface."
+msgstr ""
+"यदि आइटम प्रकार की छवियां अक्षम हैं, तो आइटम प्रकार के लिए पाठ लेबल अभी भी कर्मचारी "
+"इंटरफ़ेस में दिखाई देंगे।"
+
+#: ../../source/administrationpreferences.rst:445
+msgid ""
+"The :ref:`OpacNoItemTypeImages <OpacNoItemTypeImages-label>` system "
+"preference is used to show or hide the itemtype images in the OPAC."
+msgstr ""
+"यह :ref:`OpacNoItemTypeImages<OpacNoItemTypeImages-label>` प्रणाली वरीयता ओपै"
+"क में आइटमटाइप छवियों को दिखाने या छिपाने के लिए उपयोग की जाती है।"
+
+#: ../../source/administrationpreferences.rst:451
+msgid "ReplytoDefault"
+msgstr "ReplytoDefault"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:453
+msgid ""
+"Asks: Use \\_\\_\\_ as the email address that will be set as the replyto in "
+"emails"
+msgstr "पूछता है: उपयोग \\_\\_\\_ ई-मेल पते के रूप में ईमेल में उत्तर के रूप में सेट किया जाएगा"
+
+#: ../../source/administrationpreferences.rst:458
+msgid ""
+"By default replies to notice emails will go to the `library email address "
+"<#libraries-groups>`__, if you would like to specify a default email address "
+"for all replies to notices you can do that here."
+msgstr ""
+"नोटिफिकेशन के सभी उत्तरों के लिए यदि आप कोई डिफ़ॉल्ट ईमेल पता निर्दिष्ट करना चाहते हैं, "
+"तो ईमेल को नोटिस करने के लिए डिफ़ॉल्ट रूप से `पुस्तकालय ई-मेल पता <<#libraries-"
+"groups>` __ पर जाएंगे, तो आप यहां ऐसा कर सकते हैं।"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:465
+msgid "ReturnpathDefault"
+msgstr "ReturnpathDefault"
+
+#: ../../source/administrationpreferences.rst:467
+msgid ""
+"Asks: Use \\_\\_\\_ as the email address set as the return path, if you "
+"leave this empty the KohaAdminEmailAddress will be used."
+msgstr ""
+"पूछता है: उपयोग \\_\\_\\_ ईमेल पता, वापसी पथ के रूप में सेट है, तो आप इसे खाली छोड़ के "
+"रूप में KohaAdminEmailAddress इस्तेमाल किया जाएगा."
+
+#: ../../source/administrationpreferences.rst:472
+msgid ""
+"The return path is the email address that bounces will be delivered to. By "
+"default bounced notices will go to the `library email address <#libraries-"
+"groups>`__, if you would like to specify a default email address for bounces "
+"to go to then fill in this system preference."
+msgstr ""
+"वापसी पथ ईमेल पता है जिसे उछाल दिया जाएगा। डिफ़ॉल्ट रूप से बाउंस किए गए नोटि"
+"स `लाइब्रेरी ईमेल पते <#libraries-groups>` __ पर जाएंगे, यदि आप इस सिस्टम "
+"वरीयता को भरने के लिए बाउंस के लिए एक डिफ़ॉल्ट ईमेल पता निर्दिष्ट करना चाहते "
+"हैं।"
+
+#: ../../source/administrationpreferences.rst:480
+msgid "SendAllEmailsTo"
+msgstr "SendAllEmailsTo"
+
+#: ../../source/administrationpreferences.rst:482
+msgid ""
+"Asks: Email to redirect all messages to: \\_\\_\\_ (Leave this field empty "
+"to send messages to their normal recipient)"
+msgstr ""
+"पूछता है: सभी संदेशों को पुनर्निर्देशित करने के लिए ईमेल: \\_\\_\\_ (अपने सामान्य "
+"प्राप्तकर्ता को संदेश भेजने के लिए इस क्षेत्र को खाली छोड़ दें)"
+
+#: ../../source/administrationpreferences.rst:487
+msgid ""
+"This system preference is used to override any patron email address with "
+"this one when sending notices. This is meant to be used in a testing "
+"environment to test notices and to avoid spamming patrons."
+msgstr ""
+"नोटिस भेजने पर इस एक के साथ किसी भी संरक्षक ईमेल पते को ओवरराइड करने के लिए इस सिस्टम "
+"वरीयता का उपयोग किया जाता है। इसका उपयोग नोटिस का परीक्षण करने और स्पैमिंग संरक्षक से "
+"बचने के लिए परीक्षण वातावरण में उपयोग किया जाता है।"
+
+#: ../../source/administrationpreferences.rst:491
+#: ../../source/administrationpreferences.rst:645
+#: ../../source/administrationpreferences.rst:669
+#: ../../source/administrationpreferences.rst:789
+#: ../../source/administrationpreferences.rst:843
+#: ../../source/administrationpreferences.rst:889
+#: ../../source/administrationpreferences.rst:909
+msgid "**Important**"
+msgstr "**महत्वपूर्ण**"
+
+#: ../../source/administrationpreferences.rst:493
+msgid ""
+"This is not to be used in a production environment. Otherwise, no patron "
+"will receive their intended notices."
+msgstr ""
+"उत्पादन वातावरण में इसका उपयोग नहीं किया जाना है। अन्यथा, कोई संरक्षक अपने इच्छित "
+"नोटिस प्राप्त नहीं करेगा।"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:499
+msgid "virtualshelves"
+msgstr "virtualshelves"
+
+#: ../../source/administrationpreferences.rst:501
+msgid "Default: Allow"
+msgstr "डिफ़ॉल्ट: अनुमति दें"
+
+# Administration > Interface options
+#: ../../source/administrationpreferences.rst:503
+msgid ""
+"Asks: \\_\\_\\_ staff and patrons to create and view saved lists of books."
+msgstr ""
+"पूछता है: \\_\\_\\_ किताबों की सहेजी सूची बनाने और देखने के लिए कर्मचारियों और संरक्षक"
+
+#: ../../source/administrationpreferences.rst:513
+msgid ""
+"This system preference controls whether the lists functionality will be "
+"available in the staff interface and OPAC. If this is set to \"Don't allow\" "
+"then no one will be able to save items to public or private lists."
+msgstr ""
+"यह प्रणाली वरीयता नियंत्रित करती है कि क्या सूची कार्यक्षमता स्टाफ इंटरफ़ेस "
+"और ओपीएसी में उपलब्ध होगी। यदि यह \"अनुमति नहीं है\" पर सेट है, तो कोई भी "
+"सार्वजनिक या निजी सूचियों में आइटम को नहीं सहेजने में सक्षम नहीं होगा।"
+
+#: ../../source/administrationpreferences.rst:521
+msgid "Login options"
+msgstr "लॉगिन विकल्प"
+
+#: ../../source/administrationpreferences.rst:523
+msgid "These preferences are related to logging into your Koha system"
+msgstr "ये प्राथमिकताएं आपके कोहा प्रणाली में प्रवेश करने के लिए संबंधित हैं"
+
+#: ../../source/administrationpreferences.rst:528
+msgid "AutoLocation"
+msgstr "AutoLocation"
+
+#: ../../source/administrationpreferences.rst:530
+msgid "Default: Don't require"
+msgstr "डिफ़ॉल्ट: की आवश्यकता नहीं है"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:532
+msgid ""
+"Asks: \\_\\_\\_ staff to log in from a computer in the IP address range "
+"specified by their library (if any)."
+msgstr ""
+"पूछता है: \\_\\_\\_ स्टाफ आईपी पते रेंज उनकी पुस्तकालय द्वारा निर्दिष्ट (अगर कोई है) में "
+"एक कंप्यूटर से लॉग इन कर सकते हैं."
+
+#: ../../source/administrationpreferences.rst:535
+msgid "Set IP address range in the library administration area"
+msgstr "पुस्तकालय प्रशासन क्षेत्र में स्थापित आईपी पते रेंज"
+
+#: ../../source/administrationpreferences.rst:537
+msgid ""
+"*Get there:* More > Administration > Basic Parameters > :ref:`Libraries "
+"<libraries-label>`"
+msgstr "*वहां जाओ:*अधिक> प्रशासन> मूल पैरामीटर> :ref:`Libraries <libraries-label>`"
+
+#: ../../source/administrationpreferences.rst:541
+msgid "Don't require"
+msgstr "की आवश्यकता नहीं है"
+
+#: ../../source/administrationpreferences.rst:543
+msgid "Require"
+msgstr "आवश्यक है"
+
+#: ../../source/administrationpreferences.rst:547
+msgid ""
+"This system preference protects the system by blocking unauthorized users "
+"from accessing the staff interface program and settings. Authorized and "
+"unauthorized users are determined by their computer's IP addresses. When the "
+"preference is set to 'Require', IP authorization is in effect and "
+"unauthorized IP addresses will be blocked. This means that staff cannot work "
+"from home unless their IP address has been authorized. When set to 'Don't "
+"require', anyone with a staff interface login will have access no matter "
+"which IP address they are using."
+msgstr ""
+"यह सिस्टम वरीयता अनधिकृत उपयोगकर्ताओं को स्टाफ इंटरफ़ेस प्रोग्राम और सेटिंग्"
+"स तक पहुंचने से रोककर सिस्टम को बचाती है। अधिकृत और अनधिकृत उपयोगकर्ता उनके "
+"कंप्यूटर के आईपी पते द्वारा निर्धारित किए जाते हैं। जब वरीयता को 'आवश्यकता' "
+"पर सेट किया जाता है, तो आईपी प्राधिकरण प्रभाव में होता है और अनधिकृत आईपी पते"
+" अवरुद्ध हो जाएंगे। इसका मतलब यह है कि कर्मचारी घर से काम नहीं कर सकते जब तक "
+"कि उनका आईपी पता अधिकृत नहीं किया गया हो। जब 'आवश्यकता नहीं' पर सेट किया जाता"
+" है, तो स्टाफ इंटरफ़ेस लॉगिन वाले किसी भी व्यक्ति को कोई फर्क नहीं पड़ता कि "
+"वे किस आईपी पते का उपयोग कर रहे हैं।"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:559
+msgid "IndependentBranches"
+msgstr "IndependentBranches"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:561
+msgid ""
+"Asks: Prevent staff (but not superlibrarians) from modifying objects (holds, "
+"items, patrons, etc.) belonging to other libraries: \\_\\_\\_"
+msgstr ""
+"पूछता है: अन्य पुस्तकालयों से संबंधित वस्तुओं (होल्ड, आइटम, संरक्षक, आदि) को संशोधित करने से "
+"स्टाफ (लेकिन सुपरलाइब्रेरियन नहीं) को रोकें:\\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:574
+msgid ""
+"This system preference should only be used by library systems which are "
+"sharing a single Koha installation among multiple branches but are "
+"considered independent organizations, meaning they do not share material or "
+"patrons with other branches and do not plan to change that in the future. If "
+"set to 'Yes' it increases the security between library branches by:"
+msgstr ""
+"इस प्रणाली की वरीयता का उपयोग केवल लाइब्रेरी सिस्टम द्वारा किया जाना चाहिए जो"
+" कई शाखाओं के बीच एक एकल कोहा स्थापना साझा कर रहे हैं, लेकिन स्वतंत्र संगठन "
+"माना जाता है, जिसका अर्थ है कि वे अन्य शाखाओं के साथ सामग्री या संरक्षक साझा "
+"नहीं करते हैं और भविष्य में इसे बदलने की योजना नहीं बनाते हैं। यदि 'हाँ' पर "
+"सेट किया जाता है तो यह पुस्तकालय शाखाओं के बीच सुरक्षा को बढ़ाता है:"
+
+#: ../../source/administrationpreferences.rst:581
+msgid ""
+"prohibiting staff users from logging into another library from within the "
+"staff interface,"
+msgstr ""
+"स्टाफ़ उपयोगकर्ताओं को स्टाफ़ इंटरफ़ेस के भीतर से किसी अन्य लाइब्रेरी में "
+"प्रवेश करने से रोकना,"
+
+#: ../../source/administrationpreferences.rst:584
+msgid ""
+"filtering out patrons from patron searches who are not a part of the login "
+"library conducting the search,"
+msgstr ""
+"संरक्षक खोजों से संरक्षकों को फ़िल्टर करना जो खोज करने वाली लॉगिन लाइब्रेरी "
+"का हिस्सा नहीं हैं,"
+
+#: ../../source/administrationpreferences.rst:587
+msgid ""
+"limiting the location choices to the login library when adding or modifying "
+"an item record,"
+msgstr ""
+"आइटम रिकॉर्ड जोड़ते या संशोधित करते समय स्थान विकल्पों को लॉगिन लाइब्रेरी तक "
+"सीमित करना,"
+
+#: ../../source/administrationpreferences.rst:590
+msgid ""
+"preventing users from other library locations from placing holds or checking "
+"out materials from library branches other than their own, and"
+msgstr ""
+"अन्य शाखा स्थानों के उपयोगकर्ताओं को स्वयं के अलावा अन्य पुस्तकालय शाखाओं से सामग्री रखने या "
+"चेक आउट करने से रोकना, और"
+
+#: ../../source/administrationpreferences.rst:593
+msgid ""
+"preventing staff from editing item records which belong to other library "
+"branches."
+msgstr ""
+"अन्य पुस्तकालय शाखाओं से संबंधित मद अभिलेखों को संपादित करने से कर्मचारियों को रोकना।"
+
+#: ../../source/administrationpreferences.rst:596
+msgid ""
+"All of these security safeguards can be overridden only by the "
+"superlibrarian, the highest level of privileges."
+msgstr ""
+"इन सभी सुरक्षा उपायों को केवल सुपरलाइब्रेरियन, उच्चतम स्तर के विशेषाधिकारों द्वारा ही "
+"ओवरराइड किया जा सकता है।"
+
+#: ../../source/administrationpreferences.rst:601
+msgid ""
+"It is important that this value be set before going live and that it **NOT** "
+"be changed while in production."
+msgstr ""
+"यह महत्वपूर्ण है कि यह मान लाइव होने से पहले सेट किया जाए और उत्पादन के दौरान इसे **नहीं "
+"** बदला जाए।"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:607
+msgid "IndependentBranchesPatronModifications"
+msgstr "IndependentBranchesPatronModifications"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:611
+msgid ""
+"Asks: Prevent staff (but not superlibrarians) from viewing and approving/"
+"denying patron modification requests for patrons belonging to other "
+"libraries. \\_\\_\\_"
+msgstr ""
+"पूछता है: अन्य पुस्तकालयों से संबंधित संरक्षकों के लिए संरक्षक संशोधन अनुरोधों को देखने और "
+"स्वीकार करने / अस्वीकार करने से कर्मचारियों को (लेकिन सुपरलाइनरियन नहीं) रोकें. \\_\\_\\_"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:624
+msgid "SessionRestrictionByIP"
+msgstr "SessionRestrictionByIP"
+
+#: ../../source/administrationpreferences.rst:626
+msgid "Default: Enable"
+msgstr "डिफ़ॉल्ट: सक्षम"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:628
+msgid ""
+"Asks: \\_\\_\\_ check for change in remote IP address for session security. "
+"Disable only when remote IP address changes frequently."
+msgstr ""
+"पूछता है: \\_\\_\\_ सत्र सुरक्षा के लिए दूरस्थ आईपी पते में परिवर्तन की जांच करें। केवल जब "
+"दूरस्थ आईपी पते अक्सर बदलता है अक्षम करें"
+
+#: ../../source/administrationpreferences.rst:633
+msgid "Disable"
+msgstr "अक्षम"
+
+#: ../../source/administrationpreferences.rst:635
+msgid "Enable"
+msgstr "सक्षम करें"
+
+#: ../../source/administrationpreferences.rst:639
+msgid ""
+"When this system preference is set to 'Enable' Koha will log you out of the "
+"staff interface if your IP address changes as a security measure. For some "
+"systems the IP address changes frequently so you'll want to set this system "
+"preference to 'Disable' to prevent Koha from logging you out of the staff "
+"interface every time that happens."
+msgstr ""
+"जब यह सिस्टम वरीयता 'सक्षम' करने के लिए सेट हो जाती है, तो कोहा आपको स्टाफ "
+"इंटरफ़ेस से बाहर कर देगा यदि आपका IP पता सुरक्षा उपाय के रूप में बदलता है। कु"
+"छ प्रणालियों के लिए IP पता अक्सर बदलता है, इसलिए आप इस सिस्टम वरीयता को 'अक्"
+"षम' करने के लिए सेट करना चाहते हैं ताकि कोहा को हर बार ऐसा होने पर स्टाफ "
+"इंटरफ़ेस से बाहर लॉग इन करने से रोका जा सके।"
+
+#: ../../source/administrationpreferences.rst:647
+msgid ""
+"This is meant to help those whose IP address changes several times during "
+"the day, setting this system preference to 'Disable' is not recommended "
+"otherwise because it is removing important security features from your staff "
+"interface."
+msgstr ""
+"यह उन लोगों की मदद करने के लिए है जिनके IP पते दिन के दौरान कई बार बदलता है, "
+"इस सिस्टम को 'अक्षम' करने के लिए वरीयता को सेट करना अन्यथा अनुशंसित नहीं है "
+"क्योंकि यह आपके स्टाफ इंटरफ़ेस से महत्वपूर्ण सुरक्षा सुविधाओं को हटा रहा है।"
+
+#: ../../source/administrationpreferences.rst:655
+msgid "SessionStorage"
+msgstr "SessionStorage"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:657
+msgid "Default: in the MySQL database"
+msgstr "डिफ़ॉल्ट: माईएसक्यूएल डाटाबेस में"
+
+# Administration > Login options
+#: ../../source/administrationpreferences.rst:659
+msgid "Asks: Store login session information \\_\\_\\_"
+msgstr "पूछता है: स्टोर लॉगिन सत्र जानकारी \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:663
+msgid "as temporary files"
+msgstr "अस्थायी फ़ाइल के रूप में"
+
+#: ../../source/administrationpreferences.rst:665
+msgid "in the MySQL database"
+msgstr "माईएसक्यूएल डाटाबेस में"
+
+#: ../../source/administrationpreferences.rst:667
+msgid "in the PostgreSQL database"
+msgstr "पोस्टग्रेएसक्यूएल डाटाबेस में"
+
+#: ../../source/administrationpreferences.rst:671
+msgid "PostgreSQL is not yet supported"
+msgstr "पोस्टग्रेएसक्यूएल अभी तक समर्थित नहीं है"
+
+#: ../../source/administrationpreferences.rst:675
+msgid ""
+"This system preference allows administrators to choose what format session "
+"data is stored in during web sessions."
+msgstr ""
+"यह सिस्टम वरीयता व्यवस्थापकों को यह चुनने की अनुमति देती है कि वेब सत्रों के "
+"दौरान किस प्रारूप सत्र डेटा को संग्रहीत किया गया है।"
+
+#: ../../source/administrationpreferences.rst:681
+msgid "timeout"
+msgstr "समय समाप्ति"
+
+#: ../../source/administrationpreferences.rst:683
+msgid "Default: 12000000"
+msgstr "डिफ़ॉल्ट : 12000000"
+
+#: ../../source/administrationpreferences.rst:685
+msgid ""
+"Asks: Automatically log out users after \\_\\_\\_ seconds of inactivity."
+msgstr "पूछता है: स्वचालित रूप से निष्क्रियता के \\_\\_\\_ सेकंड के बाद लॉग आउट."
+
+#: ../../source/administrationpreferences.rst:689
+msgid ""
+"This system preference sets the length of time the staff interface or OPAC "
+"accounts can be left inactive before re-logging in is necessary. The value "
+"of this system preference is in seconds. At this time, the amount of time "
+"before a session times out must be the same for both the Staff Client and "
+"the OPAC."
+msgstr ""
+"यह प्रणाली वरीयता उस समय की लंबाई निर्धारित करती है जब स्टाफ इंटरफ़ेस या "
+"ओपीएसी खातों को फिर से लॉगिंग करने से पहले निष्क्रिय छोड़ दिया जा सकता है। "
+"इस प्रणाली की वरीयता का मूल्य सेकंड में है। इस समय, एक सत्र के समय से पहले "
+"समय की मात्रा स्टाफ क्लाइंट और ओपेक दोनों के लिए समान होनी चाहिए।"
+
+# Administration > SSL client certificate authentication
+#: ../../source/administrationpreferences.rst:698
+msgid "SSL client certificate authentication"
+msgstr "एसएसएल क्लाइंट प्रमाणपत्र प्रमाणीकरण"
+
+# Administration > SSL client certificate authentication
+#: ../../source/administrationpreferences.rst:703
+msgid "AllowPKIAuth"
+msgstr "AllowPKIAuth"
+
+#: ../../source/administrationpreferences.rst:705
+msgid "Default: no"
+msgstr "डिफ़ॉल्ट: नही"
+
+# Administration > SSL client certificate authentication
+#: ../../source/administrationpreferences.rst:707
+msgid "Asks: Use \\_\\_\\_ field for SSL client certificate authentication"
+msgstr "पूछे: प्रयोग \\_\\_\\_ क्षेत्र के लिए एसएसएल क्लाइंट प्रमाणपत्र प्रमाणीकरण"
+
+#: ../../source/administrationpreferences.rst:711
+msgid "no"
+msgstr "नहीं"
+
+#: ../../source/administrationpreferences.rst:713
+msgid "the common name"
+msgstr "सामान्य नाम"
+
+#: ../../source/administrationpreferences.rst:715
+msgid "the email address"
+msgstr "ईमेल पता"
+
+#: ../../source/administrationpreferences.rst:719
+msgid "System preferences"
+msgstr "सिस्टम वरीयताएँ"
+
+#: ../../source/administrationpreferences.rst:721
+msgid "UnsubscribeReflectionDelay, PatronAnonymizeDelay & Patron Removal Delay"
+msgstr "UnsubscribeReflectionDelay, PatronAnonymizeDelay & संरक्षक हटाना देरी"
+
+#: ../../source/administrationpreferences.rst:723
+msgid ""
+"This is a new feature that allows you to set a certain amount of days after "
+"a patron has submitted an unsubscribe request(refused consent), anonymize "
+"accounts that are locked/expired and remove anonymized patrons."
+msgstr ""
+"यह एक नई सुविधा है जो आपको संरक्षक की सदस्यता समाप्त करने (सहमति देने से इनकार करने) के "
+"बाद एक निश्चित राशि निर्धारित करने की अनुमति देती है, उन खातों को अनामांकित किया "
+"जाता है जो बंद / समाप्त हो चुके हैं और अज्ञात संरक्षकों को हटाते हैं।"
+
+#: ../../source/administrationpreferences.rst:728
+msgid "SearchEngine"
+msgstr "SearchEngine"
+
+#: ../../source/administrationpreferences.rst:730
+msgid "Default: Zebra"
+msgstr "डिफ़ॉल्ट: जेबरा"
+
+# Enhanced Content > Coce Cover images cache
+#: ../../source/administrationpreferences.rst:732
+msgid "Asks: Use following search engine: \\_\\_\\_"
+msgstr "पूछता है: निम्न खोज इंजन का उपयोग करें: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:736
+msgid "Elasticsearch"
+msgstr "Elasticsearch"
+
+#: ../../source/administrationpreferences.rst:738
+msgid "Zebra"
+msgstr "ज़ेबरा "
+
+#: ../../source/administrationpreferences.rst:743
+msgid "Share anonymous usage statistics"
+msgstr "अनाम उपयोग आंकड़े साझा करें"
+
+#: ../../source/administrationpreferences.rst:745
+msgid ""
+"As an open source project Koha is used all over the world. These preference "
+"will help us keep more accurate statistics on where Koha is being used. If "
+"you choose to share your information, it will be published on the `Hea Koha "
+"community website <http://hea.koha-community.org>`__. You will need to "
+"enable the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob "
+"to send this information at regular intervals to the community."
+msgstr ""
+"एक खुले स्रोत परियोजना के रूप में कोहा का उपयोग दुनिया भर में किया जाता है। "
+"ये वरीयता हमें और अधिक सटीक आंकड़े रखने में मदद करेगी जहां कोहा का उपयोग किया"
+" जा रहा है। यदि आप अपनी जानकारी साझा करना चुनते हैं, तो यह `ही कोहा कम्युनिटी"
+" वेबसाइट <http://hea.koha-community.org>` __ पर प्रकाशित किया जाएगा। आपको : "
+"Ref: `शेयर उपयोग आँकड़े <cron-share-usage-stats-label>` क्रोनजॉब को इस "
+"जानकारी को नियमित अंतराल पर भेजने के लिए सक्षम करने की आवश्यकता होगी।"
+
+#: ../../source/administrationpreferences.rst:756
+msgid "UsageStats"
+msgstr "UsageStats"
+
+#: ../../source/administrationpreferences.rst:758
+msgid "Default: Don't share"
+msgstr "डिफ़ॉल्ट: साझा नही करें"
+
+#: ../../source/administrationpreferences.rst:760
+msgid "Asks: \\_\\_\\_ anonymous Koha usage data with the Koha community."
+msgstr "पूछता है: \\_\\_\\_ कोहा समुदाय के साथ गुमनाम कोहा उपयोग डेटा."
+
+#: ../../source/administrationpreferences.rst:764
+msgid "Don't share"
+msgstr "साझा मत करें"
+
+#: ../../source/administrationpreferences.rst:766
+#: ../../source/administrationpreferences.rst:826
+msgid "Share"
+msgstr "साझा"
+
+#: ../../source/administrationpreferences.rst:770
+#: ../../source/administrationpreferences.rst:784
+#: ../../source/administrationpreferences.rst:884
+#: ../../source/administrationpreferences.rst:904
+msgid ""
+"This data is stored to help track usage of Koha around the world. If you "
+"choose to share your information, it will be published on the `Hea Koha "
+"community website <http://hea.koha-community.org>`__. This information is "
+"sent using the :ref:`share usage stats <cron-share-usage-stats-label>` "
+"cronjob."
+msgstr ""
+"यह डेटा दुनिया भर में कोहा के उपयोग को ट्रैक करने में मदद करने के लिए संग्रही"
+"त है। यदि आप अपनी जानकारी साझा करना चुनते हैं, तो यह `ही कोहा कम्युनिटी वेबसा"
+"इट <http://hea.koha-community.org>` __ पर प्रकाशित किया जाएगा। यह जानकारी : "
+"Ref: `शेयर उपयोग आँकड़े <cron-share-usage-stats-label>` क्रोनजोब का उपयोग "
+"करके भेजी गई है।"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:778
+msgid "UsageStatsCountry"
+msgstr "UsageStatsCountry"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:780
+msgid "Asks: The country where your library is located: \\_\\_\\_"
+msgstr "पूछता है: देश है, जहां अपने पुस्तकालय स्थित है: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:791
+#: ../../source/administrationpreferences.rst:891
+#: ../../source/administrationpreferences.rst:911
+msgid ""
+"This system preference depends on the `UsageStats <#usagestats>`__ "
+"preference. Set that to 'Share' to share your information."
+msgstr ""
+"यह प्रणाली वरीयता `usagestats <#usagestats>` __ वरीयता पर निर्भर करती है। "
+"अपनी जानकारी साझा करने के लिए इसे 'शेयर' पर सेट करें।"
+
+#: ../../source/administrationpreferences.rst:797
+msgid "UsageStatsGeolocation"
+msgstr "UsageStatsGeolocation"
+
+#: ../../source/administrationpreferences.rst:799
+msgid "Asks: Geolocation of the main library: \\_\\_\\_"
+msgstr "पूछता है: मुख्य पुस्तकालय का जियोलोकेशन: \\_\\_\\_"
+
+#: ../../source/administrationpreferences.rst:801
+msgid "Default: blank"
+msgstr "डिफ़ॉल्ट: खाली"
+
+#: ../../source/administrationpreferences.rst:805
+msgid ""
+"Note that this value has no effect if the :ref:`UsageStats <UsageStats-"
+"label>` system preference is set to 'Don't share'."
+msgstr ""
+"ध्यान दें कि इस मूल्य का कोई प्रभाव नहीं है यदि :ref:`UsageStats <UsageStats-"
+"label>` सिस्टम वरीयता 'शेयर न करें' पर सेट हो।"
+
+#: ../../source/administrationpreferences.rst:808
+msgid ""
+"The information in this system preference is populated by the geolocation "
+"information on the :ref:`usage statistics administration page<share-your-"
+"usage-statistics-label>`."
+msgstr ""
+"इस प्रणाली वरीयता में जानकारी जियोलोकेशन जानकारी पर आबादी है :ref:`उपयोग सांख्यिकी "
+"प्रशासन पृष्ठ <share-your-usage-statistics-label>`."
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:814
+msgid "UsageStatsLibrariesInfo"
+msgstr "UsageStatsLibrariesInfo"
+
+#: ../../source/administrationpreferences.rst:816
+msgid "Default: Do not Share"
+msgstr "डिफ़ॉल्ट: साझा न करें"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:818
+msgid ""
+"Asks: \\_\\_\\_ libraries information (name, url, country) Note that this "
+"value has no effect if the :ref:`UsageStats <UsageStats-label>` system "
+"preference is set to \"Don't share\""
+msgstr ""
+"पूछता है: \\_\\_\\_ लाइब्रेरीज़ की जानकारी (नाम, URL, देश) ध्यान दें कि इस मा"
+"न का कोई प्रभाव नहीं है यदि :ref:`UsageStats <UsageStats-label>`सिस्टम वरीयता"
+" \"साझा नहीं करने के लिए सेट है\"।"
+
+#: ../../source/administrationpreferences.rst:824
+msgid "Do not Share"
+msgstr "शेयर नहीं करें"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:831
+msgid "UsageStatsLibraryName"
+msgstr "UsageStatsLibraryName"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:833
+msgid ""
+"Asks: The library name \\_\\_\\_ will be shown on the `Hea Koha community "
+"website <http://hea.koha-community.org>`__."
+msgstr ""
+"पूछते हैं: पुस्तकालय नाम\\_\\_\\_ `हीया कोहा समुदाय वेबसाइट पर दिखाया जाएगा <http://"
+"hea.koha-community.org>`__."
+
+#: ../../source/administrationpreferences.rst:838
+msgid ""
+"This data is stored to help track usage of Koha around the world. If you "
+"choose to share your information, it will be published on the `Hea Koha "
+"community website <http://hea.koha-community.org>`__. This information is "
+"sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron "
+"job."
+msgstr ""
+"यह डेटा दुनिया भर में कोहा के उपयोग को ट्रैक करने में मदद करने के लिए संग्रही"
+"त है। यदि आप अपनी जानकारी साझा करना चुनते हैं, तो यह `ही कोहा कम्युनिटी वेबसा"
+"इट <http://hea.koha-community.org>` __ पर प्रकाशित किया जाएगा। यह जानकारी : "
+"Ref: `शेयर उपयोग आँकड़े <cron-share-usage-stats-label>` क्रोनजोब का उपयोग "
+"करके भेजी गई है।"
+
+#: ../../source/administrationpreferences.rst:845
+msgid ""
+"This system preference depends on the `UsageStats <#usagestats>`__ "
+"preference. Set that to 'Share' to share your information. If this field is "
+"empty data will be sent anonymously if you choose 'Share' for the "
+"`UsageStats <#usagestats>`__ preference."
+msgstr ""
+"यह प्रणाली वरीयता `usagestats <#usagestats>` __ वरीयता पर निर्भर करती है। "
+"अपनी जानकारी साझा करने के लिए इसे 'शेयर' पर सेट करें। यदि यह फ़ील्ड खाली डेटा"
+" गुमनाम रूप से भेजा जाएगा यदि आप `usagestats <#usagestats>` __ वरीयता के लिए "
+"'शेयर' चुनते हैं।"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:853
+msgid "UsageStatsLibraryType"
+msgstr "UsageStatsLibraryType"
+
+#: ../../source/administrationpreferences.rst:855
+msgid "Default: public"
+msgstr "डिफ़ॉल्ट: सार्वजनिक"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:857
+msgid ""
+"Asks: The library type \\_\\_\\_ will be shown on the `Hea Koha community "
+"website <http://hea.koha-community.org>`__."
+msgstr ""
+"पूछते हैं: पुस्तकालय नाम\\_\\_\\_ `हीया कोहा समुदाय वेबसाइट पर दिखाया जाएगा <http://"
+"hea.koha-community.org>`__."
+
+#: ../../source/administrationpreferences.rst:862
+msgid "academic"
+msgstr "शैक्षणिक"
+
+#: ../../source/administrationpreferences.rst:864
+msgid "corporate"
+msgstr "कॉर्पोरेट"
+
+#: ../../source/administrationpreferences.rst:866
+msgid "government"
+msgstr "सरकार"
+
+#: ../../source/administrationpreferences.rst:868
+msgid "private"
+msgstr "निजी"
+
+#: ../../source/administrationpreferences.rst:870
+msgid "public"
+msgstr "सार्वजनिक"
+
+#: ../../source/administrationpreferences.rst:872
+msgid "religious organization"
+msgstr "धार्मिक संगठन"
+
+#: ../../source/administrationpreferences.rst:874
+msgid "research"
+msgstr "शोध"
+
+#: ../../source/administrationpreferences.rst:876
+msgid "school"
+msgstr "विधालय"
+
+#: ../../source/administrationpreferences.rst:878
+msgid "society or association"
+msgstr "सोसाइटी या संघ"
+
+#: ../../source/administrationpreferences.rst:880
+msgid "subscription"
+msgstr "सदस्यता "
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:897
+msgid "UsageStatsLibraryUrl"
+msgstr "UsageStatsLibraryUrl"
+
+# Administration > Share anonymous usage statistics
+#: ../../source/administrationpreferences.rst:899
+msgid ""
+"Asks: The library URL \\_\\_\\_ will be shown on the `Hea Koha community "
+"website <http://hea.koha-community.org>`__."
+msgstr ""
+"पूछता है: लाइब्रेरी यूआरएल \\_\\_\\_ हे कोहा समुदाय वेबसाइट पर दिखाया जाएगा<http://"
+"hea.koha-community.org>`__."
+
+#~ msgid "Default: Yes"
+#~ msgstr "डिफ़ॉल्ट: हाँ"

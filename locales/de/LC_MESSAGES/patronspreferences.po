@@ -1,0 +1,2066 @@
+# Compendium of de.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2022-07-25 13:17+0000\n"
+"Last-Translator: AnkeB <anke.bruns@gwdg.de>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1658755035.324924\n"
+"X-Pootle-Path: /de/manual22.11/patronspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/patronspreferences.rst:6
+msgid "Patrons"
+msgstr "Benutzer"
+
+#: ../../source/patronspreferences.rst:8
+#, fuzzy
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Patrons"
+msgstr ""
+"*Pfad in Koha:* Mehr > Administration > Globale Systemparameter>Erwerbung"
+
+#: ../../source/patronspreferences.rst:13
+msgid "General"
+msgstr "Allgemein"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:18
+#, fuzzy
+msgid "AllowPatronToControlAutoRenewal"
+msgstr "Erlaube Benutzern"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:20
+#, fuzzy
+msgid ""
+"Asks : \\_\\_\\_ to allow/disallow auto-renewal for account. If allowed a "
+"patron will be able to update their own account to allow/disallow auto-"
+"renewal."
+msgstr ""
+"die Einstellung für automatische Verlängerungen in Konto zu verändern. Wenn "
+"für Benutzer erlaubt, kann dieser die Einstellung im eigenen Konto verändern."
+
+#: ../../source/patronspreferences.rst:23
+#, fuzzy
+msgid "Default: Allow only staff"
+msgstr "Standardwert: Ja"
+
+#: ../../source/patronspreferences.rst:25
+#: ../../source/patronspreferences.rst:48
+#: ../../source/patronspreferences.rst:138
+#: ../../source/patronspreferences.rst:159
+#: ../../source/patronspreferences.rst:190
+#: ../../source/patronspreferences.rst:215
+#: ../../source/patronspreferences.rst:278
+#: ../../source/patronspreferences.rst:319
+#: ../../source/patronspreferences.rst:356
+#: ../../source/patronspreferences.rst:372
+#: ../../source/patronspreferences.rst:407
+#: ../../source/patronspreferences.rst:476
+#: ../../source/patronspreferences.rst:501
+#: ../../source/patronspreferences.rst:529
+#: ../../source/patronspreferences.rst:551
+#: ../../source/patronspreferences.rst:600
+#: ../../source/patronspreferences.rst:644
+#: ../../source/patronspreferences.rst:732
+#: ../../source/patronspreferences.rst:758
+#: ../../source/patronspreferences.rst:790
+#: ../../source/patronspreferences.rst:901
+#: ../../source/patronspreferences.rst:1000
+#: ../../source/patronspreferences.rst:1021
+#: ../../source/patronspreferences.rst:1044
+#: ../../source/patronspreferences.rst:1129
+#: ../../source/patronspreferences.rst:1208
+#: ../../source/patronspreferences.rst:1266
+msgid "Values:"
+msgstr "Werte:"
+
+#: ../../source/patronspreferences.rst:27
+#, fuzzy
+msgid "Allow only staff"
+msgstr "Interne Notiz"
+
+#: ../../source/patronspreferences.rst:29
+#, fuzzy
+msgid "Allow patrons"
+msgstr "Benutzer hinzufügen"
+
+#: ../../source/patronspreferences.rst:31
+#: ../../source/patronspreferences.rst:58
+#: ../../source/patronspreferences.rst:96
+#: ../../source/patronspreferences.rst:120
+#: ../../source/patronspreferences.rst:144
+#: ../../source/patronspreferences.rst:170
+#: ../../source/patronspreferences.rst:238
+#: ../../source/patronspreferences.rst:260
+#: ../../source/patronspreferences.rst:284
+#: ../../source/patronspreferences.rst:304
+#: ../../source/patronspreferences.rst:341
+#: ../../source/patronspreferences.rst:378
+#: ../../source/patronspreferences.rst:413
+#: ../../source/patronspreferences.rst:430
+#: ../../source/patronspreferences.rst:452
+#: ../../source/patronspreferences.rst:482
+#: ../../source/patronspreferences.rst:513
+#: ../../source/patronspreferences.rst:537
+#: ../../source/patronspreferences.rst:568
+#: ../../source/patronspreferences.rst:611
+#: ../../source/patronspreferences.rst:650
+#: ../../source/patronspreferences.rst:672
+#: ../../source/patronspreferences.rst:715
+#: ../../source/patronspreferences.rst:738
+#: ../../source/patronspreferences.rst:764
+#: ../../source/patronspreferences.rst:799
+#: ../../source/patronspreferences.rst:817
+#: ../../source/patronspreferences.rst:849
+#: ../../source/patronspreferences.rst:867
+#: ../../source/patronspreferences.rst:885
+#: ../../source/patronspreferences.rst:931
+#: ../../source/patronspreferences.rst:950
+#: ../../source/patronspreferences.rst:968
+#: ../../source/patronspreferences.rst:1027
+#: ../../source/patronspreferences.rst:1050
+#: ../../source/patronspreferences.rst:1066
+#: ../../source/patronspreferences.rst:1106
+#: ../../source/patronspreferences.rst:1137
+#: ../../source/patronspreferences.rst:1178
+#: ../../source/patronspreferences.rst:1214
+#: ../../source/patronspreferences.rst:1233
+#: ../../source/patronspreferences.rst:1272
+msgid "Description:"
+msgstr "Beschreibung:"
+
+#: ../../source/patronspreferences.rst:33
+msgid ""
+"If set to 'Allow patrons', patrons will be able to enable or disable "
+"automatic renewals from :ref:`their online account on the OPAC <your-summary-"
+"label>`. Only items for which automatic renewal is enabled in the "
+"circulation rules will be affected."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:36
+#, fuzzy
+msgid ""
+"In all cases, staff is able to change this in the :ref:`patron's account "
+"<add-a-new-patron-label>`."
+msgstr ""
+"Werte, die im Feld :ref:`Statistik 1 <add-a-new-patron-label>` im "
+"Benutzerkonto eingetragen werden können. "
+
+#: ../../source/patronspreferences.rst:41
+#, fuzzy
+msgid "CheckPrevCheckout"
+msgstr "Vorherige Ausleihe prüfen"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:43
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ check borrower checkout history to see if the current item "
+"has been checked out before."
+msgstr ""
+"der Ausleihhistorie, um zu sehen, ob der Titel bereits einmal von diesem "
+"Benutzer entliehen wurde."
+
+#: ../../source/patronspreferences.rst:46
+#, fuzzy
+msgid "Default: Do not"
+msgstr "Voreinstellung: Keine Zusammenfassung"
+
+#: ../../source/patronspreferences.rst:50
+#: ../../source/patronspreferences.rst:140
+#: ../../source/patronspreferences.rst:192
+#: ../../source/patronspreferences.rst:360
+#: ../../source/patronspreferences.rst:792
+#: ../../source/patronspreferences.rst:1002
+#, fuzzy
+msgid "Do"
+msgstr "o"
+
+#: ../../source/patronspreferences.rst:52
+#, fuzzy
+msgid "Do not"
+msgstr "Nicht verwenden."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:54
+#, fuzzy
+msgid "Unless overridden by patron category, do"
+msgstr "Wenn nicht durch Benutzertyp überschrieben, Prüfung"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:56
+#, fuzzy
+msgid "Unless overridden by patron category, do not"
+msgstr "Wenn nicht durch Benutzertyp überschrieben, keine Prüfung"
+
+#: ../../source/patronspreferences.rst:60
+msgid ""
+"When the value of this system preference is set to 'do', Koha will look at "
+"the patron's circulation history to see if they have checked this item out "
+"before. An alert will show up on the screen indicating that patron has "
+"indeed checked this item out. Staff will be prompted to allow the checkout "
+"to occur."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:65
+msgid "|image1390|"
+msgstr "|image1390|"
+
+#: ../../source/patronspreferences.rst:67
+#, fuzzy
+msgid ""
+"If the value is set to 'do not', Koha will not check the patron's "
+"circulation history."
+msgstr "Stapellöschung von Benutzern und Anonymisieren der Ausleihhistorie"
+
+#: ../../source/patronspreferences.rst:70
+msgid ""
+"When the value is set to 'Unless overridden by patron category, do', this "
+"will check the patron's circulation history unless the patron's :ref:"
+"`personal setting <add-a-new-patron-label>` or the :ref:`patron category "
+"setting <adding-a-patron-category-label>` specifically say not to."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:75
+msgid ""
+"Lastly, if the value is set to 'Unless overridden by patron category, do "
+"not', Koha will not check circulation history unless the patron's :ref:"
+"`personal setting <add-a-new-patron-label>` or the :ref:`patron category "
+"setting <adding-a-patron-category-label>` specifically say to check."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:81
+#: ../../source/patronspreferences.rst:175
+#: ../../source/patronspreferences.rst:196
+#: ../../source/patronspreferences.rst:383
+#: ../../source/patronspreferences.rst:388
+#: ../../source/patronspreferences.rst:563
+#: ../../source/patronspreferences.rst:663
+#: ../../source/patronspreferences.rst:769
+#: ../../source/patronspreferences.rst:1164
+msgid "**Note**"
+msgstr "**Hinweis**"
+
+#: ../../source/patronspreferences.rst:83
+msgid ""
+"This system preference will not work for patrons that have chosen to "
+"anonymize their reading history."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:89
+#, fuzzy
+msgid "CheckPrevCheckoutDelay"
+msgstr "Vorherige Ausleihe prüfen"
+
+#: ../../source/patronspreferences.rst:91
+msgid ""
+"Asks: Trigger a warning if the current item has been checked out no longer "
+"than \\_\\_\\_ days ago."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:94
+#, fuzzy
+msgid "Default: 0"
+msgstr "Standardwert: 0"
+
+#: ../../source/patronspreferences.rst:98
+msgid ""
+"This system preference limits the behavior of :ref:`CheckPrevCheckout "
+"<CheckPrevCheckout-label>` to a number of days. If an item has been borrowed "
+"by a patron longer than the number of days, there will be no warning, as if "
+"the patron had never borrowed it."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:103
+msgid ""
+"Requires :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` to be enabled."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:105
+msgid "There is no time limit if this is set to 0 or is empty."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:110
+#, fuzzy
+msgid "DefaultPatronSearchFields"
+msgstr "Benutzersuche"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:112
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ Comma separated list defining the default fields to be used "
+"during a patron search"
+msgstr ""
+"Eine Komma-getrennte Liste der Felder, die mit der Suchoption Standard in "
+"der Benutzersuche durchsucht werden"
+
+#: ../../source/patronspreferences.rst:115
+msgid "Default: surname,firstname,othernames,cardnumber,userid"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:117
+#, fuzzy
+msgid ""
+"**Important** possible values can be found in the borrowers table of Koha's "
+"schema located at http://schema.koha-community.org/"
+msgstr ""
+"Die ganze Liste der Feldnamen können Sie im Datenbankschema unter http://"
+"schema.koha-community.org einsehen."
+
+#: ../../source/patronspreferences.rst:122
+msgid ""
+"This system preference enables you to define which fields are searched when "
+"you do a basic patron search."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:125
+msgid ""
+"These fields will also appear in the drop down menu in the patron search, so "
+"you can search only the specific field."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:131
+#, fuzzy
+msgid "EnableBorrowerFiles"
+msgstr "Aktiviere"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:133
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ enable the ability to upload and attach arbitrary files to a "
+"borrower record."
+msgstr ""
+"das Hochladen und Speichern von beliebigen Dateien für einen "
+"Benutzerdatensatz."
+
+#: ../../source/patronspreferences.rst:136
+#: ../../source/patronspreferences.rst:354
+#: ../../source/patronspreferences.rst:998
+msgid "Default: Don't"
+msgstr "Voreinstellung: Keine Zusammenfassung"
+
+#: ../../source/patronspreferences.rst:142
+#: ../../source/patronspreferences.rst:194
+#: ../../source/patronspreferences.rst:358
+#: ../../source/patronspreferences.rst:797
+#: ../../source/patronspreferences.rst:1004
+#, fuzzy
+msgid "Don't"
+msgstr "Nicht verschicken"
+
+#: ../../source/patronspreferences.rst:146
+msgid ""
+"When enabled this will add a 'Files' tab to the left of the patron detail "
+"page where you can view and upload files to the patron record."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:152
+msgid "ExtendedPatronAttributes"
+msgstr "ExtendedPatronAttributes"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:154
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ searching, editing and display of custom attributes on "
+"patrons."
+msgstr ""
+"die Suche, Bearbeitung und Anzeige von benutzerdefinierten "
+"Benutzereigenschaften."
+
+#: ../../source/patronspreferences.rst:157
+#, fuzzy
+msgid "Default: Enable"
+msgstr "Voreinstellung: Deaktiviere"
+
+#: ../../source/patronspreferences.rst:161
+#: ../../source/patronspreferences.rst:1210
+#, fuzzy
+msgid "Don't enable"
+msgstr "Log nicht aktiviert"
+
+#: ../../source/patronspreferences.rst:163
+#: ../../source/patronspreferences.rst:648
+#: ../../source/patronspreferences.rst:736
+#: ../../source/patronspreferences.rst:1212
+msgid "Enable"
+msgstr "Aktiviere"
+
+#: ../../source/patronspreferences.rst:165
+#, fuzzy
+msgid "Define attributes in Koha administration"
+msgstr "Ihr Administrator muss noch einen Etat definieren."
+
+#: ../../source/patronspreferences.rst:167
+#, fuzzy
+msgid ""
+"Get there: More > Administration > :ref:`Patron Attribute Types <patron-"
+"attribute-types-label>`"
+msgstr ""
+"*Pfad in Koha:* Mehr > Administration > Benutzer und Ausleihe > "
+"Benutzerattribute"
+
+#: ../../source/patronspreferences.rst:172
+msgid ""
+"Patron attributes are library-defined custom fields that can be applied to "
+"patron records."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:177
+msgid ""
+"Use custom attributes for fields that the default patron record does not "
+"support such as driver's license number or student ID number."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:183
+#, fuzzy
+msgid "FeeOnChangePatronCategory"
+msgstr "Berechne"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:185
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ charge a fee when a patron changes to a category with an "
+"enrollment fee."
+msgstr ""
+"Benutzungsgebühr, wenn der Benutzertyp geändert wird und für den neuen "
+"Benutzertyp normalerweise Benutzungsgebühren berechnet werden."
+
+#: ../../source/patronspreferences.rst:188
+#: ../../source/patronspreferences.rst:788
+#, fuzzy
+msgid "Default: Do"
+msgstr "Standardwert: Nein"
+
+#: ../../source/patronspreferences.rst:198
+#, fuzzy
+msgid ""
+"You can set enrollment fees in the :ref:`patron categories <adding-a-patron-"
+"category-label>`"
+msgstr ""
+"Die hier vorgenommen Einstellungen überschreiben alle Einstellungen, die in "
+"den :ref:`Benutzertypen <adding-a-patron-category-label>` festgelegt wurden."
+
+#: ../../source/patronspreferences.rst:203
+#, fuzzy
+msgid "intranetreadinghistory"
+msgstr "Ausleihverlauf"
+
+# Administration > Interface options
+#: ../../source/patronspreferences.rst:205
+msgid "Asks: \\_\\_\\_ staff to access a patron's checkout and hold history."
+msgstr ""
+"Fragt: \\_\\_\\_ dass Bibliotheksmitarbeitende die Ausleih- und "
+"Vormerkhistorie anzeigen."
+
+#: ../../source/patronspreferences.rst:207
+#: ../../source/patronspreferences.rst:276
+#: ../../source/patronspreferences.rst:549
+msgid "Default: Allow"
+msgstr "Standardwert: Ja"
+
+#: ../../source/patronspreferences.rst:209
+#: ../../source/patronspreferences.rst:221
+#: ../../source/patronspreferences.rst:337
+#: ../../source/patronspreferences.rst:437
+#: ../../source/patronspreferences.rst:458
+#: ../../source/patronspreferences.rst:557
+#: ../../source/patronspreferences.rst:606
+#: ../../source/patronspreferences.rst:667
+#: ../../source/patronspreferences.rst:689
+#: ../../source/patronspreferences.rst:701
+#: ../../source/patronspreferences.rst:743
+#: ../../source/patronspreferences.rst:855
+#: ../../source/patronspreferences.rst:1076
+#: ../../source/patronspreferences.rst:1160
+msgid "**Important**"
+msgstr "**Wichtig**"
+
+#: ../../source/patronspreferences.rst:211
+#, fuzzy
+msgid ""
+"If you have the :ref:`OPACPrivacy <OPACPrivacy-label>` preference set to "
+"'Allow' and the patron has decided to not have their history kept, staff "
+"will only see currently checked out items."
+msgstr ""
+"Der Reiter mit der Ausleihhistorie wird angezeigt, wenn der Systemparameter :"
+"ref:`intranetreadinghistory` entsprechend gesetzt ist. Wenn Sie den "
+"Systemparameter :ref:`OPACPrivacy` auf 'Erlauben' gesetzt haben, und der "
+"Benutzer entschieden hat, dass die Bibliothek diese Information nicht "
+"speichern darf, zeigt dieser Reiter lediglich aktuell entliehene Medien an."
+
+#: ../../source/patronspreferences.rst:217
+#: ../../source/patronspreferences.rst:280
+#: ../../source/patronspreferences.rst:374
+#: ../../source/patronspreferences.rst:553
+#: ../../source/patronspreferences.rst:1025
+#: ../../source/patronspreferences.rst:1048
+msgid "Allow"
+msgstr "Erlaube"
+
+#: ../../source/patronspreferences.rst:219
+#: ../../source/patronspreferences.rst:282
+#: ../../source/patronspreferences.rst:376
+#: ../../source/patronspreferences.rst:555
+#: ../../source/patronspreferences.rst:1023
+#: ../../source/patronspreferences.rst:1046
+msgid "Don't allow"
+msgstr "Erlaube nicht"
+
+#: ../../source/patronspreferences.rst:223
+msgid ""
+"Reading history is still stored, regardless of staff being allowed access or "
+"not unless the patron has chosen to have their history anonymized via their :"
+"ref:`privacy page <your-privacy-label>`."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:231
+msgid "LockExpiredDelay"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:233
+msgid ""
+"Asks: Lock expired patrons after \\_\\_\\_ days. Leave empty to disable this "
+"behavior."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:236
+#, fuzzy
+msgid "Default: empty"
+msgstr "Standardwert: 0"
+
+#: ../../source/patronspreferences.rst:240
+msgid ""
+"This system preference determines after how many days expired patrons are "
+"'administratively locked'."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:243
+msgid "Administrative lock prevents patrons from logging into the OPAC."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:247
+msgid ""
+"This system preference requires the :ref:`misc/cronjobs/cleanup_database."
+"pl<cron-clean-up-database-label>` cronjob (no parameter necessary other than "
+"--confirm)"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:254
+#, fuzzy
+msgid "MaxFine"
+msgstr "Mahngebühr"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:256
+#, fuzzy
+msgid ""
+"Asks: The late fine for all checkouts will only go up to \\_\\_\\_ "
+"[currency]."
+msgstr ""
+"Die Mahngebühren für alle Ausleihen werden nur bis zu einem Höchstbetrag von"
+
+#: ../../source/patronspreferences.rst:258
+msgid "Default: empty (empty value means no limit)"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:262
+msgid ""
+"This preference controls the default cap on fines accrued by the patron. "
+"Leaving this preference blank means that there is no cap on the amount of "
+"fines a patron can accrue. If you'd like, single item caps can be specified "
+"in the :ref:`circulation rules matrix <circulation-and-fines-rules-label>`."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:271
+#, fuzzy
+msgid "patronimages"
+msgstr "Benutzerfotos hinzufügen"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:273
+msgid ""
+"Asks: \\_\\_\\_ images to be uploaded and shown for patrons on the staff "
+"client."
+msgstr ""
+"Fragt: \\_\\_\\_ dass Benutzerfotos in der Dienstoberfläche hochgeladen und "
+"angezeigt werden."
+
+#: ../../source/patronspreferences.rst:286
+msgid ""
+"If this preference is set to 'Allow' the staff will be able to upload images "
+"of patrons either :ref:`one by one <add-patron-images-label>` or :ref:`in "
+"bulk <upload-patron-images-label>`. Patrons images will show on the detail "
+"page to the left of the patron information. They can also show in the OPAC "
+"if you set the :ref:`OPACpatronimages <OPACpatronimages-label>` preference "
+"or in the self check out module if you set the :ref:"
+"`ShowPatronImageInWebBasedSelfCheck <ShowPatronImageInWebBasedSelfCheck-"
+"label>` preference."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:298
+#, fuzzy
+msgid "PatronsPerPage"
+msgstr "Benutzer"
+
+# Searching > Results Display
+#: ../../source/patronspreferences.rst:300
+#, fuzzy
+msgid "Asks: By default, show \\_\\_\\_ results per page in the staff client."
+msgstr "Treffer pro Seite in der Dienstoberfläche."
+
+#: ../../source/patronspreferences.rst:302
+#, fuzzy
+msgid "Default: 20"
+msgstr "Standardwert: 0"
+
+#: ../../source/patronspreferences.rst:306
+msgid ""
+"This preference will let you define how many patrons to show on patron "
+"search results pages."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:312
+msgid "ProtectSuperLibrarianPrivileges"
+msgstr "ProtectSuperLibrarianPrivileges"
+
+#: ../../source/patronspreferences.rst:315
+msgid ""
+"Asks: \\_\\_\\_ to access/change superlibrarian privileges. Note: A "
+"permitted user"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:315
+msgid "needs to have the 'permissions' flag (if no superlibrarian)"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:317
+#, fuzzy
+msgid "Default: Allow only superlibrarians"
+msgstr "Standardwert: Alle Bibliotheken"
+
+#: ../../source/patronspreferences.rst:321
+#, fuzzy
+msgid "Allow all permitted users"
+msgstr "Zeige alle Bestellungen"
+
+#: ../../source/patronspreferences.rst:323
+#, fuzzy
+msgid "Allow only superlibrarians"
+msgstr "'Superlibrarian' "
+
+#: ../../source/patronspreferences.rst:328
+#, fuzzy
+msgid "StatisticsFields"
+msgstr "Statistiken"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:330
+#, fuzzy
+msgid ""
+"Asks: Show the following fields from the items database table as columns on "
+"the statistics tab on the patron record: \\_\\_\\_"
+msgstr ""
+"Zeige folgende Felder aus der Exemplartabelle items in der Datenbank als "
+"Spalten im Reiter statistics im Benutzerdatensatz: "
+
+#: ../../source/patronspreferences.rst:333
+msgid "Default: location\\|itype\\|ccode"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:335
+msgid "|image106|"
+msgstr "|image106|"
+
+#: ../../source/patronspreferences.rst:339
+msgid "Enter the values separated by bars (\\|)"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:343
+msgid ""
+"This preference lets you set which fields will show on the patron record on "
+"the :ref:`Statistics tab <statistics-label>`."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:349
+#, fuzzy
+msgid "TrackLastPatronActivity"
+msgstr "Speicherung"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:351
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ track last patron activity. Everytime a patron will connect, "
+"the borrowers.lastseen will be updated with the current time."
+msgstr ""
+"Jedes Mal, wenn ein Benutzer sich anmeldet, wird das borrowers.lastseen-"
+"Datum aktualisiert."
+
+# Discharge management
+#: ../../source/patronspreferences.rst:365
+#, fuzzy
+msgid "useDischarge"
+msgstr "Entlastung"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:367
+msgid ""
+"Asks: \\_\\_\\_ librarians to discharge borrowers and borrowers to request a "
+"discharge."
+msgstr ""
+"Fragt: \\_\\_\\_ dass Bibliotheksmitarbeiter Entlastungen für Benutzer "
+"ausstellen und Benutzer Entlastungen anfordern."
+
+#: ../../source/patronspreferences.rst:370
+#: ../../source/patronspreferences.rst:1019
+#: ../../source/patronspreferences.rst:1042
+#, fuzzy
+msgid "Default: Don't allow"
+msgstr "Standardwert: Erlaube nicht"
+
+#: ../../source/patronspreferences.rst:380
+#, fuzzy
+msgid ""
+"A discharge is a certificate that says the patron has no current checkouts, "
+"no holds and owes no money."
+msgstr ""
+"Eine Entlastung ist ein Schreiben, welches bestätigt, dass der Benutzer "
+"aktuell keine Ausleihen, Vormerkungen und offenen Gebühren auf seinem "
+"Benutzerkonto hat. Um diese Funktion im Benutzerkonto zu nutzen, muss der "
+"Systemparameter useDischarge aktiviert werden."
+
+#: ../../source/patronspreferences.rst:385
+msgid ""
+"In France a \"quitus\" (\"discharge\") is needed if you want to register for "
+"an account in a library or a university."
+msgstr ""
+"In Frankreich wird ein \"quitus\" (\"Entlastung\") benötigt, um ein Konto "
+"bei einer Bibliothek oder Universität zu eröffnen."
+
+#: ../../source/patronspreferences.rst:390
+msgid ""
+"Academic libraries often require that you have a clear record at the library "
+"before you can graduate."
+msgstr ""
+"Mancherorts ist ein Nachweis über ein entlastetes Konto bei der Bibliothek "
+"Bedingung für den Studienabschluss."
+
+# Patrons > Membership expiry
+#: ../../source/patronspreferences.rst:396
+#, fuzzy
+msgid "Membership expiry"
+msgstr "Ablauf des Benutzerkontos"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:401
+#, fuzzy
+msgid "BorrowerRenewalPeriodBase"
+msgstr "aktuellen Datum."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:403
+#, fuzzy
+msgid "Asks: When renewing borrowers, base the new expiry date on \\_\\_\\_"
+msgstr ""
+"Wenn ein Benutzerdatensatz verlängert wird, berechnet sich das neue "
+"Ablaufdatum vom"
+
+#: ../../source/patronspreferences.rst:405
+#, fuzzy
+msgid "Default: current date"
+msgstr "Aktuelles Feld löschen"
+
+#: ../../source/patronspreferences.rst:409
+#, fuzzy
+msgid "current date."
+msgstr "(aktuell)"
+
+# Patrons > Membership expiry
+#: ../../source/patronspreferences.rst:411
+#, fuzzy
+msgid "current membership expiry date."
+msgstr "Ablauf des Benutzerkontos"
+
+#: ../../source/patronspreferences.rst:415
+msgid ""
+"This preference controls what the patron's new expiration date will be when "
+"you :ref:`renew their card <renew-patron-account-label>`. Using the 'current "
+"date' will add the subscription period to today's date when calculating the "
+"new expiration date. Using 'current membership expiry date' will add the "
+"subscription period to the old expiration date for the patron when renewing "
+"their account."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:425
+#, fuzzy
+msgid "MembershipExpiryDaysNotice"
+msgstr "Erforderlich für: :ref:`MembershipExpiryDaysNotice`"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:427
+#, fuzzy
+msgid ""
+"Asks: Send an account expiration notice when a patron's card will expire in "
+"\\_\\_\\_ days."
+msgstr "Benutzer benachrichtigen bevor Benutzerkarte in"
+
+#: ../../source/patronspreferences.rst:432
+msgid ""
+"If you would like to notify patrons that their accounts are about to expire "
+"then you can enter a number of days before expiration in this preference. "
+"The notice text can be customized in the :ref:`Notices & slips <notices-and-"
+"slips-label>` tool."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:439
+#, fuzzy
+msgid ""
+"You will need to enable the :ref:`membership expiry cron job <cron-notify-"
+"patrons-of-expiration-label>` for this notice to be sent."
+msgstr ""
+"Hierfür müssen Sie den :ref:`Cronjob <cron-automatic-renewal-label>` für "
+"automatische Verlängerungen aktivieren."
+
+#: ../../source/patronspreferences.rst:445
+msgid "NotifyBorrowerDeparture"
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:447
+#, fuzzy
+msgid ""
+"Asks: Show a notice that a patron is about to expire \\_\\_\\_ days "
+"beforehand."
+msgstr ""
+"Wenn ein Benutzerkonto bald abläuft oder abgelaufen ist, zeige einen Hinweis"
+
+#: ../../source/patronspreferences.rst:450
+#, fuzzy
+msgid "Default: 30"
+msgstr "Standardwert: 0"
+
+#: ../../source/patronspreferences.rst:454
+msgid ""
+"When the patron attempts to check out materials, a warning will appear in "
+"the check out screen of the staff client telling the librarian that the "
+"patron's account is about to expire."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:460
+#, fuzzy
+msgid "This notice will appear on the patron's record in the staff client."
+msgstr ""
+"Die Details der Ausleihen erscheinen auch in der Detailansicht der "
+"Dienstoberfläche."
+
+# Patrons > Notices and notifications
+#: ../../source/patronspreferences.rst:465
+#, fuzzy
+msgid "Notices and notifications"
+msgstr "Benachrichtigungen und Mitteilungen"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:470
+#, fuzzy
+msgid "AutoEmailNewUser"
+msgstr "Verschicke"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:472
+#, fuzzy
+msgid "Asks: \\_\\_\\_ an email to newly created patrons."
+msgstr "eine E-Mail mit ihren Kontendaten an neu angelegte Benutzer."
+
+#: ../../source/patronspreferences.rst:474
+#: ../../source/patronspreferences.rst:756
+msgid "Default: Don't send"
+msgstr "Voreinstellung: Nicht senden"
+
+#: ../../source/patronspreferences.rst:478
+#: ../../source/patronspreferences.rst:760
+msgid "Don't send"
+msgstr "Nicht verschicken"
+
+#: ../../source/patronspreferences.rst:480
+#: ../../source/patronspreferences.rst:762
+msgid "Send"
+msgstr "Abschicken"
+
+#: ../../source/patronspreferences.rst:484
+msgid ""
+"This system preference determines if library users are sent a welcome email"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:486
+#, fuzzy
+msgid ""
+"The notice used is the WELCOME, it can be edited in the :ref:`notices and "
+"slips<notices-and-slips-label>`"
+msgstr ""
+"Dies kann im Werkzeug :ref:`Benachrichtigungen und Quittungen <notices-and-"
+"slips-label>` aktiviert oder deaktiviert werden. "
+
+#: ../../source/patronspreferences.rst:489
+msgid ""
+"The welcome notice is sent to the email address specified in the :ref:"
+"`AutoEmailPrimaryAddress <AutoEmailPrimaryAddress-label>` preference."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:495
+#, fuzzy
+msgid "AutoEmailPrimaryAddress"
+msgstr "Verwende"
+
+# Administration > Interface options
+#: ../../source/patronspreferences.rst:497
+#, fuzzy
+msgid "Asks: Use \\_\\_\\_ patron email address for sending out emails."
+msgstr "Frage :E-Mail-Adresse des Koha-Administrators: \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:499
+#, fuzzy
+msgid "Default: first valid"
+msgstr "Voreinstellung: Deaktiviere"
+
+#: ../../source/patronspreferences.rst:503
+#, fuzzy
+msgid "alternate"
+msgstr "Alternative Adresse - Stadt"
+
+#: ../../source/patronspreferences.rst:505
+#, fuzzy
+msgid "cardnumber as"
+msgstr "Ausweisnummer"
+
+#: ../../source/patronspreferences.rst:507
+#, fuzzy
+msgid "home"
+msgstr "Start"
+
+#: ../../source/patronspreferences.rst:509
+#, fuzzy
+msgid "work"
+msgstr "Rohfassung"
+
+#: ../../source/patronspreferences.rst:511
+msgid "first valid"
+msgstr "erste gültige"
+
+#: ../../source/patronspreferences.rst:515
+msgid ""
+"If you choose 'first valid' as the value for AutoEmailPrimaryAddress the "
+"system will check the email fields in this order: home, work, then "
+"alternate. Otherwise the system will use the email address you specify."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:523
+msgid "AutoRenewalNotices"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:525
+msgid "Asks: Send automatic renewal notices: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:527
+msgid "Default: (Deprecated) according to --send-notices cron switch"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:531
+msgid "(Deprecated) according to --send-notices cron switch"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:533
+msgid "never"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:535
+#, fuzzy
+msgid "according to patron messaging preferences"
+msgstr "Benachrichtigungseinstellungen"
+
+#: ../../source/patronspreferences.rst:539
+msgid "This system preference determines whether automatic renewal notices"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:544
+msgid "EnhancedMessagingPreferences"
+msgstr "EnhancedMessagingPreferences"
+
+# Patrons > Notices and notifications
+#: ../../source/patronspreferences.rst:546
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ staff to manage which notices patrons will receive and when "
+"they will receive them."
+msgstr ""
+"dem Bibliothekspersonal festzulegen, welche Benachrichtigungen Benutzer zu "
+"welchem Zeitpunkt erhalten."
+
+#: ../../source/patronspreferences.rst:559
+#, fuzzy
+msgid ""
+"This only applies to certain kinds of notices, overdue notices will be sent "
+"based on the :ref:`library's rules <overdue-notice/status-triggers-label>`, "
+"not the patron's choice."
+msgstr ""
+"Wenn Sie möchten das Benutzer Mahnschreiben erhalten, wählen Sie in der "
+"Auswahlliste bei 'Mahnschreiben erforderlich:' 'Ja' aus. Die Sperre "
+"Überfälligkeiten kann automatisch über den :ref:`Mahntrigger <overdue-notice/"
+"status-triggers-label>` in den Werkzeugen gesetzt werden."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:565
+#, fuzzy
+msgid ""
+"To manage if patrons have also access to these settings, use :ref:"
+"`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`."
+msgstr ""
+" <br><strong>HINWEIS:</strong> Dies trifft nur auf bestimmte "
+"Benachrichtigungen zu. Der Zugriff auf diese Konfigurationsoptionen für die "
+"Benutzer wird über EnhancedMessagingPreferencesOPAC gesteuert."
+
+#: ../../source/patronspreferences.rst:570
+msgid ""
+"These messages are in addition to the overdue notices that the library "
+"sends. The difference between these notices and overdues is that the patron "
+"can opt-in and out of these. Setting this preference to 'Allow' will allow "
+"staff to choose for patrons to receive any one of the following messages:"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:576
+#: ../../source/patronspreferences.rst:619
+msgid ""
+"Item checkout: A notice that lists all the of the items the patron has just "
+"checked out and/or renewed, this is an electronic form of the checkout "
+"receipt"
+msgstr ""
+"Ausleihquittung: diese Benachrichtigung listet alle Medien auf die der "
+"Benutzer soeben ausgeliehen oder verlängert hat. Das ist die elektronische "
+"Version der Ausleihquittung"
+
+#: ../../source/patronspreferences.rst:580
+#: ../../source/patronspreferences.rst:623
+msgid "Item due: A notice on the day and item is due back at the library"
+msgstr ""
+"Fälligkeitsbenachrichtigung: am Tag der Fälligkeit des ausgeliehenen Mediums "
+"wird diese Benachrichtigung verschickt"
+
+#: ../../source/patronspreferences.rst:582
+#: ../../source/patronspreferences.rst:625
+msgid ""
+"Hold filled: A notice when you have confirmed the hold is waiting for the "
+"patron"
+msgstr ""
+"Vormerkbenachrichtigung: ist diese Benachrichtigungsart angehakt, wird der "
+"Benutzer darüber informiert das eine Vormerkung abholbereit ist"
+
+#: ../../source/patronspreferences.rst:585
+#: ../../source/patronspreferences.rst:628
+#, fuzzy
+msgid ""
+"Item checkin: A notice that lists all the of the items the patron has just "
+"checked in"
+msgstr ""
+"Rückgabequittung: Diese Benachrichtigung listet alle Medien auf, die der "
+"Benutzer zurückgegeben hat"
+
+#: ../../source/patronspreferences.rst:588
+#, fuzzy
+msgid ""
+"Advanced notice: A notice in advance of the patron's items being due (staff "
+"can choose the number of days in advance)"
+msgstr ""
+"Erinnerungsbenachrichtigung: diese Benachrichtigung wird im Voraus an den "
+"Benutzer versandt mit dem Hinweis, wann die ausgeliehenen Medien fällig sind "
+"(die Anzahl der Tage wie lange vor dem Fälligkeitsdatum die Nachricht "
+"verschickt wird, kann ausgewählt werden)"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:594
+msgid "EnhancedMessagingPreferencesOPAC"
+msgstr "EnhancedMessagingPreferencesOPAC"
+
+#: ../../source/patronspreferences.rst:596
+msgid "Asks: \\_\\_\\_ patron messaging setting on the OPAC"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:598
+msgid "Default: Show"
+msgstr "Standardwert: Ja"
+
+#: ../../source/patronspreferences.rst:602
+msgid "Don't show"
+msgstr "Zeige nicht"
+
+#: ../../source/patronspreferences.rst:604
+msgid "Show"
+msgstr "Zeigen"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:608
+#, fuzzy
+msgid ""
+":ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` "
+"must be enabled for messaging options to show in the OPAC"
+msgstr "Benachrichtigungseinstellungen im Benutzerkonto im OPAC."
+
+#: ../../source/patronspreferences.rst:613
+msgid ""
+"These messages are in addition to the overdue notices that the library "
+"sends. The difference between these notices and overdues is that the patron "
+"can opt-in and out of these. Setting this preference to 'Allow' will allow "
+"patrons to choose to receive any one of the following messages:"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:631
+msgid ""
+"Advanced notice: A notice in advance of the patron's items being due (The "
+"patron can choose the number of days in advance)"
+msgstr ""
+"Erinnerungsbenachrichtigung: diese Benachrichtigung wird im Voraus an den "
+"Benutzer versandt mit dem Hinweis, wann die ausgeliehenen Medien fällig sind "
+"(die Anzahl der Tage wie lange vor dem Fälligkeitsdatum die Nachricht "
+"verschickt wird, kann vom Benutzer gewählt werden)."
+
+# Patrons > Notices and notifications
+#: ../../source/patronspreferences.rst:637
+#, fuzzy
+msgid "FallbackToSMSIfNoEmail"
+msgstr "Aktivieren"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:639
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ Send purchase suggestion messages by SMS if no patron email "
+"is defined."
+msgstr ""
+"Schicke Benachrichtigungen zu Anschaffungsvorschlägen als SMS, wenn keine E-"
+"Mail-Adresse definiert wurde."
+
+#: ../../source/patronspreferences.rst:642
+#: ../../source/patronspreferences.rst:730
+msgid "Default: Disable"
+msgstr "Voreinstellung: Deaktiviere"
+
+#: ../../source/patronspreferences.rst:646
+#: ../../source/patronspreferences.rst:734
+msgid "Disable"
+msgstr "Deaktiviere"
+
+#: ../../source/patronspreferences.rst:652
+msgid ""
+"This system preference only applies to notices related to suggestions. If a "
+"patron has no email address and has an SMS alert number, the suggestions "
+"notices will be sent to their SMS number."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:659
+msgid "SMSSendDriver"
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:661
+#, fuzzy
+msgid "Asks: Use the SMS::Send:: \\_\\_\\_ driver to send SMS messages."
+msgstr "-Treiber für den Versand von SMS-Benachrichtigungen."
+
+#: ../../source/patronspreferences.rst:665
+msgid "This may not work with all providers."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:669
+msgid ""
+"Please refer to your national laws concerning the sending of bulk SMS "
+"messages before enabling this feature."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:674
+msgid ""
+"There are two options for using SMS in Koha. You can use the Email protocol "
+"for free by entering 'Email' as the SMSSendDriver or you can pay for a SMS "
+"driver. Some examples of values for the driver are:"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:678
+msgid "SMS::Send::Us::Ipipi"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:680
+msgid "SMS::Send::US::TMobile"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:682
+msgid "SMS::Send::US::Verizon"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:684
+msgid "SMS::Send::IN::Unicel"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:686
+msgid ""
+"Additional values can be found here: http://search.cpan.org/search?query=sms"
+"%3A%3Asend&mode=all"
+msgstr ""
+"Weitere Informationen finden Sie unter http://search.cpan.org/search?"
+"query=sms%3A%3Asend&mode=all"
+
+#: ../../source/patronspreferences.rst:691
+msgid ""
+"Only drivers available as Perl modules will work in this preference, so make "
+"sure a Perl module is available before choosing an SMS service."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:695
+msgid ""
+"Once a driver is entered in the preference an option will appear in the "
+"staff client and the OPAC on the patron messaging form to choose to receive "
+"messages as SMS"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:699
+msgid "|image105|"
+msgstr "|image105|"
+
+#: ../../source/patronspreferences.rst:703
+#, fuzzy
+msgid ""
+"You must allow :ref:`EnhancedMessagingPreferences "
+"<EnhancedMessagingPreferences-label>` for this to work."
+msgstr ""
+"Der Systemparameter :ref:`EnhancedMessagingPreferences` ist auf 'Erlaube' "
+"gesetzt."
+
+#: ../../source/patronspreferences.rst:710
+msgid "SMSSendUsername, SMSSendPassword, and EmailSMSSendDriverFromAddress"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:712
+msgid ""
+"Asks: Define a username/login \\_\\_\\_ and a password \\_\\_\\_.  Override "
+"from address with \\_\\_\\_ for emails sent using \"Email\" send driver."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:717
+msgid ""
+"Some SMS gateway providers require username and password credentials and "
+"these can be entered here.  Additionally, one specific email address may be "
+"required as sender (from address) for all emails sent by the Email SMS send "
+"driver."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:725
+#, fuzzy
+msgid "TalkingTechItivaPhoneNotification"
+msgstr "Erforderlich für: :ref:`TalkingTechItivaPhoneNotification`"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:727
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ patron phone notifications using Talking Tech i-tiva "
+"(overdue notices, advance notices and holds notices are currently supported)."
+msgstr ""
+"telefonische Benutzerbenachrichtigungen mit Talking Tech i-tiva (Mahnungen, "
+"Erinnerungs- und Vormerkbenachrichtigungen werden unterstützt)."
+
+#: ../../source/patronspreferences.rst:740
+msgid ""
+"To learn more about setting up this third party product view the :ref:"
+"`Talking Tech <talking-tech-label>` chapter."
+msgstr ""
+"Weitere Informationen darüber, wie Sie diesen Third Party Service "
+"konfigurieren, finden Sie im Kapitel über :ref:`Talking Tech <talking-tech-"
+"label>`."
+
+#: ../../source/patronspreferences.rst:745
+#, fuzzy
+msgid ""
+"Requires that you have :ref:`EnhancedMessagingPreferences "
+"<EnhancedMessagingPreferences-label>` set to Allow to use."
+msgstr ""
+"Dies erfordert, dass der Systemparameter :ref:`EnhancedMessagingPreferences` "
+"aktiviert ist."
+
+# Patrons > Notices and notifications
+#: ../../source/patronspreferences.rst:752
+#, fuzzy
+msgid "UseEmailReceipts"
+msgstr "Schicke"
+
+# Patrons > Notices and notifications
+#: ../../source/patronspreferences.rst:754
+#, fuzzy
+msgid "Asks: \\_\\_\\_ email receipts to patrons for payments and writeoffs."
+msgstr ""
+"E-Mail-Quittungen für Zahlungen und Erlasse an den betreffenden Benutzer."
+
+#: ../../source/patronspreferences.rst:766
+msgid ""
+"If set to 'Send', Koha will send emails to the patrons for each payment or "
+"writeoff done in their account."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:771
+msgid "The letters used are ACCOUNT\\_PAYMENT and ACCOUNT\\_WRITEOFF"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:773
+#, fuzzy
+msgid ""
+"You can edit them in the :ref:`Notices & slips <notices-and-slips-label>` "
+"tool."
+msgstr ""
+"Dies kann im Werkzeug :ref:`Benachrichtigungen und Quittungen <notices-and-"
+"slips-label>` aktiviert oder deaktiviert werden. "
+
+#: ../../source/patronspreferences.rst:778
+#, fuzzy
+msgid "Patron forms"
+msgstr "Benutzerdatensätze"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:783
+#, fuzzy
+msgid "autoMemberNum"
+msgstr "Automatische Generierung"
+
+#: ../../source/patronspreferences.rst:785
+msgid ""
+"Asks: \\_\\_\\_ default the card number field on the patron addition screen "
+"to the next available card number"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:794
+msgid ""
+"If the largest currently used card number is 26345000012941, then this field "
+"will default to 26345000012942 for the next patron"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:801
+msgid ""
+"This preference determines if the patron's barcode is automatically "
+"calculated. This prevents the person setting up the library card account "
+"from having to assign a number to the new card. If set to 'Do' the system "
+"will calculate a new patron barcode by adding 1 to the maximum barcode "
+"already present in the database."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:810
+#, fuzzy
+msgid "BorrowerMandatoryField"
+msgstr "Benutzername"
+
+#: ../../source/patronspreferences.rst:812
+msgid ""
+"Asks: The following database columns must be filled in on the patron entry "
+"screen: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:815
+#, fuzzy
+msgid "Default: surname\\|cardnumber"
+msgstr "Voreinstellung: Barcode"
+
+#: ../../source/patronspreferences.rst:819
+#, fuzzy
+msgid ""
+"This system preference enables the system administrator to choose which "
+"fields staff is required to fill in when creating or editing patron accounts."
+msgstr ""
+"Dieser Systemparameter ermöglicht die Auswahl eines oder mehrerer "
+"Trennzeichen, um Haupteintragen und Unterteilungen in den Normdaten zu "
+"trennen."
+
+#: ../../source/patronspreferences.rst:822
+msgid ""
+"This ensures that basic information is included in each patron record. If a "
+"staff member leaves one of the required fields blank, an error message will "
+"appear and the account will not be created or saved."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:828
+#: ../../source/patronspreferences.rst:874
+#: ../../source/patronspreferences.rst:979
+msgid ""
+"For help with field names, ask your system administrator or `view the "
+"database structure <http://schema.koha-community.org/>`__ associated with "
+"the borrowers table."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:834
+#: ../../source/patronspreferences.rst:985
+msgid ""
+"If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or :ref:"
+"`BorrowerMandatoryField <BorrowerMandatoryField-label>` (or both) is set, a "
+"button labeled :ref:`\"Quick add new patron\"<quick-add-patron-label>` will "
+"be displayed in the :ref:`patrons toolbar <patrons-label>`."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:843
+#, fuzzy
+msgid "BorrowersTitles"
+msgstr "Benutzertabelle"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:845
+#, fuzzy
+msgid "Asks: Borrowers can have the following titles \\_\\_\\_"
+msgstr "Für Benutzer können folgende Anreden verwendet werden:"
+
+#: ../../source/patronspreferences.rst:847
+msgid "Default: Mr\\|Mrs\\|Miss\\|Ms"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:851
+msgid ""
+"This preference allows the staff to choose the titles that can be assigned "
+"to patrons. The choices present as a drop down list when creating a patron "
+"record."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:857
+#: ../../source/patronspreferences.rst:1078
+msgid "Input multiple choices separated by \\|"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:862
+#, fuzzy
+msgid "BorrowerUnwantedField"
+msgstr "Benutzername"
+
+# Authorities > Linker
+#: ../../source/patronspreferences.rst:864
+#, fuzzy
+msgid ""
+"Asks: The following database columns will not appear on the patron entry "
+"screen: \\_\\_\\_"
+msgstr "Fragt: Verwende folgende Optionen für den Normdaten-Linker \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:869
+#, fuzzy
+msgid ""
+"This system preference enables the system administrator to choose which "
+"fields staff doesn't need to see on the patron entry form."
+msgstr ""
+"Dieser Systemparameter ermöglicht die Auswahl eines oder mehrerer "
+"Trennzeichen, um Haupteintragen und Unterteilungen in den Normdaten zu "
+"trennen."
+
+#: ../../source/patronspreferences.rst:881
+#, fuzzy
+msgid "CardnumberLength"
+msgstr "Ausweisnummer"
+
+#: ../../source/patronspreferences.rst:883
+#, fuzzy
+msgid "Asks: Card numbers for patrons must be \\_\\_\\_ characters long."
+msgstr "Die Ausweisnummer muss genau %s Zeichen lang sein."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:887
+#, fuzzy
+msgid ""
+"The length can be a single number to specify an exact length, a range "
+"separated by a comma (i.e., 'Min,Max'), or a maximum with no minimum (i.e., "
+"^,Max'). If 'cardnumber' is included in the :ref:`BorrowerMandatoryField "
+"<BorrowerMandatoryField-label>` list, the minimum length, if not specified "
+"here, defaults to one."
+msgstr ""
+"Zeichen. Eine einzelne Zahl definiert eine exakt verlangte Länge, ein "
+"Längenbereich wird kommasepariert eingegeben (also 'Minmum,Maximum'), bei "
+"einer Maximallänge ohne Minimum wird der Wert vor dem Komma weggelassen "
+"(also ',Maximum')."
+
+# Patrons > Patron forms
+#: ../../source/patronspreferences.rst:896
+#, fuzzy
+msgid "CollapseFieldsPatronAddForm"
+msgstr "Hauptadresse"
+
+# Patrons > Patron forms
+#: ../../source/patronspreferences.rst:898
+#, fuzzy
+msgid ""
+"Asks: When adding new patrons or editing existing patrons, collapse the "
+"following fields from the full form (can still be expanded later)"
+msgstr ""
+"Wenn neue Benutzer angelegt oder existierende Benutzer bearbeitet werden, "
+"werden die folgenden Abschnitte in der Voreinstellung eingeklappt (können "
+"aber aufgeklappt werden)"
+
+#: ../../source/patronspreferences.rst:903
+msgid "Additional attributes and identifiers"
+msgstr "Weitere Eigenschaften und Kennungen"
+
+#: ../../source/patronspreferences.rst:905
+msgid "Alternate address"
+msgstr "Alternative Adresse"
+
+#: ../../source/patronspreferences.rst:907
+msgid "Alternate contact"
+msgstr "Alternativer Kontakt"
+
+#: ../../source/patronspreferences.rst:909
+msgid "Contact information"
+msgstr "Kontaktdaten"
+
+#: ../../source/patronspreferences.rst:911
+msgid "Guarantor information"
+msgstr "Bürge"
+
+#: ../../source/patronspreferences.rst:913
+msgid "Housebound roles"
+msgstr "Rollen in der aufsuchenden Bibliotheksarbeit"
+
+#: ../../source/patronspreferences.rst:915
+msgid "Library management"
+msgstr "Bibliotheksverwaltung"
+
+#: ../../source/patronspreferences.rst:917
+msgid "Library setup"
+msgstr "Bibliothekskonfiguration"
+
+#: ../../source/patronspreferences.rst:919
+msgid "Main address"
+msgstr "Hauptadresse"
+
+#: ../../source/patronspreferences.rst:921
+msgid "OPAC/Staff login"
+msgstr "OPAC-/Mitarbeitendenlogin"
+
+#: ../../source/patronspreferences.rst:923
+#, fuzzy
+msgid "Organization/Patron identity"
+msgstr "%sOrganisations%sBenutzer%sidentität"
+
+#: ../../source/patronspreferences.rst:925
+#, fuzzy
+msgid "Patron account flags (existing patrons)"
+msgstr "Sperren"
+
+#: ../../source/patronspreferences.rst:927
+msgid "Patron messaging preferences"
+msgstr "Benachrichtigungseinstellungen"
+
+#: ../../source/patronspreferences.rst:929
+#, fuzzy
+msgid "Patron restrictions (existing patrons)"
+msgstr "Benutzersperren"
+
+#: ../../source/patronspreferences.rst:933
+msgid ""
+"This system preference allows you to temporarily hide sections from the "
+"patron add form and the patron editing form. The sections will be collapsed "
+"and staff will be able to expand them if needed."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:937
+msgid ""
+"If you would rather completely hide sections, without the possibility of "
+"expanding them, enter the field names in :ref:`BorrowerUnwantedField "
+"<BorrowerUnwantedField-label>`."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:943
+msgid "PatronDuplicateMatchingAddFields"
+msgstr ""
+
+# Patrons > Patron forms
+#: ../../source/patronspreferences.rst:945
+#, fuzzy
+msgid ""
+"Asks: The following database columns: \\_\\_\\_ will be used to detect "
+"possible duplicates when adding a new patron."
+msgstr ""
+"werden verwendet um mögliche dublette Datensätze zu ermitteln, wenn ein "
+"neuer Benutzer angelegt wird."
+
+#: ../../source/patronspreferences.rst:948
+msgid "Default: surname\\|firstname\\|dateofbirth"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:952
+#, fuzzy
+msgid ""
+"This system preference allows you to choose which fields will be used to "
+"detect duplicate patrons."
+msgstr ""
+"Dieser Systemparameter ermöglicht die Auswahl eines oder mehrerer "
+"Trennzeichen, um Haupteintragen und Unterteilungen in den Normdaten zu "
+"trennen."
+
+#: ../../source/patronspreferences.rst:959
+msgid "PatronQuickAddFields"
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:961
+#, fuzzy
+msgid ""
+"Asks: The following database columns \\_\\_\\_ will be added to the patron "
+"quick add form when entering a new patron. Displays only mandatory fields "
+"and fields specified here. If applicable, the guarantor form will be shown "
+"as well, individual fields in that form will be ignored."
+msgstr ""
+"Zeige die folgenden Felder in der Benutzer-Schnellaufnahme. Es werden nur "
+"die Pflichtfelder und die hier angegebenen Felder angezeigt. Wenn "
+"erforderlich, werden auch die Felder zur Verknüpfung mit einem Bürgen "
+"angezeigt. Weitere Felder in diesem Fomular werden ignoriert."
+
+#: ../../source/patronspreferences.rst:966
+#: ../../source/patronspreferences.rst:1158
+#: ../../source/patronspreferences.rst:1231
+msgid "Default: blank"
+msgstr "Voreinstellung: Leer"
+
+#: ../../source/patronspreferences.rst:970
+msgid ""
+"This system preference can be used to add fields to the :ref:`\"Quick add "
+"new patron\" form<quick-add-patron-label>`."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:973
+msgid ""
+"The :ref:`\"Quick add new patron\" form<quick-add-patron-label>` only shows "
+"fields specified in this system preference and in :ref:"
+"`BorrowerMandatoryField <borrowermandatoryfield-label>`"
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:994
+#, fuzzy
+msgid "uppercasesurnames"
+msgstr "Speichere"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:996
+#, fuzzy
+msgid "Asks: \\_\\_\\_ store and display surnames (last names) in upper case."
+msgstr "die Nachnamen von Benutzern in Großbuchstaben."
+
+#: ../../source/patronspreferences.rst:1009
+#, fuzzy
+msgid "Patron relationships"
+msgstr "Probleme mit Benutzerbeziehungen"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1014
+#, fuzzy
+msgid "AllowStaffToSetCheckoutsVisibilityForGuarantor"
+msgstr "Erlaube"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1016
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ staff to set the ability for a patron's checkouts to be "
+"viewed by linked patrons in the OPAC."
+msgstr ""
+"dem Personal, einem Benutzer im OPAC die Möglichkeit zur Anzeige der "
+"Ausleihen von jenen Benutzern zu geben, für die er bürgt."
+
+#: ../../source/patronspreferences.rst:1029
+msgid ""
+"This system preference controls whether the staff can see the option to show "
+"the checkouts to linked patrons in the OPAC."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1032
+#: ../../source/patronspreferences.rst:1055
+msgid "|image1472|"
+msgstr "|image1472|"
+
+# Patrons > Patron relationships
+#: ../../source/patronspreferences.rst:1037
+#, fuzzy
+msgid "AllowStaffToSetFinesVisibilityForGuarantor"
+msgstr "Erlaube"
+
+# Patrons > Patron relationships
+#: ../../source/patronspreferences.rst:1039
+msgid ""
+"Asks: \\_\\_\\_ staff to set the ability for a patron's fines to be viewed "
+"by linked patrons in the OPAC."
+msgstr ""
+"Fragt: : \\_\\_\\_, dass Bibliothekspersonal die Einstellungen für die "
+"Anzeige von Gebühren eines Benutzers für seinen Bürgen verändern darf."
+
+#: ../../source/patronspreferences.rst:1052
+msgid ""
+"This system preference controls whether the staff can see the option to show "
+"the fines to linked patrons in the OPAC."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1060
+#, fuzzy
+msgid "borrowerRelationship"
+msgstr "Beziehung"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1062
+#, fuzzy
+msgid "Asks: Guarantors can be the following of those they guarantee \\_\\_\\_"
+msgstr "Es gibt folgende Arten von Bürgen:"
+
+#: ../../source/patronspreferences.rst:1064
+#, fuzzy
+msgid "Default: father\\|mother"
+msgstr "Voreinstellung: Barcode"
+
+#: ../../source/patronspreferences.rst:1068
+msgid ""
+"This preference enables the system administrator to define valid "
+"relationships between a guarantor (usually a parent) and a guarantee "
+"(usually a child). Defining values for this field does not make the "
+"guarantor field required when adding a guarantee type patron. This "
+"preference creates a drop down list identifying the relationship of the "
+"guarantor to the guarantee. To disable the ability to add children types in "
+"Koha you can leave this field blank."
+msgstr ""
+
+# Patrons > Patron relationships
+#: ../../source/patronspreferences.rst:1083
+#, fuzzy
+msgid "PrefillGuaranteeField"
+msgstr "Kontakt - Fax"
+
+# Patrons > Patron relationships
+#: ../../source/patronspreferences.rst:1085
+#, fuzzy
+msgid ""
+"Asks: When adding a guarantee to a guarantor patron fill the following "
+"fields in the guarantee's member entry form from the guarantor's record: \\_"
+"\\_\\_"
+msgstr ""
+"Wenn einem Benutzer ein Bürge zugeordnet wird, fülle die folgenden Felder im "
+"Benutzerdatensatz mit den Daten des Bürgen:"
+
+#: ../../source/patronspreferences.rst:1088
+#, fuzzy
+msgid "Default:"
+msgstr "Standard"
+
+#: ../../source/patronspreferences.rst:1090
+#, fuzzy
+msgid "Contact - Primary email"
+msgstr "1. E-Mail-Adresse"
+
+#: ../../source/patronspreferences.rst:1092
+#, fuzzy
+msgid "Contact - Primary phone"
+msgstr "1. Telefonnummer"
+
+#: ../../source/patronspreferences.rst:1094
+#, fuzzy
+msgid "Main address - Address"
+msgstr "Alternative Adresse: Adresse"
+
+#: ../../source/patronspreferences.rst:1096
+#, fuzzy
+msgid "Main address - City"
+msgstr "Hauptadresse"
+
+#: ../../source/patronspreferences.rst:1098
+#, fuzzy
+msgid "Main address - Country"
+msgstr "Alternative Adresse: Staat"
+
+#: ../../source/patronspreferences.rst:1100
+#, fuzzy
+msgid "Main address - State"
+msgstr "Hauptadresse"
+
+#: ../../source/patronspreferences.rst:1102
+#, fuzzy
+msgid "Main address - ZIP/Postal code"
+msgstr "Alternative Adresse: Postleitzahl"
+
+#: ../../source/patronspreferences.rst:1104
+#, fuzzy
+msgid "Main address - street number"
+msgstr "Alternative Adresse: Hausnummer"
+
+#: ../../source/patronspreferences.rst:1108
+msgid ""
+"This system preference is used to copy information from a guarantor account "
+"to a guarantee account when using the 'Add guarantee' button"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1114
+msgid "Privacy"
+msgstr "Datenschutzoptionen"
+
+#: ../../source/patronspreferences.rst:1119
+#, fuzzy
+msgid "GDPR\\_Policy"
+msgstr "Regel"
+
+# Patrons > Privacy
+#: ../../source/patronspreferences.rst:1121
+#, fuzzy
+msgid ""
+"Asks: Set GDPR policy to \\_\\_\\_ GDPR is the EU General Data Protection "
+"Regulation. When you enforce, patrons need to give consent before using the "
+"OPAC. If you set to permissive, Koha will warn but not enforce. NOTE: If you "
+"enable this you will also have to set the URL of your public privacy policy "
+"with the PrivacyPolicyURL setting."
+msgstr ""
+". Die EU-DSGVO ist die Datenschutz-Grundverordnung der Europäischen Union. "
+"Wenn diese erzwungen wird, dann müssen Benutzer Ihre Zustimmung erteilen, "
+"bevor der OPAC genutzt werden kann. Bei tolerant wird eine Meldung "
+"ausgegeben, aber keine Zustimmung erzwungen."
+
+#: ../../source/patronspreferences.rst:1127
+#, fuzzy
+msgid "Default: Disabled"
+msgstr "Voreinstellung: Deaktiviere"
+
+#: ../../source/patronspreferences.rst:1131
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+#: ../../source/patronspreferences.rst:1133
+#, fuzzy
+msgid "Enforced"
+msgstr "Erzwinge"
+
+#: ../../source/patronspreferences.rst:1135
+#, fuzzy
+msgid "Permissive"
+msgstr "Berechtigungen"
+
+#: ../../source/patronspreferences.rst:1139
+msgid ""
+"This system preference enables a GDPR consent form to appear on the OPAC "
+"when a patron attempts to login. If this preference is set as Enforced then "
+"when a patron attempts to log into the OPAC a GDPR consent form be presented "
+"to them. The patron will have to provide consent to the library's GDPR "
+"policy before they can gain access to their account details. If the patron "
+"does not consent to the GDPR policy they will be logged out of their "
+"account. If the preference is set to Permissive then the patron will be "
+"presented with the GDPR consent form but they will not be required to give "
+"consent to access their patron account. If the preference is set to Disabled "
+"then no GDPR consent form will appear when patron logs into the OPAC."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1153
+#, fuzzy
+msgid "PrivacyPolicyURL"
+msgstr "Datenschutzerklärung"
+
+# Patrons > Privacy
+#: ../../source/patronspreferences.rst:1155
+#, fuzzy
+msgid ""
+"Asks: Use the following URL \\_\\_\\_ to refer to your local privacy policy "
+"in messages about privacy and data protection."
+msgstr ""
+"um auf die lokale Datenschutzerklärung in den Mitteilungen zu Datenschutz "
+"und Datensicherheit zu verweisen. (Wenn die EU-DSGVO-Richtlinie erzwungen "
+"wird, stellen Sie sicher, dass diese Seite erreichbar ist.)"
+
+#: ../../source/patronspreferences.rst:1162
+msgid "If you enforce GDPR policy, make sure that this page is not blocked."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1166
+msgid ""
+"The URL is only displayed if :ref:`GDPR\\_Policy <gdpr-policy-label>` is set."
+msgstr ""
+
+# Patrons > Privacy
+#: ../../source/patronspreferences.rst:1172
+#, fuzzy
+msgid "UnsubscribeReflectionDelay, PatronAnonymizeDelay and PatronRemovalDelay"
+msgstr "Tagen und entferne die anonymisierten Konten nach"
+
+#: ../../source/patronspreferences.rst:1174
+msgid ""
+"Asks: Lock/expire patrons that submitted an unsubscribe request (refused "
+"consent) after \\_\\_\\_ days, anonymize locked/expired accounts after \\_\\_"
+"\\_ days and remove anonymized patron accounts after \\_\\_\\_ days."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1180
+msgid ""
+"This system preference is used to purge accounts of patrons who have opted "
+"out/refused consent in the GDPR consent form (see :ref:`GDPR\\_Policy <gdpr-"
+"policy-label>`)."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1183
+msgid ""
+"The first box is the number of days after which an opt-out patron's account "
+"should be locked (equivalent of having entered the wrong password too many "
+"times)"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1187
+#, fuzzy
+msgid ""
+"The second box is the number of days after which locked account should be "
+"anonymized"
+msgstr ""
+"Karenz ist die Anzahl der Tage, bevor eine Aktion durch eine überfällige "
+"Ausleihe ausgelöst wird. "
+
+#: ../../source/patronspreferences.rst:1190
+msgid ""
+"The third box is the number of days after which anonymized accounts are "
+"deleted"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1196
+#, fuzzy
+msgid "Security"
+msgstr "Regelmäßigkeit"
+
+#: ../../source/patronspreferences.rst:1201
+msgid "EnableExpiredPasswordReset"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1203
+msgid ""
+"Asks: \\_\\_\\_  the ability for patrons to directly reset their password "
+"when it is expired."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1206
+#, fuzzy
+msgid "Default: Don't enable"
+msgstr "Voreinstellung: Nicht senden"
+
+#: ../../source/patronspreferences.rst:1216
+msgid ""
+"When using the password expiry functionality, patrons must reset their "
+"password once it is expired. By default, this is done through email, "
+"similarly to the \"Forgot your password?\" functionality."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1220
+msgid "This system preference lets patrons reset their password directly."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1222
+msgid "|passwordreset|"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1227
+msgid "FailedLoginAttempts"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1229
+msgid ""
+"Asks: Block a patron's account if it reaches \\_\\_\\_ failed login attempts."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1235
+msgid ""
+"This is used to block a patron's account after they entered the wrong "
+"password too many times"
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1241
+#, fuzzy
+msgid "minPasswordLength"
+msgstr "Minimale Passwortlänge:"
+
+#: ../../source/patronspreferences.rst:1243
+#, fuzzy
+msgid ""
+"Asks: Login passwords for staff and patrons must be at least \\_\\_\\_ "
+"characters long."
+msgstr "Ihr Passwort muss mindestens %s Zeichen lang sein."
+
+#: ../../source/patronspreferences.rst:1246
+#, fuzzy
+msgid "Default: 8"
+msgstr "Standardwert: 0"
+
+#: ../../source/patronspreferences.rst:1250
+msgid "This applies to both the staff login and the patron OPAC login."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:1254
+#, fuzzy
+msgid ""
+"Password length can also be set by :ref:`patron category<patron-categories-"
+"label>`."
+msgstr ""
+"Die hier vorgenommen Einstellungen überschreiben alle Einstellungen, die in "
+"den :ref:`Benutzertypen <adding-a-patron-category-label>` festgelegt wurden."
+
+#: ../../source/patronspreferences.rst:1260
+#, fuzzy
+msgid "RequireStrongPassword"
+msgstr "Starkes Passwort erforderlich:"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1262
+#, fuzzy
+msgid "Asks: \\_\\_\\_ a strong password for staff and patrons"
+msgstr "ein starkes Passwort für das Login von Kunden und Mitarbeitenden."
+
+#: ../../source/patronspreferences.rst:1264
+#, fuzzy
+msgid "Default: Require"
+msgstr "Standardwert: Nein"
+
+#: ../../source/patronspreferences.rst:1268
+#, fuzzy
+msgid "Don't require"
+msgstr "Standardwert: Nein"
+
+#: ../../source/patronspreferences.rst:1270
+#, fuzzy
+msgid "Require"
+msgstr "Pflichtfeld"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1274
+#, fuzzy
+msgid ""
+"If set to 'require' this system preference will require patron and staff "
+"passwords to contain at least one digit, one lowercase and one uppercase."
+msgstr ""
+" (Muss mindestens eine Zahl, einen Großbuchstabe und einen Kleinbuchstaben "
+"enthalten)."
+
+#: ../../source/patronspreferences.rst:1279
+#, fuzzy
+msgid ""
+"Password strength can also be set by :ref:`patron category<patron-categories-"
+"label>`."
+msgstr ""
+"Die hier vorgenommen Einstellungen überschreiben alle Einstellungen, die in "
+"den :ref:`Benutzertypen <adding-a-patron-category-label>` festgelegt wurden."
+
+#, fuzzy
+#~ msgid ""
+#~ "See the `database schema (borrowers table) <http://schema.koha-community."
+#~ "org/>`__ to know the field names."
+#~ msgstr ""
+#~ "Sie können die Anzeige für das Schema (http://schema.koha-community.org) "
+#~ "benutzen um Feldernamen aus folgenden Tabellen zu finden: "

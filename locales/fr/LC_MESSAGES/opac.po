@@ -1,301 +1,212 @@
 # Compendium of fr.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-fr\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:50-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-26 14:58+0000\n"
+"Last-Translator: grenier <aurelie.grenier@orleans-metropole.fr>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr/manual22.11/opac.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1693061890.117282\n"
 
-#: ../../source/opac.rst:4
+#: ../../source/opac.rst:6
 msgid "OPAC"
 msgstr "OPAC"
 
-#: ../../source/opac.rst:6
-msgid ""
-"This chapter assumes that you have the following preferences set as follows:"
-msgstr ""
-"Ce chapitre suppose que vous avez paramétré vos préférences système comme ci-"
-"dessous:"
-
-#: ../../source/opac.rst:9
-msgid ":ref:`opacthemes` = bootstrap"
-msgstr ":ref:`opacthemes` = bootstrap"
-
 #: ../../source/opac.rst:11
-msgid ":ref:`OPACXSLTResultsDisplay` = default"
-msgstr ":ref:`OPACXSLTResultsDisplay` = default"
-
-#: ../../source/opac.rst:13
-msgid ":ref:`OPACXSLTDetailsDisplay` = default"
-msgstr ":ref:`OPACXSLTDetailsDisplay` = default"
-
-#: ../../source/opac.rst:15
-msgid ":ref:`DisplayOPACiconsXSLT` = show"
-msgstr ":ref:`DisplayOPACiconsXSLT` = Afficher"
-
-#: ../../source/opac.rst:17
-msgid ":ref:`TagsEnabled` = Allow"
-msgstr ":ref:`TagsEnabled` = Autoriser"
-
-#: ../../source/opac.rst:19
-msgid ":ref:`TagsInputOnDetail` =Allow"
-msgstr ":ref:`TagsInputOnDetail` = Permettre"
-
-#: ../../source/opac.rst:21
-msgid ":ref:`TagsInputOnList` = Allow"
-msgstr ":ref:`TagsInputOnList` = Permettre"
-
-#: ../../source/opac.rst:23
-msgid ":ref:`reviewson` = Allow"
-msgstr ":ref:`reviewson` = Autoriser"
-
-#: ../../source/opac.rst:25
-msgid ":ref:`ShowReviewer` = Allow"
-msgstr ":ref:`ShowReviewer` = Permettre"
-
-#: ../../source/opac.rst:27
-msgid ":ref:`ShowReviewerPhoto` =Allow"
-msgstr ":ref:`ShowReviewerPhoto` = Montrer"
-
-#: ../../source/opac.rst:29
-msgid ":ref:`OPACFRBRizeEditions` = Show"
-msgstr ":ref:`OPACFRBRizeEditions` = Montrer"
-
-#: ../../source/opac.rst:31
-msgid ":ref:`OPACAmazonCoverImages` = Show"
-msgstr ":ref:`OPACAmazonCoverImages` = Montrer"
-
-#: ../../source/opac.rst:33
-msgid ":ref:`XISBN` = Use"
-msgstr ":ref:`XISBN` = Utiliser"
-
-#: ../../source/opac.rst:35
-msgid ":ref:`OPACSearchForTitleIn` = Default set of links"
-msgstr ":ref:`OPACSearchForTitleIn`__ = Groupe de liens par défaut"
-
-#: ../../source/opac.rst:38
-msgid ":ref:`OPACShowCheckoutName` = Don't show"
-msgstr ":ref:`OPACShowCheckoutName` = Ne pas afficher"
-
-#: ../../source/opac.rst:40
-msgid ":ref:`RequestOnOpac` = Allow"
-msgstr ":ref:`RequestOnOpac` = Autoriser"
-
-#: ../../source/opac.rst:42
-msgid ":ref:`AutoResumeSuspendedHolds` = Allow"
-msgstr ":ref:`AutoResumeSuspendedHolds` = Permettre"
-
-#: ../../source/opac.rst:44
-msgid ":ref:`OpacBrowseResults` = Enable"
-msgstr ":ref:`OpacBrowseResults` = Activer"
-
-#: ../../source/opac.rst:46
-msgid ":ref:`SuspendHoldsOpac` = Allow"
-msgstr ":ref:`SuspendHoldsOpac` = Permettre"
-
-#: ../../source/opac.rst:48
-msgid ":ref:`OPACShowBarcode` = Don't show"
-msgstr ":ref:`OPACShowBarcode` = Ne pas afficher"
-
-#: ../../source/opac.rst:50
-msgid ""
-":ref:`OpacSeparateHoldings <opacseparateholdings-&-"
-"opacseparateholdingsbranch-label>` = Don't separate"
-msgstr ""
-":ref:`OpacSeparateHoldings <opacseparateholdings-&-"
-"opacseparateholdingsbranch-label>` = Ne pas séparer"
-
-#: ../../source/opac.rst:52
-msgid ""
-":ref:`OpacSeparateHoldingsBranch <opacseparateholdings-&-"
-"opacseparateholdingsbranch-label>` = home library"
-msgstr ""
-":ref:`OpacSeparateHoldingsBranch <opacseparateholdings-&-"
-"opacseparateholdingsbranch-label>` __ = site de rattachement"
-
-#: ../../source/opac.rst:54
-msgid ":ref:`DisplayLibraryFacets` = holding library"
-msgstr ":ref:`DisplayLibraryFacets` = de la bibliothèque détentrice"
-
-#: ../../source/opac.rst:56
-msgid ""
-"If your system preferences are set differently your displays may differ."
-msgstr ""
-"Si vos préférences système sont paramétrées différemment, leur affichage "
-"sera aussi différent."
-
-#: ../../source/opac.rst:61
-msgid "Search Results"
+msgid "Search results"
 msgstr "Résultats de la recherche"
 
-#: ../../source/opac.rst:63
+#: ../../source/opac.rst:13
 msgid ""
 "To search the OPAC you can either choose to enter your search words in the "
-"box at the top of the OPAC or click on the 'Advanced Search' link to perform "
+"box at the top of the OPAC or click on the 'Advanced search' link to perform "
 "a more detailed search."
 msgstr ""
 "Pour lancer une recherche via l'OPAC, vous pouvez utiliser la barre de "
 "recherche rapide située en haut ou cliquer sur le lien 'Recherche avancée' "
 "pour une recherche plus détaillée."
 
-#: ../../source/opac.rst:67
-msgid "|image937|"
-msgstr "|image937|"
+#: ../../source/opac.rst:17
+msgid "|searchboxopac|"
+msgstr "|searchboxopac|"
 
-#: ../../source/opac.rst:69
+#: ../../source/opac.rst:21
 msgid ""
-"For more on searching check the '`Searching <#searching>`__' chapter in this "
-"manual."
+"For more on searching check the :ref:`Searching<searching-label>` chapter in "
+"this manual."
 msgstr ""
-"Pour en savoir plus sur la recherche, consultez le chapitre '`Recherche "
-"<#searching>`__' de ce manuel."
+"Pour en savoir plus sur la recherche, consultez le chapitre :ref:'Recherche "
+"<searching-label>` de ce manuel."
 
-#: ../../source/opac.rst:75
-msgid "Results Overview"
+#: ../../source/opac.rst:27
+msgid "Results overview"
 msgstr "Vue d'ensemble des résultats"
 
-#: ../../source/opac.rst:77
+#: ../../source/opac.rst:29 ../../source/opac.rst:115
+#, fuzzy
+msgid "|opacsearchresults|"
+msgstr "|opacsearchresultsingle|"
+
+#: ../../source/opac.rst:31
+#, fuzzy
 msgid ""
-"After performing a search the number of results found for your search will "
-"appear above the results"
+"After performing a search, the number of results found for the search will "
+"appear above the results."
 msgstr ""
 "Après avoir lancé la recherche, le nombre de résultats trouvés s'affiche au-"
 "dessus des résultats"
 
-#: ../../source/opac.rst:80
-msgid "|image938|"
-msgstr "|image938|"
-
-#: ../../source/opac.rst:82
+#: ../../source/opac.rst:34
+#, fuzzy
 msgid ""
-"By default your search results will be sorted based on your :ref:"
+"By default, the search results are sorted based on the :ref:"
 "`OPACdefaultSortField and OPACdefaultSortOrder <opacdefaultsortfield-and-"
-"opacdefaultsortorder-label>` system preference values. To change this you "
-"can choose another sorting method from the pull down on the right."
+"opacdefaultsortorder-label>` system preference values. To change the sort "
+"order of these results, you can choose another sorting method from the drop-"
+"down menu on the right."
+msgstr ""
+"Par défaut vos résultats de recherche seront triés en fonction des valeurs "
+"des préférences système :ref:`OPACdefaultSortField and OPACdefaultSortOrder "
+"<opacdefaultsortfield-and-opacdefaultsortorder-label>`Pour modifier cela "
+"vous pouvez choisir un autre critère de tri dans le menu déroulant à droite."
+
+#: ../../source/opac.rst:39
+#, fuzzy
+msgid "|sortingresults|"
+msgstr "|suggestfromnoresults|"
+
+#: ../../source/opac.rst:41
+msgid ""
+"Under each title in the results list, there will be a series of values from "
+"the record's leader (field 000)."
 msgstr ""
 
-#: ../../source/opac.rst:87
-msgid "|image939|"
-msgstr "|image939|"
+#: ../../source/opac.rst:44 ../../source/opac.rst:518 ../../source/opac.rst:606
+msgid "|opacsearchresultsingle|"
+msgstr "|opacsearchresultsingle|"
 
-#: ../../source/opac.rst:89
+#: ../../source/opac.rst:48
 msgid ""
-"Under each title on your results list a series of values from your leader "
-"will appear. It is important to note that this has nothing to do with the "
-"item types or collection codes you have applied to your records, this data "
-"is all pulled from your fixed fields. This can be turned on or off with the :"
-"ref:`DisplayOPACiconsXSLT` system preference."
+"These values have nothing to do with the item types or collection codes you "
+"have applied to your records or items. This data is all pulled from the "
+"record's control fields."
 msgstr ""
 
-#: ../../source/opac.rst:96
-msgid "|image940|"
-msgstr "|image940|"
-
-#: ../../source/opac.rst:98
+#: ../../source/opac.rst:52
 msgid ""
-"Below each title you will see the availability for the items attached to the "
-"record."
+"This can be turned on or off with the :ref:`DisplayOPACiconsXSLT "
+"<DisplayOPACiconsXSLT-label>` system preference."
+msgstr ""
+
+#: ../../source/opac.rst:55
+#, fuzzy
+msgid ""
+"Below each title, there will be the availability for the items attached to "
+"the record."
 msgstr "Sous chaque titre est précisé la disponibilité des exemplaires."
 
-#: ../../source/opac.rst:101 ../../source/opac.rst:337
-#: ../../source/opac.rst:899 ../../source/opac.rst:922
-msgid "**Note**"
-msgstr "**Note**"
-
-#: ../../source/opac.rst:103
+#: ../../source/opac.rst:60
+#, fuzzy
 msgid ""
-"Even if you filtered on one library location all locations that hold the "
+"Even if you filtered on one library location, all locations that hold the "
 "item will appear on the search results."
 msgstr ""
 "Même si vous avez limité vos recherches à un site, tous les sites possédant "
 "l'exemplaire recherché s'afficheront sur l'écran des résultats."
 
-#: ../../source/opac.rst:106 ../../source/opac.rst:322
-#: ../../source/opac.rst:495 ../../source/opac.rst:580
-#: ../../source/opac.rst:733 ../../source/opac.rst:1095
-#: ../../source/opac.rst:1187
-msgid "**Important**"
-msgstr "**Important**"
-
-#: ../../source/opac.rst:108
+#: ../../source/opac.rst:65
+#, fuzzy
 msgid ""
-"An item's hold status doesn't not affect whether or not the item is "
-"'available' until the item is in 'waiting' status. Items with on-shelf holds "
-"will show as available until a librarian has pulled them from the shelf and "
-"checked the item in make it show 'waiting'."
+"An item's hold status does not affect whether or not the item is 'available' "
+"until the item is in 'waiting' status. Items with on-shelf holds will show "
+"as available until a staff member has pulled them from the shelf and checked "
+"the item in make it show 'waiting'."
 msgstr ""
 "Le statut réservé d'un exemplaire ne modifie pas sa disponibilité, seulement "
 "jusqu'à qu'il ait le statut 'en attente'. Les exemplaires en demande de "
 "réservation s'afficheront disponibles jusqu'à ce que le bibliothécaire "
 "retire l'exemplaire du rayon et l'enregistre comme 'en attente de retrait'."
 
-#: ../../source/opac.rst:113
-msgid "|image941|"
-msgstr "|image941|"
-
-#: ../../source/opac.rst:115
+#: ../../source/opac.rst:70
+#, fuzzy
 msgid ""
-"If you have turned on :ref:`Enhanced Content` preferences you may have book "
-"jackets on your search results."
+"If any :ref:`enhanced content system preferences <enhanced-content-system-"
+"preferences-label>` are turned on, there may be cover images next to the "
+"search results."
 msgstr ""
+"Si vous activé les :ref:`préférences système Contenu enrichi <enhanced-"
+"content-system-preferences-label>`, les pages de couverture s'affichent dans "
+"les résultats de recherche."
 
-#: ../../source/opac.rst:118
-msgid "|image942|"
-msgstr "|image942|"
-
-#: ../../source/opac.rst:120
+#: ../../source/opac.rst:73
+#, fuzzy
 msgid ""
-"If you have set your :ref:`Did you mean? <did-you-mean?-label>` options you "
-"will see a yellow bar across the top of your results will other related "
-"searches."
+"If :ref:`Did you mean? <did-you-mean?-label>` options are set, there will be "
+"a yellow bar across the top of your results will other related searches."
 msgstr ""
+"Si vous avez paramétré vos options :ref:`Vouliez-vous dire ? <did-you-mean?-"
+"label>`, vous verrez une barre jaune en haut de vos résultats de recherche "
+"avec des propositions de recherches associées."
 
-#: ../../source/opac.rst:124
+#: ../../source/opac.rst:77
 msgid "|image943|"
 msgstr "|image943|"
 
-#: ../../source/opac.rst:126
+# Blow ? Idée de perdre les pages de résultat ou d'indiquer que le lien se trouve en haut de la page des résultats ?
+#: ../../source/opac.rst:79
 msgid ""
 "If you performed an advanced search you see an option to go back and edit "
 "your advanced search blow the list of results pages."
 msgstr ""
+"Si vous avez effectué une recherche avancée, une option vous permettant de "
+"revenir en arrière et de modifier votre recherche avancée apparaît dans la "
+"liste des pages de résultats."
 
-#: ../../source/opac.rst:129
+#: ../../source/opac.rst:82
 msgid "|image1295|"
 msgstr "|image1295|"
 
-#: ../../source/opac.rst:134
+#: ../../source/opac.rst:87
 msgid "Filters"
 msgstr "Filtres"
 
-#: ../../source/opac.rst:136
+#: ../../source/opac.rst:89
 msgid ""
-"To filter your results click on the links below the 'Refine Your Search' "
+"To filter your results click on the links below the 'Refine your search' "
 "menu on the left of your screen"
 msgstr ""
-"Pour filtrer vos recherches, cliquez sur les liens bleus de gauche situés "
-"sous 'Affiner votre recherche'"
+"Pour filtrer vos recherches, cliquez sur les liens situés sous le menu "
+"\"Affiner votre recherche\" à gauche de votre écran."
 
-#: ../../source/opac.rst:139
+#: ../../source/opac.rst:92
 msgid "|image944|"
 msgstr "|image944|"
 
-#: ../../source/opac.rst:141
+#: ../../source/opac.rst:94
 msgid ""
-"Depending on your setting for the :ref:`DisplayLibraryFacets` system "
-"preference you will see filters for your home, holding or both libraries."
+"Depending on your setting for the :ref:`DisplayLibraryFacets "
+"<DisplayLibraryFacets-label>` system preference you will see filters for "
+"your home, holding or both libraries."
 msgstr ""
+"En fonction de vos paramétrages de la préférence système :ref:`"
+"DisplayLibraryFacets <DisplayLibraryFacets-label>` vous proposerez des "
+"filtres sur la bibliothèque propriétaire, la bibliothèque dépositaire ou les "
+"deux."
 
-#: ../../source/opac.rst:145
+#: ../../source/opac.rst:98
 msgid "|image1296|"
 msgstr "|image1296|"
 
-#: ../../source/opac.rst:147
+#: ../../source/opac.rst:100
 msgid ""
 "After clicking a facet you can remove that filter from your results by "
 "clicking the small 'x' that appears to the right of the facet."
@@ -304,27 +215,27 @@ msgstr ""
 "revenir à la liste complète des résultats en cliquant sur le petit 'x' qui "
 "apparaît sur la droite de la facette."
 
-#: ../../source/opac.rst:150
+#: ../../source/opac.rst:103
 msgid "|image1297|"
 msgstr "|image1297|"
 
-#: ../../source/opac.rst:155
-msgid "Search RSS Feeds"
+#: ../../source/opac.rst:108
+msgid "Search RSS feeds"
 msgstr "Recherche de flux RSS"
 
-#: ../../source/opac.rst:157
+#: ../../source/opac.rst:110
 msgid ""
 "You will be able to subscribe to your search results as an RSS feed by "
 "clicking the RSS icon in your address bar or next to the number of results. "
 "To learn more about what RSS feeds are check out `this tutorial video "
 "<http://www.youtube.com/watch?v=0klgLsSxGsU>`__."
 msgstr ""
+"Vous pourrez vous abonner à vos résultats de recherche via un flux RSS en "
+"cliquant sur l'icône RSS dans la barre d'adresse ou à côté du nombre de "
+"résultats. Pour en savoir plus sur les flux RSS, regardez ce `tutoriel en "
+"ligne <http://www.youtube.com/watch?v=0klgLsSxGsU>`__."
 
-#: ../../source/opac.rst:162
-msgid "|image945|"
-msgstr "|image945|"
-
-#: ../../source/opac.rst:164
+#: ../../source/opac.rst:117
 msgid ""
 "Subscribing to search results as RSS feeds will allow you to see when a new "
 "item is added to the catalog in your area of interest."
@@ -332,29 +243,29 @@ msgstr ""
 "L'intérêt de vous abonner à un flux RSS consiste à être informé des nouveaux "
 "documents qui s'ajoutent dans le catalogue dans le domaine de votre choix."
 
-#: ../../source/opac.rst:170
-msgid "Bibliographic Record"
+#: ../../source/opac.rst:123
+msgid "Bibliographic record"
 msgstr "Notice bibliographique"
 
-#: ../../source/opac.rst:172
+#: ../../source/opac.rst:125
 msgid ""
 "When you click on a title from the search results, you're brought to the "
 "bibliographic detail of the record. This page is broken down in several "
 "different areas."
 msgstr ""
-"Lorsque vous cliquez sur un titre des résultats de recherche, vous serez "
-"basculé sur la notice bibliographique détaillée. Cette page est organisée en "
+"Lorsque vous cliquez sur un titre des résultats de recherche, vous arrivez "
+"sur la notice bibliographique détaillée. Cette page est organisée en "
 "plusieurs parties."
 
-#: ../../source/opac.rst:176
+#: ../../source/opac.rst:129
 msgid "At the top of your screen will be the title and the GMD:"
 msgstr "En haut de l'écran s'affiche le titre et le GMD:"
 
-#: ../../source/opac.rst:178
+#: ../../source/opac.rst:131
 msgid "|image946|"
 msgstr "|image946|"
 
-#: ../../source/opac.rst:180
+#: ../../source/opac.rst:133
 msgid ""
 "Below the title the authors will be listed. These come from your 1xx and 7xx "
 "fields. Clicking the author will run a search for other titles with that "
@@ -364,11 +275,11 @@ msgstr ""
 "champs 1xx et 7xx. Si vous cliquez sur l'auteur, ceci lancera une recherche "
 "de tous les documents de cet auteur."
 
-#: ../../source/opac.rst:184
+#: ../../source/opac.rst:137
 msgid "|image947|"
 msgstr "|image947|"
 
-#: ../../source/opac.rst:186
+#: ../../source/opac.rst:139
 msgid ""
 "If you have an authority file you will see a magnifying glass to the right "
 "of author (and other) authorities. Clicking that magnifying glass will take "
@@ -378,31 +289,36 @@ msgstr ""
 "des autorités de l'auteur (ou des autres). Si vous cliquez sur cette loupe, "
 "cela vous basculera directement sur la notice d'autorité."
 
-#: ../../source/opac.rst:190
+#: ../../source/opac.rst:143
 msgid "|image948|"
 msgstr "|image948|"
 
-#: ../../source/opac.rst:192
+#: ../../source/opac.rst:145
 msgid ""
-"If you have your :ref:`DisplayOPACiconsXSLT` preference set to 'show' you "
-"will see a material type that is determined by values in your fixed fields "
-"(learn more in the :ref:`XSLT material type icons <_material-type-cataloging-"
-"guide-label>` catalouging guide."
+"If you have your :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` "
+"preference set to 'show' you will see a material type that is determined by "
+"values in your fixed fields (learn more in the :ref:`XSLT material type "
+"icons <material-type-cataloging-guide-label>` cataloging guide."
 msgstr ""
+"Si vous avez paramétré la préférence :ref:`DisplayOPACiconsXSLT "
+"<DisplayOPACiconsXSLT-label>` sur 'Montrer', vous verrez un type de matériel "
+"qui est déterminé par les valeurs renseignées dans les champs fixes ("
+"apprenez en plus sur les :ref:`icônes de type de matériel XSLT <material-"
+"type-cataloging-guide-label>` dans le guide de catalogage."
 
-#: ../../source/opac.rst:197
+#: ../../source/opac.rst:150
 msgid "|image949|"
 msgstr "|image949|"
 
-#: ../../source/opac.rst:199
+#: ../../source/opac.rst:152
 msgid "Next you'll see the description of the record you're viewing:"
 msgstr "Vous verrez ensuite les zones de description de la notice:"
 
-#: ../../source/opac.rst:201
+#: ../../source/opac.rst:154
 msgid "|image950|"
 msgstr "|image950|"
 
-#: ../../source/opac.rst:203
+#: ../../source/opac.rst:156
 msgid ""
 "Following that information you'll find the subject headings which can be "
 "clicked to search for other titles on similar topics"
@@ -411,35 +327,35 @@ msgstr ""
 "vous pouvez cliquer pour rechercher d'autres titres associés ou des sujets "
 "similaires"
 
-#: ../../source/opac.rst:206
+#: ../../source/opac.rst:159
 msgid "|image951|"
 msgstr "|image951|"
 
-#: ../../source/opac.rst:208
+#: ../../source/opac.rst:161
 msgid ""
 "If your record has a table of contents or summary it will appear next to the "
-"'Summary' or 'Table of Contents' label"
+"'Summary' or 'Table of contents' label"
 msgstr ""
 "Si votre notice a une table des matières ou un résumé, cela s'affichera à "
 "côté des mentions 'Résumé' ou 'Tables des matières'"
 
-#: ../../source/opac.rst:211
+#: ../../source/opac.rst:164
 msgid "|image952|"
 msgstr "|image952|"
 
-#: ../../source/opac.rst:213
+#: ../../source/opac.rst:166
 msgid ""
 "If your record has data in the 856 fields you'll see the links to the right "
-"of the 'Online Resources' label"
+"of the 'Online resources' label"
 msgstr ""
-"Si votre notice a les champs 856 remplis, vous verrez les liens à droite de "
-"la mention 'Ressources en ligne'"
+"Si votre notice a des données dans les champs 856, vous verrez les liens à "
+"droite de la mention 'Ressources en ligne'"
 
-#: ../../source/opac.rst:216
+#: ../../source/opac.rst:169
 msgid "|image953|"
 msgstr "|image953|"
 
-#: ../../source/opac.rst:218
+#: ../../source/opac.rst:171
 msgid ""
 "If the title you're viewing is in a public list then you'll see a list of "
 "those to the right of the 'List(s) this item appears in' label and if it has "
@@ -450,41 +366,94 @@ msgstr ""
 "apparaît'. Et si votre notice est associée à des tags (mots-clés), ils "
 "apparaîtront sous la mention 'Tags de cette bibliothèque'"
 
-#: ../../source/opac.rst:222
+#: ../../source/opac.rst:175
 msgid "|image954|"
 msgstr "|image954|"
 
-#: ../../source/opac.rst:224
+#: ../../source/opac.rst:177
 msgid "In the tabs below the details you will find your holdings data"
 msgstr ""
 "Dans les onglets situés sous les détails de la notice, vous trouverez toutes "
 "les informations de l'exemplaire"
 
-#: ../../source/opac.rst:226
+#: ../../source/opac.rst:179
 msgid "|image955|"
 msgstr "|image955|"
 
-#: ../../source/opac.rst:228
+#: ../../source/opac.rst:181 ../../source/opac.rst:198
+#: ../../source/opac.rst:322 ../../source/opac.rst:986
+#: ../../source/opac.rst:1017 ../../source/opac.rst:1349
+#: ../../source/opac.rst:1355
+msgid "**Note**"
+msgstr "**Note**"
+
+#: ../../source/opac.rst:183
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: holdingst)."
+msgstr ""
+"Vous pouvez personnaliser les colonnes de ce tableau dans la section :"
+"ref:'Configurer les colonnes <column-settings-label>' du module "
+"Administration (référence du tableau : holdingst)."
+
+#: ../../source/opac.rst:187
 msgid ""
 "Any notes (5xx fields) that have been cataloged will appear under 'Title "
-"Notes'"
+"notes'"
 msgstr ""
 "Toutes les notes cataloguées dans les champs 5xx s'afficheront sous 'Notes'"
 
-#: ../../source/opac.rst:231
+#: ../../source/opac.rst:190
 msgid "|image956|"
 msgstr "|image956|"
 
-#: ../../source/opac.rst:233
+#: ../../source/opac.rst:192
+msgid ""
+"If the bibliographic record is linked to a subscription in the :ref:`Serials "
+"module<serials-label>`, there will be a 'Subscriptions' tab with the "
+"subscription and issues information."
+msgstr ""
+"Si la notice bibliographique est liée à un abonnement dans le :ref:'module "
+"Périodiques <serials-label>', il y aura un onglet 'Abonnements' avec des "
+"informations sur l'abonnement et les fascicules."
+
+#: ../../source/opac.rst:196
+msgid "|image1498|"
+msgstr "|image1498|"
+
+#: ../../source/opac.rst:200
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: subscriptionst)."
+msgstr ""
+"Vous pouvez personnaliser les colonnes de ce tableau dans la section :"
+"ref:'Configurer les colonnes <column-settings-label>' du module "
+"Administration (référence du tableau : subscriptionst)."
+
+#: ../../source/opac.rst:204
 msgid "If you're allowing comments they will appear in the next tab"
 msgstr ""
 "Si vous autorisez les commentaires, ils s'afficheront dans l'onglet suivant"
 
-#: ../../source/opac.rst:235
+#: ../../source/opac.rst:206
 msgid "|image957|"
 msgstr "|image957|"
 
-#: ../../source/opac.rst:237
+#: ../../source/opac.rst:208
+msgid ""
+"If the :ref:`OPACAuthorIdentifiers system preference <opacauthoridentifiers-"
+"label>` is turned on, and that your author authority records have standard "
+"identifiers, there will be an 'Author identifiers' tab showing the "
+"identifiers with links to the author record on the source website."
+msgstr ""
+
+#: ../../source/opac.rst:213
+msgid "|authoridentifiersopac|"
+msgstr ""
+
+#: ../../source/opac.rst:215
 msgid ""
 "And finally if you have enabled FRBR and you have other editions of the "
 "title in your collection you will see the 'Editions' tab."
@@ -492,11 +461,11 @@ msgstr ""
 "Enfin, si vous avez activé FRBR et que vous avez d'autres éditions du titre "
 "dans votre collection, vous les verrez dans l'onglet 'Editions'."
 
-#: ../../source/opac.rst:240
+#: ../../source/opac.rst:218
 msgid "|image958|"
 msgstr "|image958|"
 
-#: ../../source/opac.rst:242
+#: ../../source/opac.rst:220
 msgid ""
 "To the right of the details you'll find a series of boxes. The first box is "
 "a list of buttons to help navigate the search results. From there you can "
@@ -504,60 +473,83 @@ msgid ""
 msgstr ""
 "A droite des détails, vous trouverez une série de cases. La première case "
 "contient plusieurs boutons aidant à naviguer dans les résultats de "
-"recherche. Depuis ici, vous pouvez voir le prochain ou le précédent résultat "
-"de votre recherche ou revenir aux résultats."
+"recherche. A partir de là, vous pouvez voir le prochain ou le précédent "
+"résultat de votre recherche ou revenir aux résultats."
 
-#: ../../source/opac.rst:247
+#: ../../source/opac.rst:225
 msgid "|image959|"
 msgstr "|image959|"
 
-#: ../../source/opac.rst:249
+#: ../../source/opac.rst:227
 msgid ""
-"Clicking Browse Results at the top of the right column will open up your "
+"Clicking 'Browse results' at the top of the right column will open up your "
 "search results on the detail page"
 msgstr ""
 "Si vous cliquez sur 'Parcourir les résultats' en haut de la colonne de "
-"droite, cela ouvrira vos résultats sur sur la page de détails"
+"droite, cela ouvrira vos résultats sur la page de détails"
 
-#: ../../source/opac.rst:252
+#: ../../source/opac.rst:230
 msgid "|image960|"
 msgstr "|image960|"
 
-#: ../../source/opac.rst:254
+#: ../../source/opac.rst:232
 msgid ""
 "Below the search buttons you'll find the links to place a hold, print the "
-"record, save the record to your lists, or add it to your cart"
+"record, save the record to your lists, add it to your cart or send to a "
+"device (using a QR code)."
 msgstr ""
 "Sous ces boutons de recherche, vous trouverez des liens pour réserver, "
-"imprimer, enregistrer la notice dans vos listes, ou l'ajouter dans votre "
-"panier"
+"imprimer, enregistrer la notice dans vos listes, l'ajouter dans votre panier "
+"ou l'envoyer à un périphérique (en utilisant un QR code)."
 
-#: ../../source/opac.rst:257
-msgid "|image961|"
-msgstr "|image961|"
-
-#: ../../source/opac.rst:259
+#: ../../source/opac.rst:236
 msgid ""
-"Clicking 'More Searches' will show the list of libraries you entered in "
-"your :ref:`OPACSearchForTitleIn` preference"
+"Another option that will appear on this right hand side bar, if a library is "
+"allowing purchase suggestions (see the :ref:`suggestion <suggestion-label>` "
+"system preference), is the ability to 'Suggest for Purchase'. Clicking this "
+"link will bring the user to the :ref:`purchase suggestion form<purchase-"
+"suggestions-opac-label>` to fill out."
 msgstr ""
+"Une autre option, qui apparaîtra sur le bandeau de droite, si la "
+"bibliothèque autorise les suggestions d'achat (voir la préférence système "
+":ref:`suggestion <suggestion-label>`), est la possibilité de 'Suggérer un "
+"achat'. Cliquer sur ce lien dirigera l'usager sur le :ref:`formulaire de "
+"suggestion<purchase-suggestions-opac-label>` à remplir."
 
-#: ../../source/opac.rst:262
+#: ../../source/opac.rst:242 ../../source/opac.rst:611
+#: ../../source/opac.rst:1474
+msgid "|biboptions|"
+msgstr "|biboptions|"
+
+#: ../../source/opac.rst:244
+msgid ""
+"Clicking 'More searches' will show the list of libraries you entered in "
+"your :ref:`OPACSearchForTitleIn <OPACSearchForTitleIn-label>` preference"
+msgstr ""
+"Cliquer sur 'Plus de recherches' affichera la liste des bibliothèques que "
+"vous avez enregistrées dans la préférence :ref:`OPACSearchForTitleIn "
+"<OPACSearchForTitleIn-label>`"
+
+#: ../../source/opac.rst:247
 msgid "|image962|"
 msgstr "|image962|"
 
-#: ../../source/opac.rst:264
+#: ../../source/opac.rst:249
 msgid ""
-"Under the 'Save Record' label you will find a series of file formats you can "
+"Under the 'Save record' label you will find a series of file formats you can "
 "save the record as. This list can be customized by altering the :ref:"
-"`OpacExportOptions` system preference."
+"`OpacExportOptions <OpacExportOptions-label>` system preference."
 msgstr ""
+"Sous le lien 'Enregistrer la notice' vous trouverez une liste de formats de "
+"fichiers sous lesquels enregistrer la notice. Cette liste peut être "
+"personnalisée en modifiant la préférence système :ref:`OpacExportOptions "
+"<OpacExportOptions-label>'."
 
-#: ../../source/opac.rst:268
+#: ../../source/opac.rst:253
 msgid "|image963|"
 msgstr "|image963|"
 
-#: ../../source/opac.rst:270
+#: ../../source/opac.rst:255
 msgid ""
 "If at any time you want to change the view from the 'Normal' view to see the "
 "Marc or the ISBD you can click the tabs across the top of the record"
@@ -566,112 +558,119 @@ msgstr ""
 "bibliographique : 'Normal', MARC et ISBD. Pour cela, cliquez sur les onglets "
 "situés tout en haut de la notice"
 
-#: ../../source/opac.rst:273
+#: ../../source/opac.rst:258
 msgid "|image964|"
 msgstr "|image964|"
 
-#: ../../source/opac.rst:278
-msgid "Lists & Cart"
-msgstr "Listes &amp; Paniers"
+#: ../../source/opac.rst:263
+msgid "Lists and the cart"
+msgstr "Listes et panier"
 
-#: ../../source/opac.rst:280
+#: ../../source/opac.rst:265
 msgid ""
 "A cart is a temporary holding place for records you're interested in finding "
 "during this session. That means that once you log out of the OPAC or close "
 "the browser you lose the items in your cart. A list is a more permanent "
 "location for saving items. To learn more about lists, check the `Lists in "
-"the Staff Client <#stafflists>`__ chapter of this manual."
+"the staff client <#stafflists>`__ chapter of this manual."
 msgstr ""
 "Un panier permet de regrouper des références bibliographiques durant une "
 "session de connexion. Cela signifie que si vous vous déconnectez de l'OPAC "
 "ou si vous fermez le navigateur, vous perdez les documents du panier. Une "
 "liste est un emplacement permanent pour enregistrer des documents. Pour en "
 "savoir plus sur les listes, consultez le chapitre `Listes de l'interface "
-"professionnelle <#stafflists>`__ de ce manuel"
+"professionnelle <#stafflists>`__ de ce manuel."
 
-#: ../../source/opac.rst:290
+#: ../../source/opac.rst:275
 msgid "Lists"
 msgstr "Listes"
 
-#: ../../source/opac.rst:292
+#: ../../source/opac.rst:277
 msgid ""
-"Patrons can manage their own private lists by visiting the 'my lists' "
+"Patrons can manage their own private lists by visiting the 'your lists' "
 "section of their account."
 msgstr ""
 "Les adhérents peuvent gérer leurs listes privées en consultant la section "
-"'Mes listes' une fois connectés à leur compte."
+"'mes listes' une fois connectés à leur compte."
 
-#: ../../source/opac.rst:295
+#: ../../source/opac.rst:280
 msgid "|image965|"
 msgstr "|image965|"
 
-#: ../../source/opac.rst:300
-msgid "Creating Lists"
+#: ../../source/opac.rst:285
+msgid "Creating lists"
 msgstr "Création de listes"
 
-#: ../../source/opac.rst:302
+#: ../../source/opac.rst:287
 msgid ""
-"Lists can also be created by choosing the 'New List' option in the 'Add to' "
+"Lists can also be created by choosing the 'New list' option in the 'Add to' "
 "menu on the search results"
 msgstr ""
 "Vous pouvez créer des listes en cliquant sur 'Nouvelle liste' dans le menu "
 "'Ajouter à' des résultats de recherche"
 
-#: ../../source/opac.rst:305
+#: ../../source/opac.rst:290
 msgid "|image966|"
 msgstr "|image966|"
 
-#: ../../source/opac.rst:307
+#: ../../source/opac.rst:292
 msgid ""
-"To create a list the patron simply needs to click the 'New List' link and "
+"To create a list the patron simply needs to click the 'New list' link and "
 "populate the form that appears"
 msgstr ""
 "Pour créer une liste, l'adhérent doit simplement cliquer sur le lien "
 "'Nouvelle liste' et remplir le formulaire qui apparaît"
 
-#: ../../source/opac.rst:310
+#: ../../source/opac.rst:295
 msgid "|image967|"
 msgstr "|image967|"
 
-#: ../../source/opac.rst:312
+#: ../../source/opac.rst:297
 msgid ""
-"The only field required is the 'List Name,' but the patron can also choose "
+"The only field required is the 'List name,' but the patron can also choose "
 "how they want the list sorted and if the list is public or private."
 msgstr ""
 "Le seul champ obligatoire est le 'Nom de la liste'. L'adhérent peut choisir "
 "son critère de tri et s'il souhaite que sa liste soit privée ou publique."
 
-#: ../../source/opac.rst:316
+#: ../../source/opac.rst:301
 msgid ""
-"A Private List is managed by you and can be seen only by you (depending on "
+"A private list is managed by you and can be seen only by you (depending on "
 "your permissions settings below)"
 msgstr ""
-"Vous gérez la Liste Privée et elle peut être seulement vue par vous (cela "
-"dépend des autorisations paramétrées ci-dessous)"
+"Une Liste privée ne peut être gérée et visible que par vous (cela dépend des "
+"autorisations paramétrées ci-dessous)"
 
-#: ../../source/opac.rst:319
+#: ../../source/opac.rst:304
 msgid ""
-"A Public List can be seen by everybody, but managed only by you (depending "
+"A public list can be seen by everybody, but managed only by you (depending "
 "on your permissions settings below)"
 msgstr ""
-"La Liste Publique peut être vue par tout le monde, mais elle est gérée par "
+"Une Liste publique peut être vue par tout le monde, mais elle est gérée par "
 "vous (cela dépend des autorisations paramétrées ci-dessous)"
 
-#: ../../source/opac.rst:324
+#: ../../source/opac.rst:307 ../../source/opac.rst:478
+#: ../../source/opac.rst:564 ../../source/opac.rst:768
+#: ../../source/opac.rst:1181 ../../source/opac.rst:1286
+msgid "**Important**"
+msgstr "**Important**"
+
+#: ../../source/opac.rst:309
 msgid ""
 "If you aren't allowing patrons to create public lists with the :ref:"
-"`OpacAllowPublicListCreation` preference then patrons will only be able to "
-"create private lists."
+"`OpacAllowPublicListCreation <OpacAllowPublicListCreation-label>` preference "
+"then patrons will only be able to create private lists."
 msgstr ""
 "Si vous n'autorisez pas les adhérents à créer des listes publiques avec la "
-"préférence système :ref:`OpacAllowPublicListCreation` , les adhérents auront "
-"seulement le droit de créer des listes privées."
+"préférence système :ref:`OpacAllowPublicListCreation "
+"<OpacAllowPublicListCreation-label>` , les adhérents auront seulement le "
+"droit de créer des listes privées."
 
-#: ../../source/opac.rst:328
+#: ../../source/opac.rst:313
 msgid "|image968|"
 msgstr "|image968|"
 
-#: ../../source/opac.rst:330
+#: ../../source/opac.rst:315
 msgid ""
 "Finally decide what your permissions will be on the list. You can all or "
 "disallow:"
@@ -679,15 +678,15 @@ msgstr ""
 "Pour finir, décidez quelles autorisations seront sur la liste. Vous pouvez "
 "autorisez ou interdire:"
 
-#: ../../source/opac.rst:333
+#: ../../source/opac.rst:318
 msgid "anyone else to add entries"
 msgstr "à une autre personne d'ajouter des entrées"
 
-#: ../../source/opac.rst:335
+#: ../../source/opac.rst:320
 msgid "anyone to remove his own contributed entries"
 msgstr "à une autre personne de supprimer ses propres entrées"
 
-#: ../../source/opac.rst:339
+#: ../../source/opac.rst:324
 msgid ""
 "The owner of a list is always allowed to add entries, but needs permission "
 "to remove."
@@ -695,15 +694,15 @@ msgstr ""
 "Le propriétaire d'une liste est toujours autorisé à ajouter des entrées, "
 "mais il doit avoir les droits pour les retirer."
 
-#: ../../source/opac.rst:342
+#: ../../source/opac.rst:327
 msgid "anyone to remove other contributed entries"
 msgstr "n'importe qui à supprimer d'autres entrées proposées."
 
-#: ../../source/opac.rst:347
-msgid "Adding titles to Lists"
+#: ../../source/opac.rst:332
+msgid "Adding titles to lists"
 msgstr "Ajouter des titres aux Listes"
 
-#: ../../source/opac.rst:349
+#: ../../source/opac.rst:334
 msgid ""
 "Titles can be added to lists from the search results and/or from the "
 "bibliographic record. On the search results options to add items to the list "
@@ -714,42 +713,42 @@ msgstr ""
 "documents à la liste, apparaissent sous chaque résultat et dans la partie "
 "supérieure de la page des résultats"
 
-#: ../../source/opac.rst:353
+#: ../../source/opac.rst:338
 msgid "|image969|"
 msgstr "|image969|"
 
-#: ../../source/opac.rst:355
+#: ../../source/opac.rst:340
 msgid ""
-"To add a single title to a list, click the 'Save to Lists' option and then "
+"To add a single title to a list, click the 'Save to lists' option and then "
 "choose the list you'd like to add the title to. To add multiple titles to a "
 "list check the boxes on the left of the titles you want to add and then "
 "choose the list you want to add the titles to from the 'Add too' pull down "
 "at the top of the screen."
 msgstr ""
 "Pour ajouter un seul titre à une liste, cliquez sur l'option 'Enregistrer "
-"dans listes', puis choisissez la liste dans laquelle vous souhaitez ajouter "
+"dans Listes', puis choisissez la liste dans laquelle vous souhaitez ajouter "
 "le titre. Pour ajouter plusieurs titres à une liste, cochez les cases à "
 "gauche des titres que vous souhaitez ajouter et choisissez la liste dans "
 "laquelle vous souhaitez ajouter les titres, en cliquant sur le menu "
 "déroulant 'Ajouter à' en haut de l'écran."
 
-#: ../../source/opac.rst:364
-msgid "Viewing Lists Contents"
+#: ../../source/opac.rst:349
+msgid "Viewing lists contents"
 msgstr "Visualiser le contenu des listes"
 
-#: ../../source/opac.rst:366
+#: ../../source/opac.rst:351
 msgid ""
-"To view the contents of a list, click on the list name under the Lists "
+"To view the contents of a list, click on the list name under the 'Lists' "
 "button."
 msgstr ""
 "Pour visualiser le contenu d'une liste, cliquez sur le nom de la liste sur "
 "le menu déroulant 'Listes'."
 
-#: ../../source/opac.rst:369
+#: ../../source/opac.rst:354
 msgid "|image970|"
 msgstr "|image970|"
 
-#: ../../source/opac.rst:371
+#: ../../source/opac.rst:356
 msgid ""
 "The contents of the list will look similar to your search results pages "
 "except that there will be different menu options across the top of the list."
@@ -757,11 +756,11 @@ msgstr ""
 "Le contenu de la liste sera similaire aux pages de résultats de recherche "
 "sauf qu'il y aura différentes options situées en haut de la liste."
 
-#: ../../source/opac.rst:375
+#: ../../source/opac.rst:360
 msgid "|image971|"
 msgstr "|image971|"
 
-#: ../../source/opac.rst:377
+#: ../../source/opac.rst:362
 msgid ""
 "To the right of the list title there is an RSS icon that will allow you to "
 "subscribe to updates to the list."
@@ -769,72 +768,70 @@ msgstr ""
 "À la droite du titre de la liste, il y a une icône de fil RSS qui vous "
 "permettra de vous abonner aux mises à jour de la liste."
 
-#: ../../source/opac.rst:380
+#: ../../source/opac.rst:365
 msgid ""
 "Using the menu options above the list you can place multiple items on hold, "
 "download the list contents, email the list or print the list out."
 msgstr ""
 "Si vous utilisez les options situées au-dessus de la liste, vous pouvez "
 "réserver plusieurs documents , télécharger le contenu de la liste, envoyer "
-"par e-mail la liste ou l'imprimer."
+"par courriel la liste ou l'imprimer."
 
-#: ../../source/opac.rst:383
+#: ../../source/opac.rst:368
 msgid ""
 "To place a hold on one or more list items check the box to the left of the "
-"item and click the 'Place Hold' link at the top"
+"item and click the 'Place hold' link at the top"
 msgstr ""
 "Pour réserver un ou plusieurs documents de la liste, cochez la case à gauche "
 "des titres et cliquez sur le lien 'Réserver' situé en haut"
 
-#: ../../source/opac.rst:386
+#: ../../source/opac.rst:371
 msgid ""
-"To download the list contents click the 'Download List' link and choose the "
+"To download the list contents click the 'Download list' link and choose the "
 "format you'd like to download the list in"
 msgstr ""
 "Pour télécharger le contenu de la liste, cliquez sur 'Télécharger liste' et "
 "choisissez le format dans lequel vous souhaitez la télécharger"
 
-#: ../../source/opac.rst:389
+#: ../../source/opac.rst:374
 msgid ""
-"To email the list contents to someone, click the 'Send List' link and enter "
-"in your email details in the form that pops up (:ref:`view a sample Lists "
-"email <example-email-from-list-label>`)"
+"To email the list contents to someone, click the 'Send list' link and enter "
+"in your email details in the form that pops up"
 msgstr ""
-"Pour envoyer le contenu de la liste à quelqu'un par courriel, cliquez sur le "
-"lien \"Envoyer\" et saisissez votre courriel dans le formulaire qui "
-"s'affiche (:ref:`voir un exemple de courriel d'envoi de liste <example-email-"
-"from-list-label>`)"
+"Pour envoyer le contenu de la liste par courriel, cliquez sur le lien "
+"\"Envoyer la liste\" et saisissez votre courriel dans le formulaire qui "
+"s'affiche"
 
-#: ../../source/opac.rst:393
+#: ../../source/opac.rst:377
 msgid "|image972|"
 msgstr "|image972|"
 
-#: ../../source/opac.rst:395
-msgid "To print the contents of your list out click the 'Print List' link"
+#: ../../source/opac.rst:379
+msgid "To print the contents of your list out click the 'Print list' link"
 msgstr ""
 "Pour imprimer le contenu de vos listes, cliquez sur le lien 'Imprimer liste'"
 
-#: ../../source/opac.rst:400
-msgid "Managing Lists"
+#: ../../source/opac.rst:384
+msgid "Managing lists"
 msgstr "Gestion des listes"
 
-#: ../../source/opac.rst:402
+#: ../../source/opac.rst:386
 msgid ""
-"Once the list is saved patrons can begin adding items to it. From the 'my "
+"Once the list is saved patrons can begin adding items to it. From the 'your "
 "lists' tab on the patron record the patron can edit and delete the lists "
 "they have created by clicking the appropriate link to the right of the list "
 "name."
 msgstr ""
 "Une fois que la liste est enregistrée, les adhérents peuvent commencer à y "
-"ajouter des exemplaires. Depuis l'onglet 'Mes listes' situé sur le compte "
-"adhérent, l'usager peut modifier et supprimer les listes qu'il a crées en "
-"cliquant sur le lien approprié situé à droite du nom de la liste."
+"ajouter des exemplaires. Depuis l'onglet 'mes listes' du compte adhérent, "
+"l'usager peut modifier et supprimer les listes qu'il a créées en cliquant "
+"sur le lien approprié situé à droite du nom de la liste."
 
-#: ../../source/opac.rst:407
+#: ../../source/opac.rst:391
 msgid "|image973|"
 msgstr "|image973|"
 
-#: ../../source/opac.rst:409
+#: ../../source/opac.rst:393
 msgid ""
 "To edit the list's title or sorting patrons click the 'Edit' link to the "
 "right of the list description."
@@ -842,11 +839,11 @@ msgstr ""
 "Pour modifier le titre des listes ou le tri des adhérents, cliquez sur le "
 "lien 'Modifier'."
 
-#: ../../source/opac.rst:412
+#: ../../source/opac.rst:396
 msgid "|image974|"
 msgstr "|image974|"
 
-#: ../../source/opac.rst:414
+#: ../../source/opac.rst:398
 msgid ""
 "When clicking 'Delete' next to a list you will be asked to confirm that you "
 "want to delete the list."
@@ -854,11 +851,11 @@ msgstr ""
 "Lorsque vous cliquez sur 'Supprimer' à côté d'une liste, il vous sera "
 "demandé de confirmer la suppression de la liste."
 
-#: ../../source/opac.rst:417
+#: ../../source/opac.rst:401
 msgid "|image975|"
 msgstr "|image975|"
 
-#: ../../source/opac.rst:419
+#: ../../source/opac.rst:403
 msgid ""
 "The list will not be deleted until the 'Confirm' button is clicked to the "
 "right of the list you'd like to delete."
@@ -866,43 +863,47 @@ msgstr ""
 "La liste ne sera pas supprimée tant que vous n'aurez pas cliqué sur le "
 "bouton 'Confirmer' situé à droite de la liste que vous souhaitez supprimer."
 
-#: ../../source/opac.rst:422
+#: ../../source/opac.rst:406
 msgid ""
 "If the library is allowing you to share private lists with the :ref:"
-"`OpacAllowSharingPrivateLists` preference then you will see the 'Share' link "
-"on your list of lists and the 'Share list' link at the top of each "
-"individual list. Clicking this will ask you to enter the email address of a "
-"patron."
+"`OpacAllowSharingPrivateLists <OpacAllowSharingPrivateLists-label>` "
+"preference then you will see the 'Share' link on your list of lists and the "
+"'Share list' link at the top of each individual list. Clicking this will ask "
+"you to enter the email address of a patron."
 msgstr ""
+"Si la bibliothèque vous a autorisé à partager des listes privées avec la "
+"préférence :ref:`OpacAllowSharingPrivateLists <OpacAllowSharingPrivateLists-"
+"label>` alors vous verrez le lien 'Partager' sur votre liste de listes et le "
+"lien 'Partager la liste' en tête de chaque liste. En cliquant dessus, vous "
+"serez invité à entrer le courriel d'un adhérent."
 
-#: ../../source/opac.rst:428
+#: ../../source/opac.rst:412
 msgid "|image1298|"
 msgstr "|image1298|"
 
-#: ../../source/opac.rst:430
+#: ../../source/opac.rst:414
 msgid ""
 "Once the email address is entered Koha will present you with a confirmation "
 "message"
-msgstr ""
-"Une fois l'adresse e-mail saisie, un message de confirmation s'affichera"
+msgstr "Une fois le courriel saisi, un message de confirmation s'affichera"
 
-#: ../../source/opac.rst:433
+#: ../../source/opac.rst:417
 msgid "|image976|"
 msgstr "|image976|"
 
-#: ../../source/opac.rst:435
+#: ../../source/opac.rst:419
 msgid "and will send a message to that patron."
 msgstr "et un message sera envoyé à cet adhérent."
 
-#: ../../source/opac.rst:440
+#: ../../source/opac.rst:424
 msgid "Cart"
 msgstr "Panier"
 
-#: ../../source/opac.rst:445
-msgid "Adding titles to the Cart"
+#: ../../source/opac.rst:429
+msgid "Adding titles to the cart"
 msgstr "Ajouter des titres au Panier"
 
-#: ../../source/opac.rst:447
+#: ../../source/opac.rst:431
 msgid ""
 "Titles can be added to the cart from the search results and/or from the "
 "bibliographic record. On the search results options to add items to the cart "
@@ -912,13 +913,13 @@ msgstr ""
 "et/ou de la notice bibliographique. Les options pour ajouter des exemplaires "
 "au panier, apparaissent sous chaque résultat et en haut de la page"
 
-#: ../../source/opac.rst:451
+#: ../../source/opac.rst:435
 msgid "|image977|"
 msgstr "|image977|"
 
-#: ../../source/opac.rst:453
+#: ../../source/opac.rst:437
 msgid ""
-"Clicking the 'Add to Cart' button will add the one title to your cart. To "
+"Clicking the 'Add to cart' button will add the one title to your cart. To "
 "add multiple titles at once, check the box to the left of each result and "
 "then choose 'Cart' from the 'Add to' pull down at the top of the screen. "
 "Once titles are added to the cart you will be presented with a confirmation"
@@ -929,11 +930,11 @@ msgstr ""
 "Une fois tous vos titres ajoutés au panier, un message de confirmation "
 "s'affichera"
 
-#: ../../source/opac.rst:459
+#: ../../source/opac.rst:443
 msgid "|image978|"
 msgstr "|image978|"
 
-#: ../../source/opac.rst:461
+#: ../../source/opac.rst:445
 msgid ""
 "From the results you will see which items are in your cart and will be able "
 "to remove those items by clicking '(remove)'."
@@ -942,15 +943,15 @@ msgstr ""
 "panier et vous pourrez supprimer ces exemplaires de votre panier en cliquant "
 "sur 'Supprimer' (remove)."
 
-#: ../../source/opac.rst:464
+#: ../../source/opac.rst:448
 msgid "|image1299|"
 msgstr "|image1299|"
 
-#: ../../source/opac.rst:469
-msgid "Managing the Cart"
-msgstr "Gestion du panier"
+#: ../../source/opac.rst:453
+msgid "Managing the cart"
+msgstr "Gestion du Panier"
 
-#: ../../source/opac.rst:471
+#: ../../source/opac.rst:455
 msgid ""
 "Once you have titles in your cart you can manage the contents by clicking on "
 "the 'Cart' button usually found at the top of the screen. Your cart will "
@@ -960,65 +961,74 @@ msgstr ""
 "contenu en cliquant sur le bouton 'Panier' situé en haut de l'écran. Votre "
 "panier s'ouvre dans une nouvelle fenêtre."
 
-#: ../../source/opac.rst:475
+#: ../../source/opac.rst:459
 msgid "|image979|"
 msgstr "|image979|"
 
-#: ../../source/opac.rst:477
+#: ../../source/opac.rst:461
 msgid ""
 "From this window you are presented with several options. Across the top of "
 "the cart are several buttons."
 msgstr "Il y a plusieurs boutons situés dans la partie supérieure du panier."
 
-#: ../../source/opac.rst:480
+#: ../../source/opac.rst:464
 msgid ""
 "First is the 'More details' button. Clicking this will show you additional "
-"information about the titles in your cart (ISBNs, Subjects, Publisher Info, "
-"Notes and more)."
+"information about the titles in your cart (ISBNs, subjects, publisher info, "
+"notes and more)."
 msgstr ""
-"Le premier bouton est le bouton \"Plus de détails\". Si vous cliquez sur "
-"dessus, des informations supplémentaires concernant les titres de votre "
-"panier (ISBN, sujets, éditeur, notes etc.) seront affichées. "
+"Le premier bouton est le bouton \"Plus de détails\". Si vous cliquez dessus, "
+"des informations supplémentaires concernant les titres de votre panier "
+"(ISBN, sujets, éditeur, notes etc.) seront affichées. "
 
-#: ../../source/opac.rst:484
+#: ../../source/opac.rst:468
 msgid "|image1300|"
 msgstr "|image1300|"
 
-#: ../../source/opac.rst:486
+#: ../../source/opac.rst:470
 msgid ""
 "Next is the option to send the contents of your cart to an email address. "
 "This is handy if you want to send the resources you found at the library to "
 "your home email account to refer to later or to send to a patron researching "
 "a specific topic. Clicking this link will open up a new window that asks for "
-"the email address and message to send. :ref:`View a sample Cart email "
-"<example-email-from-cart-label>`."
+"the email address and message to send."
 msgstr ""
+"Il y a ensuite l'option pour envoyer le contenu de votre panier à un "
+"courriel. C'est pratique si vous souhaitez envoyer les références que vous "
+"avez trouvé à la bibliothèque sur votre courriel personnel pour y revenir "
+"plus tard ou pour les envoyer à un adhérent qui fait des recherches sur un "
+"sujet spécifique. En cliquant sur le lien s'ouvrira une nouvelle fenêtre "
+"dans laquelle vous sera demandé de renseigner le courriel et le message à "
+"envoyer."
 
-#: ../../source/opac.rst:493
+#: ../../source/opac.rst:476
 msgid "|image980|"
 msgstr "|image980|"
 
-#: ../../source/opac.rst:497
+#: ../../source/opac.rst:480
 msgid ""
 "The cart can only be emailed by logged in users. This will prevent your cart "
 "email function from being used for spamming."
 msgstr ""
-"Le contenu du panier peut être envoyé par e-mail uniquement par des "
-"utilisateurs connectés. De ce fait, cela évite que la fonction e-mail du "
+"Le contenu du panier peut être envoyé par courriel uniquement par des "
+"utilisateurs connectés. De ce fait, cela évite que la fonction courriel du "
 "panier soit utilisée pour spammer."
 
-#: ../../source/opac.rst:500
+#: ../../source/opac.rst:483
 msgid ""
 "In addition to sending your cart you can download the contents of your cart "
-"in several pre-defined formats or using a :ref:`CSV Profile <csv-profiles-"
-"label>` that you defined in the Tools module."
+"in several pre-defined formats or using a :ref:`CSV profile <csv-profiles-"
+"label>` that you defined in the tools module."
 msgstr ""
+"En plus d'envoyer votre panier vous pouvez télécharger son contenu dans "
+"plusieurs format pré-définis ou en utilisant un :ref:'profil CSV <csv-"
+"profiles-label>` que vous avez défini dans le module Outils."
 
-#: ../../source/opac.rst:504
+#: ../../source/opac.rst:487
 msgid "|image981|"
 msgstr "|image981|"
 
-#: ../../source/opac.rst:506
+#: ../../source/opac.rst:489
 msgid ""
 "Finally you can print out the contents of your cart by choosing the 'Print' "
 "link."
@@ -1026,12 +1036,12 @@ msgstr ""
 "Enfin, vous pouvez imprimer le contenu de votre panier en cliquant sur le "
 "lien 'Imprimer'."
 
-#: ../../source/opac.rst:509
+#: ../../source/opac.rst:492
 msgid ""
 "In addition to the various different ways to save the contents of your cart, "
 "there are ways to add value to the data in your cart. By selecting one or "
 "more titles from the cart you can add them to a list (click 'Add to a "
-"List'), place hold(s) (click 'Place hold'), or tag them (click 'Tag'). All "
+"list'), place hold(s) (click 'Place hold'), or tag them (click 'Tag'). All "
 "of these operations follow the same procedure as they do when performing "
 "them in the OPAC."
 msgstr ""
@@ -1042,33 +1052,37 @@ msgstr ""
 "'Réserver') ou les taguer (cliquez sur 'Tag'). Toutes ces opérations suivent "
 "la même procédure lorsqu'ils s'exécutent dans l'OPAC."
 
-#: ../../source/opac.rst:519
-msgid "Placing Holds"
+#: ../../source/opac.rst:502
+msgid "Placing holds"
 msgstr "Faire une réservation"
 
-#: ../../source/opac.rst:521
+#: ../../source/opac.rst:504
 msgid ""
 "Patrons can place holds on items via the OPAC if they're logged in and you "
-"have the :ref:`RequestOnOpac` preference set to 'Allow'. If the item can be "
-"placed on hold the option to place it on hold will appear in several "
-"different places."
+"have the :ref:`OPACHoldRequests <OPACHoldRequests-label>` preference set to "
+"'Allow'. If the item can be placed on hold the option to place it on hold "
+"will appear in several different places."
 msgstr ""
+"Les adhérents peuvent réserver des exemplaires via l'OPAC s'ils sont "
+"authentifiés et si vous avez paramétré sur 'Autoriser' la préférence :ref:`"
+"OPACHoldRequests <OPACHoldRequests-label>`. Si l'exemplaire peut être "
+"réservé, l'option pour le réserver apparaîtra à différents endroits."
 
-#: ../../source/opac.rst:526
+#: ../../source/opac.rst:509
 msgid ""
 "When viewing a list or search results page you'll see the option to place "
 "hold on multiple items by checking the boxes to the left of the results and "
-"clicking 'Place Hold' at the top"
+"clicking 'Place hold' at the top"
 msgstr ""
 "Sur une liste ou sur la page de résultats de recherche, vous pouvez réserver "
 "plusieurs documents en cochant les cases situées à gauche des résultats et "
 "cliquer sur 'Réserver' en haut"
 
-#: ../../source/opac.rst:530
+#: ../../source/opac.rst:513
 msgid "|image982|"
 msgstr "|image982|"
 
-#: ../../source/opac.rst:532
+#: ../../source/opac.rst:515
 msgid ""
 "When viewing a list or search results page you'll see the option to place "
 "the item on hold below the basic information about the title"
@@ -1076,11 +1090,7 @@ msgstr ""
 "Sur une liste ou sur la page de résultats de recherche, le lien 'Réserver' "
 "se situe en bas des informations du titre"
 
-#: ../../source/opac.rst:535
-msgid "|image983|"
-msgstr "|image983|"
-
-#: ../../source/opac.rst:537
+#: ../../source/opac.rst:520
 msgid ""
 "When viewing an individual title you'll see the option to place a hold in "
 "the box on the right side of the screen"
@@ -1088,151 +1098,261 @@ msgstr ""
 "Si vous consultez un titre individuel, vous verrez l'option pour réserver "
 "située dans le cadre sur le côté droit de l'écran"
 
-#: ../../source/opac.rst:540
+#: ../../source/opac.rst:523
 msgid "|image984|"
 msgstr "|image984|"
 
-#: ../../source/opac.rst:542
+#: ../../source/opac.rst:525
 msgid ""
 "No matter which of the above links you click to place your hold you'll be "
 "brought to the same hold screen."
 msgstr ""
-"Peu importe à partir de quelles options vous réservez, vous serez amené sur "
-"le même écran de réservation."
+"Peu importe à partir de quelles options vous réservez, vous arriverez sur le "
+"même écran de réservation."
 
-#: ../../source/opac.rst:545
+#: ../../source/opac.rst:528
 msgid "|image985|"
 msgstr "|image985|"
 
-#: ../../source/opac.rst:547
+#: ../../source/opac.rst:530
 msgid "Check the box to the left of the items you'd like to place on hold"
 msgstr "Cochez la case à gauche des documents que vous souhaitez réserver"
 
-#: ../../source/opac.rst:549
+#: ../../source/opac.rst:532
 msgid "The title includes a link back to the detail page for the record"
 msgstr "Le titre inclut un lien direct pour la page détaillée de la notice"
 
-#: ../../source/opac.rst:551
+#: ../../source/opac.rst:534
 msgid "The priority shows where in the holds queue this hold will fall"
 msgstr ""
 "La priorité indique la position de la réservation dans la liste d'attente"
 
-#: ../../source/opac.rst:553
+#: ../../source/opac.rst:536
 msgid ""
-"If allowed by your :ref:`OPACAllowUserToChooseBranch` preference the patron "
-"can choose where they'd like to pick up their hold"
+"If allowed by your :ref:`OPACAllowUserToChooseBranch "
+"<OPACAllowUserToChooseBranch-label>` preference the patron can choose where "
+"they'd like to pick up their hold. The list of available pickup locations "
+"will include all libraries that have 'Pickup location' set to 'Yes' on the "
+"library configuration page."
 msgstr ""
-"S'il est autorisé par votre préférence système :ref:"
-"`OPACAllowUserToChooseBranch`, l'adhérent peut choisir dans quel site "
-"retirer sa réservation"
+"Si l'option est autorisée par votre préférence système :ref:`"
+"OPACAllowUserToChooseBranch <OPACAllowUserToChooseBranch-label>`, l'adhérent "
+"peut choisir dans quel site retirer sa réservation. La liste des sites "
+"possibles inclura tous les sites ayant paramétré 'Site de retrait' sur 'Oui' "
+"dans la page de configuration de la bibliothèque."
 
-#: ../../source/opac.rst:558
+#: ../../source/opac.rst:542
 msgid "If you would like to see more options you can click 'Show more options'"
 msgstr ""
 "Si vous souhaitez voir plus d'options, cliquez sur 'Afficher plus d'options'"
 
-#: ../../source/opac.rst:561
-msgid "Place Hold Form with More Options"
-msgstr "Formulaire de réservation plus d'options"
+#: ../../source/opac.rst:545
+msgid "Place hold form with more options"
+msgstr "Formulaire de réservation avec plus d'options"
 
-#: ../../source/opac.rst:563
+#: ../../source/opac.rst:547
 msgid ""
-"If you have the :ref:`AllowHoldItemTypeSelection` preference set to 'Allow' "
-"and the record had more than one item type attached you will see an option "
-"to choose to limit the hold to a specific item type"
+"If you have the :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-"
+"label>` preference set to 'Allow' and the record had more than one item type "
+"attached you will see an option to choose to limit the hold to a specific "
+"item type"
 msgstr ""
-"Si la préférence système :ref:`AllowHoldItemTypeSelection` est paramétrée "
-"sur 'Permettre' et que la notice a plus d'un type de document attaché, vous "
-"verrez une option pour choisir de limiter la réservation à un type de "
-"document spécifique"
+"Si la préférence système :ref:`AllowHoldItemTypeSelection "
+"<AllowHoldItemTypeSelection-label>` est paramétrée sur 'Permettre' et que la "
+"notice a plus d'un type de document attaché, vous verrez une option pour "
+"choisir de limiter la réservation à un type de document spécifique"
 
-#: ../../source/opac.rst:569
+#: ../../source/opac.rst:553
 msgid "|image1301|"
 msgstr "|image1301|"
 
-#: ../../source/opac.rst:571
+#: ../../source/opac.rst:555
 msgid ""
-"If allowed by your :ref:`OPACAllowHoldDateInFuture` preference, the 'Hold "
-"Starts on Date' column will show. This field allows the patron to have their "
-"hold start on a future date."
+"If allowed by your :ref:`OPACAllowHoldDateInFuture "
+"<OPACAllowHoldDateInFuture-label>` preference, the 'Hold starts on date' "
+"column will show. This field allows the patron to have their hold start on a "
+"future date."
 msgstr ""
-"Si vous avez paramétré la préférence système :ref:"
-"`OPACAllowHoldDateInFuture` sur 'Autoriser', la barre de saisie 'Début de "
-"réservation' s'affichera. Ce champ autorise l'adhérent à faire débuter sa "
-"réservation à une date future."
+"Si vous avez paramétré la préférence système :ref:`OPACAllowHoldDateInFuture "
+"<OPACAllowHoldDateInFuture-label>` sur 'Autoriser', la barre de saisie "
+"'Début de réservation' s'affichera. Ce champ autorise l'adhérent à faire "
+"débuter sa réservation à une date future."
 
-#: ../../source/opac.rst:576
+#: ../../source/opac.rst:560
 msgid ""
 "By default holds placed in the system remain until canceled, but if the "
-"patron fills in a 'Hold Not Needed After' date then the hold has an "
+"patron fills in a 'Hold not needed after' date then the hold has an "
 "expiration date."
 msgstr ""
 "Les réservations restent par défaut dans le système jusqu'à qu'elles soient "
 "annulées. Si l'adhérent choisit une date pour 'Réservation non souhaitée "
 "après', la réservation aura une date d'expiration."
 
+#: ../../source/opac.rst:566
+msgid ""
+"Expired holds are removed by the :ref:`expired holds cron job <cron-expired-"
+"holds-label>`, this is not an automatic process and must be set up by your "
+"system administrator"
+msgstr ""
+"Les réservations arrivées à expiration sont retirées par le :ref:`cron job "
+"des réservations expirées <cron-expired-holds-label>`, ceci n'est pas un "
+"processus automatique et doit être planifié par votre administrateur système"
+
+#: ../../source/opac.rst:570
+msgid ""
+"If allowed by the :ref:`OpacHoldNotes <OpacHoldNotes-label>` preference then "
+"patrons can leave notes about their holds for the library by clicking the "
+"'Edit notes' button"
+msgstr ""
+"Si la préférence :ref:`OpacHoldNotes <OpacHoldNotes-label>` est paramétrée "
+"sur 'Autoriser' alors les adhérents peuvent laisser des notes au sujet de "
+"leurs réservations à l'intention de la bibliothèque en cliquant sur le "
+"bouton 'Ajouter des notes'"
+
+#: ../../source/opac.rst:574
+msgid "|image986|"
+msgstr "|image986|"
+
+#: ../../source/opac.rst:576
+msgid ""
+"If the :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system "
+"preference is set to 'Enable' and the record has :ref:`item groups <item-"
+"groups-label>`, the patron can choose to place a hold on the next available "
+"item of a group, rather than the next available item on the whole record or "
+"a specific item."
+msgstr ""
+
 #: ../../source/opac.rst:582
 msgid ""
-"Expired holds are removed by the :ref:`Expired Holds Cron Job <expired-holds-"
-"label>`, this is not an automatic process and must be set up by your system "
-"administrator"
-msgstr ""
-
-#: ../../source/opac.rst:586
-msgid ""
-"If allowed by the :ref:`OpacHoldNotes` preference then patrons can leave "
-"notes about their holds for the library by clicking the 'Edit notes' button"
-msgstr ""
-
-#: ../../source/opac.rst:590
-msgid "|image986|"
-msgstr "Image"
-
-#: ../../source/opac.rst:592
-msgid ""
 "Depending on the rules you set regarding item specific holds in your :ref:"
-"`circulation and fines rules <circulation-and-fine-rules-label>` the patron "
+"`circulation and fines rules <circulation-and-fines-rules-label>` the patron "
 "will be allowed to choose whether to place the hold on the next available "
-"copy and/or a specific copy"
+"copy and/or a specific copy."
 msgstr ""
+"Selon les règles que vous avez définies à propos des réservations d'un "
+"exemplaire spécifique dans vos :ref:`règles de circulation et d'amendes "
+"<circulation-and-fines-rules-label>` l'adhérent sera autorisé à choisir s'il "
+"réserve le prochain exemplaire disponible ou un exemplaire spécifique."
 
-#: ../../source/opac.rst:597
-#, fuzzy
+#: ../../source/opac.rst:587
 msgid "|image987|"
-msgstr "|image980|"
+msgstr "|image987|"
 
-#: ../../source/opac.rst:599
+#: ../../source/opac.rst:589
 msgid ""
-"After clicking the Place Hold button the patron will be brought to their "
+"After clicking the 'Place hold' button the patron will be brought to their "
 "account page where they'll see all of the items they have on hold."
 msgstr ""
-"Après avoir cliqué sur le bouton 'Réserver', l'adhérent sera basculé sur la "
-"page de son compte où il verra tous les documents qu'il a réservé."
+"Après avoir cliqué sur le bouton 'Réserver', l'adhérent bascule sur la page "
+"de son compte où il verra tous les documents qu'il a réservés."
 
-#: ../../source/opac.rst:605
-msgid "Enhanced Content"
+#: ../../source/opac.rst:595
+msgid "Requesting recalls"
+msgstr "Rappels en attente"
+
+#: ../../source/opac.rst:597
+msgid ""
+"If your library accepts recalls (see :ref:`setting up recalls<recalls-setup-"
+"label>` for more information), patrons will be able to place recalls on "
+"items."
+msgstr ""
+"Si votre bibliothèque propose les rappels (voir :ref:'paramétrage des "
+"rappels<recalls-setup-label>' pour plus d'informations), les adhérents "
+"pourront placer des rappels sur des exemplaires."
+
+#: ../../source/opac.rst:601
+msgid "The option to request a recall appears in various places in the OPAC:"
+msgstr ""
+"L'option de demande de rappel se trouve à de multiples endroits à l'OPAC."
+
+#: ../../source/opac.rst:603
+msgid ""
+"In the results list after a search, the 'Place recall' option appears at the "
+"bottom of each recallable result."
+msgstr ""
+"Dans la liste des résultats suite à une recherche, l'option 'Placer un "
+"rappel' apparaît en bas de chaque résultat sur lequel un rappel peut être "
+"placé."
+
+#: ../../source/opac.rst:608
+msgid ""
+"In the detailed record. the 'Place recall' option appears on the right side "
+"of the screen (or bottom in mobile view) in the options"
+msgstr ""
+"Dans l'affichage des détails d'une notice, l'option 'Placer un rappel' "
+"apparaît à droite de l'écran (ou en bas sur une version 'mobile') dans les "
+"options"
+
+#: ../../source/opac.rst:613
+msgid "Either of those links will lead to the recall form."
+msgstr "Chacun de ces liens dirige vers le formulaire de rappel."
+
+#: ../../source/opac.rst:615
+msgid "|placerecallform|"
+msgstr "|placerecallform|"
+
+#: ../../source/opac.rst:617
+msgid ""
+"Pick up location: the patron can choose where they'd like to pick up their "
+"recalled item."
+msgstr ""
+"Site de retrait : l'adhérent peut choisir où il souhaite récupérer le "
+"document rappelé."
+
+#: ../../source/opac.rst:620
+msgid ""
+"Recall not needed after: if the patron not need this item after a certain "
+"date, they can enter it here. The recall will be automatically expired (with "
+"the :ref:`expire\\_recalls.pl cronjob<cron-expire-recalls-label>`) after "
+"that date."
+msgstr ""
+
+#: ../../source/opac.rst:625
+msgid ""
+"Recall next available item or Recall a specific item: the patron can choose "
+"to recall any item or a specific one. If they choose 'Recall a specific "
+"item', they will be asked to select the item in the list."
+msgstr ""
+
+#: ../../source/opac.rst:629
+msgid ""
+"Once the patron confirms their recall request, they will have get a message "
+"saying the the patron who currently has the item will be notified. The "
+"request will be added to the recalls tab in their account summary, as well "
+"as in  their recall history list."
+msgstr ""
+
+#: ../../source/opac.rst:637
+msgid "Enhanced content"
 msgstr "Contenu enrichi"
 
-#: ../../source/opac.rst:610
+#: ../../source/opac.rst:642
 msgid "Tagging"
 msgstr "Taguer (mots-clés)"
 
-#: ../../source/opac.rst:612
+#: ../../source/opac.rst:644
 msgid ""
-"Depending on your settings for the :ref:`TagsEnabled`, :ref:"
-"`TagsInputOnList` and :ref:`TagsInputOnDetail` preferences you may be able "
-"to add tags to bibliographic records from the search results and/or "
-"bibliographic records. If you are allowing patrons to add tags from the "
-"search results screen you will see an input box below each result and a "
-"'Tag' option at the top of the screen."
+"Depending on your settings for the :ref:`TagsEnabled <TagsEnabled-label>`, :"
+"ref:`TagsInputOnList <TagsInputOnList-label>` and :ref:`TagsInputOnDetail "
+"<TagsInputOnDetail-label>` preferences you may be able to add tags to "
+"bibliographic records from the search results and/or bibliographic records. "
+"If you are allowing patrons to add tags from the search results screen you "
+"will see an input box below each result and a 'Tag' option at the top of the "
+"screen."
 msgstr ""
+"Suivant vos paramétrages des préférences :ref:`TagsEnabled <TagsEnabled-"
+"label>`, :ref:`TagsInputOnList <TagsInputOnList-label>` et :ref:`"
+"TagsInputOnDetail <TagsInputOnDetail-label>` vous pourrez ajouter des tags "
+"aux notices bibliographiques depuis les résultats de recherche et/ou sur les "
+"notices bibliographiques. Si vous autorisez les adhérents à ajouter des tags "
+"depuis les résultats de recherche vous verrez une boîte de dialogue sous "
+"chaque résultat et une option 'Tag' en haut de l'écran."
 
-#: ../../source/opac.rst:620
-#, fuzzy
+#: ../../source/opac.rst:652
 msgid "|image988|"
-msgstr "|image980|"
+msgstr "|image988|"
 
-#: ../../source/opac.rst:622
+#: ../../source/opac.rst:654
 msgid ""
 "To add a tag to one item, type the tabs (separated by commas) in the 'New "
 "tag' box and click 'Add'. You will be presented with a confirmation of your "
@@ -1242,12 +1362,11 @@ msgstr ""
 "des virgules) dans la barre de saisie 'Nouveau tag', et cliquez sur "
 "'Ajouter'. Un message de confirmation s'affichera."
 
-#: ../../source/opac.rst:626
-#, fuzzy
+#: ../../source/opac.rst:658
 msgid "|image989|"
-msgstr "|image980|"
+msgstr "|image989|"
 
-#: ../../source/opac.rst:628
+#: ../../source/opac.rst:660
 msgid ""
 "From the results you can also tag items in bulk by clicking the checkboxes "
 "on the left and then clicking the 'Tag' button at the top. After clicking "
@@ -1259,27 +1378,40 @@ msgstr ""
 "barre de saisie apparaîtra pour que vous ajoutiez des tags à tous les titres "
 "que vous avez sélectionnés."
 
-#: ../../source/opac.rst:633
-#, fuzzy
+#: ../../source/opac.rst:665
 msgid "|image990|"
-msgstr "|image991|"
+msgstr "|image990|"
 
-#: ../../source/opac.rst:638
+#: ../../source/opac.rst:667
+msgid "Emojis can also be included using the emoji picker when adding tags"
+msgstr ""
+"Des émoticônes peuvent également être ajoutées en utilisant le sélecteur "
+"d'émoticônes au moment d'ajouter des tags"
+
+#: ../../source/opac.rst:669
+msgid "|image1341|"
+msgstr "|image1341|"
+
+#: ../../source/opac.rst:674
 msgid "Comments"
 msgstr "Commentaires"
 
-#: ../../source/opac.rst:640
+#: ../../source/opac.rst:676
 msgid ""
-"Patrons can leave comments in the OPAC if you have the :ref:`reviewson` "
-"preference set to allow this. Each bibliographic record has a comments tab "
-"below the bibliographic information."
+"Patrons can leave comments in the OPAC if you have the :ref:`OPACComments "
+"<OPACComments-label>` preference set to allow this. Each bibliographic "
+"record has a comments tab below the bibliographic information."
 msgstr ""
+"Les adhérents peuvent laisser des commentaires à l'OPAC si vous l'avez "
+"autorisé dans la préférence :ref:`OPACComments <OPACComments-label>'. Chaque "
+"notice bibliographique a un onglet de commentaires sous le pavé "
+"bibliographique."
 
-#: ../../source/opac.rst:645
+#: ../../source/opac.rst:681
 msgid "|image991|"
 msgstr "|image991|"
 
-#: ../../source/opac.rst:647
+#: ../../source/opac.rst:683
 msgid ""
 "If the patron is logged in they will see a link to add a comment to the "
 "item. Clicking this link will open a pop up window with a box for their "
@@ -1289,11 +1421,11 @@ msgstr ""
 "commentaire sur un document. En cliquant dessus cela ouvrira une fenêtre "
 "avec un cadre de saisie."
 
-#: ../../source/opac.rst:651
+#: ../../source/opac.rst:687
 msgid "|image992|"
 msgstr "|image992|"
 
-#: ../../source/opac.rst:653
+#: ../../source/opac.rst:689
 msgid ""
 "Once the comment has been typed and the 'Submit' button clicked, the patron "
 "will see their comment as pending and other patrons will simply see that "
@@ -1303,54 +1435,59 @@ msgstr ""
 "verra son commentaire en attente, et les autres adhérents verront qu'il n'y "
 "a aucun commentaire sur le document."
 
-#: ../../source/opac.rst:657
+#: ../../source/opac.rst:693
 msgid "|image993|"
 msgstr "|image993|"
 
-#: ../../source/opac.rst:659
+#: ../../source/opac.rst:695
 msgid ""
 "Once the comment is approved the patron will see the number of comments on "
 "the 'Comments' tab and their comment labeled amongst the other comments. If "
-"you have set your :ref:`ShowReviewerPhoto` preference to 'Show' then you'll "
-"see the patron's photo pulled from the `Libravatar <https://www.libravatar."
-"org>`__ library."
+"the :ref:`ShowReviewerPhoto <ShowReviewerPhoto-label>` system preference is "
+"set to 'Show', the patron's photo pulled from the `Libravatar <https://www."
+"libravatar.org>`_ library will be displayed next to their comment."
 msgstr ""
-"Une fois que le commentaire est approuvé, l'adhérent verra le sien parmi les "
-"autres commentaires. Si vous avez paramétré votre préférence système :ref:"
-"`ShowReviewerPhoto` sur 'Montrer', vous verrez alors la photo de l'adhérent "
-"tirée de la bibliothèque `Libravatar <https://www.libravatar.org>`."
+"Une fois que le commentaire est approuvé, l'adhérent verra le nombre de "
+"commentaires sur l'onglet 'Commentaires' ainsi que son propre commentaire "
+"parmi les autres. Si vous avez paramétré votre préférence système :ref:`"
+"ShowReviewerPhoto <ShowReviewerPhoto-label>` sur 'Montrer', vous verrez "
+"alors la photo de l'adhérent tirée de la bibliothèque `Libravatar "
+"<https://www.libravatar.org>`."
 
-#: ../../source/opac.rst:666
-msgid "|image994|"
-msgstr "|image994|"
+#: ../../source/opac.rst:701
+#, fuzzy
+msgid "|yourcomment|"
+msgstr "|yoursummary|"
 
-#: ../../source/opac.rst:668
+#: ../../source/opac.rst:703
 msgid ""
 "Other patrons will see the comment with the name of the patron who left the "
-"comment (unless you have set the :ref:`ShowReviewer` preference to not show "
-"patron names)."
+"comment (unless you have set the :ref:`ShowReviewer <ShowReviewer-label>` "
+"preference to not show patron names)."
 msgstr ""
 "Les autres adhérents verront le commentaire ainsi que le nom de l'adhérent "
-"qui l'a laissé (à moins d'avoir paramétré la préférence système :ref:"
-"`ShowReviewer` pour ne pas montrer les noms des adhérents)."
+"qui l'a laissé (à moins d'avoir paramétré la préférence système :ref:`"
+"ShowReviewer <ShowReviewer-label>` pour ne pas montrer les noms des "
+"adhérents)."
 
-#: ../../source/opac.rst:672
+#: ../../source/opac.rst:707
 msgid "|image995|"
 msgstr "|image995|"
 
-#: ../../source/opac.rst:674
+#: ../../source/opac.rst:709
 msgid ""
-"If you have your :ref:`OpacShowRecentComments` set to show then you'll see "
-"the approved comments on that page."
+"If you have your :ref:`OpacShowRecentComments <OpacShowRecentComments-"
+"label>` set to show then you'll see the approved comments on that page."
 msgstr ""
-"Si votre préférence système :ref:`OpacShowRecentComments` est paramétrée sur "
-"'Afficher', vous verrez les commentaires approuvés sur cette page."
+"Si votre préférence système :ref:`OpacShowRecentComments "
+"<OpacShowRecentComments-label>` est paramétrée sur 'Afficher', vous verrez "
+"les commentaires approuvés sur cette page."
 
-#: ../../source/opac.rst:677
+#: ../../source/opac.rst:712
 msgid "|image996|"
 msgstr "|image996|"
 
-#: ../../source/opac.rst:679
+#: ../../source/opac.rst:714
 msgid ""
 "From this page patrons can subscribe to the recent comments using RSS if "
 "they would like."
@@ -1358,17 +1495,20 @@ msgstr ""
 "Depuis cette page, les adhérents peuvent s'abonner aux commentaires récents "
 "utilisant le RSS s'ils le souhaitent."
 
-#: ../../source/opac.rst:685
+#: ../../source/opac.rst:720
 msgid "Zotero"
 msgstr "Zotero"
 
-#: ../../source/opac.rst:687
+#: ../../source/opac.rst:722
 msgid ""
 "Zotero is a Firefox add on that allows for the saving and generating of a "
 "bibliography. Learn more about and download Zotero at http://zotero.org."
 msgstr ""
+"Zotero est un module complémentaire de Firefox qui permet de sauvegarder des "
+"références et générer une bibliographie. Vous pouvez en savoir davantage et "
+"télécharger Zotero sur http://zotero.org."
 
-#: ../../source/opac.rst:691
+#: ../../source/opac.rst:726
 msgid ""
 "When on the search results in the Koha OPAC, if you have Zotero installed, "
 "you will see a folder icon in the address bar to the right of the URL. "
@@ -1380,12 +1520,11 @@ msgstr ""
 "Cliquez sur le dossier afin de remonter la liste des titres de la recherche "
 "et de les ajouter à Zotero."
 
-#: ../../source/opac.rst:696
-#, fuzzy
+#: ../../source/opac.rst:731
 msgid "|image997|"
-msgstr "|image991|"
+msgstr "|image997|"
 
-#: ../../source/opac.rst:698
+#: ../../source/opac.rst:733
 msgid ""
 "Select the titles you want to add to Zotero and then click the 'OK' button. "
 "This will add the title to Zotero. You can see the title by opening your "
@@ -1394,26 +1533,26 @@ msgstr ""
 "Sélectionnez les titres que voulez ajouter à Zotero et cliquez sur le bouton "
 "'OK'. Vous pourrez voir les titres ajoutés dans votre bibliothèque Zotero."
 
-#: ../../source/opac.rst:702
-#, fuzzy
+#: ../../source/opac.rst:737
 msgid "|image998|"
-msgstr "|image991|"
+msgstr "|image998|"
 
-#: ../../source/opac.rst:707
-msgid "Custom RSS Feeds"
+#: ../../source/opac.rst:742
+msgid "Custom RSS feeds"
 msgstr "Personnaliser les flux RSS"
 
-#: ../../source/opac.rst:709
+#: ../../source/opac.rst:744
 msgid ""
-"Using misc/cronjobs/rss/rss.pl you can generate an RSS feed for any SQL "
-"query (for example a new acquisitions RSS feed). rss.pl is run on the "
-"command line to produce an RSS XML document."
+"Using the :ref:`RSS feeds cron job <cron-rss-feeds-label>` you can generate "
+"an RSS feed for any SQL query (for example a new acquisitions RSS feed). The "
+"cron job is run on the command line to produce an RSS XML document."
 msgstr ""
-"En utilisant misc/cronjobs/rss/rss.pl vous pouvez créer un flux RSS pour "
-"toute requête SQL (par exemple un flux RSS pour les nouvelles acquisitions). "
-"rss.pl est exécuté en ligne de commande pour produire un document RSS XML."
+"En utilisant le :ref:`cron job flux RSS<cron-rss-feeds-label>` vous pouvez "
+"créer un flux RSS pour toute requête SQL (par exemple un flux RSS pour les "
+"nouvelles acquisitions). Le cron job est exécuté en ligne de commande pour "
+"produire un document RSS XML."
 
-#: ../../source/opac.rst:713
+#: ../../source/opac.rst:748
 msgid ""
 "The output should be placed in a directory accessible to the OPAC (or staff) "
 "web interface so that users can download the RSS feed."
@@ -1421,97 +1560,121 @@ msgstr ""
 "Le résultat pourra être classé dans un répertoire accessible depuis OPAC (ou "
 "l'intranet) afin que les utilisateurs puissent télécharger le flux RSS."
 
-#: ../../source/opac.rst:716
+#: ../../source/opac.rst:751
 msgid ""
 "An example of usage can be found at: misc/cronjobs/rss.pl lastAcquired.conf"
 msgstr ""
 "Un exemple d'utilisation peut être trouvé à: misc/cronjobs/rss.pl "
 "lastAcquired.conf"
 
-#: ../../source/opac.rst:719
+#: ../../source/opac.rst:754
 msgid ""
-"Normally rss.pl should be run periodically (e.g., daily) to keep the feed up-"
-"to-date."
+"Normally the RSS cron job should be run periodically (e.g., daily) to keep "
+"the feed up-to-date."
 msgstr ""
-"rss.pl peut être lancé périodiquement (e.g., quotidien) afin de garder à "
-"jour le fil RSS."
+"Normalement le cron job (rss.pl) devrait être lancé périodiquement (ex : "
+"quotidien) afin de garder à jour le fil RSS."
 
-#: ../../source/opac.rst:722
+#: ../../source/opac.rst:757
 msgid "The configuration file (e.g., lastAcquired.conf) lists"
 msgstr ""
 "Les listes du fichier de configuration (par exemple lastAcquired.conf) "
 "inclut:"
 
-#: ../../source/opac.rst:724
+#: ../../source/opac.rst:759
 msgid "name of the template file to use"
 msgstr "nom du fichier modèle à utiliser"
 
-#: ../../source/opac.rst:726
+#: ../../source/opac.rst:761
 msgid "path of output file"
 msgstr "chemin du fichier exporté"
 
-#: ../../source/opac.rst:728
+#: ../../source/opac.rst:763
 msgid "SQL query"
 msgstr "Requête SQL"
 
-#: ../../source/opac.rst:730
+#: ../../source/opac.rst:765
 msgid ""
-"rss.pl runs the SQL query, then feeds the output of the query through the "
-"template to produce the output file."
+"The RSS cron job runs the SQL query, then feeds the output of the query "
+"through the template to produce the output file."
 msgstr ""
-"rss.pl lance la requête SQL, puis alimente la production/sortie de la "
-"requête à travers le modèle pour produire le fichier de sortie."
+"Le cron job rss.pl lance la requête SQL, puis envoie les résultats de la "
+"requête selon par le modèle pour produire le fichier de sortie."
 
-#: ../../source/opac.rst:735
-msgid "To use custom RSS feeds you need to turn on the rss.pl cron job."
+#: ../../source/opac.rst:770
+msgid ""
+"To use custom RSS feeds you need to turn on the :ref:`RSS cron job <cron-rss-"
+"feeds-label>`."
 msgstr ""
-"Pour utiliser les flux RSS personnalisés, vous devrez lancer le rss.pl cron "
-"job."
+"Pour utiliser les flux RSS personnalisés, vous devrez activer le :ref:`cron "
+"job RSS <cron-rss-feeds-label>`."
 
-#: ../../source/opac.rst:740
-msgid "OPAC Self Registration"
+#: ../../source/opac.rst:775
+msgid "OPAC self registration"
 msgstr "Auto-inscription à l'OPAC"
 
-#: ../../source/opac.rst:742
+#: ../../source/opac.rst:777
 msgid ""
 "If you allow it, patrons can register for their own accounts via the OPAC. "
-"If you have the :ref:`PatronSelfRegistration` preference set to 'Allow' then "
-"patrons will see a link to register below the log in box on the right of the "
-"main OPAC page."
+"If you have the :ref:`PatronSelfRegistration <PatronSelfRegistration-label>` "
+"preference set to 'Allow' then patrons will see a link to register below the "
+"log in box on the right of the main OPAC page."
 msgstr ""
+"Si vous l'autorisez, les adhérents peuvent créer leur compte via l'OPAC. Si "
+"vous avez paramétré la préférence :ref:`PatronSelfRegistration "
+"<PatronSelfRegistration-label>` sur 'Autoriser' alors les adhérents verront "
+"un lien pour s'enregistrer sous l'encart de connexion à droite de la page "
+"d'accueil de l'OPAC."
 
-#: ../../source/opac.rst:748
-#, fuzzy
+#: ../../source/opac.rst:783
 msgid "|image999|"
-msgstr "|image991|"
+msgstr "|image999|"
 
-#: ../../source/opac.rst:750
+#: ../../source/opac.rst:785
 msgid ""
-"When the patron clicks the 'Register here' link they will be brough to a "
-"registration page. The options on the registration page can be conrolled by "
-"editing the :ref:`PatronSelfRegistrationBorrowerMandatoryField` and the :ref:"
-"`PatronSelfRegistrationBorrowerUnwantedField` preferences."
+"When the patron clicks the 'Register here' link they will be brought to a "
+"registration page. The options on the registration page can be controlled by "
+"editing the :ref:`PatronSelfRegistrationBorrowerMandatoryField "
+"<PatronSelfRegistrationBorrowerMandatoryField-label>` and the :ref:"
+"`PatronSelfRegistrationBorrowerUnwantedField "
+"<PatronSelfRegistrationBorrowerUnwantedField-label>` preferences."
 msgstr ""
+"Quand les lecteurs cliquent sur le lien 'Cliquer ici pour vous créer un "
+"compte', ils aboutiront sur la page d'inscription. Les options sur la page "
+"d'inscription sont définies par les préférences :ref:`"
+"PatronSelfRegistrationBorrowerMandatoryField "
+"<PatronSelfRegistrationBorrowerMandatoryField-label>` et :ref:`"
+"PatronSelfRegistrationBorrowerUnwantedField "
+"<PatronSelfRegistrationBorrowerUnwantedField-label>`."
 
-#: ../../source/opac.rst:758
-#, fuzzy
+#: ../../source/opac.rst:793
 msgid "|image1000|"
-msgstr "|image1070|"
+msgstr "|image1000|"
 
-#: ../../source/opac.rst:760
+#: ../../source/opac.rst:795
 msgid ""
 "Once the patron has confirmed submitted their registration they will either "
 "be sent an email to confirm their account (if you have the :ref:"
-"`PatronSelfRegistrationVerifyByEmail` preference to require this) or "
-"presented with their new username and password."
+"`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-"
+"label>` preference to require this) or presented with their new username and "
+"password. If the :ref:`PatronSelfRegistrationPrefillForm "
+"<PatronSelfRegistrationPrefillForm-label>` system preference is set to 'Show "
+"and prefill', they will be presented with the prefilled login form."
 msgstr ""
+"Une fois que les adhérents ont validé leur inscription, soit ils recevront "
+"un courriel pour confirmer leur compte (si vous avez paramétré la préférence "
+":ref:`PatronSelfRegistrationVerifyByEmail "
+"<PatronSelfRegistrationVerifyByEmail-label>` pour que cela se fasse) soit "
+"ils verront s'afficher à l'écran leur identifiant et mot de passe. Si la "
+"préférence système :ref:`PatronSelfRegistrationPrefillForm "
+"<PatronSelfRegistrationPrefillForm-label>` est paramétrée sur 'Afficher et "
+"préremplir', le formulaire qui leur sera présenté sera pré-renseigné."
 
-#: ../../source/opac.rst:766
-#, fuzzy
+#: ../../source/opac.rst:802
 msgid "|image1001|"
-msgstr "|image1070|"
+msgstr "|image1001|"
 
-#: ../../source/opac.rst:768
+#: ../../source/opac.rst:806
 msgid ""
 "Patrons registered in this way will not have a cardnumber until assigned one "
 "by the library, but will have access to all OPAC functionality immediately. "
@@ -1519,24 +1682,34 @@ msgid ""
 msgstr ""
 "Les adhérents qui s'inscrivent de cette façon n'auront pas de numéro de "
 "carte jusqu'à ce que la bibliothèque leur en assigne un, mais ils auront "
-"accès immédiatement à l'OPAC. Pour cette raison, il est conseillé de:"
+"accès immédiatement à l'OPAC. Pour cette raison, il est conseillé de :"
 
-#: ../../source/opac.rst:772
+#: ../../source/opac.rst:810
 msgid ""
 "set up a provisional :ref:`patron category <adding-a-patron-category-label>` "
 "for self registered patrons (such as 'Self Registered) instead of using an "
 "existing patron category and set that value in the :ref:"
-"`PatronSelfRegistrationDefaultCategory` preference"
+"`PatronSelfRegistrationDefaultCategory "
+"<PatronSelfRegistrationDefaultCategory-label>` preference"
 msgstr ""
+"paramétrer une :ref:`catégorie d'adhérents <adding-a-patron-category-label>` "
+"temporaire pour les lecteurs auto-inscrits (comme \"Auto-inscrit\") plutôt "
+"que d'utiliser une catégorie d'adhérents existante et de la paramétrer dans "
+"la préférence :ref:`PatronSelfRegistrationDefaultCategory "
+"<PatronSelfRegistrationDefaultCategory-label>`"
 
-#: ../../source/opac.rst:778
+# Faut-il traduire 'Circulation and fines rules' ou cela risque-t-il de casser le lien ?
+#: ../../source/opac.rst:816
 msgid ""
 "give this patron category minimal circulation privileges in the :ref:"
-"`Circulation and Fine Rules` (such as allowing a couple holds, but no check "
-"outs)"
+"`circulation and fines rules <circulation-and-fines-rules-label>` (such as "
+"allowing a couple holds, but no check outs)"
 msgstr ""
+"donner à cette catégorie d'adhérents des droits de prêts limités dans :ref:`"
+"Circulation and fines rules <circulation-and-fines-rules-label>` (comme "
+"d'autoriser quelques réservations mais pas de prêt)"
 
-#: ../../source/opac.rst:782
+#: ../../source/opac.rst:820
 msgid ""
 "That way patrons will either have to come in to the library to verify their "
 "identity before given a cardnumber and the ability to check items out or the "
@@ -1553,106 +1726,210 @@ msgstr ""
 "une plus appropriée (adulte, résident, non-résident, étudiant etc...) et "
 "ajouter un numéro de carte/code à barres."
 
-#: ../../source/opac.rst:793
-msgid "My Account"
+#: ../../source/opac.rst:831
+msgid "Your account"
 msgstr "Mon compte"
 
-#: ../../source/opac.rst:795
+#: ../../source/opac.rst:833
 msgid ""
-"From the OPAC patrons can log in and access their account if you have set "
-"the :ref:`opacuserlogin` preference to 'Allow'. Once logged in patrons are "
-"brought to their account summary. If you would like to get to your account "
-"in the OPAC, you can click on your name in the top right of any page in the "
-"OPAC."
+"If the :ref:`opacuserlogin <opacuserlogin-label>` system preference is set "
+"to 'Allow', patrons can log in and access their account."
 msgstr ""
+"Si la préférence système :ref:`opacuserlogin <opacuserlogin-label>` est "
+"paramétrée sur 'Autoriser', les adhérents peuvent se connecter et accéder à "
+"leur compte."
 
-#: ../../source/opac.rst:804
+#: ../../source/opac.rst:836
+msgid ""
+"Once logged in patrons are brought to their :ref:`account summary <your-"
+"summary-label>`."
+msgstr ""
+"Une fois connectés, les adhérents sont dirigés vers le :ref:`menu du compte "
+"<your-summary-label>`."
+
+#: ../../source/opac.rst:839
+msgid ""
+"If patrons access the home page while logged in, and :ref:`OPACUserSummary "
+"<OPACUserSummary-label>` is set to 'Show', they will see a small summary of "
+"their account instead of the login fields."
+msgstr ""
+"Si les adhérents demandent l'affichage de la page d'accueil alors qu'ils "
+"sont connectés et que :ref:`OPACUserSummary <OPACUserSummary-label>` est "
+"paramétrée sur 'Afficher', ils auront un aperçu de leur compte au lieu des "
+"champs de connexion."
+
+#: ../../source/opac.rst:843
+msgid "|OPACUserSummary|"
+msgstr "|OPACUserSummary|"
+
+#: ../../source/opac.rst:845
+msgid ""
+"From any page on the OPAC, clicking on their name at the top right of the "
+"page will bring a patron back to their account."
+msgstr ""
+"A partir de n'importe quelle page de l'OPAC, cliquer sur leur nom en haut à "
+"droite dirigera les adhérents sur leur compte."
+
+#: ../../source/opac.rst:851
 msgid "Resetting your password"
 msgstr "Réinitialiser votre mot de passe"
 
-#: ../../source/opac.rst:806
+#: ../../source/opac.rst:853
 msgid ""
-"If you have the :ref:`OpacResetPassword` set to allow patrons to reset their "
-"password they can click 'Forgot your password?' link found under the log in "
-"box to reset their passwords."
+"If you have the :ref:`OpacResetPassword <OpacResetPassword-label>` system "
+"preference set to 'Allow', patrons can reset their password by clicking the "
+"'Forgot your password?' link found under the login box."
 msgstr ""
+"Si vous avez paramétré la préférence système :ref:`OpacResetPassword "
+"<OpacResetPassword-label>` sur 'Autoriser', les adhérents pourront "
+"réinitialiser leur mot de passe en cliquant sur le lien 'Mot de passe oublié "
+"?' sous l'encart de connexion."
 
-#: ../../source/opac.rst:810
-#, fuzzy
-msgid "|image1002|"
-msgstr "|image1062|"
+#: ../../source/opac.rst:857
+msgid "|forgotpwlink|"
+msgstr "|forgotpwlink|"
 
-#: ../../source/opac.rst:812
+#: ../../source/opac.rst:859
 msgid ""
-"Once clicked they will be presented with a form asking for their username "
-"and their email address (patrons must have an email address on file to reset "
-"their password)."
+"Once clicked, they will be presented with a form asking for their username "
+"and their email address."
 msgstr ""
+"Après avoir cliqué, ils devront renseigner un formulaire avec leur "
+"identifiant et leur courriel."
 
-#: ../../source/opac.rst:816
-#, fuzzy
-msgid "|image1302|"
-msgstr "|image1300|"
+#: ../../source/opac.rst:862
+msgid "|passwordrecover|"
+msgstr "|passwordrecover|"
 
-#: ../../source/opac.rst:818
-#, fuzzy
+#: ../../source/opac.rst:866
+msgid ""
+"Patrons **must** have an email address on file to reset their password. If "
+"they don't have an email address already in their file, they will get an "
+"error message"
+msgstr ""
+"Les adhérents **doivent** avoir, pour réinitialiser leur mot de passe, une "
+"adresse email dans leur dossier. S'ils n'ont pas déjà d'adresse mail "
+"renseignée, ils auront un message d'erreur."
+
+#: ../../source/opac.rst:870
+msgid "|reseterror|"
+msgstr "|reseterror|"
+
+#: ../../source/opac.rst:872
 msgid ""
 "The system will then email the patron instructions for resetting their "
 "password."
 msgstr ""
-"Un lien s'affichera pour suggérer un achat si l'adhérent ne trouve rien pour "
-"sa recherche. "
+"Le système enverra alors par courriel à l'adhérent les instructions pour "
+"réinitialiser son mot de passe."
 
-#: ../../source/opac.rst:821
+#: ../../source/opac.rst:875
+msgid "|resetconfirm|"
+msgstr "|resetconfirm|"
+
+#: ../../source/opac.rst:877
 #, fuzzy
-msgid "|image1303|"
-msgstr "|image1300|"
-
-#: ../../source/opac.rst:826
-msgid "My Summary"
-msgstr "Mon résumé"
-
-#: ../../source/opac.rst:828
-#, fuzzy
-msgid "|image1003|"
-msgstr "|image1063|"
-
-#: ../../source/opac.rst:830
 msgid ""
-"From the 'my summary' tab, patrons will see all of the items they have "
-"checked out with the overdue items highlighted in red. If you have :ref:"
-"`OpacRenewalAllowed` set to 'Allow' then your patrons will be able to renew "
-"their books right from the OPAC. If you have HTML entered in the :ref:"
-"`OPACMySummaryHTML` preference then you will see that to the right of the "
-"'Fines' column."
+"The content of the email can be customized with the :ref:`Notices and slips "
+"tool <notices-and-slips-label>`. The code of the letter is PASSWORD\\_RESET."
+msgstr ""
+"Le contenu de cet email peut être personnalisé avec l'outil :"
+"ref:'Notifications et tickets <notices-and-slips-label>'. Le code du "
+"courrier est PASSWORD\\_RESET."
+
+#: ../../source/opac.rst:884
+msgid "Your summary"
+msgstr "Mon compte"
+
+#: ../../source/opac.rst:886
+msgid ""
+"From the 'your summary' tab, patrons will see all of the items they have "
+"checked out with the overdue items highlighted in red."
+msgstr ""
+"A partir de l'onglet 'Mon compte', les adhérents voient tous les documents "
+"qu'ils ont empruntés avec, surlignés en rouge, ceux en retard."
+
+#: ../../source/opac.rst:889
+msgid "|yoursummary|"
+msgstr "|yoursummary|"
+
+#: ../../source/opac.rst:891
+msgid ""
+"If :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` set to 'Allow', "
+"patrons will be able to renew their checkouts from the OPAC."
+msgstr ""
+"Si :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` est paramétrée sur "
+"'Autoriser', les adhérents pourront renouveler leurs prêts à partir de "
+"l'OPAC."
+
+#: ../../source/opac.rst:894
+msgid ""
+"If the patron has pending charges exceeding the value set in :ref:"
+"`OPACFineNoRenewals <OPACFineNoRenewals-label>`, a note will display "
+"explaining that renewals cannot be made."
+msgstr ""
+"Si l'adhérent a des frais en attente supérieurs à la valeur définie dans "
+":ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`, une note s'affichera "
+"pour expliquer que les renouvellements ne peuvent être effectués."
+
+#: ../../source/opac.rst:898
+msgid "|OPACFineNoRenewals|"
+msgstr "|OPACFineNoRenewals|"
+
+#: ../../source/opac.rst:900
+msgid ""
+"A note will display if the patron cannot place holds due to their charges "
+"exceeding the value set in the :ref:`maxoutstanding <maxoutstanding-label>` "
+"system preference."
+msgstr ""
+"Une note s'affichera si l'adhérent ne peut effectuer de réservation parce "
+"que ses frais sont supérieurs à la valeur définie dans la préférence système "
+":ref:`maxoutstanding <maxoutstanding-label>`."
+
+#: ../../source/opac.rst:903
+msgid "|maxoutstanding|"
+msgstr "|maxoutstanding|"
+
+#: ../../source/opac.rst:905
+msgid ""
+"If :ref:`AllowPatronToControlAutoRenewal <AllowPatronToControlAutoRenewal-"
+"label>` is set to 'Allow patrons', patrons will be able to choose whether or "
+"not they want their checkouts to be renewed automatically. If they choose "
+"‘Yes’, items for which automatic renewal is enabled in the circulation rules "
+"will renew as expected. If they choose ‘No’, the automatic renewals that "
+"would have applied to this patron’s checkouts will not take place."
 msgstr ""
 
-#: ../../source/opac.rst:837
-#, fuzzy
-msgid "|image1004|"
-msgstr "|image1064|"
+#: ../../source/opac.rst:909
+msgid "|allowautorenewal|"
+msgstr "|allowautorenewal|"
 
-#: ../../source/opac.rst:839
-#, fuzzy
+#: ../../source/opac.rst:911
+msgid ""
+"If you have HTML entered in the :ref:`OPACMySummaryHTML <OPACMySummaryHTML-"
+"label>` preference then you will see that to the right of the 'Fines' column."
+msgstr ""
+"Si vous avez ajouté du code HTML dans la préférence :ref:`OPACMySummaryHTML "
+"<OPACMySummaryHTML-label>` vous le verrez alors à droite de la colonne "
+"'Amendes'."
+
+#: ../../source/opac.rst:914
 msgid ""
 "If your patrons would like to see the items barcodes on their list of "
 "checked out items you can set up a :ref:`patron attribute <patron-attribute-"
 "types-label>` with the value of SHOW\\_BCODE and :ref:`authorized value "
 "<authorized-values-label>` of YES\\_NO."
 msgstr ""
-"**Réponse*: Pas par défaut, mais après quelques modifications sur la fiche "
-"adhérent, vous pourrez afficher une colonne code à barres sur le résumé de "
-"prêt de l'adhérent dans l'OPAC. Vous pouvez configurer un :ref:`attribut "
-"adhérent <patron-attribute-types-label>` avec la valeur SHOW\\_BCODE et la :"
-"ref:`valeur autorisée <authorized-values-label>` YES\\_NO pour que les codes "
-"à barres apparaissent."
+"Si vos adhérents souhaitent voir les codes à barres dans leur liste "
+"d'exemplaires empruntés, vous pouvez paramétrer un :ref:`attribut adhérent "
+"<patron-attribute-types-label>` avec la valeur SHOW\\_BCODE et la :ref:"
+"`valeur autorisée <authorized-values-label>` YES\\_NO."
 
-#: ../../source/opac.rst:844
-#, fuzzy
+#: ../../source/opac.rst:919
 msgid "|image1005|"
-msgstr "|image1065|"
+msgstr "|image1005|"
 
-#: ../../source/opac.rst:846
+#: ../../source/opac.rst:921
 msgid ""
 "Then on the :ref:`patron's record set the value <editing-patrons-label>` for "
 "SHOW\\_BCODE to yes."
@@ -1660,12 +1937,11 @@ msgstr ""
 "Puis, sur le compte de l'adhérent :ref:`définir la valeur <editing-patrons-"
 "label>` pour SHOW\\_BCODE sur YES."
 
-#: ../../source/opac.rst:849
-#, fuzzy
+#: ../../source/opac.rst:924
 msgid "|image1006|"
-msgstr "|image1062|"
+msgstr "|image1006|"
 
-#: ../../source/opac.rst:851
+#: ../../source/opac.rst:926
 msgid ""
 "This will add a column to the check out summary in the OPAC that shows the "
 "patrons the barcodes of the items they have checked out."
@@ -1673,90 +1949,143 @@ msgstr ""
 "Cela ajoutera une colonne au tableau de résumé de l'OPAC qui affichera les "
 "code à barres des documents empruntés."
 
-#: ../../source/opac.rst:854
-#, fuzzy
+#: ../../source/opac.rst:929
 msgid "|image1007|"
-msgstr "|image1067|"
+msgstr "|image1007|"
 
-#: ../../source/opac.rst:856
+#: ../../source/opac.rst:931
 msgid ""
 "If you would like your patrons to leave a note on an item they have checked "
-"out :ref:`allowcheckoutnotes` preference must be set to allow."
+"out :ref:`allowcheckoutnotes <allowcheckoutnotes-label>` preference must be "
+"set to allow."
 msgstr ""
+"Si vous souhaitez que vos adhérents puissent laisser une note sur les "
+"documents qu'ils ont empruntés la préférence :ref:`allowcheckoutnotes "
+"<allowcheckoutnotes-label>` doit être paramétrée sur 'Autoriser'."
 
-#: ../../source/opac.rst:859
+#: ../../source/opac.rst:934
 msgid ""
 "In the patron's summary of checkouts, there will be an added column to allow "
 "the patron to leave a note (for example:  missing first page, or DVD is "
 "scratched).  This note once confirmed by the patron will appear to the staff "
-"when this item is checked in."
+"at the bottom of the staff interface's home page, and also when the item is "
+"checked in."
 msgstr ""
+"Dans le résumé des prêts de l'adhérent, il y aura une colonne supplémentaire "
+"pour autoriser l'adhérent à laisser une note (par exemple : première page "
+"manquante ou le DVD est rayé). Cette note, une fois confirmée par "
+"l'adhérent, sera visible par le personnel de la bibliothèque quand le "
+"document sera rendu."
 
-#: ../../source/opac.rst:864
+#: ../../source/opac.rst:939
+msgid "|image1391|"
+msgstr "|image1391|"
+
+#: ../../source/opac.rst:941
 msgid ""
-"If their guarantee has allowed it via :ref:`their privacy <my-privacy-"
-"label>`, when the guarantor logs in they will see a tab labeled \"Relatives' "
-"checkouts\" on their summary tab."
+"If their guarantee has allowed it via :ref:`their privacy <your-privacy-"
+"label>`, or alternatively, if the staff is allowed to change this privacy "
+"setting in the staff interface with the :ref:"
+"`AllowStaffToSetCheckoutsVisibilityForGuarantor "
+"<AllowStaffToSetCheckoutsVisibilityForGuarantor-label>` system preference "
+"and this setting is turned on, when the guarantor logs in they will see a "
+"tab labeled \"Relatives' checkouts\" on their summary tab."
 msgstr ""
+"Si leurs personnes à charge l'ont autorisé via :ref:`leurs options de vie "
+"privée <your-privacy-label>`, ou encore si les bibliothécaires sont "
+"autorisés à modifier ce paramètre de vie privée via la préférence système "
+":ref:'AllowStaffToSetCheckoutsVisibilityForGuarantor "
+"<AllowStaffToSetCheckoutsVisibilityForGuarantor-label>` et qu'ils l'ont "
+"activée, les garants se connectant verront un onglet \"Prêts de la famille\" "
+"dans leur onglet résumé."
 
-#: ../../source/opac.rst:868
-#, fuzzy
-msgid "|image1304|"
-msgstr "|image1300|"
+#: ../../source/opac.rst:947 ../../source/opac.rst:1198
+msgid "|relativecheckouts|"
+msgstr "|relativecheckouts|"
 
-#: ../../source/opac.rst:870
+#: ../../source/opac.rst:949
 msgid ""
 "Clicking on the 'Overdue' tab will show only the items that are overdue."
 msgstr ""
 "Si vous cliquez sur l'onglet 'Retards', cela affichera tous les documents en "
 "retard."
 
-#: ../../source/opac.rst:872
-#, fuzzy
-msgid "|image1008|"
-msgstr "|image1068|"
+#: ../../source/opac.rst:951
+msgid "|myoverdues|"
+msgstr "|myoverdues|"
 
-#: ../../source/opac.rst:874
+#: ../../source/opac.rst:953
 msgid ""
 "The 'Fines' tab will show just a total of what the patron owes. Clicking on "
-"the total will take them to the 'my fines' tab where they will see a "
+"the total will take them to the 'your fines' tab where they will see a "
 "complete breakdown of their fines and bills. If you don't charge fines at "
 "your library you can turn the display of these tabs off by setting the :ref:"
-"`OPACFinesTab` preference to 'Don't Allow.'"
+"`OPACFinesTab <OPACFinesTab-label>` preference to 'Don't allow.'"
 msgstr ""
+"La colonne 'Amendes' présentera juste le total de ce que l'adhérent doit. En "
+"cliquant sur le total, ils basculeront sur l'onglet 'Mes amendes' où ils "
+"verront une ventilation complète de leurs amendes et de leurs frais. Si vous "
+"n'utilisez pas les amendes dans votre bibliothèque, vous pouvez désactiver "
+"leur affichage en paramétrant la préférence :ref:`OPACFinesTab <OPACFinesTab-"
+"label>` sur 'Ne pas autoriser'."
 
-#: ../../source/opac.rst:880
-#, fuzzy
-msgid "|image1009|"
-msgstr "|image1069|"
+#: ../../source/opac.rst:959
+msgid "|mycharges|"
+msgstr "|mycharges|"
 
-#: ../../source/opac.rst:882
+#: ../../source/opac.rst:961
 msgid ""
-"Finally, clicking on the 'Holds' tab will show the patron the status of all "
-"of the items they have on hold."
+"If their guarantee has allowed it via :ref:`their privacy <your-privacy-"
+"label>`, or alternatively, if the staff is allowed to change this privacy "
+"setting in the staff interface with the :ref:"
+"`AllowStaffToSetFinesVisibilityForGuarantor "
+"<AllowStaffToSetFinesVisibilityForGuarantor-label>` system preference and "
+"this setting is turned on, when the guarantor logs in they will see a tab "
+"labeled \"Relatives' charges\" on their summary tab."
 msgstr ""
-"En cliquant sur l'onglet 'Réservations' vous verrez le statut des documents "
-"qui ont fait l'objet d'une demande de réservation."
+"Si leurs personnes à charge l'ont autorisé via :ref:`leurs options de vie "
+"privée <your-privacy-label>`, ou encore si les bibliothécaires sont "
+"autorisés à modifier ce paramètre de vie privée via la préférence système "
+":ref:'AllowStaffToSetFinesVisibilityForGuarantor "
+"<AllowStaffToSetFinesVisibilityForGuarantor-label>` et qu'ils l'ont activée, "
+"les garants se connectant verront un onglet \"Frais des personnes à charge\" "
+"dans leur onglet résumé."
 
-#: ../../source/opac.rst:885
-#, fuzzy
-msgid "|image1010|"
-msgstr "|image1070|"
+#: ../../source/opac.rst:967
+msgid "|relativecharges|"
+msgstr "|relativecharges|"
 
-#: ../../source/opac.rst:887
+#: ../../source/opac.rst:969
+msgid ""
+"The 'Holds' tab shows the patron the status of all of the items they have on "
+"hold."
+msgstr ""
+"L'onglet 'Réservations' indique à l'adhérent le statut de chacun des "
+"exemplaires qui ont fait l'objet d'une réservation."
+
+#: ../../source/opac.rst:972
+msgid "|myholds|"
+msgstr "|myholds|"
+
+#: ../../source/opac.rst:974
 msgid ""
 "Patrons can cancel or suspend (depending on the value of your :ref:"
-"`SuspendHoldsOpac` system preference) their own holds if they are not in "
-"transit or already waiting for them. When they click 'Suspend' they will be "
-"presented with the option to choose a date for their hold to resume."
+"`SuspendHoldsOpac <SuspendHoldsOpac-label>` system preference) their own "
+"holds if they are not in transit or already waiting for them. When they "
+"click 'Suspend' they will be presented with the option to choose a date for "
+"their hold to resume."
 msgstr ""
+"Les adhérents peuvent annuler ou suspendre (en fonction des valeurs de la "
+"préférence système :ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>`) leurs "
+"réservations si elles ne sont pas en transfert ou déjà en attente. Quand ils "
+"cliquent sur 'Suspendre', ils devront choisir une date de reprise de leur "
+"réservation."
 
-#: ../../source/opac.rst:893
-#, fuzzy
-msgid "|image1305|"
-msgstr "|image1300|"
+#: ../../source/opac.rst:980
+msgid "|suspenduntil|"
+msgstr "|suspenduntil|"
 
-#: ../../source/opac.rst:895
+#: ../../source/opac.rst:982
 msgid ""
 "They can also suspend all of their holds indefinitely or until a specific "
 "date if they choose by filling in the suspend options at the bottom of the "
@@ -1766,22 +2095,40 @@ msgstr ""
 "non définie ou jusqu'à une date précise, s'ils remplissent les options de "
 "suspension situées en bas de la page."
 
-#: ../../source/opac.rst:901
-#, fuzzy
+#: ../../source/opac.rst:988
 msgid ""
-"If you have your :ref:`AutoResumeSuspendedHolds` preference set to \"Don't "
-"allow\" then you will not have the option to put an end date on the hold "
-"suspension"
+"If you have your :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-"
+"label>` preference set to \"Don't allow\" then you will not have the option "
+"to put an end date on the hold suspension"
 msgstr ""
-"Si vous avez paramétré la préférence système 'AutoResumeSuspendedHolds' sur "
-"\"Ne pas autoriser\", alors vous n'aurez pas la possibilité de définir une "
-"date de fin de suspension."
+"Si vous avez paramétré la préférence système :ref:'AutoResumeSuspendedHolds "
+"<AutoResumeSuspendedHolds-label>' sur 'Ne pas permettre', vous n'aurez pas "
+"la possibilité de définir une date de fin pour la suspension des réservations"
 
-#: ../../source/opac.rst:909
-msgid "Patron Flags"
+#: ../../source/opac.rst:993
+msgid ""
+"If your library :ref:`allows recalls<recalls-label>`, the patron can see the "
+"recalls they have requested and their various statuses in the 'Recalls' tab."
+msgstr ""
+"Si votre bibliothèque :ref:'permet les rappels<recalls-label>', l'adhérent "
+"peut voir ses rappels en attente et leurs différents statuts dans l'onglet "
+"'Rappels'."
+
+#: ../../source/opac.rst:996
+msgid "|myrecalls|"
+msgstr "|myrecalls|"
+
+#: ../../source/opac.rst:998 ../../source/opac.rst:1394
+msgid ""
+"The patron can cancel a recall by clicking the 'Cancel' button, provided "
+"that it is not already awaiting pickup."
+msgstr ""
+
+#: ../../source/opac.rst:1004
+msgid "Patron flags"
 msgstr "Pièges adhérent"
 
-#: ../../source/opac.rst:911
+#: ../../source/opac.rst:1006
 msgid ""
 "If you have `flagged your patron's account <#patronflags>`__ they may see "
 "one of the following error messages at the top of their account."
@@ -1790,71 +2137,73 @@ msgstr ""
 "pourront voir l'un des messages d'erreur suivant en haut de page de leur "
 "compte."
 
-#: ../../source/opac.rst:914
+#: ../../source/opac.rst:1009
 msgid "Card marked as lost"
 msgstr "Carte perdue"
 
-#: ../../source/opac.rst:916
-#, fuzzy
+#: ../../source/opac.rst:1011
 msgid "|image1011|"
-msgstr "|image1071|"
+msgstr "|image1011|"
 
-#: ../../source/opac.rst:918
+#: ../../source/opac.rst:1013
 msgid "Patron address in question"
 msgstr "Changement d'adresse de l'adhérent"
 
-#: ../../source/opac.rst:920
-#, fuzzy
+#: ../../source/opac.rst:1015
 msgid "|image1012|"
-msgstr "|image1062|"
+msgstr "|image1012|"
 
-#: ../../source/opac.rst:924
+#: ../../source/opac.rst:1019
 msgid ""
 "this error message will not include a link to the update form if you have :"
-"ref:`OPACPatronDetails` set to 'Don't allow'"
+"ref:`OPACPatronDetails <OPACPatronDetails-label>` set to 'Don't allow'"
 msgstr ""
+"le message d'erreur ne comportera pas de lien vers un formulaire de mise à "
+"jour si vous avez paramétré :ref:`OPACPatronDetails <OPACPatronDetails-"
+"label>` sur \"Ne pas autoriser\""
 
-#: ../../source/opac.rst:928
+#: ../../source/opac.rst:1023
 msgid "Patron marked restricted"
 msgstr "Adhérent suspendu"
 
-#: ../../source/opac.rst:930
-#, fuzzy
+#: ../../source/opac.rst:1025
 msgid "|image1013|"
-msgstr "|image1063|"
+msgstr "|image1013|"
 
-#: ../../source/opac.rst:935
-msgid "My Fines"
+#: ../../source/opac.rst:1030
+msgid "Your fines"
 msgstr "Mes amendes"
 
-#: ../../source/opac.rst:937
+#: ../../source/opac.rst:1032
 msgid ""
-"If your library charges fines the next tab on the left is 'my fines.' "
+"If your library charges fines the next tab on the left is 'your fines'. "
 "Opening this tab will show the patron an entire history of their accounting "
 "at the library."
 msgstr ""
 "Si la bibliothèque applique les amendes, l'onglet 'mes amendes' situé à "
 "gauche affichera l'historique des amendes de l'adhérent."
 
-#: ../../source/opac.rst:941
-#, fuzzy
+#: ../../source/opac.rst:1036
 msgid "|image1014|"
-msgstr "|image1064|"
+msgstr "|image1014|"
 
-#: ../../source/opac.rst:943
+#: ../../source/opac.rst:1038
 msgid ""
 "If you are allowing patrons to pay their fines using PayPal with the :ref:"
-"`EnablePayPalOpacPayments <enablepaypalopacpayments-&-paypalsandboxmode-"
+"`EnablePayPalOpacPayments <enablepaypalopacpayments-and-paypalsandboxmode-"
 "label>` preference there will be checkboxes to the left of each fine with an "
 "outstanding amount."
 msgstr ""
+"Si vous autorisez les adhérent à régler leurs amendes en utilisant PayPal "
+"avec la préférence :ref:`EnablePayPalOpacPayments <enablepaypalopacpayments-"
+"and-paypalsandboxmode-label>` il y aura des cases à cocher à gauche de "
+"chaque amende avec un montant à recouvrer."
 
-#: ../../source/opac.rst:948
-#, fuzzy
+#: ../../source/opac.rst:1043
 msgid "|image1306|"
-msgstr "|image1300|"
+msgstr "|image1306|"
 
-#: ../../source/opac.rst:950
+#: ../../source/opac.rst:1045
 msgid ""
 "At the bottom the patron will see the option to pay with PayPal for the "
 "items they have checked."
@@ -1862,54 +2211,61 @@ msgstr ""
 "Au bas de l'écran, l'usager pourra voir l'option de payer avec PayPal pour "
 "les amendes qu'il aura sélectionnées."
 
-#: ../../source/opac.rst:953
-#, fuzzy
+#: ../../source/opac.rst:1048
 msgid "|image1015|"
-msgstr "|image1065|"
+msgstr "|image1015|"
 
-#: ../../source/opac.rst:955
-#, fuzzy
+#: ../../source/opac.rst:1050
 msgid "After paying they will be presented with a confirmation"
-msgstr ""
-"Après le téléchargement vers le serveur, un message de confirmation "
-"s'affichera."
+msgstr "Après le paiement un message de confirmation s'affichera"
 
-#: ../../source/opac.rst:957
-#, fuzzy
+#: ../../source/opac.rst:1052
 msgid "|image1307|"
-msgstr "|image1300|"
+msgstr "|image1307|"
 
-#: ../../source/opac.rst:959
+#: ../../source/opac.rst:1054
 msgid "And you will see that the fine was paid using PayPal on the staff side."
 msgstr ""
+"Et vous verrez que l'amende a été payée via PayPal dans l'interface "
+"professionnelle."
 
-#: ../../source/opac.rst:962
-#, fuzzy
+#: ../../source/opac.rst:1057
 msgid "|image1308|"
-msgstr "|image1300|"
+msgstr "|image1308|"
 
-#: ../../source/opac.rst:967
-msgid "My Details"
-msgstr "Mes détails"
+#: ../../source/opac.rst:1062
+msgid "Your personal details"
+msgstr "Mes informations personnelles"
 
-#: ../../source/opac.rst:969
+#: ../../source/opac.rst:1064
 msgid ""
-"If you have your :ref:`OPACPatronDetails` preference set to 'Allow', your "
-"patrons will see a form filled in with their contacting information by "
-"clicking on the 'my personal details' tab. You can control what fields "
-"patrons see and can modify via the OPAC by setting the :ref:"
-"`PatronSelfRegistrationBorrowerMandatoryField` :ref:"
-"`PatronSelfRegistrationBorrowerUnwantedField` preferences."
+"If you have your :ref:`OPACPatronDetails <OPACPatronDetails-label>` "
+"preference set to 'Allow', your patrons will see a form filled in with their "
+"contacting information by clicking on the 'Your personal details' tab. You "
+"can control what fields patrons see and can modify via the OPAC by setting "
+"the :ref:`PatronSelfModificationBorrowerUnwantedField "
+"<patronselfmodificationborrowerunwantedfield-label>` and :ref:"
+"`PatronSelfModificationMandatoryField <patronselfmodificationmandatoryfield-"
+"label>` preferences."
 msgstr ""
+"Si vous avez paramétré la préférence :ref:`OPACPatronDetails "
+"<OPACPatronDetails-label>` sur 'Autoriser', vos adhérents verront un "
+"formulaire renseigné avec leurs coordonnées en cliquant sur l'onglet 'Mes "
+"informations personnelles'. Vous pouvez contrôler les champs que les "
+"adhérents peuvent voir et modifier à l'OPAC en configurant les préférences "
+":ref:`PatronSelfModificationBorrowerUnwantedField "
+"<patronselfmodificationborrowerunwantedfield-label>` et :ref:`"
+"PatronSelfModificationMandatoryField <patronselfmodificationmandatoryfield-"
+"label>`."
 
-#: ../../source/opac.rst:978
+#: ../../source/opac.rst:1070
 #, fuzzy
-msgid "|image1016|"
-msgstr "|image1062|"
+msgid "|personaldetails|"
+msgstr "Mes informations personnelles"
 
-#: ../../source/opac.rst:980
+#: ../../source/opac.rst:1072
 msgid ""
-"Patrons can edit their details in this form and click 'Submit Changes' to "
+"Patrons can edit their details in this form and click 'Submit changes' to "
 "have their edits sent to the library for review before their record is "
 "updated. Staff will see all patrons requesting modification to their record "
 "listed below the modules on the main dashboard along with anything else "
@@ -1920,80 +2276,87 @@ msgstr ""
 "à la bibliothèque avant leur mise à jour. Le personnel verra toutes les "
 "demandes de modification listées."
 
-#: ../../source/opac.rst:986
-#, fuzzy
-msgid "|image1017|"
-msgstr "|image1067|"
-
-#: ../../source/opac.rst:988
-msgid ""
-"If the :ref:`OPACPatronDetails` preference is set to 'Don't allow' then "
-"patrons will simply see their details and a message stating that they should "
-"contact the library for changes."
+#: ../../source/opac.rst:1078
+msgid "|patronsrequestingmod|"
 msgstr ""
 
-#: ../../source/opac.rst:992
-#, fuzzy
-msgid "|image1018|"
-msgstr "|image1068|"
+#: ../../source/opac.rst:1080
+msgid ""
+"If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set "
+"to 'Don't allow' then patrons will simply see their details and a message "
+"stating that they should contact the library for changes."
+msgstr ""
+"Si la préférence :ref:`OPACPatronDetails <OPACPatronDetails-label>` est "
+"paramétrée sur 'Ne pas autoriser', les adhérents verront alors simplement "
+"leurs coordonnées et un message indiquant qu'ils peuvent contacter la "
+"bibliothèque pour signaler des changements."
 
-#: ../../source/opac.rst:997
-msgid "My Tags"
+#: ../../source/opac.rst:1087
+msgid "Your tags"
 msgstr "Mes tags"
 
-#: ../../source/opac.rst:999
+#: ../../source/opac.rst:1089
 msgid ""
-"If your library has :ref:`TagsEnabled` set to 'Allowed' then the next tab on "
-"the left will be 'my tags.' This tab will show patrons all of the tags in "
-"the system as a cloud and then all of the tags they have applied in a list "
-"format. From here patrons have the ability to remove tags that they have "
-"added if they want."
+"If your library has :ref:`TagsEnabled <TagsEnabled-label>` set to 'Allowed' "
+"then the next tab on the left will be 'your tags'. This tab will show "
+"patrons all of the tags in the system as a cloud and then all of the tags "
+"they have applied in a list format. From here patrons have the ability to "
+"remove tags that they have added if they want."
 msgstr ""
+"Si votre bibliothèque a paramétré sur 'Autoriser' la préférence système "
+":ref:`TagsEnabled <TagsEnabled-label>` le prochain onglet sur la gauche sera "
+"alors 'Mes tags'. Cet onglet présentera aux adhérents tous les tags "
+"disponibles dans le système sous la forme d'un nuage et tous les tags qu'ils "
+"ont attribués, sous la forme d'une liste. A partir de là, les adhérents ont "
+"la possibilité de supprimer les tags qu'ils ont ajoutés s'ils le souhaitent."
 
-#: ../../source/opac.rst:1005
-#, fuzzy
+#: ../../source/opac.rst:1095
 msgid "|image1019|"
-msgstr "|image1069|"
+msgstr "|image1019|"
 
-#: ../../source/opac.rst:1010
-msgid "Change My Password"
+#: ../../source/opac.rst:1100
+msgid "Change your password"
 msgstr "Modifier mon mot de passe"
 
-#: ../../source/opac.rst:1012
+#: ../../source/opac.rst:1102
 msgid ""
-"Next, if you have :ref:`OpacPasswordChange` set to 'Allow' the next tab will "
-"be 'change my password,' where patrons can change their password for logging "
-"into the OPAC. Patrons will be presented with a standard form asking them to "
-"enter their old password and then their new password twice."
+"Next, if you have :ref:`OpacPasswordChange <OpacPasswordChange-label>` set "
+"to 'Allow' the next tab will be 'change your password,' where patrons can "
+"change their password for logging into the OPAC. Patrons will be presented "
+"with a standard form asking them to enter their old password and then their "
+"new password twice."
 msgstr ""
+"Ensuite, si vous avez paramétré :ref:`OpacPasswordChange <OpacPasswordChange-"
+"label>` sur 'Autoriser', l'onglet suivant sera 'Changer mon mot de passe', "
+"dans lequel les adhérents peuvent changer leur mot de passer pour se "
+"connecter à l'OPAC. Les adhérents verront un formulaire standard dans lequel "
+"ils devront renseigner leur ancien mot de passe et, à deux reprises, leur "
+"nouveau mot de passe."
 
-#: ../../source/opac.rst:1018
-#, fuzzy
+#: ../../source/opac.rst:1108
 msgid "|image1020|"
-msgstr "|image1062|"
+msgstr "|image1020|"
 
-#: ../../source/opac.rst:1023
-msgid "My Search History"
+#: ../../source/opac.rst:1113
+msgid "Your search history"
 msgstr "Mon historique de recherche"
 
-#: ../../source/opac.rst:1025
-#, fuzzy
+#: ../../source/opac.rst:1115
 msgid ""
-"If you have your :ref:`EnableOpacSearchHistory` preference set to 'Allow' "
-"then your patrons can access their search history via the 'my search "
-"history' tab."
+"If you have your :ref:`EnableOpacSearchHistory <EnableOpacSearchHistory-"
+"label>` preference set to 'Allow' then your patrons can access their search "
+"history via the 'your search history' tab."
 msgstr ""
-"Si vous avez paramétré votre préférence système :ref:`EnableSearchHistory` à "
-"\"Conserver\" l'historique de recherche, vous pourrez alors accéder à cette "
-"information en cliquant sur votre nom d'utilisateur en haut à droite de "
-"l'interface professionnelle et en choisissant \"Historique de recherche\"."
+"Si vous avez paramétré votre préférence système :ref:`"
+"EnableOPACSearchHistory <EnableOpacSearchHistory-label>' sur 'Conserver', "
+"vos adhérents pourront alors accéder à leur historique de recherche via "
+"l'onglet 'Mon historique de recherche'."
 
-#: ../../source/opac.rst:1029
-#, fuzzy
+#: ../../source/opac.rst:1119
 msgid "|image1021|"
-msgstr "|image1062|"
+msgstr "|image1021|"
 
-#: ../../source/opac.rst:1031
+#: ../../source/opac.rst:1121
 msgid ""
 "The search history is a record of all searches run by the patron. Clicking "
 "on any of the search phrases will re-run the search for the patron. The "
@@ -2009,95 +2372,96 @@ msgstr ""
 "de l'historique ou en cliquant sur la petite 'x' rouge située à côté du lien "
 "'Historique de recherche' en haut à droite de l'écran."
 
-#: ../../source/opac.rst:1038
-#, fuzzy
+#: ../../source/opac.rst:1128
 msgid "|image1022|"
-msgstr "|image1062|"
+msgstr "|image1022|"
 
-#: ../../source/opac.rst:1043
-msgid "My Reading History"
-msgstr "Mon historique de lecture"
+#: ../../source/opac.rst:1133
+msgid "Your checkout history"
+msgstr "Mon historique de prêt"
 
-#: ../../source/opac.rst:1045
+#: ../../source/opac.rst:1135
 msgid ""
-"Depending on your library's setting for :ref:`opacreadinghistory` your "
-"patrons may see the 'my reading history' tab next. This will show the patron "
-"their entire reading history unless they have asked the library to not keep "
-"that information via the 'my privacy' tab which will appear if you have the :"
-"ref:`OPACPrivacy` preference set to 'Allow.'"
+"Depending on your library's setting for :ref:`opacreadinghistory "
+"<opacreadinghistory-label>` your patrons may see the 'your checkout history' "
+"tab next. This will show the patron their entire borrowing history unless "
+"they have asked the library to not keep that information via the 'your "
+"privacy' tab which will appear if you have the :ref:`OPACPrivacy "
+"<OPACPrivacy-label>` preference set to 'Allow.'"
 msgstr ""
+"Suivant le paramétrage de :ref:`opacreadinghistory <opacreadinghistory-"
+"label>`, les adhérents verront l'onglet 'Mon historique de prêt' juste à "
+"côté. Ils auront accès à leur historique complet sauf s'ils ont demandé à la "
+"bibliothèque de ne pas conserver cette information via l'onglet 'Ma vie "
+"privée' qui apparaîtra si vous avez paramétré la préférence :ref:`"
+"OPACPrivacy <OPACPrivacy-label>` sur 'Autoriser'."
 
-#: ../../source/opac.rst:1052
-#, fuzzy
-msgid "|image1023|"
-msgstr "|image1062|"
+#: ../../source/opac.rst:1142
+msgid "|yourcheckouthistory|"
+msgstr "|yourcheckouthistory|"
 
-#: ../../source/opac.rst:1054
-msgid ""
-"If you have HTML entered in the :ref:`OPACMySummaryHTML` preference then you "
-"will see that to the right of the 'Date' column."
-msgstr ""
-
-#: ../../source/opac.rst:1061
-msgid "My Privacy"
+#: ../../source/opac.rst:1147
+msgid "Your privacy"
 msgstr "Ma vie privée"
 
-#: ../../source/opac.rst:1063
-#, fuzzy
+#: ../../source/opac.rst:1149
 msgid ""
-"The 'my privacy' tab will appear if you have both the :ref:"
-"`opacreadinghistory` and the :ref:`OPACPrivacy` preferences set to 'Allow.' "
-"This tab will allow the patrons to decide how the library keeps their "
-"circulation history data."
+"The 'your privacy' tab will appear if you have both the :ref:"
+"`opacreadinghistory <opacreadinghistory-label>` and the :ref:`OPACPrivacy "
+"<OPACPrivacy-label>` preferences set to 'Allow.' This tab will allow the "
+"patrons to decide how the library keeps their circulation history data."
 msgstr ""
-"L'onglet d'historique des prêts est affiché si vous avez activé la "
-"préférence système intranetreadinghistory. Si vous avez activé la préférence "
-"système OPACPrivacy, et si l'adhérent a décidé que la bibliothèque ne peut "
-"pas garder l'historique de ses prêts, cet onglet n'affichera que les "
-"exemplaires qui sont actuellement empruntés."
+"L'onglet 'Ma vie privée' apparaîtra si vous avez à la fois paramétré sur "
+"'Autoriser' les préférences :ref:`opacreadinghistory <opacreadinghistory-"
+"label>` et :ref:`OPACPrivacy <OPACPrivacy-label>`. Cet onglet permettra aux "
+"adhérents de définir comment la bibliothèque doit conserver leurs données "
+"d'historique de circulation."
 
-#: ../../source/opac.rst:1069
-#, fuzzy
+#: ../../source/opac.rst:1155
 msgid "|image1024|"
-msgstr "|image1062|"
+msgstr "|image1024|"
 
-#: ../../source/opac.rst:1071
+#: ../../source/opac.rst:1157
 msgid "The patron can choose from three options:"
 msgstr "L'adhérent a le choix parmi ces trois options:"
 
-#: ../../source/opac.rst:1073
+#: ../../source/opac.rst:1159
 msgid ""
 "Forever: keep my reading history without limit. This is the option for users "
 "who want to keep track of what they are reading."
-msgstr "Pour toujours&nbsp;: conserver ma liste de lecture indéfiniment."
+msgstr "Pour toujours : conserver ma liste de lecture indéfiniment."
 
-#: ../../source/opac.rst:1076
+#: ../../source/opac.rst:1162
 msgid ""
 "Default: keep my reading history according to local laws. This is the "
 "default option : the library will keep your reading history for the duration "
 "permitted by local laws."
 msgstr ""
-"Défaut : Conserve mon historique de lecture conformément aux lois en "
+"Par défaut : Conserve mon historique de lecture conformément aux lois en "
 "vigueur. C'est l'option par défaut. La bibliothèque se chargera de conserver "
 "votre historique de lecture pour la durée autorisée par la loi."
 
-#: ../../source/opac.rst:1080
+#: ../../source/opac.rst:1166
 msgid ""
 "Never: Delete my reading history immediately. This will delete all record of "
 "the item that was checked-out upon check-in."
 msgstr ""
-"Jamais&nbsp;: Efface immédiatement mon historique de lecture. Cela effacera "
-"de votre historique tous vos documents empruntés au moment où vous les "
-"rendez."
+"Jamais : Efface immédiatement mon historique de lecture. Cela effacera de "
+"votre historique tous vos documents empruntés au moment où vous les rendez."
 
-#: ../../source/opac.rst:1083
+#: ../../source/opac.rst:1169
 msgid ""
-"Depending on the patron's suggestions the contents of the ':ref:`my reading "
-"history <my-reading-history-label>`' tab and the ':ref:`Circulation History "
-"<circulation-history-label>`' tab in the staff client may change."
+"Depending on the patron's suggestions the contents of the ':ref:`Your "
+"reading history <your-checkout-history-label>`' tab and the ':ref:"
+"`Circulation History <circulation-history-label>`' tab in the staff client "
+"may change."
 msgstr ""
+"En fonction des suggestions des adhérents, les contenus de l'onglet ':ref:"
+"`mon historique de lecture <your-checkout-history-label>` à l'OPAC et de "
+"l'onglet ':ref:`Historique de prêts <circulation-history-label>`' dans "
+"l'interface professionnelle peuvent être différents."
 
-#: ../../source/opac.rst:1087
+#: ../../source/opac.rst:1173
 msgid ""
 "Regardless of the patron's choice they can delete their reading history in "
 "bulk at any time by clicking the 'Immediate deletion' button."
@@ -2105,12 +2469,11 @@ msgstr ""
 "Quelque soit le choix de l'adhérent, celui-ci peut supprimer à tout moment "
 "son historique de lecture en cliquant sur le bouton 'Suppression immédiate'."
 
-#: ../../source/opac.rst:1090
-#, fuzzy
+#: ../../source/opac.rst:1176
 msgid "|image1025|"
-msgstr "|image1062|"
+msgstr "|image1025|"
 
-#: ../../source/opac.rst:1092
+#: ../../source/opac.rst:1178
 msgid ""
 "Clicking this button will not delete items that are currently checked out, "
 "but will clear the patron's past reading history."
@@ -2118,162 +2481,204 @@ msgstr ""
 "Cliquer sur ce bouton ne supprimera pas les prêts en cours mais effacera "
 "l'historique de lecture antérieur de l'adhérent."
 
-#: ../../source/opac.rst:1097
+#: ../../source/opac.rst:1183
 msgid ""
 "In order for the patron to be able to delete their reading history you must "
-"have the :ref:`AnonymousPatron` preference set."
+"have the :ref:`AnonymousPatron <AnonymousPatron-label>` preference set."
 msgstr ""
+"Pour que l'adhérent puisse supprimer son historique de prêt, vous devez "
+"avoir paramétré la préférence :ref:`AnonymousPatron <AnonymousPatron-label>`."
 
-#: ../../source/opac.rst:1101
+#: ../../source/opac.rst:1187
 msgid ""
 "If you're allowing guarantees to grand permission to their guarantors to "
 "view their current checkouts with the :ref:"
-"`AllowPatronToSetCheckoutsVisibilityForGuarantor` preference they will see "
-"that option on this screen."
+"`AllowPatronToSetCheckoutsVisibilityForGuarantor "
+"<AllowPatronToSetCheckoutsVisibilityForGuarantor-label>` preference they "
+"will see that option on this screen."
 msgstr ""
+"Si vous autorisez les personnes à charge à donner la permission à leur "
+"garant de voir leurs prêts en cours avec la préférence :ref:`"
+"AllowPatronToSetCheckoutsVisibilityForGuarantor "
+"<AllowPatronToSetCheckoutsVisibilityForGuarantor-label>`, ils verront cette "
+"option sur cet écran."
 
-#: ../../source/opac.rst:1107
-#, fuzzy
+#: ../../source/opac.rst:1193
 msgid "|image1309|"
-msgstr "|image1300|"
+msgstr "|image1309|"
 
-#: ../../source/opac.rst:1109
+#: ../../source/opac.rst:1195
 msgid ""
 "When the guarantor logs in they will see a tab labeled \"Relatives' checkouts"
 "\" on their summary tab."
 msgstr ""
+"Quand les garants se connectent, ils verront un onglet intitulé \"Prêts liés"
+"\" sur leur résumé."
 
-#: ../../source/opac.rst:1112
-#, fuzzy
-msgid "|image1310|"
-msgstr "|image1316|"
+#: ../../source/opac.rst:1203
+msgid "Your holds history"
+msgstr "Mon historique de réservations"
 
-#: ../../source/opac.rst:1117
-msgid "My Purchase Suggestions"
+#: ../../source/opac.rst:1205
+msgid ""
+"If the :ref:`OPACHoldsHistory <OPACHoldsHistory-label>` system preference is "
+"set to 'Allow', patrons will be able to see all their current and past holds."
+msgstr ""
+"Si la préférence système :ref:`OPACHoldsHistory <OPACHoldsHistory-label>` "
+"est paramétrée sur 'Autoriser', les adhérents pourront voir toutes leurs "
+"réservations, en cours ou révolues."
+
+#: ../../source/opac.rst:1208
+msgid "|opacholdshistory|"
+msgstr "|opacholdshistory|"
+
+#: ../../source/opac.rst:1213
+msgid "Your purchase suggestions"
 msgstr "Mes suggestions d'achat"
 
-#: ../../source/opac.rst:1119
+#: ../../source/opac.rst:1215
 msgid ""
 "If your library allows patrons to make purchase suggestions the next tab "
 "will show all suggestions that the patron made to the library and their "
 "statuses. To disable this tab and the suggestion functionality set the :ref:"
-"`suggestion` preference to 'Don't allow.'"
+"`suggestion <suggestion-label>` preference to 'Don't allow.'"
 msgstr ""
+"Si votre bibliothèque permet aux adhérents de proposer des suggestions "
+"d'achat, le prochain onglet présentera toutes les suggestions qu'un adhérent "
+"a proposées à sa bibliothèque et leur statut. Pour désactiver cet onglet et "
+"la fonctionnalité de suggestions, paramétrez la préférence :ref:`suggestion "
+"<suggestion-label>` sur 'Ne pas autoriser'."
 
-#: ../../source/opac.rst:1124
-#, fuzzy
+#: ../../source/opac.rst:1220
 msgid "|image1026|"
-msgstr "|image1062|"
+msgstr "|image1026|"
 
-#: ../../source/opac.rst:1126
-#, fuzzy
+#: ../../source/opac.rst:1222
 msgid ""
-"If you have :ref:`OPACViewOthersSuggestions` set to 'Show' then patrons will "
-"be able to search suggestions from the top of this list."
+"If you have :ref:`OPACViewOthersSuggestions <OPACViewOthersSuggestions-"
+"label>` set to 'Show' then patrons will be able to search suggestions from "
+"the top of this list."
 msgstr ""
-":ref:`OPACViewOthersSuggestions` : Permet de décider si vous autorisez les "
-"adhérents à voir les suggestions d'achat soumises par d'autres adhérents"
+"Si vous avez paramétré :ref:`OPACViewOthersSuggestions "
+"<OPACViewOthersSuggestions-label>` sur 'Montrer', les adhérents pourront "
+"chercher des suggestions en haut de cette liste."
 
-#: ../../source/opac.rst:1133
-msgid "My Messaging"
+#: ../../source/opac.rst:1229
+msgid "Your messaging"
 msgstr "Mes notifications"
 
-#: ../../source/opac.rst:1135
+#: ../../source/opac.rst:1231
 msgid ""
-"If your library has the :ref:`EnhancedMessagingPreferences` and the :ref:"
-"`EnhancedMessagingPreferencesOPAC` preferences set to 'Allow' then your "
-"patrons will be able to choose which messages they receive from the library "
-"(with the exception of overdue notices which the library controls)."
+"If your library has the :ref:`EnhancedMessagingPreferences "
+"<EnhancedMessagingPreferences-label>` and the :ref:"
+"`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>` "
+"preferences set to 'Allow' then your patrons will be able to choose which "
+"messages they receive from the library (with the exception of overdue "
+"notices which the library controls)."
 msgstr ""
+"Si votre bibliothèque a paramétré sur 'Autoriser' la préférence :ref:`"
+"EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` et sur "
+"'Afficher', :ref:`EnhancedMessagingPreferencesOPAC "
+"<EnhancedMessagingPreferencesOPAC-label>`, vos adhérents pourront alors "
+"choisir quels messages ils souhaitent recevoir de la bibliothèque (à "
+"l'exception des relances de retard pour lesquelles la bibliothèque décide)."
 
-#: ../../source/opac.rst:1142
-#, fuzzy
+#: ../../source/opac.rst:1238
 msgid "|image1027|"
-msgstr "|image1062|"
+msgstr "|image1027|"
 
-#: ../../source/opac.rst:1144
+#: ../../source/opac.rst:1240
 msgid ""
 "If you use an outside driver for sending text messages set with the :ref:"
-"`SMSSendDriver <smssenddriver,-smssendusername,-and-smssendpassword-label>` "
-"preference, you will see an additional column to receive these messages as "
-"SMS (or text messages) and a field for a cell (or SMS) number."
+"`SMSSendDriver <SMSSendDriver-label>` preference, you will see an additional "
+"column to receive these messages as SMS (or text messages) and a field for a "
+"cell (or SMS) number."
 msgstr ""
+"Si vous utilisez un pilote externe défini dans la préférence :ref:"
+"`SMSSendDriver <SMSSendDriver-label>`pour envoyer des SMS, s'afficheront une "
+"colonne supplémentaire pour recevoir ces messages par SMS et un champ pour "
+"saisir un numéro de téléphone portable."
 
-#: ../../source/opac.rst:1149
-#, fuzzy
+#: ../../source/opac.rst:1245
 msgid "|image1028|"
-msgstr "|image1062|"
+msgstr "|image1028|"
 
-#: ../../source/opac.rst:1151
+#: ../../source/opac.rst:1247
 msgid ""
 "If you are using the Email protocol for sending text messages set with the :"
-"ref:`SMSSendDriver <smssenddriver,-smssendusername,-and-smssendpassword-"
-"label>` preference, you will see an additional column to receive these "
-"messages as SMS (or text messages), a field for a cell (or SMS) number, and "
-"a pull down listing :ref:`cellular providers entered in administration <sms-"
-"cellular-providers-label>`."
+"ref:`SMSSendDriver <SMSSendDriver-label>` preference, you will see an "
+"additional column to receive these messages as SMS (or text messages), a "
+"field for a cell (or SMS) number, and a pull down listing :ref:`cellular "
+"providers entered in administration <sms-cellular-providers-label>`."
 msgstr ""
+"Si vous utilisez un protocole de courriel pour envoyer des SMS avec la "
+"préférence :ref:`SMSSendDriver <SMSSendDriver-label>', s'afficheront une "
+"colonne supplémentaire pour recevoir ces messages par SMS, un champ pour "
+"saisir un numéro de téléphone portable et une liste déroulante de :ref:"
+"`fournisseurs d'accès paramétrés dans l'administration <sms-cellular-"
+"providers-label>`."
 
-#: ../../source/opac.rst:1157
-#, fuzzy
+#: ../../source/opac.rst:1253
 msgid "|image1029|"
-msgstr "|image1062|"
+msgstr "|image1029|"
 
-#: ../../source/opac.rst:1159
+#: ../../source/opac.rst:1255
 msgid ""
 "If you are using the :ref:`Itiva Talking Tech "
 "<talkingtechitivaphonenotification-label>` service you will see an "
 "additional column to receive these messages via Phone."
 msgstr ""
+"Si vous utilisez le service :ref:`Itiva de Talking Tech "
+"<talkingtechitivaphonenotification-label>`, vous verrez une colonne "
+"supplémentaire pour recevoir ces messages par téléphone."
 
-#: ../../source/opac.rst:1163
-#, fuzzy
+#: ../../source/opac.rst:1259
 msgid "|image1311|"
-msgstr "|image1316|"
+msgstr "|image1311|"
 
-#: ../../source/opac.rst:1165
+#: ../../source/opac.rst:1261
 msgid "These notices are:"
-msgstr "Ces notifications sont:"
+msgstr "Ces notifications sont :"
 
-#: ../../source/opac.rst:1167
+#: ../../source/opac.rst:1263
 msgid ""
-"Advanced notice : A notice in advance of the patron's items being due (The "
+"Advanced notice: A notice in advance of the patron's items being due (The "
 "patron can choose the number of days in advance)"
 msgstr ""
 "Message de courtoisie (avant le retour prévu) : l'adhérent peut choisir au "
 "préalable le nombre de jours qu'il souhaite"
 
-#: ../../source/opac.rst:1170
+#: ../../source/opac.rst:1266
 msgid ""
-"Item checkout : A notice that lists all the of the items the patron has just "
+"Item checkout: A notice that lists all the of the items the patron has just "
 "checked out and/or renewed, this is an electronic form of the checkout "
 "receipt"
 msgstr ""
 "Exemplaire prêté : Une notification qui liste tous les exemplaires que "
-"l'adhérent a emprunté et/ou renouvelé. C'est un reçu électronique qui "
+"l'adhérent a empruntés et/ou renouvelés. C'est un reçu électronique qui "
 "récapitule les prêts"
 
-#: ../../source/opac.rst:1174
+#: ../../source/opac.rst:1270
 msgid ""
-"Hold filled : A notice when you have confirmed the hold is waiting for the "
+"Hold filled: A notice when you have confirmed the hold is waiting for the "
 "patron"
 msgstr ""
 "Réservation mise de côté : Une notification qui prévient l'adhérent que "
 "l'exemplaire réservé a été mis de côté"
 
-#: ../../source/opac.rst:1177
-msgid "Item due : A notice on the day and item is due back at the library"
-msgstr "Exemplaire à rendre (jour du retour prévu)"
+#: ../../source/opac.rst:1273
+msgid "Item due: A notice on the day and item is due back at the library"
+msgstr "Exemplaire à rendre : Une notification le jour du retour prévu"
 
-#: ../../source/opac.rst:1179
+#: ../../source/opac.rst:1275
 msgid ""
-"Item check-in : A notice that lists all the of the items the patron has just "
+"Item check-in: A notice that lists all the of the items the patron has just "
 "checked in"
 msgstr ""
 "Exemplaire rendu : Une notification qui liste tous les exemplaires que "
-"l'adhérent a rendu."
+"l'adhérent a rendus."
 
-#: ../../source/opac.rst:1182
+#: ../../source/opac.rst:1278
 msgid ""
 "Patrons can choose to receive their notices as a digest by checking the "
 "'Digest only?' box along with the delivery method. A digest is a combination "
@@ -2285,158 +2690,751 @@ msgstr ""
 "seul email tous les types de messages vus ci-dessus au lieu de plusieurs "
 "emails pour chaque alerte."
 
-#: ../../source/opac.rst:1189
+#: ../../source/opac.rst:1283
 msgid ""
-"You must choose a delivery method (SMS or Email or Phone) along with 'Digest "
+"If the :ref:`TranslateNotices <TranslateNotices-label>` preference is set to "
+"Allow the patron will also see an option to choose 'Preferred language for "
+"notices' with a dropdown list of available languages."
+msgstr ""
+"Si la préférence :ref:`TranslateNotices <TranslateNotices-label>` est "
+"paramétrée sur 'Autoriser', les adhérents auront une option 'Langue favorite "
+"pour les messages' avec un menu déroulant listant les langues disponibles."
+
+#: ../../source/opac.rst:1288
+msgid ""
+"You must choose a delivery method (SMS or email or phone) along with 'Digest "
 "only?' if you would like to receive a digest of the messages."
 msgstr ""
 "Vous devez choisir votre mode d'envoi (SMS, e-mail ou téléphone). Si vous "
 "souhaitez recevoir un résumé des notifications, cliquez sur 'Résumé "
-"seulement?'."
+"seulement ?'."
 
-#: ../../source/opac.rst:1196
-msgid "My Lists"
+#: ../../source/opac.rst:1295
+msgid "Your lists"
 msgstr "Mes listes"
 
-#: ../../source/opac.rst:1198
+#: ../../source/opac.rst:1297
 msgid ""
-"Finally, if your library has the :ref:`virtualshelves` set to 'Allow' then "
-"the last tab will by 'my lists.' From here your patrons can review public "
-"lists and create or edit their own private lists."
+"If your library has the :ref:`virtualshelves <virtualshelves-label>` set to "
+"'Allow' they will see the 'your lists' tab. From here your patrons can "
+"review public lists and create or edit their own private lists."
 msgstr ""
+"Si votre bibliothèque a paramétré :ref:`virtualshelves <virtualshelves-"
+"label>` sur 'Autoriser', les adhérents verront alors l'onglet 'Mes listes'. "
+"A partir de là, ils pourront parcourir les listes publiques et créer ou "
+"éditer leurs propres listes privées."
 
-#: ../../source/opac.rst:1203
-#, fuzzy
+#: ../../source/opac.rst:1302
 msgid "|image1030|"
-msgstr "|image1063|"
+msgstr "|image1030|"
 
-#: ../../source/opac.rst:1208
-msgid "Ask for a Discharge"
+#: ../../source/opac.rst:1307
+msgid "Ask for a discharge"
 msgstr "Demander un reçu"
 
-#: ../../source/opac.rst:1210
+#: ../../source/opac.rst:1309
 msgid ""
-"If you have enabled the :ref:`useDischarge` preference then patrons will be "
-"able to request a discharge via the OPAC."
+"If you have enabled the :ref:`useDischarge <useDischarge-label>` preference "
+"then patrons will be able to request a discharge via the OPAC."
 msgstr ""
+"Si vous avez activé la préférence :ref:`useDischarge <useDischarge-label>`, "
+"les adhérents pourront demander un quitus via l'OPAC."
 
-#: ../../source/opac.rst:1213
-#, fuzzy
+#: ../../source/opac.rst:1312
 msgid "|image1312|"
-msgstr "|image1316|"
+msgstr "|image1312|"
 
-#: ../../source/opac.rst:1215
+#: ../../source/opac.rst:1314
 msgid "From here patrons can request a discharge"
 msgstr "À partir de cet onglet, les adhérents peuvent demander un reçu"
 
-#: ../../source/opac.rst:1217
-#, fuzzy
+#: ../../source/opac.rst:1316
 msgid "|image1031|"
-msgstr "|image1063|"
+msgstr "|image1031|"
 
-#: ../../source/opac.rst:1219
+#: ../../source/opac.rst:1318
 msgid "And will receive confirmation of their request."
 msgstr "Et vont recevoir une confirmation de leur demande."
 
-#: ../../source/opac.rst:1221
-#, fuzzy
+#: ../../source/opac.rst:1320
 msgid "|image1032|"
-msgstr "|image1062|"
+msgstr "|image1032|"
 
-#: ../../source/opac.rst:1226
-msgid "Purchase Suggestions"
+#: ../../source/opac.rst:1325
+msgid "Your routing lists"
+msgstr "Mes listes de routage"
+
+#: ../../source/opac.rst:1327
+msgid ""
+"If you are named as a recipient on any :ref:`serial routing lists <create-a-"
+"routing-list-label>` you will see them listed here. The following note is "
+"displayed \"You are subscribed to the routing lists for following serial "
+"titles. If you wish to make changes, please contact the library\"."
+msgstr ""
+"Si vous êtes nommés comme destinataires de :ref:' listes de routage <create-"
+"a-routing-list-label>', vous les verrez listées ici. Le message suivant est "
+"affiché : 'Vous êtes inscrit aux listes de routage pour les titres suivants. "
+"Si vous voulez apporter des changements, merci de contacter votre "
+"bibliothèque'."
+
+#: ../../source/opac.rst:1336
+msgid "Your interlibrary loan requests"
+msgstr "Mes requêtes de prêt entre bibliothèques"
+
+#: ../../source/opac.rst:1338
+msgid ""
+"If your library has the :ref:`ILLModule <ILLModule-label>` preference set to "
+"‘Enable’ patrons will have the option to make ILL requests when logged in to "
+"their OPAC account.  From here they can view their existing requests and "
+"place new ones."
+msgstr ""
+"Si votre bibliothèque a paramétré la préférence :ref:`ILLModule <ILLModule-"
+"label>` sur 'Activer', les adhérents auront la possibilité de faire des "
+"demandes de PEB lorsqu'ils seront connectés à leur compte OPAC. À partir de "
+"là, ils pourront voir leurs demandes existantes et en faire de nouvelles."
+
+#: ../../source/opac.rst:1342
+msgid "|image1373|"
+msgstr "|image1373|"
+
+#: ../../source/opac.rst:1344
+msgid ""
+"To place a new interlibrary loan request click on ‘Create a new request’ and "
+"choose a request form."
+msgstr ""
+"Pour faire une nouvelle requête de prêt entre bibliothèques, cliquez sur "
+"\"Créer une nouvelle demande\" et choisissez un formulaire de demande."
+
+#: ../../source/opac.rst:1347
+msgid "|image1374|"
+msgstr "|image1374|"
+
+#: ../../source/opac.rst:1351
+msgid ""
+"The options displayed are dependent on your ILL configuration.  See the ILL "
+"backends wiki page at https://wiki.koha-community.org/wiki/ILL_backends "
+"further explanation."
+msgstr ""
+"Les options affichées dépendent de votre configuration du PEB. Voir la page "
+"wiki sur les backends PEB à l'adresse https://wiki.koha-community.org/wiki/"
+"ILL_backends pour plus d'explications."
+
+#: ../../source/opac.rst:1357
+msgid ""
+"If you have entered copyright text in the :ref:`ILLModuleCopyrightClearance "
+"<ILLModuleCopyrightClearance-label>` preference the text displays here and "
+"you need to click ‘Yes’ to accept before continuing."
+msgstr ""
+"Si vous avez saisi un texte de copyright dans la préférence :ref:`"
+"ILLModuleCopyrightClearance <ILLModuleCopyrightClearance-label>`, il s’"
+"affiche ici et vous devez cliquer sur 'Oui' pour accepter et continuer."
+
+#: ../../source/opac.rst:1361
+msgid ""
+"Complete the publication details as fully as possible. Depending on the form "
+"in use you may see the option to add Custom fields for additional "
+"information such as notes.  Destination branch is a required field, this is "
+"the branch you would like the request to be sent to."
+msgstr ""
+"Complétez autant que possible les détails du document. En fonction du "
+"formulaire utilisé, l'option d'ajout de champs personnalisés pour des "
+"informations supplémentaires telles que des notes peut s'afficher. La "
+"bibliothèque de destination est un champ obligatoire. Il s'agit de la "
+"bibliothèque à laquelle vous souhaitez envoyer la demande."
+
+#: ../../source/opac.rst:1366
+msgid "|image1375|"
+msgstr "|image1375|"
+
+#: ../../source/opac.rst:1368
+msgid "Click on 'Create' to submit your request to the library for processing."
+msgstr "Cliquer sur \"Créer\" pour valider la demande à la bibliothèque. "
+
+#: ../../source/opac.rst:1370
+msgid ""
+"Your submitted request will be listed with a status of ‘New request’.  Once "
+"processed the status will be updated to ‘Requested’."
+msgstr ""
+"Votre demande soumise sera listée avec l’état de «Nouvelle demande». Une "
+"fois traitée, l’état sera mis à jour sur «Demandé»."
+
+#: ../../source/opac.rst:1373
+msgid "Click on ‘View’ to make changes or cancel your request."
+msgstr "Cliquer sur \"Voir\" pour modifier ou annuler votre demande."
+
+#: ../../source/opac.rst:1375
+msgid ""
+"You cannot edit the form details but you can add a note to request a "
+"modification and then click on ‘Submit modifications’ at the bottom of the "
+"screen.  Your modification will be sent to the library for processing."
+msgstr ""
+"Vous ne pouvez pas modifier les détails du formulaire, mais vous pouvez "
+"ajouter une note pour demander une modification, puis cliquer sur "
+"\"Soumettre les modifications\" au bas de l'écran. Votre modification sera "
+"envoyée à la bibliothèque pour traitement."
+
+#: ../../source/opac.rst:1379
+msgid ""
+"For new requests you will also have the option to ‘Request cancellation’. "
+"Your request will be updated with the status ‘Cancellation requested’ and "
+"can then be removed by library staff."
+msgstr ""
+"Pour les nouvelles demandes, vous aurez également la possibilité de "
+"«Demander l’annulation». Votre demande sera mise à jour avec le statut "
+"‘Annulation demandée’ et pourra ensuite être supprimée par le personnel de "
+"la bibliothèque."
+
+#: ../../source/opac.rst:1386
+msgid "Your recalls history"
+msgstr "Mon historique de rappels"
+
+#: ../../source/opac.rst:1388
+msgid ""
+"If your library :ref:`allows recalls<recalls-label>`, the patron can see all "
+"their past and current recalls they have requested and their various "
+"statuses in the 'your recalls history' tab."
+msgstr ""
+"Si votre bibliothèque :ref:'permet les rappels<recalls-label>', l'adhérent "
+"peut voir ses rappels passés et actuels et leurs différents statuts dans "
+"l'onglet 'Historique des rappels'."
+
+#: ../../source/opac.rst:1392
+msgid "|recallshistory|"
+msgstr "|recallshistory|"
+
+#: ../../source/opac.rst:1400
+msgid "Curbside pickups"
+msgstr ""
+
+#: ../../source/opac.rst:1402
+msgid ""
+"If your library offers :ref:`curbside pickup <curbside-pickup-configuration-"
+"label>`, the patron will be able to see their scheduled pickups under "
+"'Curbside pickups'."
+msgstr ""
+
+#: ../../source/opac.rst:1405
+msgid "|yourcurbsidepickups|"
+msgstr ""
+
+#: ../../source/opac.rst:1407
+msgid ""
+"The patron has the option to indicate that they are outside the library by "
+"clicking 'Alert staff of your arrival'."
+msgstr ""
+
+#: ../../source/opac.rst:1410
+msgid ""
+"The patron also has the option to cancel their scheduled pickup with the "
+"'Cancel this pickup' button."
+msgstr ""
+
+#: ../../source/opac.rst:1413
+msgid ""
+"If the 'Patron-scheduled pickup' setting is turned on in the :ref:`curbside "
+"pickup configuration <curbside-pickup-configuration-label>`, the patron will "
+"be able to schedule their own curbside pickup appointment."
+msgstr ""
+
+#: ../../source/opac.rst:1417
+msgid "|scheduleapickup|"
+msgstr ""
+
+#: ../../source/opac.rst:1419
+msgid ""
+"The patron must first choose a library at which they want to pick up their "
+"items"
+msgstr ""
+
+#: ../../source/opac.rst:1424
+msgid ""
+"Only libraries with curbside pickup enabled will be displayed in the drop-"
+"down menu."
+msgstr ""
+
+#: ../../source/opac.rst:1427
+msgid ""
+"Furthermore, if the 'Enable for waiting holds only' setting is turned on, "
+"only the libraries at which the patron has waiting holds will be enabled."
+msgstr ""
+
+#: ../../source/opac.rst:1430
+#, fuzzy
+msgid "The patron must then choose a date"
+msgstr "L'adhérent a le choix parmi ces trois options:"
+
+#: ../../source/opac.rst:1434
+msgid "Only dates with available time slots will be displayed."
+msgstr ""
+
+#: ../../source/opac.rst:1436
+msgid ""
+"The possible pickup times will be displayed, depending on the day of the week"
+msgstr ""
+
+#: ../../source/opac.rst:1438
+msgid "|curbsidepickuptimeslots|"
+msgstr ""
+
+#: ../../source/opac.rst:1442
+msgid ""
+"The number in parentheses under each time slot is the number of available "
+"appointments for that time. If the maximum number of appointments has been "
+"reached, based on the 'Maximum patrons per interval' setting in the :ref:"
+"`curbside pickup configuration<curbside-pickup-configuration-label>`, the "
+"time slot will be greyed out and the patron will not be able to select it."
+msgstr ""
+
+#: ../../source/opac.rst:1449
+msgid "The patron can optionally add a note about their pickup"
+msgstr ""
+
+#: ../../source/opac.rst:1451
+msgid "The patron must then click 'Schedule pickup' to save their appointment"
+msgstr ""
+
+#: ../../source/opac.rst:1456
+msgid "Purchase suggestions"
 msgstr "Suggestions d'achat"
 
-#: ../../source/opac.rst:1228
+#: ../../source/opac.rst:1458
 msgid ""
-"If your library has the :ref:`suggestion` preference set to 'Allow' then "
-"patrons will have the option to make purchase suggestions in several areas "
-"in the OPAC."
+"If your library has the :ref:`suggestion <suggestion-label>` preference set "
+"to 'Allow', patrons will have the option to make purchase suggestions in "
+"several areas in the OPAC."
 msgstr ""
+"Si votre bibliothèque a paramétré la préférence :ref:`suggestion <suggestion-"
+"label>` sur 'Autoriser', les adhérents auront alors la possibilité de "
+"proposer des suggestions d'achat à plusieurs endroits à l'OPAC."
 
-#: ../../source/opac.rst:1232
+#: ../../source/opac.rst:1461
 msgid ""
 "If you are allowing everyone to see the purchase suggestions made by others "
-"with the :ref:`OPACViewOthersSuggestions` preference, then there will be a "
-"link at the top of your OPAC under the search box."
+"with the :ref:`OPACViewOthersSuggestions <OPACViewOthersSuggestions-label>` "
+"preference, there will be a link at the top of your OPAC under the search "
+"box."
 msgstr ""
+"Si vous autorisez tout le monde à voir les suggestions d'achat faites par "
+"d'autres adhérents avec la préférence :ref:`OPACViewOthersSuggestions "
+"<OPACViewOthersSuggestions-label>`, il y aura alors un lien en haut de "
+"l'OPAC sous la boîte de recherche."
 
-#: ../../source/opac.rst:1237
-#, fuzzy
-msgid "|image1033|"
-msgstr "|image1063|"
+#: ../../source/opac.rst:1465
+msgid "|suggestfromsearch|"
+msgstr "|suggestfromsearch|"
 
-#: ../../source/opac.rst:1239
+#: ../../source/opac.rst:1467
 msgid "There will be a link when the patron finds nothing for their search."
 msgstr ""
 "Un lien s'affichera pour suggérer un achat si l'adhérent ne trouve rien pour "
 "sa recherche. "
 
-#: ../../source/opac.rst:1241
-#, fuzzy
-msgid "|image1034|"
-msgstr "|image1063|"
+#: ../../source/opac.rst:1469
+msgid "|suggestfromnoresults|"
+msgstr "|suggestfromnoresults|"
 
-#: ../../source/opac.rst:1243
+#: ../../source/opac.rst:1471
+msgid ""
+"There will be a 'Suggest for purchase' option in the detailed view of a "
+"bibliographic record."
+msgstr ""
+
+#: ../../source/opac.rst:1476
 #, fuzzy
 msgid ""
-"And there will be a link on the patron's :ref:`My Purchase Suggestions <my-"
-"purchase-suggestions-label>` tab."
+"And there will be a link in the :ref:`Your purchase suggestions <your-"
+"purchase-suggestions-label>` tab in the patron's account."
 msgstr ""
-"L'adhérent recevra une notification par email pour les commandes ajoutées au "
-"panier de cette façon et la page ':ref:`Mes suggestions d'achat <my-purchase-"
-"suggestions-label>`' dans le compte de l'adhérent à l'OPAC sera mise à jour."
+"Et il y aura un lien sur l'onglet :ref:`Mes Suggestions d'Achat <your-"
+"purchase-suggestions-label>` de l'adhérent."
 
-#: ../../source/opac.rst:1246
-#, fuzzy
-msgid "|image1035|"
-msgstr "|image1063|"
+#: ../../source/opac.rst:1480
+msgid "|suggestfrommyaccount|"
+msgstr "|suggestfrommyaccount|"
 
-#: ../../source/opac.rst:1248
+#: ../../source/opac.rst:1482
 msgid "Clicking any one of these links will open the purchase suggestion form."
 msgstr ""
 "Cliquez sur l'un de ces liens pour ouvrir le formulaire de la suggestion "
 "d'achat."
 
-#: ../../source/opac.rst:1250
-#, fuzzy
-msgid "|image1036|"
-msgstr "|image1062|"
+#: ../../source/opac.rst:1484
+msgid "|newsuggestion|"
+msgstr "|newsuggestion|"
 
-#: ../../source/opac.rst:1252
-msgid "From the form on the 'Title' is required by the library."
+#: ../../source/opac.rst:1486
+msgid ""
+"The informational text at the top of the form can be replaced using the :ref:"
+"`HTML customizations tool<html-customizations-label>`, display location "
+"OpacSuggestionInstructions."
+msgstr ""
+
+#: ../../source/opac.rst:1490
+#, fuzzy
+msgid "From the form only the 'Title' is required by default."
 msgstr "Le champ 'Titre' du formulaire est obligatoire."
 
-#: ../../source/opac.rst:1254
+#: ../../source/opac.rst:1492
+msgid ""
+"Mandatory fields can be set using the :ref:`OPACSuggestionMandatoryFields "
+"<OPACSuggestionMandatoryFields-label>` system preference."
+msgstr ""
+
+#: ../../source/opac.rst:1495
+msgid ""
+"The :ref:`OPACSuggestionUnwantedFields <OPACSuggestionUnwantedFields-label>` "
+"system preference can be used to hide unnecessary fields."
+msgstr ""
+
+#: ../../source/opac.rst:1498
 #, fuzzy
 msgid ""
-"The Item type list can be edited by editing the SUGGEST\\_FORMAT :ref:"
-"`authorized value <authorized-values-label>`."
+"The item type list can be edited by editing the SUGGEST\\_FORMAT :ref:"
+"`authorized value list<authorized-values-label>`."
 msgstr ""
-"*Aller à :* Plus > Administration > :ref:`Valeurs autorisées <authorized-"
-"values-label>`"
+"La liste des types de documents peut être éditée dans les SUGGEST\\_FORMAT :"
+"ref:`valeurs autorisées <authorized-values-label>`."
 
-#: ../../source/opac.rst:1257
-msgid ""
-"If you would like the 'Reason for suggestion' menu shown in the screenshot "
-"above to appear on your suggestions list you need to add an :ref:`authorized "
-"value <authorized-values-label>` category titled 'OPAC\\_SUG' and include "
-"reasons as values in that list."
-msgstr ""
-
-#: ../../source/opac.rst:1262
+#: ../../source/opac.rst:1501
 #, fuzzy
 msgid ""
-"If you would like the patron to be able to choose which branch they are "
-"making a suggestion for you need to set the :ref:"
-"`AllowPurchaseSuggestionBranchChoice` preference to 'Allow'"
+"The 'Reason for suggestion' list can be edited by editing the OPAC\\_SUG :"
+"ref:`authorized value list<authorized-values-label>`."
 msgstr ""
-"Vous pouvez ajouter des photos des adhérents pour mieux les identifier. Pour "
-"cela, vous devez aller sur la préférence système :ref:`patronimages` et la "
-"positionner sur \"Permettre\" (ou \"Autoriser\")."
+"La liste des types de documents peut être éditée dans les SUGGEST\\_FORMAT :"
+"ref:`valeurs autorisées <authorized-values-label>`."
 
-#: ../../source/opac.rst:1267
+#: ../../source/opac.rst:1504
 msgid ""
-"Once the form is submitted the data will be saved to the :ref:`Acquisitions "
-"<managing-suggestions-label>` module for the librarians to manage."
+"You can change the text at the top of the form using the :ref:`HTML "
+"customizations tool <html-customizations-label>`"
 msgstr ""
+
+#: ../../source/opac.rst:1507
+#, fuzzy
+msgid ""
+"Once the form is submitted the purchase suggestion will appear in the :ref:"
+"`acquisitions module<managing-purchase-suggestions-label>` for the "
+"librarians to manage."
+msgstr ""
+"Une fois le formulaire soumis, les données seront sauvegardées dans le "
+"module :ref:`Acquisitions <managing-suggestions-label>` pour que le "
+"bibliothécaire en assure le suivi."
+
+#: ../../source/opac.rst:1511
+msgid ""
+"If a purchase suggestion has been ordered through the :ref:`acquisitions "
+"module<managing-purchase-suggestions-label>`, the patron's purchase "
+"suggestion title will be clickable and bring the patron directly to the "
+"ordered record in the OPAC."
+msgstr ""
+"Si une suggestion d'achat a été commandée par le :ref:`module "
+"acquisitions<managing-purchase-suggestions-label>, le titre de la suggestion "
+"d'achat de l'adhérent sera cliquable et renverra l'adhérent directement sur "
+"la notice commandée, à l'OPAC."
+
+#: ../../source/opac.rst:1519
+msgid "Libraries"
+msgstr ""
+
+#: ../../source/opac.rst:1521
+msgid ""
+"The 'Libraries' page shows the contact information (address lines, city, "
+"state, zip/postal code, country, phone number, fax number, website) for :ref:"
+"`libraries <libraries-label>` in the system that are set as 'Public'."
+msgstr ""
+
+#: ../../source/opac.rst:1525
+msgid "|librariespage|"
+msgstr ""
+
+#: ../../source/opac.rst:1527
+msgid ""
+"The library name is a link to a specific page for this library. This second "
+"page also includes :ref:`'OpacLibraryInfo' HTML customizations <html-"
+"customizations-label>` for this library."
+msgstr ""
+
+#: ../../source/opac.rst:1532
+msgid "|librarypage|"
+msgstr ""
+
+#~ msgid "|image938|"
+#~ msgstr "|image938|"
+
+#~ msgid "|image939|"
+#~ msgstr "|image939|"
+
+# comment traduire leader ? fixeds fields ?
+#~ msgid ""
+#~ "Under each title on your results list a series of values from your leader "
+#~ "will appear. It is important to note that this has nothing to do with the "
+#~ "item types or collection codes you have applied to your records, this "
+#~ "data is all pulled from your fixed fields. This can be turned on or off "
+#~ "with the :ref:`DisplayOPACiconsXSLT` system preference."
+#~ msgstr ""
+#~ "Sous chaque titre de votre liste de résultats, une série de valeurs "
+#~ "issues de votre leader apparaîtra. Il est important de noter que cela n'a "
+#~ "rien à voir avec les types de documents ou les codes de collection que "
+#~ "vous avez appliqués à vos notices, cette donnée est récupérée de vos "
+#~ "champs fixes. Cela peut être activé ou désactivés avec la préférence "
+#~ "système :ref:`DisplayOPACiconsXSLT`."
+
+#~ msgid "|image940|"
+#~ msgstr "|image940|"
+
+#~ msgid "|image941|"
+#~ msgstr "|image941|"
+
+#~ msgid "|image942|"
+#~ msgstr "|image942|"
+
+#~ msgid "|image945|"
+#~ msgstr "|image945|"
+
+#~ msgid "|image994|"
+#~ msgstr "|image994|"
+
+#~ msgid "|image1016|"
+#~ msgstr "|image1016|"
+
+#~ msgid "|image1017|"
+#~ msgstr "|image1017|"
+
+#~ msgid "|image1018|"
+#~ msgstr "|image1018|"
+
+#~ msgid "|image937|"
+#~ msgstr "|image937|"
+
+#~ msgid "|image961|"
+#~ msgstr "|image961|"
+
+#~ msgid "|image983|"
+#~ msgstr "|image983|"
+
+#~ msgid "|resetpw|"
+#~ msgstr "|resetpw|"
+
+#~ msgid ""
+#~ "If :ref:`AllowPatronToControlAutoRenewal` is set to 'Allow patrons', "
+#~ "patrons will be able to choose whether or not they want their checkouts "
+#~ "to be renewed automatically."
+#~ msgstr ""
+#~ "Si :ref:`AllowPatronToControlAutoRenewal` est paramétrée sur 'Autoriser "
+#~ "les adhérents', les adhérents pourront choisir de voir leurs prêts être "
+#~ "renouvelés automatiquement ou non."
+
+#~ msgid "|image1304|"
+#~ msgstr "|image1304|"
+
+#~ msgid "|image1008|"
+#~ msgstr "|image1008|"
+
+#~ msgid "|image1009|"
+#~ msgstr "|image1009|"
+
+#~ msgid "|image1010|"
+#~ msgstr "|image1010|"
+
+#~ msgid "|image1305|"
+#~ msgstr "|image1305|"
+
+#~ msgid "|image1023|"
+#~ msgstr "|image1023|"
+
+#~ msgid "|image1310|"
+#~ msgstr "|image1310|"
+
+#~ msgid "|image1033|"
+#~ msgstr "|image1033|"
+
+#~ msgid "|image1034|"
+#~ msgstr "|image1034|"
+
+#~ msgid "|image1035|"
+#~ msgstr "|image1035|"
+
+#~ msgid "|image1036|"
+#~ msgstr "|image1036|"
+
+#~ msgid ""
+#~ "If you would like the 'Reason for suggestion' menu shown in the "
+#~ "screenshot above to appear on your suggestions list you need to add an :"
+#~ "ref:`authorized value <authorized-values-label>` category titled 'OPAC"
+#~ "\\_SUG' and include reasons as values in that list."
+#~ msgstr ""
+#~ "Si vous souhaitez que le menu \"Raison de la suggestion\" soit visible "
+#~ "dans la liste de vos suggestions, vous devez ajouter une catégorie de :"
+#~ "ref:`valeur autorisée <authorized-values-label>` intitulée 'OPAC\\_SUG' "
+#~ "et inclure les raisons comme valeurs de cette liste."
+
+#~ msgid ""
+#~ "From the OPAC patrons can log in and access their account if you have set "
+#~ "the :ref:`opacuserlogin` preference to 'Allow'. Once logged in patrons "
+#~ "are brought to their account summary. If you would like to get to your "
+#~ "account in the OPAC, you can click on your name in the top right of any "
+#~ "page in the OPAC."
+#~ msgstr ""
+#~ "Depuis l'OPAC, les adhérents peuvent se connecter et accéder à leur "
+#~ "compte si vous avez paramétré sur \"Autoriser\" la préférence :ref:"
+#~ "`opacuserlogin`. Une fois authentifiés les adhérents basculent sur le "
+#~ "résumé de leur compte. Si vous voulez aller sur votre compte depuis "
+#~ "l'OPAC, vous pouvez cliquer sur votre nom en haut à droite de n'importe "
+#~ "quelle page de l'OPAC."
+
+#~ msgid "|image1002|"
+#~ msgstr "|image1002|"
+
+#~ msgid "|image1302|"
+#~ msgstr "|image1302|"
+
+#~ msgid "|image1303|"
+#~ msgstr "|image1303|"
+
+#~ msgid "|image1003|"
+#~ msgstr "|image1003|"
+
+#~ msgid ""
+#~ "From the 'your summary' tab, patrons will see all of the items they have "
+#~ "checked out with the overdue items highlighted in red. If you have :ref:"
+#~ "`OpacRenewalAllowed` set to 'Allow' then your patrons will be able to "
+#~ "renew their books right from the OPAC.  If the patron has charges "
+#~ "exceeding the value set in :ref:`OPACFineNoRenewals` a note will display "
+#~ "explaining that renewals cannot be made."
+#~ msgstr ""
+#~ "Depuis l'onglet 'mon compte', les adhérents verront tous les documents "
+#~ "qu'ils ont empruntés, avec les documents en retard signalés en rouge. Si "
+#~ "vous avez paramétré :ref:`OpacRenewalAllowed` sur 'Autoriser' , les "
+#~ "adhérents pourront alors renouveler leurs prêts directement depuis "
+#~ "l'OPAC. Si l'adhérent a des frais excédant la valeur définie dans :ref:"
+#~ "`OPACFineNoRenewals`, un message s'affichera pour expliquer que les "
+#~ "renouvellements ne peuvent se faire."
+
+#~ msgid "|image1004|"
+#~ msgstr "|image1004|"
+
+#, fuzzy
+#~ msgid "|image1467|"
+#~ msgstr "|image1467|"
+
+#~ msgid ""
+#~ "If you have HTML entered in the :ref:`OPACMySummaryHTML` preference then "
+#~ "you will see that to the right of the 'Date' column."
+#~ msgstr ""
+#~ "Si vous avez ajouté du code HTML dans la préférence :ref:"
+#~ "`OPACMySummaryHTML` vous le verrez alors à droite de la colonne \"Date\"."
+
+#~ msgid ""
+#~ "If you would like the patron to be able to choose which branch they are "
+#~ "making a suggestion for you need to set the :ref:"
+#~ "`AllowPurchaseSuggestionBranchChoice` preference to 'Allow'"
+#~ msgstr ""
+#~ "Si vous souhaitez permettre aux adhérents de choisir la bibliothèque dans "
+#~ "laquelle ils proposent une suggestion d'achat, vous devez paramétrer la "
+#~ "préférence :ref:`AllowPurchaseSuggestionBranchChoice` sur \"Autoriser\""
+
+#~ msgid ""
+#~ "This chapter assumes that you have the following preferences set as "
+#~ "follows:"
+#~ msgstr ""
+#~ "Ce chapitre suppose que vous avez paramétré vos préférences système comme "
+#~ "ci-dessous:"
+
+#~ msgid ":ref:`opacthemes` = bootstrap"
+#~ msgstr ":ref:`opacthemes` = bootstrap"
+
+#~ msgid ":ref:`OPACXSLTResultsDisplay` = default"
+#~ msgstr ":ref:`OPACXSLTResultsDisplay` = default"
+
+#~ msgid ":ref:`OPACXSLTDetailsDisplay` = default"
+#~ msgstr ":ref:`OPACXSLTDetailsDisplay` = default"
+
+#~ msgid ":ref:`DisplayOPACiconsXSLT` = show"
+#~ msgstr ":ref:`DisplayOPACiconsXSLT` = Afficher"
+
+#~ msgid ":ref:`TagsEnabled` = Allow"
+#~ msgstr ":ref:`TagsEnabled` = Autoriser"
+
+#~ msgid ":ref:`TagsInputOnDetail` =Allow"
+#~ msgstr ":ref:`TagsInputOnDetail` = Permettre"
+
+#~ msgid ":ref:`TagsInputOnList` = Allow"
+#~ msgstr ":ref:`TagsInputOnList` = Permettre"
+
+#~ msgid ":ref:`reviewson` = Allow"
+#~ msgstr ":ref:`reviewson` = Autoriser"
+
+#~ msgid ":ref:`ShowReviewer` = Allow"
+#~ msgstr ":ref:`ShowReviewer` = Permettre"
+
+#~ msgid ":ref:`ShowReviewerPhoto` =Allow"
+#~ msgstr ":ref:`ShowReviewerPhoto` = Montrer"
+
+#~ msgid ":ref:`OPACFRBRizeEditions` = Show"
+#~ msgstr ":ref:`OPACFRBRizeEditions` = Montrer"
+
+#~ msgid ":ref:`OPACAmazonCoverImages` = Show"
+#~ msgstr ":ref:`OPACAmazonCoverImages` = Montrer"
+
+#~ msgid ":ref:`XISBN` = Use"
+#~ msgstr ":ref:`XISBN` = Utiliser"
+
+#~ msgid ":ref:`OPACSearchForTitleIn` = Default set of links"
+#~ msgstr ":ref:`OPACSearchForTitleIn`__ = Groupe de liens par défaut"
+
+#~ msgid ":ref:`OPACShowCheckoutName` = Don't show"
+#~ msgstr ":ref:`OPACShowCheckoutName` = Ne pas afficher"
+
+#~ msgid ":ref:`RequestOnOpac` = Allow"
+#~ msgstr ":ref:`RequestOnOpac` = Autoriser"
+
+#~ msgid ":ref:`AutoResumeSuspendedHolds` = Allow"
+#~ msgstr ":ref:`AutoResumeSuspendedHolds` = Permettre"
+
+#~ msgid ":ref:`OpacBrowseResults` = Enable"
+#~ msgstr ":ref:`OpacBrowseResults` = Activer"
+
+#~ msgid ":ref:`SuspendHoldsOpac` = Allow"
+#~ msgstr ":ref:`SuspendHoldsOpac` = Permettre"
+
+#~ msgid ""
+#~ ":ref:`OpacSeparateHoldings <opacseparateholdings-&-"
+#~ "opacseparateholdingsbranch-label>` = Don't separate"
+#~ msgstr ""
+#~ ":ref:`OpacSeparateHoldings <opacseparateholdings-&-"
+#~ "opacseparateholdingsbranch-label>` = Ne pas séparer"
+
+#~ msgid ""
+#~ ":ref:`OpacSeparateHoldingsBranch <opacseparateholdings-&-"
+#~ "opacseparateholdingsbranch-label>` = home library"
+#~ msgstr ""
+#~ ":ref:`OpacSeparateHoldingsBranch <opacseparateholdings-&-"
+#~ "opacseparateholdingsbranch-label>` __ = site de rattachement"
+
+#~ msgid ":ref:`DisplayLibraryFacets` = holding library"
+#~ msgstr ":ref:`DisplayLibraryFacets` = de la bibliothèque détentrice"
+
+#~ msgid ""
+#~ "If your system preferences are set differently your displays may differ."
+#~ msgstr ""
+#~ "Si vos préférences système sont paramétrées différemment, leur affichage "
+#~ "sera aussi différent."
+
+#~ msgid "My Fines"
+#~ msgstr "Mes amendes"
+
+#~ msgid "My Details"
+#~ msgstr "Mes détails"
+
+#~ msgid "My Tags"
+#~ msgstr "Mes tags"
+
+#~ msgid "My Purchase Suggestions"
+#~ msgstr "Mes suggestions d'achat"
+
+#~ msgid "My Lists"
+#~ msgstr "Mes listes"
+
+#~ msgid ":ref:`OPACShowBarcode` = Don't show"
+#~ msgstr ":ref:`OPACShowBarcode` = Ne pas afficher"

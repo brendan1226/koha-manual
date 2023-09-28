@@ -1,0 +1,114 @@
+# Spanish translations for Koha Manual package.
+# Copyright (C) 2018, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2019.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2019-12-02 01:15-0300\n"
+"PO-Revision-Date: 2020-12-23 17:55+0000\n"
+"Last-Translator: Olga <orodriguez@duncanville.com>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1608746159.132027\n"
+"X-Pootle-Path: /es/manual22.11/about.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/about.rst:6
+msgid "About Koha"
+msgstr "Acerca de Koha"
+
+#: ../../source/about.rst:8
+msgid ""
+"The **About Koha** area will give you important server information as well "
+"as general information about Koha."
+msgstr ""
+"El área 'Acerca de Koha' le proporcionará información importante del "
+"servidor, así como información general sobre Koha."
+
+#: ../../source/about.rst:11
+msgid "*Get there:* More > About Koha"
+msgstr "*Ir a:* Más > Acerca de Koha"
+
+#: ../../source/about.rst:16
+msgid "Server information"
+msgstr "Información del servidor"
+
+#: ../../source/about.rst:18
+msgid ""
+"Under the **Server information** tab you will find information about the "
+"Koha version and the machine you have installed Koha on. This information is "
+"very important for debugging problems. When reporting issues to your support "
+"provider or to the various other support avenues (mailing lists, chat room, "
+"etc), it's always good to give the information from this screen. The time "
+"zone is handled via Koha or server configuration. For more information how "
+"to specify time zones per instance, see https://wiki.koha-community.org/wiki/"
+"Time_Zone_Configuration"
+msgstr ""
+"En la pestaña ** Información del servidor ** encontrará información sobre la "
+"versión de Koha y la máquina en la cual instaló Koha. Esta información es "
+"muy importante para diagnosticar problemas. Al reportar problemas a su "
+"proveedor de apoyo o a las otras vías de apoyo (listas de correo, salas de "
+"chat, etc.), siempre es bueno proporcionar la información de esta pantalla. "
+"La zona de tiempo se maneja a través de Koha o la configuración del "
+"servidor. Para obtener más información sobre cómo especificar zonas de "
+"tiempo por ejemplo, vaya a https://wiki.koha-community.org/wiki/"
+"Time_Zone_Configuration"
+
+#: ../../source/about.rst:28
+msgid "|image1065|"
+msgstr "|image1065|"
+
+#: ../../source/about.rst:33
+msgid "Perl modules"
+msgstr "Módulos de Perl"
+
+#: ../../source/about.rst:35
+msgid ""
+"In order to take advantage of all of the functionalities of Koha, you will "
+"need to keep your Perl modules up to date. The **Perl modules** tab will "
+"show you all of the modules required by Koha, the version you have installed "
+"and whether you need to upgrade certain modules."
+msgstr ""
+"Con el fin de aprovechar todas las funcionalidades de Koha, usted necesitará "
+"mantener sus módulos de Perl actualizados. La pestaña **Módulos de Perl** le "
+"mostrará todos los módulos requeridos por Koha, la versión instalada y si se "
+"tiene que actualizar algún módulo."
+
+#: ../../source/about.rst:40
+msgid "|image1066|"
+msgstr "|image1066|"
+
+#: ../../source/about.rst:42
+msgid ""
+"Items listed in bold are required by Koha, items highlighted in red are "
+"missing completely and items highlighted in yellow simply need to be "
+"upgraded."
+msgstr ""
+"Los ítems señalados en negrita son obligatorios en Koha, los ítems en rojo "
+"están faltantes y los ítems resaltados en amarillo simplemente necesitan ser "
+"actualizados."
+
+#: ../../source/about.rst:49
+msgid "System information"
+msgstr "Información del sistema"
+
+#: ../../source/about.rst:51
+msgid ""
+"This tab will provide you with warnings if you are using system preferences "
+"that have since been deprecated or system preferences that you have set "
+"without other required preferences"
+msgstr ""
+"Esta pestaña le proporcionará advertencias si utiliza las preferencias del "
+"sistema que ya han quedado en desuso o preferencias del sistema que ha "
+"establecido sin otras preferencias requeridas"
+
+#: ../../source/about.rst:55
+msgid "|image1067|"
+msgstr "|image1067|"

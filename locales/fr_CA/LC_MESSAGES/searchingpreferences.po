@@ -1,0 +1,1484 @@
+# French translations for Koha Manual package.
+# Copyright (C) 2020, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-03-01 20:19-0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Pootle-Path: /fr_CA/manual22.11/searchingpreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/searchingpreferences.rst:6
+msgid "Searching"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Searching"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:14
+msgid "Did you mean / Spell checking"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:19
+msgid "LibrisKey"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:21
+msgid ""
+"Asks: Swedish service for spellchecking. LIBRIS spellchecking API key \\_\\_"
+"\\_"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:23
+#: ../../source/searchingpreferences.rst:38
+#: ../../source/searchingpreferences.rst:67
+#: ../../source/searchingpreferences.rst:91
+#: ../../source/searchingpreferences.rst:115
+#: ../../source/searchingpreferences.rst:139
+#: ../../source/searchingpreferences.rst:169
+#: ../../source/searchingpreferences.rst:202
+#: ../../source/searchingpreferences.rst:236
+#: ../../source/searchingpreferences.rst:273
+#: ../../source/searchingpreferences.rst:299
+#: ../../source/searchingpreferences.rst:330
+#: ../../source/searchingpreferences.rst:365
+#: ../../source/searchingpreferences.rst:394
+#: ../../source/searchingpreferences.rst:424
+#: ../../source/searchingpreferences.rst:471
+#: ../../source/searchingpreferences.rst:499
+#: ../../source/searchingpreferences.rst:531
+#: ../../source/searchingpreferences.rst:547
+#: ../../source/searchingpreferences.rst:568
+#: ../../source/searchingpreferences.rst:589
+#: ../../source/searchingpreferences.rst:607
+#: ../../source/searchingpreferences.rst:622
+#: ../../source/searchingpreferences.rst:645
+#: ../../source/searchingpreferences.rst:666
+#: ../../source/searchingpreferences.rst:693
+#: ../../source/searchingpreferences.rst:741
+#: ../../source/searchingpreferences.rst:761
+#: ../../source/searchingpreferences.rst:787
+#: ../../source/searchingpreferences.rst:813
+#: ../../source/searchingpreferences.rst:859
+#: ../../source/searchingpreferences.rst:921
+#: ../../source/searchingpreferences.rst:940
+#: ../../source/searchingpreferences.rst:963
+#: ../../source/searchingpreferences.rst:1008
+#: ../../source/searchingpreferences.rst:1031
+#: ../../source/searchingpreferences.rst:1057
+#: ../../source/searchingpreferences.rst:1080
+msgid "Description:"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:25
+msgid "Use this system preference to enable the LIBRIS spellchecking service."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:27
+msgid "You can obtain you API key at http://api.libris.kb.se/bibspell"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:32
+msgid "LibrisURL"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:34
+msgid "Asks: LIBRIS base URL \\_\\_\\_"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:36
+msgid "Default: http://api.libris.kb.se/bibspell/"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:40
+msgid ""
+"This system preference is used to set the base URL for the LIBRIS "
+"spellchecking service API"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:43
+msgid ""
+"The default value should be the right one. Make sure you only change it if "
+"you are sure it needs to be changed"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:49
+msgid "Features"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:54
+msgid "BrowseResultSelection"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:56
+msgid ""
+"Asks: \\_\\_\\_ browsing search results from the bibliographic record detail "
+"page in staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:59
+msgid "Default: Disable"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:61
+#: ../../source/searchingpreferences.rst:81
+#: ../../source/searchingpreferences.rst:109
+#: ../../source/searchingpreferences.rst:133
+#: ../../source/searchingpreferences.rst:163
+#: ../../source/searchingpreferences.rst:196
+#: ../../source/searchingpreferences.rst:228
+#: ../../source/searchingpreferences.rst:267
+#: ../../source/searchingpreferences.rst:293
+#: ../../source/searchingpreferences.rst:318
+#: ../../source/searchingpreferences.rst:353
+#: ../../source/searchingpreferences.rst:388
+#: ../../source/searchingpreferences.rst:418
+#: ../../source/searchingpreferences.rst:443
+#: ../../source/searchingpreferences.rst:493
+#: ../../source/searchingpreferences.rst:523
+#: ../../source/searchingpreferences.rst:583
+#: ../../source/searchingpreferences.rst:687
+#: ../../source/searchingpreferences.rst:713
+#: ../../source/searchingpreferences.rst:781
+#: ../../source/searchingpreferences.rst:807
+#: ../../source/searchingpreferences.rst:851
+#: ../../source/searchingpreferences.rst:874
+#: ../../source/searchingpreferences.rst:896
+#: ../../source/searchingpreferences.rst:1002
+#: ../../source/searchingpreferences.rst:1025
+#: ../../source/searchingpreferences.rst:1051
+#: ../../source/searchingpreferences.rst:1074
+msgid "Values:"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:63
+#: ../../source/searchingpreferences.rst:83
+#: ../../source/searchingpreferences.rst:295
+msgid "Disable"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:65
+#: ../../source/searchingpreferences.rst:85
+#: ../../source/searchingpreferences.rst:297
+msgid "Enable"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:69
+msgid ""
+"Enabling this system preference makes a button appear in the staff "
+"interface :ref:`search results page<search-results-label>` to browse the "
+"selected records."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:75
+msgid "ElasticsearchCrossFields"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:77
+msgid "Asks: \\_\\_\\_ the cross\\_fields option for Elasticsearch searches."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:79
+#: ../../source/searchingpreferences.rst:291
+msgid "Default: Enable"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:89
+msgid "The cross\\_fields option is supported in Elasticsearch 6.X and above."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:93
+msgid ""
+"This system preference controls whether or not Elasticsearch's cross"
+"\\_fields option is enabled. As this option only works with ES6 and above, "
+"this system preference should be disabled if using an older version."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:97
+msgid ""
+"Visit https://www.elastic.co/guide/en/elasticsearch/reference/current/query-"
+"dsl-multi-match-query.html#type-cross-fields for more information on this "
+"option."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:103
+msgid "EnableSearchHistory"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:105
+msgid "Asks: \\_\\_\\_ patron search history in the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:107
+msgid "Default: Don't keep"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:111
+msgid "Don't keep"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:113
+msgid "Keep"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:117
+msgid ""
+"This system preference controls whether the staff interface keeps :ref:"
+"`search history<search-history-label>` for logged in users. :ref:`Search "
+"history<search-history-label>` will be accessible under the link to your "
+"account at the top right of the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:122
+msgid "|searchhistory|"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:127
+msgid "IncludeSeeFromInSearches"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:129
+msgid ""
+"Asks: \\_\\_\\_ *see from* (non-preferred form) headings in bibliographic "
+"searches."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:131
+msgid "Default: Don't include"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:135
+#: ../../source/searchingpreferences.rst:355
+msgid "Don't include"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:137
+#: ../../source/searchingpreferences.rst:360
+msgid "Include"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:141
+msgid ""
+"When this system preference is set to 'include', the search engine indexer "
+"will insert *see from* headings from authority records into bibliographic "
+"records when indexing, so that a search on an obsolete term will turn up "
+"relevant records. For example when you search for cookery (the old term) you "
+"get titles with the heading of cooking (the new term)."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:149
+msgid ""
+"You will need to reindex your bibliographic database when changing this "
+"system preference."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:155
+msgid "QueryAutoTruncate"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:157
+msgid ""
+"Asks: Perform wildcard searching (where, for example, Har would match Harry "
+"and harp) \\_\\_\\_ (The \\* character would be used like so: Har\\* or "
+"\\*logging.)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:161
+msgid "Default: automatically"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:165
+msgid "automatically"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:167
+msgid "only if \\* is added"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:171
+msgid ""
+"This setting allows for searches to be automatically truncated or for "
+"additional characters to be added to the end of a search string. When set to "
+"\"automatically\" the search string automatically ends with a wildcard "
+"function. For example, a search for the word \"invent\" with auto truncation "
+"enabled will also retrieve results for inventor, invention, inventory, etc."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:178
+msgid ""
+"If you don't want this to happen automatically you can still be perform "
+"wildcard searches manually by adding an asterisk (\\*). Typing \"invent\\*\" "
+"even with auto truncation disabled will retrieve the same inventor, "
+"invention, inventory results."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:183
+msgid ""
+"Auto truncation bypasses the necessity to type long search strings in their "
+"entirety, but can return a lot of undesired results."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:189
+msgid "QueryFuzzy"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:191
+msgid ""
+"Asks: \\_\\_\\_ to match similarly spelled words in a search (for example, a "
+"search for *flang* would also match *flange* and *fang*)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:194
+#: ../../source/searchingpreferences.rst:265
+msgid "Default: Try"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:198
+#: ../../source/searchingpreferences.rst:269
+msgid "Don't try"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:200
+#: ../../source/searchingpreferences.rst:271
+msgid "Try"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:204
+msgid ""
+"This system preference enables \"fuzzy\" searching, in which the search "
+"engine returns results that are similar to, but not exactly matching, the "
+"word or words entered by the user. This system preference enables the search "
+"function to compensate for slightly misspelled names or phrases."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:211
+msgid "This does not work if ICU is enabled in your system."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:215
+msgid ""
+"This system preference only works with Zebra. When using Elasticsearch, a "
+"fuzzy search can be performed by adding a tilde (~) directly after the term. "
+"For example, flang~."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:222
+msgid "QueryRegexEscapeOptions"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:224
+msgid "Asks: \\_\\_\\_ regular expressions within strings."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:226
+msgid "Default: Escape"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:230
+msgid "Don't escape"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:232
+msgid "Escape"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:234
+msgid "Unescaped escaped"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:238
+msgid ""
+"If 'Escape' is selected occurrences of '/'' in search terms will be "
+"automatically escaped, and regular expressions interpreted as regular "
+"strings. In other words, regular expressions are disabled and search terms "
+"are search as-is (for example, 'an essential grammar / William Z. Shetter')."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:244
+msgid ""
+"If 'Unescape escaped' is selected this will allow writing regular "
+"expressions '\\/like this\\/'' while '/this/', 'or/this' will be escaped and "
+"interpreted as regular strings. In other words, use this option if you want "
+"to be able to use regular expressions in your search queries."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:249
+msgid ""
+"If 'Don't escape' is selected, the default behavior of the Elasticsearch "
+"search engine will be left unaltered. Several characters will be interpreted "
+"as being part of a regular expression, such as the forward slash (/)."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:255
+msgid ""
+"This system preference is used with Elasticsearch only. If you use Zebra as "
+"your :ref:`SearchEngine <SearchEngine-label>`, it will not change anything."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:261
+msgid "QueryStemming"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:263
+msgid "Asks: \\_\\_\\_ to match words of the same base in a search"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:275
+msgid ""
+"This system preference enables word stemming. Stemming allows the search "
+"function to return multiple versions of the same word, as well as related "
+"terms (i.e., both fish and fishing would be returned)."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:281
+msgid ""
+"This system preference is used with Zebra only. Elasticsearch does stemming "
+"searches automatically."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:287
+msgid "QueryWeightFields"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:289
+msgid "Asks: \\_\\_\\_ ranking of search results by relevance"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:301
+msgid ""
+"This system preference is used to enable or disable the sorting of search "
+"results by relevance."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:306
+msgid "This system preference is used with Zebra only."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:311
+msgid "TraceCompleteSubfields"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:313
+msgid ""
+"Asks: \\_\\_\\_ subject tracings in the OPAC and staff interface to search "
+"only for complete-subfield matches."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:316
+msgid "Default: Force"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:320
+msgid "Don't force"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:322
+msgid ""
+"Searches for subject keywords (example: opac-search.pl?q=su:World%20Wide"
+"%20Web)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:325
+msgid "Force"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:327
+msgid ""
+"Searches for complete subject fields (example: opac-search.pl?q=su,complete-"
+"subfield:World%20Wide%20Web)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:332
+msgid ""
+"When TraceCompleteSubfields is set to 'force', clicking on links in non-"
+"authority controlled subject tracings will only find other records where the "
+"entire subfields match. Leaving it at \"don't force\" does a keyword search "
+"of the subject indexes."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:339
+#: ../../source/searchingpreferences.rst:375
+msgid ""
+"This system preference assumes that XSLT stylesheets are used, as set in "
+"the :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` or :ref:"
+"`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` system preferences."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:346
+msgid "TraceSubjectSubdivisions"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:348
+msgid ""
+"Asks: \\_\\_\\_ subdivisions for searches generated by clicking on subject "
+"tracings."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:351
+msgid "Default: Include"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:357
+msgid ""
+"Searches for subject keywords (example: opac-search.pl?q=su,complete-"
+"subfield:%22Web%20sites%22)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:362
+msgid ""
+"Searches for complete subject fields (example: opac-search.pl?q=(su,complete-"
+"subfield:%22Web%20sites%22)%20and%20(su,complete-subfield:%22Design.%22))"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:367
+msgid ""
+"When TraceSubjectSubdivisions is set to 'Include', if you click on a subject "
+"with subdivisions (subfields other than 'a') they will be searched along "
+"with the subject heading (subfield 'a'). To have only the subject heading "
+"(subfield 'a') searched, set this system preference to \"Don't include.\""
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:382
+msgid "UseICUStyleQuotes"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:384
+msgid "Asks: \\_\\_\\_ ICU style quotes ({}) when tracing subjects."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:386
+msgid "Default: Don't use"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:390
+msgid "Don't use"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:392
+msgid "Use"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:396
+msgid ""
+"This system preference lets you decide which style of quotes to use when "
+"tracing subjects."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:399
+msgid "If set to \"Don't use\", the regular double quotes (\"\") will be used"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:401
+msgid "If set to \"Use\", the quotes will be replaced by curly brackets ({})"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:406
+msgid "Results display"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:411
+msgid "BiblioItemtypeInfo"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:413
+msgid ""
+"Asks: \\_\\_\\_ Koha record-level itemtype info on detail and result pages "
+"in the OPAC and staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:416
+#: ../../source/searchingpreferences.rst:491
+#: ../../source/searchingpreferences.rst:685
+#: ../../source/searchingpreferences.rst:779
+msgid "Default: Don't show"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:420
+#: ../../source/searchingpreferences.rst:495
+#: ../../source/searchingpreferences.rst:689
+#: ../../source/searchingpreferences.rst:783
+msgid "Don't show"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:422
+#: ../../source/searchingpreferences.rst:497
+#: ../../source/searchingpreferences.rst:691
+#: ../../source/searchingpreferences.rst:785
+msgid "Show"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:426
+msgid ""
+"If enabled, the icons for the record item type (942$c) will be displayed on "
+"the record detail and search result pages in both the OPAC and staff "
+"interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:429
+msgid ""
+"This information also displays if the :ref:`item-level\\_itypes <item-"
+"level_itypes-label>` system preference is set to bibliographic record."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:436
+msgid "defaultSortField and defaultSortOrder"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:438
+msgid ""
+"Asks: By default, sort search results in the staff interface by \\_\\_\\_, "
+"\\_\\_\\_"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:441
+msgid "Default: relevance (defaultSortField), descending (defaultSortOrder)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:445
+msgid "defaultSortField"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:447
+#: ../../source/searchingpreferences.rst:717
+msgid "date added"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:449
+#: ../../source/searchingpreferences.rst:719
+msgid "author"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:451
+#: ../../source/searchingpreferences.rst:721
+msgid "call number"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:453
+#: ../../source/searchingpreferences.rst:723
+msgid "total number of checkouts"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:455
+#: ../../source/searchingpreferences.rst:725
+msgid "date of publication"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:457
+#: ../../source/searchingpreferences.rst:727
+msgid "relevance"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:459
+#: ../../source/searchingpreferences.rst:729
+msgid "title"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:461
+msgid "defaultSortOrder"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:463
+#: ../../source/searchingpreferences.rst:733
+msgid "ascending"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:465
+#: ../../source/searchingpreferences.rst:735
+msgid "from A to Z"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:467
+#: ../../source/searchingpreferences.rst:737
+msgid "descending"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:469
+#: ../../source/searchingpreferences.rst:739
+msgid "from Z to A"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:473
+msgid ""
+"These preferences set the default sort field and sort order for searches in "
+"the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:476
+msgid ""
+"Regardless of this setting, the other sort options are still available in "
+"the :ref:`advanced search form<advanced-search-sort-label>` and the :ref:"
+"`search results page<search-results-actions-labels>`."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:480
+#: ../../source/searchingpreferences.rst:748
+#: ../../source/searchingpreferences.rst:983
+#: ../../source/searchingpreferences.rst:1038
+#: ../../source/searchingpreferences.rst:1087
+msgid "See also:"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:482
+msgid ""
+":ref:`OPACdefaultSortField and OPACdefaultSortOrder<opacdefaultsortfield-and-"
+"opacdefaultsortorder-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:487
+msgid "displayFacetCount"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:489
+msgid "Asks: \\_\\_\\_ facet counts."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:501
+msgid ""
+"This system preference lets you decide if you show how many times a :ref:"
+"`facet<search-results-facets-label>` is used in your search results in the "
+"OPAC and the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:505
+msgid "|searchresults-facets|"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:507
+msgid ""
+"The relevance of these numbers highly depends on the value of the :ref:"
+"`maxRecordsForFacets <maxRecordsForFacets-label>` preference."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:510
+msgid ""
+"Showing these numbers can potentially affect the performance of your "
+"searching, so test your system with different values for this preference to "
+"see what works best."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:517
+msgid "DisplayLibraryFacets"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:519
+msgid "Asks: Show facets for \\_\\_\\_"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:521
+msgid "Default: holding library"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:525
+msgid "both home and holding library"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:527
+#: ../../source/searchingpreferences.rst:855
+msgid "holding library"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:529
+#: ../../source/searchingpreferences.rst:857
+msgid "home library"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:533
+msgid ""
+"This system preference controls the 'libraries' facet that displays on the :"
+"ref:`search results page<search-results-facets-label>` in the staff "
+"interface and the OPAC. The value selected here will determine which "
+"libraries show in the facets when a search is run."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:541
+msgid "FacetLabelTruncationLength"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:543
+msgid ""
+"Asks: Truncate facets length to \\_\\_\\_ characters, in OPAC/staff "
+"interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:545
+#: ../../source/searchingpreferences.rst:566
+#: ../../source/searchingpreferences.rst:605
+#: ../../source/searchingpreferences.rst:620
+#: ../../source/searchingpreferences.rst:643
+#: ../../source/searchingpreferences.rst:664
+#: ../../source/searchingpreferences.rst:759
+msgid "Default: 20"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:549
+msgid ""
+"In the OPAC and the staff interface, facets are cut off at 20 characters by "
+"default. Depending on the layout this may be too many or too few letters. "
+"This system preference lets you decide what number is best for your "
+"library's design."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:556
+msgid ""
+"This preference only works with Zebra. When using ElasticSearch, facets "
+"cannot be truncated, they will be displayed in full."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:562
+msgid "FacetMaxCount"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:564
+msgid "Asks: Show up \\_\\_\\_ to facets for each category."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:570
+msgid ""
+"This system preference allows you to control how many possible limits show "
+"under each heading (Author, Series, Topics, etc) in the :ref:`facets<search-"
+"results-facets-label>` in the staff interface and OPAC."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:577
+msgid "FacetOrder"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:579
+msgid "Asks: Sort facets \\_\\_\\_ for each category."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:581
+msgid "Default: alphabetically"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:585
+msgid "alphabetically"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:587
+msgid "by usage count"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:591
+msgid ""
+"This preference allows you to control the order of facets in each category "
+"(Authors, Series, Topics, etc.)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:594
+msgid ""
+"By default, facets are ordered alphabetically. But it is possible to order "
+"them by the one with the most occurrences to the one with the least "
+"occurrences."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:601
+msgid "maxItemsInSearchResults"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:603
+msgid ""
+"Asks: Show up to \\_\\_\\_ items per bibliographic record in the search "
+"results."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:609
+msgid ""
+"This system preference will let you set how many items are displayed for "
+"each record in the :ref:`search results<search-results-label>` in the staff "
+"interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:616
+msgid "maxRecordsForFacets"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:618
+msgid "Asks: Build facets based on \\_\\_\\_ records from the search results."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:624
+msgid ""
+"By default, Koha only bases :ref:`facets<search-results-facets-label>` on "
+"the first twenty :ref:`search results<search-results-label>`. This system "
+"preference lets you tell Koha to base the facet descriptions and numbers on "
+"any number of search results returned."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:631
+msgid ""
+"The higher this number the longer it will take for your search results to "
+"return, so test with various different values to find the best balance "
+"according to your resources."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:638
+msgid "MaxSearchResultsItemsPerRecordStatusCheck"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:640
+msgid ""
+"Asks: For records with many items, only check the availability status for "
+"the first \\_\\_\\_ items."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:647
+msgid ""
+"Availability statuses may show incorrectly in :ref:`search results<search-"
+"results-label>` if a record has more items than the limit set."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:653
+msgid "Statuses will display correctly in the record details."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:655
+msgid "Leave empty for no limit."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:660
+msgid "numSearchResults"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:662
+msgid ""
+"Asks: By default, show \\_\\_\\_ results per page in the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:668
+msgid ""
+"This system preference allows you to choose the default number of results "
+"per page in :ref:`search results<search-results-label>` in the staff "
+"interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:672
+msgid ""
+"If you want users to be able to change that number, enable the :ref:"
+"`numSearchResultsDropdown <numSearchResultsDropdown-label>` system "
+"preference."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:675
+msgid ""
+"Use :ref:`OPACnumSearchResults <OPACnumSearchResults-label>` to define the "
+"default number of results per page in the OPAC."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:681
+msgid "numSearchResultsDropdown"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:683
+msgid ""
+"Asks: \\_\\_\\_ results per page dropdown on staff interface search results."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:695
+msgid ""
+"If set to 'Show' this system preference will make a drop down menu appear in "
+"the :ref:`search results<search-results-label>` allowing the user to choose "
+"how many results they want to see per page."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:699
+msgid ""
+"Use :ref:`numSearchResults <numSearchResults-label>` to determine what is "
+"the default value."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:701
+msgid ""
+"Use :ref:`OPACnumSearchResultsDropdown <OPACnumSearchResultsDropdown-label>` "
+"to define if the dropdown appears in the OPAC."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:707
+msgid "OPACdefaultSortField and OPACdefaultSortOrder"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:709
+msgid ""
+"Asks: By default, sort search results in the OPAC by \\_\\_\\_, \\_\\_\\_"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:711
+msgid ""
+"Default: relevance (OPACdefaultSortField), descending (OPACdefaultSortOrder)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:715
+msgid "OPACdefaultSortField"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:731
+msgid "OPACdefaultSortOrder"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:743
+msgid ""
+"These system preferences set the default sort field and sort order for "
+"searches on the OPAC. Regardless of your choice, the other sort options are "
+"still available in the drop down list on the advanced search page."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:750
+msgid ""
+":ref:`defaultSortField and defaultSortOrder<defaultsortfield-and-"
+"defaultsortorder-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:755
+msgid "OPACnumSearchResults"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:757
+msgid "Asks: By default, show \\_\\_\\_ results per page in the OPAC."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:763
+msgid ""
+"This system preference allows you to choose the default number of results "
+"per page in search results in the OPAC."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:766
+msgid ""
+"If you want users to be able to change that number, enable the :ref:"
+"`OPACnumSearchResultsDropdown <OPACnumSearchResultsDropdown-label>` system "
+"preference."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:769
+msgid ""
+"Use :ref:`numSearchResults <numSearchResults-label>` to define the default "
+"number of results per page in the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:775
+msgid "OPACnumSearchResultsDropdown"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:777
+msgid "Asks: \\_\\_\\_ results per page dropdown on OPAC search results."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:789
+msgid ""
+"If set to 'Show' this system preference will make a drop down menu appear in "
+"the search results allowing the user to choose how many results they want to "
+"see per page."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:793
+msgid ""
+"Use :ref:`OPACnumSearchResults <OPACnumSearchResults-label>` to determine "
+"what is the default value."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:795
+msgid ""
+"Use :ref:`numSearchResultsDropdown <numSearchResultsDropdown-label>` to "
+"define if the dropdown appears in the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:801
+msgid "PassItemMarcToXSLT"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:803
+msgid "Asks: \\_\\_\\_ make item MARC tags available to XSLT stylesheets."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:805
+msgid "Default: Don't"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:809
+msgid "Don't"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:811
+msgid "Do"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:815
+msgid ""
+"This system preference determines whether or not the item fields are passed "
+"to the XSLT stylesheets for display."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:818
+msgid "Enable only if using custom XSLT stylesheets that display the items."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:820
+msgid ""
+"If using default XSLT stylesheets, items are not displayed using these "
+"stylesheets but through different methods (holdings table), so it is not "
+"necessary to make these fields available to the XSLT stylesheets."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:824
+msgid "Use the following system preferences for custom stylesheets:"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:826
+msgid ":ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:828
+msgid ":ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:830
+msgid ":ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:832
+msgid ":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:834
+msgid ":ref:`XSLTListsDisplay <XSLTListsDisplay-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:836
+msgid ":ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:838
+msgid ""
+"If this system preference is disabled, records are displayed faster when "
+"using the default XSLT stylesheets."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:844
+msgid "SearchLimitLibrary"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:846
+msgid ""
+"Asks: When limiting search results with a library or library group, limit by "
+"the item's \\_\\_\\_."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:849
+msgid "Default: home library"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:853
+msgid "home library and holding library"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:861
+msgid ""
+"This system preference lets you decide which library is used when :ref:"
+"`limiting by library<advanced-search-location-availability-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:867
+msgid "SearchWithISBNVariations"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:869
+msgid ""
+"Asks: When searching on the ISBN index, \\_\\_\\_ on all variations of the "
+"ISBN."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:872
+#: ../../source/searchingpreferences.rst:894
+msgid "Default: don't search"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:876
+#: ../../source/searchingpreferences.rst:898
+msgid "don't search"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:878
+#: ../../source/searchingpreferences.rst:900
+msgid "search"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:880
+#: ../../source/searchingpreferences.rst:902
+msgid "Descriptions:"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:882
+msgid ""
+"With this system preference set to search you'll be able to search for ISBNs "
+"even if there are dashes or spaces in the field. So if you search for "
+"9781843345855 but the ISBN was cataloged as 978-1843345855 you'll still be "
+"able to find it if this system preference is set to 'search'."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:890
+msgid "SearchWithISSNVariations"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:892
+msgid ""
+"Asks: When searching on the ISSN index, \\_\\_\\_ on all variations of the "
+"ISSN."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:904
+msgid ""
+"If this system preference is set to 'search' you'll be able to search for "
+"ISSNs without the hyphen. For example, searching for 12345678 will find "
+"records that have the ISSN 1234-5678."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:908
+msgid ""
+"This system preference currently works in the :ref:`advanced search "
+"<advanced-searching-label>`, when using the ISSN index, and in the :ref:"
+"`orders advanced search in acquisitions <searching-orders-label>`."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:915
+msgid "UNIMARCAuthorsFacetsSeparator"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:917
+msgid ""
+"Asks: Use the following text as separator for UNIMARC authors facets \\_\\_"
+"\\_"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:919
+msgid "Default: , (comma, space)"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:923
+msgid ""
+"When using UNIMARC, the default separator for authors' last and first names "
+"in the :ref:`facets<search-results-facets-label>` is a comma followed by a "
+"space."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:930
+msgid "Search form"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:935
+msgid "AdvancedSearchLanguages"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:937
+msgid ""
+"Asks: Limit the languages listed in the advanced search drop-down to the \\_"
+"\\_\\_ ISO 639-2 language codes (separate values with \\| or ,)."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:942
+msgid ""
+"This system preference will allow you to decide which languages show in the "
+"drop down menu on the :ref:`advanced search page<advanced-search-date-lang-"
+"limits-label>` in the OPAC and the staff interface."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:947
+msgid ""
+"If this preference is left blank, all languages will show. To limit the "
+"languages that are shown enter their `ISO 639-2 language codes <http://www."
+"loc.gov/standards/iso639-2/php/code_list.php>`__ separated by comma ( , ) or "
+"pipe ( \\| ). For example to limit listing to French and Italian, enter ita"
+"\\|fre."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:956
+msgid "AdvancedSearchTypes"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:958
+msgid ""
+"Asks: Show tabs in the staff interface advanced search for limiting searches "
+"on the \\_\\_\\_ fields."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:961
+msgid "Default: itemtypes"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:965
+msgid ""
+"On the advanced search page in the staff interface, you can choose to allow "
+"filters on one or all of the following: item types (itemtypes), collection "
+"codes (ccode) and shelving location (loc)."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:969
+msgid "|advancedsearch-itypetabs|"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:971
+msgid ""
+"Separate multiple values with a pipe (\\|). For example, enter itemtypes\\|"
+"loc to allow to limit searches on item type and shelving location."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:974
+msgid ""
+"The order in which the options are entered in the system preference is the "
+"order in which the tabs will appear. The first option in the system "
+"preference is the selected tab."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:978
+msgid "If left empty, \"itemtypes\" is used."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:980
+msgid ""
+"Values within the search type are OR'ed together, while each different "
+"search type is AND'ed together in the query limits."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:985
+msgid ":ref:`OpacAdvancedSearchTypes <OpacAdvancedSearchTypes-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:995
+msgid "expandedSearchOption"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:997
+msgid ""
+"Asks: By default, \\_\\_\\_ \"More options\" on the OPAC and staff interface "
+"advanced search pages."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1000
+msgid "Default: don't show"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1004
+msgid "don't show"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1006
+msgid "show"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1010
+msgid ""
+"This system preference lets you decide if the 'More options' search options "
+"(such as :ref:`date and language limits<advanced-search-date-lang-limits-"
+"label>`) are displayed by default of if the user has to click 'More options' "
+"to access them."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1018
+msgid "IntranetNumbersPreferPhrase"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1020
+msgid ""
+"Asks: By default, \\_\\_\\_ the operator \"phr\" in the callnumber and "
+"standard number staff interface searches."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1023
+#: ../../source/searchingpreferences.rst:1072
+msgid "Default: don't use"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1027
+#: ../../source/searchingpreferences.rst:1076
+msgid "don't use"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1029
+#: ../../source/searchingpreferences.rst:1078
+msgid "use"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1033
+msgid ""
+"When searching by call number and standard number (biblionumber) in the "
+"staff interface, you can choose to force the search to be a phrase search by "
+"setting this preference to 'use'. This will allow for more accurate results "
+"over doing a general keyword field search."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1040
+msgid ":ref:`OPACNumbersPreferPhrase <OPACNumbersPreferPhrase-label>`"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1045
+msgid "LoadSearchHistoryToTheFirstLoggedUser"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1047
+msgid ""
+"Asks: \\_\\_\\_ search history of the unlogged user to the next patron "
+"logging in."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1049
+msgid "Default: Add"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1053
+msgid "Don't add"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1055
+msgid "Add"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1059
+msgid ""
+"In the OPAC, if a patron is not logged in, the searches they do will not be "
+"added to their search history. This system preference determines if the "
+"searches done while not logged in are added to the search history of the "
+"next patron who logs in."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1067
+msgid "OPACNumbersPreferPhrase"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1069
+msgid ""
+"Asks: By default, \\_\\_\\_ the operator \"phr\" in the callnumber and "
+"standard number OPAC searches"
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1082
+msgid ""
+"When searching by call number and standard number (biblionumber) in the OPAC "
+"you can choose to force the search to be a phrase search by setting this "
+"preference to 'use'. This will allow for more accurate results over doing a "
+"general keyword field search."
+msgstr ""
+
+#: ../../source/searchingpreferences.rst:1089
+msgid ":ref:`IntranetNumbersPreferPhrase <IntranetNumbersPreferPhrase-label>`"
+msgstr ""
+
+#~ msgid "|image1197|"
+#~ msgstr "|image1197|"
+
+#~ msgid "|image107|"
+#~ msgstr "|image107|"
+
+#~ msgid "|image108|"
+#~ msgstr "|image108|"

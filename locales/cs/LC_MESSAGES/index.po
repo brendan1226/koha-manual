@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: compendium-cs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:48-0300\n"
+"POT-Creation-Date: 2021-05-25 17:20-0300\n"
+"PO-Revision-Date: 2021-05-25 20:24-0300\n"
 "Language-Team: Koha Translation Team \n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -12,15 +12,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: ../../source/index.rst:3
-#, fuzzy
-msgid "Koha 18.05 Manual (en)"
-msgstr "Koha 17.11 Manuál (cs)"
-
-#: ../../source/index.rst
-msgid "Author"
-msgstr "Autor"
+msgid "Koha |release| Manual (en)"
+msgstr "Manuál na Koha |release| (cs)"
 
 #: ../../source/index.rst:5
-#, fuzzy
-msgid "The Koha Community"
-msgstr "Nicole C. Engard & The Koha Community"
+msgid "Author: The Koha Community"
+msgstr "Author: Česká komunita Koha"

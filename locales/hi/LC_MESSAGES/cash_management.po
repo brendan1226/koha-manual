@@ -1,0 +1,275 @@
+# Compendium of hi.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-21 09:07+0000\n"
+"Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /hi/manual22.11/cash_management.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1692608834.485727\n"
+
+#: ../../source/cash_management.rst:6
+msgid "Point of sale"
+msgstr "बिक्री केन्द्र"
+
+#: ../../source/cash_management.rst:8
+msgid ""
+"Point of sale is a module designed for selling items to people who are not "
+"registered at the library or to make sales that do not need to be linked to "
+"a patron account."
+msgstr ""
+"पॉइंट ऑफ़ सेल एक ऐसा मॉड्यूल है जो उन लोगों को आइटम बेचने के लिए डिज़ाइन किया गया है जो "
+"लाइब्रेरी में पंजीकृत नहीं हैं या बिक्री करने के लिए जिन्हें संरक्षक खाते से लिंक करने की आवश्यकता "
+"नहीं है।"
+
+#: ../../source/cash_management.rst:12
+msgid ""
+"For example, you can sell used books or promotional items. These items can "
+"be sold to anyone and you don't need to link the sale to a particular patron."
+msgstr ""
+"उदाहरण के लिए, आप उपयोग की गई पुस्तकें या प्रचारक आइटम बेच सकते हैं। इन वस्तुओं को किसी "
+"को भी बेचा जा सकता है और आपको बिक्री को किसी विशेष संरक्षक से जोड़ने की आवश्यकता नहीं है।"
+
+#: ../../source/cash_management.rst:15
+msgid ""
+"For invoices that need to be linked to a patron's account (like a lost item "
+"or new card fee), use :ref:`manual invoicing <creating-manual-invoices-"
+"label>`."
+msgstr ""
+"ऐसे चालान के लिए जिन्हें संरक्षक के खाते से जोड़ा जाना चाहिए (जैसे खोई हुई वस्तु या नया कार्ड "
+"शुल्क), का उपयोग करें :ref:`मैनुअल चालान <creating-manual-invoices-label>`."
+
+#: ../../source/cash_management.rst:18
+msgid "*Get there:* More > Point of sale"
+msgstr "*वहाँ जाओ:* अधिक> बिक्री का बिंदु"
+
+#: ../../source/cash_management.rst:23
+msgid "Setup"
+msgstr "सेटअप"
+
+#: ../../source/cash_management.rst:25
+msgid ""
+"To enable the point of sale module, you must turn on the :ref:"
+"`EnablePointOfSale <EnablePointOfSale-label>` system preference."
+msgstr ""
+"बिक्री मॉड्यूल के बिंदु को सक्षम करने के लिए, आपको :ref:`EnablePointOfSale "
+"<EnablePointOfSale-label>` सिस्टम वरीयता को चालू करना होगा।"
+
+#: ../../source/cash_management.rst:28
+msgid ""
+"If it's not already done, you must also enable the :ref:`UseCashRegisters "
+"<UseCashRegisters-label>` system preference."
+msgstr ""
+"यदि यह पहले से नहीं किया गया है, तो आपको :ref:`UseCashRegisters "
+"<UseCashRegisters-label>` सिस्टम वरीयता को भी सक्षम करना होगा।"
+
+#: ../../source/cash_management.rst:31
+msgid ""
+"Make sure you :ref:`configure your cash registers <cashregisters-label>` in "
+"the administration module."
+msgstr ""
+"सुनिश्चित करें कि आप :ref:`प्रशासन मॉड्यूल में अपने कैश रजिस्टर <cashregisters-label>` "
+"को कॉन्फ़िगर करें।"
+
+#: ../../source/cash_management.rst:34
+msgid ""
+"Finally, you must add items that you will be selling in the :ref:`debit "
+"types <debit-types-label>` section of the administration module."
+msgstr ""
+"अंत में, आपको उन वस्तुओं को जोड़ना होगा जिन्हें आप :ref:`डेबिट प्रकार <debit-types-"
+"label>` प्रशासन मॉड्यूल के अनुभाग में बेच रहे हैं।"
+
+#: ../../source/cash_management.rst:40
+msgid "Making a sale"
+msgstr "बिक्री करना"
+
+#: ../../source/cash_management.rst:42
+msgid ""
+"When you first go in the point of sale module, the left side will show all "
+"the items for sale. These are :ref:`debit types <debit-types-label>` that "
+"were marked as 'Can be sold'."
+msgstr ""
+"जब आप पहली बार बिक्री मॉड्यूल के बिंदु पर जाते हैं, तो बाईं ओर बिक्री के लिए सभी आइटम "
+"दिखाए जाएंगे। ये :ref:डेबिट प्रकार<debit-types-label>` कि 'के रूप में बेचा जा सकता है' "
+"चिह्नित किया गया।"
+
+#: ../../source/cash_management.rst:46
+msgid "**Note**"
+msgstr "**नोट**"
+
+#: ../../source/cash_management.rst:48
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: invoices)."
+msgstr ""
+"आप इस तालिका के स्तंभों को :ref:`'तालिका सेटिंग'<column-settings-label>` व्यवस्थापन "
+"मॉड्यूल के अनुभाग (तालिका आईडी: चालान) को अनुकूलित कर सकते हैं।"
+
+#: ../../source/cash_management.rst:52
+msgid "On the right side is the current sale."
+msgstr "दाईं ओर वर्तमान बिक्री है।"
+
+#: ../../source/cash_management.rst:54
+msgid "|image1497|"
+msgstr "|image1497|"
+
+#: ../../source/cash_management.rst:56
+msgid "Click on the 'Add' button next to the items to add to the current sale."
+msgstr "वर्तमान बिक्री में जोड़ने के लिए आइटम के आगे स्थित 'जोड़ें' बटन पर क्लिक करें।"
+
+#: ../../source/cash_management.rst:58
+msgid ""
+"If you need to change the cost or the quantity, click on the amount on the "
+"right side and it will become an input box where you can enter the correct "
+"amount."
+msgstr ""
+"यदि आपको लागत या मात्रा को बदलने की आवश्यकता है, तो दाईं ओर की राशि पर क्लिक करें और "
+"यह एक इनपुट बॉक्स बन जाएगा जहां आप सही राशि दर्ज कर सकते हैं।"
+
+#: ../../source/cash_management.rst:62
+msgid "|image1459|"
+msgstr "|image1459|"
+
+#~ msgid "Cash management"
+#~ msgstr "नगदी प्रबंधन"
+
+#~ msgid ""
+#~ "Koha includes a number of options for dealing with monetary transactions "
+#~ "and actions to allow for fine grained tracking of these processes for "
+#~ "audit and analytic processes."
+#~ msgstr ""
+#~ "कोहा में मौद्रिक लेनदेन और कार्यों से निपटने के लिए कई विकल्प शामिल हैं जो लेखापरीक्षा "
+#~ "और विश्लेषणात्मक प्रक्रियाओं के लिए इन प्रक्रियाओं के ठीक दाने वाले ट्रैकिंग की अनुमति देते "
+#~ "हैं।"
+
+#~ msgid "Cash registers"
+#~ msgstr "नगदी रजिस्टर"
+
+#~ msgid ""
+#~ "Cash registers can be used to track transactions to a specific location "
+#~ "in your library. This can be especially helpful for detailing where cash "
+#~ "has been taken for payments and then when this cash is subsequently "
+#~ "removed and taken to the bank."
+#~ msgstr ""
+#~ "कैश रजिस्टर का उपयोग आपकी लाइब्रेरी में किसी विशिष्ट स्थान पर लेनदेन को ट्रैक करने के "
+#~ "लिए किया जा सकता है। यह उन विवरणों के लिए विशेष रूप से उपयोगी हो सकता है जहां "
+#~ "भुगतान के लिए नकद लिया गया है और फिर जब बाद में इस नकदी को हटा दिया जाता है और "
+#~ "बैंक में ले जाया जाता है।"
+
+#~ msgid ""
+#~ "To enable the use of cash registers, you must turn on the :ref:"
+#~ "`UseCashRegisters` system preference."
+#~ msgstr ""
+#~ "कैश रजिस्टर के उपयोग को सक्षम करने के लिए, आपको :ref:`UseCashRegisters` सिस्टम "
+#~ "वरीयता को चालू करना होगा।"
+
+#~ msgid ""
+#~ "You can then configure cash registers for your library from the :ref:"
+#~ "`cash registers <cashregisters-label>` page in the administration module."
+#~ msgstr ""
+#~ "फिर आप अपने पुस्तकालय के लिए कैश रजिस्टर को :ref:`कैश रजिस्टर <cashregisters-"
+#~ "label>` पृष्ठ से प्रशासन मॉड्यूल में कॉन्फ़िगर कर सकते हैं।"
+
+#~ msgid "Library details"
+#~ msgstr "लाइब्रेरी विवरण"
+
+#~ msgid "*Get there:* Home > Tools > Cashup registers"
+#~ msgstr "*वहाँ जाओ:* होम> उपकरण> कैशअप रजिस्टर"
+
+#~ msgid ""
+#~ "A summary of transaction amounts associated to a libraries cash registers "
+#~ "can be found under the 'Cashup registers' tool. The summary will list "
+#~ "registers associated with your logged in branch alongside information "
+#~ "about how much money should be found in each register, what is available "
+#~ "to take to the bank and a breakdown of income vs outgoings."
+#~ msgstr ""
+#~ "लाइब्रेरी कैश रजिस्टर से जुड़ी लेन-देन राशियों का सारांश 'कैशअप रजिस्टर' टूल के तहत पाया "
+#~ "जा सकता है। सारांश, आपके लॉग इन ब्रांच के साथ जुड़े रजिस्टरों को सूचीबद्ध करेगा, जिसमें "
+#~ "इस बात की जानकारी होगी कि प्रत्येक रजिस्टर में कितना पैसा होना चाहिए, बैंक को लेने के "
+#~ "लिए क्या उपलब्ध है और आय बनाम आउटगोइंग का टूटना।"
+
+#~ msgid ""
+#~ "*Note:* You can also access this page from the left hand menu available "
+#~ "on the :ref:`Point of sale <point-of-sale-label>` page when that module "
+#~ "is enabled."
+#~ msgstr ""
+#~ "*नोट:* आप इस पृष्ठ को पर उपलब्ध बाएं हाथ के मेनू से भी एक्सेस कर सकते हैं :ref:`पॉइंट "
+#~ "ऑफ़ सेल <point-of-sale-label> पेज जब उस मॉड्यूल को सक्षम किया जाता है।"
+
+#~ msgid "Register details"
+#~ msgstr "विवरण दर्ज करें"
+
+#~ msgid "*Get there:* Home > Tools > Cashup registers > Register name"
+#~ msgstr "*वहां पहुंचें:* होम> टूल्स > कैशअप रजिस्टर> रजिस्टर नाम"
+
+#~ msgid ""
+#~ "A list of all transactions to have taken place at a register is available "
+#~ "by clicking on the cash register name from the :ref:`library details "
+#~ "<cash-management-library-details-label>` page."
+#~ msgstr ""
+#~ "एक रजिस्टर पर होने वाले सभी लेनदेन की एक सूची :ref:`पुस्तकालय विवरण <cash-"
+#~ "management-library-details-label>` पृष्ठ से नकद रजिस्टर नाम पर क्लिक करके उपलब्ध "
+#~ "है।"
+
+#~ msgid ""
+#~ "If you have the correct permissions, you can re-print receipts, issue "
+#~ "refunds and record :ref:`cashups <cash-management-register-cashup-label>` "
+#~ "from this page."
+#~ msgstr ""
+#~ "यदि आपके पास सही अनुमति है, तो आप रसीदें फिर से प्रिंट कर सकते हैं, रिफंड और रिकॉर्ड "
+#~ "जारी कर सकते हैं: इस पृष्ठ से :ref:`कैशअप <cash-management-register-cashup-"
+#~ "label>`।"
+
+#~ msgid "Cashup"
+#~ msgstr "कैशअप"
+
+#~ msgid ""
+#~ "The action of 'cashing up' can be recorded against a cash register from "
+#~ "both the :ref:`library details <cash-management-library-details-label>` "
+#~ "and :ref:`register details <cash-management-register-details-label>` "
+#~ "pages."
+#~ msgstr ""
+#~ "'कैश अप' की कार्रवाई को :ref:`लाइब्रेरी विवरण <cash-management-library-"
+#~ "details-label>` और :ref:`रजिस्टर विवरण <cash-management-register-details-"
+#~ "label>> `पृष्ठ।"
+
+#~ msgid ""
+#~ "Clicking the `Record cashup` button will simply record the date and time "
+#~ "that the action has taken place and is intended to allow the regular "
+#~ "record of when money is collected from the cash register and taken to the "
+#~ "bank."
+#~ msgstr ""
+#~ "`रिकॉर्ड कैशअप` बटन पर क्लिक करने से बस उस दिनांक और समय को रिकॉर्ड किया जा सकेगा "
+#~ "जो कार्रवाई की गई है और यह इरादा है कि जब कैश रजिस्टर से पैसे एकत्र किए जाएं और बैंक "
+#~ "में ले जाए जाएं, तो नियमित रिकॉर्ड की अनुमति दें।"
+
+#~ msgid ""
+#~ "Both of the above pages utilize the cashup record to limit the display of "
+#~ "transactions/summaries to only pertinent information, since the last "
+#~ "cashup."
+#~ msgstr ""
+#~ "उपरोक्त दोनों पृष्ठ पिछले कैशअप के बाद से केवल प्रासंगिक जानकारी के लिए लेनदेन/सारांश के "
+#~ "प्रदर्शन को सीमित करने के लिए कैशअप रिकॉर्ड का उपयोग करते हैं।"
+
+#~ msgid ""
+#~ "Once a cashup has taken place, a summary of the transactions taken during "
+#~ "that cashup period is available for display, and printing, via the "
+#~ "`Summary` link found next to the last cashup date on the register details "
+#~ "page."
+#~ msgstr ""
+#~ "एक बार कैशअप हो जाने के बाद, रजिस्टर विवरण पृष्ठ पर अंतिम कैशअप तिथि के बगल में पाए "
+#~ "गए 'सारांश' लिंक के माध्यम से, उस कैशअप अवधि के दौरान किए गए लेनदेन का सारांश "
+#~ "प्रदर्शन, और मुद्रण के लिए उपलब्ध है।"
+
+#~ msgid "|image1515|"
+#~ msgstr "|image1515|"

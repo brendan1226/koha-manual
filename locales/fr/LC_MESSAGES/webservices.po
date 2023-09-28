@@ -1,25 +1,39 @@
 # Compendium of fr.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-fr\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:50-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-07-25 14:52+0000\n"
+"Last-Translator: ManuB. <e.betemps@ville-caluire.fr>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr/manual22.11/webservices.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1690296754.614357\n"
 
-#: ../../source/webservices.rst:4
-msgid "Web Services"
+#: ../../source/webservices.rst:6
+#, fuzzy
+msgid "Web services"
 msgstr "Services Web"
 
-#: ../../source/webservices.rst:9
+#: ../../source/webservices.rst:8
+msgid ""
+"Koha provides a number of APIs allowing access to it's data and functions."
+msgstr ""
+"Koha fournit un certain nombre d'API donnant l'accès à ses données et "
+"fonctions."
+
+#: ../../source/webservices.rst:13
 msgid "OAI-PMH"
 msgstr "OAI-PMH"
 
-#: ../../source/webservices.rst:11
+#: ../../source/webservices.rst:15
 msgid ""
 "For the Open Archives Initiative-Protocol for Metadata Harvesting (OAI-PMH) "
 "there are two groups of 'participants': Data Providers and Service "
@@ -44,13 +58,13 @@ msgstr ""
 "données; les services sont plutôt basés sur les données moissonnées via OAI-"
 "PMH."
 
-#: ../../source/webservices.rst:22
+#: ../../source/webservices.rst:26
+#, fuzzy
 msgid ""
 "Koha at present can only act as a Data Provider. It can not harvest from "
 "other repositories. The biggest stumbling block to having Koha harvest from "
 "other repositories is that MARC is the only metadata format that Koha "
-"indexes natively. Visit http://www.oaforum.org/tutorial/english/page3.htm "
-"for diagrams of how OAI-PMH works."
+"indexes natively."
 msgstr ""
 "Actuellement, Koha ne peut agir que comme fournisseur de données. Il ne peut "
 "pas moissonner d'autres entrpôts. Le principal obstacle que rencontre Koha "
@@ -58,58 +72,43 @@ msgstr ""
 "format nativement indexé par Koha. Visitez http://www.oaforum.org/tutorial/"
 "english/page3.htm pour voir des diagrammes sur le fonctionnement d'OAI-PMH."
 
-#: ../../source/webservices.rst:29
+#: ../../source/webservices.rst:31
+msgid ""
+"By default Koha won't include item information in OAI-PMH result sets, but "
+"they can be added by using the include_items option in the a configuration "
+"file linked from :ref:`OAI-PMH:ConfFile <oai-pmh-conffile-label>`."
+msgstr ""
+"Par défaut, Koha n'inclut pas de données de l'exemplaire dans les sets OAI-"
+"PMH, mais elles peuvent être ajoutées en utilisant l'option include_items "
+"dans le fichier de configuration paramétré dans :ref:`OAI-PMH:ConfFile <oai-"
+"pmh-conffile-label>`."
+
+#: ../../source/webservices.rst:35
 msgid "Learn more about OAI-PMH at: http://www.openarchives.org/pmh/"
 msgstr ""
 "Apprenez-en davantage à propos du OAI-PMH à l'adresse suivante : http://www."
 "openarchives.org/pmh/"
 
-#: ../../source/webservices.rst:31
+#: ../../source/webservices.rst:37
 msgid ""
-"To enable OAI-PMH in Koha edit the :ref:`OAI-PMH` preference. Once enabled "
-"you can visit http://YOURKOHACATALOG/cgi-bin/koha/oai.pl to see your file."
+"To enable OAI-PMH in Koha edit the :ref:`OAI-PMH <oai-pmh-pref-label>` "
+"preference. Once enabled you can visit http://YOURKOHACATALOG/cgi-bin/koha/"
+"oai.pl to see your file."
 msgstr ""
-"Poura activer OAI-PMH dans Koha, modifiez la préférence système :ref:`OAI-"
-"PMH`. Une fois que vous l'avez activée, allez sur http://YOURKOHACATALOG/cgi-"
-"bin/koha/oai.pl pour voir votre fichier."
+"Pour activer OAI-PMH dans Koha, modifiez la préférence système :ref:`OAI-PMH "
+"<oai-pmh-pref-label>`. Une fois que vous l'avez activée, allez sur "
+"http://YOURKOHACATALOG/cgi-bin/koha/oai.pl pour voir votre fichier."
 
-#: ../../source/webservices.rst:38
-msgid "Sample OAI Conf File"
+#: ../../source/webservices.rst:44
+#, fuzzy
+msgid "Sample OAI conf file"
 msgstr "Échantillon de Fichier de Configuration OAI"
 
-#: ../../source/webservices.rst:64
-msgid "REST services"
-msgstr "Services REST"
-
-#: ../../source/webservices.rst:66
-msgid ""
-"Koha can now be requested by REST http requests. BibLibre wrotes an external "
-"module to adds more possibilities than ILS-DI can provide.There is no "
-"authentication process, but authorized ips are listed in the config file. "
-"Services have been tested in 3.10, 3.12 and 3.14 koha versions. You can find "
-"more information about it into README file and opac/rest.pl documentation on "
-"http://git.biblibre.com. If you want to add features, send us a patch at dev"
-"\\_patches AT biblibre DOT com."
-msgstr ""
-"Koha peut maintenant recevoir des requêtes http REST. BibLibre a créé un "
-"module externe pour bénéficier de plus de possibilités qu'avec ILS-DI. Il "
-"n'y a pas de processus d'authentification mais les IPs autorisées sont "
-"listées dans le fichier de configuration. Ces services REST ont été testés "
-"dans les versions 3.10, 3.12 et 3.14. Vous pouvez trouver plus "
-"d'informations dans le fichier README et dans la documentation opac/rest.pl "
-"sur http://git.biblibre.com. Si vous voulez ajouter des fonctionnalités, "
-"envoyez un patch à dev\\_patches AT biblibre DOT com."
-
-#: ../../source/webservices.rst:74
-msgid "Services provided in 1.4 version are:"
-msgstr "Les services fournis dans la version 1.4 sont:"
-
-#: ../../source/webservices.rst:104
-#, fuzzy
+#: ../../source/webservices.rst:68
 msgid "SRU server"
-msgstr "Ajouter un serveur SRU"
+msgstr "Serveur SRU"
 
-#: ../../source/webservices.rst:106
+#: ../../source/webservices.rst:70
 msgid ""
 "Koha implements the Search/Retrieve via URL (SRU) protocol. More information "
 "about the protocol itself can be found at http://www.loc.gov/standards/sru/. "
@@ -119,43 +118,44 @@ msgstr ""
 "Vous pouvez trouver plus d'informations à propos du protocole sur  http://"
 "www.loc.gov/standards/sru/. La version implémentée est la version 1.1."
 
-#: ../../source/webservices.rst:114
+#: ../../source/webservices.rst:78
 msgid "Explain"
 msgstr "Explications"
 
-#: ../../source/webservices.rst:116
+#: ../../source/webservices.rst:80
 msgid ""
 "If you want to have information about the implementation of SRU on a given "
 "server, you should have access to the Explain file using a request to the "
-"server without any parameter. Like <http://myserver.com:9999/biblios/>. The "
+"server without any parameter. Like http://myserver.com:9999/biblios/. The "
 "response from the server is an XML file that should look like the following "
 "and will give you information about the default settings of the SRU server."
 msgstr ""
 "Si vous souhaitez avoir plus d'informations à propos de l'implémentation du "
 "SRU sur un serveur spécifique, allez sur le fichier Explain en envoyant une "
-"requête au serveur sans aucun paramètre. Par exemple <http://myserver."
-"com:9999/biblios/>. La réponse du serveur est un fichier XML qui devrait "
+"requête au serveur sans aucun paramètre. Par exemple http://myserver."
+"com:9999/biblios/. La réponse du serveur est un fichier XML qui devrait "
 "ressembler à ce qui suit, et vous donnera des informations concernant les "
 "paramètres par défaut du serveur SRU."
 
-#: ../../source/webservices.rst:185
+#: ../../source/webservices.rst:148
 msgid "Search"
 msgstr "Rechercher"
 
-#: ../../source/webservices.rst:187
+#: ../../source/webservices.rst:150
 msgid ""
 "This url : http://myserver.com:9999/biblios?"
 "version=1.1&operation=searchRetrieve&query=reefs is composed of the "
 "following elements:"
 msgstr ""
-"Cette URL : http://myserver.com:9999/biblios?version=1.1&amp;"
-"operation=searchRetrieve&amp;query=reefs est composé des éléments suivants :"
+"Cette URL : http://myserver.com:9999/biblios?"
+"version=1.1&operation=searchRetrieve&query=reefs est composé des éléments "
+"suivants :"
 
-#: ../../source/webservices.rst:191
+#: ../../source/webservices.rst:154
 msgid "base url of the SRU server : http://myserver.com:9999/biblios?"
 msgstr "base url du serveur SRU : http://myserver.com:9999/biblios?"
 
-#: ../../source/webservices.rst:193
+#: ../../source/webservices.rst:156
 msgid ""
 "search part with the 3 required parameters : version, operation and query. "
 "The parameters within the search part should be of the key=value form, and "
@@ -165,7 +165,7 @@ msgstr ""
 "requête. Les paramètres à l'intérieur de la partie recherche devront être de "
 "la forme clé=valeur, et peuvent être combinés avec le caractère &."
 
-#: ../../source/webservices.rst:197
+#: ../../source/webservices.rst:160
 msgid ""
 "One can add optional parameters to the query, for instance maximumRecords "
 "indicating the maximum number of records to be returned by the server. So "
@@ -179,22 +179,12 @@ msgstr ""
 "version=1.1&operation=searchRetrieve&query=reefs&maximumRecords=5 obtiendra "
 "seulement les 5 premiers résultats du serveur."
 
-#: ../../source/webservices.rst:203
-msgid ""
-"http://www.loc.gov/standards/sru/sru1-1archive/search-retrieve-operation."
-"html gives more details about the search operations and in particular the "
-"list of optional parameters for searching."
-msgstr ""
-"http://www.loc.gov/standards/sru/sru1-1archive/search-retrieve-operation."
-"html donne plus de détails concernant les opérations de recherche et en "
-"particulier la liste des paramètres optionnels pour la recherche."
-
-#: ../../source/webservices.rst:207
+#: ../../source/webservices.rst:166
 msgid "The \"operation\" key can take two values: scan or searchRetrieve."
 msgstr ""
 "La clé \"opération\" peut prendre deux valeurs: scan ou searchRetrieve."
 
-#: ../../source/webservices.rst:209
+#: ../../source/webservices.rst:168
 msgid ""
 "If operation=searchRetrieve, then the search key should be query. As in : "
 "operation=searchRetrieve&query=reefs"
@@ -202,7 +192,7 @@ msgstr ""
 "Si operation=searchRetrieve, alors la clé de recherche devra être la "
 "requête. Comme dans : operation=searchRetrieve&query=reefs"
 
-#: ../../source/webservices.rst:212
+#: ../../source/webservices.rst:171
 msgid ""
 "If operation=scan, then the search key should be scanClause. As in : "
 "operation=scan&scanClause=reefs"
@@ -210,7 +200,7 @@ msgstr ""
 "Si operation=scan, alors la clé de recherche devra être scanClause. Comme "
 "dans : operation=scan&scanClause=reefs"
 
-#: ../../source/webservices.rst:215
+#: ../../source/webservices.rst:174
 msgid ""
 "etc/zebradb/biblios/etc/bib1.att defines Zebra/3950 indexes that exist on "
 "your system. For instance you'll see that we have indexes for Subject and "
@@ -220,7 +210,7 @@ msgstr ""
 "dans votre système. Par exemple, vous verrez que nous avons des index pour "
 "Sujet et pour Titre: att 21 Subject and att 4 Title respectivement."
 
-#: ../../source/webservices.rst:219
+#: ../../source/webservices.rst:178
 msgid ""
 "In the pqf.properties file located under etc/zebradb/pqf.properties I see "
 "that an access point already uses my Subject index (index.dc.subject = 1=21) "
@@ -248,13 +238,13 @@ msgstr ""
 "peux maintenant construire ma requête comme dans une barre de recherche, en "
 "la précédant de la clé \"query\": query=Subject=récifs and Title=corail "
 "recherche \"récifs\" dans le sujet et \"corail\" dans le titre. L'url "
-"entière serait http://myserver.com:9999/biblios?version=1.1&amp;"
-"operation=searchRetrieve&amp;query=Subject=récifs and Title=corail Si je "
-"veux limiter le résultat à 5 notices, je peux faire http://myserver.com:9999/"
-"biblios?version=1.1&amp;operation=searchRetrieve&amp;query=Subject=récifs "
-"and Title=corail&amp;maximumRecords=5"
+"entière serait http://myserver.com:9999/biblios?"
+"version=1.1&operation=searchRetrieve&query=Subject=récifs and Title=corail "
+"Si je veux limiter le résultat à 5 notices, je peux faire http://myserver."
+"com:9999/biblios?version=1.1&operation=searchRetrieve&query=Subject=récifs "
+"and Title=corail&maximumRecords=5"
 
-#: ../../source/webservices.rst:235
+#: ../../source/webservices.rst:194
 msgid ""
 "I can also play with truncate, relations, etc. Those are also defined in my "
 "pqf.properties file. I can see for instance the position properties defined "
@@ -264,21 +254,21 @@ msgstr ""
 "définies dans mon fichier pqf.properties. Je peux voir par exemple les "
 "propriétés de position définies comme:"
 
-#: ../../source/webservices.rst:247
+#: ../../source/webservices.rst:205
 msgid ""
 "So as an example if I want \"coral\" to be at the beginning of the title, I "
 "can do this query : http://myserver.com:9999/biblios?"
 "version=1.1&operation=searchRetrieve&query=Title=coral first"
 msgstr ""
 "Par exemple, si je veux que \"corail\" soit au début du titre, je peux faire "
-"cette requête : http://myserver.com:9999/biblios?version=1.1&amp;"
-"operation=searchRetrieve&amp;query=Title=corail first"
+"cette requête : http://myserver.com:9999/biblios?"
+"version=1.1&operation=searchRetrieve&query=Title=corail first"
 
-#: ../../source/webservices.rst:255
+#: ../../source/webservices.rst:213
 msgid "Retrieve"
 msgstr "Récupérer"
 
-#: ../../source/webservices.rst:257
+#: ../../source/webservices.rst:215
 msgid ""
 "My search for http://univ\\_lyon3.biblibre.com:9999/biblios?"
 "version=1.1&operation=searchRetrieve&query=coral reefs&maximumRecords=1 "
@@ -288,25 +278,40 @@ msgstr ""
 "version=1.1&operation=searchRetrieve&query=coral reefs&maximumRecords=1 "
 "récupère seulement une notice. La réponse ressemble à ceci:"
 
-#: ../../source/webservices.rst:328
-#, fuzzy
-msgid "JSON reports services"
-msgstr "Web Services"
+#: ../../source/webservices.rst:286
+msgid "ILS-DI"
+msgstr "ILS-DI"
 
-#: ../../source/webservices.rst:330
+#: ../../source/webservices.rst:288
+msgid ""
+"As of writing, the self documenting ILS-DI is the most complete interface "
+"and after it has been enabled as described in the :ref:`ILS-DI system "
+"preferences <webservices-ils-di-system-preferences-label>` section. The "
+"documentation should be available at https://YOURKOHACATALOG/cgi-bin/koha/"
+"ilsdi.pl"
+msgstr ""
+"Au moment où s'écrivent ces lignes, l'ILS-DI auto-documentée est l'interface "
+"la plus complète et, après son activation, décrite dans la section :ref:`"
+"Préférences sytème ILS-DI <webservices-ils-di-system-preferences-label>', la "
+"documentation devrait être disponible sur https://YOURKOHACATALOG/cgi-"
+"bin/koha/ilsdi.pl"
+
+#: ../../source/webservices.rst:297
+msgid "JSON reports services"
+msgstr "Web services JSON"
+
+#: ../../source/webservices.rst:299
 #, fuzzy
 msgid ""
 "Koha implements a JSON reports service for every report saved using the :ref:"
-"`Guided Reports Wizard <guided-report-wizard-label>` or :ref:`Report from "
+"`Guided reports wizard <guided-report-wizard-label>` or :ref:`Report from "
 "SQL <report-from-sql-label>` features."
 msgstr ""
-"Les données de Koha sont stockées dans une base de données MySQL, ce qui "
-"signifie que les bibliothécaires peuvent générer autant de rapports qu'ils "
-"le souhaitent en utilisant :ref:`l'Assistant de rapport <guided-report-"
-"wizard-label>` ou en écrivant directement leurs propres :ref:`requêtes SQL "
-"<report-from-sql-label>`."
+"Koha crée un web service JSON pour chaque rapport sauvegardé en passant par :"
+"ref:`l'Assistant de rapport <guided-report-wizard-label>` ou par :ref:`Créer "
+"à partir d'une requête SQL <report-from-sql-label>`."
 
-#: ../../source/webservices.rst:334
+#: ../../source/webservices.rst:303
 msgid ""
 "By default reports will be non-public and only accessible by authenticated "
 "users. If a report is explicitly set to *public* it will be accessible "
@@ -314,55 +319,233 @@ msgid ""
 "data can be shared safely not containing any patron information."
 msgstr ""
 
-#: ../../source/webservices.rst:339
-#, fuzzy
+#: ../../source/webservices.rst:308
 msgid "The reports can be accessed using the following URLs:"
-msgstr "On peut accéder aux indicateurs en utilisant la clé \"d'indicateur\"."
+msgstr "On peut accéder aux rapports en utilisant les URLs suivantes :"
 
-#: ../../source/webservices.rst:341
-#, fuzzy
+#: ../../source/webservices.rst:310
 msgid "Public reports"
-msgstr "Note publique"
+msgstr "Rapports publics"
 
-#: ../../source/webservices.rst:343
-#, fuzzy
+#: ../../source/webservices.rst:312
 msgid "OpacBaseURL/cgi-bin/koha/svc/report?id=REPORTID"
-msgstr "%s/cgi-bin/koha/svc/report?id=%s"
+msgstr "OpacBaseURL/cgi-bin/koha/svc/report?id=REPORTID"
 
-#: ../../source/webservices.rst:345
-#, fuzzy
+#: ../../source/webservices.rst:314
 msgid "Non-public reports"
-msgstr "Notes privées"
+msgstr "Rapports privés"
 
-#: ../../source/webservices.rst:347
-#, fuzzy
+#: ../../source/webservices.rst:316
 msgid "StaffBaseURL/cgi-bin/koha/svc/report?id=REPORTID"
-msgstr "%s/cgi-bin/koha/svc/report?id=%s"
+msgstr "StaffBaseURL/cgi-bin/koha/svc/report?id=REPORTID"
 
-#: ../../source/webservices.rst:349
-#, fuzzy
+#: ../../source/webservices.rst:318
 msgid "There are also some additional parameters available:"
-msgstr "Il n'y a pas de %s actuellement disponible."
+msgstr "Il existe également des paramètres complémentaires :"
 
-#: ../../source/webservices.rst:351
+#: ../../source/webservices.rst:320
 msgid ""
 "Instead of accessing the report by REPORTID you can also use the report's "
 "name:"
 msgstr ""
+"Au lieu d'accéder au rapport par son REPORTID, vous pouvez utiliser son nom :"
 
-#: ../../source/webservices.rst:354
-#, fuzzy
+#: ../../source/webservices.rst:323
 msgid ".../cgi-bin/koha/svc/report?name=REPORTNAME"
-msgstr "%s/cgi-bin/koha/svc/report?id=%s"
+msgstr ".../cgi-bin/koha/svc/report?name=REPORTNAME"
 
-#: ../../source/webservices.rst:356
+#: ../../source/webservices.rst:325
 msgid ""
 "For easier development there is also an option to generate an annotated "
 "output of the data. It will generate an array of hashes that include the "
 "field names as keys."
 msgstr ""
 
-#: ../../source/webservices.rst:360
-#, fuzzy
+#: ../../source/webservices.rst:329
 msgid ".../cgi-bin/koha/svc/report?name=REPORTNAME&annotated=1"
-msgstr "%s/cgi-bin/koha/svc/report?id=%s"
+msgstr ".../cgi-bin/koha/svc/report?name=REPORTNAME&annotated=1"
+
+#: ../../source/webservices.rst:334
+#, fuzzy
+msgid "Versioned RESTful API effort"
+msgstr "Effort de versionning des API RESTful"
+
+#: ../../source/webservices.rst:336
+msgid ""
+"There is an ongoing effort to converge the APIs above into a single "
+"versioned set of modern RESTful endpoints documented using the OpenAPI "
+"standard and available by default under https://YOURKOHACATALOG/api/v1/"
+msgstr ""
+
+#: ../../source/webservices.rst:343
+msgid "OAuth2 client credentials grant"
+msgstr ""
+
+#: ../../source/webservices.rst:345
+msgid ""
+"Koha supports the OAuth2 client credentials grant as a means to secure the "
+"API for using it from other systems to adhere to current industry standards. "
+"More information on the OAuth2 client credentials grant standard `can be "
+"found here <https://auth0.com/docs/api-auth/grant/client-credentials>`_."
+msgstr ""
+
+#: ../../source/webservices.rst:351
+msgid "API key management interface for patrons"
+msgstr ""
+
+#: ../../source/webservices.rst:353
+msgid ""
+"In order for API keys to be create for patrons, the system preference :ref:"
+"`RESTOAuth2ClientCredentials <restoauth2clientcredentials-label>` **must** "
+"be enabled for the option to appear in a patron record."
+msgstr ""
+"Afin que les clés API soient créées pour les adhérents, la préférence "
+"système :ref:`RESTOAuth2ClientCredentials <restoauth2clientcredentials-"
+"label>` **doit** être activée pour que l'option apparaisse dans la notice "
+"d'un adhérent."
+
+#: ../../source/webservices.rst:357
+msgid "Navigate to a patron record and select *More > Manage API keys*"
+msgstr ""
+
+#: ../../source/webservices.rst:359
+msgid "|image1336|"
+msgstr "|image1336|"
+
+#: ../../source/webservices.rst:361
+msgid ""
+"If no API keys exist for a patron there will be a message prompting to "
+"generate a client id/secret pair"
+msgstr ""
+
+#: ../../source/webservices.rst:364
+msgid "|image1337|"
+msgstr "|image1337|"
+
+#: ../../source/webservices.rst:366
+msgid "Enter a description for the client id/secret pair and click Save"
+msgstr ""
+
+#: ../../source/webservices.rst:368
+msgid "|image1338|"
+msgstr "|image1338|"
+
+#: ../../source/webservices.rst:370
+msgid ""
+"Koha will generate a client id/secret pair for use to connect to Koha from "
+"other third-party systems as an authenticated client"
+msgstr ""
+
+#: ../../source/webservices.rst:373
+msgid "|image1339|"
+msgstr "|image1339|"
+
+#: ../../source/webservices.rst:375
+msgid ""
+"Clicking the Revoke button next to an API credential pair will render the "
+"specific credential pair inactive until reactivated"
+msgstr ""
+
+#: ../../source/webservices.rst:381
+msgid "Barcode image generator"
+msgstr "Générateur d'image de code à barres"
+
+#: ../../source/webservices.rst:383
+msgid ""
+"Koha provides a barcode image generator on both the staff interface and the "
+"public interface. Both require a user to be logged in to use the service, to "
+"prevent abuse by third parties."
+msgstr ""
+"Koha propose un générateur d'image de code à barres sur les interfaces "
+"professionnelles et publiques. Chacune d'entre elles nécessite de "
+"s'identifier, pour éviter tout abus d'un tiers."
+
+#: ../../source/webservices.rst:386 ../../source/webservices.rst:408
+msgid "For example::"
+msgstr "Par exemple :"
+
+#: ../../source/webservices.rst:386
+msgid "/cgi-bin/koha/svc/barcode?barcode=123456789&type=UPCE"
+msgstr "/cgi-bin/koha/svc/barcode?barcode=123456789&type=UPCE"
+
+#: ../../source/webservices.rst:388
+msgid ""
+"The URL above will generate a barcode image for the barcode \"123456789\", "
+"using the UPCE barcode format."
+msgstr ""
+"L'URL ci-dessus va générer l'image d'un code à barres \"123456789\", en "
+"utilisant le format de code à barres UPCE."
+
+#: ../../source/webservices.rst:390
+msgid ""
+"The available barcode types are: * Code39 * UPCE * UPCA * QRcode * NW7 * "
+"Matrix2of5 * ITF * Industrial2of5 * IATA2of5 * EAN8 * EAN13 * COOP2of5"
+msgstr ""
+"Les différents types de code à barres disponibles sont : * Code39 * UPCE * "
+"UPCA * QRcode * NW7 * Matrix2of5 * ITF * Industrial2of5 * IATA2of5 * EAN8 * "
+"EAN13 * COOP2of5"
+
+#: ../../source/webservices.rst:404
+msgid "If no type is specified, Code39 will be used."
+msgstr "Si aucun type n'est spécifié, Code39 sera utilisé."
+
+#: ../../source/webservices.rst:406
+msgid ""
+"By default, the barcode image will contain the text of the barcode as well. "
+"If this is not desired, the parameter \"notext\" may be passed to supress "
+"this behavior."
+msgstr ""
+"Par défaut, l'image du code à barres contiendra aussi le texte du code à "
+"barres. Si ça n'est pas souhaité, le paramètre \"notext\" peut être utilisé "
+"pour éviter cela."
+
+#: ../../source/webservices.rst:412
+msgid ""
+"will generate a barcode image 123456789 without the text \"123456789\" below "
+"it."
+msgstr ""
+"génèrera l'image d'un code à barres 123456789 sans le texte \"123456789\" "
+"dessous."
+
+#: ../../source/webservices.rst:414
+msgid ""
+"This service can be used to embed barcode images into slips and notices "
+"printed from the browser, and to embed a patron cardnumber into the OPAC, "
+"among other possibilities."
+msgstr ""
+"Ce service peut être utilisé pour incorporer des images de codes à barres "
+"dans les tickets et notifications imprimés à partir du navigateur, ou "
+"incorporer le numéro de carte d'un adhérent à l'OPAC, entre autres choses."
+
+#~ msgid ""
+#~ "http://www.loc.gov/standards/sru/sru1-1archive/search-retrieve-operation."
+#~ "html gives more details about the search operations and in particular the "
+#~ "list of optional parameters for searching."
+#~ msgstr ""
+#~ "http://www.loc.gov/standards/sru/sru1-1archive/search-retrieve-operation."
+#~ "html donne plus de détails concernant les opérations de recherche et en "
+#~ "particulier la liste des paramètres optionnels pour la recherche."
+
+#~ msgid "REST services"
+#~ msgstr "Services REST"
+
+#~ msgid ""
+#~ "Koha can now be requested by REST http requests. BibLibre wrotes an "
+#~ "external module to adds more possibilities than ILS-DI can provide.There "
+#~ "is no authentication process, but authorized ips are listed in the config "
+#~ "file. Services have been tested in 3.10, 3.12 and 3.14 koha versions. You "
+#~ "can find more information about it into README file and opac/rest.pl "
+#~ "documentation on http://git.biblibre.com. If you want to add features, "
+#~ "send us a patch at dev\\_patches AT biblibre DOT com."
+#~ msgstr ""
+#~ "Koha peut maintenant recevoir des requêtes http REST. BibLibre a créé un "
+#~ "module externe pour bénéficier de plus de possibilités qu'avec ILS-DI. Il "
+#~ "n'y a pas de processus d'authentification mais les IPs autorisées sont "
+#~ "listées dans le fichier de configuration. Ces services REST ont été "
+#~ "testés dans les versions 3.10, 3.12 et 3.14. Vous pouvez trouver plus "
+#~ "d'informations dans le fichier README et dans la documentation opac/rest."
+#~ "pl sur http://git.biblibre.com. Si vous voulez ajouter des "
+#~ "fonctionnalités, envoyez un patch à dev\\_patches AT biblibre DOT com."
+
+#~ msgid "Services provided in 1.4 version are:"
+#~ msgstr "Les services fournis dans la version 1.4 sont:"

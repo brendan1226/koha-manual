@@ -1,0 +1,2090 @@
+# Compendium of hi.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2022-10-26 10:08+0000\n"
+"Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1666778902.861667\n"
+"X-Pootle-Path: /hi/manual22.11/patronspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/patronspreferences.rst:6
+msgid "Patrons"
+msgstr "संरक्षक"
+
+#: ../../source/patronspreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Patrons"
+msgstr "*वहां जाएं* अधिक> प्रशासन> वैश्विक सिस्टम प्राथमिकताएँ > संरक्षक"
+
+#: ../../source/patronspreferences.rst:13
+msgid "General"
+msgstr "जनरल"
+
+#: ../../source/patronspreferences.rst:18
+msgid "AllowPatronToControlAutoRenewal"
+msgstr "AllowPatronToControlAutoRenewal"
+
+#: ../../source/patronspreferences.rst:20
+msgid ""
+"Asks : \\_\\_\\_ to allow/disallow auto-renewal for account. If allowed a "
+"patron will be able to update their own account to allow/disallow auto-"
+"renewal."
+msgstr ""
+"पूछता है: \\_\\_\\_ खाते के लिए स्वत: नवीनीकरण की अनुमति/अस्वीकार करने के लिए। यदि "
+"अनुमति दी जाती है तो संरक्षक स्वतः-नवीनीकरण की अनुमति/अस्वीकार करने के लिए अपने स्वयं के "
+"खाते को अपडेट करने में सक्षम होगा।"
+
+#: ../../source/patronspreferences.rst:23
+msgid "Default: Allow only staff"
+msgstr "डिफ़ॉल्ट: केवल कर्मचारियों को अनुमति दें"
+
+#: ../../source/patronspreferences.rst:25
+#: ../../source/patronspreferences.rst:48
+#: ../../source/patronspreferences.rst:138
+#: ../../source/patronspreferences.rst:159
+#: ../../source/patronspreferences.rst:190
+#: ../../source/patronspreferences.rst:215
+#: ../../source/patronspreferences.rst:278
+#: ../../source/patronspreferences.rst:319
+#: ../../source/patronspreferences.rst:356
+#: ../../source/patronspreferences.rst:372
+#: ../../source/patronspreferences.rst:407
+#: ../../source/patronspreferences.rst:476
+#: ../../source/patronspreferences.rst:501
+#: ../../source/patronspreferences.rst:529
+#: ../../source/patronspreferences.rst:551
+#: ../../source/patronspreferences.rst:600
+#: ../../source/patronspreferences.rst:644
+#: ../../source/patronspreferences.rst:732
+#: ../../source/patronspreferences.rst:758
+#: ../../source/patronspreferences.rst:790
+#: ../../source/patronspreferences.rst:901
+#: ../../source/patronspreferences.rst:1000
+#: ../../source/patronspreferences.rst:1021
+#: ../../source/patronspreferences.rst:1044
+#: ../../source/patronspreferences.rst:1129
+#: ../../source/patronspreferences.rst:1208
+#: ../../source/patronspreferences.rst:1266
+msgid "Values:"
+msgstr "मानः"
+
+#: ../../source/patronspreferences.rst:27
+msgid "Allow only staff"
+msgstr "केवल कर्मचारियों को अनुमति दें"
+
+#: ../../source/patronspreferences.rst:29
+msgid "Allow patrons"
+msgstr "संरक्षकों को अनुमति दें"
+
+#: ../../source/patronspreferences.rst:31
+#: ../../source/patronspreferences.rst:58
+#: ../../source/patronspreferences.rst:96
+#: ../../source/patronspreferences.rst:120
+#: ../../source/patronspreferences.rst:144
+#: ../../source/patronspreferences.rst:170
+#: ../../source/patronspreferences.rst:238
+#: ../../source/patronspreferences.rst:260
+#: ../../source/patronspreferences.rst:284
+#: ../../source/patronspreferences.rst:304
+#: ../../source/patronspreferences.rst:341
+#: ../../source/patronspreferences.rst:378
+#: ../../source/patronspreferences.rst:413
+#: ../../source/patronspreferences.rst:430
+#: ../../source/patronspreferences.rst:452
+#: ../../source/patronspreferences.rst:482
+#: ../../source/patronspreferences.rst:513
+#: ../../source/patronspreferences.rst:537
+#: ../../source/patronspreferences.rst:568
+#: ../../source/patronspreferences.rst:611
+#: ../../source/patronspreferences.rst:650
+#: ../../source/patronspreferences.rst:672
+#: ../../source/patronspreferences.rst:715
+#: ../../source/patronspreferences.rst:738
+#: ../../source/patronspreferences.rst:764
+#: ../../source/patronspreferences.rst:799
+#: ../../source/patronspreferences.rst:817
+#: ../../source/patronspreferences.rst:849
+#: ../../source/patronspreferences.rst:867
+#: ../../source/patronspreferences.rst:885
+#: ../../source/patronspreferences.rst:931
+#: ../../source/patronspreferences.rst:950
+#: ../../source/patronspreferences.rst:968
+#: ../../source/patronspreferences.rst:1027
+#: ../../source/patronspreferences.rst:1050
+#: ../../source/patronspreferences.rst:1066
+#: ../../source/patronspreferences.rst:1106
+#: ../../source/patronspreferences.rst:1137
+#: ../../source/patronspreferences.rst:1178
+#: ../../source/patronspreferences.rst:1214
+#: ../../source/patronspreferences.rst:1233
+#: ../../source/patronspreferences.rst:1272
+msgid "Description:"
+msgstr "विवरण:"
+
+#: ../../source/patronspreferences.rst:33
+msgid ""
+"If set to 'Allow patrons', patrons will be able to enable or disable "
+"automatic renewals from :ref:`their online account on the OPAC <your-summary-"
+"label>`. Only items for which automatic renewal is enabled in the "
+"circulation rules will be affected."
+msgstr ""
+"यदि 'संरक्षकों को अनुमति दें' पर सेट किया जाता है, तो संरक्षक ओपेक <your-summary-"
+"label>` पर  :ref:`उनके ऑनलाइन खाते से स्वत: नवीनीकरण को सक्षम या अक्षम कर सकेंगे। केवल "
+"वे आइटम जिनके लिए सर्कुलेशन नियमों में स्वत: नवीनीकरण सक्षम है, प्रभावित होंगे।"
+
+#: ../../source/patronspreferences.rst:36
+msgid ""
+"In all cases, staff is able to change this in the :ref:`patron's account "
+"<add-a-new-patron-label>`."
+msgstr ""
+"सभी मामलों में, कर्मचारी इसमें परिवर्तन करने में सक्षम है :ref:`संरक्षक का खाता <add-a-new-"
+"patron-label>`."
+
+#: ../../source/patronspreferences.rst:41
+msgid "CheckPrevCheckout"
+msgstr "CheckPrevCheckout"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:43
+msgid ""
+"Asks: \\_\\_\\_ check borrower checkout history to see if the current item "
+"has been checked out before."
+msgstr ""
+"पूछता है: \\_\\_\\_ यह देखने के लिए कि क्या वर्तमान आइटम की जांच पहले की गई है, "
+"उधारकर्ता चेकआउट इतिहास की जांच करें."
+
+#: ../../source/patronspreferences.rst:46
+msgid "Default: Do not"
+msgstr "डिफ़ॉल्ट: नही हैं"
+
+#: ../../source/patronspreferences.rst:50
+#: ../../source/patronspreferences.rst:140
+#: ../../source/patronspreferences.rst:192
+#: ../../source/patronspreferences.rst:360
+#: ../../source/patronspreferences.rst:792
+#: ../../source/patronspreferences.rst:1002
+msgid "Do"
+msgstr "करें"
+
+#: ../../source/patronspreferences.rst:52
+msgid "Do not"
+msgstr "नहीं करें"
+
+#: ../../source/patronspreferences.rst:54
+msgid "Unless overridden by patron category, do"
+msgstr "जब तक संरक्षक श्रेणी द्वारा ओवरराइड नहीं किया जाता है, तब तक करें"
+
+#: ../../source/patronspreferences.rst:56
+msgid "Unless overridden by patron category, do not"
+msgstr "जब तक संरक्षक श्रेणी द्वारा अतिरंजित नहीं किया जाता है"
+
+#: ../../source/patronspreferences.rst:60
+msgid ""
+"When the value of this system preference is set to 'do', Koha will look at "
+"the patron's circulation history to see if they have checked this item out "
+"before. An alert will show up on the screen indicating that patron has "
+"indeed checked this item out. Staff will be prompted to allow the checkout "
+"to occur."
+msgstr ""
+"जब इस सिस्टम वरीयता का मान 'डू' पर सेट होता है, तो कोहा संरक्षक के संचलन इतिहास को "
+"देखेगा कि क्या उन्होंने इस आइटम को पहले चेक किया है। स्क्रीन पर एक अलर्ट दिखाएगा कि यह "
+"दर्शाता है कि संरक्षक ने वास्तव में इस आइटम की जाँच की है। स्टाफ को चेकआउट की अनुमति देने के "
+"लिए प्रेरित किया जाएगा।"
+
+#: ../../source/patronspreferences.rst:65
+msgid "|image1390|"
+msgstr "|image1390|"
+
+#: ../../source/patronspreferences.rst:67
+msgid ""
+"If the value is set to 'do not', Koha will not check the patron's "
+"circulation history."
+msgstr "यदि मान 'नहीं' पर सेट है, तो कोहा संरक्षक के संचलन के इतिहास की जांच नहीं करेगा।"
+
+#: ../../source/patronspreferences.rst:70
+msgid ""
+"When the value is set to 'Unless overridden by patron category, do', this "
+"will check the patron's circulation history unless the patron's :ref:"
+"`personal setting <add-a-new-patron-label>` or the :ref:`patron category "
+"setting <adding-a-patron-category-label>` specifically say not to."
+msgstr ""
+"जब मान 'अनियंत्रित ओवरराइड, डू' पर सेट होता है, तो यह संरक्षक के संचलन के इतिहास की "
+"जाँच करेगा जब तक कि संरक्षक का :ref:`व्यक्तिगत सेटिंग <add-a-new-patron-label>` या :"
+"ref:`संरक्षक श्रेणी सेटिंग <adding-a-patron-category-label>` विशेष रूप से नहीं कहना है।"
+
+#: ../../source/patronspreferences.rst:75
+msgid ""
+"Lastly, if the value is set to 'Unless overridden by patron category, do "
+"not', Koha will not check circulation history unless the patron's :ref:"
+"`personal setting <add-a-new-patron-label>` or the :ref:`patron category "
+"setting <adding-a-patron-category-label>` specifically say to check."
+msgstr ""
+"अंत में, यदि मान 'संरक्षक श्रेणी से अप्रभावित न होने' के लिए सेट है, तो कोहा संचलन के "
+"इतिहास की जाँच नहीं करेगा जब तक कि संरक्षक :ref:`व्यक्तिगत सेटिंग <add-a-new-patron-"
+"label>` या :ref:`संरक्षक श्रेणी सेटिंग <adding-a-patron-category-label>` विशेष रूप से "
+"जाँच करने के लिए कहते हैं।"
+
+#: ../../source/patronspreferences.rst:81
+#: ../../source/patronspreferences.rst:175
+#: ../../source/patronspreferences.rst:196
+#: ../../source/patronspreferences.rst:383
+#: ../../source/patronspreferences.rst:388
+#: ../../source/patronspreferences.rst:563
+#: ../../source/patronspreferences.rst:663
+#: ../../source/patronspreferences.rst:769
+#: ../../source/patronspreferences.rst:1164
+msgid "**Note**"
+msgstr "**नोट**"
+
+#: ../../source/patronspreferences.rst:83
+msgid ""
+"This system preference will not work for patrons that have chosen to "
+"anonymize their reading history."
+msgstr ""
+"यह सिस्टम वरीयता उन संरक्षकों के लिए काम नहीं करेगी जिन्होंने अपने पढ़ने के इतिहास को "
+"अनामित करना चुना है।"
+
+#: ../../source/patronspreferences.rst:89
+msgid "CheckPrevCheckoutDelay"
+msgstr "CheckPrevCheckoutDelay"
+
+#: ../../source/patronspreferences.rst:91
+msgid ""
+"Asks: Trigger a warning if the current item has been checked out no longer "
+"than \\_\\_\\_ days ago."
+msgstr ""
+"पूछता है: यदि वर्तमान आइटम को \\_\\_\\_ दिन पहले चेक आउट नहीं किया गया है तो एक "
+"चेतावनी ट्रिगर करें।"
+
+#: ../../source/patronspreferences.rst:94
+msgid "Default: 0"
+msgstr "डिफाल्ट: 0"
+
+#: ../../source/patronspreferences.rst:98
+#, fuzzy
+msgid ""
+"This system preference limits the behavior of :ref:`CheckPrevCheckout "
+"<CheckPrevCheckout-label>` to a number of days. If an item has been borrowed "
+"by a patron longer than the number of days, there will be no warning, as if "
+"the patron had never borrowed it."
+msgstr ""
+"यह सिस्टम वरीयता :ref:`CheckPrevCheckout` के व्यवहार को कई दिनों तक सीमित करती "
+"है। यदि कोई वस्तु किसी संरक्षक द्वारा दिनों की संख्या से अधिक समय तक उधार ली गई है, तो "
+"कोई चेतावनी नहीं होगी, जैसे कि संरक्षक ने इसे कभी उधार नहीं लिया था।"
+
+#: ../../source/patronspreferences.rst:103
+#, fuzzy
+msgid ""
+"Requires :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` to be enabled."
+msgstr "आवश्यक है :ref:`CheckPrevCheckout`को सक्षम किया जाना है।"
+
+#: ../../source/patronspreferences.rst:105
+msgid "There is no time limit if this is set to 0 or is empty."
+msgstr "यदि यह 0 पर सेट है या खाली है तो कोई समय सीमा नहीं है।"
+
+#: ../../source/patronspreferences.rst:110
+msgid "DefaultPatronSearchFields"
+msgstr "DefaultPatronSearchFields"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:112
+msgid ""
+"Asks: \\_\\_\\_ Comma separated list defining the default fields to be used "
+"during a patron search"
+msgstr ""
+"पूछता है: \\_\\_\\_ एक संरक्षक खोज के दौरान उपयोग किए जाने वाले डिफ़ॉल्ट फ़ील्ड को "
+"परिभाषित अल्पविराम से अलग सूची"
+
+#: ../../source/patronspreferences.rst:115
+msgid "Default: surname,firstname,othernames,cardnumber,userid"
+msgstr "डिफ़ॉल्ट: surname,firstname,othernames,cardnumber,userid"
+
+#: ../../source/patronspreferences.rst:117
+msgid ""
+"**Important** possible values can be found in the borrowers table of Koha's "
+"schema located at http://schema.koha-community.org/"
+msgstr ""
+"** महत्वपूर्ण ** संभावित मूल्य कोहा की स्कीमा की उधारकर्ता तालिका में पाया जा सकता है "
+"http://schema.koha-community.org/"
+
+#: ../../source/patronspreferences.rst:122
+msgid ""
+"This system preference enables you to define which fields are searched when "
+"you do a basic patron search."
+msgstr ""
+"यह सिस्टम वरीयता आपको परिभाषित करने में सक्षम करती है कि जब आप एक मूल संरक्षक खोज करते "
+"हैं तो कौन से फ़ील्ड खोजे जाते हैं।"
+
+#: ../../source/patronspreferences.rst:125
+msgid ""
+"These fields will also appear in the drop down menu in the patron search, so "
+"you can search only the specific field."
+msgstr ""
+"संरक्षक खोज में ये फ़ील्ड ड्रॉप डाउन मेनू में भी दिखाई देंगे, इसलिए आप केवल विशिष्ट फ़ील्ड खोज "
+"सकते हैं।"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:131
+msgid "EnableBorrowerFiles"
+msgstr "EnableBorrowerFiles"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:133
+msgid ""
+"Asks: \\_\\_\\_ enable the ability to upload and attach arbitrary files to a "
+"borrower record."
+msgstr ""
+"पूछता है: \\_\\_\\_ एक उधारकर्ता रिकॉर्ड को मनमाने ढंग से फाइल अपलोड करने और संलग्न "
+"करने की क्षमता सक्षम करें."
+
+#: ../../source/patronspreferences.rst:136
+#: ../../source/patronspreferences.rst:354
+#: ../../source/patronspreferences.rst:998
+msgid "Default: Don't"
+msgstr "डिफ़ॉल्ट: नही करेें "
+
+#: ../../source/patronspreferences.rst:142
+#: ../../source/patronspreferences.rst:194
+#: ../../source/patronspreferences.rst:358
+#: ../../source/patronspreferences.rst:797
+#: ../../source/patronspreferences.rst:1004
+msgid "Don't"
+msgstr "नही करना"
+
+#: ../../source/patronspreferences.rst:146
+msgid ""
+"When enabled this will add a 'Files' tab to the left of the patron detail "
+"page where you can view and upload files to the patron record."
+msgstr ""
+"सक्षम होने पर यह संरक्षक विवरण पृष्ठ के बाईं ओर एक 'फ़ाइलें' टैब जोड़ देगा, जहां आप संरक्षक "
+"रिकॉर्ड में फ़ाइलें देख सकते हैं और अपलोड कर सकते हैं."
+
+#: ../../source/patronspreferences.rst:152
+msgid "ExtendedPatronAttributes"
+msgstr "ExtendedPatronAttributes"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:154
+msgid ""
+"Asks: \\_\\_\\_ searching, editing and display of custom attributes on "
+"patrons."
+msgstr "पूछता है: \\_\\_\\_संरक्षक पर कस्टम विशेषताओं की खोज, संपादन और प्रदर्शन."
+
+#: ../../source/patronspreferences.rst:157
+msgid "Default: Enable"
+msgstr "डिफ़ॉल्ट: सक्षम"
+
+#: ../../source/patronspreferences.rst:161
+#: ../../source/patronspreferences.rst:1210
+msgid "Don't enable"
+msgstr "सक्षम न करें "
+
+#: ../../source/patronspreferences.rst:163
+#: ../../source/patronspreferences.rst:648
+#: ../../source/patronspreferences.rst:736
+#: ../../source/patronspreferences.rst:1212
+msgid "Enable"
+msgstr "सक्षम करें"
+
+#: ../../source/patronspreferences.rst:165
+msgid "Define attributes in Koha administration"
+msgstr "कोहा प्रशासन में विशेषताओं को परिभाषित करें"
+
+#: ../../source/patronspreferences.rst:167
+msgid ""
+"Get there: More > Administration > :ref:`Patron Attribute Types <patron-"
+"attribute-types-label>`"
+msgstr ""
+"वहा जाओं: अधिक >प्रशासन > :ref:`संरक्षक विशेषता प्रकार <patron-attribute-types-"
+"label>`"
+
+#: ../../source/patronspreferences.rst:172
+msgid ""
+"Patron attributes are library-defined custom fields that can be applied to "
+"patron records."
+msgstr ""
+"संरक्षक गुण है कि संरक्षक रिकॉर्ड करने के लिए लागू किया जा सकता पुस्तकालय से परिभाषित "
+"कस्टम क्षेत्रों रहे हैं."
+
+#: ../../source/patronspreferences.rst:177
+msgid ""
+"Use custom attributes for fields that the default patron record does not "
+"support such as driver's license number or student ID number."
+msgstr ""
+"का प्रयोग करें कस्टम क्षेत्रों है कि डिफ़ॉल्ट संरक्षक रिकॉर्ड ड्राइवर का लाइसेंस नंबर या छात्र "
+"आईडी नंबर के रूप में इस तरह का समर्थन नहीं करता है के लिए जिम्मेदार बताते हैं."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:183
+msgid "FeeOnChangePatronCategory"
+msgstr "FeeOnChangePatronCategory"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:185
+msgid ""
+"Asks: \\_\\_\\_ charge a fee when a patron changes to a category with an "
+"enrollment fee."
+msgstr ""
+"पूछता है: \\_\\_\\_ जब एक संरक्षक नामांकन शुल्क वाले श्रेणी में परिवर्तित होता है तो शुल्क "
+"लेना."
+
+#: ../../source/patronspreferences.rst:188
+#: ../../source/patronspreferences.rst:788
+msgid "Default: Do"
+msgstr "डिफ़ॉल्ट: करें"
+
+#: ../../source/patronspreferences.rst:198
+msgid ""
+"You can set enrollment fees in the :ref:`patron categories <adding-a-patron-"
+"category-label>`"
+msgstr ""
+"आप में नामांकन शुल्क निर्धारित कर सकते हैं :ref:`संरक्षक श्रेणियां <adding-a-patron-"
+"category-label>`"
+
+#: ../../source/patronspreferences.rst:203
+msgid "intranetreadinghistory"
+msgstr "intranetreadinghistory"
+
+#: ../../source/patronspreferences.rst:205
+msgid "Asks: \\_\\_\\_ staff to access a patron's checkout and hold history."
+msgstr ""
+"पूछता है: \\_\\_\\_एक संरक्षक चेकआउट का उपयोग करने और इतिहास को रखने के लिए कर्मचारी।"
+
+#: ../../source/patronspreferences.rst:207
+#: ../../source/patronspreferences.rst:276
+#: ../../source/patronspreferences.rst:549
+msgid "Default: Allow"
+msgstr "डिफ़ॉल्ट: अनुमति दें"
+
+#: ../../source/patronspreferences.rst:209
+#: ../../source/patronspreferences.rst:221
+#: ../../source/patronspreferences.rst:337
+#: ../../source/patronspreferences.rst:437
+#: ../../source/patronspreferences.rst:458
+#: ../../source/patronspreferences.rst:557
+#: ../../source/patronspreferences.rst:606
+#: ../../source/patronspreferences.rst:667
+#: ../../source/patronspreferences.rst:689
+#: ../../source/patronspreferences.rst:701
+#: ../../source/patronspreferences.rst:743
+#: ../../source/patronspreferences.rst:855
+#: ../../source/patronspreferences.rst:1076
+#: ../../source/patronspreferences.rst:1160
+msgid "**Important**"
+msgstr "**महत्वपूर्ण**"
+
+#: ../../source/patronspreferences.rst:211
+#, fuzzy
+msgid ""
+"If you have the :ref:`OPACPrivacy <OPACPrivacy-label>` preference set to "
+"'Allow' and the patron has decided to not have their history kept, staff "
+"will only see currently checked out items."
+msgstr ""
+"यदि आपके पास है: ref: `OPACPrivacy` वरीयता 'अनुमति' पर सेट है और संरक्षक ने अपने "
+"इतिहास को रखने का निर्णय लिया है, कर्मचारियों को केवल वर्तमान में चेक आउट आइटम ही "
+"दिखाई देंगे।"
+
+#: ../../source/patronspreferences.rst:217
+#: ../../source/patronspreferences.rst:280
+#: ../../source/patronspreferences.rst:374
+#: ../../source/patronspreferences.rst:553
+#: ../../source/patronspreferences.rst:1025
+#: ../../source/patronspreferences.rst:1048
+msgid "Allow"
+msgstr "अनुमति दें"
+
+#: ../../source/patronspreferences.rst:219
+#: ../../source/patronspreferences.rst:282
+#: ../../source/patronspreferences.rst:376
+#: ../../source/patronspreferences.rst:555
+#: ../../source/patronspreferences.rst:1023
+#: ../../source/patronspreferences.rst:1046
+msgid "Don't allow"
+msgstr "अनुमति नहीं रखता"
+
+#: ../../source/patronspreferences.rst:223
+msgid ""
+"Reading history is still stored, regardless of staff being allowed access or "
+"not unless the patron has chosen to have their history anonymized via their :"
+"ref:`privacy page <your-privacy-label>`."
+msgstr ""
+"इतिहास को अभी भी संग्रहीत किया जा रहा है, भले ही कर्मचारियों को अनुमति दी जा रही हो "
+"या नहीं, जब तक कि संरक्षक ने अपना इतिहास उनके द्वारा अनामित नहीं किया है: ref: "
+"`गोपनीयता पृष्ठ <your-privacy-label>`."
+
+#: ../../source/patronspreferences.rst:231
+msgid "LockExpiredDelay"
+msgstr "LockExpiredDelay"
+
+#: ../../source/patronspreferences.rst:233
+msgid ""
+"Asks: Lock expired patrons after \\_\\_\\_ days. Leave empty to disable this "
+"behavior."
+msgstr ""
+"पूछता है: समय सीमा समाप्त संरक्षक को \\_\\_\\_ दिनों के बाद लॉक करें। इस व्यवहार को "
+"अक्षम करने के लिए खाली छोड़ दें।"
+
+#: ../../source/patronspreferences.rst:236
+msgid "Default: empty"
+msgstr "डिफ़ॉल्ट: खाली"
+
+#: ../../source/patronspreferences.rst:240
+msgid ""
+"This system preference determines after how many days expired patrons are "
+"'administratively locked'."
+msgstr ""
+"यह सिस्टम वरीयता निर्धारित करती है कि कितने दिनों के बाद समाप्त हो चुके संरक्षक "
+"'प्रशासनिक रूप से बंद' हैं।"
+
+#: ../../source/patronspreferences.rst:243
+msgid "Administrative lock prevents patrons from logging into the OPAC."
+msgstr "प्रशासनिक ताला संरक्षक को ओपेक में प्रवेश करने से रोकता है।"
+
+#: ../../source/patronspreferences.rst:247
+msgid ""
+"This system preference requires the :ref:`misc/cronjobs/cleanup_database."
+"pl<cron-clean-up-database-label>` cronjob (no parameter necessary other than "
+"--confirm)"
+msgstr ""
+"इस सिस्टम वरीयता के लिए  :ref:`misc/cronjobs/cleanup_database.pl<cron-clean-up-"
+"database-label>` cronjob की आवश्यकता होती है (--confirm के अलावा कोई पैरामीटर "
+"आवश्यक नहीं है)"
+
+#: ../../source/patronspreferences.rst:254
+msgid "MaxFine"
+msgstr "MaxFine"
+
+#: ../../source/patronspreferences.rst:256
+msgid ""
+"Asks: The late fine for all checkouts will only go up to \\_\\_\\_ "
+"[currency]."
+msgstr "पूछता है: सभी चेकआउट के लिए देर से जुर्माना केवल \\_\\_\\_[मुद्रा] तक जाएगा।"
+
+#: ../../source/patronspreferences.rst:258
+msgid "Default: empty (empty value means no limit)"
+msgstr "डिफ़ॉल्ट: खाली (खाली मान का अर्थ है कोई सीमा नहीं)"
+
+#: ../../source/patronspreferences.rst:262
+msgid ""
+"This preference controls the default cap on fines accrued by the patron. "
+"Leaving this preference blank means that there is no cap on the amount of "
+"fines a patron can accrue. If you'd like, single item caps can be specified "
+"in the :ref:`circulation rules matrix <circulation-and-fines-rules-label>`."
+msgstr ""
+"यह वरीयता संरक्षक द्वारा अर्जित जुर्माना पर डिफ़ॉल्ट टोपी को नियंत्रित करती है। इस "
+"वरीयता को खाली छोड़ने का मतलब है कि संरक्षक जुर्माना लगाए जाने वाले जुर्माना की मात्रा "
+"पर कोई सीमा नहीं है। यदि आप चाहें, तो एकल आइटम कैप्स को निर्दिष्ट किया जा सकता है :"
+"ref:`परिसंचरण नियम मैट्रिक्स <circulation-and-fine-rules-label>`."
+
+#: ../../source/patronspreferences.rst:271
+msgid "patronimages"
+msgstr "patronimages"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:273
+msgid ""
+"Asks: \\_\\_\\_ images to be uploaded and shown for patrons on the staff "
+"client."
+msgstr ""
+"पूछता है: \\_\\_\\_ छवियों को अपलोड करने और स्टाफ क्लाइंट पर संरक्षक के लिए दिखाया गया "
+"है."
+
+#: ../../source/patronspreferences.rst:286
+#, fuzzy
+msgid ""
+"If this preference is set to 'Allow' the staff will be able to upload images "
+"of patrons either :ref:`one by one <add-patron-images-label>` or :ref:`in "
+"bulk <upload-patron-images-label>`. Patrons images will show on the detail "
+"page to the left of the patron information. They can also show in the OPAC "
+"if you set the :ref:`OPACpatronimages <OPACpatronimages-label>` preference "
+"or in the self check out module if you set the :ref:"
+"`ShowPatronImageInWebBasedSelfCheck <ShowPatronImageInWebBasedSelfCheck-"
+"label>` preference."
+msgstr ""
+"यदि यह वरीयता 'अनुमति दें' पर सेट है, तो कर्मचारी संरक्षक की छवियों को अपलोड करने में "
+"सक्षम होंगे: ref: 'एक-एक करके <add-patron-images-label>' या : ref: `bulk <upload-"
+"patron-images-label>`. संरक्षक छवियां संरक्षक जानकारी के बाईं ओर विस्तार पृष्ठ पर "
+"दिखाई देंगी। यदि आप set सेट करते हैं तो वे OPAC में भी दिखा सकते हैं :ref:"
+"`OPACpatronimages` वरीयता या स्वयं चेक आउट मॉड्यूल में यदि आप इसे सेट करते हैं: ref:' "
+"ShowPatronImageInWebBasedSelfCheck` वरीयता।"
+
+#: ../../source/patronspreferences.rst:298
+msgid "PatronsPerPage"
+msgstr "PatronsPerPage"
+
+# Searching > Results Display
+#: ../../source/patronspreferences.rst:300
+msgid "Asks: By default, show \\_\\_\\_ results per page in the staff client."
+msgstr "पूछता है: डिफ़ॉल्ट रूप से, स्टाफ क्लाइंट में प्रति पृष्ठ \\_\\_\\_ परिणाम दिखाएं."
+
+#: ../../source/patronspreferences.rst:302
+msgid "Default: 20"
+msgstr "डिफ़ॉल्ट: 20"
+
+#: ../../source/patronspreferences.rst:306
+msgid ""
+"This preference will let you define how many patrons to show on patron "
+"search results pages."
+msgstr ""
+"यह वरीयता आप कितने संरक्षक संरक्षक खोज परिणाम पृष्ठों पर प्रदर्शित करने के लिए परिभाषित "
+"करते हैं जाएगा."
+
+#: ../../source/patronspreferences.rst:312
+msgid "ProtectSuperLibrarianPrivileges"
+msgstr "ProtectSuperLibrarianPrivileges"
+
+#: ../../source/patronspreferences.rst:315
+msgid ""
+"Asks: \\_\\_\\_ to access/change superlibrarian privileges. Note: A "
+"permitted user"
+msgstr ""
+"पूछते हैं: superlibrarian विशेषाधिकारों को एक्सेस / बदलने के लिए \\_\\_\\_. नोट: एक "
+"अनुमत उपयोगकर्ता"
+
+#: ../../source/patronspreferences.rst:315
+msgid "needs to have the 'permissions' flag (if no superlibrarian)"
+msgstr "'अनुमतियाँ' ध्वज की आवश्यकता है (यदि कोई superlibrarian नहीं है)"
+
+#: ../../source/patronspreferences.rst:317
+msgid "Default: Allow only superlibrarians"
+msgstr "डिफ़ॉल्ट: केवल superlibrarians की अनुमति दें"
+
+#: ../../source/patronspreferences.rst:321
+msgid "Allow all permitted users"
+msgstr "सभी अनुमत उपयोगकर्ताओं को अनुमति दें"
+
+#: ../../source/patronspreferences.rst:323
+msgid "Allow only superlibrarians"
+msgstr "केवल superlibrarians की अनुमति दें"
+
+#: ../../source/patronspreferences.rst:328
+msgid "StatisticsFields"
+msgstr "StatisticsFields"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:330
+msgid ""
+"Asks: Show the following fields from the items database table as columns on "
+"the statistics tab on the patron record: \\_\\_\\_"
+msgstr ""
+"पूछता है: संरक्षक रिकॉर्ड पर आंकड़े टैब पर कॉलम के रूप में आइटम डेटाबेस तालिका से निम्न फ़ील्ड्स "
+"दिखाएं: \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:333
+msgid "Default: location\\|itype\\|ccode"
+msgstr "डिफ़ॉल्ट: location\\|itype\\|ccode"
+
+#: ../../source/patronspreferences.rst:335
+msgid "|image106|"
+msgstr "|image106|"
+
+#: ../../source/patronspreferences.rst:339
+msgid "Enter the values separated by bars (\\|)"
+msgstr "बार से अलग मूल्य दर्ज करें (\\|)"
+
+#: ../../source/patronspreferences.rst:343
+msgid ""
+"This preference lets you set which fields will show on the patron record on "
+"the :ref:`Statistics tab <statistics-label>`."
+msgstr ""
+"यह वरीयता आपको यह निर्धारित करने देती है कि कौन से फ़ील्ड संरक्षक रिकॉर्ड पर: ref: "
+"`सांख्यिकी टैब <statistics-label>` पर दिखाएंगे ."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:349
+msgid "TrackLastPatronActivity"
+msgstr "TrackLastPatronActivity"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:351
+msgid ""
+"Asks: \\_\\_\\_ track last patron activity. Everytime a patron will connect, "
+"the borrowers.lastseen will be updated with the current time."
+msgstr ""
+"पूछता है: \\_\\_\\_ अंतिम संरक्षक गतिविधि को ट्रैक करें। हर बार एक संरक्षक कनेक्ट होगा, "
+"उधारकर्ताओं। Lastseen वर्तमान समय के साथ अद्यतन किया जाएगा."
+
+#: ../../source/patronspreferences.rst:365
+msgid "useDischarge"
+msgstr "useDischarge"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:367
+msgid ""
+"Asks: \\_\\_\\_ librarians to discharge borrowers and borrowers to request a "
+"discharge."
+msgstr ""
+"पूछता है: \\_\\_\\_ लाइब्रेरियन उधारकर्ताओं और उधारकर्ताओं को निर्वहन का अनुरोध करने के "
+"लिए निर्वहन करते हैं."
+
+#: ../../source/patronspreferences.rst:370
+#: ../../source/patronspreferences.rst:1019
+#: ../../source/patronspreferences.rst:1042
+msgid "Default: Don't allow"
+msgstr "डिफ़ॉल्ट: की अनुमति न दें"
+
+#: ../../source/patronspreferences.rst:380
+msgid ""
+"A discharge is a certificate that says the patron has no current checkouts, "
+"no holds and owes no money."
+msgstr ""
+"एक डिस्चार्ज एक प्रमाण पत्र है जो कहता है कि संरक्षक के पास कोई वर्तमान चेकआउट नहीं है, "
+"कोई धन नहीं है और कोई पैसा नहीं है"
+
+#: ../../source/patronspreferences.rst:385
+msgid ""
+"In France a \"quitus\" (\"discharge\") is needed if you want to register for "
+"an account in a library or a university."
+msgstr ""
+"यदि आप पुस्तकालय या विश्वविद्यालय में किसी खाते के लिए पंजीकरण करना चाहते हैं तो फ्रांस में "
+"\"छोड़ने\" (\"निर्वहन\") की आवश्यकता होती है।"
+
+#: ../../source/patronspreferences.rst:390
+msgid ""
+"Academic libraries often require that you have a clear record at the library "
+"before you can graduate."
+msgstr ""
+"शैक्षिक पुस्तकालयों अक्सर आवश्यकता से पहले आप स्नातक कर सकते हैं आप पुस्तकालय में एक स्पष्ट "
+"रिकॉर्ड है।"
+
+#: ../../source/patronspreferences.rst:396
+msgid "Membership expiry"
+msgstr "सदस्यता समाप्त "
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:401
+msgid "BorrowerRenewalPeriodBase"
+msgstr "BorrowerRenewalPeriodBase"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:403
+msgid "Asks: When renewing borrowers, base the new expiry date on \\_\\_\\_"
+msgstr ""
+"पूछता है: उधारकर्ताओं को नवीनीकृत करने पर, \\_\\_\\_पर नई समाप्ति तिथि का आधार"
+
+#: ../../source/patronspreferences.rst:405
+msgid "Default: current date"
+msgstr "डिफ़ॉल्ट: वर्तमान तिथि"
+
+#: ../../source/patronspreferences.rst:409
+msgid "current date."
+msgstr "वर्तमान तिथि ."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:411
+msgid "current membership expiry date."
+msgstr "वर्तमान सदस्यता की समाप्ति तिथि."
+
+#: ../../source/patronspreferences.rst:415
+msgid ""
+"This preference controls what the patron's new expiration date will be when "
+"you :ref:`renew their card <renew-patron-account-label>`. Using the 'current "
+"date' will add the subscription period to today's date when calculating the "
+"new expiration date. Using 'current membership expiry date' will add the "
+"subscription period to the old expiration date for the patron when renewing "
+"their account."
+msgstr ""
+"यह वरीयता नियंत्रित करती है कि संरक्षक की नई समाप्ति तिथि क्या होगी जब आप :ref:`अपने "
+"कार्ड का नवीनीकरण करें <renew-patron-account-label>`। नई समाप्ति तिथि की गणना "
+"करते समय 'वर्तमान तिथि' का उपयोग सदस्यता अवधि को आज की तारीख में जोड़ देगा। 'चालू "
+"सदस्यता समाप्ति की तारीख' का उपयोग करते हुए, अपने खाते को नवीनीकृत करते समय संरक्षक के "
+"लिए पुरानी समाप्ति तिथि के लिए सदस्यता अवधि जोड़ देगा।"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:425
+msgid "MembershipExpiryDaysNotice"
+msgstr "MembershipExpiryDaysNotice"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:427
+msgid ""
+"Asks: Send an account expiration notice when a patron's card will expire in "
+"\\_\\_\\_ days."
+msgstr ""
+"पूछता है: एक खाता समाप्ति की सूचना भेजें जब एक संरक्षक का कार्ड \\_\\_\\_ दिनों में समाप्त "
+"हो जाएगा."
+
+#: ../../source/patronspreferences.rst:432
+msgid ""
+"If you would like to notify patrons that their accounts are about to expire "
+"then you can enter a number of days before expiration in this preference. "
+"The notice text can be customized in the :ref:`Notices & slips <notices-and-"
+"slips-label>` tool."
+msgstr ""
+"यदि आप संरक्षक को सूचित करना चाहते हैं कि उनके खाते समाप्त होने वाले हैं तो आप इस वरीयता "
+"में समाप्ति से पहले कई दिनों तक प्रवेश कर सकते हैं। नोटिस टेक्स्ट को इसमें कस्टमाइज किया जा "
+"सकता है :ref:`नोटिस और स्लिप्स <notices-&-slips-label>' टूल।"
+
+#: ../../source/patronspreferences.rst:439
+msgid ""
+"You will need to enable the :ref:`membership expiry cron job <cron-notify-"
+"patrons-of-expiration-label>` for this notice to be sent."
+msgstr ""
+"इस नोटिस को भेजने के लिए आपको :ref:`सदस्यता समाप्ति की क्रोन नौकरी <cron-notify-"
+"patrons-of-expiration-label>` की आवश्यकता होगी।"
+
+#: ../../source/patronspreferences.rst:445
+msgid "NotifyBorrowerDeparture"
+msgstr "NotifyBorrowerDeparture"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:447
+msgid ""
+"Asks: Show a notice that a patron is about to expire \\_\\_\\_ days "
+"beforehand."
+msgstr ""
+"पूछता है: एक नोटिस दिखाएं कि एक संरक्षक पहले से ही \\_\\_\\_ दिनों की समाप्ति के बारे में "
+"है."
+
+#: ../../source/patronspreferences.rst:450
+msgid "Default: 30"
+msgstr "डिफ़ॉल्ट: 30"
+
+#: ../../source/patronspreferences.rst:454
+msgid ""
+"When the patron attempts to check out materials, a warning will appear in "
+"the check out screen of the staff client telling the librarian that the "
+"patron's account is about to expire."
+msgstr ""
+"जब संरक्षक सामग्रियों की जांच करने का प्रयास करता है, तो कर्मचारी क्लाइंट के चेक आउट "
+"स्क्रीन में एक चेतावनी दिखाई देगी जो लाइब्रेरियन को बताएगी कि संरक्षक का खाता समाप्त "
+"होने वाला है।"
+
+#: ../../source/patronspreferences.rst:460
+msgid "This notice will appear on the patron's record in the staff client."
+msgstr "यह नोटिस स्टाफ क्लाइंट में संरक्षक के रिकॉर्ड पर दिखाई देगा."
+
+#: ../../source/patronspreferences.rst:465
+msgid "Notices and notifications"
+msgstr "नोटिस और सूचनाएं"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:470
+#, fuzzy
+msgid "AutoEmailNewUser"
+msgstr "AutoEmailOpacUser"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:472
+#, fuzzy
+msgid "Asks: \\_\\_\\_ an email to newly created patrons."
+msgstr "पूछता है: \\_\\_\\_अपने खाते के विवरण के साथ नव निर्मित संरक्षक को ईमेल."
+
+#: ../../source/patronspreferences.rst:474
+#: ../../source/patronspreferences.rst:756
+msgid "Default: Don't send"
+msgstr "डिफ़ॉल्ट: न भेजें"
+
+#: ../../source/patronspreferences.rst:478
+#: ../../source/patronspreferences.rst:760
+msgid "Don't send"
+msgstr "न भेजें"
+
+#: ../../source/patronspreferences.rst:480
+#: ../../source/patronspreferences.rst:762
+msgid "Send"
+msgstr "भेजना"
+
+#: ../../source/patronspreferences.rst:484
+#, fuzzy
+msgid ""
+"This system preference determines if library users are sent a welcome email"
+msgstr "यह सिस्टम वरीयता निर्धारित करती है कि क्या स्वत: नवीनीकरण नोटिस"
+
+#: ../../source/patronspreferences.rst:486
+#, fuzzy
+msgid ""
+"The notice used is the WELCOME, it can be edited in the :ref:`notices and "
+"slips<notices-and-slips-label>`"
+msgstr "आप उन्हें :ref:`नोटिस और स्लिप्स <notices-&-slips-label>` टूल एडिट कर सकते हैं।"
+
+#: ../../source/patronspreferences.rst:489
+msgid ""
+"The welcome notice is sent to the email address specified in the :ref:"
+"`AutoEmailPrimaryAddress <AutoEmailPrimaryAddress-label>` preference."
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:495
+msgid "AutoEmailPrimaryAddress"
+msgstr "AutoEmailPrimaryAddress"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:497
+msgid "Asks: Use \\_\\_\\_ patron email address for sending out emails."
+msgstr "पूछता है: ईमेल भेजने के लिए \\_\\_\\_ संरक्षक ईमेल पता का उपयोग करें"
+
+#: ../../source/patronspreferences.rst:499
+msgid "Default: first valid"
+msgstr "डिफ़ॉल्ट: पहला वैध"
+
+#: ../../source/patronspreferences.rst:503
+msgid "alternate"
+msgstr "वैकल्पिक"
+
+#: ../../source/patronspreferences.rst:505
+msgid "cardnumber as"
+msgstr "कार्डनंबर के रूप में"
+
+#: ../../source/patronspreferences.rst:507
+msgid "home"
+msgstr "होम"
+
+#: ../../source/patronspreferences.rst:509
+msgid "work"
+msgstr "कार्य"
+
+#: ../../source/patronspreferences.rst:511
+msgid "first valid"
+msgstr "पहले वैध"
+
+#: ../../source/patronspreferences.rst:515
+msgid ""
+"If you choose 'first valid' as the value for AutoEmailPrimaryAddress the "
+"system will check the email fields in this order: home, work, then "
+"alternate. Otherwise the system will use the email address you specify."
+msgstr ""
+"आप AutoEmailPrimaryAddress के लिए मूल्य के रूप में चुनते हैं 'पहली वैध' प्रणाली इस क्रम में "
+"ईमेल क्षेत्रों की जाँच करेगा: घर, काम, फिर वैकल्पिक. अन्यथा प्रणाली ईमेल पते निर्दिष्ट "
+"प्रयोग करेंगे."
+
+#: ../../source/patronspreferences.rst:523
+msgid "AutoRenewalNotices"
+msgstr "AutoRenewalNotices"
+
+#: ../../source/patronspreferences.rst:525
+msgid "Asks: Send automatic renewal notices: \\_\\_\\_"
+msgstr "पूछता है: स्वचालित नवीनीकरण नोटिस भेजें: \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:527
+msgid "Default: (Deprecated) according to --send-notices cron switch"
+msgstr "डिफ़ॉल्ट: (बहिष्कृत) --send-नोटिस क्रॉन स्विच के अनुसार"
+
+#: ../../source/patronspreferences.rst:531
+msgid "(Deprecated) according to --send-notices cron switch"
+msgstr "(बहिष्कृत) --send-नोटिस क्रॉन स्विच के अनुसार"
+
+#: ../../source/patronspreferences.rst:533
+msgid "never"
+msgstr "कभी नहीं"
+
+#: ../../source/patronspreferences.rst:535
+msgid "according to patron messaging preferences"
+msgstr "संरक्षक संदेश वरीयताओं के अनुसार"
+
+#: ../../source/patronspreferences.rst:539
+msgid "This system preference determines whether automatic renewal notices"
+msgstr "यह सिस्टम वरीयता निर्धारित करती है कि क्या स्वत: नवीनीकरण नोटिस"
+
+#: ../../source/patronspreferences.rst:544
+msgid "EnhancedMessagingPreferences"
+msgstr "EnhancedMessagingPreferences"
+
+#: ../../source/patronspreferences.rst:546
+msgid ""
+"Asks: \\_\\_\\_ staff to manage which notices patrons will receive and when "
+"they will receive them."
+msgstr ""
+"पूछता है: \\_\\_\\_कर्मचारियों को नोटिस करने के लिए कौन से नोटिस संरक्षक प्राप्त करेंगे और "
+"जब वे उन्हें प्राप्त करेंगे."
+
+#: ../../source/patronspreferences.rst:559
+msgid ""
+"This only applies to certain kinds of notices, overdue notices will be sent "
+"based on the :ref:`library's rules <overdue-notice/status-triggers-label>`, "
+"not the patron's choice."
+msgstr ""
+"यह केवल कुछ प्रकार के नोटिसों पर लागू होता है, अतिदेय नोटिस :ref:`पुस्तकालय के नियमों "
+"<overdue-notice/status-triggers-label>` के आधार पर भेजे जाएंगे, न कि संरक्षक की पसंद "
+"के। "
+
+#: ../../source/patronspreferences.rst:565
+#, fuzzy
+msgid ""
+"To manage if patrons have also access to these settings, use :ref:"
+"`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`."
+msgstr ""
+"यह प्रबंधित करने के लिए कि क्या संरक्षक इन सेटिंग्स तक पहुंच भी लेते हैं, इसका उपयोग करें :ref:"
+"`EnhancedMessagingPreferencesOPAC`."
+
+#: ../../source/patronspreferences.rst:570
+msgid ""
+"These messages are in addition to the overdue notices that the library "
+"sends. The difference between these notices and overdues is that the patron "
+"can opt-in and out of these. Setting this preference to 'Allow' will allow "
+"staff to choose for patrons to receive any one of the following messages:"
+msgstr ""
+"ये संदेश लाइब्रेरी भेजता है कि अतिदेय नोटिस के अतिरिक्त हैं। इन नोटिस और अतिदेय के बीच का "
+"अंतर यह है कि संरक्षक इनमें से ऑप्ट-इन और आउट कर सकते हैं। इस अनुमति को 'अनुमति दें' पर सेट "
+"करने से कर्मचारियों को निम्नलिखित संदेशों में से किसी एक को प्राप्त करने के लिए संरक्षकों को "
+"चुनने की अनुमति मिल जाएगी:"
+
+#: ../../source/patronspreferences.rst:576
+#: ../../source/patronspreferences.rst:619
+msgid ""
+"Item checkout: A notice that lists all the of the items the patron has just "
+"checked out and/or renewed, this is an electronic form of the checkout "
+"receipt"
+msgstr ""
+"आइटम चेकआउट: एक नोटिस जो सभी वस्तुओं को सूचीबद्ध करता है, संरक्षक ने अभी-अभी चेक आउट "
+"किया है और / या नवीनीकृत किया है, यह चेकआउट रसीद का एक इलेक्ट्रॉनिक रूप है।"
+
+#: ../../source/patronspreferences.rst:580
+#: ../../source/patronspreferences.rst:623
+msgid "Item due: A notice on the day and item is due back at the library"
+msgstr "देय वस्तु: लाइब्रेरी में दिन और आइटम पर एक नोटिस वापस आने वाला है"
+
+#: ../../source/patronspreferences.rst:582
+#: ../../source/patronspreferences.rst:625
+msgid ""
+"Hold filled: A notice when you have confirmed the hold is waiting for the "
+"patron"
+msgstr ""
+"भरा हुआ होल्ड: एक नोटिस जब आप होल्ड की पुष्टि की है संरक्षक के लिए इंतज़ार कर रही है"
+
+#: ../../source/patronspreferences.rst:585
+#: ../../source/patronspreferences.rst:628
+msgid ""
+"Item checkin: A notice that lists all the of the items the patron has just "
+"checked in"
+msgstr ""
+"आइटम चेक-इन: एक नोटिस जो उन सभी मदों को सूचीबद्ध करता है, जिन्हें संरक्षक ने अभी चेकइन "
+"किया है"
+
+#: ../../source/patronspreferences.rst:588
+msgid ""
+"Advanced notice: A notice in advance of the patron's items being due (staff "
+"can choose the number of days in advance)"
+msgstr ""
+"उन्नत नोटिस: संरक्षक के कारण किया जा रहा आइटम के अग्रिम में एक नोटिस (स्टाफ अग्रिम में "
+"दिनों की संख्या चुन सकते हैं)"
+
+#: ../../source/patronspreferences.rst:594
+msgid "EnhancedMessagingPreferencesOPAC"
+msgstr "EnhancedMessagingPreferencesOPAC"
+
+# OPAC > Features
+#: ../../source/patronspreferences.rst:596
+msgid "Asks: \\_\\_\\_ patron messaging setting on the OPAC"
+msgstr "पूछता है: \\_\\_\\_ ओपेक पर संरक्षक संदेश सेटिंग"
+
+#: ../../source/patronspreferences.rst:598
+msgid "Default: Show"
+msgstr "डिफ़ॉल्ट: दिखाएँ"
+
+#: ../../source/patronspreferences.rst:602
+msgid "Don't show"
+msgstr "नहीं दिखाएँ"
+
+#: ../../source/patronspreferences.rst:604
+msgid "Show"
+msgstr "दिखाना"
+
+#: ../../source/patronspreferences.rst:608
+#, fuzzy
+msgid ""
+":ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` "
+"must be enabled for messaging options to show in the OPAC"
+msgstr ""
+":ref:`EnhancedMessagingPreferences` ओपेक में दिखाने के लिए मैसेजिंग विकल्पों के लिए "
+"सक्षम होना चाहिए"
+
+#: ../../source/patronspreferences.rst:613
+msgid ""
+"These messages are in addition to the overdue notices that the library "
+"sends. The difference between these notices and overdues is that the patron "
+"can opt-in and out of these. Setting this preference to 'Allow' will allow "
+"patrons to choose to receive any one of the following messages:"
+msgstr ""
+"इन संदेशों को अतिदेय नोटिस भेजता है कि पुस्तकालय के अतिरिक्त हैं. इन सूचनाओं और अतिदेय के "
+"बीच अंतर यह है कि संरक्षक चुनते हैं और इन से बाहर कर सकते हैं. इस वरीयता निर्धारित संरक्षक "
+"निम्न संदेशों में से किसी एक को प्राप्त करने के लिए चुनने के लिए अनुमति देगा 'अनुमति' के लिए:"
+
+#: ../../source/patronspreferences.rst:631
+msgid ""
+"Advanced notice: A notice in advance of the patron's items being due (The "
+"patron can choose the number of days in advance)"
+msgstr ""
+"उन्नत नोटिस: संरक्षक के कारण किया जा रहा आइटम के अग्रिम में एक नोटिस (संरक्षक अग्रिम में "
+"दिनों की संख्या चुन सकते हैं)"
+
+#: ../../source/patronspreferences.rst:637
+msgid "FallbackToSMSIfNoEmail"
+msgstr "FallbackToSMSIfNoEmail"
+
+#: ../../source/patronspreferences.rst:639
+msgid ""
+"Asks: \\_\\_\\_ Send purchase suggestion messages by SMS if no patron email "
+"is defined."
+msgstr ""
+"पूछता है: \\_\\_\\_ अगर कोई संरक्षक ईमेल परिभाषित नहीं है, तो एसएमएस द्वारा खरीद "
+"सुझाव संदेश भेजें।"
+
+#: ../../source/patronspreferences.rst:642
+#: ../../source/patronspreferences.rst:730
+msgid "Default: Disable"
+msgstr "डिफ़ॉल्ट: अक्षम"
+
+#: ../../source/patronspreferences.rst:646
+#: ../../source/patronspreferences.rst:734
+msgid "Disable"
+msgstr "अक्षम"
+
+#: ../../source/patronspreferences.rst:652
+msgid ""
+"This system preference only applies to notices related to suggestions. If a "
+"patron has no email address and has an SMS alert number, the suggestions "
+"notices will be sent to their SMS number."
+msgstr ""
+"यह प्रणाली वरीयता केवल सुझावों से संबंधित नोटिसों पर लागू होती है। यदि किसी संरक्षक के "
+"पास कोई ईमेल पता नहीं है और एसएमएस अलर्ट नंबर है, तो सुझाव नोटिस उनके एसएमएस नंबर पर "
+"भेजे जाएंगे।"
+
+#: ../../source/patronspreferences.rst:659
+msgid "SMSSendDriver"
+msgstr "SMSSendDriver"
+
+#: ../../source/patronspreferences.rst:661
+msgid "Asks: Use the SMS::Send:: \\_\\_\\_ driver to send SMS messages."
+msgstr "पूछता है: एसएमएस संदेश भेजने के लिए SMS::Send:: \\_\\_\\_ ड्राइवर का उपयोग करें."
+
+#: ../../source/patronspreferences.rst:665
+msgid "This may not work with all providers."
+msgstr "यह सभी प्रदाताओं के साथ काम नहीं कर सकता है।"
+
+#: ../../source/patronspreferences.rst:669
+msgid ""
+"Please refer to your national laws concerning the sending of bulk SMS "
+"messages before enabling this feature."
+msgstr ""
+"अपने राष्ट्रीय इस सुविधा को सक्षम करने से पहले थोक एसएमएस संदेश भेजने से संबंधित कानूनों को "
+"देखें."
+
+#: ../../source/patronspreferences.rst:674
+msgid ""
+"There are two options for using SMS in Koha. You can use the Email protocol "
+"for free by entering 'Email' as the SMSSendDriver or you can pay for a SMS "
+"driver. Some examples of values for the driver are:"
+msgstr ""
+"कोहा में एसएमएस का उपयोग करने के लिए दो विकल्प हैं। आप SMSSendDriver के रूप में 'ईमेल' "
+"दर्ज करके ईमेल प्रोटोकॉल का मुफ्त उपयोग कर सकते हैं या आप एक एसएमएस ड्राइवर के लिए "
+"भुगतान कर सकते हैं। ड्राइवर के लिए मूल्यों के कुछ उदाहरण हैं:"
+
+#: ../../source/patronspreferences.rst:678
+msgid "SMS::Send::Us::Ipipi"
+msgstr "एसएमएस :: भेजें :: :: हमारे Ipipi"
+
+#: ../../source/patronspreferences.rst:680
+msgid "SMS::Send::US::TMobile"
+msgstr "एसएमएस :: :: भेजें अमेरिका :: TMobile"
+
+#: ../../source/patronspreferences.rst:682
+msgid "SMS::Send::US::Verizon"
+msgstr "एसएमएस :: :: भेजें अमेरिका :: Verizon"
+
+#: ../../source/patronspreferences.rst:684
+msgid "SMS::Send::IN::Unicel"
+msgstr "एसएमएस :: भेजें :: :: में Unicel"
+
+#: ../../source/patronspreferences.rst:686
+msgid ""
+"Additional values can be found here: http://search.cpan.org/search?query=sms"
+"%3A%3Asend&mode=all"
+msgstr ""
+"अतिरिक्त मूल्य यहां पाए जा सकते हैं: http://search.cpan.org/search?query=sms%3A"
+"%3Asend&mode=all"
+
+#: ../../source/patronspreferences.rst:691
+msgid ""
+"Only drivers available as Perl modules will work in this preference, so make "
+"sure a Perl module is available before choosing an SMS service."
+msgstr ""
+"केवल पर्ल मॉड्यूल के रूप में उपलब्ध ड्राइवरों इस वरीयता में काम करते हैं, तो सुनिश्चित करें कि "
+"एक पर्ल मॉड्यूल एक एसएमएस सेवा को चुनने से पहले उपलब्ध है कर देगा."
+
+#: ../../source/patronspreferences.rst:695
+msgid ""
+"Once a driver is entered in the preference an option will appear in the "
+"staff client and the OPAC on the patron messaging form to choose to receive "
+"messages as SMS"
+msgstr ""
+"एक बार एक ड्राइवर वरीयता में दर्ज किया जाता है एक विकल्प के कर्मचारियों को ग्राहक में "
+"दिखाई देगा और संरक्षक मैसेजिंग फार्म पर ओपेक एसएमएस के रूप में संदेश प्राप्त करने के लिए चुनने के "
+"लिए"
+
+#: ../../source/patronspreferences.rst:699
+msgid "|image105|"
+msgstr "|image105|"
+
+#: ../../source/patronspreferences.rst:703
+#, fuzzy
+msgid ""
+"You must allow :ref:`EnhancedMessagingPreferences "
+"<EnhancedMessagingPreferences-label>` for this to work."
+msgstr ""
+"आपको अनुमति देनी होगी :ref:`EnhancedMessagingPreferences`यह काम करने के लिए."
+
+#: ../../source/patronspreferences.rst:710
+#, fuzzy
+msgid "SMSSendUsername, SMSSendPassword, and EmailSMSSendDriverFromAddress"
+msgstr "SMSSendUsername, SMSSendPassword and EmailSMSSendDriverFromAddress"
+
+#: ../../source/patronspreferences.rst:712
+msgid ""
+"Asks: Define a username/login \\_\\_\\_ and a password \\_\\_\\_.  Override "
+"from address with \\_\\_\\_ for emails sent using \"Email\" send driver."
+msgstr ""
+"पूछते हैं: परिभाषित करें एक उपयोगकर्ता नाम/लॉगिन \\_\\_\\_और एक पासवर्ड के साथ पते से "
+"\\_\\_\\_.  Override \\_\\_\\_ ईमेल के लिए \"ईमेल\" भेजने ड्राइवर का उपयोग कर भेजा "
+"है।।"
+
+#: ../../source/patronspreferences.rst:717
+msgid ""
+"Some SMS gateway providers require username and password credentials and "
+"these can be entered here.  Additionally, one specific email address may be "
+"required as sender (from address) for all emails sent by the Email SMS send "
+"driver."
+msgstr ""
+"कुछ एसएमएस गेटवे प्रदाताओं को उपयोगकर्ता नाम और पासवर्ड क्रेडेंशियल की आवश्यकता होती है "
+"और इन्हें यहां दर्ज किया जा सकता है। आमतौर पर, ईमेल एसएमएस भेजने वाले चालक द्वारा भेजे गए "
+"सभी ईमेलों के लिए प्रेषक (पते से) के रूप में एक विशिष्ट ईमेल पते की आवश्यकता हो सकती है।"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:725
+msgid "TalkingTechItivaPhoneNotification"
+msgstr "TalkingTechItivaPhoneNotification"
+
+#: ../../source/patronspreferences.rst:727
+msgid ""
+"Asks: \\_\\_\\_ patron phone notifications using Talking Tech i-tiva "
+"(overdue notices, advance notices and holds notices are currently supported)."
+msgstr ""
+"पूछता है: \\_\\_\\_ संरक्षक फोन सूचनाओं का उपयोग करके टॉकिंग टेक i-tiva (अतिदेय नोटिस, "
+"अग्रिम नोटिस और वर्तमान में समर्थित नोटिस) का उपयोग किया जाता है."
+
+#: ../../source/patronspreferences.rst:740
+msgid ""
+"To learn more about setting up this third party product view the :ref:"
+"`Talking Tech <talking-tech-label>` chapter."
+msgstr ""
+"इस तीसरे पक्ष के उत्पाद को स्थापित करने के बारे में और जानने के लिए view: ref: 'टाकिंग टेक "
+"<talking-tech-label>' अध्याय।"
+
+#: ../../source/patronspreferences.rst:745
+#, fuzzy
+msgid ""
+"Requires that you have :ref:`EnhancedMessagingPreferences "
+"<EnhancedMessagingPreferences-label>` set to Allow to use."
+msgstr ""
+"यह आवश्यक है कि आपके पास है :ref:`EnhancedMessagingPreferences` करने की अनुमति देने "
+"के लिए सेट करें।"
+
+#: ../../source/patronspreferences.rst:752
+msgid "UseEmailReceipts"
+msgstr "UseEmailReceipts"
+
+# Circulation > Fines Policy
+#: ../../source/patronspreferences.rst:754
+msgid "Asks: \\_\\_\\_ email receipts to patrons for payments and writeoffs."
+msgstr "पूछता है: \\_\\_\\_ भुगतान और राइटऑफ के लिए संरक्षक को ईमेल प्राप्तियां."
+
+#: ../../source/patronspreferences.rst:766
+msgid ""
+"If set to 'Send', Koha will send emails to the patrons for each payment or "
+"writeoff done in their account."
+msgstr ""
+"यदि 'भेजें' पर सेट किया जाता है, तो कोहा अपने भुगतान में किए गए प्रत्येक भुगतान या राइटऑफ़ "
+"के लिए संरक्षक को ईमेल भेजेगा।"
+
+#: ../../source/patronspreferences.rst:771
+msgid "The letters used are ACCOUNT\\_PAYMENT and ACCOUNT\\_WRITEOFF"
+msgstr "उपयोग किए गए अक्षर हैं ACCOUNT\\_PAYMENT और ACCOUNT\\_WRITEOFF"
+
+#: ../../source/patronspreferences.rst:773
+msgid ""
+"You can edit them in the :ref:`Notices & slips <notices-and-slips-label>` "
+"tool."
+msgstr "आप उन्हें :ref:`नोटिस और स्लिप्स <notices-&-slips-label>` टूल एडिट कर सकते हैं।"
+
+#: ../../source/patronspreferences.rst:778
+msgid "Patron forms"
+msgstr "संरक्षक रूप"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:783
+msgid "autoMemberNum"
+msgstr "autoMemberNum"
+
+#: ../../source/patronspreferences.rst:785
+msgid ""
+"Asks: \\_\\_\\_ default the card number field on the patron addition screen "
+"to the next available card number"
+msgstr ""
+"पूछता है: \\_\\_\\_अगले उपलब्ध कार्ड नंबर पर संरक्षक अतिरिक्त स्क्रीन पर कार्ड नंबर फ़ील्ड "
+"को डिफ़ॉल्ट करें"
+
+#: ../../source/patronspreferences.rst:794
+msgid ""
+"If the largest currently used card number is 26345000012941, then this field "
+"will default to 26345000012942 for the next patron"
+msgstr ""
+"सबसे बड़ा वर्तमान में इस्तेमाल कार्ड नंबर 26345000012941 है, तो इस क्षेत्र अगले संरक्षक के "
+"लिए 26345000012942 लागू हो जाएगी"
+
+#: ../../source/patronspreferences.rst:801
+msgid ""
+"This preference determines if the patron's barcode is automatically "
+"calculated. This prevents the person setting up the library card account "
+"from having to assign a number to the new card. If set to 'Do' the system "
+"will calculate a new patron barcode by adding 1 to the maximum barcode "
+"already present in the database."
+msgstr ""
+"यह वरीयता निर्धारित करता है कि संरक्षक के बारकोड स्वचालित रूप से गणना की है. इस नए "
+"कार्ड के लिए एक नंबर आवंटित करने के लिए होने से पुस्तकालय कार्ड खाते की स्थापना व्यक्ति को "
+"रोकता है. अगर सेट करने के लिए सिस्टम अधिकतम बारकोड पहले से ही डेटाबेस में पेश करने के लिए "
+"1 जोड़कर एक नया संरक्षक बारकोड की गणना करेगा 'है'."
+
+#: ../../source/patronspreferences.rst:810
+msgid "BorrowerMandatoryField"
+msgstr "BorrowerMandatoryField"
+
+#: ../../source/patronspreferences.rst:812
+msgid ""
+"Asks: The following database columns must be filled in on the patron entry "
+"screen: \\_\\_\\_"
+msgstr ""
+"पूछता है: निम्नलिखित डेटाबेस कॉलम संरक्षक प्रविष्टि स्क्रीन पर भरना होगा: \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:815
+#, fuzzy
+msgid "Default: surname\\|cardnumber"
+msgstr "डिफ़ॉल्ट: surname\\|cardnumber\\|"
+
+#: ../../source/patronspreferences.rst:819
+#, fuzzy
+msgid ""
+"This system preference enables the system administrator to choose which "
+"fields staff is required to fill in when creating or editing patron accounts."
+msgstr ""
+"यह वरीयता सिस्टम प्रशासक को यह चुनने में सक्षम करती है कि आपकी लाइब्रेरी को संरक्षक "
+"प्रविष्टि फ़ॉर्म पर कौन से फ़ील्ड देखने की आवश्यकता नहीं है। फ़ील्ड नामों को अलग करें \\|"
+"( बार)."
+
+#: ../../source/patronspreferences.rst:822
+#, fuzzy
+msgid ""
+"This ensures that basic information is included in each patron record. If a "
+"staff member leaves one of the required fields blank, an error message will "
+"appear and the account will not be created or saved."
+msgstr ""
+"यह वरीयता सिस्टम प्रशासक को यह चुनने में सक्षम करती है कि संरक्षक खातों के लिए आपकी "
+"लाइब्रेरी किस फ़ील्ड की आवश्यकता होगी। फ़ील्ड नामों को अलग करें\\| (बार)। यह सुनिश्चित "
+"करता है कि प्रत्येक संरक्षक रिकॉर्ड में मूलभूत जानकारी शामिल है। यदि कोई संरक्षक आवश्यक "
+"फ़ील्ड में से एक को खाली करता है तो एक त्रुटि संदेश जारी होगा और खाता नहीं बनाया जाएगा।"
+
+#: ../../source/patronspreferences.rst:828
+#: ../../source/patronspreferences.rst:874
+#: ../../source/patronspreferences.rst:979
+#, fuzzy
+msgid ""
+"For help with field names, ask your system administrator or `view the "
+"database structure <http://schema.koha-community.org/>`__ associated with "
+"the borrowers table."
+msgstr ""
+"फ़ील्ड नामों के लिए सहायता के लिए, अपने सिस्टम व्यवस्थापक से पूछें या 'डेटाबेस संरचना "
+"<http://schema.koha-community.org/master/tables/borrowers.html>`__ उधारकर्ता "
+"तालिका से जुड़े हुए देखें।"
+
+#: ../../source/patronspreferences.rst:834
+#: ../../source/patronspreferences.rst:985
+#, fuzzy
+msgid ""
+"If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or :ref:"
+"`BorrowerMandatoryField <BorrowerMandatoryField-label>` (or both) is set, a "
+"button labeled :ref:`\"Quick add new patron\"<quick-add-patron-label>` will "
+"be displayed in the :ref:`patrons toolbar <patrons-label>`."
+msgstr ""
+"यदि या तो :ref:`PatronQuickAddFields` or :ref:`BorrowerMandatoryField` (या "
+"दोनों) सेट है, \"Patrons\" टूलबार में \"त्वरित नया संरक्षक जोड़ें \" लेबल वाला एक बटन "
+"प्रदर्शित किया जाएगा।"
+
+#: ../../source/patronspreferences.rst:843
+msgid "BorrowersTitles"
+msgstr "BorrowersTitles"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:845
+msgid "Asks: Borrowers can have the following titles \\_\\_\\_"
+msgstr "पूछता है: उधारकर्ताओं में निम्नलिखित शीर्षक हो सकते हैं \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:847
+msgid "Default: Mr\\|Mrs\\|Miss\\|Ms"
+msgstr "डिफ़ॉल्ट: Mr\\|Mrs\\|Miss\\|Ms"
+
+#: ../../source/patronspreferences.rst:851
+msgid ""
+"This preference allows the staff to choose the titles that can be assigned "
+"to patrons. The choices present as a drop down list when creating a patron "
+"record."
+msgstr ""
+"यह वरीयता शीर्षक है कि संरक्षक के लिए सौंपा जा सकता है का चयन करने के लिए कर्मचारियों "
+"की अनुमति देता है. विकल्प सूची जब एक संरक्षक रिकॉर्ड बनाने के नीचे एक बूंद के रूप में मौजूद है."
+
+#: ../../source/patronspreferences.rst:857
+#: ../../source/patronspreferences.rst:1078
+msgid "Input multiple choices separated by \\|"
+msgstr "इनपुट कई विकल्पों से अलग कर दिया \\|"
+
+#: ../../source/patronspreferences.rst:862
+msgid "BorrowerUnwantedField"
+msgstr "BorrowerUnwantedField"
+
+#: ../../source/patronspreferences.rst:864
+msgid ""
+"Asks: The following database columns will not appear on the patron entry "
+"screen: \\_\\_\\_"
+msgstr ""
+"पूछता है: निम्नलिखित डेटाबेस कॉलम संरक्षक प्रविष्टि स्क्रीन पर प्रकट नहीं होंगे: \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:869
+#, fuzzy
+msgid ""
+"This system preference enables the system administrator to choose which "
+"fields staff doesn't need to see on the patron entry form."
+msgstr ""
+"यह वरीयता सिस्टम प्रशासक को यह चुनने में सक्षम करती है कि आपकी लाइब्रेरी को संरक्षक "
+"प्रविष्टि फ़ॉर्म पर कौन से फ़ील्ड देखने की आवश्यकता नहीं है। फ़ील्ड नामों को अलग करें \\|"
+"( बार)."
+
+#: ../../source/patronspreferences.rst:881
+msgid "CardnumberLength"
+msgstr "CardnumberLength"
+
+#: ../../source/patronspreferences.rst:883
+msgid "Asks: Card numbers for patrons must be \\_\\_\\_ characters long."
+msgstr "पूछते हैं: संरक्षक के लिए कार्ड नंबर \\_\\_\\_ वर्ण लंबा होना चाहिए."
+
+#: ../../source/patronspreferences.rst:887
+#, fuzzy
+msgid ""
+"The length can be a single number to specify an exact length, a range "
+"separated by a comma (i.e., 'Min,Max'), or a maximum with no minimum (i.e., "
+"^,Max'). If 'cardnumber' is included in the :ref:`BorrowerMandatoryField "
+"<BorrowerMandatoryField-label>` list, the minimum length, if not specified "
+"here, defaults to one."
+msgstr ""
+"लम्बाई एक सटीक लंबाई निर्दिष्ट करने के लिए एक संख्या हो सकती है, एक अल्पविराम (यानी, "
+"'न्यूनतम, अधिकतम') से अलग रेंज, या अधिकतम न्यूनतम (यानी., ^,अधिकतम ')। यदि "
+"'कार्डनंबर' में शामिल किया गया है: ref: `BorrowerMandatoryField` सूची, न्यूनतम लंबाई, "
+"यदि यहां निर्दिष्ट नहीं है, तो एक के लिए डिफ़ॉल्ट"
+
+#: ../../source/patronspreferences.rst:896
+msgid "CollapseFieldsPatronAddForm"
+msgstr "CollapseFieldsPatronAddForm"
+
+#: ../../source/patronspreferences.rst:898
+msgid ""
+"Asks: When adding new patrons or editing existing patrons, collapse the "
+"following fields from the full form (can still be expanded later)"
+msgstr ""
+"पूछता है: नए संरक्षक जोड़ते समय या मौजूदा संरक्षकों को संपादित करते हुए, निम्नलिखित फ़ील्ड "
+"को पूर्ण रूप से संक्षिप्त करें (अभी भी बाद में विस्तारित किया जा सकता है)"
+
+#: ../../source/patronspreferences.rst:903
+msgid "Additional attributes and identifiers"
+msgstr "अतिरिक्त विशेषताओं और identifiers"
+
+#: ../../source/patronspreferences.rst:905
+msgid "Alternate address"
+msgstr "वैकल्पिक पता"
+
+#: ../../source/patronspreferences.rst:907
+msgid "Alternate contact"
+msgstr "वैकल्पिक संपर्क"
+
+#: ../../source/patronspreferences.rst:909
+msgid "Contact information"
+msgstr "संपर्क सूचना"
+
+#: ../../source/patronspreferences.rst:911
+msgid "Guarantor information"
+msgstr "गारंटर जानकारी"
+
+#: ../../source/patronspreferences.rst:913
+msgid "Housebound roles"
+msgstr "हाउसबाउंड भूमिकाएँ"
+
+#: ../../source/patronspreferences.rst:915
+msgid "Library management"
+msgstr "पुस्तकालय प्रबंधन"
+
+#: ../../source/patronspreferences.rst:917
+msgid "Library setup"
+msgstr "लाइब्रेरी सेटअप"
+
+#: ../../source/patronspreferences.rst:919
+msgid "Main address"
+msgstr "मुख्य संबोधन"
+
+#: ../../source/patronspreferences.rst:921
+msgid "OPAC/Staff login"
+msgstr "ओपेक/स्टाफ लॉगिन"
+
+#: ../../source/patronspreferences.rst:923
+msgid "Organization/Patron identity"
+msgstr "संगठन/संरक्षक पहचान"
+
+#: ../../source/patronspreferences.rst:925
+msgid "Patron account flags (existing patrons)"
+msgstr "संरक्षक खाता ध्वज (मौजूदा संरक्षक)"
+
+#: ../../source/patronspreferences.rst:927
+msgid "Patron messaging preferences"
+msgstr "संरक्षक संदेश वरीयताएँ"
+
+#: ../../source/patronspreferences.rst:929
+msgid "Patron restrictions (existing patrons)"
+msgstr "संरक्षक प्रतिबंध (मौजूदा संरक्षक)"
+
+#: ../../source/patronspreferences.rst:933
+msgid ""
+"This system preference allows you to temporarily hide sections from the "
+"patron add form and the patron editing form. The sections will be collapsed "
+"and staff will be able to expand them if needed."
+msgstr ""
+"यह सिस्टम वरीयता आपको संरक्षक ऐड फॉर्म और संरक्षक संपादन फॉर्म से अस्थायी रूप से अनुभागों "
+"को छिपाने की अनुमति देती है। अनुभाग ध्वस्त हो जाएंगे और जरूरत पड़ने पर कर्मचारी उनका "
+"विस्तार कर सकेंगे।"
+
+#: ../../source/patronspreferences.rst:937
+#, fuzzy
+msgid ""
+"If you would rather completely hide sections, without the possibility of "
+"expanding them, enter the field names in :ref:`BorrowerUnwantedField "
+"<BorrowerUnwantedField-label>`."
+msgstr ""
+"यदि आप इसके विस्तार की संभावना के बिना, पूरी तरह से वर्गों को छिपाएंगे, तो फ़ील्ड नामों "
+"को दर्ज करें :ref:`BorrowerUnwantedField`."
+
+#: ../../source/patronspreferences.rst:943
+msgid "PatronDuplicateMatchingAddFields"
+msgstr "PatronDuplicateMatchingAddFields"
+
+#: ../../source/patronspreferences.rst:945
+msgid ""
+"Asks: The following database columns: \\_\\_\\_ will be used to detect "
+"possible duplicates when adding a new patron."
+msgstr ""
+"पूछता है: निम्नलिखित डेटाबेस कॉलम: \\_\\_\\_ का उपयोग नए संरक्षक को जोड़ते समय संभावित "
+"डुप्लिकेट का पता लगाने के लिए किया जाएगा।"
+
+#: ../../source/patronspreferences.rst:948
+msgid "Default: surname\\|firstname\\|dateofbirth"
+msgstr "डिफाल्ट: surname\\|firstname\\|dateofbirth"
+
+#: ../../source/patronspreferences.rst:952
+msgid ""
+"This system preference allows you to choose which fields will be used to "
+"detect duplicate patrons."
+msgstr ""
+"यह प्रणाली वरीयता आपको यह चुनने की अनुमति देती है कि डुप्लिकेट संरक्षक का पता लगाने के "
+"लिए किन क्षेत्रों का उपयोग किया जाएगा। "
+
+#: ../../source/patronspreferences.rst:959
+msgid "PatronQuickAddFields"
+msgstr "PatronQuickAddFields"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:961
+#, fuzzy
+msgid ""
+"Asks: The following database columns \\_\\_\\_ will be added to the patron "
+"quick add form when entering a new patron. Displays only mandatory fields "
+"and fields specified here. If applicable, the guarantor form will be shown "
+"as well, individual fields in that form will be ignored."
+msgstr ""
+"पूछता है: \\_\\_\\_ (\\| के साथ अलग कॉलम) एक नया संरक्षक दर्ज करते समय इन क्षेत्रों को "
+"संरक्षक त्वरित जोड़ फ़ॉर्म में जोड़ें। यहां निर्दिष्ट अनिवार्य फ़ील्ड और फ़ील्ड प्रदर्शित करता है। "
+"यदि लागू हो, तो गारंटीकर्ता फॉर्म भी दिखाया जाएगा, उस फ़ॉर्म के अलग-अलग फ़ील्ड को "
+"अनदेखा कर दिया जाएगा."
+
+#: ../../source/patronspreferences.rst:966
+#: ../../source/patronspreferences.rst:1158
+#: ../../source/patronspreferences.rst:1231
+msgid "Default: blank"
+msgstr "डिफ़ॉल्ट: खाली"
+
+#: ../../source/patronspreferences.rst:970
+msgid ""
+"This system preference can be used to add fields to the :ref:`\"Quick add "
+"new patron\" form<quick-add-patron-label>`."
+msgstr ""
+
+#: ../../source/patronspreferences.rst:973
+msgid ""
+"The :ref:`\"Quick add new patron\" form<quick-add-patron-label>` only shows "
+"fields specified in this system preference and in :ref:"
+"`BorrowerMandatoryField <borrowermandatoryfield-label>`"
+msgstr ""
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:994
+msgid "uppercasesurnames"
+msgstr "uppercasesurnames"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:996
+msgid "Asks: \\_\\_\\_ store and display surnames (last names) in upper case."
+msgstr "पूछता है :\\_\\_\\_ अपर केस में स्टोर और उपनाम (अंतिम नाम) प्रदर्शित करें."
+
+#: ../../source/patronspreferences.rst:1009
+msgid "Patron relationships"
+msgstr "संरक्षक रिश्ते"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1014
+msgid "AllowStaffToSetCheckoutsVisibilityForGuarantor"
+msgstr "AllowStaffToSetCheckoutsVisibilityForGuarantor"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1016
+msgid ""
+"Asks: \\_\\_\\_ staff to set the ability for a patron's checkouts to be "
+"viewed by linked patrons in the OPAC."
+msgstr ""
+"पूछता है: \\_\\_\\_ कर्मचारियों को ओपेक में जुड़े संरक्षक द्वारा देखे जाने वाले संरक्षक के चेकआउट "
+"की क्षमता निर्धारित करने के लिए."
+
+#: ../../source/patronspreferences.rst:1029
+msgid ""
+"This system preference controls whether the staff can see the option to show "
+"the checkouts to linked patrons in the OPAC."
+msgstr ""
+"यह प्रणाली वरीयता नियंत्रित करती है कि कर्मचारी ओपेक में जुड़े संरक्षक को चेकआउट दिखाने का "
+"विकल्प देख सकते हैं या नहीं।"
+
+#: ../../source/patronspreferences.rst:1032
+#: ../../source/patronspreferences.rst:1055
+msgid "|image1472|"
+msgstr "|image1472|"
+
+#: ../../source/patronspreferences.rst:1037
+msgid "AllowStaffToSetFinesVisibilityForGuarantor"
+msgstr "AllowStaffToSetFinesVisibilityForGuarantor"
+
+#: ../../source/patronspreferences.rst:1039
+msgid ""
+"Asks: \\_\\_\\_ staff to set the ability for a patron's fines to be viewed "
+"by linked patrons in the OPAC."
+msgstr ""
+"पूछता है: ओपेक में जुड़े संरक्षकों द्वारा संरक्षक के जुर्माना की क्षमता निर्धारित करने के लिए \\_"
+"\\_\\_ स्टाफ।"
+
+#: ../../source/patronspreferences.rst:1052
+msgid ""
+"This system preference controls whether the staff can see the option to show "
+"the fines to linked patrons in the OPAC."
+msgstr ""
+"यह प्रणाली वरीयता नियंत्रित करती है कि कर्मचारी ओपेक में जुड़े संरक्षक को जुर्माना दिखाने का "
+"विकल्प देख सकते हैं या नहीं।"
+
+#: ../../source/patronspreferences.rst:1060
+msgid "borrowerRelationship"
+msgstr "borrowerRelationship"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1062
+msgid "Asks: Guarantors can be the following of those they guarantee \\_\\_\\_"
+msgstr ""
+"पूछता है: गारंटीकर्ता उन लोगों के निम्नलिखित हो सकते हैं जो वे गारंटी देते हैं \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:1064
+msgid "Default: father\\|mother"
+msgstr "डिफ़ॉल्ट: father\\|mother"
+
+#: ../../source/patronspreferences.rst:1068
+msgid ""
+"This preference enables the system administrator to define valid "
+"relationships between a guarantor (usually a parent) and a guarantee "
+"(usually a child). Defining values for this field does not make the "
+"guarantor field required when adding a guarantee type patron. This "
+"preference creates a drop down list identifying the relationship of the "
+"guarantor to the guarantee. To disable the ability to add children types in "
+"Koha you can leave this field blank."
+msgstr ""
+"यह वरीयता सिस्टम प्रशासक को एक गारंटर (आमतौर पर माता-पिता) और एक गारंटी (आमतौर "
+"पर एक बच्चे) के बीच वैध संबंधों को परिभाषित करने में सक्षम बनाती है। इस क्षेत्र के लिए मानों "
+"को परिभाषित करना गारंटर प्रकार के संरक्षक को जोड़ते समय गारंटर क्षेत्र को आवश्यक नहीं "
+"बनाता है। यह वरीयता गारंटर की गारंटी के संबंध की पहचान करने वाली एक ड्रॉप डाउन सूची "
+"बनाती है। कोहा में बच्चों के प्रकार जोड़ने की क्षमता को अक्षम करने के लिए आप इस क्षेत्र को "
+"खाली छोड़ सकते हैं।"
+
+#: ../../source/patronspreferences.rst:1083
+msgid "PrefillGuaranteeField"
+msgstr "PrefillGuaranteeField"
+
+#: ../../source/patronspreferences.rst:1085
+msgid ""
+"Asks: When adding a guarantee to a guarantor patron fill the following "
+"fields in the guarantee's member entry form from the guarantor's record: \\_"
+"\\_\\_"
+msgstr ""
+"पूछते हैं: गारंटर की गारंटी के लिए एक गारंटर जोड़ने पर, गारंटर के रिकॉर्ड से गारंटी के सदस्य "
+"प्रविष्टि फॉर्म में निम्नलिखित फ़ील्ड भरें: \\_\\_\\_"
+
+#: ../../source/patronspreferences.rst:1088
+msgid "Default:"
+msgstr "डिफाल्ट:"
+
+#: ../../source/patronspreferences.rst:1090
+msgid "Contact - Primary email"
+msgstr "संपर्क - प्राथमिक ईमेल"
+
+#: ../../source/patronspreferences.rst:1092
+msgid "Contact - Primary phone"
+msgstr "संपर्क - प्राथमिक फोन"
+
+#: ../../source/patronspreferences.rst:1094
+msgid "Main address - Address"
+msgstr "मुख्य पता - पता"
+
+#: ../../source/patronspreferences.rst:1096
+msgid "Main address - City"
+msgstr "मुख्य पता - नगर"
+
+#: ../../source/patronspreferences.rst:1098
+msgid "Main address - Country"
+msgstr "मुख्य पता - देश"
+
+#: ../../source/patronspreferences.rst:1100
+msgid "Main address - State"
+msgstr "मुख्य पता - राज्य"
+
+#: ../../source/patronspreferences.rst:1102
+msgid "Main address - ZIP/Postal code"
+msgstr "मुख्य पता - ज़िप/पोस्टल कोड"
+
+#: ../../source/patronspreferences.rst:1104
+msgid "Main address - street number"
+msgstr "मुख्य पता - सड़क संख्या"
+
+#: ../../source/patronspreferences.rst:1108
+msgid ""
+"This system preference is used to copy information from a guarantor account "
+"to a guarantee account when using the 'Add guarantee' button"
+msgstr ""
+"'गारंटी जोड़ें' बटन का उपयोग करते समय गारंटी प्रणाली खाते से गारंटी खाते में जानकारी की "
+"प्रतिलिपि बनाने के लिए इस प्रणाली वरीयता का उपयोग किया जाता है"
+
+#: ../../source/patronspreferences.rst:1114
+msgid "Privacy"
+msgstr "प्राइवेसी"
+
+#: ../../source/patronspreferences.rst:1119
+msgid "GDPR\\_Policy"
+msgstr "GDPR\\_Policy"
+
+#: ../../source/patronspreferences.rst:1121
+msgid ""
+"Asks: Set GDPR policy to \\_\\_\\_ GDPR is the EU General Data Protection "
+"Regulation. When you enforce, patrons need to give consent before using the "
+"OPAC. If you set to permissive, Koha will warn but not enforce. NOTE: If you "
+"enable this you will also have to set the URL of your public privacy policy "
+"with the PrivacyPolicyURL setting."
+msgstr ""
+"पूछते हैं: GDPR नीति को \\_\\_\\_ GDPR पर सेट करें यूरोपीय संघ सामान्य डेटा सुरक्षा "
+"विनियमन है। जब आप लागू करते हैं, तो संरक्षक को ओपीएसी का उपयोग करने से पहले सहमति देने "
+"की आवश्यकता होती है। यदि आप अनुमति देने के लिए तैयार हैं, तो कोहा चेतावनी देगा लेकिन लागू "
+"नहीं करेगा। नोट: यदि आप इसे सक्षम करते हैं, तो आपको PrivacyPolicyURL सेटिंग के साथ "
+"अपनी सार्वजनिक गोपनीयता नीति का URL भी सेट करना होगा।"
+
+#: ../../source/patronspreferences.rst:1127
+msgid "Default: Disabled"
+msgstr "डिफ़ॉल्ट: अक्षम"
+
+#: ../../source/patronspreferences.rst:1131
+msgid "Disabled"
+msgstr "अक्षम"
+
+#: ../../source/patronspreferences.rst:1133
+msgid "Enforced"
+msgstr "लागू करना"
+
+#: ../../source/patronspreferences.rst:1135
+msgid "Permissive"
+msgstr "अनुज्ञात्मक"
+
+#: ../../source/patronspreferences.rst:1139
+msgid ""
+"This system preference enables a GDPR consent form to appear on the OPAC "
+"when a patron attempts to login. If this preference is set as Enforced then "
+"when a patron attempts to log into the OPAC a GDPR consent form be presented "
+"to them. The patron will have to provide consent to the library's GDPR "
+"policy before they can gain access to their account details. If the patron "
+"does not consent to the GDPR policy they will be logged out of their "
+"account. If the preference is set to Permissive then the patron will be "
+"presented with the GDPR consent form but they will not be required to give "
+"consent to access their patron account. If the preference is set to Disabled "
+"then no GDPR consent form will appear when patron logs into the OPAC."
+msgstr ""
+"जब कोई संरक्षक लॉगिन करने का प्रयास करता है, तो यह सिस्टम वरीयता GDPR सहमति फॉर्म "
+"को OPAC पर प्रदर्शित करने में सक्षम बनाता है। यदि यह प्राथमिकता लागू होती है, तो जब "
+"संरक्षक ओपीएसी में प्रवेश करने का प्रयास करते हैं तो जीडीपीआर सहमति प्रपत्र उन्हें प्रस्तुत "
+"किया जाता है। संरक्षक को अपने खाते के विवरण तक पहुंच प्राप्त करने से पहले पुस्तकालय की "
+"जीडीपीआर नीति पर सहमति प्रदान करनी होगी। यदि संरक्षक GDPR नीति के लिए सहमति नहीं "
+"देते हैं तो उन्हें उनके खाते से लॉग आउट किया जाएगा। यदि वरीयता अनुमति के लिए निर्धारित की "
+"जाती है, तो संरक्षक को GDPR सहमति फॉर्म के साथ प्रस्तुत किया जाएगा, लेकिन उन्हें अपने "
+"संरक्षक खाते तक पहुंचने के लिए सहमति देने की आवश्यकता नहीं होगी। यदि प्राथमिकता को अक्षम "
+"पर सेट किया जाता है, तो ओपीएसी में संरक्षक लॉग होने पर कोई जीडीपीआर सहमति फॉर्म नहीं "
+"दिखाई देगा।"
+
+#: ../../source/patronspreferences.rst:1153
+msgid "PrivacyPolicyURL"
+msgstr "PrivacyPolicyURL"
+
+#: ../../source/patronspreferences.rst:1155
+msgid ""
+"Asks: Use the following URL \\_\\_\\_ to refer to your local privacy policy "
+"in messages about privacy and data protection."
+msgstr ""
+"पूछें: गोपनीयता और डेटा सुरक्षा के बारे में संदेशों में अपनी स्थानीय गोपनीयता नीति को संदर्भित "
+"करने के लिए निम्न URL\\_\\_\\_ का उपयोग करें।"
+
+#: ../../source/patronspreferences.rst:1162
+msgid "If you enforce GDPR policy, make sure that this page is not blocked."
+msgstr "यदि आप GDPR नीति लागू करते हैं, तो सुनिश्चित करें कि यह पृष्ठ अवरुद्ध नहीं है।"
+
+#: ../../source/patronspreferences.rst:1166
+msgid ""
+"The URL is only displayed if :ref:`GDPR\\_Policy <gdpr-policy-label>` is set."
+msgstr ""
+"URL केवल तभी प्रदर्शित किया जाता है यदि :ref:`GDPR\\_Policy <gdpr-policy-label>` "
+"सेट है। "
+
+#: ../../source/patronspreferences.rst:1172
+msgid "UnsubscribeReflectionDelay, PatronAnonymizeDelay and PatronRemovalDelay"
+msgstr "UnsubscribeReflectionDelay, PatronAnonymizeDelay और PatronRemovalDelay"
+
+#: ../../source/patronspreferences.rst:1174
+msgid ""
+"Asks: Lock/expire patrons that submitted an unsubscribe request (refused "
+"consent) after \\_\\_\\_ days, anonymize locked/expired accounts after \\_\\_"
+"\\_ days and remove anonymized patron accounts after \\_\\_\\_ days."
+msgstr ""
+"पूछता है: \\_\\_\\_ दिनों के बाद एक सदस्यता समाप्त (सहमति से इनकार कर दिया) प्रस्तुत "
+"करने वाले लॉक/एक्सपायर संरक्षक, \\_\\_\\_ दिनों के बाद बंद / समाप्त हो चुके खातों को "
+"अनामांकित करें और \\_\\_\\_ दिनों के बाद अनाम खातों को हटा दें ।"
+
+#: ../../source/patronspreferences.rst:1180
+msgid ""
+"This system preference is used to purge accounts of patrons who have opted "
+"out/refused consent in the GDPR consent form (see :ref:`GDPR\\_Policy <gdpr-"
+"policy-label>`)."
+msgstr ""
+"इस प्रणाली वरीयता का उपयोग उन संरक्षकों के खातों को शुद्ध करने के लिए किया जाता है "
+"जिन्होंने जीडीपीआर सहमति प्रपत्र में सहमति / अस्वीकार कर दी है (देखें :ref:`GDPR"
+"\\_Policy <gdpr-policy-label>`)."
+
+#: ../../source/patronspreferences.rst:1183
+msgid ""
+"The first box is the number of days after which an opt-out patron's account "
+"should be locked (equivalent of having entered the wrong password too many "
+"times)"
+msgstr ""
+"पहला बॉक्स उन दिनों की संख्या है, जिसके बाद एक ऑप्ट-आउट संरक्षक का खाता बंद होना चाहिए "
+"(कई बार गलत पासवर्ड दर्ज करने के बराबर)"
+
+#: ../../source/patronspreferences.rst:1187
+msgid ""
+"The second box is the number of days after which locked account should be "
+"anonymized"
+msgstr ""
+"दूसरा बॉक्स उन दिनों की संख्या है जिसके बाद लॉक किए गए खाते को बेनामी होना चाहिए"
+
+#: ../../source/patronspreferences.rst:1190
+msgid ""
+"The third box is the number of days after which anonymized accounts are "
+"deleted"
+msgstr "तीसरा बॉक्स उन दिनों की संख्या है जिसके बाद अज्ञात खाते हटा दिए जाते हैं"
+
+#: ../../source/patronspreferences.rst:1196
+msgid "Security"
+msgstr "सुरक्षा"
+
+#: ../../source/patronspreferences.rst:1201
+msgid "EnableExpiredPasswordReset"
+msgstr "EnableExpiredPasswordReset"
+
+#: ../../source/patronspreferences.rst:1203
+msgid ""
+"Asks: \\_\\_\\_  the ability for patrons to directly reset their password "
+"when it is expired."
+msgstr ""
+"पूछता है: \\_\\_\\_  समापन समाप्त होने पर संरक्षक के लिए सीधे अपना पासवर्ड रीसेट करने "
+"की क्षमता।"
+
+#: ../../source/patronspreferences.rst:1206
+msgid "Default: Don't enable"
+msgstr "डिफ़ॉल्ट: सक्षम न करें"
+
+#: ../../source/patronspreferences.rst:1216
+msgid ""
+"When using the password expiry functionality, patrons must reset their "
+"password once it is expired. By default, this is done through email, "
+"similarly to the \"Forgot your password?\" functionality."
+msgstr ""
+"पासवर्ड समाप्ति कार्यक्षमता का उपयोग करते समय, संरक्षकों को अपना पासवर्ड समाप्त होने के "
+"बाद उसे रीसेट करना होगा। डिफ़ॉल्ट रूप से, यह ईमेल के माध्यम से किया जाता है, ठीक उसी "
+"तरह जैसे \"अपना पासवर्ड भूल गए?\" कार्यक्षमता।"
+
+#: ../../source/patronspreferences.rst:1220
+msgid "This system preference lets patrons reset their password directly."
+msgstr "यह सिस्टम वरीयता संरक्षकों को सीधे अपना पासवर्ड रीसेट करने देती है।"
+
+#: ../../source/patronspreferences.rst:1222
+msgid "|passwordreset|"
+msgstr "|passwordreset|"
+
+#: ../../source/patronspreferences.rst:1227
+msgid "FailedLoginAttempts"
+msgstr "FailedLoginAttempts"
+
+#: ../../source/patronspreferences.rst:1229
+msgid ""
+"Asks: Block a patron's account if it reaches \\_\\_\\_ failed login attempts."
+msgstr ""
+"पूछते हैं: यदि यह \\_\\_\\_ विफल लॉगिन प्रयासों तक पहुंचता है तो एक संरक्षक के खाते को "
+"अवरुद्ध करें।"
+
+#: ../../source/patronspreferences.rst:1235
+msgid ""
+"This is used to block a patron's account after they entered the wrong "
+"password too many times"
+msgstr ""
+"कई बार गलत पासवर्ड डालने के बाद संरक्षक के खाते को ब्लॉक करने के लिए इसका उपयोग किया "
+"जाता है"
+
+#: ../../source/patronspreferences.rst:1241
+msgid "minPasswordLength"
+msgstr "minPasswordLength"
+
+#: ../../source/patronspreferences.rst:1243
+msgid ""
+"Asks: Login passwords for staff and patrons must be at least \\_\\_\\_ "
+"characters long."
+msgstr ""
+"पूछता है: स्टाफ और संरक्षक के लिए लॉगिन पासवर्ड कम से कम \\_\\_\\_ वर्ण लंबा होना "
+"चाहिए."
+
+#: ../../source/patronspreferences.rst:1246
+msgid "Default: 8"
+msgstr "डिफ़ॉल्ट: 8"
+
+#: ../../source/patronspreferences.rst:1250
+msgid "This applies to both the staff login and the patron OPAC login."
+msgstr "यह दोनों कर्मचारियों को लॉग इन और संरक्षक ओपेक लॉग इन करने के लिए लागू होता है."
+
+#: ../../source/patronspreferences.rst:1254
+msgid ""
+"Password length can also be set by :ref:`patron category<patron-categories-"
+"label>`."
+msgstr ""
+"पासवर्ड की लंबाई :ref:`संरक्षक श्रेणी<patron-categories-label>`. द्वारा भी निर्धारित "
+"की जा सकती है."
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1260
+msgid "RequireStrongPassword"
+msgstr "RequireStrongPassword"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1262
+msgid "Asks: \\_\\_\\_ a strong password for staff and patrons"
+msgstr "पूछते हैं: \\_\\_\\_स्टाफ और संरक्षकों के लिए एक मजबूत पासवर्ड"
+
+#: ../../source/patronspreferences.rst:1264
+msgid "Default: Require"
+msgstr "डिफ़ॉल्ट: आवश्यक"
+
+#: ../../source/patronspreferences.rst:1268
+msgid "Don't require"
+msgstr "की आवश्यकता नहीं है"
+
+#: ../../source/patronspreferences.rst:1270
+msgid "Require"
+msgstr "आवश्यक है"
+
+# Patrons > General
+#: ../../source/patronspreferences.rst:1274
+msgid ""
+"If set to 'require' this system preference will require patron and staff "
+"passwords to contain at least one digit, one lowercase and one uppercase."
+msgstr ""
+"यदि इस सिस्टम वरीयता को 'आवश्यकता' पर सेट किया गया है तो कम से कम एक अंक, एक "
+"लोअरकेस और एक अपरकेस रखने के लिए संरक्षक और स्टाफ पासवर्ड की आवश्यकता होगी।"
+
+#: ../../source/patronspreferences.rst:1279
+msgid ""
+"Password strength can also be set by :ref:`patron category<patron-categories-"
+"label>`."
+msgstr ""
+"पासवर्ड की ताकत :ref:`संरक्षक श्रेणी<patron-categories-label>` द्वारा भी निर्धारित "
+"की जा सकती है।"
+
+#~ msgid ""
+#~ "AutoEmailOpacUser allows library users to be notified by email of their "
+#~ "account details when a new account is opened at the email address "
+#~ "specified in the :ref:`AutoEmailPrimaryAddress` preference. The email "
+#~ "contains the username and password given to or chosen by the patron when "
+#~ "signing up for their account and can be customized by editing the "
+#~ "`ACCTDETAILS <#ACCTDETAILS>`__ notice."
+#~ msgstr ""
+#~ "AutoEmailOpacUser लाइब्रेरी उपयोगकर्ताओं को उनके खाते के विवरण के ईमेल द्वारा "
+#~ "अधिसूचित किया जा सकता है जब निर्दिष्ट ईमेल पते पर नया खाता खोला जाता है : ref: "
+#~ "`AutoEmailPrimaryAddress` वरीयता। ईमेल में उनके खाते के लिए साइन अप करते समय "
+#~ "संरक्षक द्वारा दिए गए या चुने गए उपयोगकर्ता नाम और पासवर्ड होते हैं और उन्हें "
+#~ "`ACCTDETAILS <#ACCTDETAILS>`__ नोटिस संपादित करके अनुकूलित किया जा सकता है।"
+
+#~ msgid "Separate columns with \\|"
+#~ msgstr "साथ अलग-अलग कॉलम \\|"
+
+#~ msgid ""
+#~ "See the `database schema (borrowers table) <http://schema.koha-community."
+#~ "org/>`__ to know the field names."
+#~ msgstr ""
+#~ "देखें  `डेटाबेस स्कीमा (उधारकर्ता तालिका) <http: //schema.koha- community.org/"
+#~ ">`_ फ़ील्ड नामों को जानने के लिए।"
+
+#~ msgid ""
+#~ "**Note** If either :ref:`PatronQuickAddFields` or :ref:"
+#~ "`BorrowerMandatoryField` (or both) is set, a button labeled \"Quick add "
+#~ "new patron\" will be displayed in the \"Patrons\" toolbar."
+#~ msgstr ""
+#~ "**नोट** यदि या तो: ref: `PatronQuickAddFields` या : ref:` "
+#~ "BorrowerMandatoryField` (या दोनों) सेट है, \"Patrons\" टूलबार में \"त्वरित नया "
+#~ "संरक्षक जोड़ें \" लेबल वाला एक बटन प्रदर्शित किया जाएगा।"
+
+#~ msgid ""
+#~ "It is possible to add custom :ref:`patron attributes <patron-attribute-"
+#~ "types-label>` in the quick add form with the following syntax: "
+#~ "patron_attr_N (for example patron_attr_2). The N refers to the id of the "
+#~ "attribute and requires a bit of guesswork (normally it will be the order "
+#~ "in which you entered them in the :ref:`patron attribute types section of "
+#~ "the administration module <patron-attribute-types-label>`)."
+#~ msgstr ""
+#~ "कस्टम जोड़ने के लिए संभव है :ref:`संरक्षक विशेषताओं <patron-attribute-types- "
+#~ "label>' निम्नलिखित वाक्यविन्यास के साथ त्वरित जोड़ें फ़ॉर्म में: patron_attr_N "
+#~ "(उदाहरण के लिए patron_attr_2)। एन विशेषता के आईडी को संदर्भित करता है और थोड़ा "
+#~ "सा अनुमान लगाने की आवश्यकता होती है (आमतौर पर यह वह क्रम होगा जिसमें आपने उन्हें दर्ज "
+#~ "किया था: ref: 'प्रशासन मॉड्यूल के संरक्षक गुण प्रकार अनुभाग <patron-attribute-type-"
+#~ "label >`)."

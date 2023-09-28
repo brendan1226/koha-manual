@@ -1,0 +1,694 @@
+# Compendium of ar.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:25-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Pootle-Path: /ar/manual22.11/authoritiespreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/authoritiespreferences.rst:6
+msgid "Authorities"
+msgstr "إستناد"
+
+#: ../../source/authoritiespreferences.rst:8
+#, fuzzy
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Authorities"
+msgstr "للوصول: المزيد > الإدارة > تفضيلات النظام العامة"
+
+#: ../../source/authoritiespreferences.rst:14
+msgid "General"
+msgstr " عام"
+
+#: ../../source/authoritiespreferences.rst:19
+msgid "AuthDisplayHierarchy"
+msgstr "عرض المؤلف"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:21
+msgid ""
+"Asks: \\_\\_\\_ broader term/narrower term hierarchies when viewing "
+"authorities."
+msgstr ""
+"الصيغة: \\_\\_\\_ التسلسلات الهرمية للمصطلح الأوسع/المصطلح الأضيق عند عرض "
+"الاستنادات."
+
+#: ../../source/authoritiespreferences.rst:23
+#, fuzzy
+msgid "Default: Don't show"
+msgstr "الإفتراضي: لا تستخدم"
+
+#: ../../source/authoritiespreferences.rst:25
+#: ../../source/authoritiespreferences.rst:145
+#: ../../source/authoritiespreferences.rst:160
+#: ../../source/authoritiespreferences.rst:192
+#: ../../source/authoritiespreferences.rst:258
+#: ../../source/authoritiespreferences.rst:303
+#: ../../source/authoritiespreferences.rst:333
+#: ../../source/authoritiespreferences.rst:355
+#: ../../source/authoritiespreferences.rst:425
+msgid "Values:"
+msgstr "القيم:"
+
+#: ../../source/authoritiespreferences.rst:27
+#, fuzzy
+msgid "Don't show"
+msgstr "لا تستخدم"
+
+#: ../../source/authoritiespreferences.rst:29
+msgid "Show"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:31
+#: ../../source/authoritiespreferences.rst:98
+#: ../../source/authoritiespreferences.rst:121
+#: ../../source/authoritiespreferences.rst:171
+#: ../../source/authoritiespreferences.rst:221
+#: ../../source/authoritiespreferences.rst:242
+#: ../../source/authoritiespreferences.rst:270
+#: ../../source/authoritiespreferences.rst:309
+#: ../../source/authoritiespreferences.rst:339
+#: ../../source/authoritiespreferences.rst:377
+#: ../../source/authoritiespreferences.rst:394
+#: ../../source/authoritiespreferences.rst:431
+msgid "Description:"
+msgstr "وصف:"
+
+#: ../../source/authoritiespreferences.rst:33
+msgid ""
+"When set to 'Show' broader and narrower 'See also' references will be "
+"displayed in a tree at the top of the record in both the staff interface and "
+"the OPAC."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:37
+#, fuzzy
+msgid "|AuthDisplayHierarchy|"
+msgstr "عرض المؤلف"
+
+#: ../../source/authoritiespreferences.rst:39
+msgid ""
+"For MARC21, in order for this display to appear, the records must have 5XX "
+"with the relationship code in $w and the authority number (authid) in $9."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:44
+msgid ""
+"The relationship codes in $w can be found on the Library of Congress website "
+"under `Tracings and references-General information <https://www.loc.gov/marc/"
+"authority/adtracing.html>`_"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:47
+msgid "g - Broader term"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:49
+msgid "h - Narrower term"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:51
+msgid ""
+"For example, the records in the above screenshot have the following "
+"information::"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:80
+msgid ""
+"The relationships must be bidirectional, meaning the broader term must "
+"reference the narrower term and the narrower term must reference the broader "
+"term."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:87
+#, fuzzy
+msgid "AuthorityControlledIndicators"
+msgstr "تحكم الاستناد"
+
+#: ../../source/authoritiespreferences.rst:89
+msgid ""
+"Asks: Use the following text to edit how authority records control "
+"indicators of attached biblio fields (and possibly subfield $2). Lines "
+"starting with a comment symbol (#) are skipped. Each line should be of the "
+"form: (marc21|unimarc), tag, ind1:(auth1|auth2|some_value), ind2:(auth1|"
+"auth2|thesaurus|some_value). Here auth1 and auth2 refer to the indicators of "
+"the authority record, tag is a biblio field number or an asterisk (*), and "
+"some_value is a fixed value (one character). The MARC21 option thesaurus "
+"refers to indicators controlled by authority field 008/11 and 040$f."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:100
+#, fuzzy
+msgid "Used when merging authorities."
+msgstr "بحث الاستنادات"
+
+#: ../../source/authoritiespreferences.rst:102
+msgid ""
+"Controls how the indicators of linked authority records affect the "
+"corresponding biblio indicators. Currently, the default value is fine-tuned "
+"for MARC21 and copies the authority indicators for UNIMARC."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:106
+msgid ""
+"For example, a MARC21 field 100 in a biblio record should pick its first "
+"indicator from the linked authority record. The second indicator is not "
+"controlled by the authority. This report supports such MARC conventions."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:113
+#, fuzzy
+msgid "AuthorityMergeLimit"
+msgstr "الاستناد"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:115
+#, fuzzy
+msgid ""
+"Asks: When modifying an authority record, do not update attached "
+"bibliographic records if the number exceeds \\_\\_\\_ records. (Above this "
+"limit, the :ref:`merge_authority cron job<cron-update-authorities-label>` "
+"will update them.)"
+msgstr ""
+"الصيغة: عند تعديل تسجيلة استناد، لا تقم بتحديث التسجيلات البيبلوغرافية "
+"المرفقة بها إذا تجاوز العدد \\_\\_\\_ تسجيلة. (فوق هذا الحد، سيقوم كرون "
+"merge_authority بدمجها.)"
+
+#: ../../source/authoritiespreferences.rst:119
+msgid "Default: 50"
+msgstr "الافتراضي: 50"
+
+#: ../../source/authoritiespreferences.rst:123
+msgid ""
+"This system preference determines the maximum number of bibliographic "
+"records that can be updated when an authority record changes."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:126
+#, fuzzy
+msgid ""
+"This helps prevent overusing resources if an authority record is linked to "
+"many bibliographic records."
+msgstr ""
+"هذا التفضيل يتحكم بالقيم الإفتراضية في الحقل 008 بالتسجيلات الإستنادية. هذا "
+"لا يؤثر على التسجيلات الببليوغرافية."
+
+#: ../../source/authoritiespreferences.rst:129
+msgid ""
+"Make sure to enable the :ref:`merge_authority cron job<cron-update-"
+"authorities-label>` to catch the updates that wouldn't otherwise be "
+"transferred to bibliographic records."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:136
+#, fuzzy
+msgid "AuthorityMergeMode"
+msgstr "تسجيلة الاستناد"
+
+#: ../../source/authoritiespreferences.rst:138
+#, fuzzy
+msgid "Default: loose"
+msgstr "الإفتراضي: إستخدم"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:140
+msgid ""
+"Asks: When updating biblio records from an attached authority record "
+"(\"merging\"), handle subfields of relevant biblio record fields in \\_\\_"
+"\\_ mode. In strict mode subfields that are not found in the authority "
+"record, are deleted. Loose mode will keep them. Loose mode is the historical "
+"behavior and still the default."
+msgstr ""
+"الصيغة: عند تحديث التسجيلات البيبلوغرافية من تسجيلة استناد مرفقة (\"دمج\")، "
+"قم بالتعامل مع الحقول الفرعية لحقول التسجيلة البيبلوغرافية ذات الصلة في وضع "
+"\\_\\_\\_ . في الوضع المقيد يتم حذف الحقول الفرعية التي لا يتم العثور عليها "
+"في تسجيلة الاستناد. بينما يحتفظ بها الوضع السائب. الوضع السائب هو السلوك "
+"التاريخي ولايزال هو الافتراضي."
+
+#: ../../source/authoritiespreferences.rst:147
+#, fuzzy
+msgid "loose"
+msgstr "اختر"
+
+#: ../../source/authoritiespreferences.rst:149
+#, fuzzy
+msgid "strict"
+msgstr "محدود"
+
+#: ../../source/authoritiespreferences.rst:154
+msgid "AutoCreateAuthorities"
+msgstr "AutoCreateAuthorities"
+
+#: ../../source/authoritiespreferences.rst:156
+msgid "Default: do not generate"
+msgstr "الإفتراضي: لا تولِّد"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:158
+#, fuzzy
+msgid ""
+"Asks: When editing records, \\_\\_\\_ authority records that are missing."
+msgstr ""
+"الصيغة: عند تحرير التسجيلات،  \\_\\_\\_ لها بإنشاء تسجيلات استناد جديدة "
+"تلقائيًا عند الحاجة، بدلا من الإشارة إلى الاستنادات الحالية."
+
+#: ../../source/authoritiespreferences.rst:162
+msgid "do not generate"
+msgstr "لا تولِّد"
+
+#: ../../source/authoritiespreferences.rst:164
+msgid "generate"
+msgstr "ولِّد"
+
+#: ../../source/authoritiespreferences.rst:166
+#: ../../source/authoritiespreferences.rst:215
+#: ../../source/authoritiespreferences.rst:236
+#: ../../source/authoritiespreferences.rst:389
+msgid "**Important**"
+msgstr "**هام**"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:168
+msgid ""
+"`BiblioAddsAuthorities <#biblioaddsauthorities>`__ must be set to \"allow\" "
+"for this to have any effect"
+msgstr ""
+"يجب ضبط `BiblioAddsAuthorities <#biblioaddsauthorities>` إلى \"السماح\" "
+"ليكون لذلك أي تأثير"
+
+#: ../../source/authoritiespreferences.rst:173
+msgid ""
+"When this and `BiblioAddsAuthorities <#biblioaddsauthorities>`__ are both "
+"turned on, automatically create authority records for headings that don't "
+"have any authority link when cataloging. When BiblioAddsAuthorities is on "
+"and AutoCreateAuthorities is turned off, do not automatically generate "
+"authority records, but allow the user to enter headings that don't match an "
+"existing authority. When BiblioAddsAuthorities is off, this has no effect."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:184
+msgid "BiblioAddsAuthorities"
+msgstr "BiblioAddsAuthorities"
+
+#: ../../source/authoritiespreferences.rst:186
+msgid "Default: allow"
+msgstr "الإفتراضي: اسمح"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:188
+msgid ""
+"Asks: When editing records, \\_\\_\\_ them to automatically create new "
+"authority records if needed, rather than having to reference existing "
+"authorities."
+msgstr ""
+"الصيغة: عند تحرير التسجيلات،  \\_\\_\\_ لها بإنشاء تسجيلات استناد جديدة "
+"تلقائيًا عند الحاجة، بدلا من الإشارة إلى الاستنادات الحالية."
+
+#: ../../source/authoritiespreferences.rst:194
+msgid "allow"
+msgstr "اسمح"
+
+#: ../../source/authoritiespreferences.rst:196
+msgid ""
+"This setting allows you to type values in the fields controlled by "
+"authorities and then adds a new authority if one does not exist"
+msgstr ""
+"هذا الضبط يسمح لك أن تكتب قيم في الحقول مضبوطة من قِبل الإستنادات وإذا ما كان "
+"إحداها غير موجود إضافة إستنادات جديدة ."
+
+#: ../../source/authoritiespreferences.rst:199
+msgid "don't allow"
+msgstr "لا تسمح"
+
+#: ../../source/authoritiespreferences.rst:201
+msgid ""
+"This setting will lock the authority controlled fields, forcing you to "
+"search for an authority versus allowing you to type the information in "
+"yourself."
+msgstr ""
+"هذا الضبط سيقفل حقول التحكم بالاستنادات، سيضرك للبحث على استناد مقابل السماح "
+"لك بطباعة المعلومات بنفسك."
+
+#: ../../source/authoritiespreferences.rst:208
+msgid "MARCAuthorityControlField008"
+msgstr "MARCAuthorityControlField008"
+
+#: ../../source/authoritiespreferences.rst:210
+msgid "Default: \\|\\| aca\\|\\|aabn \\| a\\|a d"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:212
+#, fuzzy
+msgid ""
+"Asks: Use the following text for the contents of MARC21 authority control "
+"field 008 position 06-39 (fixed length data elements)."
+msgstr ""
+"المطلوب: استخدم النص التالي لمحتوى حقل التحكم لمارك الإستنادي 008 الموضع من "
+"06-39 (عناصر بيانات ذات طول ثابت )"
+
+#: ../../source/authoritiespreferences.rst:217
+msgid ""
+"Do not include the date (position 00-05) in this preference, Koha will "
+"calculate automatically and put that in before the values in this preference."
+msgstr ""
+"لا تُضَمِن في النص التاريخ (الموضع من المحرف 00-05 ) في هذا التفضيل، كوها سيحسب "
+"ذلك تلقائياً وسيضعه قبل القيم في هذا التفضيل."
+
+#: ../../source/authoritiespreferences.rst:223
+msgid ""
+"This preference controls the default value in the 008 field on Authority "
+"records. It does not effect bibliographic records."
+msgstr ""
+"هذا التفضيل يتحكم بالقيم الإفتراضية في الحقل 008 بالتسجيلات الإستنادية. هذا "
+"لا يؤثر على التسجيلات الببليوغرافية."
+
+#: ../../source/authoritiespreferences.rst:229
+msgid "UNIMARCAuthorityField100"
+msgstr "MARCAuthorityControlField008"
+
+#: ../../source/authoritiespreferences.rst:231
+msgid "Default: afrey50 ba0"
+msgstr "الافتراضي: 50"
+
+#: ../../source/authoritiespreferences.rst:233
+msgid ""
+"Asks: Use the following text for the contents of UNIMARC authority field 100 "
+"position (fixed length data elements)."
+msgstr ""
+"المطلوب: استخدم النص التالي لمحتوى حقل التحكم لمارك الإستنادي 008 الموضع من "
+"06-39 (عناصر بيانات ذات طول ثابت )"
+
+#: ../../source/authoritiespreferences.rst:238
+msgid ""
+"Do not include the date (position 00-07) in this preference, Koha will "
+"calculate automatically and put that in before the values in this preference."
+msgstr ""
+"لا تُضَمِن في النص التاريخ (الموضع من المحرف 00-05 ) في هذا التفضيل، كوها سيحسب "
+"ذلك تلقائياً وسيضعه قبل القيم في هذا التفضيل."
+
+#: ../../source/authoritiespreferences.rst:244
+msgid ""
+"This preference controls the default value in the 100 field on Authority "
+"records cataloged in UNIMARC. It does not effect bibliographic records."
+msgstr ""
+"هذا التفضيل يتحكم بالقيم الإفتراضية في الحقل 008 بالتسجيلات الإستنادية. هذا "
+"لا يؤثر على التسجيلات الببليوغرافية."
+
+#: ../../source/authoritiespreferences.rst:251
+msgid "UseAuthoritiesForTracings"
+msgstr "UseAuthoritiesForTracings"
+
+#: ../../source/authoritiespreferences.rst:253
+msgid "Default: Don't use"
+msgstr "الإفتراضي: لا تستخدم"
+
+# Authorities > General
+#: ../../source/authoritiespreferences.rst:255
+msgid ""
+"Asks: \\_\\_\\_ authority record numbers instead of text strings for "
+"searches from subject tracings."
+msgstr ""
+"الصيغة:  \\_\\_\\_ أرقام تسجيلة الاستناد بدلا من مقاطع النص لعمليات البحث من "
+"تتبع الموضوع."
+
+#: ../../source/authoritiespreferences.rst:260
+msgid "Don't use"
+msgstr "لا تستخدم"
+
+#: ../../source/authoritiespreferences.rst:262
+msgid ""
+"Search links look for subject/author keywords (example: opac-search.pl?q=su:"
+"Business%20networks)"
+msgstr ""
+"روابط البحث التي تبحث عن الكلمات المفتاحية للموضوع/المؤلف(مثال: opac-search."
+"pl?q=su:Business%20networks)"
+
+#: ../../source/authoritiespreferences.rst:265
+msgid "Use"
+msgstr "استخدم"
+
+#: ../../source/authoritiespreferences.rst:267
+msgid ""
+"Search links look for an authority record (example: opac-search.pl?q=an:354)"
+msgstr "روابط البحث تبدو للتسجيلة الإستنادية مثال: (opac-search.pl?q=an:354 )"
+
+#: ../../source/authoritiespreferences.rst:272
+msgid ""
+"For libraries that have authority files, they may want to make it so that "
+"when a link to an authorized subject or author is clicked on the OPAC or "
+"staff client it takes the searcher only to a list of results with that "
+"authority record. Most libraries do not have complete authority files and so "
+"setting this preference to 'Don't use' will allow searchers to click on "
+"links to authors and subject headings and perform a keyword search against "
+"those fields, finding all possible relevant results instead."
+msgstr ""
+"للمكتبات التي لديها ملفات استناد، وقد ترغب في أن تقوم الروابط إلى موضوع أو "
+"مؤلف استناد عند النقر عليها في الأوباك أو في عميل الموظفين بأخذ الباحثين إلى "
+"قائمة من النتائج المتعلقة بتلك التسجيلة الإستنادية فقط. معظم المكتبات لا "
+"تمتلك ملفات استناد مكتملة لذلك فإن ضبط هذا التفضيل إلى 'عدم استخدام' سيتيح "
+"للباحثين النقر على روابط للمؤلفين ورؤوس الموضوعات وإجراء أبحاث بالكلمات "
+"المفتاحية مقابل تلك الحقول، والعثور على كل النتائج ذات الصلة الممكنة ."
+
+#: ../../source/authoritiespreferences.rst:284
+msgid "Linker"
+msgstr "Linker"
+
+#: ../../source/authoritiespreferences.rst:286
+msgid ""
+"These preferences will control how Koha links bibliographic records to "
+"authority records. All bibliographic records added to Koha after these "
+"preferences are set will link automatically to authority records, for "
+"records added before these preferences are set there is a script (misc/link"
+"\\_bibs\\_to\\_authorities.pl) that your system administrator can run to "
+"link records together."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:296
+msgid "CatalogModuleRelink"
+msgstr "CatalogModuleRelink"
+
+#: ../../source/authoritiespreferences.rst:298
+#: ../../source/authoritiespreferences.rst:328
+msgid "Default: Do not"
+msgstr "الإفتراضي: لا تنفذ"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:300
+msgid ""
+"Asks: \\_\\_\\_ automatically relink headings that have previously been "
+"linked when saving records in the cataloging module."
+msgstr ""
+"الصيغة:  \\_\\_\\_ إعادة ربط الرؤوس تلقائيًا والتي تم ربطها سابقًا أثناء حفظ "
+"التسجيلات في نظام الفهرسة الفرعي."
+
+#: ../../source/authoritiespreferences.rst:305
+#: ../../source/authoritiespreferences.rst:335
+#: ../../source/authoritiespreferences.rst:427
+msgid "Do"
+msgstr "نفذ"
+
+#: ../../source/authoritiespreferences.rst:307
+#: ../../source/authoritiespreferences.rst:337
+#: ../../source/authoritiespreferences.rst:429
+msgid "Do not"
+msgstr "لا تنفذ"
+
+#: ../../source/authoritiespreferences.rst:311
+msgid ""
+"Longtime users of Koha don't expect the authority and bib records to link "
+"consistently. This preference makes it possible to disable authority "
+"relinking in the cataloging module only (i.e. relinking is still possible if "
+"link\\_bibs\\_to\\_authorities.pl is run). Note that though the default "
+"behavior matches the previous behavior of Koha (retaining links to outdated "
+"authority records), it does not match the intended behavior (updating biblio/"
+"authority link after bibliographic record is edited). Libraries that want "
+"the intended behavior of authority control rather than the way Koha used to "
+"handle linking should set CatalogModuleRelink to 'Do'. Once setting this to "
+"'Do' the following preferences can also be set."
+msgstr ""
+"لا يتوقع المستخدمون القدامى لكوها ربط التسجيلات البيبلوغرافية والاستنادات "
+"باستمرار. هذا التفضيل يجعل من الممكن تعطيل إعادة ربط بالاستنادات في نظام "
+"الفهرسة الفرعي فقط (أي: ستظل إعادة الربط ممكنة إذا تم تشغيل link\\_bibs\\_to"
+"\\_authorities.pl). لاحظ أنه على الرغم من أن الإجراء الإفتراضي يطابق الإجراء "
+"السابق لكوها ( الاحتفاظ بالروابط مع الاستنادات التي عفا عليها الزمن)، لكنه "
+"لا يطابق السلوك المقصود (تحديث الروابط للتسجيلات البيبلوغرافية/الإستنادية "
+"بعد تحرير التسجيلة البيبلوغرافية). المكتبات التي ترغب في السلوك المعد للتحكم "
+"بالإستنادات بدلاً من الطريقة التي يستخدمها كوها للتعامل مع الروابط يجب عليها "
+"ضبط التفضيل CatalogModuleRelink إلى 'القيام بـ' . عند ضبط هذا التفضيل إلى "
+"'القيام بـ' فإن التفضيلات التالية من الممكن ضبطها أيضاً."
+
+#: ../../source/authoritiespreferences.rst:326
+msgid "LinkerKeepStale"
+msgstr "LinkerKeepStale"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:330
+msgid ""
+"Asks: \\_\\_\\_ keep existing links to authority records for headings where "
+"the linker is unable to find a match."
+msgstr ""
+"الصيغة:  \\_\\_\\_ الاحتفاظ بالروابط الحالية لتسجيلات الاستناد للرؤوس عندما "
+"لا يستطيع الرابط العثور على مطابقة."
+
+#: ../../source/authoritiespreferences.rst:341
+msgid ""
+"When set to 'Do', the linker will never remove a link to an authority "
+"record, though, depending on the value of :ref:`LinkerRelink <LinkerRelink-"
+"label>`, it may change the link."
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:348
+msgid "LinkerModule"
+msgstr "LinkerModule"
+
+#: ../../source/authoritiespreferences.rst:350
+msgid "Default: Default"
+msgstr "الإفتراضي: الإفتراضي"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:352
+msgid ""
+"Asks: Use the \\_\\_\\_ linker module for matching headings to authority "
+"records."
+msgstr ""
+"الصيغة: استخدام  \\_\\_\\_  نظام الرابط الفرعي لمطابقة الرؤوس بتسجيلات "
+"الاستناد."
+
+#: ../../source/authoritiespreferences.rst:357
+msgid "Default"
+msgstr "إفتراضى"
+
+#: ../../source/authoritiespreferences.rst:359
+msgid ""
+"Retains Koha's previous behavior of only creating links when there is an "
+"exact match to one and only one authority record; if the :ref:`LinkerOptions "
+"<LinkerOptions-label>` preference is set to 'broader\\_headings', it will "
+"try to link headings to authority records for broader headings by removing "
+"subfields from the end of the heading"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:366
+msgid "First match"
+msgstr "المطابقة الأولى"
+
+#: ../../source/authoritiespreferences.rst:368
+msgid ""
+"Creates a link to the first authority record that matches a given heading, "
+"even if there is more than one authority record that matches"
+msgstr ""
+"يُنشئ وصلة للتسجيلة الإستنادية الأولى التي تتطابق بالرأس المُعطى ، حتى لو كان "
+"هنالك أكثر من تسجيلة إستنادية تتطابق أيضاً"
+
+#: ../../source/authoritiespreferences.rst:372
+msgid "Last match"
+msgstr "التطابق الأخير"
+
+#: ../../source/authoritiespreferences.rst:374
+msgid ""
+"Creates a link to the last authority record that matches a given heading, "
+"even if there is more than one record that matches"
+msgstr ""
+"يُنشئ وصلة بالتسجيلة الإستنادية الأخيرة التي تتطابق مع الرأس المُعطى ، حتى لو "
+"كان هنالك أكثر من تسجيلة إستنادية تتطابق أيضاً"
+
+#: ../../source/authoritiespreferences.rst:379
+msgid ""
+"This preference tells Koha which match to use when searching for authority "
+"matches when saving a record."
+msgstr ""
+"هذا التفضيل يخبر كوها أي المطابقة سيستخدم عند البحث عن التسجيلات الإستنادية "
+"المطابِقة عند حفظ التسجيلة."
+
+#: ../../source/authoritiespreferences.rst:385
+msgid "LinkerOptions"
+msgstr "LinkerOptions"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:387
+msgid "Asks: Set the following options for the authority linker \\_\\_\\_"
+msgstr "الصيغة: ضبط الخيارات التالية لرابط الاستناد  \\_\\_\\_ "
+
+#: ../../source/authoritiespreferences.rst:391
+msgid ""
+"This feature is experimental and shouldn't be used in a production "
+"environment until further expanded upon."
+msgstr ""
+"هذه الميزة تجريبية ولا يجب إستخدامها في بيئة محمية إلى أن تحصل على مزيد من "
+"التوسيع عليها."
+
+#: ../../source/authoritiespreferences.rst:396
+msgid ""
+"This is a pipe separated (\\|) list of options. At the moment, the only "
+"option available is \"broader\\_headings.\" With this option set to \"broader"
+"\\_headings\", the linker will try to match the following heading as follows:"
+msgstr ""
+
+#: ../../source/authoritiespreferences.rst:405
+msgid ""
+"First: Camins-Esakov, Jared--Coin collections--Catalogs--Early works to 1800"
+msgstr ""
+"الأول : كامنس-إسكافو، جيرارد--مجموعة كوين--الفهارس--الأعمال القديمة إلى 1800."
+
+#: ../../source/authoritiespreferences.rst:408
+msgid "Next: Camins-Esakov, Jared--Coin collections--Catalogs"
+msgstr "التالي: كامنس-إسكافو، جيرارد--مجموعة كوين--الفهارس"
+
+#: ../../source/authoritiespreferences.rst:410
+msgid "Next: Camins-Esakov, Jared--Coin collections"
+msgstr "التالي: كامنس-إسكافو، جيرارد--مجموعة كوين"
+
+#: ../../source/authoritiespreferences.rst:412
+msgid ""
+"Next: Camins-Esakov, Jared (matches! if a previous attempt had matched, it "
+"would not have tried this)"
+msgstr ""
+"التالي: كامنس-إسكافو ، جيرارد (يتطابق! إذا ما كانت محاولة سابقة قد تطابقت ، "
+"فإنها لن تحاول أن تجرب هذا)"
+
+#: ../../source/authoritiespreferences.rst:418
+msgid "LinkerRelink"
+msgstr "LinkerRelink"
+
+#: ../../source/authoritiespreferences.rst:420
+msgid "Default: Do"
+msgstr "الإفتراضي: إفعل"
+
+# Authorities > Linker
+#: ../../source/authoritiespreferences.rst:422
+msgid ""
+"Asks: \\_\\_\\_ relink headings that have previously been linked to "
+"authority records."
+msgstr ""
+"الصيغة:  \\_\\_\\_ إعادة ربط الرؤوس التي تم ربطها سابقًا بتسجيلات الاستناد."
+
+#: ../../source/authoritiespreferences.rst:433
+msgid ""
+"When set to 'Do', the linker will confirm the links for headings that have "
+"previously been linked to an authority record when it runs, correcting any "
+"incorrect links it may find. When set to 'Do not', any heading with an "
+"existing link will be ignored, even if the existing link is invalid or "
+"incorrect."
+msgstr ""
+"عند ضبطها إلى 'أفعل' فإن رابط التسجيلات الإستنادية سيؤكد عند تشغيله الوصلات "
+"للرؤوس التي تم ربطها سابقاً بتسجيلة إستنادية. وسيُصحح أي وصلات غير صحيحة قد "
+"توجد. عند ضبطه إلى 'لا تفعل' فإن أي رأس لديه وصلة حالياً سيتم تجاهله ، حتى "
+"إذا ما كانت الوصلة لاغية أو غير صحيحة."
+
+#~ msgid "Default: Don't display"
+#~ msgstr "الافتراضي: لا تعرض"
+
+#~ msgid "Display"
+#~ msgstr "العرض"
+
+#~ msgid "|image14|"
+#~ msgstr "|image14|"
+
+#~ msgid "Don't display"
+#~ msgstr "لا تعرض"

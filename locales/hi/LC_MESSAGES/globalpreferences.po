@@ -1,0 +1,124 @@
+# Compendium of hi.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:29-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Pootle-Path: /hi/manual22.11/globalpreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/globalpreferences.rst:6
+msgid "Global system preferences"
+msgstr "ग्लोबल सिस्टम वरीयताएँ"
+
+#: ../../source/globalpreferences.rst:8
+msgid ""
+"Global system preferences control the way your Koha system works in general. "
+"Set these preferences before anything else in Koha."
+msgstr ""
+"ग्लोबल सिस्टम वरीयताएँ तरीका है अपने Koha प्रणाली सामान्य रूप से काम करता है नियंत्रित "
+"करते हैं। Koha में कुछ और करने से पहले इन प्राथमिकताएं सेट करें।"
+
+#: ../../source/globalpreferences.rst:11
+#, fuzzy
+msgid "*Get there:* More > Administration > Global system preferences"
+msgstr "*वहां जाएं* अधिक> प्रशासन> वैश्विक सिस्टम प्राथमिकताएँ"
+
+#: ../../source/globalpreferences.rst:13
+msgid "|image0|"
+msgstr "|image0|"
+
+#: ../../source/globalpreferences.rst:15
+msgid ""
+"System preferences can be searched (using any part of the preference name or "
+"description) using the search box on the 'Administration' page or the search "
+"box at the top of each system preferences page."
+msgstr ""
+"सिस्टम प्राथमिकता खोजा जा सकता है या 'प्रशासन' पृष्ठ पर खोज बॉक्स हर सिस्टम "
+"प्राथमिकताएं पृष्ठ के शीर्ष पर खोज बॉक्स का उपयोग (वरीयता नाम या विवरण के किसी भी "
+"भाग का उपयोग)।"
+
+#: ../../source/globalpreferences.rst:19
+msgid "|image1|"
+msgstr "|image1|"
+
+#: ../../source/globalpreferences.rst:21
+msgid ""
+"When editing preferences a ^(modified)^ tag will appear next to items you "
+"change until you click the 'Save All' button:"
+msgstr ""
+"प्राथमिकताओं को संपादित करते समय एक ^(संशोधित)^ टैग तब तक दिखाई देगा जब तक आप 'सभी "
+"सहेजें' बटन पर क्लिक नहीं करते हैं:"
+
+#: ../../source/globalpreferences.rst:24
+msgid "|image2|"
+msgstr "|image2|"
+
+#: ../../source/globalpreferences.rst:26
+msgid ""
+"After saving your preferences you'll get a confirmation message telling you "
+"what preferences were saved:"
+msgstr ""
+"अपनी वरीयताओं को सहेजने के बाद आप कह रही प्राथमिकताएँ क्या सेव हो गए एक पुष्टिकरण संदेश "
+"मिलेगा:"
+
+#: ../../source/globalpreferences.rst:29
+msgid "|image3|"
+msgstr "|image3|"
+
+#: ../../source/globalpreferences.rst:31
+msgid ""
+"Each section of preferences can be sorted alphabetically by clicking the "
+"small down arrow to the right of the word 'Preference' in the header column"
+msgstr ""
+"वरीयताओं के प्रत्येक अनुभाग हेडर के कॉलम में 'शब्द पसंद' के अधिकार के लिए छोटा सा नीचे तीर "
+"पर क्लिक करके हल किया जा सकता वर्णानुक्रम"
+
+#: ../../source/globalpreferences.rst:35
+msgid "|image4|"
+msgstr "|image4|"
+
+#: ../../source/globalpreferences.rst:37
+#, fuzzy
+msgid ""
+"If the preference refers to monetary values (like :ref:`maxoutstanding "
+"<maxoutstanding-label>`) the currency displayed will be the default you set "
+"in your :ref:`currencies and exchange rates <currencies-and-exchange-rates-"
+"label>` administration area. In the examples to follow they will all read "
+"USD for U.S. Dollars."
+msgstr ""
+"यदि वरीयता में मौद्रिक मूल्यों (जैसे :ref:`maxoutstanding`) का संदर्भ दिया गया है तो "
+"प्रदर्शित मुद्रा आपके द्वारा निर्धारित डिफ़ॉल्ट होगा: रेफर:` मुद्राओं और विनिमय दरें` "
+"प्रशासन क्षेत्र इन उदाहरणों का पालन करने के लिए वे यू.एस. डॉलर के लिए सभी USD पढ़ेंगे।"
+
+#: ../../source/globalpreferences.rst:43
+msgid "**Important**"
+msgstr "**महत्वपूर्ण**"
+
+#: ../../source/globalpreferences.rst:45
+msgid ""
+"For libraries systems with unique URLs for each site the system preference "
+"can be overridden by editing your koha-http.conf file this has to be done by "
+"a system administrator or someone with access to your system files. For "
+"example if all libraries but one want to have search terms highlighted in "
+"results you set the OpacHighlightedWords preference to 'Highlight' then edit "
+"the koha-http.conf for the library that wants this turned off by adding "
+"'SetEnv OVERRIDE\\_SYSPREF\\_OpacHighlightedWords \"0\"'. After restarting "
+"the web server that one library will no longer see highlighted terms. "
+"Consult with your system administrator for more information."
+msgstr ""
+"प्रत्येक साइट के लिए अद्वितीय URL के साथ लाइब्रेरी सिस्टम के लिए आपकी koha-http.conf "
+"फ़ाइल को संपादित करके सिस्टम वरीयता को ओवरराइड किया जा सकता है, इसे सिस्टम "
+"एडमिनिस्ट्रेटर या किसी को आपके सिस्टम फ़ाइलों तक पहुंच के साथ करना पड़ता है। उदाहरण के "
+"लिए, यदि सभी लाइब्रेरी लेकिन कोई भी ऐसा खोज शब्द रखना चाहता है जिसके परिणामों में आप "
+"OpacHighlightedWords प्राथमिकता को 'हाईलाइट' पर सेट करते हैं, तो उस लाइब्रेरी के लिए "
+"koha-http.conf को संपादित करें जो यह चाहता है कि 'SetEnv OVERRIDE\\_SYSPREF"
+"\\_OpacHighlightedWords \"0\"'.जोड़कर इसे बंद कर दिया जाए। वेब सर्वर को पुनरारंभ "
+"करने के बाद कि एक पुस्तकालय अब हाइलाइट किए गए शब्दों को नहीं देखेगा। अधिक जानकारी के "
+"लिए अपने सिस्टम व्यवस्थापक से सलाह लें।"

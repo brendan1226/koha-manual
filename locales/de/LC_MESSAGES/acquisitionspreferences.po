@@ -1,0 +1,1081 @@
+# Compendium of de.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-03 07:32+0000\n"
+"Last-Translator: Christian Stelzenmüller <christian.stelzenmueller@bsz-bw.de>"
+"\n"
+"Language-Team: Koha Translation Team\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1691047974.550838\n"
+"X-Pootle-Path: /de/manual22.11/acquisitionspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/acquisitionspreferences.rst:6
+msgid "Acquisitions"
+msgstr "Erwerbung"
+
+#: ../../source/acquisitionspreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Acquisitions"
+msgstr ""
+"*Pfad in Koha:* Mehr > Administration > Globale Systemparameter>Erwerbung"
+
+#: ../../source/acquisitionspreferences.rst:13
+#: ../../source/acquisitionspreferences.rst:18
+msgid "EDIFACT"
+msgstr "EDIFACT"
+
+#: ../../source/acquisitionspreferences.rst:20
+msgid "Asks: \\_\\_\\_ EDIFACT message exchange for acquisitions"
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:22
+msgid "Default: Enable"
+msgstr "Standardeinstellung: Deaktiviert"
+
+#: ../../source/acquisitionspreferences.rst:24
+#: ../../source/acquisitionspreferences.rst:46
+#: ../../source/acquisitionspreferences.rst:69
+#: ../../source/acquisitionspreferences.rst:99
+#: ../../source/acquisitionspreferences.rst:137
+#: ../../source/acquisitionspreferences.rst:191
+#: ../../source/acquisitionspreferences.rst:226
+#: ../../source/acquisitionspreferences.rst:250
+#: ../../source/acquisitionspreferences.rst:272
+#: ../../source/acquisitionspreferences.rst:294
+#: ../../source/acquisitionspreferences.rst:317
+#: ../../source/acquisitionspreferences.rst:470
+#: ../../source/acquisitionspreferences.rst:570
+#: ../../source/acquisitionspreferences.rst:600
+msgid "Values:"
+msgstr "Werte:"
+
+#: ../../source/acquisitionspreferences.rst:26
+msgid "Disable"
+msgstr "Deaktiviere"
+
+#: ../../source/acquisitionspreferences.rst:28
+msgid "Enable"
+msgstr "Aktiviere"
+
+#: ../../source/acquisitionspreferences.rst:30
+#: ../../source/acquisitionspreferences.rst:52
+#: ../../source/acquisitionspreferences.rst:75
+#: ../../source/acquisitionspreferences.rst:107
+#: ../../source/acquisitionspreferences.rst:143
+#: ../../source/acquisitionspreferences.rst:157
+#: ../../source/acquisitionspreferences.rst:173
+#: ../../source/acquisitionspreferences.rst:199
+#: ../../source/acquisitionspreferences.rst:232
+#: ../../source/acquisitionspreferences.rst:278
+#: ../../source/acquisitionspreferences.rst:302
+#: ../../source/acquisitionspreferences.rst:327
+#: ../../source/acquisitionspreferences.rst:355
+#: ../../source/acquisitionspreferences.rst:402
+#: ../../source/acquisitionspreferences.rst:476
+#: ../../source/acquisitionspreferences.rst:497
+#: ../../source/acquisitionspreferences.rst:521
+#: ../../source/acquisitionspreferences.rst:554
+#: ../../source/acquisitionspreferences.rst:576
+#: ../../source/acquisitionspreferences.rst:610
+msgid "Description:"
+msgstr "Beschreibung:"
+
+#: ../../source/acquisitionspreferences.rst:32
+msgid ""
+"This system preference is the main switch to turn on or turn off the EDIFACT "
+"feature in Koha."
+msgstr ""
+"Dieser Systemparameter ist der Hauptschalter, um EDIFACT an- oder "
+"abzuschalten."
+
+# Acquisitions > EDIFACT
+#: ../../source/acquisitionspreferences.rst:39
+msgid "EdifactInvoiceImport"
+msgstr "EdifactInvoiceImport"
+
+# Acquisitions > EDIFACT
+#: ../../source/acquisitionspreferences.rst:41
+msgid ""
+"Asks: \\_\\_\\_ automatically import EDIFACT invoice message files when they "
+"are downloaded."
+msgstr ""
+"Fragt: \\_\\_\\_ der EDIFACT-Rechnungen, wenn sie heruntergeladen werden."
+
+#: ../../source/acquisitionspreferences.rst:44
+msgid "Default: Do"
+msgstr "Standardwert: Automatischer Import"
+
+#: ../../source/acquisitionspreferences.rst:48
+#: ../../source/acquisitionspreferences.rst:139
+msgid "Do"
+msgstr "Verbrauche"
+
+#: ../../source/acquisitionspreferences.rst:50
+#: ../../source/acquisitionspreferences.rst:141
+msgid "Don't"
+msgstr "Kein Automatischer Import"
+
+#: ../../source/acquisitionspreferences.rst:54
+msgid ""
+"This feature allows libraries to delay the importing of EDI invoices until a "
+"time of their choosing. If the system preference is set to 'Don't' the "
+"invoices are imported into the database but the invoice processing is "
+"skipped. Instead, any invoice file listed in EDIfact messages with a status "
+"of 'New' will have an 'Import' button to process the invoice manually."
+msgstr ""
+"Diese Funktion erlaubt es Bibliotheken, den Zeitpunkt für den Import von EDI-"
+"Rechnungen zu wählen. Wenn die Option \"Kein automatischer Import\" gewählt "
+"wurde, werden die Rechnungen in die Datenbank importiert, aber die Rechnung "
+"wird nicht bearbeitet. Stattdessen erscheint bei allen Rechnungsdateien, die "
+"in EDIFACT-Nachrichten mit dem Status \"Neu\" aufgeführt sind, eine "
+"Schaltfläche \"Import\", über welche die Rechnungsbearbeitung manuell "
+"angestoßen werden kann."
+
+#: ../../source/acquisitionspreferences.rst:63
+msgid "EdifactLSQ"
+msgstr "EdifactLSQ"
+
+#: ../../source/acquisitionspreferences.rst:65
+msgid "Asks: Map sequence code (GIR:LSQ) field to \\_\\_\\_ in items."
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:67
+msgid "Default: location"
+msgstr "Standardeinstellung: den Standort"
+
+#: ../../source/acquisitionspreferences.rst:71
+msgid "collection"
+msgstr "die Sammlung"
+
+#: ../../source/acquisitionspreferences.rst:73
+msgid "location"
+msgstr "Standort"
+
+#: ../../source/acquisitionspreferences.rst:77
+msgid ""
+"EDItEUR describes the LSQ segment as \"A code or other designation which "
+"identifies stock which is to be shelved in a specified sequence or "
+"collection.\" In Koha, this could be interpreted as either the item's "
+"location or collection (ccode)."
+msgstr ""
+"EDItEUR beschreibt das LSQ Segment als einen \"Code oder eine andere "
+"Bezeichnung, die Bestände identifiziert, die in einer bestimmten Reihenfolge "
+"oder Sammlung ins Regal gestellt werden sollen.\". In Koha kann das entweder "
+"als Exemplarstandort oder Sammlung (ccode) interpretiert werden."
+
+#: ../../source/acquisitionspreferences.rst:82
+msgid ""
+"This system preference is used to indicate to Koha to which field this "
+"should be mapped."
+msgstr ""
+"In diesem Systemparameter wird festgelegt, welches Feld hierauf gemappt wird."
+
+#: ../../source/acquisitionspreferences.rst:88
+msgid "Policy"
+msgstr "Regel"
+
+#: ../../source/acquisitionspreferences.rst:93
+msgid "AcqCreateItem"
+msgstr "Exemplare anlegen"
+
+#: ../../source/acquisitionspreferences.rst:95
+msgid "Asks: Create an item when \\_\\_\\_."
+msgstr "Erstellen Sie ein Exemplar wenn \\_\\_\\_. "
+
+#: ../../source/acquisitionspreferences.rst:97
+msgid "Default: placing an order"
+msgstr "Voreinstellung: bei Bestellung"
+
+#: ../../source/acquisitionspreferences.rst:101
+msgid "cataloging a record"
+msgstr "Katalogisieren"
+
+#: ../../source/acquisitionspreferences.rst:103
+msgid "placing an order"
+msgstr "Bestellung"
+
+#: ../../source/acquisitionspreferences.rst:105
+msgid "receiving an order"
+msgstr "Zugang"
+
+#: ../../source/acquisitionspreferences.rst:109
+msgid ""
+"This preference lets you decide when you'd like to create an item record in "
+"Koha."
+msgstr ""
+"Diese Option erlaubt Ihnen zu entscheiden, wann Sie einen Exemplarsatz in "
+"Koha anlegen möchten."
+
+#: ../../source/acquisitionspreferences.rst:112
+msgid ""
+"If you choose to add an item record when 'placing an order', you will enter "
+"item information in as you :ref:`add records in your basket <create-a-basket-"
+"label>`."
+msgstr ""
+"Wenn Sie entschieden haben, Exemplare \"bei Bestellung\" anzulegen, werden "
+"Sie die Exemplarinformationen erfassen während Sie :ref:`Bestellposten "
+"anlegen <create-a-basket-label>`."
+
+#: ../../source/acquisitionspreferences.rst:115
+msgid ""
+"If you choose to add the item when 'receiving an order' you will be asked "
+"for item record information when you're :ref:`receiving orders <receiving-"
+"orders-label>` in acquisitions."
+msgstr ""
+"Wenn Sie auswählen, dass das Exemplar bei \"Zugang/Inventarisierung\" "
+"angelegt wird, werden Sie beim :ref:`Bestellzugang <receiving-orders-label>` "
+"in der Erwerbung nach den Exemplarinformationen gefragt."
+
+#: ../../source/acquisitionspreferences.rst:119
+msgid ""
+"If you choose to add the item when 'cataloging a record' then item records "
+"will not be created in acquisitions at all. You will need to go to the :ref:"
+"`cataloging module <cataloging-label>` to :ref:`add the items <adding-items-"
+"label>`."
+msgstr ""
+"Wenn Sie die Erstellung des Exemplarsatzes bei 'Katalogisierung' auswählen, "
+"werden in der Erwerbung gar keine Exemplare angelegt. Sie müssen dann ins :"
+"ref:`Katalogisierungsmodul <cataloging-label>` wechseln, um :ref:"
+"`Exemplarsätze anzulegen <adding-items-label>`."
+
+#: ../../source/acquisitionspreferences.rst:124
+msgid ""
+"Note that this setting can be overridden when :ref:`creating a basket "
+"<create-a-basket-label>`."
+msgstr ""
+"Beachten Sie, das diese Einstellung beim :ref:`Erstellen eines Bestellkorbs "
+"<create-a-basket-label>` überschrieben werden kann."
+
+#: ../../source/acquisitionspreferences.rst:130
+msgid "AcqEnableFiles"
+msgstr "AcqEnableFiles"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:132
+msgid ""
+"Asks: \\_\\_\\_ enable the ability to upload and attach arbitrary files to "
+"invoices."
+msgstr ""
+"Fragt: \\_\\_\\_ die Funktion, um beliebige Dateien hochzuladen und mit "
+"Rechnungen in der Erwerbung zu verknüpfen."
+
+#: ../../source/acquisitionspreferences.rst:135
+msgid "Default: Don't"
+msgstr "Voreinstellung: Keine Zusammenfassung"
+
+#: ../../source/acquisitionspreferences.rst:145
+msgid ""
+"This preference controls whether or not you allow the :ref:`uploading of "
+"invoice files <attaching-files-to-invoices-label>` via the acquisitions "
+"module."
+msgstr ""
+"Diese Option legt fest, ob das :ref:`Hochladen von Rechnungen <attaching-"
+"files-to-invoices-label>` im Erwerbungsmodul erlaubt ist oder nicht."
+
+#: ../../source/acquisitionspreferences.rst:152
+msgid "AcqItemSetSubfieldsWhenReceiptIsCancelled"
+msgstr "AcqItemSetSubfieldsWhenReceiptIsCancelled"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:154
+#, fuzzy
+msgid ""
+"Asks: Upon canceling a receipt, update the item's subfields if they were "
+"created when placing an order (e.g. o=5\\|a=\"bar foo\"\"). \\_\\_\\_"
+msgstr ""
+"Bei der Stornierung eines Zugangs die Unterfelder der Exemplare "
+"aktualisieren, wenn bei Bestellung Exemplare angelegt wurden (z.B. o=5\\|a="
+"\"branchcode\"). \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:159
+msgid ""
+"This preference is used in conjunction with the :ref:"
+"`AcqItemSetSubfieldsWhenReceived <AcqItemSetSubfieldsWhenReceived-label>` "
+"preference. If you have the system set to enter default values when you "
+"receive you will want to have those values revert back if the receipt is "
+"canceled. This preference allows you to do that."
+msgstr ""
+"Diese Option wird in Verbindung mit der Option :ref:`"
+"AcqItemSetSubfieldsWhenReceived <AcqItemSetSubfieldsWhenReceived-label>` "
+"verwendet. Wenn das System so eingerichtet ist, dass Standardwerte beim "
+"Bestellzugang eingetragen werden, ist es sinnvoll, dass diese Werte "
+"zurückgesetzt werden, wenn der Zugang storniert wird."
+
+#: ../../source/acquisitionspreferences.rst:168
+msgid "AcqItemSetSubfieldsWhenReceived"
+msgstr "AcqItemSetSubfieldsWhenReceived"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:170
+msgid ""
+"Asks: Upon receiving items, update their subfields if they were created when "
+"placing an order (e.g. o=5\\|a=\"foo bar\"). \\_\\_\\_"
+msgstr ""
+"Aktualisiere bei Zugang automatisch die Exemplare, die bei Bestellung "
+"angelegt wurden (Syntax: o=5\\|a=\"branchcode\"). \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:175
+msgid ""
+"This preference allows you to set default values for items that you receive "
+"via acquisitions. Enter the data as subfield=value and split your values "
+"with a bar ( \\| ). For example you can remove the Ordered status on the "
+"item automatically when you receive it just by entering 7=0 in this "
+"preference. That will set the Not for Loan status (subfield 7) to 0 which is "
+"available."
+msgstr ""
+"Diese Option erlaubt es, beim Eingang einer Bestellung Standardwerte für "
+"Exemplare zu setzen. Geben Sie die Daten in der Form Unterfeld=Wert ein und "
+"trennen Sie die Werte mit einer senkrechten Linie (\\|). So können Sie z.B. "
+"den Status 'Bestellt' beim Zugang automatisch entfernen, indem Sie 7=0 "
+"setzen. Damit wird der Status Nicht entleihbar (Unterfeld 7) auf 0 gesetzt, "
+"was bedeutet, dass das Exemplar entleihbar ist."
+
+#: ../../source/acquisitionspreferences.rst:185
+msgid "AcqViewBaskets"
+msgstr "AcqViewBaskets"
+
+#: ../../source/acquisitionspreferences.rst:187
+msgid "Asks: Show baskets \\_\\_\\_"
+msgstr "Fragen: Zeige Körbe \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:189
+msgid "Default: created or managed by staff member"
+msgstr ""
+"Standardeinstellung: erstellt oder verwaltet von BibliotheksmitarbeiterInnen"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:193
+msgid "in system, regardless of owner"
+msgstr "im System unabhängig vom Besitzer"
+
+#: ../../source/acquisitionspreferences.rst:195
+#, fuzzy
+msgid "from staff member's library"
+msgstr "Aus der Heimatbibliothek"
+
+#: ../../source/acquisitionspreferences.rst:197
+msgid "created or managed by staff member"
+msgstr "erstellt von BibliotheksmitarbeiterInnen"
+
+#: ../../source/acquisitionspreferences.rst:201
+msgid ""
+"When in acquisitions, this preference allows you to control whose baskets "
+"you can see when looking at a vendor."
+msgstr ""
+"In der Erwerbung können Sie über diesen Systemparameter steuern, wessen "
+"Bestellungen Sie sehen können, wenn Sie sich einen Lieferanten ansehen."
+
+#: ../../source/acquisitionspreferences.rst:204
+msgid ""
+"The default value of 'created or managed by staff member' makes it so that "
+"you only see the baskets you created."
+msgstr ""
+"Die Standardeinstellung, zeige die Bestellungen beim Lieferanten, \"die vom "
+"angemeldeten Benutzer erfasst oder verwaltet wurden\" bewirkt das Sie nur "
+"die Bestellungen sehen die Sie selbst erstellt haben."
+
+#: ../../source/acquisitionspreferences.rst:207
+msgid ""
+"Choosing to see baskets 'from staff member's library' will show you the "
+"baskets created by anyone at the branch you're logged in at."
+msgstr ""
+"In der Auswahl 'zeige die Bestellung beim Lieferanten \"die in der "
+"Bibliothek des angemeldeten Benutzers erstellt wurden\" werden alle "
+"Bestellungen angezeigt die unter dem eingeloggten Bibliotheksstandort "
+"erstellt wurden."
+
+#: ../../source/acquisitionspreferences.rst:210
+msgid ""
+"Finally, you can choose to set this preference to show you all baskets "
+"regardless of who created it ('in system, regardless of owner')."
+msgstr ""
+"Schließlich können Sie auch auswählen, das alle Bestellungen beim "
+"Lieferanten gezeigt werden \"die unabhängig vom Benutzer, in Koha erfasst "
+"wurden\"."
+
+#: ../../source/acquisitionspreferences.rst:213
+msgid ""
+"Regardless of which value you choose for this preference, superlibrarians "
+"can see all baskets created in the system."
+msgstr ""
+"Unabhängig von der gewählten Einstellung im Systemparameter können Personen "
+"mit Superlibrarian-Rechten alle Bestellungen im System sehen."
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:219
+msgid "AcqWarnOnDuplicateInvoice"
+msgstr "AcqWarnOnDuplicateInvoice"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:221
+msgid ""
+"Asks: \\_\\_\\_ when the librarian tries to create an invoice with a "
+"duplicate number."
+msgstr ""
+"Warne: \\_\\_\\_ wenn ein Bibliotheksmitarbeiter versucht eine Rechnung mit "
+"einer bereits vorhandenen Rechnungsnummer anzulegen."
+
+#: ../../source/acquisitionspreferences.rst:224
+msgid "Default: Do not warn"
+msgstr "Default: Nicht warnen"
+
+#: ../../source/acquisitionspreferences.rst:228
+msgid "Do not warn"
+msgstr "Nicht warnen"
+
+#: ../../source/acquisitionspreferences.rst:230
+msgid "Warn"
+msgstr "Warnung"
+
+#: ../../source/acquisitionspreferences.rst:234
+msgid ""
+"When set to 'Warn', Koha will let staff know if an invoice with the same "
+"number has already been created. The staff member will have a choice to "
+"either receive on the existing invoice or create a new one with the same "
+"number."
+msgstr ""
+"Wenn die Option \"Warne\" gewählt wurde, wird das Bibliothekspersonal "
+"benachrichtigt, falls eine Rechnung mit derselben Nummer bereits erstellt "
+"wurde. Wahlweise kann dann die bereits existierende Rechnung aufgerufen oder "
+"eine neue Rechnung mit der gleichen Nummer erstellt werden."
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:239
+msgid "|acqwarnonduplicateinvoice|"
+msgstr "|acqwarnonduplicateinvoice|"
+
+#: ../../source/acquisitionspreferences.rst:244
+msgid "BasketConfirmations"
+msgstr "BasketConfirmations"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:246
+msgid "Asks: When closing or reopening a basket, \\_\\_\\_."
+msgstr ""
+"Frage: Wenn eine Bestellung geschlossen oder wieder geöffnet wird \\_\\_\\_."
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:248
+msgid "Default: always ask for confirmation"
+msgstr "es ist immer eine Bestätigung erforderlich"
+
+#: ../../source/acquisitionspreferences.rst:252
+msgid "always ask for confirmation"
+msgstr "Frage immer nach einer Bestätigung"
+
+#: ../../source/acquisitionspreferences.rst:254
+msgid "do not ask for confirmation"
+msgstr "keine Bestätigung erforderlich"
+
+#: ../../source/acquisitionspreferences.rst:256
+msgid "Descriptions:"
+msgstr "Beschreibung:"
+
+#: ../../source/acquisitionspreferences.rst:258
+msgid ""
+"This preference adds the option to skip confirmations on closing and "
+"reopening a basket. If you skip the confirmation, you do not create a new "
+"basket group."
+msgstr ""
+"Diese Einstellung fügt die Möglichkeit hinzu, Bestätigungen beim Schließen "
+"und erneuten Öffnen eines Bestellkorbs zu überspringen. Wenn Sie die "
+"Bestätigung überspringen, erstellen Sie keine neue Bestellgruppe."
+
+#: ../../source/acquisitionspreferences.rst:265
+msgid "ClaimsBccCopy"
+msgstr "ClaimsBccCopy"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:267
+msgid ""
+"Asks: \\_\\_\\_ blind copy (BCC) to logged in user when sending serial or "
+"acquisitions claims notices."
+msgstr ""
+"Frage:  \\_\\_\\ Blindkopien (BCC) von Zeitschriften- oder "
+"Erwerbungsreklamationen an den angemeldeten Benutzer"
+
+#: ../../source/acquisitionspreferences.rst:270
+msgid "Default: Don't send"
+msgstr "Voreinstellung: Nicht senden"
+
+#: ../../source/acquisitionspreferences.rst:274
+msgid "Don't send"
+msgstr "Nicht verschicken"
+
+#: ../../source/acquisitionspreferences.rst:276
+msgid "Send"
+msgstr "Abschicken"
+
+#: ../../source/acquisitionspreferences.rst:280
+msgid ""
+"This system preference allows you to choose whether or not you want to send "
+"a copy of the claim email to the staff member when :ref:`claiming a late "
+"serial issue <claim-late-serials-label>` or a :ref:`late acquisitions order "
+"<claims-and-late-orders-label>`."
+msgstr ""
+"Mit diesem Systemparameter können Sie auswählen, ob Sie eine Kopie der "
+"Reklamations-Mail an die Mitarbeiterin senden möchten oder nicht bei :ref:`"
+"Reklamationen für verspätete Hefte <claim-late-serials-label>` oder :ref:`"
+"Reklamationen für verspätete Bestellungen <claims-and-late-orders-label>`."
+
+#: ../../source/acquisitionspreferences.rst:288
+msgid "CurrencyFormat"
+msgstr "Währungsformat"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:290
+msgid "Asks: Display currencies using the following format \\_\\_\\_"
+msgstr "Frage: Währungen in folgendem Format anzeigen \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:292
+msgid "Default: 360,000.00 (US)"
+msgstr "Voreinstellung: 360,000.00 (US)"
+
+#: ../../source/acquisitionspreferences.rst:296
+#, fuzzy
+msgid "360'000.00 (CH)"
+msgstr "360,000.00 (US)"
+
+#: ../../source/acquisitionspreferences.rst:298
+msgid "360 000,00 (FR)"
+msgstr "360 000,00 (FR)"
+
+#: ../../source/acquisitionspreferences.rst:300
+msgid "360,000.00 (US)"
+msgstr "360,000.00 (US)"
+
+#: ../../source/acquisitionspreferences.rst:304
+msgid "This system preference controls how prices are displayed in Koha."
+msgstr "Über diesen Systemparameter wird gesteuert wie Preise angezeigt werden."
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:309
+msgid "EmailPurchaseSuggestions and EmailAddressForSuggestions"
+msgstr "EmailPurchaseSuggestions und EmailAddressForSuggestions"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:311
+msgid ""
+"Asks: Choose email address that new purchase suggestions will be sent to: \\_"
+"\\_\\_. If you choose EmailAddressForSuggestions you have to enter a valid "
+"email address: \\_\\_\\_"
+msgstr ""
+"Geben Sie die E-Mail-Adresse an, an die Benachrichtigungen über neue "
+"Anschaffungsvorschläge geschickt werden sollen: \\_\\_\\_. Wenn Sie "
+"EmailAddressForSuggestions aktiviert haben, müssen Sie eine gültige E-Mail-"
+"Adresse angeben: \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:315
+msgid "Default: none"
+msgstr "Standardwert: Keine Benachrichtigung"
+
+#: ../../source/acquisitionspreferences.rst:319
+msgid "none"
+msgstr "keine"
+
+#: ../../source/acquisitionspreferences.rst:321
+msgid "email address of branch"
+msgstr "E-Mail-Adresse des Bibliotheksstandorts"
+
+#: ../../source/acquisitionspreferences.rst:323
+msgid "EmailAddressForSuggestions"
+msgstr "EmailAddressForSuggestions"
+
+#: ../../source/acquisitionspreferences.rst:325
+msgid "KohaAdminEmailAddress"
+msgstr "KohaAdminEmailAddress"
+
+#: ../../source/acquisitionspreferences.rst:329
+msgid ""
+"If you want Koha to send purchase suggestions via email, choose which email "
+"address it should send them to"
+msgstr ""
+"Wenn Sie möchten das Anschaffungsvorschläge per Mail gesendet werden können, "
+"wählen Sie eine E-Mail-Adresse an die diese gesendet werden können"
+
+#: ../../source/acquisitionspreferences.rst:332
+msgid "none will deactivate this feature"
+msgstr "nichts wird dieses Feature deaktiveren"
+
+#: ../../source/acquisitionspreferences.rst:334
+msgid ""
+"email address of branch will use the email address entered in the :ref:"
+"`libraries settings <libraries-label>`"
+msgstr ""
+"die E-Mail-Adresse des Bibliotheksstandorts wird verwendet von den :ref:`"
+"Bibliothekseinstellungen <libraries-label>`"
+
+#: ../../source/acquisitionspreferences.rst:337
+msgid ""
+"if you choose EmailAddressForSuggestions, enter the email address in the "
+"input field"
+msgstr ""
+"wenn Sie EmailAddressForSuggestions wählen, geben Sie hier im Feld die E"
+"-Mail-Adresse ein"
+
+#: ../../source/acquisitionspreferences.rst:340
+msgid ""
+"if you choose KohaAdminEmailAddress, the email will be sent to the main "
+"email address, as entered in :ref:`KohaAdminEmailAddress "
+"<KohaAdminEmailAddress-label>`"
+msgstr ""
+"Wenn Sie KohaAdminEmailAddress wählen, wird die E-Mail an die Haupt-E-Mail-"
+"Adresse gesendet, wie in :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-"
+"label>` angegeben"
+
+#: ../../source/acquisitionspreferences.rst:343
+msgid ""
+"You can customize the message that is sent with the :ref:`Notices and slips "
+"tool <notices-and-slips-label>`, the letter code is NEW\\_SUGGESTION"
+msgstr ""
+"Sie können die zu versendende Nachricht im Werkzeug :ref:`Benachrichtigungen "
+"und Quittungen <notices-and-slips-label>` anpassen, der "
+"Benachrichtigungscode ist NEW\\_SUGGESTION."
+
+#: ../../source/acquisitionspreferences.rst:350
+msgid "MarcFieldsToOrder"
+msgstr "MarcFieldsToOrder"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:352
+msgid ""
+"Asks: Set the mapping values for a new order line created from a MARC record "
+"in a staged file."
+msgstr ""
+"Frage: Mapping-Werte festlegen für eine neue Bestellung aus MARC-Datensätzen "
+"einer zwischengespeicherten Datei."
+
+#: ../../source/acquisitionspreferences.rst:357
+msgid ""
+"This preference includes MARC fields to check for order information to use "
+"when you :ref:`order from a new .mrc file <order-from-a-new-file-label>` or "
+"when you :ref:`order from a staged file <order-from-a-staged-file-label>` in "
+"acquisitions. You can use the following fields:"
+msgstr ""
+"Diese Einstellung umfasst MARC-Felder zum Überprüfen auf "
+"Bestellinformationen, die verwendet werden sollen, wenn Sie :ref:`aus einer "
+"neuen .mrc-Datei bestellen <order-from-a-new-file-label>` oder wenn Sie "
+":ref:`mit einer bereitgestellten Datei bestellen <order-from-a-staged-file-"
+"label>` in der Erwerbung. Sie können die folgenden Felder verwenden:"
+
+#: ../../source/acquisitionspreferences.rst:362
+#: ../../source/acquisitionspreferences.rst:428
+msgid "price,"
+msgstr "Preis,"
+
+#: ../../source/acquisitionspreferences.rst:364
+#, fuzzy
+msgid "quantity,"
+msgstr "Anzahl"
+
+#: ../../source/acquisitionspreferences.rst:366
+msgid "budget\\_code,"
+msgstr "budget\\_code"
+
+#: ../../source/acquisitionspreferences.rst:368
+#, fuzzy
+msgid "discount,"
+msgstr "Rabatt: "
+
+#: ../../source/acquisitionspreferences.rst:370
+#, fuzzy
+msgid "sort1, and"
+msgstr "Statistik 1"
+
+#: ../../source/acquisitionspreferences.rst:372
+#, fuzzy
+msgid "sort2."
+msgstr "Statistik 2"
+
+#: ../../source/acquisitionspreferences.rst:374
+#: ../../source/acquisitionspreferences.rst:440
+msgid "For example:"
+msgstr "Zum Beispiel:"
+
+#: ../../source/acquisitionspreferences.rst:384
+#: ../../source/acquisitionspreferences.rst:451
+msgid "Requires YAML syntax to work"
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:386
+#: ../../source/acquisitionspreferences.rst:453
+#, fuzzy
+msgid "This means"
+msgstr "Dieser Verkauf"
+
+#: ../../source/acquisitionspreferences.rst:388
+#: ../../source/acquisitionspreferences.rst:455
+msgid "Make sure there is NO space between the field name and the colon"
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:390
+#: ../../source/acquisitionspreferences.rst:457
+msgid "Make sure there IS a space between the colon and the value"
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:392
+#: ../../source/acquisitionspreferences.rst:459
+msgid "Make sure each pair is on its own line"
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:397
+msgid "MarcItemFieldsToOrder"
+msgstr "MarcItemFieldsToOrder"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:399
+msgid ""
+"Asks: Set the mapping values for new item records created from a MARC record "
+"in a staged file."
+msgstr ""
+"Frage: Mapping-Werte für neue Exemplareinträge festlegen, die aus einem MARC-"
+"Datensatz einer zwischengespeicherten Datei erstellt wurden."
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:404
+#, fuzzy
+msgid ""
+"This preference automatically generates items in Koha with populated "
+"information based on a 9XX field and subfield. You can use the following "
+"fields:"
+msgstr ""
+"Dieser Parameter generiert automatisch Exemplare in Koha mit wichtigen "
+"Informationen für 9XX Felder und Unterfelder. Folgende Felder stehen zur "
+"Verfügung: homebranch, holdingbranch, itype, nonpublic_note, public_note, "
+"loc, ccode, notforloan, uri, copyno, price, replacementprice und "
+"itemcallnumber. Spezialfelder: quantity und budget_code"
+
+#: ../../source/acquisitionspreferences.rst:408
+#, fuzzy
+msgid "homebranch,"
+msgstr "homebranch"
+
+#: ../../source/acquisitionspreferences.rst:410
+#, fuzzy
+msgid "holdingbranch,"
+msgstr "holdingbranch"
+
+#: ../../source/acquisitionspreferences.rst:412
+#, fuzzy
+msgid "itype,"
+msgstr "itype"
+
+#: ../../source/acquisitionspreferences.rst:414
+msgid "nonpublic\\_note,"
+msgstr "nonpublic\\_note"
+
+#: ../../source/acquisitionspreferences.rst:416
+msgid "public\\_note,"
+msgstr "public\\_note,"
+
+#: ../../source/acquisitionspreferences.rst:418
+msgid "loc,"
+msgstr ""
+
+#: ../../source/acquisitionspreferences.rst:420
+#, fuzzy
+msgid "ccode,"
+msgstr "ccode"
+
+#: ../../source/acquisitionspreferences.rst:422
+msgid "notforloan,"
+msgstr "notforloan,"
+
+#: ../../source/acquisitionspreferences.rst:424
+msgid "uri,"
+msgstr "uri,"
+
+#: ../../source/acquisitionspreferences.rst:426
+msgid "copyno,"
+msgstr "copyno,"
+
+#: ../../source/acquisitionspreferences.rst:430
+msgid "replacementprice, and"
+msgstr "replacementprice, und"
+
+#: ../../source/acquisitionspreferences.rst:432
+msgid "itemcallnumber."
+msgstr "Signatur."
+
+#: ../../source/acquisitionspreferences.rst:434
+msgid "You can also use the following special fields:"
+msgstr "Sie können auch die folgenden Sonderfelder verwenden:"
+
+#: ../../source/acquisitionspreferences.rst:436
+msgid "quantity, and"
+msgstr "Anzahl, und"
+
+#: ../../source/acquisitionspreferences.rst:438
+msgid "budget_code."
+msgstr "budget_code."
+
+#: ../../source/acquisitionspreferences.rst:464
+msgid "OrderPriceRounding"
+msgstr "OrderPriceRounding"
+
+#: ../../source/acquisitionspreferences.rst:466
+#, fuzzy
+msgid "Asks: \\_\\_\\_ to nearest cent."
+msgstr "Frage: \\_\\_\\_ CAS für die Login-Authentifizierung "
+
+#: ../../source/acquisitionspreferences.rst:468
+msgid "Default: Don't round"
+msgstr "Standard: Runde nicht"
+
+#: ../../source/acquisitionspreferences.rst:472
+msgid "Don't round"
+msgstr "Runde nicht"
+
+#: ../../source/acquisitionspreferences.rst:474
+msgid "Round"
+msgstr "Runde"
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:478
+msgid ""
+"This system preference determines whether full precision values or rounded "
+"values should be used in price calculations."
+msgstr ""
+"Dieser Systemparameter legt fest, ob exakte oder gerundete Werte für die "
+"Preiskalkulation verwendet werden sollen."
+
+#: ../../source/acquisitionspreferences.rst:481
+msgid ""
+"This is particularly important when your tax rates have more decimals than "
+"your currency"
+msgstr ""
+"Das ist besonders wichtig wenn Ihre Steuerraten mehr Dezimalstellen "
+"aufweisen als Ihre Währung"
+
+#: ../../source/acquisitionspreferences.rst:487
+msgid "PurgeSuggestionsOlderThan"
+msgstr "PurgeSuggestionsOlderThan"
+
+#: ../../source/acquisitionspreferences.rst:489
+msgid ""
+"Asks: Keep accepted or rejected purchase suggestions for a period of \\_\\_"
+"\\_ days."
+msgstr ""
+"Frage: Behalte akzeptierte oder abgelehnte Anschaffungsvorschläge über einen "
+"Zeitraum von \\_\\_\\_Tagen. "
+
+#: ../../source/acquisitionspreferences.rst:494
+msgid ""
+"Leave this field empty if you don't want to activate this automatic feature."
+msgstr ""
+"Lassen Sie dieses Feld leer wenn Sie das automatische Feature nicht "
+"aktivieren möchten."
+
+#: ../../source/acquisitionspreferences.rst:499
+msgid ""
+"Enter the number of days after which you want to automatically delete "
+"accepted or rejected purchase suggestions."
+msgstr ""
+"Geben Sie die Anzahl der Tage ein, nach denen akzeptierte oder abgelehnte "
+"Anschaffungsvorschläge automatisch gelöscht werden sollen."
+
+#: ../../source/acquisitionspreferences.rst:502
+msgid ""
+"For example: [30] Sets purgation of suggestions for those older than 30 days."
+msgstr ""
+"Zum Beispiel: [30] Alle Anschaffungsvorschläge löschen, die älter als 30 "
+"Tage sind"
+
+#: ../../source/acquisitionspreferences.rst:506
+msgid "The number of days is based on the 'managed on' date."
+msgstr "Die Anzahl an Tagen basiert auf dem Bearbeitungsdatum."
+
+#: ../../source/acquisitionspreferences.rst:508
+msgid ""
+"This system preference requires the cronjob :ref:`purge_suggestions.pl <cron-"
+"clean-up-old-suggestions-label>` to be active and called without a specific "
+"number of days ('--days' parameter)."
+msgstr ""
+"Dieser Systemparameter benötigt den aktivierten Cronjob :ref:`"
+"purge_suggestions.pl <cron-clean-up-old-suggestions-label>` und wird ohne "
+"die Angabe einer bestimmten Tageszahl aufgerufen ('--Tage' Parameter)."
+
+#: ../../source/acquisitionspreferences.rst:515
+msgid "TaxRates"
+msgstr "TaxRates"
+
+#: ../../source/acquisitionspreferences.rst:517
+#, fuzzy
+msgid "Asks: Tax rates are \\_\\_\\_"
+msgstr "Fragen: Barcodes werden \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:519
+msgid "Default: 0"
+msgstr "Standardwert: 0"
+
+#: ../../source/acquisitionspreferences.rst:523
+msgid ""
+"This preference allows the library to define goods and services tax rates "
+"for acquisitions."
+msgstr ""
+"Mit diesem Systemparameter kann die Bibliothek Waren- und "
+"Dienstleistungssteuersätze für die Erwerbung festlegen."
+
+#: ../../source/acquisitionspreferences.rst:526
+msgid "The first item in the list will be selected by default."
+msgstr "Das erste Exemplar in der Liste wird standardmäßig ausgewählt."
+
+#: ../../source/acquisitionspreferences.rst:530
+msgid "Enter this value as a number (.06) versus a percent (6%)."
+msgstr "Geben Sie diesen Wert als Nummer (.06) statt als Prozent (6%) ein."
+
+#: ../../source/acquisitionspreferences.rst:532
+msgid "For more than one value, separate with \\| (pipe)."
+msgstr "Für mehr als einen Wert wird mit \\| (pipe) getrennt."
+
+#: ../../source/acquisitionspreferences.rst:534
+msgid "For example"
+msgstr "Zum Beispiel"
+
+#: ../../source/acquisitionspreferences.rst:536
+msgid "0|0.05|0.1496"
+msgstr "0|0.05|0.1496"
+
+#: ../../source/acquisitionspreferences.rst:538
+msgid "will give you choices of tax rates of 0%, 5% and 14.96%"
+msgstr "werden als Steuerraten von 0%, 5% and 14.96% angezeigt."
+
+# Acquisitions > Policy
+#: ../../source/acquisitionspreferences.rst:542
+msgid ""
+"The database only accepts values up to 4 decimals, further values will be "
+"rounded."
+msgstr ""
+"Die Genauigkeit der Datenbank ist auf 4 Dezimalstellen begrenzt, weitere "
+"Stellen werden gerundet."
+
+#: ../../source/acquisitionspreferences.rst:548
+msgid "UniqueItemFields"
+msgstr "UniqueItemFields"
+
+# Authorities > Linker
+#: ../../source/acquisitionspreferences.rst:550
+#, fuzzy
+msgid ""
+"Asks: The following database columns should be unique in an item: \\_\\_\\_"
+msgstr "Fragt: Verwende folgende Optionen für den Normdaten-Linker \\_\\_\\_"
+
+#: ../../source/acquisitionspreferences.rst:552
+msgid "Default: barcode"
+msgstr "Voreinstellung: Barcode"
+
+#: ../../source/acquisitionspreferences.rst:556
+msgid ""
+"If this preference is left blank when adding items in acquisitions there "
+"will be no check for uniqueness. This means that a duplicate barcode can be "
+"created in acquisitions which will cause errors later when checking items in "
+"and out."
+msgstr ""
+"Wenn dieser Parameter nicht ausgefüllt wird nachdem in der Erwerbung "
+"Exemplare hinzugefügt wurden, gibt es keine Eindeutigkeitsprüfung. Das "
+"bedeutet, dass in der Erwerbung ein dubletter Barcode erstellt werden kann, "
+"der später bei der Ausleihe oder Rückgabe der Exemplare Probleme verursachen "
+"kann."
+
+#: ../../source/acquisitionspreferences.rst:564
+msgid "UseACQFrameworkForBiblioRecords"
+msgstr "UseACQFrameworkForBiblioRecords"
+
+# Enhanced Content > Local Cover Images
+#: ../../source/acquisitionspreferences.rst:566
+msgid "Asks: \\_\\_\\_ the framework 'ACQ' for bibliographic records fields"
+msgstr ""
+"Frage: \\_\\_\\_ \"ACQ-Framework\" für bibliographische Datensatzfelder."
+
+#: ../../source/acquisitionspreferences.rst:568
+msgid "Default: Don't use"
+msgstr "Standardwert: Nicht benutzen"
+
+#: ../../source/acquisitionspreferences.rst:572
+msgid "Don't use"
+msgstr "Verwende keine"
+
+#: ../../source/acquisitionspreferences.rst:574
+msgid "Use"
+msgstr "Verwenden Sie"
+
+#: ../../source/acquisitionspreferences.rst:578
+msgid ""
+"This system preference allows you to use the :ref:`ACQ bibliographic "
+"framework <marc-bibliographic-frameworks-label>` to customize the "
+"bibliographic record fields that are shown when ordering from acquisitions"
+msgstr ""
+"Dieser Systemparameter erlaubt die individuelle Anpassung der "
+"bibliographischen Datensatzfelder des :ref:`ACQ-Frameworks <marc-"
+"bibliographic-frameworks-label>`, die beim Bestellen in der Erwerbung "
+"angezeigt werden. "
+
+#: ../../source/acquisitionspreferences.rst:583
+msgid ""
+"Note that this does not affect the item fields (in MARC21, field 952), which "
+"are always taken from the ACQ framework regardless of this system preference"
+msgstr ""
+"Beachten Sie das das keine Auwirkungen auf die Exemplarfelder (in MARC21, "
+"Feld 952) hat, die immer aus dem ACQ Framework gezogen werden, ungeachtet "
+"der Einstellungen im Systemparameter"
+
+#: ../../source/acquisitionspreferences.rst:589
+msgid "Printing"
+msgstr "Drucken"
+
+#: ../../source/acquisitionspreferences.rst:594
+msgid "OrderPdfFormat"
+msgstr "OrderPdfFormat"
+
+#: ../../source/acquisitionspreferences.rst:596
+#, fuzzy
+msgid "Asks: Use the \\_\\_\\_ layout when printing basket groups."
+msgstr "Frage: Nutze \\_\\_\\_ beim Drucken von Bestellgruppen."
+
+#: ../../source/acquisitionspreferences.rst:598
+msgid "Default: English 3-page"
+msgstr "Voreinstellung: Englisch, 3-seitig"
+
+#: ../../source/acquisitionspreferences.rst:604
+msgid ""
+"Values will depend on the installed languages in your Koha installation."
+msgstr "Die Werte hängen von Ihren installierten Sprachen ab."
+
+#: ../../source/acquisitionspreferences.rst:606
+msgid "2-page"
+msgstr "2-seitig"
+
+#: ../../source/acquisitionspreferences.rst:608
+msgid "3-page"
+msgstr "3-seitig"
+
+#: ../../source/acquisitionspreferences.rst:612
+msgid ""
+"This preference determines how :ref:`basket groups <create-a-basket-group-"
+"label>` are printed when exported as PDFs."
+msgstr ""
+"Der Systemparameter legt fest wie :ref:`Bestellgruppen <create-a-basket-"
+"group-label>` ausgedruckt werden beim Export als PDFs."
+
+#: ../../source/acquisitionspreferences.rst:615
+msgid ""
+"A 2-page layout will have vendor information on the first page and ordered "
+"titles on the second page"
+msgstr ""
+"Ein 2-seitiges Layout hat die Lieferanteninformationen auf der ersten Seite, "
+"und die bestellten Titel auf der zweiten."
+
+#: ../../source/acquisitionspreferences.rst:618
+msgid "A 3-page layout will additionally have a page with basket informations"
+msgstr ""
+"Ein 3-seitiges Layout hat zusätzlich eine Seite mit den Bestellkorb-"
+"Informationen"

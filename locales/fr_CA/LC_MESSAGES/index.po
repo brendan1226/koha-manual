@@ -1,26 +1,29 @@
 # Compendium of fr_CA.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-fr_CA\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:51-0300\n"
-"Language-Team: Koha Translation Team \n"
-"Language: fr\n"
+"POT-Creation-Date: 2021-05-25 17:20-0300\n"
+"PO-Revision-Date: 2020-06-23 19:44+0000\n"
+"Last-Translator: Caroline Cyr-La-Rose <caroline.cyr-la-rose@inlibro.com>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: fr_CA\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr_CA/manual22.11/index.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1592941459.870261\n"
 
 #: ../../source/index.rst:3
-#, fuzzy
-msgid "Koha 18.05 Manual (en)"
-msgstr "Manuel Koha %s"
-
-#: ../../source/index.rst
-msgid "Author"
-msgstr "Auteur"
+msgid "Koha |release| Manual (en)"
+msgstr "Manuel Koha |release| (français (Canada))"
 
 #: ../../source/index.rst:5
-#, fuzzy
-msgid "The Koha Community"
-msgstr "Type d'unité"
+msgid "Author: The Koha Community"
+msgstr "Auteur : La communauté Koha"
+
+#~ msgid "Author"
+#~ msgstr "Auteur"

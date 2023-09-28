@@ -1,0 +1,610 @@
+# French translations for Koha Manual package.
+# Copyright (C) 2018, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2019.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-30 15:32+0000\n"
+"Last-Translator: ManuB. <e.betemps@ville-caluire.fr>\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1693409524.747576\n"
+"X-Pootle-Path: /fr/manual22.11/ILL_requests.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/ILL_requests.rst:6
+msgid "ILL requests / Interlibrary loans"
+msgstr "Demandes de PEB / Prêts entre bibliothèques"
+
+#: ../../source/ILL_requests.rst:8
+msgid ""
+"The ILL (Interlibrary loans) requests module adds the ability to request and "
+"manage loans or copies of material from external sources. Patrons can submit "
+"a request via the OPAC from the :ref:`your interlibrary loan requests <your-"
+"interlibrary-loan-requests-label>` tab of their account.  Library staff can "
+"then review and process those requests.  Alternatively staff can place "
+"requests themselves from the staff client."
+msgstr ""
+"Le module de Demandes de PEB (prêts entre bibliothèques) rend possibles la "
+"demande et la gestion des prêts ou des copies de documents de sources "
+"extérieures. Les adhérents peuvent soumettre leur demande via l'OPAC, à "
+"partir de l'onglet :ref:'Vos demandes de prêts entre bibliothèques <your-"
+"interlibrary-loan-requests-label>' de leur compte. Les bibliothécaires "
+"pourront alors examiner et traiter ces requêtes. Les bibliothécaires peuvent "
+"aussi enregistrer eux-mêmes des demandes à partir de l'interface "
+"professionnelle."
+
+#: ../../source/ILL_requests.rst:13
+msgid "Set up"
+msgstr "Configuration"
+
+#: ../../source/ILL_requests.rst:15
+msgid ""
+"Before using the ILL requests module you will want to make sure that you "
+"have completed all of the set up."
+msgstr ""
+"Avant d'utiliser le module Demandes de PEB, vous devez vérifier que vous "
+"avez rempli tous les paramètres nécessaires."
+
+#: ../../source/ILL_requests.rst:17
+msgid ""
+"The ILL requests module can be configured for different types of requests "
+"and workflows known as backends. Currently available backends are documented "
+"on the Koha community wiki at https://wiki.koha-community.org/wiki/"
+"ILL_backends. You will need to configure at least one backend."
+msgstr ""
+"Le module de Demandes de PEB peut être configuré pour différents types de "
+"demandes et circuits connus sous le nom de backends. Les backends "
+"actuellement disponibles font l'objet d'une documentation sur le wiki "
+"communautaire de Koha, à https://wiki.koha-community.org/wiki/ILL_backends. "
+"Vous devrez configurer au moins un backend."
+
+#: ../../source/ILL_requests.rst:19
+msgid ""
+"Next, set your :ref:`system preferences for interlibrary loans <interlibrary-"
+"loans-label>`."
+msgstr ""
+"Ensuite, paramétrez votre :ref:'préférence système pour le PEB <interlibrary-"
+"loans-label>'."
+
+#: ../../source/ILL_requests.rst:21
+msgid ""
+"Library staff responsible for ILL requests need the following permission set "
+"on their account: *ill: Create and modify Interlibrary loan requests*."
+msgstr ""
+"Les bibliothécaires responsables des demandes PEB ont besoin de la "
+"permission suivante sur leur compte: *ill: Créer et modifier des demandes de "
+"prêt entre bibliothèques*."
+
+#: ../../source/ILL_requests.rst:23
+msgid ""
+"The ILL requests module uses system defined statuses. You can add custom "
+"statuses to match your ILL workflow as ILLSTATUS :ref:`authorized values "
+"<authorized-values-label>`."
+msgstr ""
+"Le module PEB utilise des statuts prédéfinis. Vous pouvez ajouter des "
+"statuts spécifiques pour les adapter à votre processus de demandes dans la "
+"valeur autorisée ILLSTATUS :ref:`authorized values <authorized-values-"
+"label>`."
+
+#: ../../source/ILL_requests.rst:28
+msgid "ILL email notifications"
+msgstr "Notifications PEB par courriel"
+
+#: ../../source/ILL_requests.rst:30
+msgid ""
+"Email notifications can be sent to ILL staff when a patron makes a request "
+"to modify or cancel an existing request.  The notice templates are "
+"ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address "
+"can be configured per library.  If this is not set the :ref:"
+"`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will "
+"be used."
+msgstr ""
+"Des notifications par courriel peuvent être envoyées au personnel quand un "
+"adhérent fait une demande pour modifier ou annuler une demande existante. "
+"Les modèles de notifications sont ILL_REQUEST_CANCEL et "
+"ILL_REQUEST_MODIFIED. L'adresse courriel dédiée peut être configurée par "
+"bibliothèque. Si elle n'est pas définie, la préférence système :ref:`"
+"ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` sera utilisée."
+
+#: ../../source/ILL_requests.rst:33
+msgid ""
+"Notifications can also be sent to patrons for requests that are either "
+"available for pick-up or are unavailable and have been canceled.  The notice "
+"templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications "
+"are enabled from the :ref:`patron categories <patron-categories-label>` "
+"default patron messaging preferences.  You can customize the notice text for "
+"these notices in :ref:`Notices & slips <notices-and-slips-label>` in the "
+"Tools module."
+msgstr ""
+"Des notifications peuvent aussi être envoyées aux adhérents pour des "
+"demandes qui sont disponibles au retrait ou qui sont indisponibles et ont "
+"été annulées.  Les modèles de notifications sont ILL_PICKUP_READY et "
+"ILL_REQUEST_UNAVAIL.  Les notifications sont activées depuis les préférences "
+"de notifications par défaut des :ref:`catégories d'adhérents <patron-"
+"categories-label>`.  Vous pouvez adapter le texte de ces notifications dans :"
+"ref:`Notifications & Tickets <notices-and-slips-label> dans le module Outils."
+
+#: ../../source/ILL_requests.rst:39
+msgid "Create ILL requests"
+msgstr "Créer des demandes de PEB"
+
+#: ../../source/ILL_requests.rst:41
+msgid "*Get there:* More > ILL requests"
+msgstr "*Aller à :* Plus > Demandes de PEB"
+
+#: ../../source/ILL_requests.rst:43
+msgid "|image1386|"
+msgstr "|image1386|"
+
+#: ../../source/ILL_requests.rst:45
+msgid "Choose ‘New ILL request’ and then Freeform."
+msgstr "Choisir ‘Nouvelle demande PEB’ puis Freeform."
+
+#: ../../source/ILL_requests.rst:48
+msgid "The images shown here are for the FreeFrom backend only."
+msgstr "Les images montrés ici sont celles du FreeFrom du backend."
+
+#: ../../source/ILL_requests.rst:50
+msgid "|image1387|"
+msgstr "|image1387|"
+
+#: ../../source/ILL_requests.rst:52
+msgid "Enter a Type: Book, Article, Journal, Other."
+msgstr "Entrer un type de document : Livre, Article, Revue, Autre."
+
+#: ../../source/ILL_requests.rst:54
+msgid ""
+"In the next two sections enter as much as information as you can including "
+"chapter/article/part if applicable."
+msgstr ""
+"Dans les deux prochaines sections, saisissez autant d'information que "
+"possible comprenant le chapitre/l'article/la partie selon le cas."
+
+#: ../../source/ILL_requests.rst:56
+msgid "|image1388|"
+msgstr "|image1388|"
+
+#: ../../source/ILL_requests.rst:58
+msgid "Add custom fields, for example if you wished to add a note."
+msgstr ""
+"Ajoutez des champs personnalisés, par exemple si vous souhaitez ajouter une "
+"note."
+
+#: ../../source/ILL_requests.rst:60
+msgid ""
+"Under the borrower options enter the library branch you would like the "
+"request to be sent to."
+msgstr ""
+"Sous les options de l'adhérent saisir la bibliothèque à laquelle la demande "
+"doit être envoyée."
+
+#: ../../source/ILL_requests.rst:62
+msgid "Click on ‘Create’ and you will be shown a Request details summary page."
+msgstr "Cliquer sur \"Créer\" et la page de Demande de PEB s'affichera."
+
+#: ../../source/ILL_requests.rst:65
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` system preference and installed plugins for the staff interface you "
+"will be presented with search results.  The user can click on a link to a "
+"relevant resource if found or proceed with the ILL request.  If no results "
+"are found the ILL is completed in the usual way."
+msgstr ""
+"Si vous avez activé la préférence système :ref:`ILLCheckAvailability "
+"<ILLCheckAvailability-label>` et installé les plugins de l'interface "
+"professionnelle, des résultats de recherche s'afficheront. L'utilisateur "
+"peut cliquer sur un lien vers la ressource correspondante s'il la trouve ou "
+"poursuivre la demande de PEB. S'il n'y a pas de résultat, la demande de PEB "
+"est finalisée normalement."
+
+#: ../../source/ILL_requests.rst:69
+msgid ""
+"You can now process your request as explained in Managing ILL requests "
+"section or return to the list of ILL requests."
+msgstr ""
+"Vous pouvez maintenant effectuer vos demandes comme expliqué dans la section "
+"Gérer les demandes de PEB ou revenir à la liste de demandes de PEB."
+
+#: ../../source/ILL_requests.rst:75
+msgid "Viewing ILL requests"
+msgstr "Visualiser les requêtes PEB"
+
+#: ../../source/ILL_requests.rst:77
+msgid ""
+"From the main ILL requests screen you can view, filter and sort your ILL "
+"requests.  You can use the :ref:`ILLHiddenRequestStatuses "
+"<ILLHiddenRequestStatuses-label>` preference to hide completed statuses by "
+"default.  You can also click on the ‘List requests’ button at any time to "
+"return to this list."
+msgstr ""
+"A partir de l'écran principal des demandes de PEB vous pouvez afficher, "
+"filtrer et trier les demandes de PEB.  Vous pouvez utiliser la préférence "
+"système :ref:`ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` "
+"pour masquer par défaut les demandes complétées.  Vous pouvez aussi cliquer "
+"sur le bouton 'Liste des demandes' à tout moment pour revenir à la liste."
+
+#: ../../source/ILL_requests.rst:80
+msgid "|image1435|"
+msgstr "|image1435|"
+
+#: ../../source/ILL_requests.rst:82
+msgid ""
+"There is a large amount of data available in the Requests table so it is "
+"advisable to make use of :ref:`Table settings <column-settings-label>` "
+"section of the Administration module (table id: ill-requests) to view only "
+"the information you need. The first half of the table displays data related "
+"to the ILL item itself such as title, volume, page numbers."
+msgstr ""
+"Beaucoup de données sont disponibles dans le tableau des Demandes de PEB et "
+"il est donc conseillé de se référer à la partie du module d'administration "
+"sur :ref:`la configuration des tableaux <column-settings-label>` (id de "
+"tableau : ill-requests) pour afficher uniquement les informations dont vous "
+"avez besoin. La première moitié du tableau affiche des données relatives au "
+"document, telles que le titre, le numéro de volume, le nombre de pages."
+
+#: ../../source/ILL_requests.rst:88
+msgid "|image1436|"
+msgstr "|image1436|"
+
+#: ../../source/ILL_requests.rst:90
+msgid ""
+"The second half of the table displays data related to the request such as "
+"notes and comments."
+msgstr ""
+"La seconde moitié du tableau affiche des données relatives à la demande "
+"telles que les notes et commentaires."
+
+#: ../../source/ILL_requests.rst:97
+msgid "Managing ILL requests"
+msgstr "Gérer les requêtes PEB"
+
+#: ../../source/ILL_requests.rst:99
+msgid ""
+"Click on the ‘Manage request’ button in the final column. Depending on the "
+"current status of the request you may see some or all of the following "
+"options:"
+msgstr ""
+"Cliquer sur le bouton \"Gérer la demande\" dans la dernière colonne. Suivant "
+"le statut en cours de la demande vous verrez tout ou partie des options "
+"suivantes :"
+
+#: ../../source/ILL_requests.rst:102
+msgid "Edit request"
+msgstr "Modifier la demande"
+
+#: ../../source/ILL_requests.rst:104
+msgid ""
+"you can edit the borrowernumber, biblionumber, branch and can add notes.  If "
+"you have added custom ILL statuses you can also edit these."
+msgstr ""
+"vous pouvez modifier le borrowernumber, le biblionumber, la bibliothèque et "
+"ajouter des notes.  Si vous avez ajouté des statuts PEB personnalisés, vous "
+"pouvez aussi modifier cet élément."
+
+#: ../../source/ILL_requests.rst:106
+msgid "Confirm request"
+msgstr "Confirmer la demande"
+
+#: ../../source/ILL_requests.rst:108
+msgid ""
+"place the request with a document supply service using a backend such as "
+"BLDSS."
+msgstr ""
+"envoyer la demande à un service de fourniture de document utilisant un "
+"backend tel que BLDSS."
+
+#: ../../source/ILL_requests.rst:109 ../../source/ILL_requests.rst:170
+msgid "Place request with partners"
+msgstr "Placer une requête avec des partenaires"
+
+#: ../../source/ILL_requests.rst:111
+msgid ""
+"place the request via email with a :ref:`partner library <place-request-with-"
+"partners-label>`"
+msgstr ""
+"envoyer la demande par mail à une :ref:`bibliothèque partenaire <place-"
+"request-with-partners-label>`"
+
+#: ../../source/ILL_requests.rst:112
+msgid "Switch provider"
+msgstr "Changer de fournisseur"
+
+#: ../../source/ILL_requests.rst:114
+msgid "this allows you to move the request to a different provider (backend)."
+msgstr ""
+"cela vous permet de transférer la demande à un autre fournisseur (backend)."
+
+#: ../../source/ILL_requests.rst:115
+msgid "Delete"
+msgstr "Supprimer"
+
+#: ../../source/ILL_requests.rst:117
+msgid ""
+"fully delete the request. Details of deleted requests are not retained in "
+"Koha."
+msgstr ""
+"supprimer totalement la demande. Les détails des demandes supprimés ne sont "
+"pas conservés dans Koha."
+
+#: ../../source/ILL_requests.rst:118
+msgid "Revert request"
+msgstr "Revenir sur la demande"
+
+#: ../../source/ILL_requests.rst:120
+msgid ""
+"following a status of ‘Requested’ or ‘Requested from partners’ library staff "
+"can cancel the request from the external source. The status reverts to ‘New’"
+msgstr ""
+"si la demande a un statut \"Demandé\" ou \"Demandé à un partenaire\" les "
+"bibliothécaires peuvent annuler la demander auprès de la source externe. Le "
+"statut repasse alors sur \"Nouveau\""
+
+#: ../../source/ILL_requests.rst:122
+msgid "Mark completed"
+msgstr "Marquer comme terminée"
+
+#: ../../source/ILL_requests.rst:124
+msgid "used when the ILL request has been fulfilled."
+msgstr "utilisé quand la demande de PEB a été satisfaite."
+
+#: ../../source/ILL_requests.rst:125
+msgid "Edit item metadata"
+msgstr "Modifier les données d'exemplaire"
+
+#: ../../source/ILL_requests.rst:127
+msgid ""
+"Dependent on the backend used for the request you may be able to edit, add "
+"or delete some or all of the request metadata.  For example, if the metadata "
+"has originated from a requester using the FreeForm backend this may need to "
+"be edited, whereas metadata from an external recognized source such as BLDSS "
+"should not."
+msgstr ""
+"Suivant le backend utilisé pour la demande, vous pourrez modifier, ajouter "
+"ou supprimer tout ou partie des données de la demande.  Par exemple, si les "
+"données proviennent d'un demandeur utilisant le backend FreeForm, elles "
+"pourront être modifiées alors que ce ne sera pas le cas pour des données "
+"provenant d'une source extérieure reconnue telle que BLDSS."
+
+#: ../../source/ILL_requests.rst:132
+msgid "Display supplier metadata"
+msgstr "Afficher les données du fournisseur"
+
+#: ../../source/ILL_requests.rst:134
+msgid ""
+"Displays any extra metadata that might have been provided by your ILL "
+"supplier that has not been included in the standard request fields."
+msgstr ""
+"Afficher n'importe quelle donnée provenant du fournisseur PEB et qui n'est "
+"pas inclue dans les champs standards de la demande."
+
+#: ../../source/ILL_requests.rst:136
+msgid "ILL request log"
+msgstr "Log de la demande de PEB"
+
+#: ../../source/ILL_requests.rst:138
+msgid "Displays a history of changes made to the request."
+msgstr "Affiche un historique des changements de la demande."
+
+#: ../../source/ILL_requests.rst:139
+msgid "Comments"
+msgstr "Commentaires"
+
+#: ../../source/ILL_requests.rst:141
+msgid ""
+"It is possible to add comments to an ILL request and these can be used by "
+"ILL staff to keep track of work undertaken. Comments are read only and are "
+"stored in chronological order. They display the borrower details and date of "
+"the comment. If present, the number of comments is displayed in the List "
+"requests view."
+msgstr ""
+"Il est possible d'ajouter des commentaires à une demande de PEB et cela peut "
+"être utile au service du PEB pour garder une trace du travail entrepris. Les "
+"commentaires sont consultables uniquement et sont affichés par ordre "
+"chronologique. Les détails de l'adhérent et la date du commentaire "
+"s'affiche. S'il y en a, le nombre de commentaires est visible sur la Liste "
+"des demandes."
+
+#: ../../source/ILL_requests.rst:146
+msgid "Checkout"
+msgstr "Prêter"
+
+#: ../../source/ILL_requests.rst:148
+msgid ""
+"This option is only available if you have the :ref:`CirculateILL "
+"<CirculateILL-label>` preference enabled.  See the :ref:`Circulating ILL "
+"materials <circulating-ILL-material-label>` section."
+msgstr ""
+"Cette option n'est disponible que si vous avez activé la préférence système "
+":ref:`CirculateILL <CirculateILL-label>`.  Consulter la section relative à "
+":ref:`la circulation des documents du PEB <circulating-ILL-material-label>`."
+
+#: ../../source/ILL_requests.rst:153
+msgid "Request statuses"
+msgstr "Statuts des demandes"
+
+#: ../../source/ILL_requests.rst:155
+msgid "The full list of installed ILL statuses are:"
+msgstr "La liste complète des statuts installés pour le PEB contient :"
+
+#: ../../source/ILL_requests.rst:157
+msgid "New request"
+msgstr "Nouvelle demande"
+
+#: ../../source/ILL_requests.rst:158
+msgid "Requested"
+msgstr "Demandé"
+
+#: ../../source/ILL_requests.rst:159
+msgid "Requested from partners"
+msgstr "Demandé aux partenaires"
+
+#: ../../source/ILL_requests.rst:160
+msgid "Request reverted"
+msgstr "Demande rétablie"
+
+#: ../../source/ILL_requests.rst:161
+msgid ""
+"Cancellation requested – a patron has requested cancellation from the OPAC."
+msgstr "Annulation demandée - l'adhérent a demandé l'annulation depuis l'OPAC."
+
+#: ../../source/ILL_requests.rst:162
+msgid "Completed"
+msgstr "Terminé"
+
+#: ../../source/ILL_requests.rst:163
+msgid "Checked out"
+msgstr "Prêté"
+
+#: ../../source/ILL_requests.rst:164
+msgid "Returned to library"
+msgstr "Rendu à la bibliothèque"
+
+#: ../../source/ILL_requests.rst:172
+msgid ""
+"If you have a network of partner libraries which permit ILL requests you can "
+"manage this through Koha. First you need to create your partner library "
+"accounts:"
+msgstr ""
+"Si vous avez un réseau de bibliothèques partenaires qui acceptent les "
+"demandes de PEB vous pouvez les gérer via KOHA. Vous devez d'abord créer les "
+"comptes des bibliothèques partenaires :"
+
+#: ../../source/ILL_requests.rst:174
+msgid ""
+"You will need to set up a :ref:`patron category <patron-categories-label>` "
+"with the code ILLLIBS."
+msgstr ""
+"Il est nécessaire de paramétrer une :ref:`catégorie d'adhérents <patron-"
+"categories-label>` avec le code ILLLIBS."
+
+#: ../../source/ILL_requests.rst:176
+msgid ""
+"You will need to create a patron account with this category for each partner "
+"library."
+msgstr ""
+"Il faudra créer un compte adhérent de cette catégorie pour chaque "
+"bibliothèque partenaire."
+
+#: ../../source/ILL_requests.rst:178
+msgid ""
+"Each library must have an email address as this will be the mechanism for "
+"sending the inter-library loan request.  The notice template is "
+"ILL_PARTNER_REQ and the text can be customized from :ref:`Notices & slips "
+"<notices-and-slips-label>` in the Tools module."
+msgstr ""
+"Chaque bibliothèque doit avoir un courriel qui servira pour l'envoi des "
+"demandes de PEB.  Le modèle de message est ILL_PARTNER_REQ et le texte peut "
+"être personnalisé depuis les :ref:`Notifications & tickets <notices-and-"
+"slips-label>`dans le module Outils."
+
+#: ../../source/ILL_requests.rst:181
+msgid ""
+"You can now use the 'Place request with partners' option when processing "
+"requests."
+msgstr ""
+"Vous pouvez maintenant utiliser l'option 'Placer une requête avec des "
+"partenaires' quand vous effectuez des requêtes."
+
+#: ../../source/ILL_requests.rst:184
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` preference enabled you can use plugins to search the catalogs of "
+"your partner libraries using Z39.50 prior to confirming the request with a "
+"partner."
+msgstr ""
+"Si vous avez activé la préférence système :ref:`ILLCheckAvailability "
+"<ILLCheckAvailability-label>` vous pourrez utiliser des plugins pour faire "
+"des recherches dans les catalogues de vos bibliothèques partenaires en "
+"utilisant le Z39.50 avant de confirmer l'envoi de la demande à un partenaire."
+
+#: ../../source/ILL_requests.rst:190
+msgid "Circulating ILL materials"
+msgstr "La circulation des documents du PEB"
+
+#: ../../source/ILL_requests.rst:192
+msgid ""
+"If you have enabled the :ref:`CirculateILL <CirculateILL-label>` preference "
+"you can checkout ILL items directly from the ILL request."
+msgstr ""
+"Si vous avez activé la préférence système :ref:`CirculateILL <CirculateILL-"
+"label>` vous pouvez prêter les documents du PEB directement depuis la "
+"demande."
+
+#: ../../source/ILL_requests.rst:194
+msgid ""
+"When you create a *Book* type request a brief catalog record is created "
+"automatically based on the Fast Add MARC framework. Once a request has a "
+"suitable status, a Checkout button is displayed on the Manage request "
+"toolbar. Clicking this will enable the user to check out the item either to "
+"the user who made the request or an in-house statistical patron."
+msgstr ""
+"Quand vous créez une demande de type *Livre* une notice de catalogage "
+"succincte est créée automatiquement, avec la grille de catalogage rapide. "
+"Lorsque la demande a un statut approprié, le bouton Prêter s'affiche dans la "
+"barre d'outils Gérer la demande. Cliquer dessus permettra de prêter le "
+"document soit au lecteur qui a fait la demande soit à un adhérent interne de "
+"type statistique."
+
+#: ../../source/ILL_requests.rst:197
+msgid "To checkout an item:"
+msgstr "Pour prêter un document :"
+
+#: ../../source/ILL_requests.rst:199
+msgid "Click on the Checkout button."
+msgstr "Cliquer sur le bouton Prêter."
+
+#: ../../source/ILL_requests.rst:201
+msgid ""
+"Select an item type when prompted.  An item is created automatically which "
+"is attached to the biblio record that was created for the request.  The "
+"barcode of the item is in the format ILL-requestid."
+msgstr ""
+"Sélectionner un type d'exemplaire quand cela vous est demandé.  Un "
+"exemplaire est créé automatiquement et rattaché à la notice bibliographique "
+"qui a été créée pour la demande.  Le code barres de l'exemplaire est au "
+"format ILL-requestid."
+
+#: ../../source/ILL_requests.rst:204
+msgid ""
+"Next, at the patron checkout screen select a due date.  If you do not select "
+"a due date the relevant circulation rule will be used to calculate the due "
+"date."
+msgstr ""
+"Ensuite, sur l'écran de prêt au lecteur, sélectionner une date de retour.  "
+"Si vous ne sélectionnez pas de date de retour, la règle de circulation "
+"appropriée sera utilisée pour calculer la date de retour."
+
+#: ../../source/ILL_requests.rst:207
+msgid ""
+"Once the item is checked out the status of the request is changed to "
+"'Checked out' and after it has been checked in the status updates to "
+"'Returned to library'."
+msgstr ""
+"Lorsque l'exemplaire est emprunté, le statut de la demande devient \"Prêté\" "
+"et au retour, le statut est mis à jour sur \"Rendu à la bibliothèque\"."
+
+#: ../../source/ILL_requests.rst:210
+msgid ""
+"Bibliographic records created as part of an ILL request will have an extra "
+"tab in the holdings table for that allows you to link back to the request in "
+"the ILL module."
+msgstr ""
+"Les notices bibliographiques créées dans le cadre d'une demande de PEB ont "
+"un onglet supplémentaire dans le tableau des exemplaires afin de vous "
+"permettre de revenir sur la demande dans le module de PEB."
+
+#~ msgid "Next, set your system preferences."
+#~ msgstr "Ensuite, paramétrez vos préférences système"
+
+#~ msgid "|image1389|"
+#~ msgstr "|image1389|"

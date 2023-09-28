@@ -1,206 +1,274 @@
 # Compendium of de.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-de\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:49-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-01-31 08:07+0000\n"
+"Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1675152438.020096\n"
+"X-Pootle-Path: /de/manual22.11/cron_jobs.po\n"
+"X-Pootle-Revision: 1\n"
 
-#: ../../source/cron_jobs.rst:6 ../../source/cron_jobs.rst:27
-msgid "Cron Jobs"
-msgstr ""
+#: ../../source/cron_jobs.rst:6
+msgid "Cron jobs and daemons"
+msgstr "Cronjobs und Daemons"
 
 #: ../../source/cron_jobs.rst:8
+msgid ""
+"Koha is supported by a number of background tasks.  These tasks can either "
+"be periodically executed tasks (cron jobs) or continuously running tasks "
+"called daemons."
+msgstr ""
+"Koha wird durch eine Reihe von Hintergrundaufgaben unterstützt. Diese "
+"Aufgaben können entweder regelmäßig ausgeführte Aufgaben (Cronjobs) oder "
+"fortwährend laufende Aufgaben, genannt Daemons, sein."
+
+#: ../../source/cron_jobs.rst:12
 msgid ""
 "A cron job is a Linux command for scheduling a command or script on your "
 "server to complete repetitive tasks automatically. Scripts executed as a "
 "cron job are typically used to modify files or databases; however, they can "
 "perform other tasks that do not modify data on the server, like sending out "
-"email notifications. Koha has many cron jobs in place that you can enable "
-"(search engine indexing, overdue notice generation, data cleanup and more), "
-"this chapter will explain those for you."
+"email notifications."
 msgstr ""
+"Ein Cronjob ist ein Linuxbefehl für das automatische geplante Ausführen von "
+"Befehlen oder Skripten für sich wiederholende Aufgaben auf dem Server. "
+"Skripte, die per Cronjob ausgeführt werden, werden normalerweise verwendet "
+"um Dateien oder Datenbanken zu ändern; sie können allerdings auch andere "
+"Aufgaben ausführen, die keine Daten auf dem Server verändern, wie z.B. den "
+"Versand von Benachrichtigungen."
 
-#: ../../source/cron_jobs.rst:17
-#, fuzzy
+#: ../../source/cron_jobs.rst:18
+msgid ""
+"A daemon is a Linux command that is typically started when the system is "
+"booted and runs in the background doing some function. The database used by "
+"Koha (either MySQL or MariaDB) is a daemon as is the web server (typically "
+"Apache)."
+msgstr ""
+"Ein Daemon ist ein Linuxbefehl das meistens bereits gestartet wird, wenn das "
+"System hochfährt und im Hintergrund läuft um eine Funktion zu erfüllen. Das "
+"von Koha verwendete Datenbankmanagementsystem (MySQL oder MariaDB) ist ein "
+"Daemon sowie auch der Webserver (normalerweise Apache)."
+
+#: ../../source/cron_jobs.rst:23
+msgid ""
+"Koha has many cron jobs in place that you can enable (search engine "
+"indexing, overdue notice generation, data cleanup and more), and a few "
+"daemons.  This chapter will explain those for you."
+msgstr ""
+"Es sind viele Cronjobs für Koha verfügbar, die aktiviert werden können "
+"(Suchmaschinenindexierung, Generierung von Mahnschreiben, Datenbereinigung "
+"und mehr) und einige Daemons. Dieses Kapitel erklärt diese."
+
+#: ../../source/cron_jobs.rst:28
 msgid "Crontab example"
-msgstr "Zum Beispiel:"
+msgstr "Crontab-Beispiel"
 
-#: ../../source/cron_jobs.rst:19
+#: ../../source/cron_jobs.rst:30
 msgid ""
 "An example of a Koha crontab can be found in misc/cronjobs/crontab.example"
 msgstr ""
+"Ein Beispiel für einen Crontab für Koha finden Sie unter misc/cronjobs/"
+"crontab.example"
 
-#: ../../source/cron_jobs.rst:21
+#: ../../source/cron_jobs.rst:32
 msgid ""
-"The example includes sample boilerplate cronjob entries for the most "
-"commonly-used cronjobs."
+"The example includes sample boilerplate cron job entries for the most "
+"commonly-used cron jobs."
 msgstr ""
+"Das Beispiel beeinhaltet Vorlagen für die am häufigsten genutzten Cronjobs."
 
-#: ../../source/cron_jobs.rst:29
+#: ../../source/cron_jobs.rst:38
+msgid "Cron jobs"
+msgstr "Cronjobs"
+
+#: ../../source/cron_jobs.rst:40
 msgid ""
-"The locations below assume a dev install which puts the crons in misc/, if "
-"you have a standard install you may want to look in bin/ for these files if "
-"you cannot find them in misc/"
+"The locations below assume a development install which puts the crons in "
+"misc/, if you have a standard install you may want to look in bin/ for these "
+"files if you cannot find them in misc/"
 msgstr ""
+"Die Pfade unten gehen von einer Entwickler-Installation aus, bei der die "
+"Cronjobs in misc/ liegen, wenn Sie eine Standardinstallation haben, finden "
+"Sie diese in /bin, wenn Sie unter misc/ nicht fündig werden."
 
-#: ../../source/cron_jobs.rst:36
-#, fuzzy
+#: ../../source/cron_jobs.rst:47
 msgid "Backup"
-msgstr "Zurück"
-
-#: ../../source/cron_jobs.rst:39
-msgid "Daily Backup"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:41
-msgid "Script path: misc/cronjobs/backup.sh"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:43
-msgid "Does: Creates a daily backup of the Koha database."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:45 ../../source/cron_jobs.rst:167
-#: ../../source/cron_jobs.rst:182
-#, fuzzy
-msgid "Frequency suggestion: daily"
-msgstr "Vorschläge auswählen für: "
+msgstr "Datensicherung"
 
 #: ../../source/cron_jobs.rst:50
+msgid "Daily backup"
+msgstr "Tägliche Datensicherung"
+
+#: ../../source/cron_jobs.rst:52
+msgid "Script path: misc/cronjobs/backup.sh"
+msgstr "Skriptpfad: misc/cronjobs/backup.sh"
+
+#: ../../source/cron_jobs.rst:54
+msgid "Does: creates a daily backup of the Koha database."
+msgstr "Zweck: Erstellt ein tägliches Backup der Koha-Datenbank."
+
+#: ../../source/cron_jobs.rst:56 ../../source/cron_jobs.rst:186
+#: ../../source/cron_jobs.rst:201
+msgid "Frequency suggestion: daily"
+msgstr "Vorschlag für Häufigkeit: täglich"
+
+#: ../../source/cron_jobs.rst:61
 msgid "Search"
 msgstr "Suche"
 
-#: ../../source/cron_jobs.rst:55
-#, fuzzy
+#: ../../source/cron_jobs.rst:66
 msgid "Sitemap"
-msgstr "Exemplar"
+msgstr "Sitemap"
 
-#: ../../source/cron_jobs.rst:57
+#: ../../source/cron_jobs.rst:68
 msgid "Script path: misc/cronjobs/sitemap.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/sitemap.pl"
 
-#: ../../source/cron_jobs.rst:59
+#: ../../source/cron_jobs.rst:70
 msgid ""
-"Does: Processes all biblio records from a Koha instance and generates "
+"Does: processes all biblio records from a Koha instance and generates "
 "sitemap files complying with the protocol as described on http://sitemaps."
 "org. The goal of this script is to be able to provide to search engines "
 "direct access to biblio records. It avoids leaving search engines browsing "
 "Koha's OPAC which would generate a lot of site traffic and server workload."
 msgstr ""
+"Zweck: Verarbeitet alle Titeldatensätze in einer Koha-Instanz und generiert "
+"aus diesen Sitemap-Dateien nach dem unter http://sitemaps.org beschriebenen "
+"Protokoll. Das Ziel des Skripts ist es, Suchmaschinen den direkten Zugang zu "
+"Titeldatensätzen zu ermöglichen. Damit wird vermieden, dass die "
+"Suchmaschinen den Koha-Katalog durchsuchen müssen, was eine Menge Zugriffe "
+"und Last auf dem Server erzeugen würde."
 
-#: ../../source/cron_jobs.rst:65
+#: ../../source/cron_jobs.rst:76
 msgid ""
 "**Note** A file named sitemapindex.xml is generated. It contains references "
 "to multiple sitemap files. Each file contains at most 50,000 URLs and is "
 "named sitemapXXXX.xml."
 msgstr ""
+"**Hinweis** Es wird eine Datei mit dem Namen sitemapindex.xml angelegt. "
+"Diese enthält Referenzen auf mehrere Sitemap-Dateien. Jede Datei enthält bis "
+"zu 50.000 URLs und hat einen Namen nach dem Schema sitemapXXXX.xml."
 
-#: ../../source/cron_jobs.rst:70
+#: ../../source/cron_jobs.rst:81
 msgid ""
 "The files must be stored on the Koha OPAC's root directory. In the same "
 "directory a robots.txt file with the following contents is required:"
 msgstr ""
+"Die Dateien müssen im Root-Verzeichis des Koha-OPACs gespeichert werden. Im "
+"gleichen Verzeichnis ist eine robots.txt mi dem folgenden Inhalt "
+"erforderlich:"
 
-#: ../../source/cron_jobs.rst:74
+#: ../../source/cron_jobs.rst:84
 msgid "``Sitemap: sitemapindex.xml User-agent: * Disallow: /cgi-bin/``"
-msgstr ""
+msgstr "``Sitemap: sitemapindex.xml User-agent: * Disallow: /cgi-bin/``"
 
-#: ../../source/cron_jobs.rst:81
-#, fuzzy
-msgid "Rebuild Index"
-msgstr "Neuen anlegen"
+#: ../../source/cron_jobs.rst:91
+msgid "Rebuild index"
+msgstr "Index neu aufbauen"
 
-#: ../../source/cron_jobs.rst:83
+#: ../../source/cron_jobs.rst:93
 msgid "Script path: misc/migration\\_tools/rebuild\\_zebra.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/migration\\_tools/rebuild\\_zebra.pl"
 
-#: ../../source/cron_jobs.rst:85
-msgid "Does: Updates Zebra indexes with recently changed data."
+#: ../../source/cron_jobs.rst:95
+msgid "Does: updates Zebra indexes with recently changed data."
 msgstr ""
+"Zweck: Aktualisiert die Zebra-Indizes mit den zuletzt geänderten Daten."
 
-#: ../../source/cron_jobs.rst:87
-#, fuzzy
+#: ../../source/cron_jobs.rst:97
 msgid "Required by: Zebra"
-msgstr "Pflichtfelder: "
+msgstr "Erforderlich für: Zebra"
 
-#: ../../source/cron_jobs.rst:89
+#: ../../source/cron_jobs.rst:99
 msgid ""
 "Frequency suggestion: every x minutes, (between 5-15 minutes) depending on "
 "performance needs"
 msgstr ""
+"Vorschlag für Häufigkeit: Alle x Minuten, (zwischen 5-15 Minuten), abhängig "
+"von den Performanzanforderungen"
 
-#: ../../source/cron_jobs.rst:95
+#: ../../source/cron_jobs.rst:102
+msgid ""
+"**Note** On newer Koha installations, this cron job has been replaced by  "
+"the :ref:`koha-indexer daemon <cron-koha-indexer-label>` which indexes new "
+"and modified Koha data every 30 seconds."
+msgstr ""
+"**Hinweis** In neueren Koha-Installationen wurde dieser Cronjob durch den "
+"the :ref:`Daemon koha-indexer<cron-koha-indexer-label>` ersetzt, der neue "
+"und geänderte Daten in Koha alle 30 Sekunden aktualisiert."
+
+#: ../../source/cron_jobs.rst:110
 msgid "Circulation"
 msgstr "Ausleihe"
 
-#: ../../source/cron_jobs.rst:100
-#, fuzzy
-msgid "Holds Queue"
+#: ../../source/cron_jobs.rst:115
+msgid "Holds queue"
 msgstr "Liste der Vormerkungen"
 
-#: ../../source/cron_jobs.rst:102
+#: ../../source/cron_jobs.rst:117
 msgid "Script path: misc/cronjobs/holds/build\\_holds\\_queue.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/holds/build\\_holds\\_queue.pl"
 
-#: ../../source/cron_jobs.rst:104
-#, fuzzy
-msgid "Does: Updates holds queue report"
-msgstr "Rang in Vormerkungen"
+#: ../../source/cron_jobs.rst:119
+msgid "Does: updates holds queue report"
+msgstr "Zweck: Aktualisiert und erstellt die Liste der Vormerkungen"
 
-#: ../../source/cron_jobs.rst:106
-msgid "Required by: :ref:`Holds Queue Report <holds-queue-label>`"
-msgstr ""
+#: ../../source/cron_jobs.rst:121
+msgid "Required by: :ref:`Holds queue report <holds-queue-label>`"
+msgstr "Erforderlich für: :ref:`Liste der Vormerkungen <holds-queue-label>`"
 
-#: ../../source/cron_jobs.rst:108
+#: ../../source/cron_jobs.rst:123
 msgid "Frequency suggestion: every 1-4 hours"
-msgstr ""
+msgstr "Vorschlag für Häufigkeit: alle 1-4 Stunden"
 
-#: ../../source/cron_jobs.rst:110
+#: ../../source/cron_jobs.rst:125
 msgid "Description:"
 msgstr "Beschreibung:"
 
-#: ../../source/cron_jobs.rst:112
-#, fuzzy
+#: ../../source/cron_jobs.rst:127
 msgid ""
 "A script that should be run periodically if your library system allows "
 "borrowers to place on-shelf holds. This script decides which library should "
 "be responsible for fulfilling a given hold request."
 msgstr ""
-"Damit dieser Report erzeugt wird, muss der 'bulid_holds_queue'-Cronjob "
+"Damit dieser Report erzeugt wird, muss der 'build_holds_queue'-Cronjob "
 "eingerichtet sein. Dieser Cronjob ist ein Skript, das regelmäßig laufen "
 "sollte, wenn Ihre Bibliothek Vormerkungen auf nicht entliehene Exemplare "
 "erlaubt. Das Skript legt fest, welche Bibliothek das Exemplar für eine "
 "Vormerkung bereitstellen muss."
 
-#: ../../source/cron_jobs.rst:116
+#: ../../source/cron_jobs.rst:131
 msgid ""
 "It's behavior is controlled by the system preferences :ref:"
-"`StaticHoldsQueueWeight <staticholdsqueueweight,-holdsqueueskipclosed-&-"
-"randomizeholdsqueueweight-label>` and :ref:`RandomizeHoldsQueueWeight "
-"<staticholdsqueueweight,-holdsqueueskipclosed-&-randomizeholdsqueueweight-"
-"label>`."
+"`StaticHoldsQueueWeight <holds-queue-system-preferences-label>` and :ref:"
+"`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>`."
 msgstr ""
+"Das Verhalten des Cronjobs wird beeinflusst durch die Systemparameter :ref:"
+"`StaticHoldsQueueWeight <holds-queue-system-preferences-label>` und :ref:"
+"`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>`."
 
-#: ../../source/cron_jobs.rst:120
-#, fuzzy
+#: ../../source/cron_jobs.rst:135
 msgid ""
 "If you do not want all of your libraries to participate in the on-shelf "
 "holds fulfillment process, you should list the the libraries that \\*do\\* "
 "participate in the process here by inputting all the participating library's "
 "branchcodes, separated by commas ( e.g. \"MPL,CPL,SPL,BML\" etc. )."
 msgstr ""
-"Wenn nicht alle Bibliotheken am Vormerkungsprozess teilnehmen, sollten Sie "
-"hier alle *teilnehmenden* Bibliotheken mit ihrem Code aufführen, separiert "
-"mit einem Komma ( z.B. \"MPL,CPL,SPL,BML\" usw. )."
+"Wenn nicht alle Bibliotheken verfügbare Exemplare ausheben und "
+"bereitstellen, sollten Sie hier alle \\*teilnehmenden\\* Bibliotheken mit "
+"ihren Bibliothekskürzeln auflisten, getrennt mit Komma ( z.B. \"MPL,CPL,SPL,"
+"BML\" usw. )."
 
-#: ../../source/cron_jobs.rst:126
-#, fuzzy
+#: ../../source/cron_jobs.rst:141
 msgid ""
 "By default, the holds queue will be generated such that the system will "
 "first attempt to hold fulfillment using items already at the pickup library "
@@ -212,15 +280,15 @@ msgid ""
 msgstr ""
 "Als Voreinstellung versucht das System eine Vormerkung zunächst mit einem "
 "vorhandenen Exemplar in der gewählten Abholbibliothek zu erfüllen. Sind dort "
-"keine verfügbaren Exemplare vorhanden, verwendet das Script "
-"build_holds_queue.pl die in StaticHoldsQueueWeight definierte "
-"Bibliotheksliste um ein Exemplar zu finden. Wenn RandomizeHoldsQueueWeight "
-"ausgeschaltet ist (Voreinstellung), versucht das Script die Anforderung in "
-"der Reihenfolge zu erfüllen, in der die Bibliotheken im Systemparameter "
-"StaticHoldsQueueWeight eingetragen sind."
+"keine verfügbaren Exemplare vorhanden, verwendet das Script build\\_holds"
+"\\_queue.pl die in StaticHoldsQueueWeight definierte Bibliotheksliste um ein "
+"Exemplar zu finden. Wenn RandomizeHoldsQueueWeight ausgeschaltet ist "
+"(Voreinstellung), versucht das Script die Anforderung in der Reihenfolge zu "
+"erfüllen, in der die Bibliotheken im Systemparameter StaticHoldsQueueWeight "
+"eingetragen sind."
 
 # Stimmt das so?
-#: ../../source/cron_jobs.rst:135
+#: ../../source/cron_jobs.rst:150
 msgid ""
 "For example, if your system has three libraries, of varying sizes ( small, "
 "medium and large ) and you want the burden of holds fulfillment to be on "
@@ -232,7 +300,7 @@ msgstr ""
 "entsprechend verteilen wollen, können Sie bei StaticHoldsQueueWeight zum "
 "Beispiel \"LRG,MED,SML\" definieren."
 
-#: ../../source/cron_jobs.rst:141
+#: ../../source/cron_jobs.rst:156
 msgid ""
 "If you want the burden of holds fulfillment to be spread out equally "
 "throughout your library system, simply enable RandomizeHoldsQueueWeight. "
@@ -246,8 +314,7 @@ msgstr ""
 "Liste generiert wird, die Reihenfolge der betroffenen Bibliotheken zufällig "
 "neu gemischt."
 
-#: ../../source/cron_jobs.rst:147
-#, fuzzy
+#: ../../source/cron_jobs.rst:162
 msgid ""
 "Leaving StaticHoldsQueueWeight empty is contraindicated at this time. Doing "
 "so will cause the build\\_holds\\_queue script to ignore "
@@ -255,1027 +322,2771 @@ msgid ""
 "not randomly, but by alphabetical order."
 msgstr ""
 "Der Systemparameter StaticHoldsQueueWeight sollte zur Zeit nicht leer sein. "
-"Falls sie leer ist, wird das Script build_holds_queue den Wert von "
-"RandomizeHoldsQueueWeight ingnorieren, wodurch die Last der Vormerkungen "
-"nicht zufällig, sondern in alphabetischer Reihenfolge verteilt wird."
+"Falls er leer ist, wird das Skript build\\_holds\\_queue den Wert des "
+"Parameters RandomizeHoldsQueueWeight ingnorieren, wodurch die Last der "
+"Vormerkungen nicht zufällig, sondern in alphabetischer Reihenfolge verteilt "
+"wird."
 
-#: ../../source/cron_jobs.rst:155
-#, fuzzy
-msgid "Expired Holds"
-msgstr "Läuft ab am"
-
-#: ../../source/cron_jobs.rst:157
-msgid "Script path: misc/cronjobs/holds/cancel\\_expired\\_holds.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:159
-msgid ""
-"Does: By default, this cron job will only automatically cancel holds where "
-"the user has set an expiration date. If the library is using the :ref:"
-"`ExpireReservesMaxPickUpDelay` and :ref:`ExpireReservesMaxPickUpDelayCharge` "
-"preferences then this script will also cancel holds that have been sitting "
-"on the hold shelf for too long and will (if the library does) charge the "
-"patron for not picking up the hold."
-msgstr ""
+#: ../../source/cron_jobs.rst:170
+msgid "Expired holds"
+msgstr "Abgelaufene Vormerkungen"
 
 #: ../../source/cron_jobs.rst:172
-#, fuzzy
-msgid "Unsuspend Holds"
-msgstr "Alle Vormerkungen aussetzen"
+msgid "Script path: misc/cronjobs/holds/cancel\\_expired\\_holds.pl"
+msgstr "Skriptpfad: misc/cronjobs/holds/cancel\\_expired\\_holds.pl"
 
 #: ../../source/cron_jobs.rst:174
-msgid "Script path: misc/cronjobs/holds/auto\\_unsuspend\\_holds.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:176
+#, fuzzy
 msgid ""
-"Does: This script checks to find holds that should no longer be suspended "
-"and removes the suspension if the :ref:`AutoResumeSuspendedHolds` preference "
-"is set to 'allow'. This puts the patron back in to the queue where they were "
-"when the hold was suspended."
+"Does: cancels holds where the user has set an expiration date. If the "
+"library is using the :ref:`ExpireReservesMaxPickUpDelay "
+"<ExpireReservesMaxPickUpDelay-label>` and :ref:"
+"`ExpireReservesMaxPickUpDelayCharge <ExpireReservesMaxPickUpDelayCharge-"
+"label>` preferences then this script will also cancel holds that have been "
+"sitting on the hold shelf for too long and will (if the library does) charge "
+"the patron for not picking up the hold."
 msgstr ""
+"Zweck: Storniert Vormerkungen, bei denen der Benutzer ein Ablaufdatum "
+"gesetzt hat. Wenn die Bibliothek die Systemparameter :ref:"
+"`ExpireReservesMaxPickUpDelay` und :ref:`ExpireReservesMaxPickUpDelayCharge` "
+"gesetzt hat, dann werden auch Vormerkungen storniert, die bereits zu lange "
+"auf ihre Abholung warten und es kann (wenn die Bibliothek möchte) eine "
+"Gebühr für die versäumte Abholung erhoben werden."
 
-#: ../../source/cron_jobs.rst:187
+#: ../../source/cron_jobs.rst:182
+msgid ""
+"It is possible to add a cancellation reason with the --reason parameter. Use "
+"the cancellation code from the :ref:`HOLD\\_CANCELLATION authorized value "
+"category <existing-values-label>`"
+msgstr ""
+"Es ist möglich einen Stornierungsgrund mit dem Parameter --reason anzugeben. "
+"Verwenden Sie den Code für den Grund aus der Liste der :ref:`normierten "
+"Werte <existing-values-label>` für die Kategorie HOLD\\_CANCELLATION."
+
+#: ../../source/cron_jobs.rst:191
+msgid "Unsuspend holds"
+msgstr "Wiederaufnahme von Vormerkungen"
+
+#: ../../source/cron_jobs.rst:193
+msgid "Script path: misc/cronjobs/holds/auto\\_unsuspend\\_holds.pl"
+msgstr "Skriptpfad: misc/cronjobs/holds/auto\\_unsuspend\\_holds.pl"
+
+#: ../../source/cron_jobs.rst:195
+#, fuzzy
+msgid ""
+"Does: checks to find holds that should no longer be suspended and removes "
+"the suspension if the :ref:`AutoResumeSuspendedHolds "
+"<AutoResumeSuspendedHolds-label>` preference is set to 'allow'. This puts "
+"the patron back in to the queue where they were when the hold was suspended."
+msgstr ""
+"Zweck: Prüft und findet Vormerkungen, die wieder aktiviert werdenkönnen, "
+"wenn der Systemparameter :ref:`AutoResumeSuspendedHolds` auf \"Erlaube\" "
+"gesetzt ist. Der Benutzer wird auf die gleiche Position in der Warteliste "
+"gesetzt, die er inne hatte, als die Vormerkung ausgesetzt wurde."
+
+#: ../../source/cron_jobs.rst:206
 msgid "Fines"
 msgstr "Gebühren"
 
-#: ../../source/cron_jobs.rst:189
+#: ../../source/cron_jobs.rst:208
 msgid "Script path: misc/cronjobs/fines.pl"
+msgstr "Skriptpfad: misc/cronjobs/fines.pl"
+
+#: ../../source/cron_jobs.rst:210
+msgid ""
+"Does: calculates and charges (or increments) overdue fines per item to "
+"patron accounts. The fine calculation is done using the grace period, fine "
+"interval, fine amount and other parameters from the :ref:`circulation and "
+"fines rules <circulation-and-fines-rules-label>`."
 msgstr ""
+"Zweck: Berechnet und bucht Mahngebühren pro Exemplar auf dem Benutzerkonto. "
+"Die Gebührenberechnung erfolgt unter Verwendung der Gnadenfrist, des "
+"Gebühreninterfalls, der Mahngebühr und anderer Parameter aus den :ref:"
+"`Ausleihkonditionen <circulation-and-fines-rules-label>`."
 
-#: ../../source/cron_jobs.rst:191
-msgid "Does: Calculates and posts fines to patron accounts."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:193
+#: ../../source/cron_jobs.rst:214
 #, fuzzy
-msgid "Required by: :ref:`finesMode` system preference"
-msgstr "Die Anrede ist abhängig vom Systemparameter :ref:`BorrowersTitles`"
+msgid "Required by: :ref:`finesMode <finesMode-label>` system preference"
+msgstr "Erforderlich für: Systemparameter :ref:`finesMode`"
 
-#: ../../source/cron_jobs.rst:195 ../../source/cron_jobs.rst:224
-#: ../../source/cron_jobs.rst:244 ../../source/cron_jobs.rst:280
-#: ../../source/cron_jobs.rst:309 ../../source/cron_jobs.rst:349
-#: ../../source/cron_jobs.rst:408 ../../source/cron_jobs.rst:425
-#: ../../source/cron_jobs.rst:459 ../../source/cron_jobs.rst:482
-#: ../../source/cron_jobs.rst:497 ../../source/cron_jobs.rst:630
-#: ../../source/cron_jobs.rst:643 ../../source/cron_jobs.rst:719
-#: ../../source/cron_jobs.rst:836
-#, fuzzy
+#: ../../source/cron_jobs.rst:216 ../../source/cron_jobs.rst:266
+#: ../../source/cron_jobs.rst:287 ../../source/cron_jobs.rst:307
+#: ../../source/cron_jobs.rst:343 ../../source/cron_jobs.rst:381
+#: ../../source/cron_jobs.rst:404 ../../source/cron_jobs.rst:416
+#: ../../source/cron_jobs.rst:496 ../../source/cron_jobs.rst:712
+#: ../../source/cron_jobs.rst:729 ../../source/cron_jobs.rst:933
+#: ../../source/cron_jobs.rst:956 ../../source/cron_jobs.rst:971
+#: ../../source/cron_jobs.rst:1163 ../../source/cron_jobs.rst:1176
+#: ../../source/cron_jobs.rst:1230 ../../source/cron_jobs.rst:1346
+#: ../../source/cron_jobs.rst:1685
 msgid "Frequency suggestion: nightly"
-msgstr "Vorschläge auswählen für: "
+msgstr "Vorschlag für Häufigkeit: nächtlich"
 
-#: ../../source/cron_jobs.rst:200
-#, fuzzy
-msgid "Static Fines"
-msgstr "thematischer Index"
-
-#: ../../source/cron_jobs.rst:202
-msgid "Script path: misc/cronjobs/staticfines.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:204
+#: ../../source/cron_jobs.rst:218 ../../source/cron_jobs.rst:268
 msgid ""
-"Does: this script calculates and charges overdue fines to patron accounts"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:206
-msgid ""
-"**Note** If the Koha System Preference 'finesMode' is set to 'production', "
+"**Note** If the Koha system preference 'finesMode' is set to 'production', "
 "the fines are charged to the patron accounts. If set to 'test', the fines "
 "are calculated but not applied."
 msgstr ""
+"**Hinweis** Wenn der Systemparameter \"finesMode\" auf \"Berechne und buche"
+"\" gesetzt ist, werden Gebühren auf den Benutzerkonten gebucht."
 
-#: ../../source/cron_jobs.rst:210
+#: ../../source/cron_jobs.rst:223
+msgid "**Note** Fines will not be applied on a holiday."
+msgstr "**Hinweis** An einem Schließtag werden keine Gebühren berechnet."
+
+#: ../../source/cron_jobs.rst:226 ../../source/cron_jobs.rst:350
+msgid "**PARAMETERS** -  -h|--help"
+msgstr "**PARAMETER** -  -h|--help"
+
+#: ../../source/cron_jobs.rst:229 ../../source/cron_jobs.rst:353
+msgid "get help message"
+msgstr "Hilfe ausgeben"
+
+#: ../../source/cron_jobs.rst:231
+msgid "-l|--log"
+msgstr "-l|--log"
+
+#: ../../source/cron_jobs.rst:233
+msgid "log the output to a file (optional if the -o parameter is given)"
+msgstr ""
+"Ausgabe in eine Datei loggen (optional, wenn der Parameter -o angegeben wird)"
+
+#: ../../source/cron_jobs.rst:235
+msgid "-o|--out"
+msgstr "-o|--out"
+
+#: ../../source/cron_jobs.rst:237
+msgid ""
+"output directory for logs (defaults to env or /tmp if the directory does not "
+"exist)"
+msgstr ""
+"Das Ausgabeverzeichnis für Logs (voreingestellt auf env oder /tmp, wenn das "
+"Verzeichnis nicht existiert)"
+
+#: ../../source/cron_jobs.rst:239 ../../source/cron_jobs.rst:360
+#: ../../source/cron_jobs.rst:1520
+msgid "-v|--verbose"
+msgstr "-v|--verbose"
+
+#: ../../source/cron_jobs.rst:241 ../../source/cron_jobs.rst:362
+#: ../../source/cron_jobs.rst:1522
+msgid "verbose mode"
+msgstr "Ausführliche Ausgabe"
+
+#: ../../source/cron_jobs.rst:243
+msgid "-m|--maxdays"
+msgstr "-m|--maxdays"
+
+#: ../../source/cron_jobs.rst:245
+msgid "how many days back of overdues to process"
+msgstr ""
+"Anzahl an Tagen in der Vergangenheit für die Überfälligkeiten bearbeitet "
+"werden sollen"
+
+#: ../../source/cron_jobs.rst:247
+msgid ""
+"this can improve performance by simply the number of records that need to be "
+"processed. It can be safe to limit the overdues processed to those under X "
+"days overdues given that circulation policy often caps fines at a maximum "
+"after a number of days."
+msgstr ""
+"Dies kann die Performanz verbessern, da die Anzahl der zu bearbeitenden "
+"Datensätze eingeschränkt wird. Eine Vorgehensweise wäre auf die "
+"Überfälligkeiten einzuschränken, die in den Ausleihkonditionen definierte "
+"maximale Höhe der Mahngebühren bereits sicher erreicht haben."
+
+#: ../../source/cron_jobs.rst:255
+msgid "Static fines"
+msgstr "Statische Gebühren"
+
+#: ../../source/cron_jobs.rst:257
+msgid "Script path: misc/cronjobs/staticfines.pl"
+msgstr "Skriptpfad: misc/cronjobs/staticfines.pl"
+
+#: ../../source/cron_jobs.rst:259
+msgid ""
+"Does: charges a single static fine for any/all overdues a patron currently "
+"has outstanding. The charge amount is either defined on the command line per "
+"borrower category or will use the circulation rules associated with the "
+"oldest overdue item the patron has currently checked out (for the first fine "
+"period only) Once charged, the fine is static: No new fines will be added "
+"until the existing fine is paid off in full."
+msgstr ""
+"Zweck: Erhebt eine einzelne statische Gebühr für alle Überfälligkeiten, die "
+"ein Benutzer hat. Die Höhe der Gebühr wird entweder über einen "
+"Kommandozeilenparameter per Benutzertyp oder oder die Ausleihkonditionen für "
+"das am längsten überfällige und noch entliehene Exemplar berechnet. Sobald "
+"die Gebühr berechnet wurde, ist sie statisch: Es werden keine weiteren "
+"Gebühren erhoben, bis die vorhandene Gebühr vollständig bezahlt wurde."
+
+#: ../../source/cron_jobs.rst:273
 msgid "**Note** Fines won't be applied on a holiday."
-msgstr ""
+msgstr "**Hinweis** An einem Schließtag werden keine Gebühren berechnet."
 
-#: ../../source/cron_jobs.rst:216
-#, fuzzy
-msgid "Long Overdues"
-msgstr "Überfälligkeiten"
+#: ../../source/cron_jobs.rst:279
+msgid "Long overdues"
+msgstr "Lange Überfälligkeiten"
 
-#: ../../source/cron_jobs.rst:218
+#: ../../source/cron_jobs.rst:281
 msgid "Script path: misc/cronjobs/longoverdue.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/longoverdue.pl"
 
-#: ../../source/cron_jobs.rst:220
+#: ../../source/cron_jobs.rst:283
 msgid ""
 "Does: allows one to specify delays for changing items to different lost "
 "statuses, and optionally charge for them using the replacement price listed "
 "on the item record."
 msgstr ""
+"Zweck: Erlaubt es Fristen zu definieren, nach denen Exemplare auf "
+"verschiedene Verloren-Status gesetzt werden und nach denen auch optional "
+"eine Buchersatzgebühr berechnet werden kann."
 
-#: ../../source/cron_jobs.rst:226 ../../source/cron_jobs.rst:253
-#: ../../source/cron_jobs.rst:410 ../../source/cron_jobs.rst:427
-#: ../../source/cron_jobs.rst:544 ../../source/cron_jobs.rst:559
-#: ../../source/cron_jobs.rst:583 ../../source/cron_jobs.rst:620
+#: ../../source/cron_jobs.rst:289 ../../source/cron_jobs.rst:316
+#: ../../source/cron_jobs.rst:433 ../../source/cron_jobs.rst:714
+#: ../../source/cron_jobs.rst:1017 ../../source/cron_jobs.rst:1032
+#: ../../source/cron_jobs.rst:1152
 msgid "**Note**"
 msgstr "**Hinweis**"
 
-#: ../../source/cron_jobs.rst:228
+#: ../../source/cron_jobs.rst:291
+#, fuzzy
 msgid ""
 "Staff can control some of the parameters for the longoverdue cron job with "
-"the :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-&-"
-"defaultlongoverduedays-label>` and :ref:`DefaultLongOverdueChargeValue` "
-"preferences."
+"the :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-"
+"defaultlongoverduedays-label>` and :ref:`DefaultLongOverdueChargeValue "
+"<DefaultLongOverdueChargeValue-label>` preferences."
 msgstr ""
+"Das Bibliothekspersonal kann die Parameter für diesen Cronjob über die "
+"Systemparameter :ref:`DefaultLongOverdueLostValue "
+"<defaultlongoverduelostvalue-and-defaultlongoverduedays-label>` und :ref:"
+"`DefaultLongOverdueChargeValue` konfigurieren."
 
-#: ../../source/cron_jobs.rst:237
-#, fuzzy
-msgid "Track Total Checkouts"
-msgstr "Anzahl Ausleihen"
+#: ../../source/cron_jobs.rst:300
+msgid "Track total checkouts"
+msgstr "Aktualisierung der Ausleihzahlen"
 
-#: ../../source/cron_jobs.rst:239
+#: ../../source/cron_jobs.rst:302
 msgid "Script path: misc/cronjobs/update\\_totalissues.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/update\\_totalissues.pl"
 
-#: ../../source/cron_jobs.rst:241
+#: ../../source/cron_jobs.rst:304
 msgid ""
 "Does: updates the biblioitems.totalissues field in the database with the "
 "latest tally of checkouts based on historical issue statistics."
 msgstr ""
+"Zweck: Aktualisiert das Feld biblioitems.totalissues in der Datenbank mit "
+"den zuletzt erfolgten Ausleihen, basierend auf den Daten der Ausleihhistorie."
 
-#: ../../source/cron_jobs.rst:246
-#, fuzzy
+#: ../../source/cron_jobs.rst:309
 msgid "**Warning**"
-msgstr "Warnung"
+msgstr "**Warnung**"
 
-#: ../../source/cron_jobs.rst:248
+#: ../../source/cron_jobs.rst:311
 msgid ""
 "If the time on your database server does not match the time on your Koha "
 "server you will need to take that into account, and probably use the --since "
 "argument instead of the --interval argument for incremental updating."
 msgstr ""
+"Wenn die Zeit Ihres Datenbankservers nicht mit der Zeit des Koha-Servers "
+"übereinstimmt, müssen Sie dies berücksichtigen und ggf. das den Parameter --"
+"since statt --interval für das inkrementelle Update verwenden."
 
-#: ../../source/cron_jobs.rst:255
+#: ../../source/cron_jobs.rst:318
+#, fuzzy
 msgid ""
 "This cronjob can be used if there is a performance concern. Otherwise, use "
-"the UpdateTotalIssuesOnCirc System Preference."
+"the UpdateTotalIssuesOnCirc System preference."
 msgstr ""
+"Dieser Cronjob kann verwendet werden, wenn Bedenken zur Performanz bestehen. "
+"Anderenfalls kann auch der Systemparameter UpdateTotalIssuesOnCirc aktiviert "
+"werden."
 
-#: ../../source/cron_jobs.rst:261
-#, fuzzy
-msgid "Generate Patron File for Offline Circulation"
-msgstr "Die vollständige Hilfe zur Offline-Ausleihe finden Sie im "
+#: ../../source/cron_jobs.rst:324
+msgid "Generate patron file for offline circulation"
+msgstr "Benutzerdatei für Offline-Verbuchung erzeugen"
 
-#: ../../source/cron_jobs.rst:263
+#: ../../source/cron_jobs.rst:326
 msgid "Script path: misc/cronjobs/create\\_koc\\_db.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/create\\_koc\\_db.pl"
 
-#: ../../source/cron_jobs.rst:265
+#: ../../source/cron_jobs.rst:328
 msgid ""
-"Does: Generates the borrowers.db file for use with the :ref:`Koha Offline "
-"Circulation <offline-circ-tool-for-windows-label>` tool"
+"Does: generates the borrowers.db file for use with the :ref:`Koha offline "
+"circulation <offline-circ-tool-for-windows-label>` tool"
 msgstr ""
+"Zweck: Generiert die Datei borrowers.db zur Verwendugn mit der integrierten :"
+"ref:`Koha Offlie-Verbuchung <offline-circ-tool-for-windows-label>`"
 
-#: ../../source/cron_jobs.rst:268
-#, fuzzy
+#: ../../source/cron_jobs.rst:331
 msgid "Frequency suggestion: weekly"
-msgstr "Vorschläge auswählen für: "
+msgstr "Vorschlag für Häufigkeit: wöchentlich"
 
-#: ../../source/cron_jobs.rst:273
+#: ../../source/cron_jobs.rst:336
 msgid "Automatic renewal"
 msgstr "Automatische Verlängerung"
 
-#: ../../source/cron_jobs.rst:275
-#, fuzzy
+#: ../../source/cron_jobs.rst:338
 msgid "Script path: misc/cronjobs/automatic\\_renewals.pl"
-msgstr "Der Cronjob ist misc/cronjobs/automatic_item_modification_by_age.pl."
+msgstr "Skript unter: misc/cronjobs/automatic\\_renewals.pl"
 
-#: ../../source/cron_jobs.rst:277
-#, fuzzy
+#: ../../source/cron_jobs.rst:340
 msgid ""
-"Does: Will automatically renew items if you're allowing automatic renewal "
-"with your :ref:`circulation and fine rules <circulation-and-fine-rules-"
-"label>`."
+"Does: renews items if you're allowing automatic renewal with your :ref:"
+"`circulation and fines rules <circulation-and-fines-rules-label>`."
 msgstr ""
-"Gebühren werden auf Grundlage der konfigurierten :ref:`Ausleihkonditionen "
-"<circulation-and-fine-rules-label>` berechnet"
+"Zweck: Führt die automatischen Verlängerungen aus, wenn diese über die :ref:"
+"`Ausleihkonditionen <circulation-and-fines-rules-label>` erlaubt sind."
 
-#: ../../source/cron_jobs.rst:285
-msgid "Patrons"
-msgstr "Benutzer"
-
-#: ../../source/cron_jobs.rst:290
-#, fuzzy
-msgid "Batch Delete Patrons"
-msgstr "Stapellöschung von Benutzern "
-
-#: ../../source/cron_jobs.rst:292
-msgid "Script path: misc/cronjobs/delete\\_patrons.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:294
-msgid ""
-"Does: Deletes patron records in batch based on date not borrowed since, "
-"expired before, last seen, category code, or library branch."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:300
-#, fuzzy
-msgid "Unverified Registrations"
-msgstr "Nicht näher spezifizierte Streichinstrumente"
-
-#: ../../source/cron_jobs.rst:302
-msgid "Script path: misc/cronjobs/delete\\_expired\\_opac\\_registrations.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:304
-msgid ""
-"Does: Deletes patron registrations that were submitted via the OPAC but not "
-"reviewed by the library within the number of days entered in the :ref:"
-"`PatronSelfRegistrationExpireTemporaryAccountsDelay` preference."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:314
-#, fuzzy
-msgid "Unconfirmed Registrations"
-msgstr "Bitte bestätigen Sie die Kontoeröffnung"
-
-#: ../../source/cron_jobs.rst:316
-msgid ""
-"Script path: misc/cronjobs/delete\\_unverified\\_opac\\_registrations.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:318
-msgid ""
-"Does: Deletes patron self registrations that were submitted via the OPAC but "
-"not confirmed via email within 24 hours. This is only necessary if you are "
-"requiring patrons to confirm their registrations via email with the :ref:"
-"`PatronSelfRegistrationVerifyByEmail` preference."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:325 ../../source/cron_jobs.rst:527
-#: ../../source/cron_jobs.rst:674
-#, fuzzy
-msgid "Frequency suggestion: hourly"
-msgstr "Vorschläge auswählen für: "
-
-#: ../../source/cron_jobs.rst:330
-#, fuzzy
-msgid "Anonymize Patron Data"
-msgstr "delete_anonymize_patrons "
-
-#: ../../source/cron_jobs.rst:332
-msgid "Script path: misc/cronjobs/batch\\_anonymise.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:334
-msgid ""
-"Does: Used to anonymize patron data. This will remove borrowernumbers from "
-"circulation history so that the stats are kept, but the patron information "
-"is removed for privacy reasons."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:341
-#, fuzzy
-msgid "Update Child to Adult Patron Type"
-msgstr "Kind zu Erwachsenem aktualisieren"
-
-#: ../../source/cron_jobs.rst:343
-msgid "Script path: misc/cronjobs/j2a.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:345
-msgid ""
-"Does: Convert juvenile/child patrons from juvenile patron category and "
-"category code to corresponding adult patron category and category code when "
-"they reach the upper age limit defined in the Patron Categories."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:351
-#, fuzzy
-msgid "**DESCRIPTION**"
-msgstr "Physische Beschreibung"
-
-#: ../../source/cron_jobs.rst:353
-msgid ""
-"This script is designed to update patrons from juvenile to adult patron "
-"types, remove the guarantor, and update their category codes appropriately "
-"when they reach the upper age limit defined in the Patron Categories."
-msgstr ""
-
-#: ../../source/cron_jobs.rst:358
-msgid "**USAGE EXAMPLES**"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:360
-msgid "\"juv2adult.pl\""
-msgstr ""
-
-#: ../../source/cron_jobs.rst:362
-msgid ""
-"\"juv2adult.pl\" -b=<branchcode> -f=<categorycode> -t=<categorycode> "
-"(Processes a single branch, and updates the patron categories from category "
-"to category)"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:366
-msgid ""
-"\"juv2adult.pl\" -f=<categorycode> -t=<categorycode> -v -n (Processes all "
-"branches, shows all messages, and reports the patrons who would be affected. "
-"Takes no action on the database)"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:373
-msgid "Notices"
-msgstr "Benachrichtigungen"
-
-#: ../../source/cron_jobs.rst:378
-#, fuzzy
-msgid "Message Queue"
-msgstr "E-Mail wurde verschickt"
-
-#: ../../source/cron_jobs.rst:380
-msgid "Script path: misc/cronjobs/process\\_message\\_queue.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:382
-msgid ""
-"Does: processes the message queue to send the check out, check in and hold "
-"filled emails and SMS message to users and sends outgoing emails to patrons. "
-"requires :ref:`EnhancedMessagingPreferences` to be on"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:388
-msgid "Frequency suggestion: 1-4 hours"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:390 ../../source/cron_jobs.rst:687
+#: ../../source/cron_jobs.rst:345 ../../source/cron_jobs.rst:438
+#: ../../source/cron_jobs.rst:694 ../../source/cron_jobs.rst:1314
 msgid "**Important**"
 msgstr "**Wichtig**"
 
-#: ../../source/cron_jobs.rst:392
+#: ../../source/cron_jobs.rst:347
 msgid ""
-"Item due and Advanced due notices are controlled by the :ref:`advance"
-"\\_notices cron <advanced-notice-label>`."
+"To run this properly, you must use the --confirm parameter, otherwise it "
+"will only run in test mode"
 msgstr ""
+"Um diesen Cronjob auszuführen, müssen Sie den Parameter --confirm verwenden, "
+"da sonst nur der Testmodus ausgeführt wird"
 
-#: ../../source/cron_jobs.rst:398
-#, fuzzy
-msgid "Advanced Notice"
-msgstr "Erweiterte Einschränkungen"
+#: ../../source/cron_jobs.rst:355
+msgid "--send-notices"
+msgstr "--send-notices"
+
+#: ../../source/cron_jobs.rst:357
+msgid ""
+"sends the AUTO_RENEWALS notice to patrons if the automatic renewal has been "
+"done"
+msgstr ""
+"Verschickt die Benachrichtigung AUTO_RENEWALS an die Benutzer, wenn die "
+"automatische Verlängerung ausgeführt wurde"
+
+#: ../../source/cron_jobs.rst:364
+msgid "-c|--confirm"
+msgstr "-c|--confirm"
+
+#: ../../source/cron_jobs.rst:366
+msgid ""
+"without this parameter no changes will be made, the script will run in test "
+"mode"
+msgstr ""
+"ohne diesen Parameter werden keine Änderungen vorgenommen, das Skript wird "
+"nur im Testmodus ausgeführt"
+
+#: ../../source/cron_jobs.rst:369
+msgid "without this parameter, the script will default to verbose mode as well"
+msgstr ""
+"ohne diesen Parameter wird das Skript mit ausführlicher Ausgabe ausgeführt"
+
+#: ../../source/cron_jobs.rst:374
+msgid "Automatic checkin"
+msgstr "Automatische Rückgabe"
+
+#: ../../source/cron_jobs.rst:376
+msgid "Script path: misc/cronjobs/automatic\\_checkin.pl"
+msgstr "Skriptpfad: misc/cronjobs/automatic\\_checkin.pl"
+
+#: ../../source/cron_jobs.rst:378
+msgid ""
+"Does: automatically checks in items after the loan period. This is set at "
+"the :ref:`item type level <item-types-label>`."
+msgstr ""
+"Zweck: Gibt Exemplare automatisch nach Ablauf der Leihfrist zurück. "
+"Konfiguriert wird dies auf Ebene der :ref:`Medientypen <item-types-label>`."
+
+#: ../../source/cron_jobs.rst:386
+msgid "Recalls"
+msgstr "Rückrufe"
+
+#: ../../source/cron_jobs.rst:391
+msgid "Expire recalls"
+msgstr "Abgelaufene Rückrufe"
+
+#: ../../source/cron_jobs.rst:393
+msgid "Script path: misc/cronjobs/recalls/expire\\_recalls.pl"
+msgstr "Skriptpfad: misc/cronjobs/recalls/expire\\_recalls.pl"
+
+#: ../../source/cron_jobs.rst:395
+msgid "Does: automatically marks as expired recalls that"
+msgstr "Zweck: Kennzeichnet Rückrufe als abgelaufen,"
+
+#: ../../source/cron_jobs.rst:397
+msgid ""
+"have been requested, but have not been fulfilled and are past their expiry "
+"date"
+msgstr "die nicht erfüllt wurden und das Ablaufdatum erreicht haben"
 
 #: ../../source/cron_jobs.rst:400
-msgid "Script path: misc/cronjobs/advance\\_notices.pl"
+#, fuzzy
+msgid ""
+"recalls that have been awaiting pickup longer than the pickup period in the :"
+"ref:`circulation rules<defining-circulation-rules-label>` or the period set "
+"in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>` system "
+"preference"
 msgstr ""
+"Rückrufe, die länger als die in den :ref:`Ausleihkonditionen <defining-"
+"circulation-rules-label>` oder im Systemparameter :ref:"
+"`RecallsMaxPickUpDelay` festgelete Abholfrist nicht abgeholt wurden."
 
-#: ../../source/cron_jobs.rst:402
+#: ../../source/cron_jobs.rst:409
+msgid "Overdue recalls"
+msgstr "Überfällige Rückrufe"
+
+#: ../../source/cron_jobs.rst:411
+msgid "Script path: misc/cronjobs/recalls/overdue\\_recalls.pl"
+msgstr "Skriptpfad: misc/cronjobs/recalls/overdue\\_recalls.pl"
+
+#: ../../source/cron_jobs.rst:413
+msgid ""
+"Does: sets a recalled item as overdue if it hasn't been returned by the "
+"adjusted due date"
+msgstr ""
+"Zweck: Setzt einen zurückgerufenes Exemplar auf überfällig, wenn es nicht "
+"bis zum angepassten Fälligkeitsdatum zurückgegeben wurde."
+
+#: ../../source/cron_jobs.rst:421
+msgid "Patrons"
+msgstr "Benutzer"
+
+#: ../../source/cron_jobs.rst:426
+msgid "Batch delete patrons"
+msgstr "Stapellöschung von Benutzern"
+
+#: ../../source/cron_jobs.rst:428
+msgid "Script path: misc/cronjobs/delete\\_patrons.pl"
+msgstr "Skriptpfad: misc/cronjobs/delete\\_patrons.pl"
+
+#: ../../source/cron_jobs.rst:430
+msgid ""
+"Does: deletes patron records in batch based on date not borrowed since, "
+"expired before, last seen, category code, or library branch."
+msgstr ""
+"Zweck: Löscht Benutzerdatensätze auf Basis des letzten Ausleihdatums, des "
+"Ablaufdatums, der letzten Aktivität, dem Benutzertyp oder der Bibliothek."
+
+#: ../../source/cron_jobs.rst:435
+msgid ""
+"Dates should be in ISO format, e.g., 2013-07-19, and can be generated with "
+"date -d '-3 month' \"+%Y-%m-%d\"."
+msgstr ""
+"Daten sollten im ISO-Format angegeben werden, z.B. 2021-07-19 und können "
+"auch mit date -d '-3 month' \"+%Y-%m-%d\" kalkuliert werden."
+
+#: ../../source/cron_jobs.rst:440
+msgid ""
+"The options to select the patron records to delete are **cumulative**. For "
+"example, supplying both --expired_before and --library specifies that patron "
+"records must meet *both* conditions to be selected for deletion."
+msgstr ""
+"Die Optionen um Benutzerdatensätze auszuwählen und zu löschen sind "
+"**kumultativ**. Wenn z.B. sowohl --expired_before als auch --library "
+"angegeben werden, muss der Benutzerdatensatz beide Kriterien erfüllen um "
+"gelöscht zu werden."
+
+#: ../../source/cron_jobs.rst:444 ../../source/cron_jobs.rst:503
+#: ../../source/cron_jobs.rst:592 ../../source/cron_jobs.rst:737
+#: ../../source/cron_jobs.rst:1047 ../../source/cron_jobs.rst:1085
+#: ../../source/cron_jobs.rst:1126 ../../source/cron_jobs.rst:1232
+#: ../../source/cron_jobs.rst:1564 ../../source/cron_jobs.rst:1632
+msgid "**PARAMETERS**"
+msgstr "**PARAMETER**"
+
+#: ../../source/cron_jobs.rst:446
+msgid ""
+"--not_borrowed_since Delete patrons who have not borrowed since this date."
+msgstr ""
+"--not_borrowerd_since Lösche Benutzer, die seit diesem Daten nichts mehr "
+"entliehen haben."
+
+#: ../../source/cron_jobs.rst:449
+msgid ""
+"--expired_before Delete patrons with an account expired before this date."
+msgstr ""
+"--expired_before Lösche Benutzer, deren Konto vor diesem Datum abgelaufen "
+"ist."
+
+#: ../../source/cron_jobs.rst:452
+#, fuzzy
+msgid ""
+"--last_seen Delete patrons who have not been connected since this date. The "
+"system preference :ref:`TrackLastPatronActivity <TrackLastPatronActivity-"
+"label>` must be enabled to use this option."
+msgstr ""
+"--last_seen Lösche Benutzer, die seit diesem Datum nicht angemeldet waren. "
+"Für diese Option muss der Systemparameter :ref:`TrackLastPatronActivity` "
+"aktiv sein."
+
+#: ../../source/cron_jobs.rst:457
+msgid "--category_code Delete patrons who have this category code."
+msgstr "--category_code Lösche Benutzer mit diesem Benutzertyp."
+
+#: ../../source/cron_jobs.rst:460
+msgid "--library Delete patrons in this library."
+msgstr "--library Lösche Benutzer mit dieser Heimatbibliothek."
+
+#: ../../source/cron_jobs.rst:463
+msgid ""
+"-c|--confirm This flag must be provided in order for the script to actually "
+"delete patron records. If it is not supplied, the script will only report on "
+"the patron records it would have deleted."
+msgstr ""
+"-c|--confirm Dieser Parameter muss angegeben werden, damit das Skript "
+"tatsächlich Benutzer löscht. Wenn er nicht angegeben wird, erfolgt nur eine "
+"Ausgabe der Benutzer, die gelöscht werden würden."
+
+#: ../../source/cron_jobs.rst:468
+msgid "-v|--verbose Verbose mode."
+msgstr "-v|--verbose Ausführliche Ausgabe."
+
+#: ../../source/cron_jobs.rst:474
+msgid "Anonymize patron data"
+msgstr "Benutzerdaten anonymisieren"
+
+#: ../../source/cron_jobs.rst:476
+msgid "Script path: misc/cronjobs/batch\\_anonymise.pl"
+msgstr "Skriptpfad: misc/cronjobs/batch\\_anonymise.pl"
+
+#: ../../source/cron_jobs.rst:478
+msgid ""
+"Does: removes borrowernumbers from circulation history so that the stats are "
+"kept, but the patron information is removed for privacy reasons."
+msgstr ""
+"Zweck: Entfernt die borrowernumber (interne Benutzernummer) aus der "
+"Ausleihhistorie, so dass die statistischen Daten erhalten bleiben, aber die "
+"Benutzerzuordnung aus Datenschutzgründen nicht mehr möglich ist."
+
+#: ../../source/cron_jobs.rst:485
+msgid "Update patron categories"
+msgstr "Benutzertypen aktualisieren"
+
+#: ../../source/cron_jobs.rst:487
+msgid "Script path: misc/cronjobs/update\\_patrons\\_category.pl"
+msgstr "Skriptpfad: misc/cronjobs/update\\_patrons\\_category.pl"
+
+#: ../../source/cron_jobs.rst:489
+msgid ""
+"Does: Updates the patron category of patrons matching the given criteria to "
+"another specified patron category. This can be used to convert child patrons "
+"from a child patron category to an adult patron category when they reach the "
+"upper age limit defined in the :ref:`patron category <patron-categories-"
+"label>`."
+msgstr ""
+"Zweck: Aktualisiert den Benutzertyp von Benutzern, welche die angegebenen "
+"Kriterien erfüllen auf einen angegebenen Benutzertyp. Dies kann verwendet "
+"werden um die Konten von Kindern/Jugendlichen auf Benutzertypen für "
+"Erwachsene zu aktualisieren, wenn das für den :ref:`Benutzertyp <patron-"
+"categories-label>` definierte Höchstalter erreicht wird."
+
+#: ../../source/cron_jobs.rst:494
+msgid "This script replaces the j2a.pl script."
+msgstr "Dieses Skript ersetzt j2a.pl."
+
+#: ../../source/cron_jobs.rst:498 ../../source/cron_jobs.rst:580
+#: ../../source/cron_jobs.rst:731
+msgid "**DESCRIPTION**"
+msgstr "**BESCHREIBUNG**"
+
+#: ../../source/cron_jobs.rst:500
+msgid ""
+"This script is designed to update patrons from one category to another using "
+"the criteria specified using command line arguments."
+msgstr ""
+"Dieses Skript wird dazu verwendet den Benutzertyp von Benutzern anhand der "
+"als Kommandozeilenparameter definierten Kriterien zu verändern."
+
+#: ../../source/cron_jobs.rst:505
+msgid ""
+"--too\\_old Update, if patron is over the upper age limit of their current :"
+"ref:`patron category <patron-categories-label>`."
+msgstr ""
+"--too\\_old Aktualisiere, wenn der Benutzer über dem Höchstalter für seinen "
+"aktuellen :ref:`Benutzertyp <patron-categories-label>` liegt"
+
+#: ../../source/cron_jobs.rst:509
+msgid ""
+"--too\\_young Update, if patron is below the minimum age limit of their :ref:"
+"`patron category <patron-categories-label>`."
+msgstr ""
+"--too\\_young Aktualisiere, wenn der Benutzer unter dem Mindestalter für "
+"seinen aktuellen :ref:`Benutzertyp <patron-categories-label>` liegt"
+
+#: ../../source/cron_jobs.rst:513
+msgid ""
+"--fo=X|--fineover=X Update, if the total fine amount on the patron account "
+"is over X."
+msgstr ""
+"--fo=X|--fineover=X Aktualisiere, wenn die Gesamtsumme an Gebühren auf dem "
+"Benutzerkonto über X liegt."
+
+#: ../../source/cron_jobs.rst:516
+msgid ""
+"--fu=X|--fineunder=X Update, if the total fine amount on the patron account "
+"is below X."
+msgstr ""
+"--fu=X|--fineunder=X Aktualisiere, wenn die Gesamtsumme an Gebühren auf dem "
+"Benutzerkonto unter X liegt."
+
+#: ../../source/cron_jobs.rst:519
+msgid ""
+"--rb=date|regbefore=date Update, if the registration date of the patron is "
+"before the given date."
+msgstr ""
+"--rb=date|regbefore=date Aktualisiere, wenn das Anmeldedatum des Benutzers "
+"vor dem angegebenen Datum liegt."
+
+#: ../../source/cron_jobs.rst:522
+msgid ""
+"--ra=date|regafter=date Update, if the registration date of the patron is "
+"after the given date."
+msgstr ""
+"--ra=date|regafter=date Aktualisiere, wenn das Anmeldedatum des Benutzers "
+"nach dem angegebenen Datum liegt."
+
+#: ../../source/cron_jobs.rst:525
+msgid ""
+"-d --field name=value Update, if the given condition is met. <name> has to "
+"be replaced by a column name of the borrowers table. The condition is met, "
+"if the the content of the field equals <value>."
+msgstr ""
+"-d --field name=value Aktualisiere, wenn die Bedingung erfüllt ist. <name> "
+"muss durch eine Spalte in der Tabelle borrowers ersetzt werden. Die "
+"Bedingung ist erfüllt, wenn der Inhalt des Felds <value> entspricht."
+
+#: ../../source/cron_jobs.rst:529
+msgid "--where <conditions> Update, if the SQL <where> clause is met."
+msgstr ""
+"--where <conditions> Aktualisiere, wenn die <conditions> (Bedingungen) in "
+"SQL erfüllt sind."
+
+#: ../../source/cron_jobs.rst:532
+msgid ""
+"-v|--verbose Verbose mode: Without this flag only fatal errors are reported."
+msgstr ""
+"-v|--verbose Ausführliche Ausgabe: Ohne diesen Parameter werden nur fatale "
+"Fehler ausgegeben."
+
+#: ../../source/cron_jobs.rst:535
+msgid ""
+"-c|--confirm Commits the changes to the database. No changes will be made "
+"unless this argument is added to the command."
+msgstr ""
+"-c|--confirm Schreibt die Änderungen in die Datenbank. Ohne diesen Parameter "
+"im Kommando werden keinerlei Änderungen gemacht."
+
+#: ../../source/cron_jobs.rst:539
+msgid ""
+"-b|--branch <branchcode> Update, if the home branch of the patron matches "
+"the <branchcode> given."
+msgstr ""
+"-b|--branch <branchcode> Aktualisiere, wenn die Heimatbibliothek des "
+"Benutzers dem angegebenen <branchcode> (Bibliothekskürzel) entspricht."
+
+#: ../../source/cron_jobs.rst:542
+msgid ""
+"-f|--form <categorycode> Update, if the patron currently has this patron "
+"category."
+msgstr ""
+"-f|--form <categorycode> Aktualisiere, wenn der Benutzer aktuell diesen "
+"Benutzertyp hat."
+
+#: ../../source/cron_jobs.rst:545
+msgid ""
+"-t|--to <categorycode> Update the patrons matching the criteria to this "
+"patron category."
+msgstr ""
+"-t|--to <categorycode> Aktualisiere die Benutzer, welche die Kriterien "
+"erfüllen, zu diesem Benutzertyp."
+
+#: ../../source/cron_jobs.rst:548 ../../source/cron_jobs.rst:644
+#: ../../source/cron_jobs.rst:876
+msgid "**USAGE EXAMPLES**"
+msgstr "**BEISPIELE ZUR VERWENDUNG**"
+
+#: ../../source/cron_jobs.rst:550
+msgid "\"update\\_patrons\\_category.pl\""
+msgstr "\"update\\_patrons\\_category.pl\""
+
+#: ../../source/cron_jobs.rst:552
+msgid ""
+"\"update\\_patrons\\_category.pl\" -b=<branchcode> -f=<categorycode> -"
+"t=<categorycode> -c\" (Processes a single branch, and updates the patron "
+"categories from category to category)"
+msgstr ""
+"\"update\\_patrons\\_category.pl\" -b=<branchcode> -f=<categorycode> -"
+"t=<categorycode> (Bearbeitet eine Bibliothek und aktualisiert die "
+"Benutzertypen vom ersten auf den zweiten angegebenen Benutzertyp)"
+
+#: ../../source/cron_jobs.rst:556
+msgid ""
+"\"update\\_patrons\\_category.pl\" -f=<categorycode> -t=<categorycode> -v"
+"\" (Processes all branches, shows all messages, and reports the patrons who "
+"would be affected. Takes no action on the database)"
+msgstr ""
+"\"update\\_patrons\\_category.pl\" -f=<categorycode> -t=<categorycode> -v -n "
+"(Bearbeitet alle Bibliotheken, zeigt alle Ausgaben und gibt die Benutzer, "
+"die geändert wurden, aus. Führt keine Änderungen in der Datenbank durch)"
+
+#: ../../source/cron_jobs.rst:563
+msgid "Update patrons' messaging preferences"
+msgstr "Benachrichtigungseinstellungen aktualisieren"
+
+#: ../../source/cron_jobs.rst:565
+msgid "Script path: misc/maintenance/borrowers-force-messaging-defaults.pl"
+msgstr "Skriptpfad: misc/maintenance/borrowers-force-messaging-defaults.pl"
+
+#: ../../source/cron_jobs.rst:567
+msgid ""
+"Does: updates patrons' messaging preferences to the default values set in "
+"the :ref:`patron categories<patron-categories-label>`."
+msgstr ""
+"Zweck: Akutalisiert die Benachrichtigungseinstellungen von Benutzer*innen "
+"auf die Voreinstellungen des jeweiligen :ref:`Benutzertyps <patron-"
+"categories-label>`"
+
+#: ../../source/cron_jobs.rst:570
+msgid ""
+"Messaging preferences defaults are automatically set when :ref:`adding a new "
+"patron <add-a-new-patron-label>` or when :ref:`importing patrons with the "
+"patron import tool<patron-import-label>`. However, if you import patrons "
+"directly in the database, these messaging preferences will not be set."
+msgstr ""
+"Benachrichtigungseinstellungen werden automatisch gesetzt, wenn :ref:`neue "
+"Konten angelegt <add-a-new-patron-label> werden oder wenn ein :ref:"
+"`Benutzerimport <patron-import-label>` durchgeführt wird. Wenn "
+"Benutzer*innen hingegen durch direkten Import in die Datenbank angelegt "
+"werden, dann werden die Benachrichtigungseinstellungen nicht gesetzt."
+
+#: ../../source/cron_jobs.rst:576
+msgid ""
+"There is no suggested frequency. This is a tool to be used when needed, "
+"although if you regularly import patrons directly in the database (through a "
+"third-party, for example), you can add it to your crontab."
+msgstr ""
+"Es gibt keine empfohlene Häufigkeit. Dieses Werkzeug ist dazu gedacht, dann "
+"verwendet zu werden, wenn es benötigt wird, obwohl Sie es auch Ihrem Crontab "
+"hinzufügen können, wenn Sie regelmäßig Benutzer*innen direkt in die "
+"Datenbank importieren (z.B. durch Dritte)."
+
+#: ../../source/cron_jobs.rst:582
+#, fuzzy
+msgid ""
+"If the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-"
+"label>` system preference is enabled after borrowers have been created in "
+"the DB, those borrowers won't have messaging transport preferences default "
+"values as defined for their borrower category. So you would have to modify "
+"each borrower one by one if you would like to send them 'Hold Filled' notice "
+"for example."
+msgstr ""
+"Wenn der Systemparameter :ref:`EnhancedMessagingPreferences` erst aktiviert "
+"wird, nachdem Benutzer*innen angelegt wurden, erhalten diese Benutzer*innen "
+"nicht die vordefinierten Benachrichtigungseinstellungen für ihren "
+"Benutzertyp. Sie müssten dann jeden Benutzer/jede Benutzerin einzeln "
+"bearbeiten, um z.B. die Abholbenachrichtigung für Vormerkungen zu aktivieren."
+
+#: ../../source/cron_jobs.rst:588
+msgid ""
+"This script creates/overwrites messaging preferences for all borrowers and "
+"sets them to default values defined for the category they belong to (unless "
+"you use the options -not-expired or -no-overwrite to update a subset)."
+msgstr ""
+"Dieses Skript erstellt/überschreibt die Benachrichtigungseinstellungen für "
+"alle Benutzer*innen und setzt sie auf die Standardeinstellunen für ihren "
+"Benutzertyp (außer wenn die Optionen -not-expired oder -no-overwrite gesetzt "
+"sind, um nur einen Teil zu aktualisieren)."
+
+#: ../../source/cron_jobs.rst:594
+msgid "--doit"
+msgstr "--doit"
+
+#: ../../source/cron_jobs.rst:596
+msgid ""
+"Update the patrons. The script will not update patrons' messaging "
+"preferences without this option. It will only list the patrons who would "
+"have been updated."
+msgstr ""
+"Aktualisiere die Benutzerdaten. Das Skript nimmt ohne diese Option keine "
+"Änderungen an den Benachrichtigungseinstellungen vor. Es werden nur die "
+"Benutzer*innen ausgegeben, die aktualisiert worden wären."
+
+#: ../../source/cron_jobs.rst:600
+msgid "--not-expired"
+msgstr "--not-expired"
+
+#: ../../source/cron_jobs.rst:602
+msgid ""
+"Only update patrons who are still active (whose files are not yet expired)."
+msgstr "Aktualisiere nur aktive Konten (die noch nicht abgelaufen sind)."
+
+#: ../../source/cron_jobs.rst:605
+msgid "--no-overwrite"
+msgstr "--no-overwrite"
+
+#: ../../source/cron_jobs.rst:607
+msgid ""
+"Only update patrons without any messaging preferences. This option will skip "
+"patrons who have already set their preferences."
+msgstr ""
+"Aktualisiert nur Konten, bei denen keine Benachrichtigungseinstellungen "
+"vorgenommen wurden. Diese Option übergeht alle Benutzer*innen, die bereits "
+"Einstellungen vorgenommen haben."
+
+#: ../../source/cron_jobs.rst:610
+msgid "--category"
+msgstr "--category"
+
+#: ../../source/cron_jobs.rst:612
+msgid "Only update patrons from the specified category."
+msgstr "Aktualisiert nur die Benutzer*innen des angegebenen Benutzertyps."
+
+#: ../../source/cron_jobs.rst:616
+msgid "This option **cannot** be repeated."
+msgstr "Diese Option **ist nicht** wiederholbar."
+
+#: ../../source/cron_jobs.rst:618 ../../source/cron_jobs.rst:632
+msgid "For example::"
+msgstr "Zum Beispiel:"
+
+#: ../../source/cron_jobs.rst:622
+msgid "will only update patrons from category B (the last category specified)."
+msgstr ""
+"aktualisiert nur die Konten des Benutzertyps B (des letzten angegebenen "
+"Benutzertyps)."
+
+#: ../../source/cron_jobs.rst:624
+msgid "--since"
+msgstr "--seit"
+
+#: ../../source/cron_jobs.rst:626
+msgid "Only update patrons enrolled since the specified date."
+msgstr ""
+"Aktualisiert nur Konten, die nach dem angegebenen Datum angelegt wurden."
+
+#: ../../source/cron_jobs.rst:630
+msgid "This option can use specific or relative dates."
+msgstr "Diese Option kann spezifische oder relative Daten verwenden."
+
+#: ../../source/cron_jobs.rst:636
+msgid "will only update patrons enrolled since July 12, 2022."
+msgstr "aktualisiert nur Konten, die nach dem 12. Juli 2022 angelegt wurden."
+
+#: ../../source/cron_jobs.rst:638
+msgid "And::"
+msgstr "Und:"
+
+#: ../../source/cron_jobs.rst:642
+msgid "will only update patrons enrolled since yesterday."
+msgstr "aktualisiert nur Konten, die seit gestern angelegt wurden."
+
+#: ../../source/cron_jobs.rst:650
+msgid ""
+"Updates all patrons to give them the default messaging preferences values "
+"from their respective category."
+msgstr ""
+"Aktualisiert alle Konten mit den Standardbenachrichtigungseinstellungen für "
+"den jeweiligen Benutzertyp."
+
+#: ../../source/cron_jobs.rst:657
+msgid ""
+"Updates all patrons whose memberships are not expired to give them the "
+"default messaging preferences values from their respective category."
+msgstr ""
+"Aktualisiert alle noch nicht abgelaufenen Konten mit den vordefinierten "
+"Benachrichtigungseinstellungen für den jeweiligen Benutzertyp."
+
+#: ../../source/cron_jobs.rst:664
+msgid ""
+"Updates all patrons in the PT category to give them the default messaging "
+"preferences for that category."
+msgstr ""
+"Aktualisiert alle Konten des Benutzertyps PT mit den vordefinierten "
+"Benachrichtigungseinstellungen für diesen Benutzertyp."
+
+#: ../../source/cron_jobs.rst:671
+msgid ""
+"Updates patrons who do not have any messaging preferences set and who are "
+"enrolled since March 1st, 2022."
+msgstr ""
+"Aktualisiert Konten, bei denen noch keine Einstellungen für die "
+"Benachrichtigungen vorgenommen wurden und die nach dem 1. März "
+"eingeschrieben wurden."
+
+#: ../../source/cron_jobs.rst:677
+msgid "Notices"
+msgstr "Benachrichtigungen"
+
+#: ../../source/cron_jobs.rst:682
+msgid "Message queue"
+msgstr "Warteschlange für Benachrichtigungen"
+
+#: ../../source/cron_jobs.rst:684
+msgid "Script path: misc/cronjobs/process\\_message\\_queue.pl"
+msgstr "Skriptpfad: misc/cronjobs/process\\_message\\_queue.pl"
+
+#: ../../source/cron_jobs.rst:686
+#, fuzzy
+msgid ""
+"Does: processes the message queue to send the check out, check in and hold "
+"filled emails and SMS message to users and sends outgoing emails to patrons. "
+"requires :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-"
+"label>` to be on"
+msgstr ""
+"Zweck: Bearbeitet die Warteliste der Benachrichtigungen und verschickt die "
+"dort gespeicherten E-Mail- und SMS-Benachrichtigungen an die Benutzer. "
+"Erfordert den Systemparameter :ref:`EnhancedMessagingPreferences`."
+
+#: ../../source/cron_jobs.rst:692
+msgid "Frequency suggestion: 1-4 hours"
+msgstr "Vorschlag für Häufigkeit: alle 1-4 Stunden"
+
+#: ../../source/cron_jobs.rst:696
+msgid ""
+"Item due and Advanced due notices are controlled by the :ref:`advance"
+"\\_notices cron <cron-advanced-notice-label>`."
+msgstr ""
+"Fälligkeits- und Erinnerungsbenachrichtigungen werden über den "
+"Systemparameter :ref:`advance\\_notices cron <cron-advanced-notice-label>` "
+"gesteuert."
+
+#: ../../source/cron_jobs.rst:702
+msgid "Advanced notice"
+msgstr "Erinnerungsbenachrichtigung"
+
+#: ../../source/cron_jobs.rst:704
+msgid "Script path: misc/cronjobs/advance\\_notices.pl"
+msgstr "Skriptpfad: misc/cronjobs/advance\\_notices.pl"
+
+#: ../../source/cron_jobs.rst:706
+#, fuzzy
 msgid ""
 "Does: prepares \"pre-due\" notices and \"item due\" notices for patrons who "
 "request them prepares notices for patrons for items just due or coming due "
-"soon. requires :ref:`EnhancedMessagingPreferences` to be on"
+"soon. requires :ref:`EnhancedMessagingPreferences "
+"<EnhancedMessagingPreferences-label>` to be on"
 msgstr ""
+"Zweck: Generiert Fälligkeits- und Erinnerungsbenachrichtigungen für "
+"Benutzer. Erfordert, dass der Systemparameter :ref:"
+"`EnhancedMessagingPreferences` aktiviert ist "
 
-#: ../../source/cron_jobs.rst:412
+#: ../../source/cron_jobs.rst:716
 msgid ""
 "This script does not actually send the notices. It queues them in the :ref:"
-"`message queue <message-queue-label>` for later"
+"`message queue <cron-message-queue-label>` for later"
 msgstr ""
+"Dieses Skript verschickt keine Benachrichtigungen. Es generiert diese und "
+"fügt Sie der :ref:`Warteliste für Benachrichtigungen <cron-message-queue-"
+"label>` für den späteren Versand hinzu"
 
-#: ../../source/cron_jobs.rst:418
-#, fuzzy
-msgid "Overdue Notice"
-msgstr "Formatierung von Mahnbenachrichtigungen"
+#: ../../source/cron_jobs.rst:722
+msgid "Overdue notice"
+msgstr "Mahnung"
 
-#: ../../source/cron_jobs.rst:420
+#: ../../source/cron_jobs.rst:724
 msgid "Script path: misc/cronjobs/overdue\\_notices.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/overdue\\_notices.pl"
 
-#: ../../source/cron_jobs.rst:422
+#: ../../source/cron_jobs.rst:726
 msgid ""
 "Does: prepares messages to alert patrons of overdue messages (both via email "
 "and print)"
 msgstr ""
+"Zweck: Generiert Benachrichtigungen, um Benutzer über Ihre überfälligen "
+"Medien zu informieren (per E-Mail oder in Print)"
 
-#: ../../source/cron_jobs.rst:429
+#: ../../source/cron_jobs.rst:733
+msgid ""
+"This script creates and queues the overdue notices according to the "
+"parameters set in the :ref:`overdue notice/status triggers tool<overdue-"
+"notice/status-triggers-label>`."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:739
+msgid "-n | --nomail"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:741
+msgid ""
+"Do not send any email. Overdue notices that would have been sent to the "
+"patrons or to the admin are printed to standard out. CSV data (if the --csv "
+"flag is set) is written to standard out or to any CSV filename given."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:746
+#, fuzzy
+msgid "--max <days>"
+msgstr "-m|--maxdays"
+
+#: ../../source/cron_jobs.rst:748
+msgid "Maximum days overdue to deal with."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:750
+msgid ""
+"Items overdue since longer than max days are assumed to be handled somewhere "
+"else, probably the :ref:`longoverdues<cron-long-overdues-label>` script. "
+"They are therefore ignored by this script. No notices are sent for them, and "
+"they are not added to any CSV files."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:755
+#, fuzzy
+msgid "Defaults to 90 days."
+msgstr "Wenn nichts angegeben wird, werden 60 Tage verwendet."
+
+#: ../../source/cron_jobs.rst:757
+msgid "--library <branchcode>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:759
+msgid "Only deal with overdues from this library."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:761
+msgid "Use the value in the branches.branchcode table."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:763
+msgid ""
+"This parameter is repeatable, to process overdues for a group of libraries."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:766
+msgid "--csv <filename>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:768
+msgid "Produces a CSV file."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:770
+msgid ""
+"If the -n (no mail) flag is set, this CSV data is sent to standard out or to "
+"a filename if provided. Otherwise, only overdues that could not be emailed "
+"are sent in CSV format to the admin."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:774
+msgid "--html <directory>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:776
+msgid "Output html to a file in the given directory."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:778
+msgid ""
+"If a patron does not have an email address or if the -n (no mail) flag is "
+"set, an HTML file is generated in the specified directory. This can be "
+"downloaded or further processed by library staff."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:782
+msgid ""
+"The file will be called notices-YYYY-MM-DD.html and placed in the directory "
+"specified."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:785
+msgid "--text <directory>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:787
+msgid "Output plain text to a file in the given directory."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:789
+msgid ""
+"If a patron does not have an email address or if the -n (no mail) flag is "
+"set, a text file is generated in the specified directory. This can be "
+"downloaded or further processed by library staff."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:793
+msgid ""
+"The file will be called notices-YYYY-MM-DD.txt and placed in the directory "
+"specified."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:796
+msgid "--itemscontent <list of fields>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:798
+msgid "Item information in templates."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:800
+msgid ""
+"Takes a comma separated list of fields that get substituted into templates "
+"in places of the \\<\\<items.content\\>\\> placeholder."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:803
+msgid "Defaults to due date,title,barcode,author"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:805
+msgid ""
+"Other possible values come from fields in the biblio, items and issues "
+"tables."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:808
+#, fuzzy
+msgid "--borcat <categorycode>"
+msgstr "--category"
+
+#: ../../source/cron_jobs.rst:810
+msgid "Prepare only overdue notices for specified patron categories."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:812
+msgid "This parameter is repeatable, to include several patron categories."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:814 ../../source/cron_jobs.rst:822
+msgid "Use the value in categories.categorycode."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:816
+msgid "--borcatout <categorycode>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:818
+msgid "Do not prepare overdue notices for specified patron categories."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:820
+msgid "This parameter is repeatable, to exclude several patron categories."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:824
+msgid "t | --triggered"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:826
+msgid ""
+"This option causes a notice to be generated if and only if an item is "
+"overdue by the number of days defined in the :ref:`overdue notice "
+"trigger<overdue-notice/status-triggers-label>`."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:830
+msgid ""
+"By default, a notice is sent each time the script runs, which is suitable "
+"for less frequent run cron script, but requires syncing notice triggers with "
+"the cron schedule to ensure proper behavior."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:834
+msgid ""
+"Add the --triggered option for daily cron, at the risk of no notice being "
+"generated if the cron fails to run on time."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:837
+msgid "--test"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:839
+#, fuzzy
+msgid "This option makes the script run in test mode."
+msgstr ""
+"ohne diesen Parameter werden keine Änderungen vorgenommen, das Skript wird "
+"nur im Testmodus ausgeführt"
+
+#: ../../source/cron_jobs.rst:841
+msgid ""
+"In test mode, the script won't make any changes on the DB. This is useful "
+"for debugging configuration."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:844
+msgid "--list-all"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:846
+msgid ""
+"By default, \\<\\<items.content\\>\\> lists only those items that fall in "
+"the range of the currently processing notice."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:849
+msgid ""
+"Choose --list-all to include all overdue items in the list (limited by the --"
+"max setting)."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:852
+msgid "--date <yyyy-mm-dd>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:854
+msgid "Emulate overdues run for this date."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:856
+msgid "--email <email_type>"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:858
+msgid "Specify the type of email that will be used."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:860
+msgid "Can be 'email', 'emailpro' or 'B_email'."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:862
+#, fuzzy
+msgid "This parameter is repeatable."
+msgstr "Diese Option ist wiederholbar."
+
+#: ../../source/cron_jobs.rst:864
+msgid "--frombranch"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:866
+msgid ""
+"Organize and send overdue notices by home library (item-homebranch) or "
+"checkout library (item-issuebranch)."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:869
+msgid "Defaults to item-issuebranch."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:873
+msgid ""
+"This option is only used if the :ref:`OverdueNoticeFrom <OverdueNoticeFrom-"
+"label>` system preference is set to 'command-line option'."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:878
+#, fuzzy
+msgid "\"overdue\\_notices.pl\""
+msgstr "Mahnung"
+
+#: ../../source/cron_jobs.rst:880
+msgid ""
+"(All libraries are processed individually, and notices are prepared for all "
+"patrons with overdue items for whom we have email addresses. Messages for "
+"those patrons for whom we have no email address are sent in a single "
+"attachment to the library administrator's email address, or to the address "
+"in the :ref:`KohaAdminEmailAddress <KohaAdminEmailAddress-label>` system "
+"preference.)"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:887
+msgid "\"overdue\\_notices.pl -n --csv \\/tmp\\/overdues.csv\""
+msgstr ""
+
+#: ../../source/cron_jobs.rst:889
+msgid ""
+"(Sends no email and populates \\/tmp\\/overdues.csv with information about "
+"all overdue items.)"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:892
+msgid "\"overdue\\_notices.pl --library MAIN max 14"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:894
+msgid ""
+"(Prepares notices of overdues in the last 2 weeks for the MAIN library.)"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:898
+#, fuzzy
 msgid ""
 "This script does not actually send the notices. It queues them in the :ref:"
-"`message queue <message-queue-label>` for later or generates the HTML for "
-"later printing"
+"`message queue <cron-message-queue-label>` to be sent later or generates the "
+"HTML for printing."
 msgstr ""
+"Dieses Skript verschickt keine Benachrichtigungen. Es generiert diese und "
+"fügt Sie der :ref:`Warteliste für Benachrichtigungen <cron-message-queue-"
+"label>` für den späteren Versand oder Druck"
 
-#: ../../source/cron_jobs.rst:433
+#: ../../source/cron_jobs.rst:904
 #, fuzzy
-msgid "**See also**"
-msgstr "Siehe auch:"
+msgid "See also:"
+msgstr "**Siehe auch**"
 
-#: ../../source/cron_jobs.rst:435
+#: ../../source/cron_jobs.rst:906
+#, fuzzy
 msgid ""
-"The misc/cronjobs/advance\\_notices.pl program allows you to send messages "
-"to patrons in advance of their items becoming due, or to alert them of items "
-"that have just become due."
+"The :ref:`misc/cronjobs/advance\\_notices.pl<cron-advanced-notice-label>` "
+"script allows you to send messages to patrons in advance of their items "
+"becoming due, or to alert them of items that have just become due."
+msgstr ""
+"Das Skript misc/cronjobs/advance\\_notices.pl erlaubt es Benachrichtigungen "
+"an Benutzer zu verschicken, bevor oder am Tag, an dem ihre Ausleihen "
+"überfällig werden."
+
+#: ../../source/cron_jobs.rst:910
+msgid ""
+"The :ref:`misc/cronjobs/process\\_message\\_queue.pl<cron-message-queue-"
+"label>` script sends the emails."
 msgstr ""
 
-#: ../../source/cron_jobs.rst:442
-#, fuzzy
-msgid "Print Overdues"
+#: ../../source/cron_jobs.rst:916
+msgid "Print overdues"
 msgstr "Überfälligkeiten drucken"
 
-#: ../../source/cron_jobs.rst:444
+#: ../../source/cron_jobs.rst:918
 msgid "Script path: misc/cronjobs/printoverdues.sh"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/printoverdues.sh"
 
-#: ../../source/cron_jobs.rst:446
+#: ../../source/cron_jobs.rst:920
 msgid ""
 "Does: generates PDF files from HTML files in directories and prints them"
 msgstr ""
+"Zweck: Generiert PDF-Dateien aus HTML-Datieen in Verzeichnissen für den Druck"
 
-#: ../../source/cron_jobs.rst:451
-#, fuzzy
-msgid "Print Hold Notices"
-msgstr "Benachrichtigungen für %s drucken"
+#: ../../source/cron_jobs.rst:925
+msgid "Print hold notices"
+msgstr "Gedruckte Mahnungen"
 
-#: ../../source/cron_jobs.rst:453
+#: ../../source/cron_jobs.rst:927
 msgid "Script path: misc/cronjobs/gather\\_print\\_notices.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/gather\\_print\\_notices.pl"
 
-#: ../../source/cron_jobs.rst:455
+#: ../../source/cron_jobs.rst:929
 msgid ""
 "Does: looks through the message queue for hold notices that didn't go "
 "through because the patron didn't have an email address and generates a "
 "print notice"
 msgstr ""
+"Zweck: Erstellt aus den in der Warteliste für Benachrichtigungen für den "
+"Druck markierten und den Benachrichtigungen, die aufgrund fehlender E-Mail-"
+"Adressen nicht als E-Mail zugestellt werden konnten, ein Schreiben für den "
+"Druck"
 
-#: ../../source/cron_jobs.rst:464
-#, fuzzy
+#: ../../source/cron_jobs.rst:938
 msgid "Talking Tech"
-msgstr "Suche in Katalogisierung"
+msgstr "Talking Tech"
 
-#: ../../source/cron_jobs.rst:466
+#: ../../source/cron_jobs.rst:940
 msgid ""
 "To learn more about setting up this third party product view the :ref:"
 "`Talking Tech <talking-tech-label>` chapter."
 msgstr ""
+"Weitere Informationen darüber, wie Sie diesen Third Party Service "
+"konfigurieren, finden Sie im Kapitel über :ref:`Talking Tech <talking-tech-"
+"label>`."
 
-#: ../../source/cron_jobs.rst:472
-#, fuzzy
-msgid "Sending Notices File"
-msgstr "Neue Benachrichtigungen anlegen"
+#: ../../source/cron_jobs.rst:946
+msgid "Sending notices file"
+msgstr "Benachrichtigungen versenden"
 
-#: ../../source/cron_jobs.rst:474
+#: ../../source/cron_jobs.rst:948
 msgid "Script path: misc/cronjobs/thirdparty/TalkingTech\\_itiva\\_outbound.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/thirdparty/TalkingTech\\_itiva\\_outbound.pl"
 
-#: ../../source/cron_jobs.rst:476
+#: ../../source/cron_jobs.rst:950
 msgid ""
-"Does: Script to generate Spec C outbound notifications file for Talking Tech "
-"i-tiva phone notification system."
+"Does: generates Spec C outbound notifications file for Talking Tech i-tiva "
+"phone notification system."
 msgstr ""
+"Zweck: Generiert eine Spec C-Datei für ausgehende Benachrichtigungen für das "
+"Talking Tech i-tiva Telefonbenachrichtigungssystem."
 
 # Patrons > General
-#: ../../source/cron_jobs.rst:479 ../../source/cron_jobs.rst:494
+#: ../../source/cron_jobs.rst:953 ../../source/cron_jobs.rst:968
 #, fuzzy
-msgid "Required by: :ref:`TalkingTechItivaPhoneNotification`"
-msgstr "Aktiviere"
-
-#: ../../source/cron_jobs.rst:487
-#, fuzzy
-msgid "Receiving Notices File"
-msgstr "Zeitschriftenzugang"
-
-#: ../../source/cron_jobs.rst:489
-msgid "Script path: misc/cronjobs/thirdparty/TalkingTech\\_itiva\\_inbound.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:491
 msgid ""
-"Does: Script to process received Results files for Talking Tech i-tiva phone "
+"Required by: :ref:`TalkingTechItivaPhoneNotification "
+"<TalkingTechItivaPhoneNotification-label>`"
+msgstr "Erforderlich für: :ref:`TalkingTechItivaPhoneNotification`"
+
+#: ../../source/cron_jobs.rst:961
+msgid "Receiving notices file"
+msgstr "Datei für eingehende Benachrichtigungen"
+
+#: ../../source/cron_jobs.rst:963
+msgid "Script path: misc/cronjobs/thirdparty/TalkingTech\\_itiva\\_inbound.pl"
+msgstr "Skriptpfad: misc/cronjobs/thirdparty/TalkingTech\\_itiva\\_inbound.pl"
+
+#: ../../source/cron_jobs.rst:965
+msgid ""
+"Does: processes received results files for Talking Tech i-tiva phone "
 "notification system."
 msgstr ""
+"Zweck: Vearbeitet die vom Talking Tech i-tive Telefonbenachrichtigungssystem "
+"erhaltenen Ergebnisdateien."
 
-#: ../../source/cron_jobs.rst:502
-#, fuzzy
-msgid "Notify Patrons of Expiration"
-msgstr "Stapelbearbeitung von Benutzerdaten"
+#: ../../source/cron_jobs.rst:976
+msgid "Notify patrons of expiration"
+msgstr "Benachrichtigung bei Kontoablauf"
 
-#: ../../source/cron_jobs.rst:504
+#: ../../source/cron_jobs.rst:978
 msgid "Script path: misc/cronjobs/membership\\_expiry.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/membership\\_expiry.pl"
 
-#: ../../source/cron_jobs.rst:506
+#: ../../source/cron_jobs.rst:980
 msgid ""
-"Does: Sends messages to warn patrons of their card expiration to the :ref:"
-"`messaage queue <message-queue-label>` cron."
+"Does: sends messages to warn patrons of their card expiration to the :ref:"
+"`message queue <cron-message-queue-label>` cron."
 msgstr ""
+"Zweck: Erstellt die Benachrichtigungen an die Benutzer, deren Konto bald "
+"abläuft, und schreibt diese in die :ref:`Warteliste für Benachrichtigungen "
+"<cron-message-queue-label>` für den späteren Versand."
 
 # Patrons > General
-#: ../../source/cron_jobs.rst:509
+#: ../../source/cron_jobs.rst:983
 #, fuzzy
-msgid "Requires: :ref:`MembershipExpiryDaysNotice`"
-msgstr "Tagen abläuft."
-
-#: ../../source/cron_jobs.rst:511
-#, fuzzy
-msgid "Frequency: nightly"
-msgstr "Frequenz: "
-
-#: ../../source/cron_jobs.rst:516
-#, fuzzy
-msgid "In Processing/Book Cart"
-msgstr "Lädt "
-
-#: ../../source/cron_jobs.rst:518
-msgid "Script path: misc/cronjobs/cart\\_to\\_shelf.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:520
 msgid ""
-"Does: Updates all items with a location of CART to the item's permanent "
+"Requires: :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-"
+"label>`"
+msgstr "Erforderlich für: :ref:`MembershipExpiryDaysNotice`"
+
+#: ../../source/cron_jobs.rst:985
+msgid "Frequency: nightly"
+msgstr "Vorschlag für Häufigkeit: nächtlich"
+
+#: ../../source/cron_jobs.rst:990
+msgid "In processing/book cart"
+msgstr "In Bearbeitung/Einstellwagen"
+
+#: ../../source/cron_jobs.rst:992
+msgid "Script path: misc/cronjobs/cart\\_to\\_shelf.pl"
+msgstr "Skriptpfad: misc/cronjobs/cart\\_to\\_shelf.pl"
+
+#: ../../source/cron_jobs.rst:994
+msgid ""
+"Does: updates all items with a location of CART to the item's permanent "
 "location."
 msgstr ""
+"Zweck: Aktualisiert alle Exemplare mit dem temporären Standort CART auf den "
+"permanenten Standort."
 
-#: ../../source/cron_jobs.rst:523
+#: ../../source/cron_jobs.rst:997
+#, fuzzy
 msgid ""
-"Required by: :ref:`NewItemsDefaultLocation`, :ref:"
-"`InProcessingToShelvingCart`, & :ref:`ReturnToShelvingCart` system "
-"preferences"
+"Required by: :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>`, "
+"and :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` "
+"system preferences"
 msgstr ""
+"Erforderlich für: Systemparameter :ref:`NewItemsDefaultLocation` und :ref:"
+"`UpdateItemLocationOnCheckin`"
 
-#: ../../source/cron_jobs.rst:532
+#: ../../source/cron_jobs.rst:1000 ../../source/cron_jobs.rst:1301
+msgid "Frequency suggestion: hourly"
+msgstr "Vorschlag für Häufigkeit: stündlich"
+
+#: ../../source/cron_jobs.rst:1005
 msgid "Catalog"
 msgstr "Katalog"
 
-#: ../../source/cron_jobs.rst:537
-#, fuzzy
-msgid "Import Webservice Batch"
-msgstr "Einzelnen Stapel exportieren"
+#: ../../source/cron_jobs.rst:1010
+msgid "Import webservice batch"
+msgstr "Webservice für den Stapelimport"
 
-#: ../../source/cron_jobs.rst:539
+#: ../../source/cron_jobs.rst:1012
 msgid "Script path: misc/cronjobs/import\\_webservice\\_batch.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/import\\_webservice\\_batch.pl"
 
-#: ../../source/cron_jobs.rst:541
+#: ../../source/cron_jobs.rst:1014
 msgid ""
-"Does: A cron job for processing import bach queues of type 'webservice'. "
-"Batches can also be processed through the UI."
+"Does: processes import bach queues of type 'webservice'. Batches can also be "
+"processed through the UI."
 msgstr ""
+"Zweck: Verarbeitet Importe des Typs \"webservice\". Die Importe können "
+"alternativ auch aus der Oberfläche heraus verarbeitet werden."
 
-#: ../../source/cron_jobs.rst:546 ../../source/cron_jobs.rst:561
+#: ../../source/cron_jobs.rst:1019 ../../source/cron_jobs.rst:1034
 msgid "This script is used for OCLC Connexion"
-msgstr ""
+msgstr "Dieses Skript wird für die Integration mit OCLC Connexion verwendet"
 
-#: ../../source/cron_jobs.rst:551
-msgid "Connexion Import Daemon"
-msgstr ""
+#: ../../source/cron_jobs.rst:1024
+msgid "Connexion import daemon"
+msgstr "Connexion Import Daemon"
 
-#: ../../source/cron_jobs.rst:553
+#: ../../source/cron_jobs.rst:1026
 msgid "Script path: misc/bin/connexion\\_import\\_daemon.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/bin/connexion\\_import\\_daemon.pl"
 
-#: ../../source/cron_jobs.rst:555
+#: ../../source/cron_jobs.rst:1028
 msgid ""
-"Does: A daemon that listens for OCLC Connexion requests and is compliant "
-"with OCLC Gateway specification. It takes requests with MARC XML and import "
-"batch parameters from a configuration file and forwards it to svc/import_bib"
+"Does: listens for OCLC Connexion requests and is compliant with OCLC Gateway "
+"specification. It takes requests with MARC XML and import batch parameters "
+"from a configuration file and forwards it to svc/import_bib"
 msgstr ""
+"Zweck: Lauscht auf eingehende Anfragen von OCLC Connexion entsprechend der "
+"OCLC Gateway-Spezifikation. Es erwartet Anfragen mit MARCXML und Parameter "
+"für den Stapelimport aus einer Konfigurationsdatei und gibt diese an scv/"
+"import_bib weiter."
 
-#: ../../source/cron_jobs.rst:566
-#, fuzzy
-msgid "Batch Item Deletion"
+#: ../../source/cron_jobs.rst:1039
+msgid "Batch item deletion"
 msgstr "Stapellöschung von Exemplaren"
 
-#: ../../source/cron_jobs.rst:568
+#: ../../source/cron_jobs.rst:1041
 msgid "Script path: misc/cronjobs/delete\\_items.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/delete\\_items.pl"
 
-#: ../../source/cron_jobs.rst:570
+#: ../../source/cron_jobs.rst:1043
 msgid ""
-"Does: A batch item deletion tool, which generates a query against the items "
-"database and deletes the items matching the criteria specified in the "
-"command line arguments."
+"Does: generates a query against the items database and deletes the items "
+"matching the criteria specified in the command line arguments."
 msgstr ""
+"Zweck: Generiert eine Abfrage gegen Exemplartabelle und löscht alle "
+"Exemplare, welche die in den Kommandozeilenparametern angegebenen Kriterien "
+"erfüllen."
 
-#: ../../source/cron_jobs.rst:577
-#, fuzzy
-msgid "Check URL Quick"
-msgstr "Rückgabe"
+#: ../../source/cron_jobs.rst:1049
+msgid ""
+"--verbose Send the \"WHERE\" clause generated by the collected C<--where> "
+"arguments, as well as items affected to Standard Out."
+msgstr ""
+"--verbose Gibt die \"WHERE\"-Bedingung aus, die von den gesammelten <--"
+"where>-Argumenten generiert wurde, und die Exemplare, die damit gelöscht "
+"würden."
 
-#: ../../source/cron_jobs.rst:579
+#: ../../source/cron_jobs.rst:1053
+msgid ""
+"--where The C<--where> option may called multiple times. The following "
+"argument must be a syntactically valid SQL statement which is part of the "
+"C<WHERE> clause querying the items table. These are joined by C<AND>."
+msgstr ""
+"--where Der Parameter C<--where> kann mehrfach aufgerufen werden. Das "
+"folgende Argument muss ein syntaktisch korrektes SQL-Statement sein, das "
+"Teil der <WHERE>-Bedingung für die Abfrage der Exemplartabelle ist. Die "
+"Parameter werden mit C<AND> verknüpft."
+
+#: ../../source/cron_jobs.rst:1059
+msgid ""
+"--commit No items will be deleted unless the C<--commit> flag is present."
+msgstr ""
+"--commit Es werden keine Exemplare gelöscht, wenn der Parameter C<--commit> "
+"nicht gesetzt ist."
+
+#: ../../source/cron_jobs.rst:1062
+msgid "**EXAMPLES**"
+msgstr "**BEISPIELE**"
+
+#: ../../source/cron_jobs.rst:1064
+msgid "The following are examples of this script:"
+msgstr "Im folgenden Beispiele für die Ausführung dieses Skripts:"
+
+#: ../../source/cron_jobs.rst:1066
+msgid ""
+"delete_items.pl --where \"items.withdrawn ! 0\" --where \"items.withdrawn_on "
+"< $(date --date=\"13 month ago\" --rfc-3339=date)\" --commit"
+msgstr ""
+"delete_items.pl --where \"items.withdrawn ! 0\" --where \"items.withdrawn_on "
+"< $(date --date=\"13 month ago\" --rfc-3339=date)\" --commit"
+
+#: ../../source/cron_jobs.rst:1068
+msgid ""
+"delete_items.pl --where \"itemlost >= '1'\" --where \"itemlost <='4'\" --"
+"where \"itemlost_on < '2014-04-28'\" --commit"
+msgstr ""
+"delete_items.pl --where \"itemlost >= '1'\" --where \"itemlost <='4'\" --"
+"where \"itemlost_on < '2014-04-28'\" --commit"
+
+#: ../../source/cron_jobs.rst:1073
+msgid "Check URL quick"
+msgstr "Schneller URL-Checker"
+
+#: ../../source/cron_jobs.rst:1075
 msgid "Script path: misc/cronjobs/check-url-quick.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/check-url-quick.pl"
 
-#: ../../source/cron_jobs.rst:581
-msgid "Does: Check URLs from biblio records."
-msgstr ""
+#: ../../source/cron_jobs.rst:1079
+msgid "This script replaces the deprecated check-url.pl script"
+msgstr "Dieses Skript ersetzt das check-url.pl-Skript"
 
-#: ../../source/cron_jobs.rst:585
-msgid "This script replaces the check-url.pl script"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:590
-#, fuzzy
-msgid "Check URLs"
-msgstr "Rückgabe"
-
-#: ../../source/cron_jobs.rst:592
-msgid "Script path: misc/cronjobs/check-url.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:594
+#: ../../source/cron_jobs.rst:1081
 msgid ""
-"Does: checks URLs in 856$u field. Script output can now be formatted in CSV "
-"or HTML. The HTML version links directly to MARC biblio record editor."
+"Does: checks URLs from biblio records; scans all URLs found by default in "
+"856$u of bibliographic records and displays if resources are available or "
+"not."
 msgstr ""
+"Zweck: Prüft die URLs in den Titeldatensätzen: Scannt in der Voreinstellung "
+"alle URLs in 856$u der bibliografischen Datensätze und zeigt an, ob die "
+"Ressourcen erreichbar sind oder nicht."
 
-#: ../../source/cron_jobs.rst:598
-#, fuzzy
-msgid "Frequency suggestion: monthly"
-msgstr "Vorschläge auswählen für: "
+#: ../../source/cron_jobs.rst:1087
+msgid ""
+"--host=http://default.tld Server host used when URL doesn't have one, i.e. "
+"doesn't begin with 'http:'. For example, if --host=mylib.com, then when "
+"856$u contains 'img/image.jpg', the url checked is: http://www.mylib.com/"
+"image.jpg."
+msgstr ""
+"--host=http://default.tld Der Host, der verwendet wird, wenn eine URL keinen "
+"enthält bzw. nicht mit \"http\" beginnt. Zum Beispiel: Wenn --host=mylib."
+"com, dann wird wenn 856$u mit \"img/image.jpg\" belegt ist, die geprüfte URL "
+"zu http://www.mylib.com/image.jpg ergänzt."
 
-#: ../../source/cron_jobs.rst:600
-#, fuzzy
-msgid "Learn more: http://wiki.koha-community.org/wiki/Check-url_enhancements"
-msgstr "http://wiki.koha-community.org/wiki/SQL_Reports_Library"
+#: ../../source/cron_jobs.rst:1092
+msgid ""
+"--tags Tags containing URLs in $u subfields. If not provided, 856 tag is "
+"checked. Multiple tags can be specified, for example:"
+msgstr ""
+"--tags Felder, die URLS im Unterfeld $u enthalten. Wenn dieser Parameter "
+"nicht angegeben wird, wird nur Feld 856 geprüft. Es können mehrere Felder "
+"angegeben werden, zum Beispiel:"
 
-#: ../../source/cron_jobs.rst:605
-#, fuzzy
-msgid "Delete Records via Leader"
-msgstr "Titel löschen"
+#: ../../source/cron_jobs.rst:1096
+msgid "check-url-quick.pl --tags 310 410 856"
+msgstr "check-url-quick.pl --tags 310 410 856"
 
-#: ../../source/cron_jobs.rst:607
+#: ../../source/cron_jobs.rst:1098
+msgid "--verbose|v Outputs both successful and failed URLs."
+msgstr "--verbose|v Gibt sowohl die gültigen als auch die ungültigen URLs aus"
+
+#: ../../source/cron_jobs.rst:1101
+msgid ""
+"--html Formats output in HTML. The result can be redirected to a file "
+"accessible by http. This way, it's possible to link directly to the "
+"bibliographic record in edit mode. With this parameter --host-intranet is "
+"required."
+msgstr ""
+"--html Formatiert die Ausgabe in HTML. Das Ergebnis kann in eine Datei "
+"geschrieben werden, auf die über http zugegriffen werden kann. Auf diese "
+"Weise ist es möglich direkt auf den Titelsatz in der Katalogisierung zu "
+"verlinken. Mit diesem Parameter ist auch --host-intranet erforderlich."
+
+#: ../../source/cron_jobs.rst:1107
+msgid ""
+"--host-intranet=http://koha-pro.tld Server host used to link to "
+"bibliographic record editing page in Koha intranet interface."
+msgstr ""
+"--host-intranet=http://koha-pro.tld Host für den Link auf das Bearbeiten-"
+"Formular in der Katalogisierung in der Dienstoberfläche."
+
+#: ../../source/cron_jobs.rst:1111
+msgid "--timeout=10 Timeout for fetching URLs. By default 10 seconds."
+msgstr ""
+"--timeout=10 Timeout für die Prüfung der URL. In der Voreinstellung 10 "
+"Sekunden."
+
+#: ../../source/cron_jobs.rst:1114
+msgid ""
+"--maxconn=1000 Number of simultaneous HTTP requests. By default 200 "
+"connections."
+msgstr ""
+"--maxconn=1000 Anzahl gleichzeitiger HTTP-Anfragen. Voreinstellung: 200 "
+"Anfragen."
+
+#: ../../source/cron_jobs.rst:1120
+msgid "Delete records via leader"
+msgstr "Datensätze über den Leader löschen"
+
+#: ../../source/cron_jobs.rst:1122
 msgid "Script path: misc/cronjobs/delete\\_records\\_via\\_leader.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/delete\\_records\\_via\\_leader.pl"
 
-#: ../../source/cron_jobs.rst:609
+#: ../../source/cron_jobs.rst:1124
 msgid ""
-"Does: Attempt to delete any MARC records where the leader character 5 equals "
-"'d'"
+"Does: attempts to delete any MARC records where the leader character 5 "
+"equals 'd'."
 msgstr ""
+"Zweck: Versucht alle MARC-Datensätze zu löschen, bei denen Leader Pos. 5 auf "
+"\"d\" gesetzt ist."
 
-#: ../../source/cron_jobs.rst:614
-#, fuzzy
-msgid "Update Authorities"
-msgstr "Normdaten bearbeiten"
+#: ../../source/cron_jobs.rst:1128
+msgid "-c|--confirm Script will do nothing without this parameter"
+msgstr ""
+"-c|--confirm Ohne diesen Parameter werden durch das Skript keine Änderungen "
+"gemacht"
 
-#: ../../source/cron_jobs.rst:616
+#: ../../source/cron_jobs.rst:1131
+msgid "-v|--verbose Verbose mode"
+msgstr "-v|--verbose Ausführliche Ausgabe"
+
+#: ../../source/cron_jobs.rst:1134
+msgid ""
+"-t|--test Test mode, does not delete records. Test mode cannot determine if "
+"a record/item will be deleted successfully, it will only tell you what "
+"records and items the script will attempt to delete."
+msgstr ""
+"-t|--test Testmodus, es werden keine Datensätze gelöscht. Im Testmodus wird "
+"nicht ausgegeben, welche Titel/Exemplare tatsächlich gelöscht werden, "
+"sondern nur, bei welchen Datensätzen eine Löschung versucht wird."
+
+#: ../../source/cron_jobs.rst:1139
+msgid ""
+"-i|--delete-items Try deleting items before deleting record. Records with "
+"items cannot be deleted."
+msgstr ""
+"-i|--delete-items Versuche anhängende Exemplare zu löschen, bevor der Titel "
+"gelöscht wird. Titel mit Exemplaren können nicht gelöscht werden."
+
+#: ../../source/cron_jobs.rst:1146
+msgid "Update authorities"
+msgstr "Normdatensätze aktualisieren"
+
+#: ../../source/cron_jobs.rst:1148
 msgid "Script path: misc/cronjobs/merge\\_authorities.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/merge\\_authorities.pl"
 
 # Logging > Logging
-#: ../../source/cron_jobs.rst:618
-#, fuzzy
-msgid "Does: Updates biblio data with changes to authorities records"
-msgstr "von Änderungen an Normsätzen."
+#: ../../source/cron_jobs.rst:1150
+msgid "Does: updates biblio data with changes to authorities records"
+msgstr "Zweck: Aktualisiert Titeldaten mit den Änderungen in den Normdaten"
 
-#: ../../source/cron_jobs.rst:622
+#: ../../source/cron_jobs.rst:1154
 msgid ""
 "The name of this script is misleading. This script does not merge "
 "authorities together it instead merges authority data with linked bib "
 "records. Edits to authority records will be applied to bibliographic records "
 "that use that authority when this script is run."
 msgstr ""
+"Der Name dieses Skripts ist etwas irreführend. Das Skript verschmilzt keine "
+"Normdatensätze, sondern verschmilzt Normdaten und Titeldaten. Bearbeitungen "
+"an den Normdaten werden in den verknüpften Titeln nachgezogen, wenn dieses "
+"Skript ausgeführt wird."
 
-#: ../../source/cron_jobs.rst:628
-msgid "Required by: `dontmerge <#dontmerge>`__ system preference"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:635
+#: ../../source/cron_jobs.rst:1160
 #, fuzzy
-msgid "Serials Update"
-msgstr "Art des Fortsetzungswerks"
+msgid ""
+"Required by: :ref:`AuthorityMergeLimit <AuthorityMergeLimit-label>` system "
+"preference"
+msgstr "Erforderlich für: Systemparameter :ref:`AuthorityMergeLimit`"
 
-#: ../../source/cron_jobs.rst:637
+#: ../../source/cron_jobs.rst:1168
+msgid "Serials update"
+msgstr "Verspätete Zeitschriftenhefte"
+
+#: ../../source/cron_jobs.rst:1170
 msgid "Script path: misc/cronjobs/serialsUpdate.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/serialsUpdate.pl"
 
-#: ../../source/cron_jobs.rst:639
+#: ../../source/cron_jobs.rst:1172
 msgid ""
 "Does: checks if there is a \"late\" issue on active subscriptions, and if "
 "there is, the script will set it as late, and add the next one as expected."
 msgstr ""
+"Zweck: Prüft, ob es ein \"verspätetes\" Heft für ein aktives Abonnement gibt "
+"und wenn dem so ist, wird es auf verspätet gesetzt und das nächste erwartete "
+"Heft vorhergesagt."
 
-#: ../../source/cron_jobs.rst:648
-#, fuzzy
+#: ../../source/cron_jobs.rst:1181
 msgid "Automatic item update"
-msgstr "Automatische Exemplarbearbeitung nach Alter"
+msgstr "Automatische Exemplaränderungen"
 
-#: ../../source/cron_jobs.rst:650
-#, fuzzy
+#: ../../source/cron_jobs.rst:1183
 msgid ""
 "Script path: misc/cronjobs/automatic\\_item\\_modification\\_by\\_age.pl"
-msgstr "Der Cronjob ist misc/cronjobs/automatic_item_modification_by_age.pl."
+msgstr ""
+"Der Cronjob ist misc/cronjobs/automatic\\_item\\_modification\\_by\\_age.pl."
 
-#: ../../source/cron_jobs.rst:652
+#: ../../source/cron_jobs.rst:1185
 #, fuzzy
 msgid ""
 "Does: updates items based on the list of rules set forth in the :ref:"
-"`Automatic item modifications by age` tool"
+"`Automatic item modifications by age <automatic-item-modifications-by-age-"
+"label>` tool"
 msgstr ""
-"Die Konfigurationsseite erlaubt es Regeln für die automatische "
-"Exemplarbearbeitung nach Alter über einen Cronjob zu definieren."
+"Zweck: Aktualisiert Exemplare basierend auf einer Liste von Regeln, die im "
+"Werkzeug :ref:`Automatische Exemplarbearbeitung nach Alter` definiert wurden"
 
-#: ../../source/cron_jobs.rst:655
+#: ../../source/cron_jobs.rst:1188
 #, fuzzy
-msgid "Required by: :ref:`Automatic item modifications by age`"
-msgstr "Regeln für die automatische Exemplarbearbeitung nach Alter"
+msgid ""
+"Required by: :ref:`Automatic item modifications by age <automatic-item-"
+"modifications-by-age-label>`"
+msgstr "Erforderlich für: :ref:`Automatische Exemplarbearbeitung nach Alter`"
 
-#: ../../source/cron_jobs.rst:657
-#, fuzzy
+#: ../../source/cron_jobs.rst:1190
 msgid "Frequency suggestions: nightly"
-msgstr "Vorschläge auswählen für: "
+msgstr "Vorschlag für Häufigkeit: nächtlich"
 
-#: ../../source/cron_jobs.rst:662
+#: ../../source/cron_jobs.rst:1195
+msgid "Stock rotation"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1197
+#, fuzzy
+msgid "Script path: misc/cronjobs/stockrotation.pl"
+msgstr "Skriptpfad: misc/cronjobs/staticfines.pl"
+
+#: ../../source/cron_jobs.rst:1199
+msgid ""
+"Does: moves items from one :ref:`stock rotation<stock-rotation-label>` stage "
+"to the next, if they are available for processing."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1202
+msgid ""
+"Each library will receive a report with \"items of interest\" for them for "
+"today's rota checks. Each item there will be an item that should, according "
+"to Koha, be located on the shelves of that branch, and which should be "
+"picked up and checked in."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1209
+msgid ""
+"The email sent is based on the SR\\_SLIP template. It can be customized in "
+"the :ref:`Notices and slips tool <notices-and-slips-label>`."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1212
+msgid "The item will either:"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1214
+msgid "have been placed in transit to their new stage library;"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1216
+msgid ""
+"have been placed in transit to be returned to their current stage library;"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1218
+msgid ""
+"have just been added to a rota and will already be at the correct library;"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1220
+msgid "Upon check-in,"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1222
+msgid ""
+"items that need to be transferred elsewhere will be put in transit and a "
+"message will pop up requesting the item be sent to their new branch."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1225
+msgid ""
+"items that are already at the correct library will be checked in and no "
+"message will pop up."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1228
+#, fuzzy
+msgid "Required by: :ref:`Stock rotation<stock-rotation-label>` tool"
+msgstr "Erforderlich für: :ref:`Automatische Exemplarbearbeitung nach Alter`"
+
+#: ../../source/cron_jobs.rst:1234
+msgid "-a|--admin-email"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1236
+msgid "An address to which email reports should also be sent"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1238
+msgid ""
+"This is an additional email address to which all email reports will be sent, "
+"in addition to sending them to branch email addresses."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1241
+msgid "-b|--branchcode"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1243
+msgid "Select branch to report on for 'email' reports (default: all)"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1245 ../../source/cron_jobs.rst:1267
+msgid ""
+"If the 'email' report is selected, you can use the 'branchcode' parameter to "
+"specify which branch's report you would like to see."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1248
+msgid "The default is 'all'."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1250
+msgid "-x|--execute"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1252
+msgid "Actually perform stockrotation housekeeping"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1254
+msgid ""
+"By default, this script merely reports on the current status of the stock "
+"rotation subsystem. In order to actually place items in transit, the script "
+"must be run with the 'execute' argument."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1258
+msgid "-r|--report"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1260
+msgid "Select either 'full' or 'email'"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1262
+msgid ""
+"The 'report' argument allows you to select the type of report that will be "
+"emitted."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1265
+msgid "The default is 'full'."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1270
+msgid "-S|--Send-all"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1272
+msgid "Send email reports even if the report body is empty"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1274
+msgid "This argument causes even reports with an empty body to be sent."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1276
+msgid "-s|--send-email"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1278
+msgid "Send reports by email"
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1280
+msgid "This argument causes the script to send reports by email."
+msgstr ""
+
+#: ../../source/cron_jobs.rst:1282 ../../source/cron_jobs.rst:1395
+msgid "-h|--help"
+msgstr "-h|--help"
+
+#: ../../source/cron_jobs.rst:1284
+#, fuzzy
+msgid "Display the help message"
+msgstr "Hilfe ausgeben"
+
+#: ../../source/cron_jobs.rst:1289
 msgid "OPAC"
 msgstr "OPAC"
 
-#: ../../source/cron_jobs.rst:667
-msgid "RSS Feeds"
-msgstr ""
+#: ../../source/cron_jobs.rst:1294
+msgid "RSS feeds"
+msgstr "RSS-Feeds"
 
-#: ../../source/cron_jobs.rst:669
+#: ../../source/cron_jobs.rst:1296
 msgid "Script path: misc/cronjobs/rss/rss.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/rss/rss.pl"
 
-#: ../../source/cron_jobs.rst:671
+#: ../../source/cron_jobs.rst:1298
 msgid ""
-"Does: Produces an RSS XML document for any SQL query (not used for search "
+"Does: produces an RSS XML document for any SQL query (not used for search "
 "results RSS feed). :ref:`Learn more <custom-rss-feeds-label>`."
 msgstr ""
+"Zweck: Erzeugt ein RSS-XML-Dokument für eine beliebige SQL-Anfrage (wird "
+"nicht für die RSS-Feeds der Suche verwendet). Weiteres unter: :ref:"
+"`Benutzerdefinierte RSS-Feeds <custom-rss-feeds-label>`."
 
-#: ../../source/cron_jobs.rst:679
-#, fuzzy
-msgid "Authorities Browser"
-msgstr "Normdaten: "
+#: ../../source/cron_jobs.rst:1306
+msgid "Authorities browser"
+msgstr "Normdatenbrowser"
 
 # OPAC > Features
-#: ../../source/cron_jobs.rst:681
-#, fuzzy
+#: ../../source/cron_jobs.rst:1308
 msgid "Script path: misc/cronjobs/build\\_browser\\_and\\_cloud.pl"
 msgstr ""
-"Cloud mit Schlagworten im OPAC. (erfordert misc/cronjobs/"
-"build_browser_and_cloud.pl)"
+"Cloud mit Schlagworten im OPAC (erfordert misc/cronjobs/build\\_browser\\_and"
+"\\_cloud.pl)."
 
-#: ../../source/cron_jobs.rst:683
-msgid "Does: Generate content for authorities browse in OPAC"
-msgstr ""
+#: ../../source/cron_jobs.rst:1310
+msgid "Does: generates content for authorities browse in OPAC"
+msgstr "Zweck: Generiert die Inhalte für den Normdatenbrowser im OPAC"
 
-#: ../../source/cron_jobs.rst:685
+#: ../../source/cron_jobs.rst:1312
 #, fuzzy
-msgid "Required by: :ref:`OpacBrowser` system preference"
-msgstr "Die Anrede ist abhängig vom Systemparameter :ref:`BorrowersTitles`"
+msgid "Required by: :ref:`OpacBrowser <OpacBrowser-label>` system preference"
+msgstr "Erforderlich für: Systemparameter :ref:`OpacBrowser`"
 
-#: ../../source/cron_jobs.rst:689
+#: ../../source/cron_jobs.rst:1316
 msgid "This preference and cron job should only be used on French systems."
 msgstr ""
+"Dieser Systemparameter und Cronjob sollten nur in französischsprachigen "
+"Systemen genutzt werden."
 
-#: ../../source/cron_jobs.rst:694
-#, fuzzy
-msgid "Subject/Author Clouds"
-msgstr "Themenwolke"
+#: ../../source/cron_jobs.rst:1321
+msgid "Subject/author clouds"
+msgstr "Schlagwort-/Verfasserwolken"
 
-#: ../../source/cron_jobs.rst:696
+#: ../../source/cron_jobs.rst:1323
 msgid "Script path: misc/cronjobs/cloud-kw.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/cloud-kw.pl"
 
-#: ../../source/cron_jobs.rst:698
+#: ../../source/cron_jobs.rst:1325
 msgid ""
-"Does: Generates HTML keywords clouds from Koha Zebra indexes. misc/cronjobs/"
+"Does: generates HTML keywords clouds from Koha Zebra indexes. misc/cronjobs/"
 "cloud-sample.conf has a sample of how this script operates."
 msgstr ""
+"Zweck: Generiert eine Stichwortwolken in HTML aus den Zebra-Indizes. Die "
+"Datei misc/cronjobs/cloud-sample.conf enthält ein Beispiel zur "
+"Funktionsweise des Skripts."
 
-#: ../../source/cron_jobs.rst:702
+#: ../../source/cron_jobs.rst:1329
 msgid ""
 "Frequency: This is the type of script you can run once a month or so, the "
 "content generated isn't going to change very much over time."
 msgstr ""
+"Häufigkeit: Diese Art Skript kann z.B. einmal im Monat ausgeführt werden, da "
+"der generierte Inhalt sich nicht stark verändert."
 
-#: ../../source/cron_jobs.rst:708
-#, fuzzy
-msgid "System Administration"
-msgstr "Administration"
+#: ../../source/cron_jobs.rst:1335
+msgid "System administration"
+msgstr "Systemadministration"
 
-#: ../../source/cron_jobs.rst:713
-#, fuzzy
-msgid "Services Throttle"
-msgstr "Reihentitel"
+#: ../../source/cron_jobs.rst:1340
+msgid "Services throttle"
+msgstr "Servicebegrenzungen"
 
-#: ../../source/cron_jobs.rst:715
+#: ../../source/cron_jobs.rst:1342
 msgid "Script path: misc/cronjobs/services\\_throttle.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/services\\_throttle.pl"
 
-#: ../../source/cron_jobs.rst:717
+#: ../../source/cron_jobs.rst:1344
 msgid "Does: resets the xISBN services throttle"
-msgstr ""
+msgstr "Zweck: Setzt den Zähler für die Anfragen an den xISBN-Service zurück"
 
-#: ../../source/cron_jobs.rst:724
-#, fuzzy
-msgid "Clean up Database"
-msgstr "Datenbank"
+#: ../../source/cron_jobs.rst:1351
+msgid "Clean up database"
+msgstr "Datenbank aufräumen"
 
-#: ../../source/cron_jobs.rst:726
+#: ../../source/cron_jobs.rst:1353
 msgid "Script path: misc/cronjobs/cleanup\\_database.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/cleanup\\_database.pl"
 
-#: ../../source/cron_jobs.rst:728
+#: ../../source/cron_jobs.rst:1355
 msgid ""
-"Does: Truncates the sessions table, cleans out old zebraqueue entries, "
+"Does: truncates the sessions table, cleans out old zebraqueue entries, "
 "action logs and staged MARC files."
 msgstr ""
+"Zweck: Bereinigt Daten und Vorgänge in der Datenbank, z.B. Sessions, Zebra-"
+"Warteliste, Logs und zwischengespeicherte MARC-Dateien."
 
-#: ../../source/cron_jobs.rst:734
-#, fuzzy
-msgid "Share Usage Stats"
-msgstr "Bibliotheksstatistiken teilen"
-
-#: ../../source/cron_jobs.rst:736
-msgid "Script path: misc/cronjobs/share\\_usage\\_with\\_koha\\_community.pl"
+#: ../../source/cron_jobs.rst:1358
+msgid "See http://schema.koha-community.org/ for the Koha database schema."
 msgstr ""
+"Siehe http://schema.koha-community.org/ für das Datenbankschema von Koha."
 
-#: ../../source/cron_jobs.rst:738
+#: ../../source/cron_jobs.rst:1360
+msgid "**PARAMETERS** -  --del-exp-selfreg"
+msgstr "**PARAMETER** -  --del-exp-selfreg"
+
+#: ../../source/cron_jobs.rst:1363
 msgid ""
-"Does: If you're sharing information via the :ref:`UsageStats` feature this "
-"will send your info to the `Hea website <http://hea.koha-community.org/>`__."
+"Delete expired self registration accounts (accounts that haven't been "
+"upgraded from the 'temporary' category) from the borrowers table."
 msgstr ""
+"Lösche abgelaufene Selbstanmeldungen (Konten die, die noch den temporären "
+"Benutzertyp haben) aus der Benutzertabelle."
 
-#: ../../source/cron_jobs.rst:742
+#: ../../source/cron_jobs.rst:1366
 #, fuzzy
-msgid "Frequency: monthly"
-msgstr "Frequenz: "
+msgid ""
+"The number of days for expiry is set in the :ref:"
+"`PatronSelfRegistrationExpireTemporaryAccountsDelay "
+"<PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system "
+"preference."
+msgstr ""
+"Die Anzahl an Tagen bis zum Ablauf wird über den Systemparameter :ref:"
+"`PatronSelfRegistrationExpireTemporaryAccountsDelay` konfiguriert."
 
-#: ../../source/cron_jobs.rst:747
+#: ../../source/cron_jobs.rst:1370
+#, fuzzy
+msgid ""
+"The temporary patron category is set in the :ref:"
+"`PatronSelfRegistrationDefaultCategory "
+"<PatronSelfRegistrationDefaultCategory-label>` system preference."
+msgstr ""
+"Der temporäre Benutzertyp wird im Systemparameter :ref:"
+"`PatronSelfRegistrationDefaultCategory` konfiguriert."
+
+#: ../../source/cron_jobs.rst:1373
+msgid "--del-unv-selfreg DAYS"
+msgstr "--del-unv-selfreg TAGE"
+
+#: ../../source/cron_jobs.rst:1375
+msgid ""
+"Delete all unverified self registrations in borrower_modifications older "
+"than DAYS."
+msgstr ""
+"--del-unv-selfreg TAGE Löscht alle nicht verifizierten "
+"Benutzerselbstregistrierungen in borrower_modifications, die älter als TAGE "
+"sind."
+
+#: ../../source/cron_jobs.rst:1378
+msgid "--deleted-catalog DAYS"
+msgstr "--deleted-catalog TAGE"
+
+#: ../../source/cron_jobs.rst:1380
+msgid ""
+"Purge bibliographic records deleted more than DAYS days ago from tables "
+"deletedbiblio, deletedbiblio_metadata, deletedbiblioitems and deleteditems."
+msgstr ""
+"Lösche alle Titelsätze, die vor mehr als x TAGEN gelöscht wurden, aus den "
+"Tabellen deletedbiblio, deletedbiblio_metadata, deletedbiblioitems und "
+"deleteditems."
+
+#: ../../source/cron_jobs.rst:1383
+msgid "--deleted-patrons DAYS"
+msgstr "--deleted-patrons TAGE"
+
+#: ../../source/cron_jobs.rst:1385
+msgid ""
+"Purge patrons deleted more than DAYS days ago from the deletedborrowers "
+"table."
+msgstr ""
+"Lösche alle Benutzer, die vor mehr als x TAGEN gelöscht wurden, aus der "
+"Tabelle deletedborrowers."
+
+#: ../../source/cron_jobs.rst:1388
+msgid "--fees DAYS"
+msgstr "--fees TAGE"
+
+#: ../../source/cron_jobs.rst:1390
+msgid ""
+"Purge entries in the accountlines table older than DAYS days, where the "
+"amountoutstanding is 0 or NULL."
+msgstr ""
+"Lösche alle Einträge in der Tabelle accountlines, bei denen der offene "
+"Betrag 0 oder NULL ist."
+
+#: ../../source/cron_jobs.rst:1393
+msgid "In the case of --fees, DAYS must be greater than or equal to 1."
+msgstr ""
+"Im Fall von --fees, muss die Anzahl an TAGEN größer oder gleich 1 sein."
+
+#: ../../source/cron_jobs.rst:1397
+msgid "Get help message"
+msgstr "Hilfe ausgeben"
+
+#: ../../source/cron_jobs.rst:1399
+msgid "--import DAYS"
+msgstr "--import TAGE"
+
+#: ../../source/cron_jobs.rst:1401
+msgid "Purge entries from import tables older than DAYS days."
+msgstr "Lösche Einträge aus den Importtabellen, die älter als TAGE Tage sind."
+
+#: ../../source/cron_jobs.rst:1403
+msgid ""
+"This includes import_batches, import_biblios, import_items, "
+"import_record_matches and import_records."
+msgstr ""
+"Dies beinhaltet import_batches, import_biblios, import_items, "
+"import_record_matches und import_records."
+
+#: ../../source/cron_jobs.rst:1406
+msgid ""
+"In import_batches, the batches that are the result of Z39.50 searches are "
+"removed with the --z3950 parameter."
+msgstr ""
+"In import_batches werden die Stapel, die als Ergebnis einer Z39.50-Suche "
+"angelegt wurden, mit dem Parameter --z3950 gelöscht."
+
+#: ../../source/cron_jobs.rst:1409
+msgid "Defaults to 60 days if no days specified."
+msgstr "Wenn nichts angegeben wird, werden 60 Tage verwendet."
+
+#: ../../source/cron_jobs.rst:1411
+msgid "DAYS"
+msgstr "TAGE"
+
+#: ../../source/cron_jobs.rst:1413
+msgid ""
+"Purge (unaccepted) list share invites from the virtualshelfshares table "
+"older than DAYS days"
+msgstr ""
+"Lösche (nicht angenommene) Einladungen zum Teilen von Listen aus der Tabelle "
+"virtualshelfshares, die bereits älter als TAGE Tage sind."
+
+#: ../../source/cron_jobs.rst:1416
+msgid "Defaults to 14 days if no days specified."
+msgstr "Wenn nichts angegeben wird, ist die Frist 14 Tage."
+
+#: ../../source/cron_jobs.rst:1418
+msgid "--logs DAYS"
+msgstr "--logs TAGE"
+
+#: ../../source/cron_jobs.rst:1420
+msgid "Purge entries from the action\\_logs table older than DAYS days."
+msgstr ""
+"Löscht Einträge aus der Tabelle action\\_logs, die älter als TAGE Tage sind."
+
+#: ../../source/cron_jobs.rst:1422
+msgid "Defaults to 180 days if no number of days specified."
+msgstr ""
+"Wenn nichts angegeben wird, beträgt die voreingestellte Frist 180 Tage."
+
+#: ../../source/cron_jobs.rst:1424
+msgid "--log-modules"
+msgstr "--log-modules"
+
+#: ../../source/cron_jobs.rst:1426
+msgid "Specify which action\\_log modules to purge."
+msgstr "Angabe, welche action\\_log-Moduleinträge gelöscht werden sollen."
+
+#: ../../source/cron_jobs.rst:1428 ../../source/cron_jobs.rst:1437
+msgid "This option is repeatable."
+msgstr "Diese Option ist wiederholbar."
+
+#: ../../source/cron_jobs.rst:1430 ../../source/cron_jobs.rst:1439
+msgid ""
+"See :ref:`action logs modules and actions<faq-action-logs-modules>` for the "
+"module names"
+msgstr ""
+"Siehe :ref:`Module und Aktionen der action_logs <faq-action-logs-modules>` "
+"für die Modulnamen."
+
+#: ../../source/cron_jobs.rst:1433
+msgid "--preserve-logs"
+msgstr "--preserve-logs"
+
+#: ../../source/cron_jobs.rst:1435
+msgid "Specify which action\\_log modules to exclude."
+msgstr "Angabe, welche action\\_log-Module ausgenommen werden sollen."
+
+#: ../../source/cron_jobs.rst:1442
+msgid "-m|--mail DAYS"
+msgstr "-m|--mail TAGE"
+
+#: ../../source/cron_jobs.rst:1444
+msgid ""
+"Purge entries from the message_queue table that are older than DAYS days."
+msgstr ""
+"Löscht Einträge aus der Tabelle message_queue die älter als TAGE Tage sind."
+
+#: ../../source/cron_jobs.rst:1446 ../../source/cron_jobs.rst:1469
+#: ../../source/cron_jobs.rst:1528
+msgid "Defaults to 30 days if no days specified."
+msgstr "Wenn nichts angegeben wird, gilt eine Frist von 30 Tagen."
+
+#: ../../source/cron_jobs.rst:1448
+msgid "--merged"
+msgstr "--merged"
+
+#: ../../source/cron_jobs.rst:1450
+msgid "Purge completed entries from the need_merge_authorities table."
+msgstr ""
+"Löscht die bereits abgearbeiteten Einträge aus der Tabelle "
+"need_merge_authorities."
+
+#: ../../source/cron_jobs.rst:1452
+msgid "--oauth-tokens"
+msgstr "--oauth-tokens"
+
+#: ../../source/cron_jobs.rst:1454
+msgid "Delete expired OAuth2 tokens"
+msgstr "Löscht abgelaufene OAuth2-Token."
+
+#: ../../source/cron_jobs.rst:1456
+msgid "--old-issues DAYS"
+msgstr "--old-issues TAGE"
+
+#: ../../source/cron_jobs.rst:1458
+msgid ""
+"Purge checkouts returned more than DAYS days ago from the old_issues table."
+msgstr ""
+"Löscht Ausleihen, die bereits vor mehr als TAGE Tagen zurückgegeben wurden, "
+"aus der Tabelle old_issues."
+
+#: ../../source/cron_jobs.rst:1461
+msgid "--old-reserves DAYS"
+msgstr "--old-reserves TAGE"
+
+#: ../../source/cron_jobs.rst:1463
+msgid "Purge holds more than DAYS old from the old_reserves table."
+msgstr ""
+"Löscht erfüllte und stornierte Vormerkungen, die bereits älter als TAGE Tage "
+"sind, aus der Tabelle old_reserves."
+
+#: ../../source/cron_jobs.rst:1465
+msgid "--restrictions DAYS"
+msgstr "--restrictions TAGE"
+
+#: ../../source/cron_jobs.rst:1467
+msgid ""
+"Purge patrons restrictions from the borrower_debarments table expired since "
+"more than DAYS days."
+msgstr ""
+"Löscht Benutzersperren aus der Tabelle borrower_debarments, die seit mehr "
+"als TAGE Tagen abgelaufen sind."
+
+#: ../../source/cron_jobs.rst:1471
+msgid "--all-restrictions"
+msgstr "-all-restrictions"
+
+#: ../../source/cron_jobs.rst:1473
+msgid ""
+"Purge all expired patrons restrictions from the borrower_debarments table."
+msgstr ""
+"Löscht alle abgelaufenen Benutzersperren aus der Tabelle borrower_debarments."
+
+#: ../../source/cron_jobs.rst:1475
+msgid "--searchhistory DAYS"
+msgstr "--searchhistory TAGE"
+
+#: ../../source/cron_jobs.rst:1477
+msgid "Purge entries from the search_history table older than DAYS days."
+msgstr ""
+"Löscht die Suchhistorien aus der Tabelle search_history, die älter als TAGE "
+"Tage sind."
+
+#: ../../source/cron_jobs.rst:1479
+msgid "Defaults to 30 days if no days specified"
+msgstr "Wenn nichts angegeben wird, werden 30 Tage verwendet."
+
+#: ../../source/cron_jobs.rst:1481
+msgid "--sessions"
+msgstr "--sessions"
+
+#: ../../source/cron_jobs.rst:1483
+msgid "Purge the sessions table."
+msgstr "Leert die Tabelle sessions."
+
+#: ../../source/cron_jobs.rst:1485
+msgid ""
+"If you use this while users are logged into Koha, they will have to "
+"reconnect."
+msgstr ""
+"Wenn Sie dies verwenden, während Benutzer in Koha angemeldet sind, werden "
+"diese abgemeldet und müssen sich neu anmelden."
+
+#: ../../source/cron_jobs.rst:1488
+msgid "--sessdays DAYS"
+msgstr "--sessdays TAGE"
+
+#: ../../source/cron_jobs.rst:1490
+msgid "Purge only sessions older than DAYS days."
+msgstr "Löscht alle Sessions, die älter als TAGE Tage sind."
+
+#: ../../source/cron_jobs.rst:1492
+msgid "--statistics DAYS"
+msgstr "--statistics TAGE"
+
+#: ../../source/cron_jobs.rst:1494
+msgid ""
+"Purge entries from the statistics tables that are more than DAYS days old."
+msgstr ""
+"Löscht alle Einträge aus der Tabelle statistics, die älter als TAGE Tage "
+"sind."
+
+#: ../../source/cron_jobs.rst:1497
+msgid "--temp-uploads"
+msgstr "--temp-uploads"
+
+#: ../../source/cron_jobs.rst:1499
+#, fuzzy
+msgid ""
+"Delete temporary uploads from the uploaded_files table older than the number "
+"of days specified in the :ref:`UploadPurgeTemporaryFilesDays "
+"<UploadPurgeTemporaryFilesDays-label>` system preference."
+msgstr ""
+"Löscht alle temporären Uploads aus der Tabelle uploaded_files, die älter "
+"sind, als im Systemparameter :ref:`UploadPurgeTemporaryFilesDays` angegeben."
+
+#: ../../source/cron_jobs.rst:1503
+msgid "--temp-uploads-days DAYS"
+msgstr "--temp-uploads-days TAGE"
+
+#: ../../source/cron_jobs.rst:1505
+#, fuzzy
+msgid ""
+"Override the :ref:`UploadPurgeTemporaryFilesDays "
+"<UploadPurgeTemporaryFilesDays-label>` system preference value."
+msgstr "Überschreibt den Systemparameter :ref:`UploadPurgeTemporaryFilesDays`."
+
+#: ../../source/cron_jobs.rst:1507
+msgid "--transfers DAYS"
+msgstr "--transfer TAGE"
+
+#: ../../source/cron_jobs.rst:1509
+msgid ""
+"Purge transfers completed more than DAYS days ago from the branchtransfers "
+"table."
+msgstr ""
+"Löscht alle abgeschlossenen Transporte, die länger als TAGE Tage "
+"zurückliegen aus der Tabelle branchtransfers."
+
+#: ../../source/cron_jobs.rst:1512
+msgid "--unique-holidays DAYS"
+msgstr "--unique-holidays TAGE"
+
+#: ../../source/cron_jobs.rst:1514
+msgid ""
+"Delete all unique holidays from the special_holidays table older than DAYS"
+msgstr ""
+"Löscht alle einmaligen Schließtage aus der Tabelle special_holidays, die "
+"mehr als TAGE Tage zurückliegen."
+
+#: ../../source/cron_jobs.rst:1516
+msgid "--uploads-missing FLAG"
+msgstr "--uploads-missing FLAG"
+
+#: ../../source/cron_jobs.rst:1518
+msgid ""
+"Delete upload records for missing files when FLAG is true, count them "
+"otherwise"
+msgstr ""
+"Löscht die Einträge für Dateien, die nicht mehr im Dateisystem vorhanden "
+"sind, wenn das FLAG wahr ist, und zählt sie anderenfalls."
+
+#: ../../source/cron_jobs.rst:1524
+msgid "--zebraqueue DAYS"
+msgstr "--zebraqueue TAGE"
+
+#: ../../source/cron_jobs.rst:1526
+msgid "Purge completed zebraqueue entries older than DAYS days."
+msgstr ""
+"Löscht alle Einträge in der Tabelle zebraqueue, die älter als TAGE Tage sind."
+
+#: ../../source/cron_jobs.rst:1530
+msgid "--z3950"
+msgstr "--z3950"
+
+#: ../../source/cron_jobs.rst:1532
+msgid ""
+"Purge records from import tables that are the result of Z39.50 searches."
+msgstr ""
+"Löscht alle Datensätze aus den Importtabellen, die durch Z39.50-Recherchen "
+"angelegt wurden."
+
+#: ../../source/cron_jobs.rst:1534
+msgid ""
+"To purge all other import information, see the --import parameter above."
+msgstr ""
+"Löscht alle weiteren Informationen zu Importen, siehe Parameter --import."
+
+#: ../../source/cron_jobs.rst:1539
+msgid "Share usage stats"
+msgstr "Bibliotheksstatistiken mit der Koha-Community teilen"
+
+#: ../../source/cron_jobs.rst:1541
+msgid "Script path: misc/cronjobs/share\\_usage\\_with\\_koha\\_community.pl"
+msgstr "Skriptpfad: misc/cronjobs/share\\_usage\\_with\\_koha\\_community.pl"
+
+#: ../../source/cron_jobs.rst:1543
+#, fuzzy
+msgid ""
+"Does: sends your info to the `Hea website <http://hea.koha-community.org/"
+">`__ if you're sharing information via the :ref:`UsageStats <UsageStats-"
+"label>` feature"
+msgstr ""
+"Zweck: Schickt Informationen zur Installation an `Hea <http://hea.koha-"
+"community.org/>`__, wenn das Teilen der Informationen über :ref:`UsageStats` "
+"aktiviert wurde."
+
+#: ../../source/cron_jobs.rst:1548
+msgid "Frequency: monthly"
+msgstr "Häufigkeit: monatlich"
+
+#: ../../source/cron_jobs.rst:1553
 msgid "Acquisitions"
 msgstr "Erwerbung"
 
-#: ../../source/cron_jobs.rst:752
-#, fuzzy
+#: ../../source/cron_jobs.rst:1558
 msgid "Clean up old suggestions"
-msgstr "Unbearbeitete Vorschläge"
+msgstr "Unbearbeitete Vorschläge aufräumen"
 
-#: ../../source/cron_jobs.rst:754
+#: ../../source/cron_jobs.rst:1560
 msgid "Script path: misc/cronjobs/purge\\_suggestions.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/purge\\_suggestions.pl"
 
-#: ../../source/cron_jobs.rst:756
-msgid ""
-"Does: Removes old (defined by you) suggestions from the suggestion "
-"management area."
-msgstr ""
+#: ../../source/cron_jobs.rst:1562
+msgid "Does: removes old suggestions from the suggestion management area."
+msgstr "Zweck: Löscht alte Anschaffungsvorschläge."
 
-#: ../../source/cron_jobs.rst:762
+#: ../../source/cron_jobs.rst:1566
+msgid "help|?"
+msgstr "help|?"
+
+#: ../../source/cron_jobs.rst:1568
+msgid "Show help message"
+msgstr "Ausgabe der Hilfe"
+
+#: ../../source/cron_jobs.rst:1570
+msgid "days"
+msgstr "days"
+
+#: ../../source/cron_jobs.rst:1572
+msgid "Define the age of suggestions to be deleted, based on 'managed on' date"
+msgstr ""
+"Geben Sie das Alter der Anschaffungsvorschläge basierend auf dem "
+"\"Bearbeitet am\"-Datum an"
+
+#: ../../source/cron_jobs.rst:1576
 #, fuzzy
-msgid "Email suggestions to process"
-msgstr "Vorschläge auswählen für: "
-
-#: ../../source/cron_jobs.rst:764
-msgid "Script path: misc/cronjobs/notice\\_unprocessed\\_suggestions.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:766
 msgid ""
-"Does: Generates a notice to the fund owner that there are suggestions in "
+"The system preference :ref:`PurgeSuggestionsOlderThan "
+"<PurgeSuggestionsOlderThan-label>` can also be used to define the number of "
+"days used in the script. If using the system preference, don't use the "
+"'days' parameter."
+msgstr ""
+"Über den Systemparameter :ref:`PurgeSuggestionsOlderThan` kann die vom "
+"Skript verwendete Anzahl an Tagen konfiguriert werden. Wenn der "
+"Systemparameter verwendet wird, sollte die Option 'days' nicht verwendet "
+"werden."
+
+#: ../../source/cron_jobs.rst:1582
+msgid "The number of days is based on the 'managed on' date of the suggestion."
+msgstr ""
+"Die Anzahl an Tagen basiert auf dem \"Bearbeitungsdatum des "
+"Anschaffungsvorschlags."
+
+#: ../../source/cron_jobs.rst:1584
+msgid "confirm"
+msgstr "confirm"
+
+#: ../../source/cron_jobs.rst:1586
+msgid "This parameter is mandatory for the script to run."
+msgstr "Dieser Parameter ist verpflichtend, damit das Skript ausgeführt wird."
+
+#: ../../source/cron_jobs.rst:1591
+msgid "Email suggestions to process"
+msgstr "E-Mail-Benachrichtigung für zu bearbeitende Anschaffungsvorschläge"
+
+#: ../../source/cron_jobs.rst:1593
+msgid "Script path: misc/cronjobs/notice\\_unprocessed\\_suggestions.pl"
+msgstr "Skriptpfad: misc/cronjobs/notice\\_unprocessed\\_suggestions.pl"
+
+#: ../../source/cron_jobs.rst:1595
+msgid ""
+"Does: generates a notice to the fund owner that there are suggestions in "
 "need of processing"
 msgstr ""
+"Zweck: Generiert eine Benachrichtigung an den Besitzer des Haushaltskontos, "
+"dass Anschaffungsvorschläge auf Bearbeitung warten."
 
-#: ../../source/cron_jobs.rst:772
-#, fuzzy
-msgid "EDI Message Processing"
-msgstr "Exemplarverarbeitung:"
+#: ../../source/cron_jobs.rst:1601
+msgid "EDI message processing"
+msgstr "Bearbeitung von EDI-Nachrichten"
 
-#: ../../source/cron_jobs.rst:774
+#: ../../source/cron_jobs.rst:1603
 msgid "Script path: misc/cronjobs/edi\\_cron.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/edi\\_cron.pl"
 
-#: ../../source/cron_jobs.rst:776
-msgid "Does: Sends and received EDI messages"
-msgstr ""
+#: ../../source/cron_jobs.rst:1605
+msgid "Does: sends and received EDI messages"
+msgstr "Zweck: Sendet und empfängt EDI-Nachrichten"
 
-#: ../../source/cron_jobs.rst:778
-#, fuzzy
+#: ../../source/cron_jobs.rst:1607
 msgid "Frequency: Every 15 minutes"
-msgstr "Ausgabenfrequenz"
+msgstr "Häufigkeit: Alle 15 Minuten"
 
-#: ../../source/cron_jobs.rst:783
-msgid "Remove Temporary EDI Files"
-msgstr ""
+#: ../../source/cron_jobs.rst:1612
+msgid "Remove temporary EDI files"
+msgstr "Temporäre EDI-Dateien löschen"
 
-#: ../../source/cron_jobs.rst:785
+#: ../../source/cron_jobs.rst:1614
 msgid "Script path: misc/cronjobs/remove\\_temporary\\_edifiles.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/remove\\_temporary\\_edifiles.pl"
 
-#: ../../source/cron_jobs.rst:787
+#: ../../source/cron_jobs.rst:1616
 msgid "Does: removes temporary EDI files that are older than 5 days"
-msgstr ""
+msgstr "Zweck: Löscht temporäre EDI-Dateien, die älter als 5 Tage sind"
 
-#: ../../source/cron_jobs.rst:794
+#: ../../source/cron_jobs.rst:1623
 msgid "Reports"
 msgstr "Reports"
 
-#: ../../source/cron_jobs.rst:797
-#, fuzzy
-msgid "Run Report"
+#: ../../source/cron_jobs.rst:1626
+msgid "Run report"
 msgstr "Report ausführen"
 
-#: ../../source/cron_jobs.rst:799
+#: ../../source/cron_jobs.rst:1628
 msgid "Script path: misc/cronjobs/runreport.pl"
+msgstr "Skriptpfad: misc/cronjobs/runreport.pl"
+
+#: ../../source/cron_jobs.rst:1630
+msgid "Does: runs pre-existing saved reports"
+msgstr "Zweck: Führt vorhandene gespeicherte Reports aus"
+
+#: ../../source/cron_jobs.rst:1634
+msgid "-v|--verbose Verbose output"
+msgstr "-v|--verbose Ausführliche Ausgabe"
+
+#: ../../source/cron_jobs.rst:1637
+msgid "--format=s Selects format. Choice of text, html, csv or tsv"
 msgstr ""
+"--format=s Gibt das Format an. Die Möglichkeiten sind text, html, csv oder "
+"tsv."
 
-#: ../../source/cron_jobs.rst:801
-#, fuzzy
-msgid "Does: run pre-existing saved reports"
-msgstr "Diesen gespeicherten Report löschen"
-
-# Patrons > Norwegian patron database
-#: ../../source/cron_jobs.rst:804
-#, fuzzy
-msgid "Norwegian patron database"
-msgstr "Norwegische Benutzerdatenbank"
-
-#: ../../source/cron_jobs.rst:807
-#, fuzzy
-msgid "NL sync to Koha"
-msgstr "Willkommen in Koha"
-
-#: ../../source/cron_jobs.rst:809
-msgid "Script path: misc/cronjobs/nl-sync-to-koha.pl"
+#: ../../source/cron_jobs.rst:1640
+msgid "-e|--email Whether or not to use e-mail (implied by --to or --from)"
 msgstr ""
+"-e|--email Ob E-Mail verwendet werden soll (wie mit  --to oder --from "
+"angegeben)"
 
-#: ../../source/cron_jobs.rst:811
-#, fuzzy
+#: ../../source/cron_jobs.rst:1643
 msgid ""
-"Does: sync patrons from the Norwegian national patron database (NL) to Koha"
-msgstr "Treffer in der norwegischen nationalen Benutzerdatenbank"
+"-a|--attachment Attach the report as a file. Cannot be used with html format"
+msgstr ""
+"-a|--attachment Den Report als Dateianhang anhängen. Kann nicht zusammen mit "
+"dem HTML-Format verwendet werden"
 
-#: ../../source/cron_jobs.rst:813 ../../source/cron_jobs.rst:823
-#, fuzzy
+#: ../../source/cron_jobs.rst:1646
+msgid "--username Username to pass to the SMTP server for authentication"
+msgstr ""
+"--username Username, der an den SMTP-Server zur Authentifizierung "
+"durchgereicht wird"
+
+#: ../../source/cron_jobs.rst:1649
+msgid "--password Password to pass to the SMTP server for authentication"
+msgstr ""
+"--password Passwort, das an den SMTP-Server zur Authentifizierung "
+"durchgereicht wird"
+
+#: ../../source/cron_jobs.rst:1652
+msgid "--method The type of authentication, i.e. LOGIN, DIGEST-MD5, etc."
+msgstr ""
+"--method Die Art der verwendeten Authentifizierung, z.B. LOGIN, DIGEST-MD5, "
+"etc."
+
+#: ../../source/cron_jobs.rst:1655
+msgid "--to=s E-mail address to send report to"
+msgstr "--to=s E-Mail-Adresse, an die der Report gesendet werden soll"
+
+#: ../../source/cron_jobs.rst:1658
+msgid "--from=s E-mail address to send report from"
+msgstr "--from=s E-Mail-Adresse von welcher der Report gesendet werden soll"
+
+#: ../../source/cron_jobs.rst:1661
+msgid "--subject=s Subject for the e-mail"
+msgstr "--subject=s Betreff für die E-Mail"
+
+#: ../../source/cron_jobs.rst:1664
+msgid "--store-results Store the result of the report"
+msgstr "--store-results Speichert die Ergebnisse des Reports"
+
+#: ../../source/cron_jobs.rst:1667
+msgid "--csv-header Add column names as first line of csv output"
+msgstr ""
+"--csv-header Fügt die Spaltennamen als erste Zeile in die CSV-Ausgabe ein"
+
+#: ../../source/cron_jobs.rst:1670
+msgid "**ARGUMENTS**"
+msgstr "**ARGUMENTE**"
+
+#: ../../source/cron_jobs.rst:1672
 msgid ""
-"**Note** Relies on NorwegianPatronDBUsername and NorwegianPatronDBPassword "
-"system preferences"
+"reportID Report ID Number from saved_sql.id, multiple ID's may be specified"
 msgstr ""
-"Sie müssen die Systemparameter NorwegianPatronDBUsername und "
-"NorwegianPatronDBPassword ausfüllen, wenn Sie diese Funktion nutzen möchten."
+"reportID Reportidentnummer aus saved_sql.id, es können auch mehrere IDs "
+"angegeben werden"
 
-#: ../../source/cron_jobs.rst:817
-msgid "NL sync from Koha"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:819
-msgid "Script path: misc/cronjobs/nl-sync-from-koha.pl"
-msgstr ""
-
-#: ../../source/cron_jobs.rst:821
-#, fuzzy
-msgid ""
-"Does: sync patrons from Koha to the Norwegian national patron database (NL)"
-msgstr "Treffer in der norwegischen nationalen Benutzerdatenbank"
-
-#: ../../source/cron_jobs.rst:827
-#, fuzzy
+#: ../../source/cron_jobs.rst:1676
 msgid "Social data"
-msgstr "Quelle der Daten"
+msgstr "Babelthèque"
 
-#: ../../source/cron_jobs.rst:830
-#, fuzzy
+#: ../../source/cron_jobs.rst:1679
 msgid "Get report social data"
-msgstr "Geführter Report-Assistent"
+msgstr "Report für Soziale Daten"
 
-#: ../../source/cron_jobs.rst:832
+#: ../../source/cron_jobs.rst:1681
 msgid "Script path: misc/cronjobs/social_data/get\\_report\\_social\\_data.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/social_data/get\\_report\\_social\\_data.pl"
 
-#: ../../source/cron_jobs.rst:834
+#: ../../source/cron_jobs.rst:1683
 msgid "Does: downloads data from Babelthèque to add to OPAC records"
 msgstr ""
+"Zweck: Lädt die Daten von Babelthèque als Ergänzung zu den OPAC-Datensätzen"
 
-#: ../../source/cron_jobs.rst:839
-#, fuzzy
+#: ../../source/cron_jobs.rst:1688
 msgid "Update social data"
-msgstr "Datenbank updaten"
+msgstr "Babelthèque aktualisieren"
 
-#: ../../source/cron_jobs.rst:841
+#: ../../source/cron_jobs.rst:1690
 msgid "Script path: misc/cronjobs/social_data/update\\_social\\_data.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/social_data/update\\_social\\_data.pl"
 
-#: ../../source/cron_jobs.rst:843
+#: ../../source/cron_jobs.rst:1692
 msgid "Does: updates OPAC records with Babelthèque social data"
-msgstr ""
+msgstr "Zweck: Aktualisiert die Titelsätze mit Daten von Babelthèque"
 
-#: ../../source/cron_jobs.rst:846
-#, fuzzy
+#: ../../source/cron_jobs.rst:1697
+msgid "Daemons"
+msgstr "Daemons"
+
+#: ../../source/cron_jobs.rst:1699
+msgid ""
+"Daemons are continuously running tasks that help support Koha operation.  "
+"Your database and web-server are run as daemons. Newer versions of Koha "
+"start two different daemons for most koha instances:"
+msgstr ""
+"Daemons sind ständig laufende Tasks, welche den Betrieb von Koha "
+"unterstützen. Ihre Datenbank und der Webserver laufen als Daemons. Neuere "
+"Versionen von Koha starten zwei verschiedene Daemons für die Koha-Instanzen:"
+
+#: ../../source/cron_jobs.rst:1703
+msgid "zebra - this is the index server"
+msgstr "zebra - Dies ist Suchmaschinenserver"
+
+#: ../../source/cron_jobs.rst:1705
+msgid ""
+"koha-indexer - this daemon updates the index server with new and modified "
+"data (biblios and authorities)"
+msgstr ""
+"koha-indexer - dies ist der Daemon, der den Suchmaschinenindex mit neuen und "
+"geänderten Daten aktualisiert (Titel und Normdaten)"
+
+#: ../../source/cron_jobs.rst:1708
+msgid "These daemons are started by the script /etc/init.d/koha-common."
+msgstr ""
+"Diese Daemons werden durch das Skript etc/init.d/koha-common gestartet."
+
+#: ../../source/cron_jobs.rst:1713
+msgid "Zebra indexer daemon"
+msgstr "Daemon für den Zebra-Indexer"
+
+#: ../../source/cron_jobs.rst:1715
+msgid ""
+"Script path: /usr/sbin/koha-indexer (invoked from /etc/init.d/koha-common)"
+msgstr ""
+"Skriptpfad: /usr/sbin/koha-indexer (gestartet durch /etc/init.d/koha-common)"
+
+#: ../../source/cron_jobs.rst:1717
+msgid ""
+"The koha-indexer script invokes rebuild_zebra.pl in daemon mode. In this "
+"mode, the script will run continuously and check the database for new or "
+"modified data every 30 seconds.  New or modified records are then sent to "
+"Zebra for indexing, which only takes a second or so. The advantage of this "
+"approach is a search system which is much more responsive to changes, "
+"compared to the :ref:`cron job approach <cron-rebuild-index-label>`."
+msgstr ""
+"Das Skript koha-indexer ruft rebuild_zebra.pl als Daemon auf. In diesem "
+"Modus läuft das Skript kontinuierlich und prüft die Datenbank alle 30 "
+"Sekunden auf neue oder geänderte Daten. Neue oder geänderte Datensätze "
+"werden dann an Zebra für die Indexierung weitergegeben, was nur etwa eine "
+"Sekunde dauert. Der Vorteil dieser Vorgehensweise ist ein ein Suchsystem, "
+"das schneller auf Änderungen reagiert als mit :ref:`rebuild_zebra.pl als "
+"Cronjob<cron-rebuild-index-label>`."
+
+#: ../../source/cron_jobs.rst:1726
 msgid "Deprecated scripts"
-msgstr "Abonnement löschen"
+msgstr "Veraltete Skripte"
 
-#: ../../source/cron_jobs.rst:848
-#, fuzzy
+#: ../../source/cron_jobs.rst:1728
 msgid "These should not be run without modification:"
-msgstr "Es gibt keine zu bearbeitenden Änderungswünsche von Benutzern."
+msgstr "Diese sollten nicht ohne weitere Änderungen ausgeführt werden:"
 
-#: ../../source/cron_jobs.rst:850
+#: ../../source/cron_jobs.rst:1730
 msgid "Script path: misc/cronjobs/update\\_items.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/update\\_items.pl"
 
-#: ../../source/cron_jobs.rst:852
+#: ../../source/cron_jobs.rst:1732
 msgid "Script path:misc/cronjobs/smsoverdues.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/smsoverdues.pl"
 
-#: ../../source/cron_jobs.rst:854
+#: ../../source/cron_jobs.rst:1734
 msgid "Script path:misc/cronjobs/notifyMailsOp.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/notifyMailsOp.pl"
 
-#: ../../source/cron_jobs.rst:856
+#: ../../source/cron_jobs.rst:1736
 msgid "Script path:misc/cronjobs/reservefix.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/reservefix.pl"
 
-#: ../../source/cron_jobs.rst:858
+#: ../../source/cron_jobs.rst:1738
 msgid "Script path:misc/cronjobs/zebraqueue\\_start.pl"
-msgstr ""
+msgstr "Skriptpfad: misc/cronjobs/zebraqueue\\_start.pl"

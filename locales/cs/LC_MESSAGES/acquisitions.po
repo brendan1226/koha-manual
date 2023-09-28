@@ -3,160 +3,139 @@ msgid ""
 msgstr ""
 "Project-Id-Version: compendium-cs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:48-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2022-05-12 13:41+0000\n"
+"Last-Translator: m23 <black23@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: application/x-publican; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1652362901.645754\n"
 
-#: ../../source/acquisitions.rst:4
+#: ../../source/acquisitions.rst:6
 msgid "Acquisitions"
 msgstr "Akvizice"
 
-#: ../../source/acquisitions.rst:6
+#: ../../source/acquisitions.rst:8
+#, fuzzy
 msgid ""
-"The Koha Acquisitions module provides a way for the library to record orders "
+"Koha' Acquisitions module provides a way for the library to record orders "
 "placed with vendors and manage purchase budgets."
 msgstr ""
 "Modul Akvizice umožňuje vést záznamy o objednávkách a udržovat si přehled o "
 "čerpání rozpočtu."
 
-#: ../../source/acquisitions.rst:9
-#, fuzzy
+#: ../../source/acquisitions.rst:11
 msgid "*Get there:* More > Acquisitions"
-msgstr "*Naleznete zde:* Více > Seznamy"
-
-#: ../../source/acquisitions.rst:14
-msgid "Setup"
-msgstr "Nastavit"
+msgstr "*Naleznete zde:* Více > Akvizice"
 
 #: ../../source/acquisitions.rst:16
+#, fuzzy
+msgid "Setting up the acquisitions module"
+msgstr "Upozornění pro čtenáře: "
+
+#: ../../source/acquisitions.rst:18
+#, fuzzy
 msgid ""
-"Before using the Acquisitions Module you will want to make sure that you "
+"Before using the Acquisitions module you will want to make sure that you "
 "have completed all of the set up."
 msgstr ""
 "Dříve než použijete modul akvizice, ujistěte se, že máte provedena všechna "
 "nastavení. "
 
-#: ../../source/acquisitions.rst:19
+#: ../../source/acquisitions.rst:21
 msgid ""
-"First, set your :ref:`Acquisitions System Preferences <acquisitions-label>` "
-"and :ref:`Acquisitions Administration <acquisitions-label>` to match your "
-"library's workflow. Before setting your :ref:`EDI Accounts` and :ref:"
-"`Library EANs` you will need to have :ref:`entered your vendors <add-a-"
-"vendor-label>`."
+"First, set your :ref:`acquisitions system preferences <acquisitions-system-"
+"preferences-label>` and :ref:`acquisitions administration <acquisitions-"
+"module-label>` to match your library's workflow. Before setting your :ref:"
+"`EDI accounts<edi-accounts-label>` and :ref:`library EANs<library-eans-"
+"label>`, you will need to have :ref:`entered your vendors <add-a-vendor-"
+"label>`."
 msgstr ""
 
-#: ../../source/acquisitions.rst:25
+#: ../../source/acquisitions.rst:27
 msgid "On the main acquisitions page you will see your library's funds listed."
 msgstr "Na hlavní stránce akvizic uvidíte seznam fondů vaší knihovny."
 
-#: ../../source/acquisitions.rst:27
-#, fuzzy
-msgid "|image781|"
-msgstr "|image783|"
-
-#: ../../source/acquisitions.rst:29 ../../source/acquisitions.rst:238
-#: ../../source/acquisitions.rst:320 ../../source/acquisitions.rst:332
-#: ../../source/acquisitions.rst:438 ../../source/acquisitions.rst:474
-#: ../../source/acquisitions.rst:778 ../../source/acquisitions.rst:887
-#: ../../source/acquisitions.rst:902
-msgid "**Note**"
-msgstr "**Poznámka**"
+#: ../../source/acquisitions.rst:29 ../../source/acquisitions.rst:1728
+msgid "|acqfunds|"
+msgstr ""
 
 #: ../../source/acquisitions.rst:31
 msgid ""
-"If the total line is confusing for the funds you have set up you can hide it "
-"by adding"
+"Learn more in the :ref:`Budget/fund tracking<budget-fund-tracking-label>` "
+"section."
 msgstr ""
 
-#: ../../source/acquisitions.rst:38
-msgid "to the :ref:`IntranetUserCSS` preference."
-msgstr ""
-
-#: ../../source/acquisitions.rst:40
-msgid ""
-"To see all active funds you can click the checkbox next to 'Show active and "
-"inactive' above the funds table."
-msgstr ""
-
-#: ../../source/acquisitions.rst:43
-msgid ""
-"To see a history of all orders in a fund you can click on the linked amount "
-"and it will run a search for you."
-msgstr ""
-"Abyste viděli historii všech objednávek z fondu, můžete kliknout na částku a "
-"rozběhne se pro vás vyhledání"
-
-#: ../../source/acquisitions.rst:46
-#, fuzzy
-msgid "|image782|"
-msgstr "|image783|"
-
-#: ../../source/acquisitions.rst:48
-msgid "Learn more in the :ref:`Budget/Fund Tracking` section of this manual."
-msgstr ""
-
-#: ../../source/acquisitions.rst:54
+#: ../../source/acquisitions.rst:37
 msgid "Vendors"
 msgstr "Dodavetelé"
 
-#: ../../source/acquisitions.rst:56
+#: ../../source/acquisitions.rst:39
+#, fuzzy
 msgid ""
-"Before any orders can be places you must first enter at least one vendor."
+"Before any orders can be placed you must first enter at least one vendor."
 msgstr ""
-"Před tím, než pošlete objednávky, musíte nejprve zadat alespoň jednoho "
+"Předtím než začnete vytvářet objednávky, musíte vložit alespoň jednoho "
 "dodavatele."
 
-#: ../../source/acquisitions.rst:62
-msgid "Add a Vendor"
+#: ../../source/acquisitions.rst:44
+#, fuzzy
+msgid "Adding a vendor"
 msgstr "Přidat dodavatele"
 
-#: ../../source/acquisitions.rst:64
-msgid "To add a vendor click the 'New Vendor' button on the Acquisitions page"
+#: ../../source/acquisitions.rst:46
+#, fuzzy
+msgid ""
+"To add a vendor click the 'New vendor' button on the acquisitions module "
+"main page."
 msgstr ""
 "Chcete-li přidat dodavatele klikněte na tlačítko \"Nový dodavatel\" na "
 "akviziční stránce"
 
-#: ../../source/acquisitions.rst:66
-msgid "|image783|"
-msgstr "|image783|"
+#: ../../source/acquisitions.rst:49
+msgid "|newvendorbutton|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:68
-msgid "The vendor add form is broken into three pieces"
-msgstr "Formulář přidání dodavatele se skládá ze tří částí"
-
-#: ../../source/acquisitions.rst:70
-msgid "The first section is for basic information about the Vendor"
-msgstr "První sekce jsou základní informace o dodavateli"
-
-#: ../../source/acquisitions.rst:72
-msgid "|image784|"
-msgstr "|image784|"
-
-#: ../../source/acquisitions.rst:74
+#: ../../source/acquisitions.rst:51
 msgid ""
-"Of these fields, only the Vendor name is required, the rest of the "
+"The new vendor form is broken into three sections: company information, "
+"contacts and ordering information."
+msgstr ""
+
+#: ../../source/acquisitions.rst:54
+#, fuzzy
+msgid "Company information: basic information about the vendor"
+msgstr "První sekce je pro základní informace o dodavateli. "
+
+#: ../../source/acquisitions.rst:56
+msgid "|newvendor1|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:58
+#, fuzzy
+msgid ""
+"Of these fields, only the vendor name is required, the rest of the "
 "information should be added to help with generating claim letters and "
 "invoices"
 msgstr ""
 "Z těchto polí je povinné jen jméno dodavatele, zbytek informací by měl být "
 "přidán pro účely tvorby reklamací a faktur"
 
-#: ../../source/acquisitions.rst:78
-msgid ""
-"The second section is for information regarding your contact at the Vendor's "
-"office"
+#: ../../source/acquisitions.rst:62
+#, fuzzy
+msgid "Contacts: information regarding your contact(s) at the vendor's office"
 msgstr ""
 "Druhá sekce se týká informací ohledně vašich kontaktů na kancelář dodavatele "
 
-#: ../../source/acquisitions.rst:81
-msgid "|image785|"
-msgstr "|image785|"
+#: ../../source/acquisitions.rst:64
+msgid "|newvendor2|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:83
+#: ../../source/acquisitions.rst:66
 msgid ""
 "None of these fields are required, they should only be entered if you want "
 "to keep track of your contact's information within Koha"
@@ -164,37 +143,40 @@ msgstr ""
 "Žádné z těchto polí není povinné, musí být zadáno pouze, pokud chcete "
 "sledovat vaše kontaktní informace v rámci Koha"
 
-#: ../../source/acquisitions.rst:86
+#: ../../source/acquisitions.rst:69
 msgid ""
 "Primary acquisitions contact: check this box if this person is your primary "
 "contact regarding acquisitions from this vendor"
 msgstr ""
 
-#: ../../source/acquisitions.rst:88
+#: ../../source/acquisitions.rst:72
 msgid ""
 "Primary serials contact: check this box if this person is your primary "
 "contact regarding serial acquisitions from this vendor"
 msgstr ""
 
-#: ../../source/acquisitions.rst:90
+#: ../../source/acquisitions.rst:75
 msgid ""
 "Contact when ordering? check this box if you want to be able to send your "
-"orders by email directly to this person"
+"orders by email directly to this person (see the :ref:`editing baskets "
+"section below<edit-basket-label>`)"
 msgstr ""
 
-#: ../../source/acquisitions.rst:92
+#: ../../source/acquisitions.rst:79
 msgid ""
 "Contact about late orders? check this box if you want to be able to send "
-"your acquisitions claims by email directly to this person"
+"your :ref:`acquisitions claims<claims-and-late-orders-label>` by email "
+"directly to this person"
 msgstr ""
 
-#: ../../source/acquisitions.rst:94
+#: ../../source/acquisitions.rst:83
 msgid ""
 "Contact about late issues? check this box if you want to be able to send "
-"your serials claims by email directly to this person"
+"your :ref:`serials claims<claim-late-serials-label>` by email directly to "
+"this person"
 msgstr ""
 
-#: ../../source/acquisitions.rst:96
+#: ../../source/acquisitions.rst:87
 #, fuzzy
 msgid ""
 "You can add more than one contact per vendor by clicking on the 'Add another "
@@ -202,122 +184,222 @@ msgid ""
 msgstr ""
 "Můžete také anulovat import kliknutím na tlačítko \"Zpět import do katalogu\""
 
-#: ../../source/acquisitions.rst:98
-msgid "The final section is for billing information"
+#: ../../source/acquisitions.rst:90
+#, fuzzy
+msgid "Ordering information: general billing information"
 msgstr "Poslední sekce je pro zadání účetních informací"
 
-#: ../../source/acquisitions.rst:100
-#, fuzzy
-msgid "|image786|"
-msgstr "|image783|"
+#: ../../source/acquisitions.rst:92
+msgid "|newvendor3|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:102
+#: ../../source/acquisitions.rst:94
 msgid "To be able to order from a vendor you must make them 'Active'"
 msgstr "Abyste mohli objednávat od dodavatele, musíte ho aktivovat"
 
-#: ../../source/acquisitions.rst:104
-msgid "For List Prices and Invoice Prices choose the currency"
-msgstr "Zvolte měnu pro ceníky a ceny na fakturách"
+#: ../../source/acquisitions.rst:96
+#, fuzzy
+msgid "Choose the currency for list prices and invoice prices"
+msgstr "Poznamenejte zda váš ceník nebo faktury zahrnujíi daň"
 
-#: ../../source/acquisitions.rst:106
+#: ../../source/acquisitions.rst:100
 #, fuzzy
 msgid ""
-"Currencies are assigned in the :ref:`Currencies & Exchange Rates <currencies-"
-"and-exchange-rates-label>` admin area"
+"Currencies are set up in the :ref:`Currencies and exchange rates <currencies-"
+"and-exchange-rates-label>` administration section"
 msgstr "Měny jsou přiřazeny v administrativní sekci Měny a směnné kurzy."
 
-#: ../../source/acquisitions.rst:109
-msgid "If your library is charged tax mark your Tax Number as registered"
+#: ../../source/acquisitions.rst:104
+#, fuzzy
+msgid "If your library is charged tax, mark your tax number as registered"
 msgstr ""
 "Jestliže vaše knihovna odvádí daň, označte své daňové identifikační číslo "
 "jako registrované"
 
-#: ../../source/acquisitions.rst:111
-msgid "Note if you list prices and/or invoice prices include tax"
+#: ../../source/acquisitions.rst:106
+#, fuzzy
+msgid "Note if your list prices and invoice prices include tax"
 msgstr "Poznamenejte zda váš ceník nebo faktury zahrnujíi daň"
 
-#: ../../source/acquisitions.rst:113
+#: ../../source/acquisitions.rst:108
+msgid "Enter your tax rate if your library is charged taxes on orders"
+msgstr "Vložte sazbu daně, jestliže vaše knihovna odvádí daně z objednávek"
+
+#: ../../source/acquisitions.rst:112
+#, fuzzy
+msgid ""
+"Tax rates are set in the :ref:`TaxRates <TaxRates-label>` system preferences"
+msgstr ""
+"Pokud počítáte prodejní daň, vyberte ji z pole \"Daň ze zboží a služeb\""
+
+#: ../../source/acquisitions.rst:114
 msgid ""
 "If the vendor offers a consistent blank discount, enter that in the "
 "'Discount' field"
 msgstr "Pokud dodavatel nenabízí žádnou slevu, zadejte ji v poli \"Sleva\""
 
-#: ../../source/acquisitions.rst:116
-msgid "You can enter item specific discounts when placing an order"
+#: ../../source/acquisitions.rst:119
+#, fuzzy
+msgid ""
+"You can enter item specific discounts when :ref:`placing an order<accounting-"
+"details-orders-label>`"
 msgstr "Můžete zadat konkrétní slevy na jednotky při objednávce"
 
-#: ../../source/acquisitions.rst:118
-msgid "Enter your tax rate if your library is charged taxes on orders"
-msgstr "Vložte sazbu daně, jestliže vaše knihovna odvádí daně z objednávek"
-
-#: ../../source/acquisitions.rst:120
+#: ../../source/acquisitions.rst:122
+#, fuzzy
 msgid ""
-"If you know about how long it usually takes orders to arrive from this "
-"vendor you can enter a delivery time. This will allow Koha to estimate when "
-"orders will arrive at your library on the late orders report."
+"If you know how long it usually takes orders to arrive from this vendor you "
+"can enter a delivery time. This will allow Koha to estimate when orders will "
+"arrive at your library on the :ref:`late orders report<claims-and-late-"
+"orders-label>`."
 msgstr ""
 "Pokud víte, jak dlouho obvykle trvá než přijdou objednávky od tohoto "
 "dodavatele, můžete zadat dodací lhůty. To umožní Koha odhadnout, kdy "
 "objednávky dorazí do vaší knihovny ve zprávě o zpožděných dodávkách."
 
-#: ../../source/acquisitions.rst:125
+#: ../../source/acquisitions.rst:127
 msgid "Notes are for internal use"
 msgstr "Poznámky pro vnitřní potřebu"
 
-#: ../../source/acquisitions.rst:130
-msgid "View/Edit a Vendor"
+#: ../../source/acquisitions.rst:132
+#, fuzzy
+msgid "Searching for vendors"
+msgstr "Zobrazit košíky dodavatele %s"
+
+#: ../../source/acquisitions.rst:134
+msgid "Search for vendors either from the search bar at the top of the page"
+msgstr ""
+
+#: ../../source/acquisitions.rst:136 ../../source/acquisitions.rst:1255
+msgid "|vendorsearchbar|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:138
+#, fuzzy
+msgid "Or in the 'Manage orders' box on the main acquisitions page."
+msgstr ""
+"Chcete-li přidat dodavatele klikněte na tlačítko \"Nový dodavatel\" na "
+"akviziční stránce"
+
+#: ../../source/acquisitions.rst:140
+#, fuzzy
+msgid "|manageorders|"
+msgstr "Podání objednávky"
+
+#: ../../source/acquisitions.rst:142
+#, fuzzy
+msgid "You can search for any part of the vendor's name."
+msgstr ""
+"Pro vyhledání dodavatelů lze ve Vyhledávání dodavatelů zadat libovolnou část "
+"jména dodavatele."
+
+#: ../../source/acquisitions.rst:144 ../../source/acquisitions.rst:180
+#: ../../source/acquisitions.rst:196 ../../source/acquisitions.rst:1302
+msgid "|vendorsearch|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:148
+msgid "An empty search will return all vendors."
+msgstr ""
+
+#: ../../source/acquisitions.rst:150
+msgid ""
+"If you have a lot of vendors, you can use the dropdown menu to jump directly "
+"to a result."
+msgstr ""
+
+#: ../../source/acquisitions.rst:153
+msgid ""
+"By default, all vendors appear in the results, with inactive vendors in gray "
+"font and an '(inactive)' note next to their name. You can click on 'Show "
+"active vendors only' to hide inactive vendors."
+msgstr ""
+
+#: ../../source/acquisitions.rst:157
+msgid ""
+"In the results, you can see all the currently open baskets. You can click on "
+"'Show all baskets' to show closed baskets as well."
+msgstr ""
+
+#: ../../source/acquisitions.rst:160
+msgid "There are action buttons under each vendor:"
+msgstr ""
+
+#: ../../source/acquisitions.rst:162
+msgid ""
+"'New' can be used to :ref:`create a new basket<create-a-basket-label>`, or :"
+"ref:`add a new contract<add-a-contract-label>` to that vendor."
+msgstr ""
+
+#: ../../source/acquisitions.rst:165
+msgid ""
+"'Edit vendor' is used to :ref:`edit the vendor information<edit-vendor-"
+"label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:167
+msgid "'Receive shipments' will appear when a vendor has baskets with orders."
+msgstr ""
+
+#: ../../source/acquisitions.rst:169
+msgid "'Delete vendor' will appear when a vendor has no baskets."
+msgstr ""
+
+#: ../../source/acquisitions.rst:174
+#, fuzzy
+msgid "Viewing a vendor"
 msgstr "Zobrazit/Editovat dodavatele"
 
-#: ../../source/acquisitions.rst:132
+#: ../../source/acquisitions.rst:176
+#, fuzzy
 msgid ""
-"To view a vendor's information page you must search for the vendor from the "
-"Acquisitions home page. Your search can be for any part of the Vendor's name:"
+"To view a vendor's information page, :ref:`search for the vendor<vendor-"
+"search-label>` from the acquisitions home page."
 msgstr ""
 "Chcete-li zobrazit informační stránku dodavatele, musíte hledat dodavatele z "
 "domovské stránky akvizic. Vaše hledání může být pro jakoukoliv část názvu "
 "dodavatele:"
 
-#: ../../source/acquisitions.rst:136
+#: ../../source/acquisitions.rst:182
 #, fuzzy
-msgid "|image787|"
-msgstr "|image783|"
-
-#: ../../source/acquisitions.rst:138
-msgid ""
-"From the results, click on the name of the vendor you want to view or edit"
+msgid "From the results, click on the name of the vendor you want to view."
 msgstr ""
 "Z výsledků, klikněte na název dodavatele kterého chcete zobrazit nebo upravit"
 
-#: ../../source/acquisitions.rst:141
-#, fuzzy
-msgid "|image788|"
-msgstr "|image783|"
-
-#: ../../source/acquisitions.rst:143
-msgid "To make changes to the vendor, simply click the 'Edit vendor' button."
+#: ../../source/acquisitions.rst:184 ../../source/acquisitions.rst:200
+#: ../../source/acquisitions.rst:241 ../../source/acquisitions.rst:1216
+#: ../../source/acquisitions.rst:1298
+msgid "|vendorpage|"
 msgstr ""
-"Chcete-li provést změny dodavatele, jednoduše klikněte na tlačítko \"Upravit"
-"\"."
 
-#: ../../source/acquisitions.rst:145
+#: ../../source/acquisitions.rst:189
+msgid "Editing vendor information"
+msgstr ""
+
+#: ../../source/acquisitions.rst:191
 msgid ""
-"If the vendor has no baskets attached to it then a 'Delete vendor' button "
-"will also be visible and the vendor can be deleted. Otherwise you will see a "
-"'Receive shipment' button."
+"To make changes to a vendor :ref:`search for the vendor<vendor-search-"
+"label>` from the acquisitions home page."
 msgstr ""
-"Pokud dodavatel nemá k tomu připojené košíky, bude vidět tlačítko\"Odstranit"
-"\" pomocí kterého lze dodavatele vymazat."
 
-#: ../../source/acquisitions.rst:149
+#: ../../source/acquisitions.rst:194
 #, fuzzy
-msgid "|image789|"
-msgstr "|image783|"
+msgid "Click the 'Edit vendor' button on the results page"
+msgstr ""
+"Chcete-li přidat dodavatele klikněte na tlačítko \"Nový dodavatel\" na "
+"akviziční stránce"
 
-#: ../../source/acquisitions.rst:154
-msgid "Vendor Contracts"
+#: ../../source/acquisitions.rst:198
+#, fuzzy
+msgid "or on the vendor information page."
+msgstr "Objednávky mohou být přijaty z informačních stránek o dodavateli"
+
+#: ../../source/acquisitions.rst:205
+#, fuzzy
+msgid "Vendor contracts"
 msgstr "Smlouvy dodavatele"
 
-#: ../../source/acquisitions.rst:156
+#: ../../source/acquisitions.rst:207
 msgid ""
 "You can define contracts (with a start and end date) and attach them to a "
 "vendor. This is used so that at the end of the year you can see how much you "
@@ -329,41 +411,42 @@ msgstr ""
 "utratili na základě zvláštní smlouvy s dodavatelem. Na některých místech "
 "jsou smlouvy nastaveny s minimální a maximální roční částkou."
 
-#: ../../source/acquisitions.rst:164
-msgid "Add a Contract"
+#: ../../source/acquisitions.rst:215
+#, fuzzy
+msgid "Adding a contract"
 msgstr "Přidat smlouvu"
 
-#: ../../source/acquisitions.rst:166
+#: ../../source/acquisitions.rst:217
 msgid ""
-"At the top of a Vendor Information Page, you will see a 'New Contract' "
-"button."
+"You can add a contract to a vendor by :ref:`searching for the vendor<vendor-"
+"search-label>`, clicking the 'New' button and choosing the 'Contract' option."
 msgstr ""
-"Nahoře stránky s informacemi o dodavateli uvidíte tlačítko 'Nová smlouva'."
 
-#: ../../source/acquisitions.rst:169
-#, fuzzy
-msgid "|image790|"
-msgstr "|image490|"
+#: ../../source/acquisitions.rst:221
+msgid "|newcontractfromvendorresults|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:171
+#: ../../source/acquisitions.rst:223
+msgid ""
+"Alternatively, you can :ref:`access the vendor page<view-vendor-label>` and "
+"click 'New' and choose 'Contract' from there."
+msgstr ""
+
+#: ../../source/acquisitions.rst:226
+msgid "|newcontractfromvendorpage|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:228
 msgid ""
 "The contract form will ask for some very basic information about the contract"
 msgstr ""
 "Formulář pro zakázku se vás zeptá na některé základní informace o zakázce"
 
-#: ../../source/acquisitions.rst:174
-#, fuzzy
-msgid "|image791|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:231
+msgid "|newcontractform|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:176 ../../source/acquisitions.rst:309
-#: ../../source/acquisitions.rst:560 ../../source/acquisitions.rst:639
-#: ../../source/acquisitions.rst:658 ../../source/acquisitions.rst:671
-#: ../../source/acquisitions.rst:732 ../../source/acquisitions.rst:973
-msgid "**Important**"
-msgstr "**Důležité**"
-
-#: ../../source/acquisitions.rst:178
+#: ../../source/acquisitions.rst:235
 msgid ""
 "You cannot enter a contract retrospectively. The end date must not be before "
 "today's date."
@@ -371,121 +454,178 @@ msgstr ""
 "Důležité: Smlouvu nemůžete zadat zpětně. Datum ukončení nesmí být dřívější "
 "než dnešní."
 
-#: ../../source/acquisitions.rst:181
-msgid "Once the contract is saved it will appear below the vendor information."
-msgstr "Po uložení smlouvy se tato objeví pod informací o prodejci."
-
-#: ../../source/acquisitions.rst:183
-#, fuzzy
-msgid "|image792|"
-msgstr "|image726|"
-
-#: ../../source/acquisitions.rst:185
-msgid "It will also be an option when creating a basket"
-msgstr "Je tu také možnost při vytváření košíku"
-
-#: ../../source/acquisitions.rst:187
-#, fuzzy
-msgid "|image793|"
-msgstr "|image783|"
-
-#: ../../source/acquisitions.rst:192
-msgid "Managing Suggestions"
-msgstr "Správa návrhů"
-
-#: ../../source/acquisitions.rst:194
+#: ../../source/acquisitions.rst:238
 #, fuzzy
 msgid ""
-"Purchase suggestions can be generated in one of two ways. You can create "
-"suggestions via the staff client either for the library or :ref:`on the "
-"patron's behalf <purchase-suggestions-label>` from their record. Depending "
-"on your settings in the :ref:`suggestion` system preference, patrons may "
-"also be able to make purchase suggestions via the OPAC. When a suggestion is "
-"waiting for library review, it will appear on the Acquisitions home page "
-"next to the vendor search."
+"Once the contract is saved it will appear on the :ref:`vendor page<view-"
+"vendor-label>`."
+msgstr "Po uložení smlouvy se tato objeví pod informací o prodejci."
+
+#: ../../source/acquisitions.rst:243
+#, fuzzy
+msgid ""
+"It will also be an option when :ref:`creating a basket<create-a-basket-"
+"label>`."
+msgstr "Je tu také možnost při vytváření košíku"
+
+#: ../../source/acquisitions.rst:245 ../../source/acquisitions.rst:596
+msgid "|addbasket|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:250
+#, fuzzy
+msgid "Managing purchase suggestions"
+msgstr "Spravovat návrhy na nákup"
+
+#: ../../source/acquisitions.rst:252
+#, fuzzy
+msgid ""
+"You can create purchase suggestions via the staff interface either for the "
+"library or :ref:`on the patron's behalf <purchase-suggestions-label>` from "
+"their record. Depending on your settings in the :ref:`suggestion <suggestion-"
+"label>` system preference, patrons may also be able to :ref:`make purchase "
+"suggestions via the OPAC<purchase-suggestions-opac-label>`."
 msgstr ""
 "Záležející na tom, co jste nastavili v systémových předvolbách, čtenáři "
 "mohou dělat návrhy na nákupy přes OPAC. Pokud návrh čeká na vyhodnocení "
 "knihovny, objeví se na domovské stránce Akvizice, při vyhledávání dodavatelů."
 
-#: ../../source/acquisitions.rst:202
-#, fuzzy
-msgid "|image794|"
-msgstr "|image784|"
-
-#: ../../source/acquisitions.rst:204
+#: ../../source/acquisitions.rst:260
 msgid ""
-"It will also appear on the main staff dashboard under the module labels:"
+"You need to be logged in as a staff member with the suggestions\\_manage :"
+"ref:`acquisitions permission <patron-permissions-label>` in order to view "
+"and work with purchase suggestions."
+msgstr ""
+
+#: ../../source/acquisitions.rst:264
+msgid ""
+"If you have the suggestions\\_manage permission but not Acquisitions "
+"permissions you can access the suggestion management tool from Suggestions "
+"under the More menu in the header bar."
+msgstr ""
+
+#: ../../source/acquisitions.rst:268
+#, fuzzy
+msgid ""
+"When a suggestion is waiting for library review, it will appear on the "
+"Acquisitions home page next to the vendor search. The suggestions for the "
+"branch where you are logged in will be separated from the rest of the "
+"suggestions. Clicking the library name will take you to the suggestion "
+"management tool."
+msgstr ""
+"Záležející na tom, co jste nastavili v systémových předvolbách, čtenáři "
+"mohou dělat návrhy na nákupy přes OPAC. Pokud návrh čeká na vyhodnocení "
+"knihovny, objeví se na domovské stránce Akvizice, při vyhledávání dodavatelů."
+
+#: ../../source/acquisitions.rst:274
+msgid "|suggestionspendingacqhome|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:276
+#, fuzzy
+msgid ""
+"It will also appear on the main staff dashboard under the module labels."
 msgstr "Dále se objeví na hlavním panelu knihovníků v modulu štítky:"
 
-#: ../../source/acquisitions.rst:206
-#, fuzzy
-msgid "|image795|"
-msgstr "|image785|"
+#: ../../source/acquisitions.rst:278
+msgid "|suggestionspendingstaffhome|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:208
+#: ../../source/acquisitions.rst:280
+#, fuzzy
 msgid ""
-"Clicking 'Manage suggestions' will take you to the suggestion management "
-"tool. If there are no pending suggestions you can access the suggestion "
-"management tool by clicking the 'Manage suggestions' link on the menu on the "
-"left of the Acquisitions page."
+"If there are no pending suggestions you can access the suggestion management "
+"tool by going to the 'More' menu and choosing 'Suggestions' or by clicking "
+"the 'Manage suggestions' link on the menu on the left of the Acquisitions "
+"module home page."
 msgstr ""
 "Kliknutím na \"Správa návrhů\" se dostanete k nástroji pro správu návrhů. "
 "Pokud nejsou žádné nevyřízené návrhy, můžete se k nástroji pro správu návrhů "
 "dostat kliknutím na odkaz \"Spravovat návrhy\" v menu na levé straně stránky "
 "Akvizice."
 
-#: ../../source/acquisitions.rst:213
+#: ../../source/acquisitions.rst:285
+msgid "|suggestionmanagement|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:289
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: suggestions)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:293
+msgid ""
+"Your suggestions will be sorted into several tabs: Pending, Accepted, "
+"Checked, Ordered and Rejected."
+msgstr ""
+
+#: ../../source/acquisitions.rst:296
+msgid ""
+"Pending: A 'Pending' suggestion is one that is awaiting action from the "
+"library."
+msgstr ""
+
+#: ../../source/acquisitions.rst:299
+msgid ""
+"Accepted: An 'Accepted' suggestion is one that you have marked as 'Accepted' "
+"using the form below the suggestions."
+msgstr ""
+
+#: ../../source/acquisitions.rst:302
+msgid ""
+"Checked: A 'Checked' suggestion is one that has been marked as 'Checked' "
+"using the form below the suggestions."
+msgstr ""
+
+#: ../../source/acquisitions.rst:305
+msgid ""
+"Ordered: An 'Ordered' suggestion is one that has been ordered using the :ref:"
+"`From a purchase suggestion <order-from-purchase-suggestion-label>` link in "
+"an order basket."
+msgstr ""
+
+#: ../../source/acquisitions.rst:309
+msgid ""
+"Rejected: A 'Rejected' suggestion is one that you have marked as 'Rejected' "
+"using the form below the list of suggestions."
+msgstr ""
+
+#: ../../source/acquisitions.rst:314 ../../source/acquisitions.rst:362
+msgid ""
+"If your workflow requires more statuses for suggestion management, you can "
+"add more using the SUGGEST\\_STATUS :ref:`authorized values category "
+"<existing-values-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:318
+msgid ""
+"Each suggestion will show the name of the staff member who managed the "
+"suggestion as well as the date when it was managed."
+msgstr ""
+
+#: ../../source/acquisitions.rst:321
+msgid ""
+"Accepted and rejected suggestions will show the reason for accepting or "
+"rejecting it under 'Status'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:324
 #, fuzzy
-msgid "|image796|"
-msgstr "|image726|"
-
-#: ../../source/acquisitions.rst:215
 msgid ""
-"Your suggestions will be sorted into several tabs: Accepted, Pending, "
-"Checked, Ordered and/or Rejected. Each accepted or rejected suggestion will "
-"show the name of the librarian who managed the suggestion and the reason "
-"they gave for accepting or rejecting it (found under 'Status')."
-msgstr ""
-"Vaše podněty budou rozděleny do několika záložek: Přijato, Zpracovává se, "
-"Kontrolováno, Objednané a/nebo Zamítnuté. Každý přijatý nebo odmítnutý návrh "
-"bude zobrazovat jméno knihovníka, který návrh posuzoval a důvod proč dal "
-"přijetí nebo odmítnutí. (naleznete pod \"Status\")."
-
-#: ../../source/acquisitions.rst:220
-msgid ""
-"An 'Accepted' suggestion is one that you have marked as 'Accepted' using the "
-"form below the suggestions. A 'Pending' suggestion is one that is awaiting "
-"action from the library. A 'Checked' suggestion is one that has been marked "
-"as 'Checked' using the form before the suggestions. An 'Ordered' suggestion "
-"is on that has been ordered using the '`From a purchase suggestion "
-"<#orderfromsuggestion>`__' link in your basket. A 'Rejected' suggestion is "
-"one that you have marked at 'Rejected' using the form below the list of "
-"suggestions."
-msgstr ""
-"\"Přijatý\" návrh je ten, který jste označili jako \"Přijatý\" pomocí "
-"formuláře pod návrhy. \"Nevyřízený\" návrh je ten, který čeká na akci z "
-"knihovny. \"Kontrolováno\" je návrh, který byl označen jako \"Kontrolováno\" "
-"prostřednictvím formuláře před návrhy.\"Objednáno\" je návrh, který byl "
-"objednán  odkazem \"` Podle návrhu na zakoupení  <#orderfromsuggestion>`__"
-"\"  ve vašem  košíku. \"Zamítnuto\" je návrh, který jste označili za "
-"\"Zamítnuto\" pomocí formuláře uvedeného  pod seznamem návrhů."
-
-#: ../../source/acquisitions.rst:229
-msgid ""
-"For libraries with lots of suggestions, there are filters on the left hand "
+"For libraries with a lot of suggestions, there are filters on the left hand "
 "side of the Manage Suggestions page to assist in limiting the number of "
 "titles displayed on the screen."
 msgstr ""
 "Pro knihovny s množstvím návrhů, jsou filtry na levé straně stránky "
 "\"Spravovat návrhy\", které pomáhají při omezování počtu titulů na obrazovce."
 
-#: ../../source/acquisitions.rst:233
-#, fuzzy
-msgid "|image797|"
-msgstr "|image727|"
+#: ../../source/acquisitions.rst:328
+msgid "|suggestionsfilters|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:235
+#: ../../source/acquisitions.rst:330
 msgid ""
 "Clicking on the blue headings will expand the filtering options and clicking "
 "'[clear]' will clear all filters and show all suggestions."
@@ -493,68 +633,222 @@ msgstr ""
 "Kliknutím na modré záhlaví se rozšíří možnosti filtrování a kliknutím na "
 "'[vymazat]' se vymažou všechny filtry a zobrazí všechny návrhy."
 
-#: ../../source/acquisitions.rst:240
+#: ../../source/acquisitions.rst:335
+#, fuzzy
 msgid ""
 "The suggestions page will automatically be limited to suggestions for your "
-"library. To see information for all (or any other) libraries click on the "
-"'Acquisition information' filter and change the library."
+"library. To see information for all (or any other) libraries change the "
+"library in the 'Viewing suggestions for library' dropdown menu."
 msgstr ""
 "Stránka Podněty bude automaticky omezen na podněty pro vaší knihovnu. Chcete-"
 "li zobrazit informace pro všechny (nebo nějakou jinou) knihovny, klikněte na "
 "filtr \"Akviziční informace\" a změňte knihovnu."
 
-#: ../../source/acquisitions.rst:245
-#, fuzzy
-msgid "|image798|"
-msgstr "|image728|"
+#: ../../source/acquisitions.rst:340
+msgid "|suggestbranchfilter|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:247
+#: ../../source/acquisitions.rst:345
+#, fuzzy
+msgid "Approving or rejecting purchase suggestions"
+msgstr "Spravovat návrhy na nákup"
+
+#: ../../source/acquisitions.rst:347
+#, fuzzy
 msgid ""
-"When reviewing 'Pending' suggestions you can choose to check the box next to "
-"the item(s) you want to approve/reject and then choose the status and reason "
-"for your selection. You can also choose to completely delete the suggestion "
-"by checking the 'Delete selected' box."
+"When changing the status of a purchase suggestion (pending, accepted, "
+"rejected, checked, or ordered), the suggestion will be moved to the matching "
+"tab. The status will also be updated on the :ref:`patron's account in the "
+"OPAC<your-purchase-suggestions-label>` and an :ref:`email notice <notices-"
+"and-slips-label>` will be sent to the patron using the template that matches "
+"the status you have chosen."
+msgstr ""
+"Hned po kliknutí na 'Potvrdit', návrh se přenese do odpovídající tabulky. Na "
+"čtenářově účtu v OPAC se aktualizuje stav a bude mu odeslán e-mail užívající "
+"šablonu, která odpovídá vámi vybranému stavu."
+
+#: ../../source/acquisitions.rst:354
+#, fuzzy
+msgid ""
+"When reviewing 'Pending' suggestions check the boxes next to the purchase "
+"suggestions you want to approve or reject and then choose the status and "
+"reason for your selection in the 'Change selected suggestions' section below."
 msgstr ""
 "Při posuzování \"visících\" (nevyřízených) návrhů, můžete si vybrat "
 "zaškrtnutím políčka vedle výtisku, které chcete schválit/zamítnout a pak "
 "vybrat stav a důvod výběru. Můžete také zvolit úplné odstranění návrhu "
 "zaškrtnutím políčka \"Odstranit vybrané\"."
 
-#: ../../source/acquisitions.rst:252
-#, fuzzy
-msgid "|image799|"
-msgstr "|image879|"
+#: ../../source/acquisitions.rst:358
+msgid "|suggestionschangestatus|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:254
+#: ../../source/acquisitions.rst:366
+#, fuzzy
 msgid ""
-"Another option for libraries with long lists of suggestions is to approve or "
-"reject suggestions one by one by clicking on the title of the suggestion to "
-"open a summary of the suggestion, including information if the item was "
-"purchased."
+"Reasons for accepting and rejecting suggestions are defined by the SUGGEST :"
+"ref:`authorized value category <existing-values-label>`."
+msgstr ""
+"Důvody pro přijetí a/nebo odmítnutí návrhů jsou definovány v autorizované "
+"hodnotě ` SUGGEST  <#suggestauthorized>`__."
+
+#: ../../source/acquisitions.rst:369
+msgid "|suggestionsreasons|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:371
+#, fuzzy
+msgid ""
+"If you choose 'Others...' as your reason, you will be prompted to enter your "
+"reason in a text box. Clicking 'Cancel' to the right of the box will bring "
+"back the pull down menu with authorized reasons."
+msgstr ""
+"Pokud zvolíte \"Ostatní ...\" z vlastního uvážení, budete vyzváni k zadání "
+"důvodu v textovém poli. Kliknutím na 'Zrušit' napravo od pole vás přenese "
+"zpět k roletovému menu s oprávněnými důvody."
+
+#: ../../source/acquisitions.rst:375
+msgid "|suggestionsreasonsother|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:377
+#, fuzzy
+msgid ""
+"It is also possible to approve or reject suggestions one by one by clicking "
+"on the title of the suggestion to open a summary of the suggestion."
 msgstr ""
 "Další možností pro knihovny s dlouhými seznamy návrhů je schválit nebo "
 "odmítnout návrhy jeden za druhým kliknutím na titul návrhu, čímž se otevře "
 "souhrn návrhu spolu s informací, jestli byla jednotka zakoupena."
 
-#: ../../source/acquisitions.rst:259
-#, fuzzy
-msgid "|image800|"
-msgstr "|image870|"
+#: ../../source/acquisitions.rst:380 ../../source/acquisitions.rst:452
+#: ../../source/acquisitions.rst:552
+msgid "|suggestiondetails|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:261
+#: ../../source/acquisitions.rst:382
+#, fuzzy
 msgid ""
-"Clicking 'edit' to the right of the suggested title or at the to pof the "
-"suggestion detail page will open a suggestion editing page."
+"Click 'edit' at the top of the suggestion detail page to open the suggestion "
+"editing page."
 msgstr ""
 "Kliknutím na tlačítko 'Editace' vpravo od navrhovaného titulu se otevře "
 "editační stránka návrhu."
 
-#: ../../source/acquisitions.rst:264
-#, fuzzy
-msgid "|image801|"
-msgstr "|image870|"
+#: ../../source/acquisitions.rst:385 ../../source/acquisitions.rst:457
+msgid "|suggestiondetailsedit|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:266
+#: ../../source/acquisitions.rst:387
+msgid ""
+"From there, change the status in the 'Suggestion management' section and "
+"click 'Save'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:390
+msgid ""
+"A suggestion's status change will trigger a notice to be sent to the patron "
+"who made the suggestion. The notices can be edited in the :ref:`Notices & "
+"slips tool <notices-and-slips-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:394
+msgid "The 'Accepted' status will trigger the ACCEPTED notice"
+msgstr ""
+
+#: ../../source/acquisitions.rst:396
+msgid "The 'Rejected' status will trigger the REJECTED notice"
+msgstr ""
+
+#: ../../source/acquisitions.rst:398
+msgid "The 'Ordered' status will trigger the ORDERED notice"
+msgstr ""
+
+#: ../../source/acquisitions.rst:402
+msgid ""
+"The 'Ordered' status will automatically be set when :ref:`ordering from a "
+"suggestion<order-from-purchase-suggestion-label>` and the corresponding "
+"notice will also be sent at that time."
+msgstr ""
+
+#: ../../source/acquisitions.rst:406
+msgid ""
+"Change to this status manually only if you don't use the acquisitions module "
+"to enter your orders."
+msgstr ""
+
+#: ../../source/acquisitions.rst:411
+msgid ""
+"If you add custom statuses in the SUGGEST\\_STATUS :ref:`authorized "
+"values<existing-values-label>`, you can :ref:`add corresponding "
+"notices<adding-notices-and-slips-label>` with the same names, taking care to "
+"choose the 'Suggestions' module when creating the new notices."
+msgstr ""
+
+#: ../../source/acquisitions.rst:420
+#, fuzzy
+msgid "Editing purchase suggestions"
+msgstr "Spravovat návrhy na nákup"
+
+#: ../../source/acquisitions.rst:422
+msgid ""
+"Other than changing the status to accept or reject the purchase suggestions, "
+"you can also change various attributes while managing the suggestions."
+msgstr ""
+
+#: ../../source/acquisitions.rst:425
+msgid ""
+"Edits can be done in a batch by selecting the suggestions and choosing the "
+"new values in the 'Change selected suggestions' section at the bottom of the "
+"page."
+msgstr ""
+
+#: ../../source/acquisitions.rst:429
+msgid ""
+"You can change the item type of the suggestions by selecting them and "
+"choosing the new item type in the 'Update item types with' drop down menu."
+msgstr ""
+
+#: ../../source/acquisitions.rst:432
+msgid "|suggestionschangeitype|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:436
+msgid ""
+"The item types in this list are populated by the SUGGEST\\_FORMAT :ref:"
+"`authorized value category<existing-values-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:439
+msgid ""
+"You can also change the manager of the selected suggestions by clicking the "
+"'Select manager' link and searching your user database. The new manager will "
+"receive the :ref:`NOTIFY\\_MANAGER notice<existing-notices-and-slips-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:445
+msgid ""
+"Only users who have the 'superlibrarian' or the 'suggestions\\_manage' "
+"permission will show in the results."
+msgstr ""
+
+#: ../../source/acquisitions.rst:448
+msgid ""
+"It is also possible to edit suggestions one by one by clicking on the 'Edit' "
+"button to the right of the suggestion or by clicking on the title of the "
+"suggestion."
+msgstr ""
+
+#: ../../source/acquisitions.rst:454
+#, fuzzy
+msgid ""
+"Clicking 'edit' at the top of the suggestion detail page will open a "
+"suggestion editing page."
+msgstr ""
+"Kliknutím na tlačítko 'Editace' vpravo od navrhovaného titulu se otevře "
+"editační stránka návrhu."
+
+#: ../../source/acquisitions.rst:459
 msgid ""
 "From this form you can make edits to the suggestion (adding more details or "
 "updating incorrect information provided by the patron). You can also choose "
@@ -564,158 +858,253 @@ msgstr ""
 "chybné informace poskytnuté čtenářem). Můžete také jednotlivé návrhy "
 "přijímat a odmítat."
 
-#: ../../source/acquisitions.rst:270
+#: ../../source/acquisitions.rst:463
 msgid ""
-"Choosing to mark a request as 'Pending' will move the request back to the "
+"In the 'Bibliographic information' section, you can add missing information, "
+"such as the ISBN, publisher, etc. or correct wrong information provided by "
+"the patron."
+msgstr ""
+
+#: ../../source/acquisitions.rst:467
+msgid ""
+"This information will be used to create a bibliographic record should you :"
+"ref:`order this title from the suggestion<order-from-purchase-suggestion-"
+"label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:470
+msgid ""
+"In the 'Suggestion management' section, you can edit the status, add a "
+"reason for accepting or rejecting the suggestion, or adjust the dates if "
+"needed."
+msgstr ""
+
+#: ../../source/acquisitions.rst:474
+#, fuzzy
+msgid ""
+"Choosing to mark a suggestion as 'Pending' will move it back to the "
 "'Pending' tab."
 msgstr ""
 "Zvolení označení požadavku jako 'Nevyřízený' přesune požadavek zpět do "
 "záložky 'Nevyřízené'."
 
-#: ../../source/acquisitions.rst:273
+#: ../../source/acquisitions.rst:477
 msgid ""
-"Reasons for accepting and rejecting suggestions are defined by the `SUGGEST "
-"<#suggestauthorized>`__ authorized value."
+"The 'Notify manager' checkbox can be used to send a notice to the staff "
+"member who previously managed the suggestion to inform them the suggestion "
+"was modified. The notice sent is :ref:`NOTIFY\\_MANAGER notice<existing-"
+"notices-and-slips-label>`."
 msgstr ""
-"Důvody pro přijetí a/nebo odmítnutí návrhů jsou definovány v autorizované "
-"hodnotě ` SUGGEST  <#suggestauthorized>`__."
 
-#: ../../source/acquisitions.rst:276
-#, fuzzy
-msgid "|image802|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:278
+#: ../../source/acquisitions.rst:482
 msgid ""
-"If you choose 'Others...' as your reason you will be prompted to enter your "
-"reason in a text box. Clicking 'Cancel' to the right of the box will bring "
-"back the pull down menu with authorized reasons."
-msgstr ""
-"Pokud zvolíte \"Ostatní ...\" z vlastního uvážení, budete vyzváni k zadání "
-"důvodu v textovém poli. Kliknutím na 'Zrušit' napravo od pole vás přenese "
-"zpět k roletovému menu s oprávněnými důvody."
-
-#: ../../source/acquisitions.rst:282
-#, fuzzy
-msgid "|image803|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:284
-msgid "You can also assign this suggestion to a fund."
+"In the 'Acquisitions information' section, you can edit the fund, price, "
+"currency, etc."
 msgstr ""
 
-#: ../../source/acquisitions.rst:286
-#, fuzzy
-msgid "|image1280|"
-msgstr "|image1218|"
-
-#: ../../source/acquisitions.rst:288
+#: ../../source/acquisitions.rst:485
 msgid ""
-"This edit can trigger a notice (defined in the :ref:`Notices & Slips "
-"<notices-&-slips-label>` tool with the `TO\\_PROCESS <#toprocessnotice>`__ "
-"notice) to the fund owner that there is a suggestion ready for them to "
-"manage if you have turned on the :ref:`cron job to generate these notices "
-"<email-suggestions-to-process-label>`."
+"Assigning the suggestion to a fund will trigger a notice to be sent to the "
+"fund owner to inform them that there is a suggestion ready for them to "
+"manage."
 msgstr ""
 
-#: ../../source/acquisitions.rst:294
-#, fuzzy
+#: ../../source/acquisitions.rst:489
 msgid ""
-"Once you have clicked 'Submit' the suggestion will be moved to the matching "
-"tab. The status will also be updated on the patron's account in the OPAC and "
-"an :ref:`email notice <notices-&-slips-label>` will be sent to the patron "
-"using the template that matches the status you have chosen."
+"The :ref:`notice\\_unprocessed\\_suggestions.pl cronjob<cron-email-"
+"suggestions-to-process-label>` is necessary to generate these notices."
 msgstr ""
-"Hned po kliknutí na 'Potvrdit', návrh se přenese do odpovídající tabulky. Na "
-"čtenářově účtu v OPAC se aktualizuje stav a bude mu odeslán e-mail užívající "
-"šablonu, která odpovídá vámi vybranému stavu."
 
-#: ../../source/acquisitions.rst:299
+#: ../../source/acquisitions.rst:492
+msgid ""
+"The notice used is :ref:`TO\\_PROCESS<existing-notices-and-slips-label>`, it "
+"can be edited in the :ref:`Notices & slips tool<notices-and-slips-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:498
 #, fuzzy
-msgid "|image804|"
-msgstr "|image870|"
+msgid "Archiving purchase suggestions"
+msgstr "Spravovat návrhy na nákup"
 
-#: ../../source/acquisitions.rst:304
-msgid "Placing Orders"
+#: ../../source/acquisitions.rst:500
+msgid ""
+"Once the suggestion has completed the acquisitions process, it is possible "
+"to archive them. If you have a lot of suggestions, and the page takes a long "
+"time to load, archiving old suggestions will improve the performance."
+msgstr ""
+
+#: ../../source/acquisitions.rst:504
+msgid ""
+"Select the suggestions you want to archive and click the 'Archive' button in "
+"the 'Archive selected' box."
+msgstr ""
+
+#: ../../source/acquisitions.rst:507
+msgid "|suggestionsarchiveselected|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:509
+msgid ""
+"You can also archive the purchase suggestion by clicking the small arrow "
+"next to the 'Edit' button and choosing 'Archive'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:512
+#, fuzzy
+msgid "|suggestionsarchive|"
+msgstr "Vyhledávání akvizic"
+
+#: ../../source/acquisitions.rst:514
+msgid ""
+"Archived suggestions will disappear from the list, but they can be viewed by "
+"checking the 'Include archived' checkbox in the 'Suggestion information' "
+"filters."
+msgstr ""
+
+#: ../../source/acquisitions.rst:518
+msgid "|suggestionsfiltersinformation|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:520
+msgid ""
+"Archived suggestions will have a the mention 'Archived' under the title "
+"information when they are viewed."
+msgstr ""
+
+#: ../../source/acquisitions.rst:523
+msgid "|suggestionsarchived|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:527
+msgid ""
+"Archived suggestions will disappear from the :ref:`'Your purchase "
+"suggestions' section of the patron's file on the OPAC<your-purchase-"
+"suggestions-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:533
+#, fuzzy
+msgid "Deleting purchase suggestions"
+msgstr "Spravovat návrhy na nákup"
+
+#: ../../source/acquisitions.rst:535
+msgid ""
+"Once you no longer need the purchase suggestions, you can completely delete "
+"them from the system."
+msgstr ""
+
+#: ../../source/acquisitions.rst:538
+msgid ""
+"To delete purchase suggestions in batch, select the suggestions you want to "
+"delete completely and click the 'Delete' button in the the 'Delete selected' "
+"box."
+msgstr ""
+
+#: ../../source/acquisitions.rst:541
+msgid "|suggestionsdeleteselected|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:543
+msgid ""
+"You can also delete a purchase suggestion by clicking the small arrow next "
+"to the 'Edit' button and choosing 'Delete'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:546
+msgid "|suggestionsdelete|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:548
+msgid ""
+"It is also possible to delete purchase suggestions by clicking on the title "
+"of the suggestion to access the suggestion detail page and clicking the "
+"'Delete' button from there."
+msgstr ""
+
+#: ../../source/acquisitions.rst:554
+msgid ""
+"Old purchase suggestions can be automatically deleted using the :ref:`purge"
+"\\_suggestions.pl cronjob<cron-clean-up-old-suggestions-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:560
+#, fuzzy
+msgid "Placing orders"
 msgstr "Podání objednávky"
 
-#: ../../source/acquisitions.rst:306
+#: ../../source/acquisitions.rst:562
+#, fuzzy
 msgid ""
-"To place an order you must first search for the vendor or bookseller you "
-"want to send the order to."
+"To place an order you must first :ref:`search for the vendor or bookseller "
+"<vendor-search-label>` and :ref:`create a basket<create-a-basket-label>`."
 msgstr ""
 "K podání objednávky musíte nejprve vyhledat dodavatele nebo knihkupce "
 "kterému chcete poslat objednávku "
 
-#: ../../source/acquisitions.rst:311
+#: ../../source/acquisitions.rst:568
 msgid ""
 "If you are planning on using EDIFACT to submit your order you will need to "
-"first set up your library's :ref:`EDI Accounts` and :ref:`EANs <library-eans-"
-"label>`."
+"first set up your library's :ref:`EDI accounts<edi-accounts-label>` and :ref:"
+"`EANs <library-eans-label>`."
 msgstr ""
 
-#: ../../source/acquisitions.rst:318
-msgid "Create a basket"
+#: ../../source/acquisitions.rst:575
+#, fuzzy
+msgid "Creating a basket"
 msgstr "Vytvořit košík"
 
-#: ../../source/acquisitions.rst:322
+#: ../../source/acquisitions.rst:579
 msgid ""
 "If you're using EDI for ordering you will want to download your order record "
 "from your vendor before starting the process in Koha."
 msgstr ""
 
-#: ../../source/acquisitions.rst:325
+#: ../../source/acquisitions.rst:582
 msgid ""
-"To create a basket you must first search for the vendor you're ordering from:"
+"To create a basket you must first :ref:`search for the vendor<vendor-search-"
+"label>` you're ordering from. From the vendor search results, click the "
+"'New' button and choose 'Basket'."
 msgstr ""
-"K vytvoření košíku musíte napřed vyhledat dodavatele od kterého objednáváte:"
 
-#: ../../source/acquisitions.rst:328
+#: ../../source/acquisitions.rst:586
+msgid "|newbasketfromvendorresults|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:588
+msgid ""
+"Alternatively, you can click on the vendor's name to access the vendor page "
+"and click 'New' and choose 'Basket' from there."
+msgstr ""
+
+#: ../../source/acquisitions.rst:591
+msgid "|newbasketfromvendorpage|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:593
 #, fuzzy
-msgid "|image805|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:330
-msgid "And click the 'New basket' button to the right of the vendor name."
-msgstr ""
-"Přidání jména na seznam provedete kliknutím na tlačítko 'Přidat čtanáře', "
-"které je vpravo vedle názvu seznamu."
-
-#: ../../source/acquisitions.rst:334
 msgid ""
-"You can also add to an existing basket by clicking the 'Add to basket' link "
-"to the far right of each basket's information in the results table."
-msgstr ""
-
-#: ../../source/acquisitions.rst:338
-msgid ""
-"After clicking 'New basket' you will be asked to enter some information "
-"about the order:"
+"After clicking 'New' and 'Basket' you will be asked to enter some "
+"information about the order basket:"
 msgstr ""
 "Formulář pro zakázku se vás zeptá na některé základní informace o zakázce"
 
-#: ../../source/acquisitions.rst:341
+#: ../../source/acquisitions.rst:598
 #, fuzzy
-msgid "|image806|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:343
-msgid ""
-"When adding a basket you want to give it a name that will help you identify "
-"it later"
+msgid "Give the basket a name that will help you identify it later"
 msgstr ""
 "Při přidávání košíku dejte mu jméno, které vám ho pomůže později "
 "identifikovat"
 
-#: ../../source/acquisitions.rst:346
+#: ../../source/acquisitions.rst:600
+#, fuzzy
 msgid ""
-"Enter in the Billing Place and Delivery Place (this will default the library "
+"Enter in the billing place and delivery place (this will default the library "
 "you're logged in at)"
 msgstr ""
 "Vyplňte Fakturační místo a Místo doručení (přednastavena je knihovna, ve "
 "které jste přihlášení)"
 
-#: ../../source/acquisitions.rst:349
+#: ../../source/acquisitions.rst:603
 msgid ""
 "If you would like to change the vendor you're ordering from you can use the "
 "Vendor pull down menu"
@@ -723,49 +1112,83 @@ msgstr ""
 "Pokud byste chtěli změnit dodavatele od kterého objedáváte, můžete použít "
 "rozbalovací nabídky \"Dodvatelé\""
 
-#: ../../source/acquisitions.rst:352
+#: ../../source/acquisitions.rst:606
 msgid "The notes fields are optional and can contain any type of information"
 msgstr "Poznámková pole jsou nepovinná a mohou obsahovat jakékoliv informace."
 
-#: ../../source/acquisitions.rst:354
-msgid ""
-"If you're ordering standing items (items which arrive regularly) then you "
-"will want to check the 'Orders are standing' box for this basket"
-msgstr ""
-
-#: ../../source/acquisitions.rst:357
+#: ../../source/acquisitions.rst:608
 #, fuzzy
 msgid ""
 "If you have :ref:`added contracts <add-a-contract-label>` to the vendor "
-"you're ordering from, you will also have an option to choose which contract "
+"you're ordering from, you will have an option to choose which contract "
 "you're ordering these items under."
 msgstr ""
 "Pokud jste připojili smlouvy k dodavateli od kterého objednáváte, budete mít "
 "také možnost si vybrat smlouvu, pod kterou objednáváte tyto výtisky."
 
-#: ../../source/acquisitions.rst:361
-#, fuzzy
-msgid "|image807|"
-msgstr "|image870|"
+#: ../../source/acquisitions.rst:612
+msgid ""
+"If you're ordering standing items (items which arrive regularly), check the "
+"'Orders are standing' box for this basket."
+msgstr ""
 
-#: ../../source/acquisitions.rst:363
-msgid "When finished, click 'Save'"
+#: ../../source/acquisitions.rst:615
+msgid "Note that one basket cannot contain both firm and standing orders."
+msgstr ""
+
+#: ../../source/acquisitions.rst:617
+msgid ""
+"You can choose to create items either upon placing the order, upon receiving "
+"the order, or upon cataloging the item. If you choose an option other than "
+"the default, it will apply only to this basket. The default is set by the :"
+"ref:`AcqCreateItem <acqcreateitem-label>` system preference."
+msgstr ""
+
+#: ../../source/acquisitions.rst:623
+#, fuzzy
+msgid "When finished, click 'Save'."
 msgstr "Když jste hotovi, klikněte na \"Uložit\""
 
-#: ../../source/acquisitions.rst:365
-#, fuzzy
-msgid "|image808|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:625 ../../source/acquisitions.rst:634
+msgid "|basketempty|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:367
+#: ../../source/acquisitions.rst:630
+msgid "Adding materials to the basket"
+msgstr ""
+
+#: ../../source/acquisitions.rst:632
+#, fuzzy
 msgid ""
-"Once your basket is created you are presented with several options for "
-"adding items to the order."
+"Once your basket is created, click on 'Add to basket' from the basket page."
 msgstr ""
 "Pokud je váš košík vytvořen, bude seznámeni s několika možnostmi pro "
 "přidávání položek do objednávky."
 
-#: ../../source/acquisitions.rst:370
+#: ../../source/acquisitions.rst:636
+msgid ""
+"To add to an existing basket click 'Add to basket' to the right of an "
+"existing basket."
+msgstr ""
+
+#: ../../source/acquisitions.rst:639 ../../source/acquisitions.rst:1420
+msgid "|showactivebaskets|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:641
+msgid "Several options for adding items to the order will be presented."
+msgstr ""
+
+#: ../../source/acquisitions.rst:643
+msgid "|addtobasketoptions|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:648
+#, fuzzy
+msgid "Order from an existing record"
+msgstr "Objednat z existujícího záznamu"
+
+#: ../../source/acquisitions.rst:650
 msgid ""
 "If you are ordering another copy of an existing item, you can simply search "
 "for the record in your system."
@@ -773,23 +1196,39 @@ msgstr ""
 "Pokud objednáváte další kopii existujícího výtisku, můžete jednoduše "
 "vyhledat záznam ve vašem systému."
 
-#: ../../source/acquisitions.rst:373
+#: ../../source/acquisitions.rst:653
 #, fuzzy
-msgid "|image809|"
-msgstr "|image869|"
-
-#: ../../source/acquisitions.rst:375
-msgid "From the results, simply click 'Order' to be brought to the order form."
+msgid ""
+"From the results, you can click 'Add order' to be brought to the order form."
 msgstr ""
 "Ve výsledcích jednoduše klikněte na 'Objednat' a zobrazí se objednávkový "
 "formulář."
 
-#: ../../source/acquisitions.rst:378
+#: ../../source/acquisitions.rst:656
 #, fuzzy
-msgid "|image810|"
-msgstr "|image870|"
+msgid "|orderfromexistingresults|"
+msgstr "Objednat z existujícího záznamu"
 
-#: ../../source/acquisitions.rst:380
+#: ../../source/acquisitions.rst:658
+msgid ""
+"From the record's detailed view, you can click on the 'Add order' button."
+msgstr ""
+
+#: ../../source/acquisitions.rst:660
+#, fuzzy
+msgid "|orderfromexistingrecord|"
+msgstr "Objednat z existujícího záznamu"
+
+#: ../../source/acquisitions.rst:662
+#, fuzzy
+msgid "You will be brought to the order form"
+msgstr "Budete přesunuti do nového čtenáře"
+
+#: ../../source/acquisitions.rst:664
+msgid "|existingitemorder|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:666
 msgid ""
 "All of the details associated with the item will already be listed under "
 "'Catalog details.'"
@@ -797,25 +1236,46 @@ msgstr ""
 "Všechny podrobnosti související s jednotkou již budou uvedeny pod 'Detaily "
 "katalogu'."
 
-#: ../../source/acquisitions.rst:383
+#: ../../source/acquisitions.rst:669
+msgid ""
+"Fill out the rest of the order form, including :ref:`patron "
+"notifications<order-patron-notifications-label>`, :ref:`items <add-item-"
+"orders-label>`, and :ref:`accounting details <accounting-details-orders-"
+"label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:677
+#, fuzzy
+msgid "Order from a purchase suggestion"
+msgstr "Objednat z návrhu na nákup"
+
+#: ../../source/acquisitions.rst:679
 #, fuzzy
 msgid ""
 "If you allow patrons to make purchase suggestions (learn more in the :ref:"
-"`Managing Suggestions` section of this manual), then you can place orders "
-"from those suggestions. In order to keep track of suggestions that have been "
-"ordered and received you must place the order using this link."
+"`managing purchase suggestions <managing-purchase-suggestions-label>` "
+"section of this manual), you can place orders from those suggestions. In "
+"order to keep track of suggestions that have been ordered and received you "
+"must place the order using this link."
 msgstr ""
 "Pokud povolíte, aby čtenáři dělali návrhy pro nákupy (více se dozvíte v "
 "Řízení návrhů v tomto manuálu), pak si můžete objednávat z těchto návrhů. "
 "Aby bylo možné sledovat návrhy, které byly objednány a dodány, musíte zadat "
 "objednávku pomocí tohoto odkazu."
 
-#: ../../source/acquisitions.rst:389
+#: ../../source/acquisitions.rst:687
 #, fuzzy
-msgid "|image811|"
-msgstr "|image11|"
+msgid "Suggestions must be accepted before you can order them."
+msgstr ""
+"Moduly označené červeně musí být nainstalovány dříve, než budete moci "
+"pokračovat."
 
-#: ../../source/acquisitions.rst:391
+#: ../../source/acquisitions.rst:689
+#, fuzzy
+msgid "|orderfromsuggest|"
+msgstr "Objednat z návrhu na nákup"
+
+#: ../../source/acquisitions.rst:691
 msgid ""
 "From the results, click 'Order' next to the item you want to order and you "
 "will be presented with the order form including a link to the suggestion"
@@ -823,46 +1283,52 @@ msgstr ""
 "Z výsledků, klikněte na tlačítko \"Objednat\" vedle titulu, který chcete "
 "objednat, objeví se vám  objednávka včetně odkazu na návrh"
 
-#: ../../source/acquisitions.rst:395
-#, fuzzy
-msgid "|image812|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:695
+msgid "|orderfromsuggestform|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:397
+#: ../../source/acquisitions.rst:697
+#, fuzzy
 msgid ""
-"From this form you can make changes to the Catalog Details if necessary."
+"From this form you can make changes to the catalog details if necessary."
 msgstr "V tomto formuláři můžete v případě nutnosti měnit Detaily katalogu."
 
-#: ../../source/acquisitions.rst:400
+#: ../../source/acquisitions.rst:699
 msgid ""
 "When the item appears in your basket it will include a link to the "
 "suggestion."
 msgstr "Pokud se výtisk zobrazí v košíku, bude obsahovat odkaz na návrh."
 
-#: ../../source/acquisitions.rst:403
-#, fuzzy
-msgid "|image813|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:702
+msgid "|ordersuggestlink|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:405
+#: ../../source/acquisitions.rst:704
 #, fuzzy
 msgid ""
 "Orders added to the basket in this way will notify the patron via email that "
-"their suggestion has been ordered and will update the patron's ':ref:`My "
-"purchase suggestions <my-purchase-suggestions-label>`' page in the OPAC."
+"their suggestion has been ordered (with the 'ORDERED' notice in Tools > :ref:"
+"`Notices & slips <existing-notices-and-slips-label>`) and will update the "
+"patron's ':ref:`your purchase suggestions <your-purchase-suggestions-"
+"label>`' page in the OPAC."
 msgstr ""
 "Objednávky přidáné do košíku tímto způsobem informují čtenáře e-mailem, že "
 "jejich návrh byl objednaný a bude aktualizovat čtenářovu stránku 'Můje "
 "návrhy nákupu\" v OPACu."
 
-#: ../../source/acquisitions.rst:410
+#: ../../source/acquisitions.rst:714
+#, fuzzy
+msgid "Order from a serial subscription"
+msgstr "Toto je odběr (předplatné) periodika"
+
+#: ../../source/acquisitions.rst:716
 msgid ""
-"If you're using the `Serials <#serials>`__ module you can link your "
+"If you are using the :ref:`Serials module <serials-label>` you can link your "
 "subscription order information to acquisitions by choosing to order 'From a "
-"subscription'"
+"subscription'."
 msgstr ""
 
-#: ../../source/acquisitions.rst:414
+#: ../../source/acquisitions.rst:720
 msgid ""
 "After clicking the order link you will be brought to a search page that will "
 "help you find your subscription"
@@ -870,12 +1336,11 @@ msgstr ""
 "Po kliknutí na odkaz objednávky přejdete na stránku vyhledávání, která vám "
 "pomůže s najít vaše předplatné"
 
-#: ../../source/acquisitions.rst:417
-#, fuzzy
-msgid "|image814|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:723
+msgid "|subordersearch|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:419
+#: ../../source/acquisitions.rst:725
 msgid ""
 "Your results will appear to the right of the form and each subscription will "
 "have an 'Order' link to the right"
@@ -883,40 +1348,45 @@ msgstr ""
 "Vaše výsledky se zobrazí na pravé straně formuláře a každé předplatné bude "
 "mít vpravo odkaz \"Objednat\""
 
-#: ../../source/acquisitions.rst:422
-#, fuzzy
-msgid "|image815|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:728
+msgid "|suborderresults|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:424
+#: ../../source/acquisitions.rst:730
+#, fuzzy
 msgid ""
 "Clicking 'Order' will bring the subscription info in to the order form "
 "without an 'Add item' section since you are just ordering a subscription and "
-"an item isn't needed"
+"an item is not needed"
 msgstr ""
 "Kliknutím na \"Objednat\" budete přineseni na  Informace v objednávkovém "
 "formuláři, bez sekce \"Přidat jednotku\", protože právě objednáváte "
 "předplatné a jednotka není nutná"
 
-#: ../../source/acquisitions.rst:428
-#, fuzzy
-msgid "|image816|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:734
+msgid "|suborder|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:430
+#: ../../source/acquisitions.rst:739
+#, fuzzy
+msgid "Order from a new (empty) record"
+msgstr "Objednat z nového prázdného záznamu"
+
+#: ../../source/acquisitions.rst:741
+#, fuzzy
 msgid ""
 "To order from a record that can't be found anywhere else, choose the 'From a "
-"new (empty) record.'"
+"new (empty) record' option."
 msgstr ""
 "Chcete-li objednat ze záznamu, který nelze nikde najít, zvolte \"Od nového "
-"(prázdného) záznamu.\""
+"(prázdného) záznamu.\" "
 
-#: ../../source/acquisitions.rst:433
+#: ../../source/acquisitions.rst:744
 #, fuzzy
-msgid "|image817|"
-msgstr "|image870|"
+msgid "|orderfromnewemptyrecord|"
+msgstr "Objednat z nového prázdného záznamu"
 
-#: ../../source/acquisitions.rst:435
+#: ../../source/acquisitions.rst:746
 msgid ""
 "You will be presented with an empty form to fill in all of the necessary "
 "details about the item you are ordering."
@@ -924,41 +1394,105 @@ msgstr ""
 "Bude vám prezentován prázdný formulář k vyplnění všech nezbytných detailů o "
 "jednotce, kterou objednáváte."
 
-#: ../../source/acquisitions.rst:440
+#: ../../source/acquisitions.rst:751
 msgid ""
-"If the default form does not have catalog details fields necessary to place "
-"an order, enable the :ref:`UseACQFrameworkForBiblioRecords` preference which "
-"will allow the ACQ MARC framework to customize the display of fields when "
-"ordering."
+"If the default form does not have the necessary bibliographic fields to "
+"place an order, enable the :ref:`UseACQFrameworkForBiblioRecords "
+"<UseACQFrameworkForBiblioRecords-label>` preference which will allow the "
+"ACQ :ref:`MARC framework <marc-bibliographic-frameworks-label>` to customize "
+"the display of fields when ordering."
 msgstr ""
 
-#: ../../source/acquisitions.rst:445
+#: ../../source/acquisitions.rst:759
+#, fuzzy
+msgid "Duplicate orders (order from existing orders)"
+msgstr "Zkopírovat stávající objednávky"
+
+#: ../../source/acquisitions.rst:761
 msgid ""
-"If you want to search other libraries for an item to purchase, you can use "
-"the 'From an external source' option that will allow you to order from a "
-"MARC record found via a Z39.50 search."
+"You can duplicate an existing order line by choosing the 'From existing "
+"orders (copy)' option."
+msgstr ""
+
+#: ../../source/acquisitions.rst:764
+#, fuzzy
+msgid ""
+"You will be presented with a search form to search your existing orders."
+msgstr "Budou vám prezentováno potvrzení o importu MARC"
+
+#: ../../source/acquisitions.rst:766
+msgid "|duplicateorder|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:768
+#, fuzzy
+msgid "Check the boxes next to the order(s) you want to duplicate."
+msgstr "Zaškrtněte políčko vedle upozornění, které chcete odstranit."
+
+#: ../../source/acquisitions.rst:770
+msgid "|duplicateorder2|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:772
+msgid "Click 'Next'"
+msgstr ""
+
+#: ../../source/acquisitions.rst:774
+msgid ""
+"Check the boxes next to the values to copy from the original order or choose "
+"new values."
+msgstr ""
+
+#: ../../source/acquisitions.rst:777
+msgid "|duplicateorder3|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:779
+#, fuzzy
+msgid "Click 'Duplicate orders'"
+msgstr "Reklamace &amp; Nevyřízené objednávky"
+
+#: ../../source/acquisitions.rst:781
+msgid "|duplicateorder4|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:783
+msgid "Click 'Return to the basket'"
+msgstr ""
+
+#: ../../source/acquisitions.rst:788
+#, fuzzy
+msgid "Order from an external source"
+msgstr "Objednat z vnějšího zdroje"
+
+#: ../../source/acquisitions.rst:790
+#, fuzzy
+msgid ""
+"You can search other library catalogs for the record of an item to purchase "
+"using the 'From an external source' option. This will allow you to order "
+"from a MARC record found via a Z39.50 search."
 msgstr ""
 "Chcete-li hledat v dalších knihovnách pro nákup výtisku, můžete použít volbu "
 "\"Externího zdroj\", která vám umožní objednat ze záznamu MARC nalezeného "
 "pomocí Z39.50. "
 
-#: ../../source/acquisitions.rst:449
-#, fuzzy
-msgid "|image818|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:794
+msgid "|orderfromz3950|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:451
+#: ../../source/acquisitions.rst:796
+#, fuzzy
 msgid ""
-"From the results, click the Order link next to the item you want to purchase."
+"From the results, click anywhere in the row of the title you want to add to "
+"your basket and choose the 'Order' option."
 msgstr ""
 "Ve výsledcích klikněte na odkaz Objednat u jednotky, kterou chcete zakoupit."
 
-#: ../../source/acquisitions.rst:454
-#, fuzzy
-msgid "|image819|"
-msgstr "|image869|"
+#: ../../source/acquisitions.rst:799
+msgid "|orderfromz3950results|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:456
+#: ../../source/acquisitions.rst:801
 msgid ""
 "If the item you're ordering from an external source looks like it might be a "
 "duplicate, Koha will warn you and give you options on how to proceed."
@@ -966,76 +1500,67 @@ msgstr ""
 "Pokud se zdá, že výtisk, který objednáváte z externího zdroje, by mohl být "
 "duplikátem, Koha vás upozorní a nabídne výběr jak pokračovat. "
 
-#: ../../source/acquisitions.rst:460
-#, fuzzy
-msgid "|image820|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:462
-msgid ""
-"From the warning, you can choose to order another copy on the existing bib "
-"record, create a new bib record, or cancel your order of this item."
-msgstr ""
-"Ve varování vyberete, zda chcete objednat další kopii jednotky s již "
-"existujícím bibliografickým záznamem, vytvořit nový záznam, nebo zrušit "
-"objednávku jednotky."
-
-#: ../../source/acquisitions.rst:466
-msgid ""
-"In the order form that pops up, you will not be able to edit the catalog "
-"details."
-msgstr ""
-"Ve vyskakovacím formuláři objednávek není možné upravovat detaily katalogu."
-
-#: ../../source/acquisitions.rst:469
-#, fuzzy
-msgid "|image821|"
-msgstr "|image871|"
-
-#: ../../source/acquisitions.rst:471
-#, fuzzy
-msgid ""
-"The next option for ordering is to order from a staged record (:ref:`learn "
-"more about staging records <stage-marc-records-for-import-label>`)."
-msgstr "Další možností je provést objednávku podle importovaných záznamů. "
-
-#: ../../source/acquisitions.rst:476
-msgid ""
-"This is the option you will choose if you have an order file from your "
-"vendor."
+#: ../../source/acquisitions.rst:804
+msgid "|duplicatewarning|"
 msgstr ""
 
-#: ../../source/acquisitions.rst:480
+#: ../../source/acquisitions.rst:806
+msgid ""
+"Use existing record: order another copy on the existing bibliographic record"
+msgstr ""
+
+#: ../../source/acquisitions.rst:809
+msgid "Cancel and return to order: cancel the order"
+msgstr ""
+
+#: ../../source/acquisitions.rst:811
+msgid ""
+"Create new record: create a new bibliographic record, while keeping the "
+"existing one also"
+msgstr ""
+
+#: ../../source/acquisitions.rst:817
 #, fuzzy
-msgid "Order from a staged file"
+msgid "Order from a new file"
 msgstr "Objednat z připraveného souboru"
 
-#: ../../source/acquisitions.rst:482
-#, fuzzy
-msgid "|image822|"
-msgstr "|image872|"
-
-#: ../../source/acquisitions.rst:484
+#: ../../source/acquisitions.rst:819
 msgid ""
-"From the list of files you are presented with, choose the 'Add orders' link "
-"to add the records in the staged file to your order."
+"If your vendor sent you a record file (a .mrc file for example), you can add "
+"orders using the records in that file. Choose the 'From a new file' option."
 msgstr ""
-"Chcete-li objednat dokumenty obsažené v importovaném soubor, vyberte odkaz "
-"'Přidat objednávky'."
 
-#: ../../source/acquisitions.rst:487
-#, fuzzy
-msgid "|image1281|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:824
+msgid ""
+"Note that you need the :ref:`stage_marc_import tool permission <patron-"
+"permissions-label>` in order to be able order from a new file."
+msgstr ""
 
-#: ../../source/acquisitions.rst:489
+#: ../../source/acquisitions.rst:828
+msgid ""
+"You will be taken to the :ref:`Stage MARC records for import <stage-marc-"
+"records-for-import-label>` tool. Stage your file as described in that "
+"section."
+msgstr ""
+
+#: ../../source/acquisitions.rst:832
+msgid ""
+"Once the files are staged, you can click on the 'Add staged files to basket' "
+"button."
+msgstr ""
+
+#: ../../source/acquisitions.rst:835
+msgid "|stagedfilestobasket|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:837 ../../source/acquisitions.rst:879
 #, fuzzy
 msgid ""
 "Next to each title is a checkbox, check the items you would like to order, "
-"or choose 'Check all' at the top. Depending on your settings in the :ref:"
-"`MarcFieldsToOrder` preference Koha will populate the next screen with with "
-"the relevant Quantity, Price, Fund, Statistic 1, and Statistic 2 found "
-"within the staged file."
+"or choose 'Select all' at the top. Depending on your settings in the :ref:"
+"`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference, Koha will "
+"populate the next screen with with the relevant quantity, price, fund, "
+"statistic 1, and statistic 2 found within the staged file."
 msgstr ""
 "U každého titulu se nachází zaškrtávací políčko, jehož zaškrtnutím přidáte "
 "záznam k objednávce. Můžete také využít možnosti \"Označit vše\". V "
@@ -1043,14 +1568,14 @@ msgstr ""
 "parametry množství, ceny, fondu a statistik podle údajů nalezených v "
 "importovaném záznamu."
 
-#: ../../source/acquisitions.rst:496
-#, fuzzy
-msgid "|image1282|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:843 ../../source/acquisitions.rst:885
+msgid "|selecttoimport|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:498
+#: ../../source/acquisitions.rst:845 ../../source/acquisitions.rst:887
+#, fuzzy
 msgid ""
-"In the 'Item Information' tab you can enter information that will be added "
+"In the 'Item information' tab you can enter information that will be added "
 "to every ordered item such as item type, collection code and not for loan "
 "status."
 msgstr ""
@@ -1058,77 +1583,132 @@ msgstr ""
 "vytvořeným jednotkám, může to být například typ jednotky, kód části fondu, "
 "atd."
 
-#: ../../source/acquisitions.rst:502
-#, fuzzy
-msgid "|image1283|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:849 ../../source/acquisitions.rst:891
+msgid "|itemfromstaged|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:504
+#: ../../source/acquisitions.rst:851 ../../source/acquisitions.rst:893
 #, fuzzy
 msgid ""
 "If no information is imported in the fund information from the MARC with "
-"the :ref:`MarcFieldsToOrder` preference, the 'Default accounting details' "
-"tab can be used to apply values related to the accounting."
+"the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference, "
+"the 'Default accounting details' tab can be used to apply values related to "
+"the accounting."
 msgstr ""
 "Pokud se v importovaných MARC záznamech nenacházejí informace vztahující se "
 "k rozpočtu, můžete použít záložku \"Výchozí podrobnosti účtování\" pro "
 "nastavení požadovaných hodnot."
 
-#: ../../source/acquisitions.rst:509
-#, fuzzy
-msgid "|image1284|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:855 ../../source/acquisitions.rst:897
+msgid "|stagedaccounting|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:511
+#: ../../source/acquisitions.rst:857 ../../source/acquisitions.rst:899
+#, fuzzy
+msgid "Click 'Save' to add to the basket"
+msgstr "Klikněte na Uložit."
+
+#: ../../source/acquisitions.rst:862
+#, fuzzy
+msgid "Order from a staged file"
+msgstr "Objednat z připraveného souboru"
+
+#: ../../source/acquisitions.rst:864
+msgid ""
+"This option is the same as the previous one, but in this case, your file has "
+"already been :ref:`staged <stage-marc-records-for-import-label>`. Whether "
+"you choose to 'order from a new file' or 'order from a staged file' will "
+"depend on your acquisitions workflow or your :ref:`permissions <patron-"
+"permissions-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:869
+msgid ""
+"Once you click on 'From a staged file', you will get a list of all the "
+"staged files in your system."
+msgstr ""
+
+#: ../../source/acquisitions.rst:872
+msgid "|stagedfiles|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:874
+#, fuzzy
+msgid ""
+"From the list of files you are presented with, click on the 'Add orders' "
+"button to add the records in the staged file to your order."
+msgstr ""
+"Chcete-li objednat dokumenty obsažené v importovaném soubor, vyberte odkaz "
+"'Přidat objednávky'."
+
+#: ../../source/acquisitions.rst:877
+msgid "|importallstaged|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:904
+msgid "Order from titles with highest hold ratios"
+msgstr "Objednávka z titulů s nejvíce rezervacemi"
+
+#: ../../source/acquisitions.rst:906
+#, fuzzy
 msgid ""
 "The final option for ordering is to order from a list of titles with the "
-"highest hold ratios"
+"highest hold ratios."
 msgstr ""
 "Poslední možností pro objednání je objednat ze seznamu titulů s největším "
 "poměrem rezervací "
 
-#: ../../source/acquisitions.rst:514
+#: ../../source/acquisitions.rst:909
+#, fuzzy
 msgid ""
-"This option will take you to the Holds Ratio report where you can find items "
+"This option will take you to the holds ratio report where you can find items "
 "with a high hold ratio and order additional copies. Next to each title will "
-"be a link with the number of items to order, click that and it will add the "
-"item to your basket."
+"be a button with the number of items to order, click that and it will add "
+"the item to your basket."
 msgstr ""
 "Tato funkce Vám vypíše přehled podílů rezervací na jednotky. Můžete tak "
 "zjistit, které dokumenty jsou nejžádanější vzhledem k počtu exemplářů v "
 "knihovně. U každé položky seznamu je zároveň odkaz, přes který je možné "
 "rovnou vytvořit objednávku v modulu akvizice."
 
-#: ../../source/acquisitions.rst:519
-#, fuzzy
-msgid "|image1285|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:914
+msgid "|highestholdratio|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:521
+#: ../../source/acquisitions.rst:919
+#, fuzzy
+msgid "Setting up patron notifications"
+msgstr "Upozornění pro čtenáře: "
+
+#: ../../source/acquisitions.rst:921
 msgid ""
 "With any of the above ordering options you're presented with an option to "
 "notify patrons of the new item when it's received. The contents of that "
-"notification can be edited in the :ref:`Notices & Slips` tool and will have "
-"the code of ACQ\\_NOTIF\\_ON\\_RECEIV. In the 'Patrons' section you will see "
-"an option to 'Add user'. Click that button to add patrons who will be "
-"notified of the new issue."
+"notification can be edited in the :ref:`Notices & slips<notices-and-slips-"
+"label>` tool and will have the code of ACQ\\_NOTIF\\_ON\\_RECEIV. In the "
+"'Patrons' section you will see an option to 'Add user'. Click that button to "
+"add patrons who will be notified of the new issue."
 msgstr ""
 
-#: ../../source/acquisitions.rst:528
+#: ../../source/acquisitions.rst:928
 #, fuzzy
 msgid "Patron notification search"
 msgstr "Upozornění pro čtenáře: "
 
-#: ../../source/acquisitions.rst:530
+#: ../../source/acquisitions.rst:930
 #, fuzzy
 msgid ""
 "In the window that pops up search for the patrons you'd like to notify and "
-"click 'Select'"
+"click 'Add'"
 msgstr ""
 "jednoduše vložte čárový kód pro výtisk, který chcete přesunout a klikněte na "
 "\"Vybrat\""
 
-#: ../../source/acquisitions.rst:533
+#: ../../source/acquisitions.rst:933
+msgid "|patronsearchpopup|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:935
 msgid ""
 "Once you're done you can close the window and you'll see the list of patrons "
 "under the 'Patrons' section"
@@ -1136,31 +1716,34 @@ msgstr ""
 "Jakmile skončíte, můžete zavřít okno a poté bude seznam čtenářů k dispozici "
 "v sekci Čtenáři"
 
-#: ../../source/acquisitions.rst:536
-#, fuzzy
-msgid "|image1286|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:938
+msgid "|patronstonotify|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:538
+#: ../../source/acquisitions.rst:943
+#, fuzzy
+msgid "Adding items to orders"
+msgstr "Soubory připojené k dokladu"
+
+#: ../../source/acquisitions.rst:945
 #, fuzzy
 msgid ""
-"After bringing in the bib information (for all import methods except for the "
-"staged file), if your :ref:`AcqCreateItem` system preference is set to add "
-"an item when ordering you will enter the item info next. You need to fill "
-"out at least one item record and then click the 'Add' button at the bottom "
-"left of the item form."
+"After bringing in the record information (for all order methods except for "
+"the staged files), if your :ref:`AcqCreateItem <AcqCreateItem-label>` system "
+"preference is set to add an item when ordering you will enter the item "
+"information next. You need to fill out at least one item record and then "
+"click the 'Add item' button at the bottom left of the item form."
 msgstr ""
 "Po přechodu k bibliografickým informacím, pokud je hodnota AcqCreateItem "
 "nastavena na přidání nové jednotky při objednávce, budete moci zadat "
 "informace o jednotce. Je nutné vyplnit údaje alespoň pro jednu jednotku a "
 "potom kliknout na tlačítko \"Vložit\"."
 
-#: ../../source/acquisitions.rst:544
-#, fuzzy
-msgid "|image823|"
-msgstr "|image872|"
+#: ../../source/acquisitions.rst:951
+msgid "|itemonorder|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:546
+#: ../../source/acquisitions.rst:953
 msgid ""
 "After clicking the 'Add item' button below the item record the item will "
 "appear above the form and then you can enter your next item the same way (if "
@@ -1169,195 +1752,350 @@ msgstr ""
 "Po kliknutí na \"Přidat\" se jednotka objeví v tabulce nad formulářem a "
 "můžete vložit další jednotku stejným způsobem (pokud je to třeba)."
 
-#: ../../source/acquisitions.rst:550
-#, fuzzy
-msgid "|image824|"
-msgstr "|image872|"
+#: ../../source/acquisitions.rst:957
+msgid "|itemonorderadded|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:552
+#: ../../source/acquisitions.rst:959
+msgid ""
+"If you are ordering several items, you can click on the 'Add multiple items' "
+"instead of adding them one by one. This will ask you how many items you want "
+"to add. Simply enter that number in the box and click on 'Add'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:963
+msgid "|addmultipleitems|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:968
+msgid "Adding accounting details to orders"
+msgstr ""
+
+#: ../../source/acquisitions.rst:970
 msgid ""
 "Once you have entered the info about the item, you need to enter the "
 "Accounting information."
 msgstr "Hned po zadání informací o položce je potřeba zadat i účetní údaje."
 
-#: ../../source/acquisitions.rst:555
-#, fuzzy
-msgid "|image825|"
-msgstr "|image872|"
-
-#: ../../source/acquisitions.rst:557
-msgid ""
-"Quantity is populated by the number of items you've added to the order above."
+#: ../../source/acquisitions.rst:973
+msgid "|accounting|"
 msgstr ""
-"Množství je naplněno počtem výtisků, které jste přidali navíc k objednávce."
 
-#: ../../source/acquisitions.rst:562
+#: ../../source/acquisitions.rst:975
+msgid "Quantity: enter the quantity of copies you want to order."
+msgstr ""
+
+#: ../../source/acquisitions.rst:979
+#, fuzzy
 msgid ""
-"You cannot edit the quantity manually, you must click 'Add' below the item "
-"form to add as many items as you're ordering."
+"If the item is created upon ordering, you will not be able to edit the "
+"quantity manually, you must :ref:`add items to the order<add-item-orders-"
+"label>` by clicking 'Add item' below the item form to add as many items as "
+"you're ordering."
 msgstr ""
 "Nemůžete upravovat množství ručně, musíte klepnout na tlačítko \"Přidat\" "
 "pod položku formuláře a přidat tolik jednotek, kolik objednáváte."
 
-#: ../../source/acquisitions.rst:565
+#: ../../source/acquisitions.rst:984
+msgid "Fund: choose the fund that will be used to buy this title."
+msgstr ""
+
+#: ../../source/acquisitions.rst:986
 #, fuzzy
 msgid ""
 "The list of funds is populated by the :ref:`funds <funds-label>` you have "
-"assigned in the Acquisitions Administration area."
+"created in the :ref:`Acquisitions administration <acquisitions-module-"
+"label>` area."
 msgstr ""
 "Seznam fondů je naplněn fondy, které jste přiřadili v oblasti \"Správa "
 "akvizice\"."
 
-#: ../../source/acquisitions.rst:568
+#: ../../source/acquisitions.rst:990
+msgid "Currency: choose the currency of the price."
+msgstr ""
+
+#: ../../source/acquisitions.rst:992
 #, fuzzy
 msgid ""
 "The currency pull down will have the :ref:`currencies <currencies-and-"
-"exchange-rates-label>` you set up in the :ref:`Acquisitions Administration "
-"<acquisitions-label>` area."
+"exchange-rates-label>` you set up in the :ref:`Acquisitions administration "
+"<acquisitions-module-label>` area."
 msgstr ""
 "Rozbalovací menu bude obsahovat měny, které nastavíte v sekci Administrace "
 "akvizice."
 
-#: ../../source/acquisitions.rst:572
+#: ../../source/acquisitions.rst:996
+#, fuzzy
 msgid ""
-"The vendor price is the price before any taxes or discounts are applied."
+"Vendor price: enter the price before any taxes or discounts are applied."
 msgstr "Dodavatelská cena je cena před zdaněním nebo poskytnutými slevami."
 
-#: ../../source/acquisitions.rst:575
-msgid "If the price is uncertain, check the uncertain price box."
-msgstr "Jestliže cena není pevná, zaškrtněte políčko Nejistá cena "
+#: ../../source/acquisitions.rst:998
+msgid ""
+"Uncertain price: if the price is uncertain, check the uncertain price box. "
+"You will be able to go back later to enter the right price."
+msgstr ""
 
-#: ../../source/acquisitions.rst:577
-msgid "A basket with at least one uncertain price can't be closed."
+#: ../../source/acquisitions.rst:1003
+#, fuzzy
+msgid "A basket with at least one uncertain price cannot be closed."
 msgstr "Koš i s jen jednou nejistou cenou nemůže být uzavřen."
 
-#: ../../source/acquisitions.rst:579
-msgid "If you are charged sales tax, choose that from the gstrate field"
+#: ../../source/acquisitions.rst:1005 ../../source/acquisitions.rst:1170
+msgid ""
+"See the section :ref:`Dealing with uncertain prices <uncertain-prices-"
+"label>` below to learn how to manage uncertain prices."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1008
+msgid "Tax rate: ff you are charged sales tax, choose the rate."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1010
+#, fuzzy
+msgid ""
+"This field is populated by the :ref:`TaxRates <TaxRates-label>` system "
+"preference."
 msgstr ""
 "Pokud počítáte prodejní daň, vyberte ji z pole \"Daň ze zboží a služeb\""
 
-#: ../../source/acquisitions.rst:581
+#: ../../source/acquisitions.rst:1012
+#, fuzzy
 msgid ""
-"Enter the percentage discount you're receiving on this order, once you enter "
-"this, hit tab and Koha will populate the rest of the cost fields below."
+"Discount: enter the percentage discount you're receiving on this order. Once "
+"you enter this, hit tab and Koha will populate the rest of the cost fields "
+"below."
 msgstr ""
 "Zadejte v procentech slevu, kterou máte na tuto objednávku. Poté stiskněte "
 "tab a Koha automaticky vyplní zbývající cenová pole."
 
-#: ../../source/acquisitions.rst:585
+#: ../../source/acquisitions.rst:1016
+msgid ""
+"Retail price: enter the recommended retail price (RRP), the price set by the "
+"publisher or the manufacturer as a recommendation to booksellers."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1019
+msgid ""
+"Replacement cost: enter the cost to replace the item. This is the price "
+"charged to the user when an item is declared lost (if the :ref:"
+"`WhenLostChargeReplacementFee <WhenLostChargeReplacementFee-label>` system "
+"preference is set to 'Charge')."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1023
+msgid ""
+"Budgeted cost is the amount that will be removed from the 'spent' budget. "
+"Whether this number includes or excludes taxes will depend on the 'List "
+"price' setting for your :ref:`vendor <vendors-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1027
+msgid "Total is the budgeted cost multiplied by the quantity of items ordered."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1029
+msgid ""
+"Actual cost: this field is usually left empty until receiving, when you can "
+"confirm the actual cost against the vendor's packing slip or invoice."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1032
+msgid ""
+"Internal note: this will only appear in the acquisitions module and in the "
+"staff interface catalog, under the 'Acquisitions details' tab in the "
+"detailed record."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1036
+msgid ""
+"Vendor note: this will appear in the acquisitions module as well as on the "
+"order when exported as CSV."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1039
 #, fuzzy
 msgid ""
-"If you added Planning Values when :ref:`creating the Fund <add-a-fund-"
-"label>`, those values will appear in the two Planning Value fields."
+"If you added statistical categories when :ref:`creating the fund <add-a-fund-"
+"label>`, those values will appear in the two statistics fields."
 msgstr ""
 "Pokud jste přidali Plánovací hodnoty při vytváření fondu, tyto hodnoty se "
 "objeví ve dvou polích Plánovací hodnoty."
 
-#: ../../source/acquisitions.rst:589
+#: ../../source/acquisitions.rst:1043
 msgid ""
 "Once you have filled in all of the fields click 'Save' to add the item to "
 "your basket. If your price goes over the amount available in the fund you "
 "will be presented with a confirmation."
 msgstr ""
 
-#: ../../source/acquisitions.rst:593
-#, fuzzy
-msgid "|image826|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:1047
+msgid "|fundconfirmation|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:595
+#: ../../source/acquisitions.rst:1049
 msgid ""
 "The confirmation warning will allow you order past your fund amount if you "
 "so choose."
 msgstr ""
 
-#: ../../source/acquisitions.rst:598
+#: ../../source/acquisitions.rst:1052
+msgid ""
+"Once your order is entered you can search for it through acquisitions or "
+"view the information on the bibliographic record detail page in the staff "
+"interface, if the :ref:`AcquisitionDetails <AcquisitionDetails-label>` "
+"system preference is set to 'Display', or view the information on the "
+"bibliographic record detail page in the OPAC, if the :ref:"
+"`OPACAcquisitionDetails <OPACAcquisitionDetails-label>` system preference is "
+"set to 'Display'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1059
+#, fuzzy
+msgid "|AcquisitionDetails|"
+msgstr "Akvizice"
+
+#: ../../source/acquisitions.rst:1063
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: acquisitiondetails-table)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1070
+msgid "Editing the basket"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1072
 msgid ""
 "After an item is added to the basket you will be presented with a basket "
 "summary."
 msgstr ""
 "Pokud je položka přidána do košíku budete seznámeni se Souhrnem košíku."
 
-#: ../../source/acquisitions.rst:601
-#, fuzzy
-msgid "|image827|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:603
-msgid ""
-"If you would like to see more details you can check the 'Show all details' "
-"checkbox"
+#: ../../source/acquisitions.rst:1075 ../../source/acquisitions.rst:1478
+msgid "|finalbasket|"
 msgstr ""
-"Pokud byste chtěli vidět další podrobnosti, můžete zaškrtnout políčko "
-"\"Zobrazit všechny podrobnosti\""
 
-#: ../../source/acquisitions.rst:606
+#: ../../source/acquisitions.rst:1079
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: orders)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1083
 #, fuzzy
-msgid "|image828|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:608
-msgid "From here, you can edit or remove the items that you have added."
+msgid "From the basket, you can edit or remove the items that you have added."
 msgstr "Zde můžete upravovat nebo odstraňovat již přidané jednotky."
 
-#: ../../source/acquisitions.rst:610
+#: ../../source/acquisitions.rst:1085
+#, fuzzy
 msgid ""
-"Choosing to 'Delete the order' will delete the order line but leave the "
+"Choosing to 'Cancel the order' will delete the order line but leave the "
 "record in the catalog."
 msgstr ""
 "Vybráním 'Odstranit objednávku' odstraníte záznam z objednávky, ale "
 "katalogizační záznam zůstane zachován."
 
-#: ../../source/acquisitions.rst:613
+#: ../../source/acquisitions.rst:1088
+#, fuzzy
 msgid ""
-"Choosing to 'Delete order and catalog record' removes both the order line "
-"and the record in the catalog."
+"Choosing to 'Cancel order and delete catalog record' removes both the order "
+"line and the record in the catalog."
 msgstr ""
 "Vybráním 'Odstranit objednávku a katalogizační záznam' odstraníte jak záznam "
 "z objednávky tak katalogizační záznam. "
 
-#: ../../source/acquisitions.rst:616
+#: ../../source/acquisitions.rst:1091
 msgid ""
 "The catalog record cannot always be deleted. You might see notes explaining "
 "why."
 msgstr ""
 "Ne vždy lze vymazat záznam z katalogu. Poznámky vysvětlují, proč to tak je."
 
-#: ../../source/acquisitions.rst:619
-#, fuzzy
-msgid "|image829|"
-msgstr "|image869|"
-
-#: ../../source/acquisitions.rst:621
-msgid ""
-"On the summary page, you also have the option to edit the information that "
-"you entered about the basket by clicking the 'Edit basket header "
-"information' button, to delete the basket altogether by clicking the 'Delete "
-"this basket' button, or to export your basket as a CSV file by clicking the "
-"'Export this basket as CSV' button."
-msgstr ""
-"Také na stránce Shrnutí máte možnost upravit informaci o košíku kliknutím na "
-"Upravit hlavičku košíku, úplně odstranit košík kliknutím na Odstranit tento "
-"košík, nebo exportovat váš košík do souboru CSV kliknutím na Exportovat "
-"tento košík do CSV"
-
-#: ../../source/acquisitions.rst:627
-#, fuzzy
-msgid "|image830|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:629
-msgid ""
-"If you're using EDI for your order you can click the 'Create EDIFACT order' "
-"button when you're done to send the file to the vendor and close the basket."
+#: ../../source/acquisitions.rst:1094
+msgid "|cantdeleteorderline|"
 msgstr ""
 
-#: ../../source/acquisitions.rst:633
-#, fuzzy
-msgid "|image1287|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:1096
+msgid ""
+"On the summary page, you also have the several option through the buttons at "
+"the top of the basket header."
+msgstr ""
 
-#: ../../source/acquisitions.rst:635
+#: ../../source/acquisitions.rst:1099 ../../source/acquisitions.rst:1145
+msgid "|basketbuttons|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1101
+msgid "Add to basket: :ref:`add orders to the basket<add-to-basket-label>`"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1103
+msgid ""
+"Edit basket: edit the basket information, such as the name or the billing "
+"place."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1106
+msgid ""
+"Delete basket: if the basket is empty, you will get a simple confirmation "
+"message before deleting the basket. If the basket contains orders, you will "
+"get a confirmation message with several options."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1110
+msgid "|deletebasketconfirmation|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1112
+msgid ""
+"Delete basket and orders: this will delete the basket, cancel the orders, "
+"refund the used funds, and delete the items (ordered or received)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1115
+msgid ""
+"Delete basket, orders, and records: this will delete all of the above plus "
+"the bibliographic records associated with the orders (except the ones which "
+"can't be deleted because they have remaining items, orders or subscriptions "
+"attached)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1120
+msgid ""
+"Close basket: :ref:`closing the basket<ordering-closing-basket-label>` will "
+"enable you to :ref:`add it to a basket group<create-a-basket-group-label>` "
+"(this is optional) and :ref:`receive its items<receiving-orders-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1124
+msgid ""
+"Export as CSV: this will create a CSV file with all your orders from this "
+"basket. You can add several CSV profiles options by going to the :ref:`CSV "
+"profiles tool <csv-profiles-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1128
+msgid ""
+"Create EDIFACT order: if you're using EDI for your order you can click the "
+"'Create EDIFACT order' button when you're done to send the file to the "
+"vendor and close the basket."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1132
+msgid ""
+"E-mail order: this will send the order information to your contact for this "
+"vendor. Make sure your contact has a email address in the :ref:`vendor "
+"profile <vendors-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1139
+msgid "Ordering (closing the basket)"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1141
 msgid ""
 "Once you're sure your basket is complete, you can click 'Close this basket' "
 "button to indicate that this basket is complete and has been sent to the "
@@ -1366,100 +2104,96 @@ msgstr ""
 "Pokud jste si jisti, že váš košík je kompletní, můžete kliknout na 'Zavřít "
 "tento košík' a ukázat, že tento košík je kompletní a byl odeslán dodavateli."
 
-#: ../../source/acquisitions.rst:641 ../../source/acquisitions.rst:734
+#: ../../source/acquisitions.rst:1149
 msgid ""
 "You must close the basket to be able to :ref:`receive items <receiving-"
 "orders-label>` when they arrive. Only items in closed baskets will show as "
 "ready to receive."
 msgstr ""
 
-#: ../../source/acquisitions.rst:645
+#: ../../source/acquisitions.rst:1153
 msgid ""
-"If you have your :ref:`BasketConfirmations` preference set to show a "
-"confirmation, you will be asked if you are sure about closing the basket."
+"If you have your :ref:`BasketConfirmations <BasketConfirmations-label>` "
+"system preference set to show a confirmation, you will be asked if you are "
+"sure about closing the basket."
 msgstr ""
 
-#: ../../source/acquisitions.rst:649
-#, fuzzy
-msgid "|image831|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:1156
+msgid "|closebasket|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:651
+#: ../../source/acquisitions.rst:1158
+#, fuzzy
 msgid ""
 "When closing the basket you can choose to add the basket to a group for easy "
 "printing and retrieval. If you check the box to 'Attach this basket to a new "
-"basket group' you will be brought to the group list where you can print a "
-"PDF of the order."
+"basket group with the same name' you will be brought to the group list where "
+"you can export a PDF of the order."
 msgstr ""
 "Při zavírání koše si můžete vybrat zda přidáte koš do skupiny pro snadný "
 "tisk a vyhledávání. Pokud zaškrtnete políčko \"Připojit tento koš na nové "
 "skupiny košů\" budete přineseni do seznamu skupiny, kde si můžete vytisknout "
 "soubor PDF objednávky."
 
-#: ../../source/acquisitions.rst:656
+#: ../../source/acquisitions.rst:1163
 #, fuzzy
-msgid "|image832|"
-msgstr "|image872|"
+msgid "|basketgroup|"
+msgstr "Vytvořit skupinu košíků"
 
-#: ../../source/acquisitions.rst:660
+#: ../../source/acquisitions.rst:1167 ../../source/acquisitions.rst:1180
+#, fuzzy
 msgid ""
-"A basket with at least one item marked as 'uncertain price' will not be able "
-"to be closed."
+"A basket with at least one item marked as 'uncertain price' will not be "
+"allowed to be closed."
 msgstr ""
 "Důležité: koš s alespoň s jedním výtiskem označeným jako \"nejistá cena\" "
 "nebude moci být uzavřen"
 
-#: ../../source/acquisitions.rst:663
-#, fuzzy
-msgid "|image833|"
-msgstr "|image873|"
+#: ../../source/acquisitions.rst:1176
+msgid "Dealing with uncertain prices"
+msgstr ""
 
-#: ../../source/acquisitions.rst:665
+#: ../../source/acquisitions.rst:1183
+msgid "|basketuncertain|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1185
+#, fuzzy
 msgid ""
-"Clicking the 'Uncertain Prices' button will call up a list of items with "
+"Clicking the 'Uncertain prices' button will call up a list of items with "
 "uncertain prices to quick editing. From that list, you can quickly edit the "
 "items by entering new prices and quantities."
 msgstr ""
 "Kliknutím na tlačítko 'Nejisté ceny' se vyvolá seznam položek s nejistými "
 "cenami pro rychlou úpravu."
 
-#: ../../source/acquisitions.rst:669
-#, fuzzy
-msgid "|image834|"
-msgstr "|image873|"
+#: ../../source/acquisitions.rst:1189
+msgid "|uncertainprices|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:673
+#: ../../source/acquisitions.rst:1193
+#, fuzzy
 msgid ""
-"The Uncertain Prices page is independent of the basket. It is linked to the "
+"The Uncertain prices page is independent of the basket. It is linked to the "
 "vendor so you will see all items on order with uncertain prices for that "
 "vendor."
 msgstr ""
 "Stránka Nejisté Ceny je nezávislá na koši. Je to spojeno s dodavateli, takže "
 "uvidíte všechny výtisky na objednávce s nejistými cenami tohoto dodavatele."
 
-#: ../../source/acquisitions.rst:677
-msgid ""
-"Once your order is entered you can search for it through acquisitions or "
-"view the information on the biblio detail page in the staff client (if the :"
-"ref:`AcquisitionDetails` preference is set to 'Display)."
-msgstr ""
-
-#: ../../source/acquisitions.rst:682
+#: ../../source/acquisitions.rst:1200
 #, fuzzy
-msgid "|image1288|"
-msgstr "|image1218|"
-
-#: ../../source/acquisitions.rst:687
-msgid "Create a basket group"
+msgid "Creating a basket group"
 msgstr "Vytvořit skupinu košíků"
 
-#: ../../source/acquisitions.rst:689
+#: ../../source/acquisitions.rst:1202
+#, fuzzy
 msgid ""
-"A basket group is simply a group of baskets. In some libraries, you have "
-"several staff members that create baskets, and, at the end of a period of "
-"time, someone then groups them together to send to the vendor in bulk. That "
-"said, it is possible to have one basket in a basket group if that's the "
-"workflow used in your library."
+"A basket group is simply a group of baskets. In some libraries, several "
+"staff members create baskets, and, at the end of a period of time, someone "
+"groups them together to send to the vendor in bulk. Note that it is possible "
+"to have one basket in a basket group, or no basket groups at all if that's "
+"the workflow used in your library."
 msgstr ""
 "Skupina košů je seskupením košů. V některých knihovnách, máte málo "
 "knihovníků, kteří vytvářejí koše, a na konci období, pak někdo koše seskupí "
@@ -1467,112 +2201,196 @@ msgstr ""
 "jeden koš ve skupině košů, pokud je to pracovní postup obvyklý ve vaší "
 "knihovně"
 
-#: ../../source/acquisitions.rst:698
-msgid "Printing baskets"
-msgstr "Tisk košů"
-
-#: ../../source/acquisitions.rst:700
+#: ../../source/acquisitions.rst:1210
 msgid ""
-"When you are finished adding items to your basket, click 'Close this Basket.'"
-msgstr ""
-"Po dokončení přidávání výtisků do košíku, klikněte na tlačítko \"Zavřít "
-"tento košík.\" Budete dotázáni, zda chcete vytvořit v tomto okamžiku "
-"objednávku."
-
-#: ../../source/acquisitions.rst:703
-#, fuzzy
-msgid "|image835|"
-msgstr "|image873|"
-
-#: ../../source/acquisitions.rst:705
-msgid ""
-"You will be asked if you want to 'Attach this basket to a new basket group "
-"with the same name'. A basket group is necessary if you want to be able to "
-"print PDFs of your orders."
+"You cannot re-open a basket that is attached to a basket group. The re-open "
+"basket button will be grayed out."
 msgstr ""
 
-#: ../../source/acquisitions.rst:709
-#, fuzzy
-msgid "|image836|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:711
+#: ../../source/acquisitions.rst:1213
 msgid ""
-"Your completed order will be listed on the Basket Grouping page for printing "
-"or further modification."
-msgstr ""
-"Vaše vyplněná objednávka bude uvedena na stránce seskupení košíků pro tisk "
-"nebo další úpravy."
-
-#: ../../source/acquisitions.rst:714
-#, fuzzy
-msgid "|image837|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:716
-msgid ""
-"If you closed the basket before generating the EDIFACT order you can do so "
-"from the basket grouping page."
+"To create a basket group, go to the vendor detail page and click on the "
+"'Basket groups' tab on the left side."
 msgstr ""
 
-#: ../../source/acquisitions.rst:719
-#, fuzzy
-msgid "Basket Grouping EDIFACT"
-msgstr "Seskupování košíků"
-
-#: ../../source/acquisitions.rst:721
-msgid ""
-"Clicking the 'Print' button next to your order will generate a PDF for "
-"printing, which will have all of your library information followed by the "
-"items in your order."
+#: ../../source/acquisitions.rst:1218
+msgid "|basketgroupopen|"
 msgstr ""
-"Kliknutím na 'Tisk' pod vaší objednávkou se vytvoří soubor PDF pro tisk, "
-"který bude mít veškeré informace knihovny následovné položkami ve vaší "
-"objednávce."
 
-#: ../../source/acquisitions.rst:725
+#: ../../source/acquisitions.rst:1220
 #, fuzzy
-msgid "|image838|"
-msgstr "|image868|"
+msgid "Click on the 'New basket group' button."
+msgstr "Klikněte na tlačítko 'Uložit'"
 
-#: ../../source/acquisitions.rst:730
-msgid "Receiving Orders"
+#: ../../source/acquisitions.rst:1222
+#, fuzzy
+msgid "|newbasketgroup|"
+msgstr "Vytvořit skupinu košíků"
+
+#: ../../source/acquisitions.rst:1224
+msgid "Basket group name: this is the name the basket group will go by in Koha"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1225
+msgid ""
+"Billing place: this is the billing address that will appear on the basket "
+"group order"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1227
+msgid ""
+"Delivery place: pick a library where these orders should be sent, this will "
+"appear on the basket group order under delivery address You can also enter a "
+"different address"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1230
+msgid "Delivery comment: this comment will appear on the basket group order"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1231
+msgid ""
+"Close basket group: if you know that once you're done with this basket "
+"group, you will not be modifying it anymore, you can check this box and the "
+"group will be closed upon saving"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1235
+msgid ""
+"Add baskets to the group by clicking the 'Add to group' button on the right."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1237
+#, fuzzy
+msgid "Click on 'Save' to finish creating your basket."
+msgstr "Klikněte na Uložit."
+
+#: ../../source/acquisitions.rst:1239
+#, fuzzy
+msgid ""
+"From there, you can export your order as a PDF file to send to your vendor."
+msgstr "Zde můžete upravovat nebo odstraňovat již přidané jednotky."
+
+#: ../../source/acquisitions.rst:1243
+msgid ""
+"The content of the PDF file is not editable, but it is possible to change "
+"its language and formatting with the :ref:`OrderPdfFormat <OrderPdfFormat-"
+"label>` system preference."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1249
+#, fuzzy
+msgid "Searching for orders"
+msgstr "Podání objednávky"
+
+#: ../../source/acquisitions.rst:1251
+#, fuzzy
+msgid ""
+"At the top of the various Acquisition pages there is a quick search box "
+"where you can perform either a :ref:`Vendor search <vendor-search-label>` or "
+"an Order search."
+msgstr ""
+"Nahoře různých stran Akvizice se nachází pole rychlého vyhledávání, kde "
+"můžete vyhledat buď dodavatele nebo objednávku."
+
+#: ../../source/acquisitions.rst:1257
+#, fuzzy
+msgid ""
+"Using the Orders search you can search for items that have been ordered with "
+"the title or the vendor."
+msgstr ""
+"Použitím \"Hledání objednávek\" můžete vyhledávat výtisky, které byly "
+"objednány s prodejcem nebo bez prodejce."
+
+#: ../../source/acquisitions.rst:1260
+msgid "|ordersearchbar|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1262
+#, fuzzy
+msgid ""
+"You can enter info in one or both fields and you can enter any part of the "
+"title or vendor name."
+msgstr ""
+"Můžete zadat informace do jednoho nebo obou polí a můžete zadat libovolnou "
+"část názvu a/nebo název dodavatele."
+
+#: ../../source/acquisitions.rst:1265
+#, fuzzy
+msgid "|ordersearchresults|"
+msgstr "nebo ze stránky vyhledání dodavatele"
+
+#: ../../source/acquisitions.rst:1269
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: histsearcht)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1273
+#, fuzzy
+msgid ""
+"Clicking the plus sign to the right of the vendor search box will expand the "
+"search and allow you to search for additional fields. In the basket search, "
+"you can enter any part of the basket name or its number. In the invoice "
+"number search, you can enter a part of the invoice number."
+msgstr ""
+"Kliknutím na znaménko plus, napravo do pole hledání dodavatele, se rzozšíří "
+"toto hledání a budeme moci přidat další vyhledávací pole."
+
+#: ../../source/acquisitions.rst:1278
+msgid "|ordersearchbarexpanded|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1280
+#, fuzzy
+msgid ""
+"Clicking Advanced search to the right of the search button will give you all "
+"of the order search options available."
+msgstr ""
+"Kliknutím na Pokročilé vyhledávání vpravo od tlačítka pro vyhledávání budete "
+"mít k dispozici všechny možnosti pořadí vyhledávání."
+
+#: ../../source/acquisitions.rst:1283
+msgid "|ordersearchadvanced|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1288
+#, fuzzy
+msgid "Receiving orders"
 msgstr "Příjem objednávek"
 
-#: ../../source/acquisitions.rst:738
+#: ../../source/acquisitions.rst:1292
+msgid ""
+"You must :ref:`close the basket<ordering-closing-basket-label>` to be able "
+"to receive items when they arrive. Only items in closed baskets will show as "
+"ready to receive."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1296
 msgid "Orders can be received from the vendor information page"
 msgstr "Objednávky mohou být přijaty z informačních stránek o dodavateli"
 
-#: ../../source/acquisitions.rst:740
-#, fuzzy
-msgid "|image839|"
-msgstr "|image869|"
-
-#: ../../source/acquisitions.rst:742
+#: ../../source/acquisitions.rst:1300
 msgid "or the vendor search results page"
 msgstr "nebo ze stránky vyhledání dodavatele"
 
-#: ../../source/acquisitions.rst:744
+#: ../../source/acquisitions.rst:1304
 #, fuzzy
-msgid "|image840|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:746
 msgid ""
-"After clicking 'Receive shipment' you will be asked to enter a vendor "
-"invoice number, a shipment received date, a shipping cost and a budget to "
+"After clicking 'Receive shipments' you will be asked to enter a vendor "
+"invoice number, a shipment received date, a shipping cost and a fund to "
 "subtract that shipping amount from."
 msgstr ""
 "Po kliknutí na 'Přijmout dodávku' budete požádáni o vložení čísla dokladu "
 "dodavatele, data přijetí dodávky, ceny poštovného a rozpočtu do kterého "
 "dodávka patří."
 
-#: ../../source/acquisitions.rst:750
-#, fuzzy
-msgid "|image841|"
-msgstr "|image871|"
+#: ../../source/acquisitions.rst:1308
+msgid "|receive|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:752
+#: ../../source/acquisitions.rst:1310
 msgid ""
 "The receive page will list all items still on order with the vendor "
 "regardless of the basket the item is from."
@@ -1580,12 +2398,39 @@ msgstr ""
 "Stránka příjmů bude vypisovat všechny výtisky, které jsou stále na "
 "objednávce dodavateli, bez ohledu na košík, z kterého pocházejí."
 
-#: ../../source/acquisitions.rst:755
+#: ../../source/acquisitions.rst:1313
 #, fuzzy
-msgid "|image842|"
-msgstr "|image872|"
+msgid "|receivependingorders|"
+msgstr "Příjem objednávek"
 
-#: ../../source/acquisitions.rst:757
+#: ../../source/acquisitions.rst:1317
+msgid "Only items from closed baskets will appear in the pending orders list."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1321
+msgid ""
+"If you have a lot of orders, you can filter the orders using the 'Search' "
+"box just above the table, or the filter boxes at the top of each table "
+"column."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1325
+msgid "|filterorders|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1327
+msgid ""
+"You could, for example, scan the ISBN of the book you are receiving in the "
+"filter box and the table will only show the corresponding orders."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1330
+msgid ""
+"Just make sure to clear the filter boxes when you're done, otherwise, the "
+"other items won't appear."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1333
 msgid ""
 "To receive a specific item, click the 'Receive' link to the right of the "
 "item."
@@ -1593,20 +2438,42 @@ msgstr ""
 "Chcete-li přijmout konkrétní výtisk, klepněte na odkaz \"Přijmout\" vpravo "
 "od výtisku."
 
-#: ../../source/acquisitions.rst:760
-#, fuzzy
-msgid "|image843|"
-msgstr "|image873|"
+#: ../../source/acquisitions.rst:1336 ../../source/acquisitions.rst:1387
+msgid "|receiveitem|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:762
+#: ../../source/acquisitions.rst:1338
 msgid ""
-"From this form you can alter the cost information. You can also choose to "
-"mark only part of the order as received if the vendor didn't send your "
-"entire order by checking only the boxes next to the items on the left that "
-"you want to receive. The values you enter in the 'Replacement cost' and "
-"'Actual cost' will automatically populate the item record by filling in "
-"subfield v (Cost, replacement price) and subfield g (Cost, normal purchase "
-"price) on the item record after saving."
+"Depending on when you chose to create the item (either in the :ref:"
+"`AcqCreateItem <acqcreateitem-label>` system preference, or upon :ref:"
+"`creating your basket <create-a-basket-label>`), the form will look slightly "
+"different."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1343
+msgid ""
+"If you chose to create your item when placing the order, you will have your "
+"item information on the left side and financial information on the right "
+"side."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1346
+msgid "|receiveitem1|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1348
+msgid ""
+"You can check the box next to the item to receive it, or fill out the "
+"'Quantity received' field on the left side."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1353
+#, fuzzy
+msgid ""
+"You can choose to mark only part of the order as received if the vendor did "
+"not send your entire order by checking only the boxes next to the items on "
+"the left that you want to receive or by entering the right amount in the "
+"'Quantity received' field."
 msgstr ""
 "V tomto formuláři můžete měnit informace o ceně. Můžete také označit za "
 "přijatou pouze část objednávky (v případě, že ji dodavatel neposlal celou) - "
@@ -1615,18 +2482,12 @@ msgstr ""
 "doplní v záznamu jednotky do podpole v (Výdaje, zástupná cena) a podpole g "
 "(Výdaje, běžná nákupní cena)."
 
-#: ../../source/acquisitions.rst:770
+#: ../../source/acquisitions.rst:1358
 #, fuzzy
-msgid "|image844|"
-msgstr "|image874|"
-
-#: ../../source/acquisitions.rst:772
 msgid ""
-"You can also make edits to the item record from this form by clicking the "
-"'Edit' link next to each item. This will allow you to enter in accurate call "
-"numbers and barcodes if you'd like to do that at the point of receipt. Once "
-"you have made any changes necessary (to the order and/or items, click 'Save' "
-"to mark the item(s) as received."
+"You can edit the item if needed by clicking on the 'Edit' link. This will "
+"allow you to enter in accurate call numbers and barcodes if you'd like to do "
+"that at the point of receipt."
 msgstr ""
 "Můžete také provést úpravy záznamu jednotky z tohoto formuláře kliknutím na "
 "odkaz \"Upravit\" vedle každé jednotky. To vám umožní vložit přesné "
@@ -1634,65 +2495,89 @@ msgstr ""
 "jste provedli všechny nezbytné změny (na pořadí a/nebo jednotky), klikněte "
 "na tlačítko \"Uložit\" a tak označit jednotky, jako přijaté."
 
-#: ../../source/acquisitions.rst:780
+#: ../../source/acquisitions.rst:1362
+#, fuzzy
 msgid ""
-"If you have your `AcqItemSetSubfieldsWhenReceived "
-"<#AcqItemSetSubfieldsWhenReceived>`__ preference set to add or change values "
-"on received items those changes will take place after you hit 'Save'."
+"You can also alter the cost information (replacement cost and actual cost). "
+"The values you enter there will automatically populate the item record by "
+"filling in subfield v (Cost, replacement price) and subfield g (Cost, normal "
+"purchase price) on the item record after saving."
+msgstr ""
+"V tomto formuláři můžete měnit informace o ceně. Můžete také označit za "
+"přijatou pouze část objednávky (v případě, že ji dodavatel neposlal celou) - "
+"zaškrtnete políčka u jednotek, které chcete označit za přijaté. Hodnoty "
+"zadané do 'Zástupné výdaje' a 'Skutečné výdaje' se po uložení automaticky "
+"doplní v záznamu jednotky do podpole v (Výdaje, zástupná cena) a podpole g "
+"(Výdaje, běžná nákupní cena)."
+
+#: ../../source/acquisitions.rst:1367
+msgid ""
+"If you chose to create your item when receiving the order, you will see the "
+"item creation form on the left side and the financial information on the "
+"right side."
 msgstr ""
 
-#: ../../source/acquisitions.rst:785
-#, fuzzy
-msgid "|image845|"
-msgstr "|image874|"
-
-#: ../../source/acquisitions.rst:787
-msgid ""
-"If the item is no longer available from this vendor you can transfer the "
-"order to another vendor's basket by clicking the 'Transfer' link to the "
-"right of the title. This will pop up a vendor search box."
+#: ../../source/acquisitions.rst:1371
+msgid "|receiveitem2|"
 msgstr ""
 
-#: ../../source/acquisitions.rst:791
-#, fuzzy
-msgid "|image846|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:793
+#: ../../source/acquisitions.rst:1375
 msgid ""
-"From the results you can click 'Choose' to the right of the vendor you would "
-"like to reorder this item from."
-msgstr ""
-"Jednotlivé záznamy můžete stáhnout do systému Koha pomocí odkazu \"Importovat"
-"\" napravo."
-
-#: ../../source/acquisitions.rst:796
-#, fuzzy
-msgid "|image847|"
-msgstr "|image870|"
-
-#: ../../source/acquisitions.rst:798
-msgid ""
-"You will then be presented with the open baskets for that vendor to choose "
-"from. To move the item simply click 'Choose' to the right of the basket you "
-"would like to add the item to."
+"You must fill out the item form and click on 'Add item' or 'Add multiple "
+"items' in order to receive the order. You will not be able to simply change "
+"the 'Quantity received' amount."
 msgstr ""
 
-#: ../../source/acquisitions.rst:802
+#: ../../source/acquisitions.rst:1379
 #, fuzzy
-msgid "|image848|"
-msgstr "|image868|"
+msgid ""
+"You can alter the cost information (replacement cost and actual cost). The "
+"values you enter there will automatically populate the item record by "
+"filling in subfield v (Cost, replacement price) and subfield g (Cost, normal "
+"purchase price) on the item record after saving."
+msgstr ""
+"V tomto formuláři můžete měnit informace o ceně. Můžete také označit za "
+"přijatou pouze část objednávky (v případě, že ji dodavatel neposlal celou) - "
+"zaškrtnete políčka u jednotek, které chcete označit za přijaté. Hodnoty "
+"zadané do 'Zástupné výdaje' a 'Skutečné výdaje' se po uložení automaticky "
+"doplní v záznamu jednotky do podpole v (Výdaje, zástupná cena) a podpole g "
+"(Výdaje, běžná nákupní cena)."
 
-#: ../../source/acquisitions.rst:804
-msgid "Once you have chosen you will be presented with a confirmation message."
-msgstr "Hned po načtení souboru se zobrazí potvrzující zpráva."
+#: ../../source/acquisitions.rst:1384
+msgid ""
+"Finally, if you chose to create your item when cataloging the record, you "
+"will only see the financial information on the right."
+msgstr ""
 
-#: ../../source/acquisitions.rst:806
-#, fuzzy
-msgid "|image849|"
-msgstr "|image869|"
+#: ../../source/acquisitions.rst:1389
+msgid "You can alter the cost information (replacement cost and actual cost)."
+msgstr ""
 
-#: ../../source/acquisitions.rst:808
+#: ../../source/acquisitions.rst:1393
+msgid ""
+"The financial information will not be transferred to the item if the item is "
+"created when cataloging."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1396
+msgid ""
+"Once you have made any changes necessary (to the order and/or items, click "
+"'Save' to mark the item(s) as received."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1399
+msgid "|receiveditems|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1403
+msgid ""
+"If you have your :ref:`AcqItemSetSubfieldsWhenReceived "
+"<AcqItemSetSubfieldsWhenReceived-label>` system preference set to add or "
+"change values on received items those changes will take place after you hit "
+"'Save'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1407
 msgid ""
 "When you're finished receiving items you can navigate away from this page or "
 "click the 'Finish receiving' button at the bottom of the screen."
@@ -1700,141 +2585,404 @@ msgstr ""
 "Po dokončení příjmu jednotky, můžete opustit tuto stránku, nebo klikněte na "
 "tlačítko \"Dokončit příjem\" v dolní části obrazovky."
 
-#: ../../source/acquisitions.rst:811
+#: ../../source/acquisitions.rst:1410
 msgid ""
-"If the item cannot be found anywhere you can cancel the order by clicking "
-"'Delete order' to the far right. This will prompt you to enter your reason "
-"and confirm cancellation."
+"Received orders will have '(received)' before the title in the basket view."
 msgstr ""
 
-#: ../../source/acquisitions.rst:815
-#, fuzzy
-msgid "|image1289|"
-msgstr "|image1218|"
+#: ../../source/acquisitions.rst:1412
+msgid "|basketwithreceived|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:817
+#: ../../source/acquisitions.rst:1416
 msgid ""
-"You will also see that the item is received and/or cancelled if you view the "
+"When all the orders in a basket have been received, the basket will be "
+"removed from the list of baskets for that vendor. You can click 'Show all "
+"baskets' to view the inactive baskets."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1422
+msgid "|showallbaskets|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1427
+#, fuzzy
+msgid "Transferring orders"
+msgstr "Nevyřízené objednávky"
+
+#: ../../source/acquisitions.rst:1429
+msgid ""
+"If the item is no longer available from this vendor you can transfer the "
+"order to another vendor's basket by clicking the 'Transfer' link to the "
+"right of the title on the :ref:`basket page<edit-basket-label>` or the :ref:"
+"`receiving page<receiving-orders-label>`. This will pop up a vendor search "
+"box."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1435
+msgid "|transfersearch|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1437
+msgid ""
+"From the results you can click 'Choose' to the right of the vendor you would "
+"like to reorder this item from."
+msgstr ""
+"Jednotlivé záznamy můžete stáhnout do systému Koha pomocí odkazu \"Importovat"
+"\" napravo."
+
+#: ../../source/acquisitions.rst:1440
+msgid "|transfervendor|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1442
+msgid ""
+"You will then be presented with the open baskets for that vendor to choose "
+"from. To move the item simply click 'Choose' to the right of the basket you "
+"would like to add the item to."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1446
+msgid "|transferbasket|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1448
+msgid "Once you have chosen you will be presented with a confirmation message."
+msgstr "Hned po načtení souboru se zobrazí potvrzující zpráva."
+
+#: ../../source/acquisitions.rst:1450
+#, fuzzy
+msgid ""
+"You will see transferred orders with the canceled orders when viewing the "
 "basket."
+msgstr "Bude to také jedna z možností při vytváření košíku."
+
+#: ../../source/acquisitions.rst:1453 ../../source/acquisitions.rst:1493
+#, fuzzy
+msgid "|cancelledorders|"
+msgstr "Zrušené objednávky"
+
+#: ../../source/acquisitions.rst:1457
+msgid ""
+"Whilst it is possible to re-open your basket (unless it is part of a :ref:"
+"`basket group<create-a-basket-group-label>`, in which case the basket cannot "
+"be reopened), transfer one or more orders and re-close the basket, this is "
+"not recommended. This procedure will update the 'basket closed' date, which "
+"in turn will cause your :ref:`'late order' calculations<claims-and-late-"
+"orders-label>` to be incorrect."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1465
+msgid ""
+"It is preferable to transfer an order from the :ref:`receiving "
+"page<receiving-orders-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1471
+#, fuzzy
+msgid "Cancelling orders"
+msgstr "Zrušené objednávky"
+
+#: ../../source/acquisitions.rst:1473
+msgid ""
+"If the item cannot be found anywhere you can cancel the order by clicking "
+"'Cancel order' or 'Cancel order and delete catalog record' to the far right "
+"on the :ref:`basket page<edit-basket-label>` or the :ref:`receiving "
+"page<receiving-orders-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1480
+msgid "This will prompt you to enter your reason and confirm cancellation."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1482
+#, fuzzy
+msgid "|cancelorder|"
+msgstr "Zrušené objednávky"
+
+#: ../../source/acquisitions.rst:1486
+msgid ""
+"The cancellation reasons drop-down menu are populated by the ORDER"
+"\\_CANCELLATION\\_REASON :ref:`authorized values category<existing-values-"
+"label>`. If there aren't any authorized values in that category, it will be "
+"a free text field instead of a drop-down menu."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1491
+#, fuzzy
+msgid "You will also see that the item is cancelled if you view the basket."
 msgstr "Uvidíte, že jednotka je přijat a/nebo zrušena, pokud zobrazíte koš."
 
-#: ../../source/acquisitions.rst:820
-#, fuzzy
-msgid "|image850|"
-msgstr "|image870|"
+#: ../../source/acquisitions.rst:1497
+msgid ""
+"Whilst it is possible to re-open your basket (unless it is part of a :ref:"
+"`basket group<create-a-basket-group-label>`, in which case the basket cannot "
+"be reopened), cancel one or more orders and re-close the basket, this is not "
+"recommended. This procedure will update the 'basket closed' date, which in "
+"turn will cause your :ref:`'late order' calculations<claims-and-late-orders-"
+"label>` to be incorrect."
+msgstr ""
 
-#: ../../source/acquisitions.rst:825
+#: ../../source/acquisitions.rst:1505
+msgid ""
+"It is preferable to cancel an order from the :ref:`receiving page<receiving-"
+"orders-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1511
 msgid "Invoices"
 msgstr "Doklady"
 
-#: ../../source/acquisitions.rst:827
+#: ../../source/acquisitions.rst:1513
+#, fuzzy
 msgid ""
-"When orders are received invoices are generated. Invoices can be searched by "
-"clicking on 'Invoices' in the left of the Acquisitions page."
+"When :ref:`orders are received<receiving-orders-label>` invoices are "
+"generated. Invoices can be searched by clicking on 'Invoices' in the left of "
+"the Acquisitions page."
 msgstr ""
 "Pokud jsou přijímány objednávky, jsou generovány doklady. Doklady lze "
 "vyhledávat kliknutím na \"fdoklady\" v levé části stránky akvizice."
 
-#: ../../source/acquisitions.rst:830
+#: ../../source/acquisitions.rst:1517
 #, fuzzy
-msgid "|image851|"
-msgstr "|image871|"
+msgid "|invoicesearch|"
+msgstr "Doklady"
 
-#: ../../source/acquisitions.rst:832
+#: ../../source/acquisitions.rst:1519
+#, fuzzy
 msgid ""
-"After searching, your results will appear to the right of the search options."
+"After a search, the results will appear to the right of the search options."
 msgstr "Po vyhledání se výsledky objeví napravo od možností vyhledávání."
 
-#: ../../source/acquisitions.rst:835
+#: ../../source/acquisitions.rst:1521 ../../source/acquisitions.rst:1622
 #, fuzzy
-msgid "|image852|"
-msgstr "|image872|"
+msgid "|invoices|"
+msgstr "Doklady"
 
-#: ../../source/acquisitions.rst:837
+#: ../../source/acquisitions.rst:1523
 msgid ""
-"From the results you can click the 'Details' link to see the full invoice or "
-"'Close' to note that the invoice is closed/paid for."
+"At the bottom of the table, there is a button to :ref:`merge selected "
+"invoices<merging-invoices-label>` and a button to close selected invoices."
 msgstr ""
-"Ve výsledcích můžete kliknout na odkaz 'Podrobnosti' pro zobrazení celého "
-"dokladu, nebo na 'Uzavřeno' pro oznámení, že doklad je uzavřený/zaplacený."
 
-#: ../../source/acquisitions.rst:840
+#: ../../source/acquisitions.rst:1527
+msgid ""
+"The 'Actions' button on the right allows various actions on a single invoice:"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1529
+msgid "Details: show the full invoice"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1531
+msgid "Close: close the invoice to indicate that the invoice is paid for"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1533
+msgid ""
+"Delete: delete the invoice; this option is only available for invoices that "
+"have no items received on them"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1536
+msgid ""
+"The detailed invoice page presents all the information about the invoice."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1538
 #, fuzzy
-msgid "|image853|"
-msgstr "|image873|"
+msgid "|invoice|"
+msgstr "Doklady"
 
-#: ../../source/acquisitions.rst:842
+#: ../../source/acquisitions.rst:1540
+msgid ""
+"Invoice number: the invoice number entered upon :ref:`receiving<receiving-"
+"orders-label>` is editable here"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1543
+msgid ""
+"Shipment date: date entered upon :ref:`receiving<receiving-orders-label>` is "
+"editable here"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1546
+msgid "Billing date: enter the billing date of the invoice"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1548
+msgid ""
+"Shipping cost: the shipping cost entered upon :ref:`receiving<receiving-"
+"orders-label>` is editable here"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1551
+msgid ""
+"Shipping fund: the fund from which to subtract the shipping cost chosen "
+"upon :ref:`receiving<receiving-orders-label>` is editable here"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1554
+msgid ""
+"Status: the status of the invoice, either open or closed; if closed, the "
+"closing date will also appear"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1557
+msgid ""
+"Close: if the invoice is still open, it can be closed by checking this box"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1559
+msgid ""
+"Reopen: if the invoice is closed, it can be reopened by checking this box"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1561
+msgid ""
+"In the Adjustments section, you can add adjustments to your invoices by "
+"clicking 'Add an adjustment'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1564
+msgid ""
+"These adjustments can be for adjusting the price that is offset by rounding "
+"or adding a credit to the invoice, for example."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1567
+msgid "|adjustments|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1569
+#, fuzzy
+msgid ""
+"Amount: enter the amount of the adjustment (can be positive or negative)"
+msgstr "Amount: celková částka k platbě nebo poplatku"
+
+#: ../../source/acquisitions.rst:1571
+#, fuzzy
+msgid "Reason: choose a reason, if needed"
+msgstr "-- Vyberte důvod -- "
+
+#: ../../source/acquisitions.rst:1575
+msgid ""
+"The reasons are populated by the ADJ\\_REASON :ref:`authorized values "
+"category<authorized-values-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1578
+#, fuzzy
+msgid "Note: enter a note, if needed"
+msgstr "-- Vyberte důvod -- "
+
+#: ../../source/acquisitions.rst:1580
+msgid "Fund: choose the fund from which the adjustment amount should be taken"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1582
+msgid ""
+"Encumber while invoice open: if this is checked, the amount of the "
+"adjustment will be taken out of the fund immediately. If it is not checked, "
+"the amount will be subtracted only when the invoice is closed."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1586
+#, fuzzy
+msgid "Click on 'Update adjustments' to save your adjustments."
+msgstr "Přidat opravu"
+
+#: ../../source/acquisitions.rst:1588
+msgid ""
+"If you need to change the adjustment afterwards, you can do so in the table "
+"and click on 'Update adjustments'."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1591
+msgid "|adjustments2|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1596
+#, fuzzy
+msgid "Attaching files to invoices"
+msgstr "Soubory připojené k dokladu"
+
+#: ../../source/acquisitions.rst:1598
 msgid ""
 "If you're allowing the uploading of acquisitions files with the :ref:"
-"`AcqEnableFiles` preference you will see the option to manage invoice files "
-"next to the link to 'Go to receipt page'"
+"`AcqEnableFiles <AcqEnableFiles-label>` system preference you will see the "
+"option to manage invoice files next to the link to 'Go to receipt page'"
 msgstr ""
 
-#: ../../source/acquisitions.rst:847
-#, fuzzy
-msgid "|image1290|"
-msgstr "|image249|"
+#: ../../source/acquisitions.rst:1603
+msgid "|AcqEnableFiles|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:849
+#: ../../source/acquisitions.rst:1605
 msgid "To see or attach new files click the 'Manage invoice files' link"
 msgstr ""
 
-#: ../../source/acquisitions.rst:851
-#, fuzzy
-msgid "|image854|"
-msgstr "|image874|"
-
-#: ../../source/acquisitions.rst:853
-#, fuzzy
-msgid ""
-"From here you can find a file to upload and/or see the files you have "
-"already attached."
-msgstr "Zde můžete upravovat nebo odstraňovat již přidané jednotky."
-
-#: ../../source/acquisitions.rst:856
-#, fuzzy
-msgid "|image855|"
-msgstr "|image875|"
-
-#: ../../source/acquisitions.rst:858
-msgid ""
-"From the invoice search results you can also merge together two invoices "
-"should you need to. Simply click the checkbox to the left of the invoices "
-"you would like to merge and click the 'Merge selected invoices' button at "
-"the bottom of the page. You will be presented with a confirmation screen:"
+#: ../../source/acquisitions.rst:1607
+msgid "|noinvoicefiles|"
 msgstr ""
 
-#: ../../source/acquisitions.rst:864
+#: ../../source/acquisitions.rst:1609
 #, fuzzy
-msgid "|image856|"
-msgstr "|image868|"
+msgid ""
+"From here you can find a file to upload and see the files you have already "
+"attached."
+msgstr "Zde můžete upravovat nebo odstraňovat již přidané jednotky."
 
-#: ../../source/acquisitions.rst:866
+#: ../../source/acquisitions.rst:1612
+#, fuzzy
+msgid "|invoicefiles|"
+msgstr "Doklady"
+
+#: ../../source/acquisitions.rst:1617
+#, fuzzy
+msgid "Merging invoices"
+msgstr "Sloučit doklady"
+
+#: ../../source/acquisitions.rst:1619
+msgid ""
+"From the invoice search results you can also merge together two invoices or "
+"more, should you need to."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1624
+msgid ""
+"Simply click the checkbox to the left of the invoices you would like to "
+"merge and click the 'Merge selected invoices' button at the bottom of the "
+"page. You will be presented with a form to confirm the merge:"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1628
+#, fuzzy
+msgid "|mergeinvoices|"
+msgstr "Sloučit doklady"
+
+#: ../../source/acquisitions.rst:1630
 msgid ""
 "Click on the row of the invoice number you would like to keep and it will be "
 "highlighted in yellow. Enter any different billing information in the fields "
-"provided and click 'Merge'. The two invoices will become one."
+"provided and click 'Merge'. The invoices will become one."
 msgstr ""
 
-#: ../../source/acquisitions.rst:874
+#: ../../source/acquisitions.rst:1638
 #, fuzzy
-msgid "Claims & Late Orders"
+msgid "Claims and late orders"
 msgstr "Reklamace &amp; Nevyřízené objednávky"
 
-#: ../../source/acquisitions.rst:876
+#: ../../source/acquisitions.rst:1640
 msgid ""
-"If you have entered in an email address for the vendors in your system you "
-"can send them claim emails when an order is late. Before you can send claims "
-"you will need to set up an `acquisitions claim notice <#ACQCLAIM>`__."
+"The 'Late orders' link on the acquisitions main page leads to a report where "
+"all orders can be filtered to find the late orders."
 msgstr ""
-"Pokud jste zadali na e-mailovou adresu pro dodavatele ve vašem systému, "
-"můžete jim poslat reklamace e-mailem, když objednávka je opožděná.  Předtím, "
-"než budete moci odesílat reklamaci budete muset nastavit ` Reklamace "
-"akvizice <#ACQCLAIM>`__."
 
-#: ../../source/acquisitions.rst:881
+#: ../../source/acquisitions.rst:1643
+#, fuzzy
 msgid ""
-"Upon clicking on the link to 'Late Orders' from the Acquisitions page you "
+"Upon clicking on the link to 'Late orders' from the Acquisitions page you "
 "will be presented with a series of filter options on the left hand side. "
 "These filters will be applied only closed baskets."
 msgstr ""
@@ -1842,19 +2990,43 @@ msgstr ""
 "předložena řada na levé straně. Tyto filtry budou použity pouze pro uzavřené "
 "koše."
 
-#: ../../source/acquisitions.rst:885
-#, fuzzy
-msgid "|image857|"
-msgstr "|image870|"
+#: ../../source/acquisitions.rst:1647
+msgid "|acqclaimfilter|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:889
+#: ../../source/acquisitions.rst:1649
 msgid ""
-"The vendor pull down only shows vendors with closed baskets that are late."
+"Order date: this filter limits the results to orders from baskets closed "
+"more than this number of days ago. This defaults to 0, meaning all orders "
+"from closed baskets are shown in the list."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1655
+msgid ""
+"The order date is the date the :ref:`basket was closed<ordering-closing-"
+"basket-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1658
+msgid ""
+"Estimated delivery date from ... to ...: this filter limits the results to "
+"orders estimated to be delivered between two dates. The estimated delivery "
+"date is calculated as follows: order date (date the basket was closed) + "
+"delivery time entered when :ref:`creating the vendor<add-a-vendor-label>`."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1663
+msgid "Vendor: this filter limits the results to orders to a specific vendor."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1667
+#, fuzzy
+msgid "The vendor drop-down menu only shows vendors with closed baskets."
 msgstr ""
 "Roletka s dodavateli ukazuje pouze na dodavatele s uzavřenými košíky, které "
 "jsou zpožděné."
 
-#: ../../source/acquisitions.rst:892
+#: ../../source/acquisitions.rst:1669
 msgid ""
 "Once you filter your orders to show you the things you consider to be late "
 "you will be presented with a list of these items."
@@ -1862,449 +3034,469 @@ msgstr ""
 "Jakmile filtrujete vaše objednávky tak, aby vám ukázaly na jednotky, které "
 "považujete za zpožděné, bude vám nabídnut seznam těchto jednotek."
 
-#: ../../source/acquisitions.rst:895
+#: ../../source/acquisitions.rst:1672
 #, fuzzy
-msgid "|image858|"
-msgstr "|image868|"
+msgid "|lateorders|"
+msgstr "Podání objednávky"
 
-#: ../../source/acquisitions.rst:897
+#: ../../source/acquisitions.rst:1676
 msgid ""
-"To the right of each late title you will be see a checkbox. Check off the "
-"ones you want a claim letter sent to and click 'Claim Order' at the bottom "
-"right of the list. This will automatically send an email to the vendor at "
-"the email address you have on file."
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: late_orders)."
 msgstr ""
-"Napravo od každého opožděného titulu, uvidíte zaškrtávací políčko. Zatrhněte "
-"ty, na které chcete zaslat reklamační dopis a klikněte na tlačítko "
-"\"Reklamovat objednávku\" v pravém dolním rohu seznamu. Tím se automaticky "
-"pošle e-mail dodavateli na e-mailovou adresu, kterou jste uvedli."
 
-#: ../../source/acquisitions.rst:904
-msgid ""
-"The Estimated Delivery Date is based on the Delivery time value entered on "
-"the vendor record."
+#: ../../source/acquisitions.rst:1680
+msgid "There are several options for claiming late orders."
 msgstr ""
-"Předpokládané datum expedice je založeno na hodnotě \"Dodací čas\" uvedené "
-"na dodavatelském záznamu."
 
-#: ../../source/acquisitions.rst:907
+#: ../../source/acquisitions.rst:1682
 #, fuzzy
 msgid ""
-"If you would rather use a different acquisition claim letter (other than the "
-"default) you can :ref:`create that in the notices module <adding-notices-&-"
-"slips-label>` and choose it from the menu above the list of late items."
+"If you have entered in an email address for a :ref:`contact at the "
+"vendor's<add-a-vendor-label>` in your system you can send them claim emails "
+"when an order is late."
 msgstr ""
-"Existuje defaultní reklamační dopis na akvizice. Pokud byste raději použili "
-"jiný, můžete ho vytvořit tak, že ho v modulu \"Oznámení\" vybrete z nabídky "
-"nad seznamem opožděných výtisků."
+"Pokud jste zadali na e-mailovou adresu pro dodavatele ve vašem systému, "
+"můžete jim poslat reklamace e-mailem, když objednávka je opožděná.  Předtím, "
+"než budete moci odesílat reklamaci budete muset nastavit ` Reklamace "
+"akvizice <#ACQCLAIM>`__."
 
-#: ../../source/acquisitions.rst:911
-#, fuzzy
-msgid "|image859|"
-msgstr "|image869|"
+#: ../../source/acquisitions.rst:1686
+msgid "Choose the notice to be sent in the 'Claim using notice' drop down menu"
+msgstr ""
 
-#: ../../source/acquisitions.rst:916
-msgid "Acquisition Searches"
-msgstr "Vyhledávání akvizic"
+#: ../../source/acquisitions.rst:1688
+msgid "|claimletter|"
+msgstr ""
 
-#: ../../source/acquisitions.rst:918
+#: ../../source/acquisitions.rst:1692
 msgid ""
-"At the top of the various Acquisition pages there is a quick search box "
-"where you can perform either a Vendor Search or an Order Search."
+"The default notice is :ref:`'Acquisition claim' (code ACQCLAIM)<existing-"
+"notices-and-slips-label>`. It can be modified in the :ref:`Notices & slips "
+"tool<notices-and-slips-label>`."
 msgstr ""
-"Nahoře různých stran Akvizice se nachází pole rychlého vyhledávání, kde "
-"můžete vyhledat buď dodavatele nebo objednávku."
 
-#: ../../source/acquisitions.rst:921
-#, fuzzy
-msgid "|image860|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:923
+#: ../../source/acquisitions.rst:1696
 msgid ""
-"In the Vendor Search you can enter any part of the vendor name to get "
-"results."
+"You can :ref:`add different notices<adding-notices-and-slips-label>`. When "
+"creating a new notice, choose 'Claim acquisition'."
 msgstr ""
-"Pro vyhledání dodavatelů lze ve Vyhledávání dodavatelů zadat libovolnou část "
-"jména dodavatele."
 
-#: ../../source/acquisitions.rst:926
-#, fuzzy
-msgid "|image861|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:1700 ../../source/acquisitions.rst:1707
+msgid "Check the box to the right of the late titles to claim"
+msgstr ""
 
-#: ../../source/acquisitions.rst:928
+#: ../../source/acquisitions.rst:1702
+msgid "Click 'Claim order' at the bottom right of the list."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1704
 msgid ""
-"Using the Orders Search you can search for items that have been ordered with "
-"or without the vendor."
+"If the vendor does not have a contact with an email address, you can "
+"download the list of title to claim as a CSV file"
 msgstr ""
-"Použitím \"Hledání objednávek\" můžete vyhledávat výtisky, které byly "
-"objednány s prodejcem nebo bez prodejce."
 
-#: ../../source/acquisitions.rst:931
-#, fuzzy
-msgid "|image862|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:1709
+msgid "Click 'Export as CSV' at the bottom right of the list"
+msgstr ""
 
-#: ../../source/acquisitions.rst:933
+#: ../../source/acquisitions.rst:1713
 msgid ""
-"You can enter info in one or both fields and you can enter any part of the "
-"title and/or vendor name."
+"The default CSV profile used is 'Late orders'. You can modify it or add new "
+"ones in the :ref:`CSV profiles tool <csv-profiles-label>`."
 msgstr ""
-"Můžete zadat informace do jednoho nebo obou polí a můžete zadat libovolnou "
-"část názvu a/nebo název dodavatele."
 
-#: ../../source/acquisitions.rst:936
-#, fuzzy
-msgid "|image863|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:938
+#: ../../source/acquisitions.rst:1716
 msgid ""
-"Clicking the plus sign to the right of the Vendor search box will expand the "
-"search and allow you to search for additional fields."
+"If adding a new one, choose profile type: SQL and usage: Export late orders."
 msgstr ""
-"Kliknutím na znaménko plus, napravo do pole hledání dodavatele, se rzozšíří "
-"toto hledání a budeme moci přidat další vyhledávací pole."
 
-#: ../../source/acquisitions.rst:941
+#: ../../source/acquisitions.rst:1722
 #, fuzzy
-msgid "|image864|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:943
-msgid ""
-"Clicking Advanced Search to the right of the search button will give you all "
-"of the order search options available."
-msgstr ""
-"Kliknutím na Pokročilé vyhledávání vpravo od tlačítka pro vyhledávání budete "
-"mít k dispozici všechny možnosti pořadí vyhledávání."
-
-#: ../../source/acquisitions.rst:946
-#, fuzzy
-msgid "|image865|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:951
-msgid "Budget/Fund Tracking"
+msgid "Budget/fund tracking"
 msgstr "Sledování Rozpočtů/fondů"
 
-#: ../../source/acquisitions.rst:953
+#: ../../source/acquisitions.rst:1724
 msgid ""
 "On the main acquisitions page there will be a table showing you all of your "
 "active funds and a breakdown of what has been ordered or spent against them."
 msgstr ""
 
-#: ../../source/acquisitions.rst:957
-#, fuzzy
-msgid "|image866|"
-msgstr "|image868|"
-
-#: ../../source/acquisitions.rst:959
+#: ../../source/acquisitions.rst:1732
 msgid ""
-"Clicking on the linked amounts under spent or ordered will show you a "
-"summary of the titles ordered/received on that budget."
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: accounts)."
 msgstr ""
 
-#: ../../source/acquisitions.rst:962
-#, fuzzy
-msgid "|image867|"
-msgstr "|image868|"
+#: ../../source/acquisitions.rst:1738
+msgid ""
+"If the total line is confusing for the funds you have set up you can hide it "
+"by adding this code to the :ref:`IntranetUserCSS <IntranetUserCSS-label>` "
+"preference."
+msgstr ""
 
-#: ../../source/acquisitions.rst:967
-#, fuzzy
-msgid "EDI Process"
-msgstr "Zpracovat"
+#: ../../source/acquisitions.rst:1746
+msgid "The 'Expand all' link will show all funds and sub-funds."
+msgstr ""
 
-#: ../../source/acquisitions.rst:969
+#: ../../source/acquisitions.rst:1748
+msgid "The 'Collapse all' link will show only first level funds."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1750
+msgid ""
+"The 'Hide inactive budgets' will hide budgets that are not currently active "
+"(such as previous years' budgets)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1753
+msgid ""
+"The 'Show inactive budgets' will show budgets that are not currently active "
+"(such as previous years' budgets)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1756
+msgid ""
+"If you have several libraries in your system and have funds assigned to "
+"different libraries, you can filter the table to show only the funds for a "
+"specific library."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1760
+msgid ""
+"To see a history of all orders in a fund you can click on the linked amount "
+"and it will run a search for you."
+msgstr ""
+"Abyste viděli historii všech objednávek z fondu, můžete kliknout na částku a "
+"rozběhne se pro vás vyhledání"
+
+#: ../../source/acquisitions.rst:1763
+msgid "|fundbreakdown|"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1768
+#, fuzzy
+msgid "EDI process"
+msgstr "DBX processed"
+
+#: ../../source/acquisitions.rst:1770
 msgid ""
 "Previous sections explain all ordering options, this section pulls out the "
 "parts related to EDI or EDIFACT ordering to help those who are only using "
 "EDI for ordering."
 msgstr ""
 
-#: ../../source/acquisitions.rst:975
+#: ../../source/acquisitions.rst:1776
 msgid ""
-"Koha uses the EDIFACT standard not the X12 standard for electronic ordering."
+"In order to use EDIFACT in Koha, the :ref:`EDIFACT system preference<edifact-"
+"syspref-label>` must be enabled."
 msgstr ""
 
-#: ../../source/acquisitions.rst:981
-msgid "EDI Questions for Vendors"
-msgstr ""
-
-#: ../../source/acquisitions.rst:983
+#: ../../source/acquisitions.rst:1781
 msgid ""
-"You will want to gather the following information from your vendors before "
-"beginning the set up process in Koha."
+"Koha uses the EDIFACT standard (EDItEUR and BiC) not the X12 standard for "
+"electronic ordering."
 msgstr ""
 
-#: ../../source/acquisitions.rst:986
+#: ../../source/acquisitions.rst:1787
+msgid "Setting up EDI in Koha"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1789
 msgid ""
-"**EDI Accounts:** *This is the basic connection information for your vendor. "
-"This will be used to fill in the :ref:`EDI Accounts` section.*"
-msgstr ""
-
-#: ../../source/acquisitions.rst:990
-msgid "**Vendor:** The name of the vendor"
-msgstr ""
-
-#: ../../source/acquisitions.rst:992
-msgid ""
-"**Description:** A short description if additional explanation is needed "
-"( especially if you have multiple accounts for one vendor )."
-msgstr ""
-
-#: ../../source/acquisitions.rst:995
-msgid ""
-"**Transport:** Does the vendor transmit EDI files via FTP, SFTP, or "
-"something else the requires special processing?"
-msgstr ""
-
-#: ../../source/acquisitions.rst:998
-msgid "**Remote host:** The URL or IP address of the FTP/SFTP server"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1000
-msgid "**Username:** The username for the above server"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1002
-msgid "**Password:** The password for the above server"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1004
-msgid ""
-"**Download directory:** The path on the server that contains files for Koha "
-"to download and process"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1007
-msgid ""
-"**Upload directory:** The path on the server that Koha will upload files to "
-"for your vendor to process"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1010
-msgid "**Qualifier:** Who assigned the SAN below?"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1012 ../../source/acquisitions.rst:1029
-#: ../../source/acquisitions.rst:1071
-#, fuzzy
-msgid "Choose one of the following:"
-msgstr "Žádné z následujících"
-
-#: ../../source/acquisitions.rst:1014 ../../source/acquisitions.rst:1031
-#: ../../source/acquisitions.rst:1073
-#, fuzzy
-msgid "EAN International"
-msgstr "a- Mezinárodní standard"
-
-#: ../../source/acquisitions.rst:1016 ../../source/acquisitions.rst:1033
-#: ../../source/acquisitions.rst:1075
-msgid "(31B) US SAN Agency"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1018 ../../source/acquisitions.rst:1035
-#: ../../source/acquisitions.rst:1077
-msgid "Assigned by supplier"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1020 ../../source/acquisitions.rst:1037
-#: ../../source/acquisitions.rst:1079
-msgid "Assigned by buyer"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1022
-msgid "**SAN:** The identifier for the vendor"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1024
-msgid ""
-"*Buyer qualifier and SAN are optional. Some vendors require a second buyer "
-"identifier in addition to the account EAN*."
-msgstr ""
-
-#: ../../source/acquisitions.rst:1027
-msgid "**Buyer qualifier:** Who assigned the SAN below?"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1039
-msgid "**Buyer SAN:** The identifier for the library"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1041
-msgid ""
-"**Quotes enabled:** [y/n] Does this vendor support sending and receiving "
-"quotes via EDIfact and do you want to send and receive quotes via EDIfact?"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1045
-msgid ""
-"**Orders enabled:** [y/n] Does this vendor support sending and receiving "
-"orders via EDIfact and do you want to send and receive orders via EDIfact?"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1049
-msgid ""
-"**Invoices enabled:**\\ [y/n] Does this vendor support sending and receiving "
-"invoices via EDIfact and do you want to send and receive invoices via "
-"EDIfact?"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1053
-msgid "**Order file suffix:** The file suffix for order files"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1055
-msgid "**Quote file suffix:** The file suffix for quote files"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1057
-msgid "**Invoice file suffix:** The file suffix for invoice files"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1059
-msgid "**Account number(s):** (list them all)"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1061
-msgid "**Account description(s):** (the summary of what this number is for)"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1063
-msgid ""
-"**EANs:** *Each library using EDIfact needs to specify a buyer identifier "
-"know as a SAN or EAN. This will fill in the :ref:`Library EANs <library-eans-"
-"label>` setting.*"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1067
-#, fuzzy
-msgid "**Library**"
-msgstr "Knihovna"
-
-#: ../../source/acquisitions.rst:1069
-msgid "**EAN**"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1081
-msgid ""
-"**MARC Order Fields or Grid Ordering:** *These values will fill in the :ref:"
-"`MarcFieldsToOrder` preference.*"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1084
-msgid "**price:** MARC21 field that contains the item price"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1086
-msgid ""
-"**quantity:** MARC21 field that contains the number of items for the given "
-"record"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1089
-msgid ""
-"**budget\\_code:** MARC21 field that contains the Koha budget code to be "
-"debited"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1092
-msgid ""
-"**discount:** MARC21 field the contains the discount as a percentage the the "
-"price will be discounted by"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1095
-msgid "**sort2:** MARC21 field that will populate custom field sort1"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1097
-msgid "**sort2:** MARC21 field that will populate custom field sort2"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1102
-#, fuzzy
-msgid "EDI Setup"
-msgstr "Nastavit"
-
-#: ../../source/acquisitions.rst:1104
-msgid ""
-"Before you begin ordering using EDI you will want to take the following "
+"Before you begin ordering using EDI you will need to take the following "
 "steps:"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1107
+#: ../../source/acquisitions.rst:1791
 msgid ""
-"Ask your vendor/bookseller/jobber for :ref:`connection information <edi-"
-"questions-for-vendors-label>`"
+"Ask your vendor/bookseller/jobber for their :ref:`connection information "
+"<edi-questions-for-vendors-label>`"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1110
+#: ../../source/acquisitions.rst:1794
 msgid ""
 "It might also be beneficial to ask for a few sample EDIFACT files from the "
 "vendor"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1113
+#: ../../source/acquisitions.rst:1797
 msgid ""
 "Share with your vendor/bookseller/jobber your :ref:`library codes <libraries-"
-"&-groups-label>`, :ref:`item type codes <item-types-label>`, :ref:`fund "
-"codes <funds-label>`, and any other codes or :ref:`authorized values "
-"<authorized-values-label>` they might need for creating your MARC order "
-"records"
+"label>`, :ref:`item type codes <item-types-label>`, :ref:`fund codes <funds-"
+"label>`, and any other codes or :ref:`authorized values <authorized-values-"
+"label>` they might need for creating your MARC order records"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1119
+#: ../../source/acquisitions.rst:1803
 msgid ""
 "Communicate with your support provider or the community about whether you "
 "will need a plugin based on your vendor's answers"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1122
+#: ../../source/acquisitions.rst:1806
 msgid ""
 "For example ByWater Solutions has published plugins for specific vendors "
 "here: https://github.com/bywatersolutions/koha-plugin-edifact-enhanced"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1126
+#: ../../source/acquisitions.rst:1810
 msgid ""
 ":ref:`Enter the vendor/bookseller/jobber <add-a-vendor-label>` in "
 "Acquisitions"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1129
-msgid "Review your :ref:`Acquisitions system preferences <acquisitions-label>`"
-msgstr ""
-
-#: ../../source/acquisitions.rst:1131
+#: ../../source/acquisitions.rst:1813
 msgid ""
-"Be sure to fill in the :ref:`MarcFieldsToOrder` preference with values for "
-"order files"
+"Review your :ref:`Acquisitions system preferences <acquisitions-system-"
+"preferences-label>`"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1134
+#: ../../source/acquisitions.rst:1816
+msgid ""
+"Be sure to fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` "
+"system preference with values for order files (see the :ref:`MARC order "
+"fields<marc-order-fields-edi-label>` section below)"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1820
 #, fuzzy
-msgid "Enter your :ref:`EDI Accounts`"
+msgid "Enter your :ref:`EDI Accounts<edi-accounts-label>`"
 msgstr "Dodavatelské EDI účty"
 
-#: ../../source/acquisitions.rst:1136
-msgid "Enter your :ref:`Library EANs`"
+#: ../../source/acquisitions.rst:1822
+msgid "Enter your :ref:`Library EANs<library-eans-label>`"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1138
+#: ../../source/acquisitions.rst:1824
 msgid ""
-"Turn on the :ref:`EDI Cron <edi-message-processing-label>` so that it can "
-"process files"
+"Turn on the :ref:`EDI cron <cron-edi-message-processing-label>` so that it "
+"can process files"
 msgstr ""
 
-#: ../../source/acquisitions.rst:1143
+#: ../../source/acquisitions.rst:1830
 #, fuzzy
-msgid "EDI Ordering"
-msgstr "Automatické objednávání"
+msgid "EDI questions for vendors"
+msgstr "Zobrazit košíky dodavatele %s"
 
-#: ../../source/acquisitions.rst:1145
+#: ../../source/acquisitions.rst:1832
+msgid ""
+"You will need to gather the following information from your vendors before "
+"beginning the set up process in Koha."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1838
+msgid "EDI accounts"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1840
+msgid ""
+"EDI accounts: This is the basic connection information for your vendor. It "
+"will be used to fill in the :ref:`EDI accounts<edi-accounts-label>` section."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1844
+msgid "Vendor: The name of the vendor"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1846
+msgid ""
+"Description: A short description if additional explanation is needed "
+"(especially if you have multiple accounts for one vendor)."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1849
+msgid ""
+"Transport: Does the vendor transmit EDI files via FTP, SFTP, or something "
+"else that requires special processing?"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1852 ../../source/acquisitions.rst:1874
+#: ../../source/acquisitions.rst:1889 ../../source/acquisitions.rst:1930
+msgid "Options:"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1854
+msgid "FTP"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1856
+msgid "SFTP"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1858
+msgid "FILE"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1860
+msgid "Remote host: The URL or IP address of the FTP/SFTP server"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1862
+msgid "Username: The username for the above server"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1864
+msgid "Password: The password for the above server"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1866
+msgid ""
+"Download directory: The path on the server that contains files for Koha to "
+"download and process"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1869
+msgid ""
+"Upload directory: The path on the server that Koha will upload files to for "
+"your vendor to process"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1872
+msgid "Qualifier: Who assigned the SAN below?"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1876 ../../source/acquisitions.rst:1932
+#, fuzzy
+msgid "EAN International (14)"
+msgstr "a- Mezinárodní standard"
+
+#: ../../source/acquisitions.rst:1878 ../../source/acquisitions.rst:1934
+msgid "US SAN Agency (31B)"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1880 ../../source/acquisitions.rst:1936
+#, fuzzy
+msgid "Assigned by supplier (91)"
+msgstr "Řádek po řádku"
+
+#: ../../source/acquisitions.rst:1882 ../../source/acquisitions.rst:1938
+#, fuzzy
+msgid "Assigned by buyer (92)"
+msgstr "Řádek po řádku"
+
+#: ../../source/acquisitions.rst:1884
+msgid "SAN: The identifier for the vendor"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1886
+msgid ""
+"Standard: Which standard is used by the vendor, this will change how the EDI "
+"messages are interpreted"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1891
+msgid "BiC"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1893
+msgid "EDItEUR"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1895
+msgid ""
+"Quotes enabled: (yes or no) Does this vendor support sending and receiving "
+"quotes via EDIFACT and do you want to send and receive quotes via EDIFACT?"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1899
+msgid ""
+"Orders enabled: (yes or no) Does this vendor support sending and receiving "
+"orders via EDIFACT and do you want to send and receive orders via EDIFACT?"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1903
+msgid ""
+"Invoices enabled: (yes or no) Does this vendor support sending and receiving "
+"invoices via EDIFACT and do you want to send and receive invoices via "
+"EDIFACT?"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1907
+msgid ""
+"Responses enabled: (yes or no) Does this vendor support sending and "
+"receiving responses via EDIFACT and do you want to send and receive invoices "
+"via EDIFACT?"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1911
+msgid ""
+"Automatic ordering: (yes or no) Check this box if you want quotes to "
+"automatically generate orders."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1917
+msgid "EAN"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1919
+msgid ""
+"Each library using EDIFACT needs to specify a buyer identifier know as a SAN "
+"or EAN. This will fill in the :ref:`Library EANs <library-eans-label>` "
+"setting."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1922
+msgid "Library: Choose the library this EAN represents"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1924
+msgid "Description: Add a description to this EAN, if needed"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1926
+msgid "EAN: Enter the EAN"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1928
+msgid "Qualifier: Choose who assigned the EAN above"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1943
+msgid "MARC order fields or grid ordering"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1945
+msgid ""
+"These values will fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-"
+"label>` system preference."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1947
+msgid "price: MARC21 field that contains the item price"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1949
+msgid ""
+"quantity: MARC21 field that contains the number of items for the given record"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1951
+msgid ""
+"budget\\_code: MARC21 field that contains the Koha budget code to be debited"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1953
+msgid ""
+"discount: MARC21 field the contains the discount as a percentage the the "
+"price will be discounted by"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1956
+msgid "sort1: MARC21 field that will populate custom field sort1"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1958
+msgid "sort2: MARC21 field that will populate custom field sort2"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1963
+msgid "Ordering via EDI"
+msgstr ""
+
+#: ../../source/acquisitions.rst:1965
 msgid ""
 "The first step in ordering using EDI happens on the book vendor's website. "
 "Each seller will use different language, but you will need to place your "
@@ -2314,29 +3506,22 @@ msgid ""
 "want to log in to Koha and continue the process there."
 msgstr ""
 
-#: ../../source/acquisitions.rst:1152
-msgid ""
-"Visit the :ref:`Stage MARC Records for Import` tool and upload your file. "
-"Once presented with the confirmation screen proceed to Acquisitions."
-msgstr ""
-
-#: ../../source/acquisitions.rst:1156
+#: ../../source/acquisitions.rst:1972
 msgid ""
 "In Acquisitions :ref:`create a basket <create-a-basket-label>` for the "
-"vendor you ordered from. From the basket, choose to `order from a staged "
-"file <#orderfromstagedfile>`__ and click 'Order' next to the file you "
-"downloaded from your vendor and staged in Koha."
+"vendor you ordered from. Add your file to the basket by :ref:`ordering from "
+"a new file <order-from-a-new-file-label>`."
 msgstr ""
 
-#: ../../source/acquisitions.rst:1161
+#: ../../source/acquisitions.rst:1976
 msgid ""
 "From the confirmation screen you will see all of the data in the MARC file "
 "related to your order. If you are not seeing fields such as fund and "
-"quantity filled in then be sure to confirm that your :ref:"
-"`MarcFieldsToOrder` preference is set right."
+"quantity filled in then be sure to confirm that your :ref:`MarcFieldsToOrder "
+"<MarcFieldsToOrder-label>` preference is set right."
 msgstr ""
 
-#: ../../source/acquisitions.rst:1166
+#: ../../source/acquisitions.rst:1981
 #, fuzzy
 msgid ""
 "Once you have added all of the items to the basket you can click the 'Create "
@@ -2345,44 +3530,701 @@ msgstr ""
 "Pokud jste čtenáři půjčili všechny položky, můžete vytisknout potvrzení "
 "zvolením jedné ze dvou metod."
 
-#: ../../source/acquisitions.rst:1169
+#: ../../source/acquisitions.rst:1987
 #, fuzzy
-msgid "EDIFACT Order"
+msgid "Sending the EDIFACT order"
 msgstr "Vytvořit EDIFACT objednávku"
 
-#: ../../source/acquisitions.rst:1171
+#: ../../source/acquisitions.rst:1989
 msgid ""
-"This will generate a pending file in the :ref:`EDIFACT Messages <edifact-"
-"messages-label>` in Koha. The pending files will be processed by the :ref:"
-"`EDI Cron Job <edi-message-processing-label>` and sent to your vendor."
+"This will generate a pending file in the :ref:`EDIFACT messages <edifact-"
+"messages-label>` in Koha."
 msgstr ""
 
-#: ../../source/acquisitions.rst:1178
-msgid "EDI Invoicing"
+#: ../../source/acquisitions.rst:1992
+msgid ""
+"The pending files will be processed by the :ref:`EDI cron job <cron-edi-"
+"message-processing-label>` and sent to your vendor."
+msgstr ""
+
+#: ../../source/acquisitions.rst:1998
+msgid "Ordering via EDI with quote files"
+msgstr ""
+
+#: ../../source/acquisitions.rst:2000
+msgid ""
+"If you have Quote files enabled you can place the order on the bookseller's "
+"website and a Quote file will be automatically generated and made available "
+"to be collected and loaded to Koha. You will see the file listed in the :ref:"
+"`EDIFACT messages <edifact-messages-label>` in Koha with a status of "
+"'Received'. The basket will have been created and records and items added to "
+"the basket."
+msgstr ""
+
+#: ../../source/acquisitions.rst:2007
+msgid ""
+"Once you have checked that the basket is correct you can click the 'Create "
+"EDIFACT order' button.  The process then completes as for :ref:`Sending the "
+"EDIFACT order <sending-the_edifact-order-label>` above."
+msgstr ""
+
+#: ../../source/acquisitions.rst:2014
+#, fuzzy
+msgid "EDI invoicing"
 msgstr "EDI Fakturace"
 
-#: ../../source/acquisitions.rst:1180
+#: ../../source/acquisitions.rst:2016
 msgid ""
 "When the book vendor is done processing your files they will send an invoice "
-"via EDI as well. The :ref:`EDI Cron Job <edi-message-processing-label>` will "
-"grab invoices and mark items found in the invoice as received and update "
-"your funds without any need for manual intervention."
+"via EDI as well. The :ref:`EDI cron job <cron-edi-message-processing-label>` "
+"will grab invoices and mark items found in the invoice as received and "
+"update your funds without any need for manual intervention."
 msgstr ""
 
-#: ../../source/acquisitions.rst:1188
-#, fuzzy
-msgid "EDIFACT Messages"
+#: ../../source/acquisitions.rst:2021
+msgid ""
+"If you set the :ref:`EdifactInvoiceImport <EdifactInvoiceImport-label>` "
+"preference to 'Don't' you can load invoice files manually."
+msgstr ""
+
+#: ../../source/acquisitions.rst:2027
+msgid "EDIFACT messages"
 msgstr "Zprávy EDIFACT"
 
-#: ../../source/acquisitions.rst:1190
+#: ../../source/acquisitions.rst:2029
+#, fuzzy
 msgid ""
 "A log of all messages sent and received via EDIFACT can be found under "
-"EDIFACT Messages."
+"EDIFACT messages."
 msgstr ""
 "Záznamy všech zpráv poslaných a příjmutých pomocí EDIFACT můžete nalezt pod "
 "volbou EDIFACT Zprávy."
 
-#: ../../source/acquisitions.rst:1193
+#: ../../source/acquisitions.rst:2032
+msgid "|edifactmsg|"
+msgstr ""
+
+#~ msgid "Setup"
+#~ msgstr "Nastavit"
+
+#~ msgid "|image781|"
+#~ msgstr "|image781|"
+
+#~ msgid "**Note**"
+#~ msgstr "**Poznámka**"
+
+#~ msgid "|image782|"
+#~ msgstr "|image782|"
+
+#~ msgid "|image783|"
+#~ msgstr "|image783|"
+
+#~ msgid "The vendor add form is broken into three pieces"
+#~ msgstr "Formulář přidání dodavatele se skládá ze tří částí"
+
+#~ msgid "|image784|"
+#~ msgstr "|image784|"
+
+#~ msgid "|image785|"
+#~ msgstr "|image785|"
+
 #, fuzzy
-msgid "|image1291|"
-msgstr "|image1218|"
+#~ msgid "|image786|"
+#~ msgstr "|image78|"
+
+#, fuzzy
+#~ msgid "For list prices and invoice prices choose the currency"
+#~ msgstr "Zvolte měnu pro ceníky a ceny na fakturách"
+
+#, fuzzy
+#~ msgid "|image787|"
+#~ msgstr "|image78|"
+
+#, fuzzy
+#~ msgid "|image788|"
+#~ msgstr "|image78|"
+
+#~ msgid ""
+#~ "To make changes to the vendor, simply click the 'Edit vendor' button."
+#~ msgstr ""
+#~ "Chcete-li provést změny dodavatele, jednoduše klikněte na tlačítko "
+#~ "\"Upravit\"."
+
+#~ msgid ""
+#~ "If the vendor has no baskets attached to it then a 'Delete vendor' button "
+#~ "will also be visible and the vendor can be deleted. Otherwise you will "
+#~ "see a 'Receive shipment' button."
+#~ msgstr ""
+#~ "Pokud dodavatel nemá k tomu připojené košíky, bude vidět tlačítko"
+#~ "\"Odstranit\" pomocí kterého lze dodavatele vymazat."
+
+#, fuzzy
+#~ msgid "|image789|"
+#~ msgstr "|image78|"
+
+#, fuzzy
+#~ msgid ""
+#~ "At the top of a vendor information Page, you will see a 'New contract' "
+#~ "button."
+#~ msgstr ""
+#~ "Nahoře stránky s informacemi o dodavateli uvidíte tlačítko 'Nová smlouva'."
+
+#, fuzzy
+#~ msgid "|image790|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image791|"
+#~ msgstr "|image79|"
+
+#~ msgid "**Important**"
+#~ msgstr "**Důležité**"
+
+#, fuzzy
+#~ msgid "|image792|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image793|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image794|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image795|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image796|"
+#~ msgstr "|image79|"
+
+#~ msgid ""
+#~ "Your suggestions will be sorted into several tabs: Accepted, Pending, "
+#~ "Checked, Ordered and/or Rejected. Each accepted or rejected suggestion "
+#~ "will show the name of the librarian who managed the suggestion and the "
+#~ "reason they gave for accepting or rejecting it (found under 'Status')."
+#~ msgstr ""
+#~ "Vaše podněty budou rozděleny do několika záložek: Přijato, Zpracovává se, "
+#~ "Kontrolováno, Objednané a/nebo Zamítnuté. Každý přijatý nebo odmítnutý "
+#~ "návrh bude zobrazovat jméno knihovníka, který návrh posuzoval a důvod "
+#~ "proč dal přijetí nebo odmítnutí. (naleznete pod \"Status\")."
+
+#~ msgid ""
+#~ "An 'Accepted' suggestion is one that you have marked as 'Accepted' using "
+#~ "the form below the suggestions. A 'Pending' suggestion is one that is "
+#~ "awaiting action from the library. A 'Checked' suggestion is one that has "
+#~ "been marked as 'Checked' using the form before the suggestions. An "
+#~ "'Ordered' suggestion is on that has been ordered using the '`From a "
+#~ "purchase suggestion <#orderfromsuggestion>`__' link in your basket. A "
+#~ "'Rejected' suggestion is one that you have marked at 'Rejected' using the "
+#~ "form below the list of suggestions."
+#~ msgstr ""
+#~ "\"Přijatý\" návrh je ten, který jste označili jako \"Přijatý\" pomocí "
+#~ "formuláře pod návrhy. \"Nevyřízený\" návrh je ten, který čeká na akci z "
+#~ "knihovny. \"Kontrolováno\" je návrh, který byl označen jako \"Kontrolováno"
+#~ "\" prostřednictvím formuláře před návrhy.\"Objednáno\" je návrh, který "
+#~ "byl objednán  odkazem \"` Podle návrhu na zakoupení  "
+#~ "<#orderfromsuggestion>`__\"  ve vašem  košíku. \"Zamítnuto\" je návrh, "
+#~ "který jste označili za \"Zamítnuto\" pomocí formuláře uvedeného  pod "
+#~ "seznamem návrhů."
+
+#, fuzzy
+#~ msgid "|image797|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image798|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image799|"
+#~ msgstr "|image79|"
+
+#, fuzzy
+#~ msgid "|image802|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image803|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image1473|"
+#~ msgstr "|image1472|"
+
+#, fuzzy
+#~ msgid "|image800|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image801|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image1280|"
+#~ msgstr "|image120|"
+
+#, fuzzy
+#~ msgid "|image804|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image474|"
+#~ msgstr "|image47|"
+
+#~ msgid ""
+#~ "To create a basket you must first search for the vendor you're ordering "
+#~ "from:"
+#~ msgstr ""
+#~ "K vytvoření košíku musíte napřed vyhledat dodavatele od kterého "
+#~ "objednáváte:"
+
+#, fuzzy
+#~ msgid "|image805|"
+#~ msgstr "|image80|"
+
+#~ msgid "And click the 'New basket' button to the right of the vendor name."
+#~ msgstr ""
+#~ "Přidání jména na seznam provedete kliknutím na tlačítko 'Přidat čtanáře', "
+#~ "které je vpravo vedle názvu seznamu."
+
+#, fuzzy
+#~ msgid "|image1406|"
+#~ msgstr "|image106|"
+
+#, fuzzy
+#~ msgid "|image806|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image807|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image808|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image1407|"
+#~ msgstr "|image107|"
+
+#, fuzzy
+#~ msgid "|image809|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image1451|"
+#~ msgstr "|image1452|"
+
+#, fuzzy
+#~ msgid "|image810|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image811|"
+#~ msgstr "|image11|"
+
+#, fuzzy
+#~ msgid "|image812|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image813|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image814|"
+#~ msgstr "|image14|"
+
+#, fuzzy
+#~ msgid "|image815|"
+#~ msgstr "|image15|"
+
+#, fuzzy
+#~ msgid "|image816|"
+#~ msgstr "|image16|"
+
+#, fuzzy
+#~ msgid "|image817|"
+#~ msgstr "|image17|"
+
+#, fuzzy
+#~ msgid "|image1408|"
+#~ msgstr "|image108|"
+
+#, fuzzy
+#~ msgid "|image1409|"
+#~ msgstr "|image1459|"
+
+#, fuzzy
+#~ msgid "|image818|"
+#~ msgstr "|image88|"
+
+#, fuzzy
+#~ msgid "|image819|"
+#~ msgstr "|image89|"
+
+#, fuzzy
+#~ msgid "|image820|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid ""
+#~ "From the warning, you can choose to order another copy on the existing "
+#~ "bibliographic record, create a new bibliographic record, or cancel your "
+#~ "order of this item."
+#~ msgstr ""
+#~ "Ve varování vyberete, zda chcete objednat další kopii jednotky s již "
+#~ "existujícím bibliografickým záznamem, vytvořit nový záznam, nebo zrušit "
+#~ "objednávku jednotky."
+
+#~ msgid ""
+#~ "In the order form that pops up, you will not be able to edit the catalog "
+#~ "details."
+#~ msgstr ""
+#~ "Ve vyskakovacím formuláři objednávek není možné upravovat detaily "
+#~ "katalogu."
+
+#, fuzzy
+#~ msgid "|image821|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image1410|"
+#~ msgstr "|image1170|"
+
+#, fuzzy
+#~ msgid "|image1282|"
+#~ msgstr "|image1202|"
+
+#, fuzzy
+#~ msgid "|image1283|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image1284|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image822|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image1281|"
+#~ msgstr "|image121|"
+
+#, fuzzy
+#~ msgid "|image1285|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image1411|"
+#~ msgstr "|image1171|"
+
+#, fuzzy
+#~ msgid "|image1286|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image823|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image824|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image1412|"
+#~ msgstr "|image1423|"
+
+#, fuzzy
+#~ msgid "|image825|"
+#~ msgstr "|image82|"
+
+#~ msgid ""
+#~ "Quantity is populated by the number of items you've added to the order "
+#~ "above."
+#~ msgstr ""
+#~ "Množství je naplněno počtem výtisků, které jste přidali navíc k "
+#~ "objednávce."
+
+#~ msgid "If the price is uncertain, check the uncertain price box."
+#~ msgstr "Jestliže cena není pevná, zaškrtněte políčko Nejistá cena "
+
+#, fuzzy
+#~ msgid "|image826|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image827|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image829|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image830|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image1413|"
+#~ msgstr "|image113|"
+
+#, fuzzy
+#~ msgid "|image1287|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image835|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image836|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image832|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image833|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image834|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image1288|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image1414|"
+#~ msgstr "|image114|"
+
+#, fuzzy
+#~ msgid "|image1415|"
+#~ msgstr "|image115|"
+
+#, fuzzy
+#~ msgid "|image1416|"
+#~ msgstr "|image116|"
+
+#, fuzzy
+#~ msgid "|image838|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image839|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image840|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image841|"
+#~ msgstr "|image41|"
+
+#, fuzzy
+#~ msgid "|image842|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image1417|"
+#~ msgstr "|image117|"
+
+#, fuzzy
+#~ msgid "|image1418|"
+#~ msgstr "|image118|"
+
+#, fuzzy
+#~ msgid "|image843|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image1419|"
+#~ msgstr "|image119|"
+
+#, fuzzy
+#~ msgid "|image1420|"
+#~ msgstr "|image120|"
+
+#, fuzzy
+#~ msgid "|image845|"
+#~ msgstr "|image45|"
+
+#, fuzzy
+#~ msgid "|image850|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image1421|"
+#~ msgstr "|image121|"
+
+#, fuzzy
+#~ msgid "|image1422|"
+#~ msgstr "|image1423|"
+
+#, fuzzy
+#~ msgid "|image846|"
+#~ msgstr "|image46|"
+
+#, fuzzy
+#~ msgid "|image847|"
+#~ msgstr "|image47|"
+
+#, fuzzy
+#~ msgid "|image848|"
+#~ msgstr "|image88|"
+
+#, fuzzy
+#~ msgid "|image849|"
+#~ msgstr "|image89|"
+
+#, fuzzy
+#~ msgid "|image1289|"
+#~ msgstr "|image1218|"
+
+#, fuzzy
+#~ msgid "|image851|"
+#~ msgstr "|image871|"
+
+#, fuzzy
+#~ msgid "|image852|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid ""
+#~ "From the 'Actions' button, you can click the 'Details' link to see the "
+#~ "full invoice or 'Close' to note that the invoice is closed/paid for."
+#~ msgstr ""
+#~ "Ve výsledcích můžete kliknout na odkaz 'Podrobnosti' pro zobrazení celého "
+#~ "dokladu, nebo na 'Uzavřeno' pro oznámení, že doklad je uzavřený/zaplacený."
+
+#, fuzzy
+#~ msgid "|image853|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image1371|"
+#~ msgstr "|image1337|"
+
+#, fuzzy
+#~ msgid "|image1372|"
+#~ msgstr "|image1337|"
+
+#, fuzzy
+#~ msgid "|image1290|"
+#~ msgstr "|image120|"
+
+#, fuzzy
+#~ msgid "|image854|"
+#~ msgstr "|image54|"
+
+#, fuzzy
+#~ msgid "|image855|"
+#~ msgstr "|image55|"
+
+#, fuzzy
+#~ msgid "|image856|"
+#~ msgstr "|image56|"
+
+#, fuzzy
+#~ msgid "|image857|"
+#~ msgstr "|image57|"
+
+#, fuzzy
+#~ msgid "|image858|"
+#~ msgstr "|image88|"
+
+#, fuzzy
+#~ msgid ""
+#~ "To the right of each late title you will be see a checkbox. Check off the "
+#~ "ones you want a claim letter sent to and click 'Claim order' at the "
+#~ "bottom right of the list. This will automatically send an email to the "
+#~ "vendor at the email address you have on file."
+#~ msgstr ""
+#~ "Napravo od každého opožděného titulu, uvidíte zaškrtávací políčko. "
+#~ "Zatrhněte ty, na které chcete zaslat reklamační dopis a klikněte na "
+#~ "tlačítko \"Reklamovat objednávku\" v pravém dolním rohu seznamu. Tím se "
+#~ "automaticky pošle e-mail dodavateli na e-mailovou adresu, kterou jste "
+#~ "uvedli."
+
+#, fuzzy
+#~ msgid ""
+#~ "The estimated delivery date is based on the delivery time value entered "
+#~ "on the vendor record."
+#~ msgstr ""
+#~ "Předpokládané datum expedice je založeno na hodnotě \"Dodací čas\" "
+#~ "uvedené na dodavatelském záznamu."
+
+#, fuzzy
+#~ msgid ""
+#~ "If you would rather use a different acquisition claim letter (other than "
+#~ "the default) you can :ref:`create that in the notices module <adding-"
+#~ "notices-and-slips-label>` and choose it from the menu above the list of "
+#~ "late items."
+#~ msgstr ""
+#~ "Existuje defaultní reklamační dopis na akvizice. Pokud byste raději "
+#~ "použili jiný, můžete ho vytvořit tak, že ho v modulu \"Oznámení\" vybrete "
+#~ "z nabídky nad seznamem opožděných výtisků."
+
+#, fuzzy
+#~ msgid "|image859|"
+#~ msgstr "|image89|"
+
+#, fuzzy
+#~ msgid "|image860|"
+#~ msgstr "|image80|"
+
+#, fuzzy
+#~ msgid "|image861|"
+#~ msgstr "|image61|"
+
+#, fuzzy
+#~ msgid "|image862|"
+#~ msgstr "|image82|"
+
+#, fuzzy
+#~ msgid "|image863|"
+#~ msgstr "|image83|"
+
+#, fuzzy
+#~ msgid "|image864|"
+#~ msgstr "|image64|"
+
+#, fuzzy
+#~ msgid "|image865|"
+#~ msgstr "|image65|"
+
+#, fuzzy
+#~ msgid "|image866|"
+#~ msgstr "|image66|"
+
+#, fuzzy
+#~ msgid "|image867|"
+#~ msgstr "|image67|"
+
+#, fuzzy
+#~ msgid "Choose one of the following:"
+#~ msgstr "Žádné z následujících"
+
+#, fuzzy
+#~ msgid "**Library**"
+#~ msgstr "Knihovna"
+
+#, fuzzy
+#~ msgid "EDI setup"
+#~ msgstr "Nastavit"
+
+#, fuzzy
+#~ msgid "EDI ordering"
+#~ msgstr "Automatické objednávání"
+
+#, fuzzy
+#~ msgid "|image1291|"
+#~ msgstr "|image121|"

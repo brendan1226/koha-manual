@@ -1,0 +1,1758 @@
+# French translations for Koha Manual package.
+# Copyright (C) 2020, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-07-25 14:17+0000\n"
+"Last-Translator: ManuB. <e.betemps@ville-caluire.fr>\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr/manual22.11/staffclientpreferences.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1690294660.135221\n"
+
+#: ../../source/staffclientpreferences.rst:6
+msgid "Staff interface"
+msgstr "Interface professionnelle"
+
+#: ../../source/staffclientpreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Staff "
+"interface"
+msgstr ""
+"*Aller à :* Plus > Administration > Préférences système > Interface "
+"professionnelle"
+
+#: ../../source/staffclientpreferences.rst:14
+msgid "Appearance"
+msgstr "Apparence"
+
+#: ../../source/staffclientpreferences.rst:19
+msgid "AuthorityXSLTResultsDisplay"
+msgstr "AuthorityXSLTResultsDisplay"
+
+#: ../../source/staffclientpreferences.rst:21
+msgid ""
+"Asks: Display authority results in the staff interface using XSLT stylesheet "
+"at: \\_\\_\\_"
+msgstr ""
+"Action : Afficher les résultats d'autorités dans l'interface professionnelle "
+"en utilisant la feuille de style XSLT : \\_\\_\\_"
+
+#: ../../source/staffclientpreferences.rst:24
+msgid "Default: empty (uses the default non-XSLT display)"
+msgstr "Par défaut : vide (utilise l'affichage non-XSLT par défaut)"
+
+#: ../../source/staffclientpreferences.rst:26
+#: ../../source/staffclientpreferences.rst:72
+#: ../../source/staffclientpreferences.rst:175
+#: ../../source/staffclientpreferences.rst:556
+#: ../../source/staffclientpreferences.rst:581
+#: ../../source/staffclientpreferences.rst:631
+#: ../../source/staffclientpreferences.rst:649
+#: ../../source/staffclientpreferences.rst:704
+#: ../../source/staffclientpreferences.rst:757
+#: ../../source/staffclientpreferences.rst:821
+#: ../../source/staffclientpreferences.rst:841
+#: ../../source/staffclientpreferences.rst:881
+#: ../../source/staffclientpreferences.rst:907
+#: ../../source/staffclientpreferences.rst:931
+#: ../../source/staffclientpreferences.rst:955
+#: ../../source/staffclientpreferences.rst:979
+#: ../../source/staffclientpreferences.rst:1002
+#: ../../source/staffclientpreferences.rst:1027
+#: ../../source/staffclientpreferences.rst:1049
+#: ../../source/staffclientpreferences.rst:1077
+#: ../../source/staffclientpreferences.rst:1105
+msgid "Values:"
+msgstr "Valeurs :"
+
+#: ../../source/staffclientpreferences.rst:28
+#: ../../source/staffclientpreferences.rst:653
+#: ../../source/staffclientpreferences.rst:708
+#: ../../source/staffclientpreferences.rst:761
+msgid "Enter a path to an XSLT file"
+msgstr "Saisir un chemin vers un fichier XSLT"
+
+#: ../../source/staffclientpreferences.rst:30
+#: ../../source/staffclientpreferences.rst:655
+#: ../../source/staffclientpreferences.rst:710
+#: ../../source/staffclientpreferences.rst:763
+msgid "For example, /path/to/koha/and/your/stylesheet.xsl"
+msgstr "Par exemple, /chemin/vers/koha/et/vos/feuilles_de_style.xsl"
+
+#: ../../source/staffclientpreferences.rst:32
+#: ../../source/staffclientpreferences.rst:657
+#: ../../source/staffclientpreferences.rst:712
+#: ../../source/staffclientpreferences.rst:765
+msgid ""
+"In a multi-language system you can enter {langcode} in the path to tell Koha "
+"to look in the right language folder"
+msgstr ""
+"Dans un système multilingue vous pouvez entrer {langcode} dans le chemin "
+"pour permettre à Koha de choisir le bon dossier de langue"
+
+#: ../../source/staffclientpreferences.rst:35
+#: ../../source/staffclientpreferences.rst:660
+#: ../../source/staffclientpreferences.rst:715
+#: ../../source/staffclientpreferences.rst:768
+msgid ""
+"For example, /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/"
+"intranetDetail.xsl"
+msgstr ""
+"Par exemple, /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/"
+"intranetDetail.xsl"
+
+#: ../../source/staffclientpreferences.rst:38
+#: ../../source/staffclientpreferences.rst:663
+#: ../../source/staffclientpreferences.rst:718
+#: ../../source/staffclientpreferences.rst:771
+msgid "For example, http://mykohaopac.org/{langcode}/stylesheet.xsl"
+msgstr "Par exemple, http://MonOpacKoha.org/{langcode}/stylesheet.xsl"
+
+#: ../../source/staffclientpreferences.rst:40
+msgid ""
+"If you have different stylesheets for different authority types, you can use "
+"the {authtypecode} placeholder"
+msgstr ""
+"Si vous avez des feuilles de style différentes pour les différents types "
+"d'autorités, vous pouvez utiliser la variable {authtypecode}"
+
+#: ../../source/staffclientpreferences.rst:43
+#: ../../source/staffclientpreferences.rst:665
+#: ../../source/staffclientpreferences.rst:720
+#: ../../source/staffclientpreferences.rst:773
+msgid "Enter an URL to an external stylesheet"
+msgstr "Saisir une URL vers une feuille de style externe"
+
+#: ../../source/staffclientpreferences.rst:45
+#: ../../source/staffclientpreferences.rst:667
+#: ../../source/staffclientpreferences.rst:722
+#: ../../source/staffclientpreferences.rst:775
+msgid "For example, http://mykohaopac.org/stylesheet.xsl"
+msgstr "Par exemple, http://MonOpacKoha.org/stylesheet.xsl"
+
+#: ../../source/staffclientpreferences.rst:47
+#: ../../source/staffclientpreferences.rst:113
+#: ../../source/staffclientpreferences.rst:181
+#: ../../source/staffclientpreferences.rst:217
+#: ../../source/staffclientpreferences.rst:230
+#: ../../source/staffclientpreferences.rst:258
+#: ../../source/staffclientpreferences.rst:300
+#: ../../source/staffclientpreferences.rst:320
+#: ../../source/staffclientpreferences.rst:347
+#: ../../source/staffclientpreferences.rst:372
+#: ../../source/staffclientpreferences.rst:397
+#: ../../source/staffclientpreferences.rst:421
+#: ../../source/staffclientpreferences.rst:457
+#: ../../source/staffclientpreferences.rst:488
+#: ../../source/staffclientpreferences.rst:513
+#: ../../source/staffclientpreferences.rst:532
+#: ../../source/staffclientpreferences.rst:562
+#: ../../source/staffclientpreferences.rst:589
+#: ../../source/staffclientpreferences.rst:605
+#: ../../source/staffclientpreferences.rst:635
+#: ../../source/staffclientpreferences.rst:671
+#: ../../source/staffclientpreferences.rst:726
+#: ../../source/staffclientpreferences.rst:779
+#: ../../source/staffclientpreferences.rst:827
+#: ../../source/staffclientpreferences.rst:847
+#: ../../source/staffclientpreferences.rst:915
+#: ../../source/staffclientpreferences.rst:939
+#: ../../source/staffclientpreferences.rst:967
+#: ../../source/staffclientpreferences.rst:1010
+#: ../../source/staffclientpreferences.rst:1037
+#: ../../source/staffclientpreferences.rst:1057
+#: ../../source/staffclientpreferences.rst:1085
+#: ../../source/staffclientpreferences.rst:1113
+msgid "Description:"
+msgstr "Description :"
+
+#: ../../source/staffclientpreferences.rst:49
+msgid ""
+"XSLT stylesheets allow for the customization of the details shown on the "
+"screen when viewing the authority search results. This preference will allow "
+"you either use the default look that comes with Koha or design your own "
+"stylesheet."
+msgstr ""
+"Les feuilles de style XSLT permettent de customiser l'affichage des détails "
+"des résultats d'une recherche autorité. Cette préférence vous permettra "
+"d'utiliser la feuille de style par défaut ou votre propre feuille de style "
+"personnalisée."
+
+#: ../../source/staffclientpreferences.rst:54
+msgid ""
+"This system preference controls the display of the records in the "
+"authorities search results in the staff interface."
+msgstr ""
+"Cette préférence système permet de contrôler l'affichage des notices des "
+"résultats d'une recherche autorités dans l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:57
+#: ../../source/staffclientpreferences.rst:199
+#: ../../source/staffclientpreferences.rst:240
+#: ../../source/staffclientpreferences.rst:278
+#: ../../source/staffclientpreferences.rst:308
+#: ../../source/staffclientpreferences.rst:329
+#: ../../source/staffclientpreferences.rst:354
+#: ../../source/staffclientpreferences.rst:380
+#: ../../source/staffclientpreferences.rst:409
+#: ../../source/staffclientpreferences.rst:444
+#: ../../source/staffclientpreferences.rst:470
+#: ../../source/staffclientpreferences.rst:500
+#: ../../source/staffclientpreferences.rst:521
+#: ../../source/staffclientpreferences.rst:543
+#: ../../source/staffclientpreferences.rst:594
+#: ../../source/staffclientpreferences.rst:612
+#: ../../source/staffclientpreferences.rst:685
+#: ../../source/staffclientpreferences.rst:740
+#: ../../source/staffclientpreferences.rst:793
+#: ../../source/staffclientpreferences.rst:920
+#: ../../source/staffclientpreferences.rst:944
+#: ../../source/staffclientpreferences.rst:1064
+#: ../../source/staffclientpreferences.rst:1092
+#: ../../source/staffclientpreferences.rst:1120
+msgid "See also:"
+msgstr "Voir aussi :"
+
+#: ../../source/staffclientpreferences.rst:59
+#: ../../source/staffclientpreferences.rst:795
+msgid ":ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`"
+msgstr ":ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:61
+#: ../../source/staffclientpreferences.rst:122
+#: ../../source/staffclientpreferences.rst:163
+#: ../../source/staffclientpreferences.rst:203
+#: ../../source/staffclientpreferences.rst:691
+#: ../../source/staffclientpreferences.rst:746
+msgid ":ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`"
+msgstr ":ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:66
+msgid "Display856uAsImage"
+msgstr "Display856uAsImage"
+
+#: ../../source/staffclientpreferences.rst:68
+msgid "Asks: Display the URI in the 856u field as an image on: \\_\\_\\_"
+msgstr ""
+"Action : Afficher l'URI du champ 856$u comme une image sur les pages : \\_\\_"
+"\\_"
+
+#: ../../source/staffclientpreferences.rst:70
+msgid "Default: Neither details or results page"
+msgstr "Par défaut : ni de détail ni de résultat"
+
+#: ../../source/staffclientpreferences.rst:74
+msgid "Both results and details pages"
+msgstr "de résultat et de détail"
+
+#: ../../source/staffclientpreferences.rst:78
+msgid ""
+"Both :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` and :ref:"
+"`XSLTResultsDisplay <XSLTResultsDisplay-label>` need to have values in order "
+"for this option to work."
+msgstr ""
+":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` et :ref:`"
+"XSLTResultsDisplay <XSLTResultsDisplay-label>` doivent avoir toutes les deux "
+"des valeurs pour que cette préférence fonctionne."
+
+#: ../../source/staffclientpreferences.rst:83
+msgid "This option is only implemented for MARC21."
+msgstr "Cette option n'est mise en oeuvre que pour MARC21."
+
+#: ../../source/staffclientpreferences.rst:85
+msgid "Detail page only"
+msgstr "de détail uniquement"
+
+#: ../../source/staffclientpreferences.rst:87
+msgid "|Display856uAsImage-detail|"
+msgstr "|Display856uAsImage-detail|"
+
+#: ../../source/staffclientpreferences.rst:91
+msgid ""
+":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` needs to have a value "
+"in it for this option to work."
+msgstr ""
+":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` doit avoir une valeur "
+"pour fonctionner."
+
+#: ../../source/staffclientpreferences.rst:96
+msgid "This is only implemented for MARC21 and UNIMARC."
+msgstr "Mise en oeuvre seulement pour MARC21 et UNIMARC."
+
+#: ../../source/staffclientpreferences.rst:98
+msgid "Neither details or results page"
+msgstr "ni de détail ni de résultat"
+
+#: ../../source/staffclientpreferences.rst:100
+msgid "Results page only"
+msgstr "de résultat uniquement"
+
+#: ../../source/staffclientpreferences.rst:102
+msgid "|Display856uAsImage-results|"
+msgstr "|Display856uAsImage-results|"
+
+#: ../../source/staffclientpreferences.rst:106
+msgid ""
+":ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>` needs to have a value "
+"in it for this option to work."
+msgstr ""
+":ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>` doit avoir une valeur "
+"pour fonctionner."
+
+#: ../../source/staffclientpreferences.rst:111
+msgid "This is only implemented for MARC21."
+msgstr "Mise en oeuvre seulement pour MARC21."
+
+#: ../../source/staffclientpreferences.rst:115
+msgid ""
+"In addition to this option being set, the corresponding XSLT option must be "
+"turned on."
+msgstr ""
+"En plus de la nécessité de configurer cette option, l'option XSLT "
+"correspondante doit être activée."
+
+#: ../../source/staffclientpreferences.rst:118
+msgid "See"
+msgstr "Voir"
+
+#: ../../source/staffclientpreferences.rst:120
+#: ../../source/staffclientpreferences.rst:161
+#: ../../source/staffclientpreferences.rst:205
+#: ../../source/staffclientpreferences.rst:744
+#: ../../source/staffclientpreferences.rst:799
+msgid ":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`"
+msgstr ":ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:124
+msgid ""
+"Also, the corresponding 856q field must have a valid MIME image extension (e."
+"g., \"jpg\") or MIME image type (i.e. starting with \"image/\"), or the "
+"generic indicator \"img\" entered in the field."
+msgstr ""
+"Le champ 856 $q correspondant doit aussi avoir une extension d'image MIME "
+"(par exemple, \"jpg\") ou un type d'image MIME (c'est à dire qui commence "
+"par \"/image\"), ou encore l'indication générique \"img\" saisi."
+
+#: ../../source/staffclientpreferences.rst:128
+msgid "|856imagemarc|"
+msgstr "|856imagemarc|"
+
+#: ../../source/staffclientpreferences.rst:132
+msgid "**Common image MIME types**"
+msgstr "**Types MIME d'images courants**"
+
+#: ../../source/staffclientpreferences.rst:135
+msgid "File type"
+msgstr "Type de fichier"
+
+#: ../../source/staffclientpreferences.rst:135
+msgid "Image MIME type"
+msgstr "Types MIME d'images"
+
+#: ../../source/staffclientpreferences.rst:135
+msgid "File extension"
+msgstr "Extension de fichier"
+
+#: ../../source/staffclientpreferences.rst:137
+msgid "Bitmap"
+msgstr "Bitmap"
+
+#: ../../source/staffclientpreferences.rst:137
+msgid "image/bmp"
+msgstr "image/bmp"
+
+#: ../../source/staffclientpreferences.rst:137
+msgid "bmp"
+msgstr "bmp"
+
+#: ../../source/staffclientpreferences.rst:139
+msgid "Graphic interchange format (gif)"
+msgstr "Graphic interchange format (gif)"
+
+#: ../../source/staffclientpreferences.rst:139
+msgid "image/gif"
+msgstr "image/gif"
+
+#: ../../source/staffclientpreferences.rst:139
+msgid "gif"
+msgstr "gif"
+
+#: ../../source/staffclientpreferences.rst:141
+#: ../../source/staffclientpreferences.rst:143
+msgid "JPEG image"
+msgstr "image JPEG"
+
+#: ../../source/staffclientpreferences.rst:141
+#: ../../source/staffclientpreferences.rst:143
+msgid "image/jpeg"
+msgstr "image/jpeg"
+
+#: ../../source/staffclientpreferences.rst:141
+msgid "jpg"
+msgstr "jpg"
+
+#: ../../source/staffclientpreferences.rst:143
+msgid "jpeg"
+msgstr "jpeg"
+
+#: ../../source/staffclientpreferences.rst:145
+msgid "Scalable vector graphic"
+msgstr "Scalable vector graphic (images vectorielles)"
+
+#: ../../source/staffclientpreferences.rst:145
+msgid "image/svg+xml"
+msgstr "image/svg+xml"
+
+#: ../../source/staffclientpreferences.rst:145
+msgid "svg"
+msgstr "svg"
+
+#: ../../source/staffclientpreferences.rst:147
+#: ../../source/staffclientpreferences.rst:149
+msgid "TIF image"
+msgstr "image TIF"
+
+#: ../../source/staffclientpreferences.rst:147
+#: ../../source/staffclientpreferences.rst:149
+msgid "image/tiff"
+msgstr "image/tiff"
+
+#: ../../source/staffclientpreferences.rst:147
+msgid "tiff"
+msgstr "tiff"
+
+#: ../../source/staffclientpreferences.rst:149
+msgid "tif"
+msgstr "tif"
+
+#: ../../source/staffclientpreferences.rst:152
+msgid ""
+"When all of the requirements are met, an image file will be displayed "
+"instead of the standard link text. Clicking on the image will open it in the "
+"same way as clicking on the link text. When you click on the image it should "
+"open to full size, in the current window."
+msgstr ""
+"Quand toutes ces conditions sont réunies, un fichier image sera affiché à la "
+"place du texte du lien classique. Cliquer sur l'image l'ouvrira de la même "
+"manière qu'en cliquant sur le texte de lien. Cliquer sur l'image devrait "
+"l'ouvrir en taille réelle dans la fenêtre courante."
+
+#: ../../source/staffclientpreferences.rst:157
+msgid "See also"
+msgstr "Voir aussi"
+
+#: ../../source/staffclientpreferences.rst:159
+msgid ":ref:`OPACDisplay856uAsImage <OPACDisplay856uAsImage-label>`"
+msgstr ":ref:`OPACDisplay856uAsImage <OPACDisplay856uAsImage-label>`"
+
+#: ../../source/staffclientpreferences.rst:168
+msgid "DisplayIconsXSLT"
+msgstr "DisplayIconsXSLT"
+
+#: ../../source/staffclientpreferences.rst:170
+msgid ""
+"Asks: \\_\\_\\_ the format, audience, and material type icons and "
+"descriptions in XSLT MARC21 results and detail pages in the staff interface."
+msgstr ""
+"Action : \\_\\_\\_ les icônes pour le format, le public et le type de "
+"document ainsi que les descriptions dans les pages de résultats et les "
+"notices détaillées à l'interface professionnelle (MARC21 uniquement, et "
+"XSLT)."
+
+#: ../../source/staffclientpreferences.rst:173
+#: ../../source/staffclientpreferences.rst:913
+#: ../../source/staffclientpreferences.rst:937
+msgid "Default: Show"
+msgstr "Par défaut : Montrer"
+
+#: ../../source/staffclientpreferences.rst:177
+#: ../../source/staffclientpreferences.rst:909
+#: ../../source/staffclientpreferences.rst:933
+#: ../../source/staffclientpreferences.rst:957
+#: ../../source/staffclientpreferences.rst:981
+#: ../../source/staffclientpreferences.rst:1029
+msgid "Don't show"
+msgstr "Ne pas montrer"
+
+#: ../../source/staffclientpreferences.rst:179
+#: ../../source/staffclientpreferences.rst:911
+#: ../../source/staffclientpreferences.rst:935
+#: ../../source/staffclientpreferences.rst:961
+#: ../../source/staffclientpreferences.rst:983
+#: ../../source/staffclientpreferences.rst:1031
+msgid "Show"
+msgstr "Montrer"
+
+#: ../../source/staffclientpreferences.rst:183
+msgid ""
+"This preference enables or disables the display of icons based on coded "
+"values in the leader of bibliographic records."
+msgstr ""
+"Cette préférence active ou désactive l'affichage des icônes selon les "
+"données codées du label des notices bibliographiques."
+
+#: ../../source/staffclientpreferences.rst:186
+msgid "|DisplayIconsXSLT|"
+msgstr "|DisplayIconsXSLT|"
+
+#: ../../source/staffclientpreferences.rst:190
+msgid ""
+"See the :ref:`XSLT material type icons <material-type-cataloging-guide-"
+"label>` for more information on these icons."
+msgstr ""
+"Voir les :ref:'Icônes des types d'exemplaire XSLT <material-type-cataloging-"
+"guide-label>'pour plus d'information sur ces icônes."
+
+#: ../../source/staffclientpreferences.rst:195
+msgid ""
+"This is only used in XSLT displays, so :ref:`XSLTResultsDisplay "
+"<XSLTResultsDisplay-label>` and/or :ref:`XSLTDetailsDisplay "
+"<XSLTDetailsDisplay-label>` must be set to use an XSLT stylesheet for this "
+"to show (default or custom)"
+msgstr ""
+"Ceci n'est utilisé que dans les affichages XSLT, alors :ref:`"
+"XSLTResultsDisplay <XSLTResultsDisplay-label>` et/ou :ref:`"
+"XSLTDetailsDisplay <XSLTDetailsDisplay-label>` doivent être paramétrées pour "
+"utiliser une feuille de style XSLT lors de cet affichage (par défaut ou "
+"personnalisé)"
+
+#: ../../source/staffclientpreferences.rst:201
+msgid ":ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`"
+msgstr ":ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`"
+
+#: ../../source/staffclientpreferences.rst:210
+msgid "intranet\\_includes"
+msgstr "intranet\\_includes"
+
+#: ../../source/staffclientpreferences.rst:212
+msgid ""
+"Asks: Use include files from the \\_\\_\\_ directory in the template "
+"directory, instead of includes/. (Leave blank to disable)"
+msgstr ""
+"Action : Utiliser les fichiers du répertoire \\_\\_\\_ du répertoire des "
+"modèles, à la place de includes/. (Laisser vide pour désactiver)"
+
+#: ../../source/staffclientpreferences.rst:215
+msgid "Default: includes"
+msgstr "Par défaut : includes"
+
+#: ../../source/staffclientpreferences.rst:219
+msgid ""
+"This system preference lets you modify the directory for include files, "
+"should you want to use files that are not the standard ones."
+msgstr ""
+"Cette préférence système vous permet de modifier le répertoire des fichiers "
+"importés, si vous souhaitiez utiliser des fichiers qui ne sont pas les "
+"fichiers standard."
+
+#: ../../source/staffclientpreferences.rst:225
+msgid "IntranetCirculationHomeHTML"
+msgstr "IntranetCirculationHomeHTML"
+
+#: ../../source/staffclientpreferences.rst:227
+msgid ""
+"Asks: Show the following HTML in its own div on the bottom of the home page "
+"of the circulation module"
+msgstr ""
+"Action : Afficher le code HTML suivant dans son propre div en bas de la page "
+"d'accueil du module de circulation"
+
+#: ../../source/staffclientpreferences.rst:232
+msgid ""
+"This system preference lets you add content to the :ref:`circulation home "
+"page <circulation-label>`. You can add links, memos or any other content."
+msgstr ""
+"Cette préférence système vous permet d'ajouter du contenu à la :ref:'page "
+"d'accueil du module Circulation <circulation-label>'. Vous pouvez ajouter "
+"des liens, des mémos ou n'importe quel autre contenu."
+
+#: ../../source/staffclientpreferences.rst:236
+msgid "|IntranetCirculationHomeHTML-html|"
+msgstr "|IntranetCirculationHomeHTML-html|"
+
+#: ../../source/staffclientpreferences.rst:238
+msgid "|IntranetCirculationHomeHTML|"
+msgstr "|IntranetCirculationHomeHTML|"
+
+#: ../../source/staffclientpreferences.rst:242
+#: ../../source/staffclientpreferences.rst:358
+#: ../../source/staffclientpreferences.rst:384
+#: ../../source/staffclientpreferences.rst:616
+msgid ":ref:`IntranetmainUserblock <IntranetmainUserblock-label>`"
+msgstr ":ref:`IntranetmainUserblock <IntranetmainUserblock-label>`"
+
+#: ../../source/staffclientpreferences.rst:244
+#: ../../source/staffclientpreferences.rst:333
+#: ../../source/staffclientpreferences.rst:386
+#: ../../source/staffclientpreferences.rst:618
+msgid ":ref:`IntranetNav <IntranetNav-label>`"
+msgstr ":ref:`IntranetNav <IntranetNav-label>`"
+
+#: ../../source/staffclientpreferences.rst:246
+#: ../../source/staffclientpreferences.rst:335
+#: ../../source/staffclientpreferences.rst:360
+#: ../../source/staffclientpreferences.rst:620
+msgid ":ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`"
+msgstr ":ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`"
+
+#: ../../source/staffclientpreferences.rst:248
+#: ../../source/staffclientpreferences.rst:337
+#: ../../source/staffclientpreferences.rst:362
+#: ../../source/staffclientpreferences.rst:388
+msgid ":ref:`StaffLoginInstructions <StaffLoginInstructions-label>`"
+msgstr ":ref:`StaffLoginInstructions <StaffLoginInstructions-label>`"
+
+#: ../../source/staffclientpreferences.rst:253
+msgid "intranetcolorstylesheet"
+msgstr "intranetcolorstylesheet"
+
+#: ../../source/staffclientpreferences.rst:255
+msgid ""
+"Asks: Include the additional CSS stylesheet \\_\\_\\_ to override specified "
+"settings from the default stylesheet"
+msgstr ""
+"Action : Inclure la feuille de style CSS additionnelle \\_\\_\\_ pour "
+"outrepasser les paramètres de la feuille de style par défaut"
+
+#: ../../source/staffclientpreferences.rst:260
+msgid ""
+"This preference is used to set custom CSS settings to the staff interface."
+msgstr ""
+"Cette préférence est utilisée pour affecter des paramètres CSS personnalisés "
+"à l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:262
+msgid ""
+"The value is a .css file. If you only need to add some directives, not "
+"necessarily a whole file, use :ref:`IntranetUserCSS <IntranetUserCSS-label>`"
+msgstr ""
+"La valeur est un fichier .css. Si vous ne souhaitez ajouter que des "
+"instructions, et pas nécessairement tout un fichier, utilisez :ref:`"
+"IntranetUserCSS <IntranetUserCSS-label>`"
+
+#: ../../source/staffclientpreferences.rst:265
+#: ../../source/staffclientpreferences.rst:428
+msgid ""
+"Enter just a filename, a full local path or a complete URL starting with "
+"http:// (if the file lives on a remote server). Please note that if you just "
+"enter a filename, the file should be in the css subdirectory for each active "
+"theme and language within the Koha templates directory. A full local path is "
+"expected to start from your HTTP document root."
+msgstr ""
+"Saisissez un nom de fichier, un chemin local complet ou un URL complet "
+"commençant par http:// (si le fichier est sur un serveur à distance). Prenez "
+"note que si vous saisissez seulement un nom de fichier, le fichier devrait "
+"être dans le sous-dossier css pour chaque thème actif et pour chaque langue "
+"dans les dossiers de modèle Koha. Un chemin local complet est supposé "
+"débuter par la racine de votre document HTTP."
+
+#: ../../source/staffclientpreferences.rst:271
+#: ../../source/staffclientpreferences.rst:434
+msgid "Leave this field blank to disable."
+msgstr "Laissez ce champs vide pour désactiver."
+
+#: ../../source/staffclientpreferences.rst:275
+msgid ""
+"The stylesheet entered here will be used **in addition to** the default "
+"staff interface CSS stylesheet."
+msgstr ""
+"La feuille de style précisée ici sera utilisée **en plus de** la feuille de "
+"style CSS par défaut de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:280
+#: ../../source/staffclientpreferences.rst:474
+msgid ":ref:`intranetstylesheet <intranetstylesheet-label>`"
+msgstr ":ref:`intranetstylesheet <intranetstylesheet-label>`"
+
+#: ../../source/staffclientpreferences.rst:282
+#: ../../source/staffclientpreferences.rst:448
+#: ../../source/staffclientpreferences.rst:502
+msgid ":ref:`IntranetUserCSS <IntranetUserCSS-label>`"
+msgstr ":ref:`IntranetUserCSS <IntranetUserCSS-label>`"
+
+#: ../../source/staffclientpreferences.rst:287
+msgid "IntranetFavicon"
+msgstr "IntranetFavicon"
+
+#: ../../source/staffclientpreferences.rst:289
+msgid "Asks: Use the image at \\_\\_\\_ for the staff interface's favicon."
+msgstr ""
+"Action : Utiliser l'image se trouvant à l'emplacement \\_\\_\\_ comme "
+"favicon de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:293
+msgid "This should be a complete URL, starting with http:// or https://"
+msgstr "Ce doit être une URL complète, commençant par http:// ou https://"
+
+#: ../../source/staffclientpreferences.rst:297
+msgid ""
+"Turn your logo into a favicon with the `Favicon Generator <http://"
+"antifavicon.com/>`__."
+msgstr ""
+"Transformez votre logo en favicon grâce au 'Générateur de favicon <http://"
+"antifavicon.com/>'__."
+
+#: ../../source/staffclientpreferences.rst:302
+msgid ""
+"The favicon is the little icon that appears next to the page name on the "
+"browser tab in most browsers. The default value for this field (if left "
+"blank) is the small 'K' in the Koha logo."
+msgstr ""
+"Le favicon est la petite icône qui apparaît à côté du nom de la page dans "
+"les onglets de la plupart des navigateurs. La valeur par défaut pour ce "
+"champ (si laissé vide) est le petit 'K' du logo Koha."
+
+#: ../../source/staffclientpreferences.rst:306
+msgid "|stafffavicon|"
+msgstr "|stafffavicon|"
+
+#: ../../source/staffclientpreferences.rst:310
+msgid ":ref:`OpacFavicon <OpacFavicon-label>`"
+msgstr ":ref:`OpacFavicon <OpacFavicon-label>`"
+
+#: ../../source/staffclientpreferences.rst:315
+msgid "IntranetmainUserblock"
+msgstr "IntranetmainUserblock"
+
+#: ../../source/staffclientpreferences.rst:317
+msgid ""
+"Asks: Show the following HTML in its own column on the main page of the "
+"staff interface"
+msgstr ""
+"Action : Afficher le code HTML suivant dans sa propre colonne sur la page "
+"principale de l'interface professionnelle"
+
+#: ../../source/staffclientpreferences.rst:322
+msgid ""
+"This system preference lets you add content to the main staff interface "
+"page. You can add links, memos or any other content."
+msgstr ""
+"Cette préférence système vous permet d'ajouter du contenu à la page "
+"d'accueil de l'interface professionnelle. Vous pouvez ajouter des liens, des "
+"mémos ou n'importe quel autre contenu."
+
+#: ../../source/staffclientpreferences.rst:325
+msgid "|IntranetmainUserblock|"
+msgstr "|IntranetmainUserblock|"
+
+#: ../../source/staffclientpreferences.rst:327
+msgid "|IntranetmainUserblock-html|"
+msgstr "|IntranetmainUserblock-html|"
+
+#: ../../source/staffclientpreferences.rst:331
+#: ../../source/staffclientpreferences.rst:356
+#: ../../source/staffclientpreferences.rst:382
+#: ../../source/staffclientpreferences.rst:614
+msgid ":ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`"
+msgstr ":ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`"
+
+#: ../../source/staffclientpreferences.rst:342
+msgid "IntranetNav"
+msgstr "IntranetNav"
+
+#: ../../source/staffclientpreferences.rst:344
+msgid ""
+"Asks: Show the following HTML in the More menu at the top of each page on "
+"the staff interface (should be a list of links or blank)"
+msgstr ""
+"Action : Afficher le code HTML suivant dans le menu Plus qui s'affiche en "
+"haut de toutes les pages de l'interface professionnelle. Ce doit être une "
+"liste de liens, ou bien laissé vide."
+
+#: ../../source/staffclientpreferences.rst:349
+msgid ""
+"This system preference lets you add links at the top of the staff interface "
+"pages."
+msgstr ""
+"Cette préférence système vous permet d'ajouter des liens en haut des pages "
+"de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:352
+msgid "|IntranetNav|"
+msgstr "|IntranetNav|"
+
+#: ../../source/staffclientpreferences.rst:367
+msgid "IntranetReportsHomeHTML"
+msgstr "IntranetReportsHomeHTML"
+
+#: ../../source/staffclientpreferences.rst:369
+msgid ""
+"Asks: Show the following HTML in its own div on the bottom of the home page "
+"of the reports module"
+msgstr ""
+"Action : Afficher le code HTML suivant dans son propre div en bas de la page "
+"d'accueil du module des rapports"
+
+#: ../../source/staffclientpreferences.rst:374
+msgid ""
+"This system preference lets you add content to the :ref:`reports home page "
+"<reports-label>`. You can add links, memos or any other content."
+msgstr ""
+"Cette préférence système vous permet d'ajouter du contenu à la :ref:'page "
+"d'accueil du module Rapports <reports-label>'. Vous pouvez ajouter des "
+"liens, des mémos ou n'importe quel autre contenu."
+
+#: ../../source/staffclientpreferences.rst:378
+msgid "|IntranetReportsHomeHTML|"
+msgstr "|IntranetReportsHomeHTML|"
+
+#: ../../source/staffclientpreferences.rst:393
+msgid "IntranetSlipPrinterJS"
+msgstr "IntranetSlipPrinterJS"
+
+#: ../../source/staffclientpreferences.rst:395
+msgid "Asks: Use the following JavaScript for printing slips."
+msgstr ""
+"Action : Utiliser le code JavaScript suivant pour l'impression des tickets."
+
+#: ../../source/staffclientpreferences.rst:405
+msgid ""
+"Learn more about this preference and the add-on setup on the Koha wiki at "
+"http://wiki.koha-community.org/wiki/"
+"Setting_up_slip_printer_to_print_silently."
+msgstr ""
+"Plus de détails à propos de cette préférence et de la configuration de cet "
+"add-on sur le wiki Koha, à http://wiki.koha-community.org/wiki/"
+"Setting_up_slip_printer_to_print_silently."
+
+#: ../../source/staffclientpreferences.rst:411
+msgid ":ref:`SlipCSS <SlipCSS-label>`"
+msgstr ":ref:`SlipCSS <SlipCSS-label>`"
+
+#: ../../source/staffclientpreferences.rst:416
+msgid "intranetstylesheet"
+msgstr "intranetstylesheet"
+
+#: ../../source/staffclientpreferences.rst:418
+msgid ""
+"Asks: Use the CSS stylesheet \\_\\_\\_ on all pages in the staff interface, "
+"instead of the default css (used when leaving this field blank)."
+msgstr ""
+"Action : Utiliser la feuille de style CSS \\_\\_\\_ sur toutes les pages de "
+"l'interface professionnelle, au lieu du css par défaut (qui est utilisé si "
+"ce champ est laissé vide)."
+
+#: ../../source/staffclientpreferences.rst:423
+msgid ""
+"This preference allows a library to customize the appearance of the staff "
+"interface."
+msgstr ""
+"Cette préférence permet à une bibliothèque de personnaliser l'apparence de "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:426
+msgid ""
+"The value is a .css file. This new file will override the default stylesheet."
+msgstr ""
+"La valeur est un fichier .css. Ce nouveau fichier outrepassera la feuille de "
+"style par défaut."
+
+#: ../../source/staffclientpreferences.rst:438
+msgid ""
+"The stylesheet entered here will be used **instead of** the default staff "
+"interface CSS stylesheet."
+msgstr ""
+"La feuille de style précisée ici sera utilisée **à la place de** la feuille "
+"de style CSS par défaut de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:441
+msgid ""
+"If you'd rather use the default staff interface CSS, but add your own "
+"personal touch, see :ref:`intranetcolorstylesheet <intranetcolorstylesheet-"
+"label>`."
+msgstr ""
+"Si vous préférez utiliser le CSS de l'interface professionnelle par défaut "
+"tout en ajoutant votre touche personnelle, consultez :ref:`"
+"intranetcolorstylesheet <intranetcolorstylesheet-label>`."
+
+#: ../../source/staffclientpreferences.rst:446
+#: ../../source/staffclientpreferences.rst:472
+msgid ":ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>`"
+msgstr ":ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>`"
+
+#: ../../source/staffclientpreferences.rst:453
+msgid "IntranetUserCSS"
+msgstr "IntranetUserCSS"
+
+#: ../../source/staffclientpreferences.rst:455
+msgid "Asks: Include the following CSS on all pages in the staff interface"
+msgstr ""
+"Action : Inclure le CSS suivant sur toutes les pages de l'interface "
+"professionnelle"
+
+#: ../../source/staffclientpreferences.rst:459
+msgid ""
+"This system preference lets you add some CSS directives to customize the "
+"appearance of the staff interface."
+msgstr ""
+"Cette préférence système vous permet d'ajouter des instructions CSS pour "
+"personnaliser l'apparence de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:462
+msgid ""
+"The value is CSS code. If you have a .css file ready, use :ref:"
+"`intranetcolorstylesheet <intranetcolorstylesheet-label>` or :ref:"
+"`intranetstylesheet <intranetstylesheet-label>` instead."
+msgstr ""
+"La valeur est du code CSS. Si vous avez un fichier .css, utilisez plutôt "
+":ref:`intranetcolorstylesheet <intranetcolorstylesheet-label>` ou :ref:`"
+"intranetstylesheet <intranetstylesheet-label>`."
+
+#: ../../source/staffclientpreferences.rst:467
+msgid ""
+"The CSS code entered here will be used **in addition to** the default staff "
+"interface CSS stylesheet."
+msgstr ""
+"Le code CSS précisé ici sera utilisée **en plus de** la feuille de style CSS "
+"par défaut de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:476
+msgid ":ref:`IntranetUserJS <IntranetUserJS-label>`"
+msgstr ":ref:`IntranetUserJS <IntranetUserJS-label>`"
+
+#: ../../source/staffclientpreferences.rst:478
+msgid ":ref:`OPACUserCSS <OPACUserCSS-label>`"
+msgstr ":ref:`OPACUserCSS <OPACUserCSS-label>`"
+
+#: ../../source/staffclientpreferences.rst:483
+msgid "IntranetUserJS"
+msgstr "IntranetUserJS"
+
+#: ../../source/staffclientpreferences.rst:485
+msgid ""
+"Asks: Include the following JavaScript on all pages in the staff interface"
+msgstr ""
+"Action : Inclure le JavaScript suivant sur toutes les pages de l'interface "
+"professionnelle"
+
+#: ../../source/staffclientpreferences.rst:490
+msgid ""
+"This preference allows the administrator to enter JavaScript or JQuery that "
+"will be embedded across all pages of the staff interface."
+msgstr ""
+"Cette préférence permet aux administrateurs de saisir du JavaScript ou du "
+"JQuery qui sera incorporé à toutes les pages de l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:493
+msgid ""
+"Administrators may use this preference to customize some of the interactive "
+"sections of Koha, customizing the text for the login prompts, for example."
+msgstr ""
+"Les administrateurs pourront se servir de cette préférence par exemple pour "
+"personnaliser certaines parties interactives de Koha, ou le texte des "
+"formulaires de connexion."
+
+#: ../../source/staffclientpreferences.rst:497
+msgid ""
+"Sample JQuery scripts used by Koha libraries can be found on the wiki: "
+"http://wiki.koha-community.org/wiki/JQuery_Library."
+msgstr ""
+"Des exemples de scripts JQuery utilisées par les bibliothèques sous Koha "
+"peuvent être trouvés dans le wiki : http://wiki.koha-community.org/wiki/"
+"JQuery_Library."
+
+#: ../../source/staffclientpreferences.rst:504
+msgid ":ref:`OPACUserJS <OPACUserJS-label>`"
+msgstr ":ref:`OPACUserJS <OPACUserJS-label>`"
+
+#: ../../source/staffclientpreferences.rst:509
+msgid "SlipCSS"
+msgstr "SlipCSS"
+
+#: ../../source/staffclientpreferences.rst:511
+msgid "Asks: Include the stylesheet at \\_\\_\\_ on issue and hold slips."
+msgstr ""
+"Action : Inclure la feuille de style située à \\_\\_\\_ aux tickets de prêt "
+"et de réservation."
+
+#: ../../source/staffclientpreferences.rst:515
+msgid ""
+"If you would like to style your receipts or slips with a consistent set of "
+"fonts and colors you can use this preference to point Koha to a stylesheet "
+"specifically for your slips."
+msgstr ""
+"Si vous souhaitez donner du style à vos reçus et messages avec un ensemble "
+"cohérent de polices de caractères et de couleurs, vous pouvez utiliser cette "
+"préférence pour appliquer à Koha une feuille de style spécifique à vos "
+"messages."
+
+#: ../../source/staffclientpreferences.rst:519
+msgid "This should be a complete URL, starting with http://"
+msgstr "Ce doit être une URL complète, commençant par http://"
+
+#: ../../source/staffclientpreferences.rst:523
+msgid ":ref:`IntranetSlipPrinterJS <IntranetSlipPrinterJS-label>`"
+msgstr ":ref:`IntranetSlipPrinterJS <IntranetSlipPrinterJS-label>`"
+
+#: ../../source/staffclientpreferences.rst:528
+msgid "staffClientBaseURL"
+msgstr "staffClientBaseURL"
+
+#: ../../source/staffclientpreferences.rst:530
+msgid "Asks: The staff interface is located at \\_\\_\\_"
+msgstr "Action : L'interface professionnelle est située à l'adresse \\_\\_\\_"
+
+#: ../../source/staffclientpreferences.rst:534
+msgid "Enter the staff interface URL"
+msgstr "Saisir l'URL de l'interface professionnelle"
+
+#: ../../source/staffclientpreferences.rst:536
+msgid ""
+"This should be a complete URL, starting with http:// or https://. Do not "
+"include a trailing slash in the URL."
+msgstr ""
+"Ce doit être une URL complète, commençant par http:// ou https://. Ne pas "
+"inclure la barre oblique à la fin de l'URL."
+
+#: ../../source/staffclientpreferences.rst:541
+msgid ""
+"This must be filled in correctly for CAS, svc, and load_testing to work."
+msgstr ""
+"Ceci doit être saisi correctement pour que CAS, svc et load_testing puissent "
+"fonctionner."
+
+#: ../../source/staffclientpreferences.rst:545
+msgid ":ref:`OPACBaseURL <OPACBaseURL-label>`"
+msgstr ":ref:`OPACBaseURL <OPACBaseURL-label>`"
+
+#: ../../source/staffclientpreferences.rst:550
+msgid "StaffHighlightedWords"
+msgstr "StaffHighlightedWords"
+
+#: ../../source/staffclientpreferences.rst:552
+msgid ""
+"Asks: \\_\\_\\_ words searched for in the staff interface search results "
+"pages."
+msgstr ""
+"Action : \\_\\_\\_ les termes recherchés dans les pages de résultats dans "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:554
+msgid "Default: Highlight"
+msgstr "Par défaut : Surligner"
+
+#: ../../source/staffclientpreferences.rst:558
+msgid "Don't highlight"
+msgstr "Ne pas surligner"
+
+#: ../../source/staffclientpreferences.rst:560
+msgid "Highlight"
+msgstr "Surligner"
+
+#: ../../source/staffclientpreferences.rst:564
+msgid ""
+"When set to 'highlight', search terms will be highlighted in red and yellow "
+"in the :ref:`search results<search-results-label>`. Staff can click "
+"'Unhighlight' to remove the highlighting manually during each search."
+msgstr ""
+"Avec le paramètre 'Surligner', les termes recherchés seront surlignés en "
+"rouge et jaune dans :ref:`les résultats de recherche<search-results-label>'. "
+"Les bibliothécaires peuvent cliquer sur 'Ne plus surligner' pour retirer le "
+"surlignage à chaque recherche."
+
+#: ../../source/staffclientpreferences.rst:568
+msgid ""
+"When set to \"don't hightlight\", search terms will not be highlighted, and "
+"staff will not be able to turn on the highlighting manually during each "
+"search."
+msgstr ""
+"Avec le paramètre 'Ne pas surligner', les termes recherchés ne seront pas "
+"surlignés et les bibliothécaires ne pourront pas demander le surlignage lors "
+"des recherches."
+
+#: ../../source/staffclientpreferences.rst:575
+msgid "StaffLangSelectorMode"
+msgstr "StaffLangSelectorMode"
+
+#: ../../source/staffclientpreferences.rst:577
+msgid "Asks: Display language selector on \\_\\_\\_"
+msgstr "Action : Afficher le choix du langage dans \\_\\_\\_"
+
+#: ../../source/staffclientpreferences.rst:579
+msgid "Default: only footer"
+msgstr "Par défaut : le pied de page seulement"
+
+#: ../../source/staffclientpreferences.rst:583
+msgid "both top and footer"
+msgstr "l'en-tête et le pied de page"
+
+#: ../../source/staffclientpreferences.rst:585
+msgid "only footer"
+msgstr "le pied de page seulement"
+
+#: ../../source/staffclientpreferences.rst:587
+msgid "top"
+msgstr "l'en-tête"
+
+#: ../../source/staffclientpreferences.rst:591
+msgid ""
+"If your staff interface is available in more than one language, you can "
+"choose where the language switch is located"
+msgstr ""
+"Si votre interface professionnelle est disponible en plus d'une langue, vous "
+"pouvez choisir la localisation du sélecteur de langue"
+
+#: ../../source/staffclientpreferences.rst:596
+msgid ":ref:`language <language-label>`"
+msgstr ":ref:`language <language-label>`"
+
+#: ../../source/staffclientpreferences.rst:601
+msgid "StaffLoginInstructions"
+msgstr "StaffLoginInstructions"
+
+#: ../../source/staffclientpreferences.rst:603
+msgid "Asks: Show the following HTML on the staff interface login page"
+msgstr ""
+"Action : Afficher le code HTML suivant sur la page de connexion de "
+"l'interface professionnelle"
+
+#: ../../source/staffclientpreferences.rst:607
+msgid ""
+"HTML entered in this field will appear above the login form of your staff "
+"client"
+msgstr ""
+"Le code HTML saisi dans ce champ apparaîtra au dessus du formulaire de "
+"connexion de l'interface professionnelle"
+
+#: ../../source/staffclientpreferences.rst:610
+msgid "|stafflogininstructions|"
+msgstr "|stafflogininstructions|"
+
+#: ../../source/staffclientpreferences.rst:625
+msgid "template"
+msgstr "template"
+
+#: ../../source/staffclientpreferences.rst:627
+msgid "Asks: Use the \\_\\_\\_ theme on the staff interface."
+msgstr "Action : Utiliser le thème \\_\\_\\_ à l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:629
+msgid "Default: prog"
+msgstr "Par défaut : prog"
+
+#: ../../source/staffclientpreferences.rst:633
+msgid "prog"
+msgstr "prog"
+
+#: ../../source/staffclientpreferences.rst:637
+msgid ""
+"This system preference is used to choose the theme for the staff interface."
+msgstr ""
+"Cette préférence système est utilisée pour choisir le thème de l'interface "
+"professionnelle."
+
+#: ../../source/staffclientpreferences.rst:639
+msgid "There is currently only one theme that comes with Koha, prog."
+msgstr "Il n'y a actuellement qu'un seul thème livré avec Koha, prog."
+
+#: ../../source/staffclientpreferences.rst:644
+msgid "XSLTDetailsDisplay"
+msgstr "XSLTDetailsDisplay"
+
+#: ../../source/staffclientpreferences.rst:646
+msgid ""
+"Asks: Display details in the staff client using XSLT stylesheet at \\_\\_\\_"
+msgstr ""
+"Action : Afficher les détails d'une notice dans l'interface professionnelle "
+"avec la feuille de style XSLT située à \\_\\_\\_"
+
+#: ../../source/staffclientpreferences.rst:651
+#: ../../source/staffclientpreferences.rst:706
+#: ../../source/staffclientpreferences.rst:759
+msgid "Enter \"default\" to use the default stylesheet"
+msgstr "Saisir \"default\" pour utiliser la feuille de style par défaut"
+
+#: ../../source/staffclientpreferences.rst:669
+#: ../../source/staffclientpreferences.rst:724
+#: ../../source/staffclientpreferences.rst:777
+msgid "Default: default"
+msgstr "Par défaut : default"
+
+#: ../../source/staffclientpreferences.rst:673
+msgid ""
+"XSLT stylesheets allow for the customization of the details shown on the "
+"screen when viewing a bibliographic record. This preference will allow you "
+"either use the default look that comes with Koha or design your own "
+"stylesheet."
+msgstr ""
+"Les feuilles de style XSLT permettent de personnaliser l'affichage de la "
+"notice détaillée. Cette préférence vous permettra d'utiliser la feuille de "
+"style par défaut ou votre propre feuille de style personnalisée."
+
+#: ../../source/staffclientpreferences.rst:678
+msgid ""
+"This system preference controls the display of the detailed bibliographic "
+"record in the staff interface."
+msgstr ""
+"Cette préférence système permet de contrôler l'affichage de détail des "
+"notices bibliographiques dans l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:681
+#: ../../source/staffclientpreferences.rst:736
+#: ../../source/staffclientpreferences.rst:789
+msgid ""
+"If using a custom stylesheet that uses item MARC fields, enable the :ref:"
+"`PassItemMarcToXSLT <PassItemMarcToXSLT-label>` system preference. "
+"Otherwise, item fields are not available for use in XSLT stylesheets."
+msgstr ""
+"Dans le cas d'une feuille de style utilisant les champs MARC de "
+"l'exemplaire, activer la préférence système :ref:`PassItemMarcToXSLT "
+"<PassItemMarcToXSLT-label>`. Sinon, les champs exemplaire ne seront pas "
+"disponibles dans les feuilles de style XSLT."
+
+#: ../../source/staffclientpreferences.rst:687
+msgid ":ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`"
+msgstr ":ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:689
+#: ../../source/staffclientpreferences.rst:801
+msgid ":ref:`XSLTListsDisplay <XSLTListsDisplay-label>`"
+msgstr ":ref:`XSLTListsDisplay <XSLTListsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:693
+#: ../../source/staffclientpreferences.rst:803
+msgid ":ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>`"
+msgstr ":ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>`"
+
+#: ../../source/staffclientpreferences.rst:695
+#: ../../source/staffclientpreferences.rst:748
+#: ../../source/staffclientpreferences.rst:805
+msgid ":ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`"
+msgstr ":ref:`PassItemMarcToXSLT <PassItemMarcToXSLT-label>`"
+
+#: ../../source/staffclientpreferences.rst:700
+msgid "XSLTListsDisplay"
+msgstr "XSLTListsDisplay"
+
+#: ../../source/staffclientpreferences.rst:702
+msgid ""
+"Asks: Display lists in the staff interface using XSLT stylesheet at: \\_\\_"
+"\\_"
+msgstr ""
+"Action : Afficher les listes dans l'interface professionnelle avec la "
+"feuille de style XSLT à \\_\\_\\_"
+
+#: ../../source/staffclientpreferences.rst:728
+msgid ""
+"XSLT stylesheets allow for the customization of the details shown on the "
+"screen when viewing a list. This preference will allow you either use the "
+"default look that comes with Koha or design your own stylesheet."
+msgstr ""
+"Les feuilles de style XSLT permettent de personnaliser l'affichage des "
+"notices lors de la consultation de listes. Cette préférence vous permettra "
+"d'utiliser la feuille de style par défaut ou votre propre feuille de style "
+"personnalisée."
+
+#: ../../source/staffclientpreferences.rst:733
+msgid ""
+"This system preference controls the display of the records in a :ref:`list "
+"<lists-label>` in the staff interface."
+msgstr ""
+"Cette préférence système permet de contrôler l'affichage des notices d'une :"
+"ref:`liste <lists-label>` dans l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:742
+msgid ":ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`"
+msgstr ":ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:753
+msgid "XSLTResultsDisplay"
+msgstr "XSLTResultsDisplay"
+
+#: ../../source/staffclientpreferences.rst:755
+msgid ""
+"Asks: Display results in the staff interface using XSLT stylesheet at \\_\\_"
+"\\_"
+msgstr ""
+"Action : Afficher les résultats dans l'interface professionnelle avec la "
+"feuille de style XSLT à \\_\\_\\_"
+
+#: ../../source/staffclientpreferences.rst:781
+msgid ""
+"XSLT stylesheets allow for the customization of the details shown on the "
+"screen when viewing the search results. This preference will allow you "
+"either use the default look that comes with Koha or design your own "
+"stylesheet."
+msgstr ""
+"Les feuilles de style XSLT permettent de personnaliser l'affichage des "
+"résultats de recherche. Cette préférence vous permettra d'utiliser la "
+"feuille de style par défaut ou votre propre feuille de style personnalisée."
+
+#: ../../source/staffclientpreferences.rst:786
+msgid ""
+"This system preference controls the display of the records in the :ref:"
+"`search results <search-results-label>` in the staff interface."
+msgstr ""
+"Cette préférence système permet de contrôler l'affichage des notices dans :"
+"ref:'les résultats d'une recherche <search-results-label>' dans l'interface "
+"professionnel."
+
+#: ../../source/staffclientpreferences.rst:797
+msgid ":ref:`AuthorityXSLTResultsDisplay <AuthorityXSLTResultsDisplay-label>`"
+msgstr ":ref:`AuthorityXSLTResultsDisplay <AuthorityXSLTResultsDisplay-label>`"
+
+#: ../../source/staffclientpreferences.rst:810
+msgid "Authentication"
+msgstr "Authentification"
+
+#: ../../source/staffclientpreferences.rst:815
+msgid "staffShibOnly"
+msgstr "staffShibOnly"
+
+#: ../../source/staffclientpreferences.rst:817
+msgid "Asks: \\_\\_\\_ staff to login by means other than shibboleth."
+msgstr ""
+"Action : \\_\\_\\_ les bibliothécaires à se connecter par des moyens autres "
+"que shibboleth."
+
+#: ../../source/staffclientpreferences.rst:819
+#: ../../source/staffclientpreferences.rst:1055
+#: ../../source/staffclientpreferences.rst:1083
+#: ../../source/staffclientpreferences.rst:1111
+msgid "Default: Allow"
+msgstr "Par défaut : Autoriser"
+
+#: ../../source/staffclientpreferences.rst:823
+#: ../../source/staffclientpreferences.rst:1051
+#: ../../source/staffclientpreferences.rst:1079
+#: ../../source/staffclientpreferences.rst:1107
+msgid "Allow"
+msgstr "Autoriser"
+
+#: ../../source/staffclientpreferences.rst:825
+#: ../../source/staffclientpreferences.rst:1053
+#: ../../source/staffclientpreferences.rst:1081
+#: ../../source/staffclientpreferences.rst:1109
+msgid "Don't allow"
+msgstr "Ne pas autoriser"
+
+#: ../../source/staffclientpreferences.rst:829
+msgid ""
+"This system preference allows you to limit the login to the staff interface "
+"to login through shibboleth."
+msgstr ""
+"Cette préférence système permet de limiter la connexion à l'interface "
+"professionnelle aux identifications par shibboleth."
+
+#: ../../source/staffclientpreferences.rst:835
+msgid "TwoFactorAuthentication"
+msgstr "TwoFactorAuthentication"
+
+#: ../../source/staffclientpreferences.rst:837
+msgid "Asks: \\_\\_\\_ two-factor authentication (2FA)."
+msgstr "Action : \\_\\_\\_ l'authentification à deux facteurs (2FA)."
+
+#: ../../source/staffclientpreferences.rst:839
+#: ../../source/staffclientpreferences.rst:887
+msgid "Default: Don't enable"
+msgstr "Par défaut : Ne pas activer"
+
+#: ../../source/staffclientpreferences.rst:843
+#: ../../source/staffclientpreferences.rst:883
+msgid "Don't enable"
+msgstr "Ne pas activer"
+
+#: ../../source/staffclientpreferences.rst:845
+#: ../../source/staffclientpreferences.rst:885
+#: ../../source/staffclientpreferences.rst:1006
+msgid "Enable"
+msgstr "Activer"
+
+#: ../../source/staffclientpreferences.rst:849
+msgid ""
+"This system preference can be used to turn on two-factor authentication "
+"(2FA) to improve security when logging into the staff interface."
+msgstr ""
+"Cette préférence système peut être utiliser pour activer l'authentification "
+"à deux facteurs (2FA) afin d'améliorer la sécurité lors de la connexion à "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:852
+msgid ""
+"The two-factor authentication uses a time-based, one-time password (TOTP) as "
+"the second factor."
+msgstr ""
+"L'authentification à 2 facteurs utilise un mot de passe à usage unique basé "
+"sur le temps (TOTP) comme second facteur."
+
+#: ../../source/staffclientpreferences.rst:855
+msgid ""
+"Once this system preference is enabled, staff members must :ref:`enable the "
+"two-factor authentication in their account<two-factor-authentication-staff-"
+"label>` using a third-party authenticator app."
+msgstr ""
+"Une fois cette préférence système activée, les bibliothécaires doivent :"
+"ref:'activer l'authentification à 2 facteurs de leur compte <two-factor-"
+"authentication-staff-label>' en utilisant une application d'authentification "
+"tierce."
+
+#: ../../source/staffclientpreferences.rst:859
+msgid ""
+"After they have :ref:`enabled the two-factor authentication in their "
+"account<two-factor-authentication-staff-label>`, staff members will need to "
+"generate a time-based, one-time password every time they need to log into "
+"the staff interface."
+msgstr ""
+"Après avoir :ref:'activé l'authentification à 2 facteurs de leur compte <two-"
+"factor-authentication-staff-label>', les bibliothécaires devront générer un "
+"mot de passe à usage unique et basé sur le temps chaque fois qu'ils se "
+"connecteront à l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:864
+msgid ""
+"See the section :ref:`Two factor authentication in the staff interface<two-"
+"factor-authentication-staff-label>` for more information."
+msgstr ""
+"Voir la section :ref:'Authentification à 2 facteurs à l'interface "
+"professionnelle <two-factor-authentication-staff-label>' pour plus "
+"d'informations."
+
+#: ../../source/staffclientpreferences.rst:871
+msgid "Options"
+msgstr "Options"
+
+#: ../../source/staffclientpreferences.rst:876
+msgid "AudioAlerts"
+msgstr "AudioAlerts"
+
+#: ../../source/staffclientpreferences.rst:878
+msgid ""
+"Asks: \\_\\_\\_ audio alerts for events defined in the :ref:`audio alerts "
+"section of administration <audio-alerts-label>`."
+msgstr ""
+"Action : \\_\\_\\_ les alertes sonores pour les événements définis dans la :"
+"ref:'section Alertes sonores <audio-alerts-label>' de l'Administration."
+
+#: ../../source/staffclientpreferences.rst:889
+msgid "Description :"
+msgstr "Description :"
+
+#: ../../source/staffclientpreferences.rst:891
+msgid ""
+"This system preference enables the :ref:`audio alerts <audio-alerts-label>` "
+"feature."
+msgstr ""
+"Cette préférence système active la fonctionnalité :ref:'Alertes sonores "
+"<audio-alerts-label>'."
+
+#: ../../source/staffclientpreferences.rst:896
+msgid ""
+"This feature is not supported by all browsers. Requires an HTML5 compliant "
+"browser."
+msgstr ""
+"Cette fonctionnalité n'est pas supportée par tous les navigateurs web. "
+"Requiert un navigateur compatible avec HTML5."
+
+#: ../../source/staffclientpreferences.rst:902
+msgid "HidePatronName"
+msgstr "HidePatronName"
+
+#: ../../source/staffclientpreferences.rst:904
+msgid ""
+"Asks: \\_\\_\\_ the names of patrons that have items checked out or on hold "
+"on detail pages or the \"Place Hold\" screen."
+msgstr ""
+"Action : \\_\\_\\_ les noms des adhérents qui ont des prêts ou des "
+"réservations en attente sur les pages de détail ou sur l'interface de "
+"réservation."
+
+#: ../../source/staffclientpreferences.rst:917
+msgid ""
+"This system preference allows you to hide the name of the patron who "
+"currently has an item checked out."
+msgstr ""
+"Cette préférence système permet de masquer le nom de l'adhérent ayant cet "
+"exemplaire en prêt."
+
+#: ../../source/staffclientpreferences.rst:922
+msgid ":ref:`OPACShowCheckoutName <OPACShowCheckoutName-label>`"
+msgstr ":ref:`OPACShowCheckoutName <OPACShowCheckoutName-label>`"
+
+#: ../../source/staffclientpreferences.rst:927
+msgid "intranetbookbag"
+msgstr "intranetbookbag"
+
+#: ../../source/staffclientpreferences.rst:929
+msgid "Asks: \\_\\_\\_ the cart option in the staff interface."
+msgstr "Action : \\_\\_\\_ l'option Panier dans l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:941
+msgid ""
+"This system preference allows you to enable or disable the :ref:`cart "
+"feature <cart-label>` in the staff interface"
+msgstr ""
+"Cette préférence système permet d'activer la :ref:'fonctionnalité Panier "
+"<cart-label>' dans l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:946
+msgid ":ref:`opacbookbag <opacbookbag-label>`"
+msgstr ":ref:`opacbookbag <opacbookbag-label>`"
+
+#: ../../source/staffclientpreferences.rst:951
+msgid "IntranetCatalogSearchPulldown"
+msgstr "IntranetCatalogSearchPulldown"
+
+#: ../../source/staffclientpreferences.rst:953
+msgid "Asks: \\_\\_\\_ a search field pulldown for 'Search the catalog' boxes."
+msgstr ""
+"Action : \\_\\_\\_ un menu déroulant proposant les champs de recherche pour "
+"les boîtes 'Recherche dans le catalogue'."
+
+#: ../../source/staffclientpreferences.rst:959
+msgid "|IntranetCatalogSearchPulldown-hide|"
+msgstr "|IntranetCatalogSearchPulldown-hide|"
+
+#: ../../source/staffclientpreferences.rst:963
+msgid "|IntranetCatalogSearchPulldown-show|"
+msgstr "|IntranetCatalogSearchPulldown-show|"
+
+#: ../../source/staffclientpreferences.rst:965
+#: ../../source/staffclientpreferences.rst:1035
+msgid "Default: Don't show"
+msgstr "Par défaut : Ne pas afficher"
+
+#: ../../source/staffclientpreferences.rst:969
+msgid ""
+"This system preference allows you to show a drop-down list of indexes for "
+"the 'Search the catalog' tab at the top of the staff interface pages"
+msgstr ""
+"Cette préférence système permet d'afficher un menu déroulant listant les "
+"indexes pour l'onglet 'Recherche dans le catalogue' en haut des pages de "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:975
+msgid "showLastPatron"
+msgstr "showLastPatron"
+
+#: ../../source/staffclientpreferences.rst:977
+msgid ""
+"Asks: \\_\\_\\_ a link to the last searched patron in the staff interface."
+msgstr ""
+"Action : \\_\\_\\_ un lien vers le dernier adhérent recherché dans "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:985
+msgid "Default: Don't Show"
+msgstr "Par défaut : Ne pas Afficher"
+
+#: ../../source/staffclientpreferences.rst:987
+msgid "Description"
+msgstr "Description"
+
+#: ../../source/staffclientpreferences.rst:989
+msgid ""
+"If this preference is set to 'Show', then a link to the last patron account "
+"you consulted will appear in the right hand corner of the Koha staff "
+"interface. This link will be cleared when you log out."
+msgstr ""
+"Si la préférence est positionnée sur 'Afficher', alors un lien vers le "
+"compte du dernier adhérent consulté apparaîtra dans le coin droit de "
+"l'interface professionnelle. Ce lien sera effacé au moment de la déconnexion."
+
+#: ../../source/staffclientpreferences.rst:993
+msgid "|lastpatron|"
+msgstr "|lastpatron|"
+
+#: ../../source/staffclientpreferences.rst:998
+msgid "StaffDetailItemSelection"
+msgstr "StaffDetailItemSelection"
+
+#: ../../source/staffclientpreferences.rst:1000
+msgid "Asks: \\_\\_\\_ item selection in record detail page."
+msgstr ""
+"Action : \\_\\_\\_ la sélection d'exemplaire sur la page d'affichage "
+"détaillée d'une notice."
+
+#: ../../source/staffclientpreferences.rst:1004
+msgid "Disable"
+msgstr "Désactiver"
+
+#: ../../source/staffclientpreferences.rst:1008
+msgid "Default: Enable"
+msgstr "Par défaut : Activer"
+
+#: ../../source/staffclientpreferences.rst:1012
+msgid ""
+"This preference lets you choose to show (or not show) checkboxes to the left "
+"of every item in the holdings tab on the detail display of a record in the "
+"staff interface. Showing these checkboxes allows staff members to select "
+"multiple items to edit or delete at once."
+msgstr ""
+"Cette préférence vous permet de choisir si vous affichez (ou non) les cases "
+"à cocher à la gauche de chaque exemplaire dans l'onglet de réservation, dans "
+"l'affichage de détail d'une notice dans l'interface professionnelle. "
+"Afficher ces cases à cocher permet aux employés de sélectionner de multiples "
+"exemplaires, pour pouvoir les modifier ou les supprimer d'un seul coup."
+
+#: ../../source/staffclientpreferences.rst:1017
+msgid "|StaffDetailItemSelection|"
+msgstr "|StaffDetailItemSelection|"
+
+#: ../../source/staffclientpreferences.rst:1022
+msgid "UseWYSIWYGinSystemPreferences"
+msgstr "UseWYSIWYGinSystemPreferences"
+
+#: ../../source/staffclientpreferences.rst:1024
+msgid ""
+"Asks: \\_\\_\\_ WYSIWYG editor when editing certain HTML system preferences."
+msgstr ""
+"Action : \\_\\_\\_ éditeur WYSIWYG lors de l'édition certaines préférences "
+"système HTML."
+
+#: ../../source/staffclientpreferences.rst:1033
+msgid "|UseWYSIWYGinSystemPreferences|"
+msgstr "|UseWYSIWYGinSystemPreferences|"
+
+#: ../../source/staffclientpreferences.rst:1039
+msgid ""
+"This preference allows you to change system preferences with HTML in them to "
+"WYSIWYG editors instead of plain text boxes."
+msgstr ""
+"Cette préférence système permet de modifier les préférences systèmes en HTML "
+"dans les éditeurs WYSIWIG plutôt que dans les zones de texte libre."
+
+#: ../../source/staffclientpreferences.rst:1045
+msgid "viewISBD"
+msgstr "viewISBD"
+
+#: ../../source/staffclientpreferences.rst:1047
+msgid ""
+"Asks: \\_\\_\\_ staff to view records in ISBD form on the staff interface."
+msgstr ""
+"Action : \\_\\_\\_ le personnel à voir les notices en format ISBD dans "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:1059
+msgid ""
+"This system preference shows or hides the ISBD tab in the detailed record "
+"view"
+msgstr ""
+"Cette préférence système affiche ou masque l'onglet ISBD dans la vue "
+"détaillée de la notice"
+
+#: ../../source/staffclientpreferences.rst:1062
+msgid "|viewISBD|"
+msgstr "|viewISBD|"
+
+#: ../../source/staffclientpreferences.rst:1066
+#: ../../source/staffclientpreferences.rst:1124
+msgid ":ref:`viewLabeledMARC <viewLabeledMARC-label>`"
+msgstr ":ref:`viewLabeledMARC <viewLabeledMARC-label>`"
+
+#: ../../source/staffclientpreferences.rst:1068
+#: ../../source/staffclientpreferences.rst:1096
+msgid ":ref:`viewMARC <viewMARC-label>`"
+msgstr ":ref:`viewMARC <viewMARC-label>`"
+
+#: ../../source/staffclientpreferences.rst:1073
+msgid "viewLabeledMARC"
+msgstr "viewLabeledMARC"
+
+#: ../../source/staffclientpreferences.rst:1075
+msgid ""
+"Asks: \\_\\_\\_ staff to view records in labeled MARC form on the staff "
+"interface."
+msgstr ""
+"Action : \\_\\_\\_ le personnel à voir les notices en format MARC avec "
+"étiquettes dans l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:1087
+msgid ""
+"This system preference shows or hides the Labeled MARC tab in the detailed "
+"record view"
+msgstr ""
+"Cette préférence système affiche ou masque l'onglet MARC avec étiquettes "
+"dans la vue détaillée de la notice"
+
+#: ../../source/staffclientpreferences.rst:1090
+msgid "|viewLabeledMARC|"
+msgstr "|viewLabeledMARC|"
+
+#: ../../source/staffclientpreferences.rst:1094
+#: ../../source/staffclientpreferences.rst:1122
+msgid ":ref:`viewISBD <viewISBD-label>`"
+msgstr ":ref:`viewISBD <viewISBD-label>`"
+
+#: ../../source/staffclientpreferences.rst:1101
+msgid "viewMARC"
+msgstr "viewMARC"
+
+#: ../../source/staffclientpreferences.rst:1103
+msgid ""
+"Asks: \\_\\_\\_ staff to view records in plain MARC form on the staff "
+"interface."
+msgstr ""
+"Action : \\_\\_\\_ le personnel à voir les notices en format MARC dans "
+"l'interface professionnelle."
+
+#: ../../source/staffclientpreferences.rst:1115
+msgid ""
+"This system preference shows or hides the MARC tab in the detailed record "
+"view"
+msgstr ""
+"Cette préférence système affiche ou masque l'onglet MARC dans la vue "
+"détaillée de la notice"
+
+#: ../../source/staffclientpreferences.rst:1118
+msgid "|viewMARC|"
+msgstr "|viewMARC|"
+
+#~ msgid ":ref:`XSLTResultsDisplay`"
+#~ msgstr ":ref:`XSLTResultsDisplay`"
+
+#~ msgid ":ref:`intranetstylesheet`"
+#~ msgstr ":ref:`intranetstylesheet`"
+
+#~ msgid "|image113|"
+#~ msgstr "|image113|"
+
+#~ msgid "|image114|"
+#~ msgstr "|image114|"
+
+#~ msgid "|image115|"
+#~ msgstr "|image115|"
+
+#~ msgid "|image1198|"
+#~ msgstr "|image1198|"
+
+#~ msgid "|image116|"
+#~ msgstr "|image116|"
+
+#~ msgid "|image117|"
+#~ msgstr "|image117|"
+
+#~ msgid "|image118|"
+#~ msgstr "|image118|"
+
+#~ msgid "|image1199|"
+#~ msgstr "|image1199|"
+
+#~ msgid "|image1345|"
+#~ msgstr "|image1345|"
+
+#~ msgid "|image119|"
+#~ msgstr "|image119|"
+
+#~ msgid "|image120|"
+#~ msgstr "|image120|"
+
+#~ msgid "|image1423|"
+#~ msgstr "|image1423|"
+
+#~ msgid "|image121|"
+#~ msgstr "|image121|"
+
+#~ msgid "|image1200|"
+#~ msgstr "|image1200|"

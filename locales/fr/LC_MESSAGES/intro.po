@@ -1,28 +1,34 @@
 # Compendium of fr.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-fr\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:50-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2021-05-25 17:20-0300\n"
+"PO-Revision-Date: 2021-10-23 15:24+0000\n"
+"Last-Translator: ManuB. <e.betemps@ville-caluire.fr>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr/manual22.11/intro.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1635002697.663860\n"
 
 #: ../../source/intro.rst:2
 msgid "Introduction"
 msgstr "Introduction"
 
 #: ../../source/intro.rst:7
-msgid "Koha Basics"
+msgid "Koha basics"
 msgstr "Présentation de Koha"
 
 #: ../../source/intro.rst:9
 msgid ""
-"Koha is the first free and open source software library automation package "
-"(ILS). Development is sponsored by libraries of varying types and sizes, "
+"Koha is the first free and open source integrated library system (ILS). "
+"Development is sponsored by libraries of varying types and sizes, "
 "volunteers, and support companies from around the world."
 msgstr ""
 "Koha est le premier système intégré de gestion de bibliothèque (SIGB) libre "
@@ -39,7 +45,7 @@ msgstr ""
 "http://koha-community.org"
 
 #: ../../source/intro.rst:19
-msgid "Koha Recommendations"
+msgid "Koha recommendations"
 msgstr "Recommandations"
 
 #: ../../source/intro.rst:21
@@ -53,48 +59,64 @@ msgstr ""
 
 #: ../../source/intro.rst:24
 msgid ""
-"When working in the Koha staff client it is strongly recommended that you "
-"use an up-to-date version of either Mozilla Firefox or Google Chrome. Koha's "
-"staff client may not work well in Microsoft Internet Explorer, especially "
-"older versions."
+"When working in the Koha staff interface it is strongly recommended that you "
+"use an up-to-date version of either Mozilla Firefox or Google Chrome. The "
+"Koha community doesn't support Internet Explorer for the staff interface. If "
+"your organization only allows Microsoft products, use Edge instead of "
+"Internet Explorer."
 msgstr ""
-"Si vous travaillez sur l'interface professionnelle de Koha, il est fortement "
-"conseillé d'utiliser une version à jour  soit de Firefox soit de Google "
-"Chrome. L'interface professionnelle de Koha n'est pas fonctionnelle sur "
-"Internet Explorer, notamment les anciennes versions."
+"Si vous travaillez dans l'interface professionnelle de Koha, il est "
+"fortement conseillé d'utiliser une version à jour soit de Firefox soit de "
+"Google Chrome. La communauté Koha ne fournit pas de support pour l'interface "
+"professionnelle de Koha sur Internet Explorer. Si votre organisation "
+"n'autorise que des produits Microsoft, préférez Edge à Internet Explorer."
 
-#: ../../source/intro.rst:32
-msgid "Using this Manual"
-msgstr "Utiliser ce Manuel"
+#: ../../source/intro.rst:33
+msgid "Using this manual"
+msgstr "Utilisation de ce manuel"
 
-#: ../../source/intro.rst:34
+#: ../../source/intro.rst:35
 msgid ""
 "This manual is always changing and suggestions for edits can be sent to the "
-"Koha Documentation Team as a merge request via gitlab or via the `koha-docs "
+"Koha documentation team as a merge request via gitlab or via the `koha-docs "
 "mailing list <https://lists.koha-community.org/cgi-bin/mailman/listinfo/koha-"
-"docs>`__. The manual is organized by Koha module. At the start of most "
-"sections (and throughout) you will find 'Get there' tips. These lines tell "
-"you how to get to the section in Koha."
+"docs>`__."
 msgstr ""
 "Ce manuel est constamment modifié et des suggestions d'amélioration peuvent "
 "être envoyées à l'équipe chargée de la documentation Koha via gitlab ou via "
 "la `liste de diffusion koha-docs <https://lists.koha-community.org/cgi-bin/"
-"mailman/listinfo/koha-docs>`__. Le manuel est organisé par modules Koha. Au "
-"début de la plupart des chapitres (et tout au long), vous trouverez des "
-"liens \"Aller à\". Ces lignes-là vous expliqueront comment aller directement "
-"au chapitre souhaité dans Koha."
+"mailman/listinfo/koha-docs>`__."
 
-#: ../../source/intro.rst:42
+#: ../../source/intro.rst:40
 msgid ""
-"For example: *Get there:* More > Administration > Global system preferences"
+"If you see an error or something missing, please file a bug report on "
+"`bugzilla <https://bugs.koha-community.org>`__ using the module "
+"'Documentation'. You can also send an email to the `koha-docs mailing list "
+"<http://lists.koha-community.org/cgi-bin/mailman/listinfo/koha-docs>`__."
 msgstr ""
-"Par exemple : *Aller à* : Plus &gt; Administration &gt; Préférences système"
+"Si vous voyez une erreur ou un élément manquant, merci de le signaler sur "
+"`bugzilla <https://bugs.koha-community.org>`__ en utilisant le module "
+"'Documentation'. Vous pouvez également envoyer un email à la `liste de "
+"diffusion koha-docs <http://lists.koha-community.org/cgi-bin/mailman/"
+"listinfo/koha-docs>`__."
 
 #: ../../source/intro.rst:45
-msgid "Get there: More > Administration > Global system preferences"
-msgstr "Aller à : Plus &gt; Administration &gt; Préférences système"
+msgid ""
+"The manual is organized by Koha module. At the start of most sections (and "
+"throughout) you will find 'Get there' tips. These lines tell you how to get "
+"to the section in Koha."
+msgstr ""
+"Le manuel est organisé par modules Koha. Au début de la plupart des "
+"chapitres (et tout au long), vous trouverez des liens \"Aller à\". Ces "
+"lignes-là vous expliqueront comment aller directement au chapitre souhaité "
+"dans Koha."
 
-#: ../../source/intro.rst:47
+#: ../../source/intro.rst:49
+msgid ""
+"For example: *Get there:* More > Administration > Global system preferences"
+msgstr "Par exemple : *Aller à :* Plus > Administration > Préférences système"
+
+#: ../../source/intro.rst:52
 msgid ""
 "The instruction tells you where to find the necessary menu option at the top "
 "of the Koha staff client."
@@ -102,7 +124,7 @@ msgstr ""
 "Cette instruction vous indique où trouver l'option du menu dans la partie "
 "située en haut de l'interface professionnelle."
 
-#: ../../source/intro.rst:50
+#: ../../source/intro.rst:55
 msgid ""
 "Links will be found throughout the manual to other sections in the manual "
 "and images will depict what should be seen on the screen."
@@ -111,11 +133,11 @@ msgstr ""
 "ce même manuel et des captures écran illustreront ce que vous devriez voir à "
 "l'écran."
 
-#: ../../source/intro.rst:56
-msgid "Contributing to the Manual"
+#: ../../source/intro.rst:61
+msgid "Contributing to the manual"
 msgstr "Participer à l'élaboration du manuel"
 
-#: ../../source/intro.rst:58
+#: ../../source/intro.rst:63
 msgid ""
 "This manual is an ever-changing document and edits to the manual are welcome "
 "at any time."
@@ -123,20 +145,88 @@ msgstr ""
 "Ce manuel est un document en perpétuel changement ; toutes suggestions et "
 "modifications sont les bienvenues."
 
-#: ../../source/intro.rst:61
+#: ../../source/intro.rst:66
 msgid ""
-"The `Koha Manual <http://manual.koha-community.org/>`__ is managed by the "
-"Documentation Team, but that doesn't mean we can't all participate in making "
+"The `Koha manual <http://manual.koha-community.org/>`__ is managed by the "
+"documentation team, but that doesn't mean we can't all participate in making "
 "the best manual possible."
 msgstr ""
 "Le `manuel Koha <http://manual.koha-community.org/>`__ est géré par l'équipe "
 "Documentation mais cela ne signifie pas que nous ne pouvons pas tous prendre "
 "part à son amélioration."
 
-#: ../../source/intro.rst:65
+#: ../../source/intro.rst:70
 msgid ""
-"The manual is stored in git at: http://git.koha-community.org/gitweb/?"
-"p=kohadocs.git;a=summary"
+"The manual is stored in git at: https://gitlab.com/koha-community/koha-"
+"manual (see a summary `here <http://git.koha-community.org/gitweb/?"
+"p=kohadocs.git;a=summary>`__)"
 msgstr ""
-"Le manuel est stocké dans un dépôt git à l'adresse suivante : http://git."
-"koha-community.org/gitweb/?p=kohadocs.git;a=summary"
+"Le manuel est stocké dans un dépôt git à l'adresse suivante: https://gitlab."
+"com/koha-community/koha-manual (voir un résumé `ici <http://git.koha-"
+"community.org/gitweb/?p=kohadocs.git;a=summary>`__)"
+
+#: ../../source/intro.rst:74
+msgid ""
+"The instructions for contributing to the manual are on the Koha wiki https://"
+"wiki.koha-community.org/wiki/Editing_the_Koha_Manual"
+msgstr ""
+"Les recommandations pour contribuer au manuel se trouvent sur le Wiki Koha : "
+"https://wiki.koha-community.org/wiki/Editing_the_Koha_Manual"
+
+#: ../../source/intro.rst:80
+msgid "Contributing to Koha"
+msgstr "Participer à Koha"
+
+#: ../../source/intro.rst:82
+msgid ""
+"As an open source project, contributions are of course not limited to the "
+"documentation, but are also welcomed and encouraged for all aspects of the "
+"project."
+msgstr ""
+"En tant que projet open source, les contributions ne se limitent bien sûr "
+"pas à la documentation, mais sont également bienvenues et encouragées pour "
+"tous les aspects du projet."
+
+#: ../../source/intro.rst:86
+msgid ""
+"If you're interesting in contributing new features, bugfixes or even just "
+"bug reports to koha it's worth familiarizing yourself with our release and "
+"development procedures as outlined at the following places:"
+msgstr ""
+"Si vous êtes intéressé à participer à la mise en oeuvre de nouvelles "
+"fonctionnalités, à la correction de bogues ou même simplement de rapports de "
+"bogues concernant Koha, il est judicieux de vous familiariser avec nos "
+"procédures de publication et de développement, comme indiqué aux endroits "
+"suivants :"
+
+#: ../../source/intro.rst:90
+msgid ""
+"`Code of Conduct <https://koha-community.org/about/policy/code-of-conduct/>`_"
+msgstr ""
+"`Code de conduite de la Communauté Koha <https://koha-community.org/about/"
+"policy/code-of-conduct/>`_"
+
+#: ../../source/intro.rst:91
+msgid "`Release Cycle <https://koha-community.org/about/release-schedule/>`_"
+msgstr ""
+"`Calendrier de diffusion <https://koha-community.org/about/release-schedule/"
+">`_"
+
+#: ../../source/intro.rst:92
+msgid ""
+"`Developer Handbook <https://wiki.koha-community.org/wiki/"
+"Developer_handbook>`_"
+msgstr ""
+"`Manuel du développeur <https://wiki.koha-community.org/wiki/"
+"Developer_handbook>`_"
+
+#: ../../source/intro.rst:93
+msgid ""
+"`Development Workflow <https://wiki.koha-community.org/wiki/"
+"Development_workflow>`_"
+msgstr ""
+"`Workflow de développement <https://wiki.koha-community.org/wiki/"
+"Development_workflow>`_"
+
+#~ msgid "Get there: More > Administration > Global system preferences"
+#~ msgstr "Aller à : Plus > Administration > Préférences système"

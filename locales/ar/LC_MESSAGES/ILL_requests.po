@@ -1,0 +1,527 @@
+# Compendium of ar.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:25-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Pootle-Path: /ar/manual22.11/ILL_requests.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/ILL_requests.rst:6
+msgid "ILL requests / Interlibrary loans"
+msgstr "الإعارات بين المكتبات/طلبات الإعارة البينية"
+
+#: ../../source/ILL_requests.rst:8
+#, fuzzy
+msgid ""
+"The ILL (Interlibrary loans) requests module adds the ability to request and "
+"manage loans or copies of material from external sources. Patrons can submit "
+"a request via the OPAC from the :ref:`your interlibrary loan requests <your-"
+"interlibrary-loan-requests-label>` tab of their account.  Library staff can "
+"then review and process those requests.  Alternatively staff can place "
+"requests themselves from the staff client."
+msgstr ""
+"يقوم نظام الإعارة البينية (الإعارات بين المكتبات) الفرعي بإضافة القدرة على "
+"طلب وإدارة الإعارات أو نسخ المواد من مصادر خارجية. يقوم المستفيدون بتقديم "
+"نموذج طلب عبر الأوباك ليقوم موظفي المكتبة بمراجعته ومعالجته. كما يمكن "
+"للموظفين وضع الطلبات بأنفسهم من برنامج العميل."
+
+#: ../../source/ILL_requests.rst:13
+msgid "Set up"
+msgstr "اضبط الحالة"
+
+#: ../../source/ILL_requests.rst:15
+msgid ""
+"Before using the ILL requests module you will want to make sure that you "
+"have completed all of the set up."
+msgstr ""
+"قبل استخدام نظام طلبات الإعارة البينية الفرعي يجب عليك التأكد من إتمام "
+"التنصيب بالكامل."
+
+#: ../../source/ILL_requests.rst:17
+msgid ""
+"The ILL requests module can be configured for different types of requests "
+"and workflows known as backends. Currently available backends are documented "
+"on the Koha community wiki at https://wiki.koha-community.org/wiki/"
+"ILL_backends. You will need to configure at least one backend."
+msgstr ""
+"يمكن تهيئة نظام طلبات اإعارة البينية الفرعي لأنواع مختلفة من الطلبات وعمليات "
+"سير العمل كالنهايات الخلفية. النهايات الخلفية المتاحة حالياً موثقة في ويكي "
+"مجتمع كوها في https://wiki.koha-community.org/wiki/ILL_backends. يجب عليك "
+"تهيئة نهاية خلفية واحدة على الأقل."
+
+#: ../../source/ILL_requests.rst:19
+#, fuzzy
+msgid ""
+"Next, set your :ref:`system preferences for interlibrary loans <interlibrary-"
+"loans-label>`."
+msgstr "مراجعة :ref:`مفضلات التزويد <acquisitions-label> الخاصة بك"
+
+#: ../../source/ILL_requests.rst:21
+msgid ""
+"Library staff responsible for ILL requests need the following permission set "
+"on their account: *ill: Create and modify Interlibrary loan requests*."
+msgstr ""
+"يحتاج موظف المكتبة المسؤول عن طلبات الإعارة البينية إلى مجموعة الصلاحيات "
+"التالية في حسابه: *ill: إنشاء وتعديل طلبات الإعارة بين المكتبات*."
+
+#: ../../source/ILL_requests.rst:23
+msgid ""
+"The ILL requests module uses system defined statuses. You can add custom "
+"statuses to match your ILL workflow as ILLSTATUS :ref:`authorized values "
+"<authorized-values-label>`."
+msgstr ""
+"يستخدم نظام طلبات الإعارة البينية الفرعي حالات معرفة من قبل النظام. يمكنك "
+"إضافة حالات مخصصة لمطابقة عمليات الإعارة البينية الخاصة بك مثل ILLSTATUS :"
+"ref:`قيم الاستناد <authorized-values-label>`."
+
+#: ../../source/ILL_requests.rst:28
+#, fuzzy
+msgid "ILL email notifications"
+msgstr "إلغاء الإشعار عن طريق البريد الالكتروني"
+
+#: ../../source/ILL_requests.rst:30
+msgid ""
+"Email notifications can be sent to ILL staff when a patron makes a request "
+"to modify or cancel an existing request.  The notice templates are "
+"ILL_REQUEST_CANCEL and ILL_REQUEST_MODIFIED.  The ILL staff email address "
+"can be configured per library.  If this is not set the :ref:"
+"`ILLDefaultStaffEmail <ILLDefaultStaffEmail-label>` system preference will "
+"be used."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:33
+msgid ""
+"Notifications can also be sent to patrons for requests that are either "
+"available for pick-up or are unavailable and have been canceled.  The notice "
+"templates are ILL_PICKUP_READY and ILL_REQUEST_UNAVAIL.  The notifications "
+"are enabled from the :ref:`patron categories <patron-categories-label>` "
+"default patron messaging preferences.  You can customize the notice text for "
+"these notices in :ref:`Notices & slips <notices-and-slips-label>` in the "
+"Tools module."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:39
+msgid "Create ILL requests"
+msgstr "إنشاء طلبات إعارة بينية"
+
+#: ../../source/ILL_requests.rst:41
+msgid "*Get there:* More > ILL requests"
+msgstr "*للوصول:* المزيد > طلبات الإعارة البينية"
+
+#: ../../source/ILL_requests.rst:43
+msgid "|image1386|"
+msgstr "|image1386|"
+
+#: ../../source/ILL_requests.rst:45
+msgid "Choose ‘New ILL request’ and then Freeform."
+msgstr "قم باختيار ‘طلب إعارة بينية جديد’ تم نموذج حر."
+
+#: ../../source/ILL_requests.rst:48
+msgid "The images shown here are for the FreeFrom backend only."
+msgstr "الصور المعروضة هنا لنهاية FreeFrom الخلفية فقط."
+
+#: ../../source/ILL_requests.rst:50
+msgid "|image1387|"
+msgstr "|image1387|"
+
+#: ../../source/ILL_requests.rst:52
+msgid "Enter a Type: Book, Article, Journal, Other."
+msgstr "قم بإدخال نوع: كتاب، مقال، دورية، أخرى."
+
+#: ../../source/ILL_requests.rst:54
+msgid ""
+"In the next two sections enter as much as information as you can including "
+"chapter/article/part if applicable."
+msgstr ""
+"في القسمين التاليين قم بإدخال أكبر قدر من المعلومات بما في ذلك الفصل/المقال/"
+"الجزء إن أمكن."
+
+#: ../../source/ILL_requests.rst:56
+msgid "|image1388|"
+msgstr "|image1388|"
+
+#: ../../source/ILL_requests.rst:58
+msgid "Add custom fields, for example if you wished to add a note."
+msgstr "إضافة حقول مخصصة، على سبيل المثال إذا كنت ترغب في إضافة ملاحظة."
+
+#: ../../source/ILL_requests.rst:60
+msgid ""
+"Under the borrower options enter the library branch you would like the "
+"request to be sent to."
+msgstr ""
+"أدنى خيارات المستعير قم بإدخال فرع المكتبة الذي ترغب في إرسال الطلب له."
+
+#: ../../source/ILL_requests.rst:62
+#, fuzzy
+msgid "Click on ‘Create’ and you will be shown a Request details summary page."
+msgstr ""
+"قم بالنقر على ‘إنشاء’ وسيتم عرض صفحة ملخص تفاصيل الطلب لك. قم بالنقر على زر "
+"‘تأكيد الطلب’ وسترى رسالة التأكيد التالية:"
+
+#: ../../source/ILL_requests.rst:65
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` system preference and installed plugins for the staff interface you "
+"will be presented with search results.  The user can click on a link to a "
+"relevant resource if found or proceed with the ILL request.  If no results "
+"are found the ILL is completed in the usual way."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:69
+msgid ""
+"You can now process your request as explained in Managing ILL requests "
+"section or return to the list of ILL requests."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:75
+msgid "Viewing ILL requests"
+msgstr "عرض طلبات الإعارة البينية"
+
+#: ../../source/ILL_requests.rst:77
+#, fuzzy
+msgid ""
+"From the main ILL requests screen you can view, filter and sort your ILL "
+"requests.  You can use the :ref:`ILLHiddenRequestStatuses "
+"<ILLHiddenRequestStatuses-label>` preference to hide completed statuses by "
+"default.  You can also click on the ‘List requests’ button at any time to "
+"return to this list."
+msgstr ""
+"من شاشة طلبات الإعارة البينية الرئيسية يمكنك رؤية كل طلبات الإعارة البينية "
+"الخاصة بك. كما يمكنك النقر على زر ‘عرض الطلبات’ في أي وقت."
+
+#: ../../source/ILL_requests.rst:80
+msgid "|image1435|"
+msgstr "|image1435|"
+
+#: ../../source/ILL_requests.rst:82
+#, fuzzy
+msgid ""
+"There is a large amount of data available in the Requests table so it is "
+"advisable to make use of :ref:`Table settings <column-settings-label>` "
+"section of the Administration module (table id: ill-requests) to view only "
+"the information you need. The first half of the table displays data related "
+"to the ILL item itself such as title, volume, page numbers."
+msgstr ""
+"توجد كمية كبيرة من البيانات المتاحة في جدول الطلبات، لذا من الأفضل استخدام "
+"رؤية العمود لعرض المعلومات التي تحتاجها فقط. يقوم النصف الأول من الجدول بعرض "
+"البيانات ذات الصلة إلى مادة الإعارة البينية نفسها كالعنوان، المجلد، وأرقام "
+"الصفحات."
+
+#: ../../source/ILL_requests.rst:88
+msgid "|image1436|"
+msgstr "|image1436|"
+
+#: ../../source/ILL_requests.rst:90
+msgid ""
+"The second half of the table displays data related to the request such as "
+"notes and comments."
+msgstr ""
+"يقوم النصف الثاني من الجدول بعرض البيانات ذات الصلة بالطلب مثل: الملاحظات "
+"والتعليقات."
+
+#: ../../source/ILL_requests.rst:97
+msgid "Managing ILL requests"
+msgstr "إدارة طلبات الإعارة البينية"
+
+#: ../../source/ILL_requests.rst:99
+msgid ""
+"Click on the ‘Manage request’ button in the final column. Depending on the "
+"current status of the request you may see some or all of the following "
+"options:"
+msgstr ""
+"قم بالنقر على زر ‘إدارة الطلبات’ في العمود الأخير. وفقاً لحالة الطلب الحالية، "
+"يمكنك رؤية بعض الخيارات التالية أو كلها:"
+
+#: ../../source/ILL_requests.rst:102
+msgid "Edit request"
+msgstr "تحرير الطلب"
+
+#: ../../source/ILL_requests.rst:104
+#, fuzzy
+msgid ""
+"you can edit the borrowernumber, biblionumber, branch and can add notes.  If "
+"you have added custom ILL statuses you can also edit these."
+msgstr ""
+"يمكنك تحرير رقم المستعير، الرقم البيبلوغرافي، والفرع، ويمكنك إضافة ملاحظات."
+
+#: ../../source/ILL_requests.rst:106
+msgid "Confirm request"
+msgstr "تأكيد الطلب"
+
+#: ../../source/ILL_requests.rst:108
+msgid ""
+"place the request with a document supply service using a backend such as "
+"BLDSS."
+msgstr "وضع الطلب بخدمة توريد الوثائق باستخدام نهاية خلفية مثل BLDSS."
+
+#: ../../source/ILL_requests.rst:109 ../../source/ILL_requests.rst:170
+msgid "Place request with partners"
+msgstr "وضع طلب مع شركاء"
+
+#: ../../source/ILL_requests.rst:111
+msgid ""
+"place the request via email with a :ref:`partner library <place-request-with-"
+"partners-label>`"
+msgstr ""
+"وضع الطلب عبر البريد الإلكتروني باستخدام ref:`مكتبة شريكة <place-request-"
+"with-partners-label>`"
+
+#: ../../source/ILL_requests.rst:112
+#, fuzzy
+msgid "Switch provider"
+msgstr "مقدم خدمة الرسائل النصية القصيرة"
+
+#: ../../source/ILL_requests.rst:114
+msgid "this allows you to move the request to a different provider (backend)."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:115
+msgid "Delete"
+msgstr "حذف"
+
+#: ../../source/ILL_requests.rst:117
+msgid ""
+"fully delete the request. Details of deleted requests are not retained in "
+"Koha."
+msgstr "حذف الطلب بالكامل. لا يتم الاحتفاظ بتفاصيل الطلبات المحذوفة في كوها. "
+
+#: ../../source/ILL_requests.rst:118
+msgid "Revert request"
+msgstr "عكس الطلب"
+
+#: ../../source/ILL_requests.rst:120
+msgid ""
+"following a status of ‘Requested’ or ‘Requested from partners’ library staff "
+"can cancel the request from the external source. The status reverts to ‘New’"
+msgstr ""
+"بتتبع حالة ‘مطلوب’ أو ‘مطلوب من شركاء’ يمكن لموظفي المكتبة إلغاء الطلب من "
+"المصدر الخارجي. يتم عكس الحالة إلى ‘جديد’"
+
+#: ../../source/ILL_requests.rst:122
+msgid "Mark completed"
+msgstr "الإشارة إلى الإتمام"
+
+#: ../../source/ILL_requests.rst:124
+msgid "used when the ILL request has been fulfilled."
+msgstr "يستخدم عند إتمام طلب الإعارة البينية"
+
+#: ../../source/ILL_requests.rst:125
+msgid "Edit item metadata"
+msgstr "تحرير ميتاداتا المادة"
+
+#: ../../source/ILL_requests.rst:127
+#, fuzzy
+msgid ""
+"Dependent on the backend used for the request you may be able to edit, add "
+"or delete some or all of the request metadata.  For example, if the metadata "
+"has originated from a requester using the FreeForm backend this may need to "
+"be edited, whereas metadata from an external recognized source such as BLDSS "
+"should not."
+msgstr ""
+"وفقاً للنهاية الخلفية المستخدمة للطلب قد تتمكن من تحرير أو إضافة أو حذف بعض "
+"ميتاداتا الطلبات أو جميعها. على سبيل المثال: إذا تم إنشاء الميتاداتا من مقدم "
+"الطلب باستخدام نهاية FreeForm الخلفية، فقد تحتاج إلى التحرير، بينما لا يجب "
+"تحرير الميتاداتا من مصدر خارجي معروف مثل BLDSS."
+
+#: ../../source/ILL_requests.rst:132
+msgid "Display supplier metadata"
+msgstr "عرض ميتاداتا الموّرد"
+
+#: ../../source/ILL_requests.rst:134
+msgid ""
+"Displays any extra metadata that might have been provided by your ILL "
+"supplier that has not been included in the standard request fields."
+msgstr ""
+"يعرض أي ميتاداتا إضافية قد تكون قد قمت بتقديمها بواسطة مورد الإعارة البينية "
+"الخاص بك ولم يتم إدراجها في حقول الطلب المعيارية."
+
+#: ../../source/ILL_requests.rst:136
+msgid "ILL request log"
+msgstr "سجل طلبات الإعارة بين المكتبات"
+
+#: ../../source/ILL_requests.rst:138
+msgid "Displays a history of changes made to the request."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:139
+msgid "Comments"
+msgstr "التعليقات"
+
+#: ../../source/ILL_requests.rst:141
+msgid ""
+"It is possible to add comments to an ILL request and these can be used by "
+"ILL staff to keep track of work undertaken. Comments are read only and are "
+"stored in chronological order. They display the borrower details and date of "
+"the comment. If present, the number of comments is displayed in the List "
+"requests view."
+msgstr ""
+"من الممكن إضافة تعليقات إلى طلب الإعارة البينية ويمكن لموظفي الإعارة البينية "
+"الخاصة بك استخدامها لتتبع تنفيذ العمل. التعليقات للقراءة فقط ويتم تخزينها "
+"بترتيب زمني. وتقوم بعرض تفاصيل المستعير وتاريح التعليق. يتم عرض عدد "
+"التعليقات في عرض طلبات القائمة إن وجدت."
+
+#: ../../source/ILL_requests.rst:146
+msgid "Checkout"
+msgstr "الإعارات"
+
+#: ../../source/ILL_requests.rst:148
+msgid ""
+"This option is only available if you have the :ref:`CirculateILL "
+"<CirculateILL-label>` preference enabled.  See the :ref:`Circulating ILL "
+"materials <circulating-ILL-material-label>` section."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:153
+msgid "Request statuses"
+msgstr "حالات الطلب"
+
+#: ../../source/ILL_requests.rst:155
+#, fuzzy
+msgid "The full list of installed ILL statuses are:"
+msgstr "القائمة الكاملة لحالات الإعارة البينية هي:"
+
+#: ../../source/ILL_requests.rst:157
+msgid "New request"
+msgstr "طلب جديد"
+
+#: ../../source/ILL_requests.rst:158
+msgid "Requested"
+msgstr "مطلوب"
+
+#: ../../source/ILL_requests.rst:159
+msgid "Requested from partners"
+msgstr "مطلوب من الشركاء"
+
+#: ../../source/ILL_requests.rst:160
+msgid "Request reverted"
+msgstr "تم عكس الطلب"
+
+#: ../../source/ILL_requests.rst:161
+msgid ""
+"Cancellation requested – a patron has requested cancellation from the OPAC."
+msgstr "تم طلب الإلغاء – قام مستفيد بطلب الإلغاء من الأوباك."
+
+#: ../../source/ILL_requests.rst:162
+msgid "Completed"
+msgstr "تمّ"
+
+#: ../../source/ILL_requests.rst:163
+msgid "Checked out"
+msgstr "تمت إعارته"
+
+#: ../../source/ILL_requests.rst:164
+#, fuzzy
+msgid "Returned to library"
+msgstr "العودة إلى اللائحة"
+
+#: ../../source/ILL_requests.rst:172
+msgid ""
+"If you have a network of partner libraries which permit ILL requests you can "
+"manage this through Koha. First you need to create your partner library "
+"accounts:"
+msgstr ""
+"إذا كان لديك شبكة من المكتبات الشريكة والتي تتيح طلبات الإعارة البينية، يمكن "
+"إدارة ذلك عبر كوها. يجب عليك أولاً إنشاء حسابات للمكتبة الشريكة:"
+
+#: ../../source/ILL_requests.rst:174
+msgid ""
+"You will need to set up a :ref:`patron category <patron-categories-label>` "
+"with the code ILLLIBS."
+msgstr ""
+"يجب عليك تنصيب :ref:`فئة المستفيد <patron-categories-label>` بكود ILLIBS."
+
+#: ../../source/ILL_requests.rst:176
+msgid ""
+"You will need to create a patron account with this category for each partner "
+"library."
+msgstr "يجب عليك إنشاء حساب مستفيد بهذه الفئة لكل مكتبة شريكة."
+
+#: ../../source/ILL_requests.rst:178
+#, fuzzy
+msgid ""
+"Each library must have an email address as this will be the mechanism for "
+"sending the inter-library loan request.  The notice template is "
+"ILL_PARTNER_REQ and the text can be customized from :ref:`Notices & slips "
+"<notices-and-slips-label>` in the Tools module."
+msgstr ""
+"يجب أن يكون لكل مكتبة عنوان بريد إلكتروني حيث ستكون هذه هي آلية إرسال طلبات "
+"الإعارة بين المكتبات."
+
+#: ../../source/ILL_requests.rst:181
+msgid ""
+"You can now use the 'Place request with partners' option when processing "
+"requests."
+msgstr "يمكنك الآن استخدام خيار 'وضع طلب مع شركاء' عند معالجة الطلبات."
+
+#: ../../source/ILL_requests.rst:184
+msgid ""
+"If you have enabled the :ref:`ILLCheckAvailability <ILLCheckAvailability-"
+"label>` preference enabled you can use plugins to search the catalogs of "
+"your partner libraries using Z39.50 prior to confirming the request with a "
+"partner."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:190
+#, fuzzy
+msgid "Circulating ILL materials"
+msgstr "جداول الإعارة"
+
+#: ../../source/ILL_requests.rst:192
+msgid ""
+"If you have enabled the :ref:`CirculateILL <CirculateILL-label>` preference "
+"you can checkout ILL items directly from the ILL request."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:194
+msgid ""
+"When you create a *Book* type request a brief catalog record is created "
+"automatically based on the Fast Add MARC framework. Once a request has a "
+"suitable status, a Checkout button is displayed on the Manage request "
+"toolbar. Clicking this will enable the user to check out the item either to "
+"the user who made the request or an in-house statistical patron."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:197
+#, fuzzy
+msgid "To checkout an item:"
+msgstr "آخر تاريخ إعارة:"
+
+#: ../../source/ILL_requests.rst:199
+#, fuzzy
+msgid "Click on the Checkout button."
+msgstr "انقر على زر \"دفع المبلغ \""
+
+#: ../../source/ILL_requests.rst:201
+msgid ""
+"Select an item type when prompted.  An item is created automatically which "
+"is attached to the biblio record that was created for the request.  The "
+"barcode of the item is in the format ILL-requestid."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:204
+msgid ""
+"Next, at the patron checkout screen select a due date.  If you do not select "
+"a due date the relevant circulation rule will be used to calculate the due "
+"date."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:207
+msgid ""
+"Once the item is checked out the status of the request is changed to "
+"'Checked out' and after it has been checked in the status updates to "
+"'Returned to library'."
+msgstr ""
+
+#: ../../source/ILL_requests.rst:210
+msgid ""
+"Bibliographic records created as part of an ILL request will have an extra "
+"tab in the holdings table for that allows you to link back to the request in "
+"the ILL module."
+msgstr ""

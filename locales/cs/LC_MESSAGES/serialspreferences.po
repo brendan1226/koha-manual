@@ -1,0 +1,455 @@
+# Compendium of cs.
+msgid ""
+msgstr ""
+"Project-Id-Version: compendium-cs\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:24-0300\n"
+"Language-Team: Koha Translation Team \n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: application/x-publican; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../../source/serialspreferences.rst:6
+msgid "Serials"
+msgstr "Periodika"
+
+#: ../../source/serialspreferences.rst:8
+#, fuzzy
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Serials"
+msgstr "Naleznete zde: Více > Administrace > Společná nastavení systému"
+
+#: ../../source/serialspreferences.rst:13
+msgid "makePreviousSerialAvailable"
+msgstr ""
+
+#: ../../source/serialspreferences.rst:15
+msgid ""
+"Asks: \\_\\_\\_ previous serial automatically available when receiving a new "
+"serial issue. The previous issue can also be set to another item type when "
+"receiving a new one. Please note that the :ref:`item-level\\_itypes <item-"
+"level\\_itypes-label>` system preference must be set to specific item."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:21
+#, fuzzy
+msgid "Default: Don't make"
+msgstr "Výchozí: Nestěhonat"
+
+#: ../../source/serialspreferences.rst:23
+#: ../../source/serialspreferences.rst:50
+#: ../../source/serialspreferences.rst:116
+#: ../../source/serialspreferences.rst:137
+#: ../../source/serialspreferences.rst:160
+#: ../../source/serialspreferences.rst:192
+#: ../../source/serialspreferences.rst:264
+msgid "Values:"
+msgstr "Hodnoty:"
+
+#: ../../source/serialspreferences.rst:25
+#, fuzzy
+msgid "Don't make"
+msgstr "Nepřesouvat"
+
+#: ../../source/serialspreferences.rst:27
+#, fuzzy
+msgid "Make"
+msgstr "Máte tip na knihu, kterou nemáme? "
+
+#: ../../source/serialspreferences.rst:29
+#: ../../source/serialspreferences.rst:70
+#: ../../source/serialspreferences.rst:87
+#: ../../source/serialspreferences.rst:143
+#: ../../source/serialspreferences.rst:166
+#: ../../source/serialspreferences.rst:178
+#: ../../source/serialspreferences.rst:198
+#: ../../source/serialspreferences.rst:218
+#: ../../source/serialspreferences.rst:220
+#: ../../source/serialspreferences.rst:244
+#: ../../source/serialspreferences.rst:274
+msgid "Description:"
+msgstr "Popis:"
+
+#: ../../source/serialspreferences.rst:31
+msgid ""
+"If this preference is enabled, the not for loan status and the item type of "
+"the previous issue will be automatically changed when :ref:`receiving a new "
+"issue<receive-issues-label>`."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:35
+msgid ""
+"The item type of new issues and item type for previous issues are set when :"
+"ref:`creating the serial subscription<add-a-subscription-label>`."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:38
+msgid ""
+"This is useful for libraries that don't circulate the latest issue of a "
+"serial, but circulate previous issues."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:44
+msgid "opacSerialDefaultTab"
+msgstr "opacSerialDefaultTab"
+
+#: ../../source/serialspreferences.rst:46
+msgid "Asks: Show \\_\\_\\_ as default tab for serials in OPAC."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:48
+#, fuzzy
+msgid "Default: subscriptions tab"
+msgstr "Výchozí: Záložka předplatného"
+
+#: ../../source/serialspreferences.rst:52
+#, fuzzy
+msgid "holdings tab"
+msgstr "Kartu jednotek "
+
+#: ../../source/serialspreferences.rst:54
+msgid ""
+"The holdings tab is the one that shows items attached to the bibliographic "
+"record. It is the one shown for records with no subscriptions attached."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:57
+#, fuzzy
+msgid "serial collection tab"
+msgstr "Záložka Sbírek Periodik"
+
+#: ../../source/serialspreferences.rst:61
+#, fuzzy
+msgid ""
+"Please note that the serial collection tab is currently available only for "
+"systems using the UNIMARC standard."
+msgstr ""
+"Vezměte prosím na vědomí, že karta Sbírka periodik je v současné době k "
+"dispozici pouze pro systémy používající standard UNIMARC."
+
+#: ../../source/serialspreferences.rst:64
+#, fuzzy
+msgid "|opacSerialDefaultTab-colltab|"
+msgstr "opacSerialDefaultTab"
+
+#: ../../source/serialspreferences.rst:66
+#, fuzzy
+msgid "subscriptions tab"
+msgstr "Záložka Předplatné"
+
+#: ../../source/serialspreferences.rst:68
+#, fuzzy
+msgid "|opacSerialDefaultTab-subtab|"
+msgstr "opacSerialDefaultTab"
+
+#: ../../source/serialspreferences.rst:72
+msgid ""
+"This system preference allows you to choose which tab user will see first "
+"when viewing a bibliographic record with a subscription attached in the OPAC."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:75
+msgid ""
+"When using the subscription tab, you can choose how many issues to show with "
+"the :ref:`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` "
+"system preference."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:81
+msgid "OPACSerialIssueDisplayCount"
+msgstr "OPACSerialIssueDisplayCount"
+
+# Serials
+#: ../../source/serialspreferences.rst:83
+#, fuzzy
+msgid "Asks: Show the \\_\\_\\_ previous issues of a serial on the OPAC."
+msgstr "předchozí sešity seriálu na OPACu."
+
+#: ../../source/serialspreferences.rst:85
+#: ../../source/serialspreferences.rst:216
+msgid "Default: 3"
+msgstr "Výchozí: 3"
+
+#: ../../source/serialspreferences.rst:89
+msgid ""
+"This preference allows the administrator to select the number of recent "
+"issues for each serial which appear in the OPAC when the serial is accessed. "
+"This is just the default value, patrons can always click to see a full list "
+"of serials."
+msgstr ""
+"Tato předvolba umožňuje správci zvolit počet nedávných došlých sešitů pro "
+"každé periodikum, který se objeví v OPACu. To je jen výchozí hodnota, "
+"čtenáři si mohou kliknutím zobrazit úplný seznam periodik."
+
+#: ../../source/serialspreferences.rst:96
+#: ../../source/serialspreferences.rst:229
+msgid ""
+"This does not affect the number of items shown in the 'Holdings' tab if you "
+"create items for issues. It only affects the number of issues displayed in "
+"the 'Subscriptions' tab."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:100
+msgid ""
+"You can choose which tab users see first with the :ref:`opacSerialDefaultTab "
+"<opacSerialDefaultTab-label>` system preference."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:103
+#: ../../source/serialspreferences.rst:233
+msgid ""
+"The number of issues shown can also be set for individual subscriptions "
+"when :ref:`creating or editing serial subscriptions<add-a-subscription-"
+"label>`."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:109
+#, fuzzy
+msgid "PreserveSerialNotes"
+msgstr "reserveforothers"
+
+#: ../../source/serialspreferences.rst:111
+msgid ""
+"Asks: \\_\\_\\_ prefill the notes from the last 'Arrived' serial when "
+"generating the next 'Expected' issue."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:114
+msgid "Default: Do"
+msgstr "Výchozí: Ano"
+
+#: ../../source/serialspreferences.rst:118
+msgid "Don't"
+msgstr "Ne"
+
+#: ../../source/serialspreferences.rst:120
+msgid "Do"
+msgstr "Ano"
+
+#: ../../source/serialspreferences.rst:122
+msgid "Description"
+msgstr "Popis"
+
+#: ../../source/serialspreferences.rst:124
+msgid ""
+"This system preference allows you to choose whether or not you want to copy "
+"notes from the previous issue of a serial to a new issue, when :ref:"
+"`receiving a new issue<receive-issues-label>`, saving time for staff."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:131
+msgid "RenewSerialAddsSuggestion"
+msgstr "RenewSerialAddsSuggestion"
+
+# Serials
+#: ../../source/serialspreferences.rst:133
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ a suggestion for a biblio when its attached serial is "
+"renewed."
+msgstr ""
+"nabídku na změnu bibilografického záznamu, když je přidáván další sešit "
+"seriálu."
+
+#: ../../source/serialspreferences.rst:135
+msgid "Default: Don't add"
+msgstr "Výchozí: Nepřidávat"
+
+#: ../../source/serialspreferences.rst:139
+msgid "Don't add"
+msgstr "Nepřidat"
+
+#: ../../source/serialspreferences.rst:141
+msgid "Add"
+msgstr "Vložit"
+
+#: ../../source/serialspreferences.rst:145
+#, fuzzy
+msgid ""
+"If set to 'Add', this preference will automatically add a serial to the :ref:"
+"`purchase suggestions page in the acquisitions module<managing-purchase-"
+"suggestions-label>` when :ref:`clicking the 'renew' option on a serial "
+"subscription<renewing-serials-label>`. If you don't use the :ref:"
+"`acquisitions module<acquisitions-label>` to manage serials purchases it's "
+"best to leave this set as 'Don't add'."
+msgstr ""
+"Pokud je nastaveno na \"Přidávat\", bude tato předvolba automaticky přidávat "
+"periodika do automatických návrhů na nákupy, když kliknete na obnovení "
+"odběru. Pokud nechcete používat akviziční modul pro správu nákupů seriálů, "
+"je nejlepší nechat toto nastavení na \"Nepřidávat.\""
+
+#: ../../source/serialspreferences.rst:154
+msgid "RoutingListAddReserves"
+msgstr "RoutingListAddReserves"
+
+# Serials
+#: ../../source/serialspreferences.rst:156
+#, fuzzy
+msgid "Asks: \\_\\_\\_ received serials on hold if they are on a routing list."
+msgstr ""
+"došlá periodika na seznam rezervací, pokud jsou na distribučním seznamu."
+
+#: ../../source/serialspreferences.rst:158
+#, fuzzy
+msgid "Default: Don't place"
+msgstr "Výchozí: Nezobrazuj"
+
+#: ../../source/serialspreferences.rst:162
+msgid "Place"
+msgstr "Umístit"
+
+#: ../../source/serialspreferences.rst:164
+msgid "Don't place"
+msgstr "Neumístit"
+
+#: ../../source/serialspreferences.rst:168
+msgid ""
+"When using the :ref:`routing list feature<routingserials-label>`, items for "
+"issues to be routed can be placed on hold for each user on the routing list."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:174
+msgid "RoutingListNote"
+msgstr "RoutingListNote"
+
+#: ../../source/serialspreferences.rst:176
+msgid "Asks: Include following note on all routing lists"
+msgstr "Text: Vložit následující poznámku na všechny kolovací listy"
+
+#: ../../source/serialspreferences.rst:180
+#, fuzzy
+msgid ""
+"Text entered in this box will appear below the :ref:`routing list "
+"information<routingserials-label>`."
+msgstr "Text vložený do tohoto políčka se objeví pod kolovacím seznamem."
+
+#: ../../source/serialspreferences.rst:186
+msgid "RoutingSerials"
+msgstr "RoutingSerials"
+
+# Serials
+#: ../../source/serialspreferences.rst:188
+#, fuzzy
+msgid "Asks: \\_\\_\\_ the routing list feature in the serials module."
+msgstr "funkci distribučních seznamů v modulu Periodika."
+
+#: ../../source/serialspreferences.rst:190
+msgid "Default: Use"
+msgstr "Výchozí: Použít"
+
+#: ../../source/serialspreferences.rst:194
+msgid "Don't use"
+msgstr "Nepoužívat"
+
+#: ../../source/serialspreferences.rst:196
+msgid "Use"
+msgstr "Použít"
+
+#: ../../source/serialspreferences.rst:200
+msgid ""
+"This preference determines if serials routing lists are enabled or disabled "
+"for the library. When set to 'Use', serials routing is enabled and a serial "
+"can be directed through a list of people by identifying who should receive "
+"it next. The list of people can be established for each serial to be passed "
+"using the Serials module. This preference can be used to ensure each person "
+"who needs to see a serial when it arrives at the library will get it. Learn "
+"more in the :ref:`routing list <create-a-routing-list-label>` section of "
+"this manual."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:212
+msgid "StaffSerialIssueDisplayCount"
+msgstr "StaffSerialIssueDisplayCount"
+
+# Serials
+#: ../../source/serialspreferences.rst:214
+#, fuzzy
+msgid ""
+"Asks: Show the \\_\\_\\_ previous issues of a serial on the staff interface."
+msgstr "předchozí sešity periodika v intranetu."
+
+#: ../../source/serialspreferences.rst:222
+#, fuzzy
+msgid ""
+"This preference allows the administrator to select the number of recent "
+"issues for each serial which appear in the staff interface when the serial "
+"is accessed. This is just the default value, staff members can always click "
+"to see a full list of serials."
+msgstr ""
+"Tato předvolba umožňuje správci zvolit počet nedávných sešitů (čísel) "
+"každého periodika, který se objeví v knihovnickém intranetu při přístupu k "
+"periodiku. Toto je jen výchozí hodnota, knihovníci mohou kliknutím zobrazit "
+"úplný seznam čísel."
+
+#: ../../source/serialspreferences.rst:239
+msgid "SubscriptionDuplicateDroppedInput"
+msgstr "SubscriptionDuplicateDroppedInput"
+
+# Serials
+#: ../../source/serialspreferences.rst:241
+#, fuzzy
+msgid ""
+"Asks: List of fields which must not be rewritten when a subscription is "
+"duplicated (Separated by pipe \\|) \\_\\_\\_"
+msgstr ""
+"Sezńam polí, které nesmějí být přepsány když je odběr duplikován (oddělit "
+"svislítkem |)"
+
+#: ../../source/serialspreferences.rst:246
+msgid ""
+"When duplicating a subscription (new as duplicate) sometimes you don't want "
+"all of the fields duplicated. Using this preference you can list the fields "
+"thatyou don't want to be duplicated. These field names come from the "
+"subscription table in the Koha database. Learn what fields are in that table "
+"on the `Koha DB Schema <http://schema.koha-community.org/master/tables/"
+"subscription.html>`__ site."
+msgstr ""
+
+#: ../../source/serialspreferences.rst:257
+msgid "SubscriptionHistory"
+msgstr "SubscriptionHistory"
+
+# Serials
+#: ../../source/serialspreferences.rst:259
+#, fuzzy
+msgid ""
+"Asks: When showing the subscription information for a bibliographic record, "
+"preselect \\_\\_\\_ view of serial issues."
+msgstr ""
+"Když se zobrazuje informace o odběru pro bibliografický záznam, předvybrat "
+"pohled"
+
+#: ../../source/serialspreferences.rst:262
+#, fuzzy
+msgid "Default: brief history"
+msgstr "Výchozí: plná historie"
+
+#: ../../source/serialspreferences.rst:266
+msgid "brief history"
+msgstr "krátká historie"
+
+#: ../../source/serialspreferences.rst:268
+#, fuzzy
+msgid "|SubscriptionHistory-brief|"
+msgstr "SubscriptionHistory"
+
+#: ../../source/serialspreferences.rst:270
+msgid "full history"
+msgstr "celá historie"
+
+#: ../../source/serialspreferences.rst:272
+#, fuzzy
+msgid "|SubscriptionHistory-full|"
+msgstr "SubscriptionHistory"
+
+#: ../../source/serialspreferences.rst:276
+msgid ""
+"This preference determines what information appears in the OPAC when the "
+"user clicks the 'more details' option. The 'brief' option displays a one-"
+"line summary of the volume and issue numbers of all issues of that serial "
+"held by the library. The 'full' option displays a more detailed breakdown of "
+"issues per year, including information such as the issue date and the status "
+"of each issue."
+msgstr ""

@@ -1,91 +1,1705 @@
 # Compendium of zh_TW.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-zh_TW\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:54-0300\n"
-"Language-Team: Koha Translation Team \n"
-"Language: zh\n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-04-22 02:16+0000\n"
+"Last-Translator: Saralin <c108126114@nkust.edu.tw>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: application/x-publican; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /zh_TW/manual22.11/searching.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1682129814.003152\n"
 
-#: ../../source/searching.rst:4
+#: ../../source/searching.rst:6
 msgid "Searching"
 msgstr "搜尋"
 
-#: ../../source/searching.rst:9
-msgid "Advanced Search Prefixes"
-msgstr "進階搜尋指令"
-
 #: ../../source/searching.rst:11
+msgid "Basic searching"
+msgstr "基本搜尋"
+
+#: ../../source/searching.rst:13
+msgid ""
+"The search box that library staff will see most often is the persistent "
+"search box at the top of the page in the staff interface."
+msgstr "圖書館員最常看到的搜尋框是位於館員介面頁面頂端的持續搜尋框。"
+
+#: ../../source/searching.rst:16
+msgid "|searchboxintranet|"
+msgstr "|searchboxintranet|"
+
+#: ../../source/searching.rst:18
+msgid ""
+"In the OPAC, library patrons will see a search box at the top of most pages."
+msgstr "在OPAC中，圖書館的讀者會在大多數頁面的頂端看到一個搜尋框。"
+
+#: ../../source/searching.rst:20
+msgid "|searchboxopac|"
+msgstr "|searchboxopac|"
+
+#: ../../source/searching.rst:22
+msgid ""
+"To search, enter a word or multiple words in the search box. When no search "
+"index is specified, a keyword search is performed."
+msgstr ""
+"要搜尋，在搜尋框中輸入一個詞或多個詞。如果沒有指定搜尋索引，就會進行關鍵詞搜"
+"尋。"
+
+#: ../../source/searching.rst:27
+msgid ""
+"You can verify this by typing one word into the form and note the number of "
+"results. Then, repeat the search with a minor change: in front of the search "
+"word, type 'kw=' followed by the same search term. The results will be "
+"identical."
+msgstr ""
+"你可以透過在表格中輸入一個詞並注意結果的數量來驗證這一點。然後，用一個小的變"
+"化重複搜尋：在搜尋詞的前面，輸入'kw='，後面是相同的搜尋詞。結果將是相同的。"
+
+#: ../../source/searching.rst:32
+msgid ""
+"When you have more than one word in the search box, Koha will still do a "
+"keyword search, but with the Boolean operator 'AND'. This will narrow your "
+"search to only records matching all the words."
+msgstr ""
+"當你在搜尋框中有一個以上的詞時，Koha仍然會進行關鍵詞搜尋，但以布林邏輯的交集"
+"運算 'AND'。這將把你的搜尋範圍縮小到只符合所有單詞的記錄。"
+
+#: ../../source/searching.rst:36
+msgid ""
+"When searching, select the major terms of what you are looking for and enter "
+"them into the persistent search box."
+msgstr "搜尋時，選擇你要尋找的主要術語，並將其輸入持續的搜尋框。"
+
+#: ../../source/searching.rst:39
+msgid "|searchterms|"
+msgstr "|searchterms|"
+
+#: ../../source/searching.rst:41
+msgid ""
+"Koha will perform the search and :ref:`return the results<search-results-"
+"label>`."
+msgstr "Koha將執行搜尋並 :ref:`返回結果<search-results-label>`。"
+
+#: ../../source/searching.rst:43 ../../source/searching.rst:528
+msgid "|searchresults|"
+msgstr "|searchresults|"
+
+#: ../../source/searching.rst:45
+msgid "The order of the words does not affect the retrieval results."
+msgstr "詞的順序並不影響檢索結果。"
+
+#: ../../source/searching.rst:47
+msgid "|resultssummary2|"
+msgstr "|resultssummary2|"
+
+#: ../../source/searching.rst:49
+msgid "Too many words in the search box will find very few matches."
+msgstr "在搜尋框輸入過多的詞彙將得到較少的結果。"
+
+#: ../../source/searching.rst:51
+msgid "|noresults|"
+msgstr "|noresults|"
+
+#: ../../source/searching.rst:56
+msgid "Advanced searching"
+msgstr "進階搜尋"
+
+#: ../../source/searching.rst:58
+msgid ""
+"Advanced search can help when the basic search returns too many results."
+msgstr "當基本搜尋返回時，而有太多的結果，進階搜尋可以提供幫助。"
+
+#: ../../source/searching.rst:60
+msgid "*Get there:* Search or Advanced search"
+msgstr "*到那裡：* 搜尋或進階搜尋"
+
+#: ../../source/searching.rst:62
+msgid ""
+"The advanced search form offers many ways to limit the results of your "
+"search. You can search using the Boolean operators AND, OR, and NOT; limit "
+"by item type; limit by year and language; limit by subtypes audience, "
+"content, format, or additional content types; by location and by "
+"availability."
+msgstr ""
+"進階搜尋頁面提供多種篩選機制。可以用布林邏輯的運算元 AND、OR 與 NOT；篩選館藏"
+"類型；篩選出版年與語言；篩選預期讀者、內容、格式或其他內容類型；篩選館藏地與"
+"取得性。"
+
+#: ../../source/searching.rst:68
+msgid ""
+"You can use as many sections as you need, none are mandatory, as long as "
+"there is at least one search term or one limit selected."
+msgstr ""
+"你可以根據需要使用多個部分，沒有一個是必須的，只要至少有一個搜尋詞或選擇一個"
+"限制。"
+
+#: ../../source/searching.rst:71
+msgid "|advancedsearchform|"
+msgstr "|advancedsearchform|"
+
+#: ../../source/searching.rst:76
+msgid "Search terms"
+msgstr "搜尋術語"
+
+#: ../../source/searching.rst:78
+msgid ""
+"In the first section in the advanced search form provides several search "
+"boxes to search different indexes at the same time."
+msgstr "在進階搜尋表單的第一部分中提供了多個搜尋框以同時搜尋不同的索引。"
+
+#: ../../source/searching.rst:81
+msgid "|advancedsearch-searchfor|"
+msgstr "|advancedsearch-searchfor|"
+
+#: ../../source/searching.rst:83
+#, fuzzy
+msgid ""
+"If the :ref:`expandedSearchOption <expandedSearchOption-label>` system "
+"preference is set to 'show', options to choose Boolean operators will be "
+"automatically displayed. If the preference is set to 'don't show', clicking "
+"'More options' will make those options appear."
+msgstr ""
+"如果 :ref:`expandedSearchOption`系統偏好設定為'顯示'，選擇布林運算符的選項將"
+"被自動顯示。如果偏好設定為 '不顯示'，點擊 '更多選項' 將使這些選項出現。"
+
+#: ../../source/searching.rst:87
+msgid "|advancedsearch-searchfor-moreoptions|"
+msgstr "|advancedsearch-searchfor-moreoptions|"
+
+#: ../../source/searching.rst:89
+msgid ""
+"In this section you can choose among the many indexes in the drop down "
+"menus. The text box that follows is where you enter your first search term "
+"or terms. On the second line, you can choose the Boolean operator you want "
+"to use in your search. The options are 'and', 'or', and 'not'. Then, you "
+"would again choose the index to search, followed by the second term or "
+"terms. If you have more concepts you want to include in your search, you can "
+"click the [+] to add another line for your search."
+msgstr ""
+"在這一部分，你可以在下拉選單中的許多索引中進行選擇。此文字框逐一輸入關鍵詞。"
+"第二列鍵入布林邏輯運算元。包括 'and'、'or' 與 'not'。再選擇搜尋的索引，以及關"
+"鍵詞。不夠的話，還可以按 [+] 增加更多的搜尋選項。"
+
+#: ../../source/searching.rst:97
+msgid ""
+"For example, this is a search for records where the author is Twain and the "
+"title contains either 'Huckleberry Finn' or 'Tom Sawyer'."
+msgstr ""
+"舉例來說，這是一個搜尋記錄，作者是Twain，標題包含'Huckleberry Finn'或'Tom "
+"Sawyer'。"
+
+#: ../../source/searching.rst:100
+msgid "|advancedsearch-searchfor-moreoptions-example|"
+msgstr "|advancedsearch-searchfor-moreoptions-example|"
+
+#: ../../source/searching.rst:102
+msgid "Boolean operators broaden or narrow searches."
+msgstr "布林邏輯運算元可以擴大或縮小搜尋範圍。"
+
+#: ../../source/searching.rst:104
+msgid ""
+"AND: narrows results because the search will retrieve the records that "
+"include all the search terms."
+msgstr "和：縮小結果範圍，因為搜尋將檢索包含所有搜尋詞的記錄。"
+
+#: ../../source/searching.rst:107
+msgid ""
+"OR: expands the results because the search will look for occurrences of all "
+"the search terms, whether they are in the same record or not."
+msgstr ""
+"或：擴大結果，因為搜尋將尋找所有搜尋術語的出現次數，無論它們是否在同一記錄"
+"中。"
+
+#: ../../source/searching.rst:110
+msgid "NOT: excludes records that contain the search term."
+msgstr "不：排除包含搜尋術語的記錄。"
+
+#: ../../source/searching.rst:112
+msgid ""
+"The indexes available in the advanced search form are the following (see "
+"more about indexes and which MARC fields are indexed in each in the :ref:"
+"`Koha search indexes<koha-search-indexes-label>` section below):"
+msgstr ""
+"在進階搜尋表格中可用的索引有以下幾種(見下文 :ref:`Koha 搜尋索引<koha-search-"
+"indexes-label>`部分中關於索引和每個MARC欄位索引的更多訊息):"
+
+#: ../../source/searching.rst:117
+msgid "Index option"
+msgstr "索引選項"
+
+#: ../../source/searching.rst:117 ../../source/searching.rst:222
+#: ../../source/searching.rst:280 ../../source/searching.rst:409
+#: ../../source/searching.rst:464
+msgid "Index searched"
+msgstr "索引搜尋"
+
+#: ../../source/searching.rst:117
+msgid "Search type"
+msgstr "搜尋類型"
+
+#: ../../source/searching.rst:119
+msgid "Keyword"
+msgstr "關鍵詞"
+
+#: ../../source/searching.rst:119 ../../source/searching.rst:121
+msgid "all"
+msgstr "全部"
+
+#: ../../source/searching.rst:119 ../../source/searching.rst:123
+#: ../../source/searching.rst:127 ../../source/searching.rst:129
+#: ../../source/searching.rst:135 ../../source/searching.rst:139
+#: ../../source/searching.rst:143 ../../source/searching.rst:145
+#: ../../source/searching.rst:149 ../../source/searching.rst:151
+#: ../../source/searching.rst:159 ../../source/searching.rst:161
+#: ../../source/searching.rst:163 ../../source/searching.rst:165
+#: ../../source/searching.rst:167 ../../source/searching.rst:169
+msgid "keyword"
+msgstr "關鍵詞"
+
+#: ../../source/searching.rst:121
+msgid "Keyword as phrase"
+msgstr "關鍵詞作為慣用語"
+
+#: ../../source/searching.rst:121 ../../source/searching.rst:125
+#: ../../source/searching.rst:131 ../../source/searching.rst:133
+#: ../../source/searching.rst:137 ../../source/searching.rst:141
+#: ../../source/searching.rst:147
+msgid "exact phrase"
+msgstr "精確的慣用語"
+
+#: ../../source/searching.rst:123 ../../source/searching.rst:1063
+#: ../../source/searching.rst:1499
+msgid "Author"
+msgstr "著者"
+
+#: ../../source/searching.rst:123 ../../source/searching.rst:125
+#: ../../source/searching.rst:1789 ../../source/searching.rst:2464
+msgid "author"
+msgstr "作者"
+
+#: ../../source/searching.rst:125
+msgid "Author as phrase"
+msgstr "作者作為慣用語"
+
+#: ../../source/searching.rst:127
+msgid "Corporate name"
+msgstr "公司名稱"
+
+#: ../../source/searching.rst:127 ../../source/searching.rst:131
+#: ../../source/searching.rst:1899
+msgid "corporate-name"
+msgstr "公司-名稱"
+
+#: ../../source/searching.rst:129
+msgid "Conference name"
+msgstr "會議名稱"
+
+#: ../../source/searching.rst:129 ../../source/searching.rst:133
+#: ../../source/searching.rst:1883
+msgid "conference-name"
+msgstr "會議-名稱"
+
+#: ../../source/searching.rst:131
+msgid "Corporate name as phrase"
+msgstr "公司名稱為慣用語"
+
+#: ../../source/searching.rst:133
+msgid "Conference name as phrase"
+msgstr "會議名稱為慣用語"
+
+#: ../../source/searching.rst:135
+msgid "Personal name"
+msgstr "個人姓名"
+
+#: ../../source/searching.rst:135 ../../source/searching.rst:137
+#: ../../source/searching.rst:2237 ../../source/searching.rst:2820
+msgid "personal-name"
+msgstr "個人-姓名"
+
+#: ../../source/searching.rst:137
+msgid "Personal name as phrase"
+msgstr "個人名稱為慣用語"
+
+#: ../../source/searching.rst:139 ../../source/searching.rst:1033
+#: ../../source/searching.rst:1501 ../../source/searching.rst:1627
+msgid "Title"
+msgstr "題名"
+
+#: ../../source/searching.rst:139 ../../source/searching.rst:141
+#: ../../source/searching.rst:2365 ../../source/searching.rst:2558
+msgid "title"
+msgstr "題名"
+
+#: ../../source/searching.rst:141
+msgid "Title as phrase"
+msgstr "題名為慣用語"
+
+#: ../../source/searching.rst:143
+msgid "Series title"
+msgstr "期刊題名"
+
+#: ../../source/searching.rst:143 ../../source/searching.rst:2431
+#: ../../source/searching.rst:2674
+msgid "title-series"
+msgstr "題名-期刊"
+
+#: ../../source/searching.rst:145 ../../source/searching.rst:1047
+#: ../../source/searching.rst:1549 ../../source/searching.rst:1567
+#: ../../source/searching.rst:1571 ../../source/searching.rst:1575
+#: ../../source/searching.rst:1579
+msgid "Subject"
+msgstr "主題"
+
+#: ../../source/searching.rst:145 ../../source/searching.rst:147
+#: ../../source/searching.rst:2315 ../../source/searching.rst:2534
+msgid "subject"
+msgstr "主題"
+
+#: ../../source/searching.rst:147
+msgid "Subject as phrase"
+msgstr "主題為慣用語"
+
+#: ../../source/searching.rst:149
+msgid "Barcode"
+msgstr "條碼"
+
+#: ../../source/searching.rst:149 ../../source/searching.rst:1845
+msgid "barcode"
+msgstr "條碼"
+
+#: ../../source/searching.rst:151 ../../source/searching.rst:226
+msgid "Shelving location"
+msgstr "排架位置"
+
+#: ../../source/searching.rst:151
+msgid "location (see note)"
+msgstr "地點(見備註)"
+
+#: ../../source/searching.rst:153
+msgid "Standard number"
+msgstr "標準號碼"
+
+#: ../../source/searching.rst:153 ../../source/searching.rst:1969
+#: ../../source/searching.rst:2496
+msgid "identifier-standard"
+msgstr "識別碼-標準"
+
+#: ../../source/searching.rst:153 ../../source/searching.rst:157
+msgid "number"
+msgstr "號碼"
+
+#: ../../source/searching.rst:155 ../../source/searching.rst:1039
+msgid "ISBN"
+msgstr "ISBN"
+
+#: ../../source/searching.rst:155 ../../source/searching.rst:1993
+#: ../../source/searching.rst:2500
+msgid "isbn"
+msgstr "國際標準書號"
+
+#: ../../source/searching.rst:157 ../../source/searching.rst:1041
+msgid "ISSN"
+msgstr "ISSN"
+
+#: ../../source/searching.rst:157 ../../source/searching.rst:1995
+#: ../../source/searching.rst:2502
+msgid "issn"
+msgstr "國際標準期刊編號"
+
+#: ../../source/searching.rst:159
+msgid "Call number"
+msgstr "索書號"
+
+#: ../../source/searching.rst:159 ../../source/searching.rst:2119
+#: ../../source/searching.rst:2516
+msgid "local-classification"
+msgstr "本地-分類"
+
+#: ../../source/searching.rst:161 ../../source/searching.rst:284
+#: ../../source/searching.rst:1053
+msgid "Language"
+msgstr "語言"
+
+#: ../../source/searching.rst:161 ../../source/searching.rst:284
+#: ../../source/searching.rst:1053 ../../source/searching.rst:1369
+#: ../../source/searching.rst:2113 ../../source/searching.rst:2514
+msgid "ln"
+msgstr "ln"
+
+#: ../../source/searching.rst:163
+msgid "Notes/Comments"
+msgstr "說明/評論"
+
+#: ../../source/searching.rst:163 ../../source/searching.rst:2213
+msgid "note"
+msgstr "說明"
+
+#: ../../source/searching.rst:165
+msgid "Curriculum"
+msgstr "課程"
+
+#: ../../source/searching.rst:165 ../../source/searching.rst:1917
+msgid "curriculum"
+msgstr "課程"
+
+#: ../../source/searching.rst:167 ../../source/searching.rst:1069
+msgid "Publisher"
+msgstr "出版者"
+
+#: ../../source/searching.rst:167 ../../source/searching.rst:2255
+#: ../../source/searching.rst:2530
+msgid "publisher"
+msgstr "出版商"
+
+#: ../../source/searching.rst:169
+msgid "Publisher location"
+msgstr "出版地"
+
+#: ../../source/searching.rst:169 ../../source/searching.rst:1055
+#: ../../source/searching.rst:2247
+msgid "pl"
+msgstr "pl"
+
+#: ../../source/searching.rst:171
+msgid "Publication date"
+msgstr "出版日期"
+
+#: ../../source/searching.rst:171 ../../source/searching.rst:282
+#: ../../source/searching.rst:1925 ../../source/searching.rst:2484
+msgid "date-of-publication"
+msgstr "出版日期"
+
+#: ../../source/searching.rst:171 ../../source/searching.rst:173
+msgid "date"
+msgstr "日期"
+
+#: ../../source/searching.rst:173
+msgid "Acquisition date"
+msgstr "採訪日期"
+
+#: ../../source/searching.rst:173 ../../source/searching.rst:1923
+#: ../../source/searching.rst:2482
+msgid "date-of-acquisition"
+msgstr "採訪日期"
+
+#: ../../source/searching.rst:178
+msgid ""
+"If using :ref:`LOC authorized values<existing-values-label>` in the :ref:"
+"`item location field<adding-items-label>`, the location indexed is the "
+"authorized value code."
+msgstr ""
+"如果在 :ref:`LOC容許值<existing-values-label>`中使用 :ref:`館藏位置欄位"
+"<adding-items-label>`，索引的位置就是容許值代碼。"
+
+#: ../../source/searching.rst:191
+msgid "Item types, locations and collections limits"
+msgstr "館藏類型、位置和館藏限制"
+
+#: ../../source/searching.rst:193
+msgid ""
+"Under the search boxes, there are tabs that allows you to limit your search "
+"by item type, shelving location or collection."
+msgstr "在搜尋框下，有一些標籤允許你按館藏類型、書架位置或館藏來限制你的搜尋。"
+
+#: ../../source/searching.rst:196
+msgid "|advancedsearch-itypetabs|"
+msgstr "|advancedsearch-itypetabs|"
+
+#: ../../source/searching.rst:198
+#, fuzzy
+msgid ""
+"The tabs shown here, as well as their order are controlled by the :ref:"
+"`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference (or :ref:"
+"`OpacAdvancedSearchTypes <OpacAdvancedSearchTypes-label>` for the advanced "
+"search form in the OPAC)."
+msgstr ""
+"這裡顯示的標籤以及它們的順序由 :ref:`AdvancedSearchTypes`系統偏好控制（或者 :"
+"ref:`OpacAdvancedSearchTypes`用於OPAC的進階搜尋表格）。"
+
+#: ../../source/searching.rst:204
+#, fuzzy
+msgid ""
+"In the OPAC, this section can be hidden with the :ref:"
+"`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>` or the :ref:"
+"`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences "
+"(uncheck the 'Item types' option)."
+msgstr ""
+"在OPAC中，可以透過 :ref:`OpacAdvSearchMoreOptions`或 :ref:"
+"`OpacAdvSearchOptions`系統偏好來隱藏這一部分（取消勾選'館藏類型'選項）。"
+
+#: ../../source/searching.rst:208 ../../source/searching.rst:248
+#: ../../source/searching.rst:304 ../../source/searching.rst:437
+#: ../../source/searching.rst:488
+msgid "It is not possible to hide it in the staff interface."
+msgstr "在館員介面上不可能隱藏它。"
+
+#: ../../source/searching.rst:210
+msgid ""
+"It is possible, when searching, to check multiple options in multiple tabs. "
+"In that case, options from the same tab are searched with the OR operator "
+"and the options for different tabs are searched with the AND operator. For "
+"example, if a user checks the 'Books' and 'Reference' item types as well as "
+"the 'Children's area' and 'General stacks' shelving locations, the options "
+"will be linked like this: (Books OR Reference) AND (Children's area OR "
+"General stacks)."
+msgstr ""
+"在搜尋時，可以在多個選項卡中檢查多個選項。在這種情況下，同一標籤的選項用OR運"
+"算符進行搜尋，不同標籤的選項用AND運算符進行搜尋。例如，如果使用者檢查了 '書"
+"籍' 和 '參考資料' 館藏類型以及 '兒童區' 和 '普通書架' 的書架位置，這些選項將"
+"被這樣連結：（書籍或參考資料）和（兒童區或普通書架）。"
+
+#: ../../source/searching.rst:217
+msgid ""
+"For each tab, the following indexes are searched (see more about indexes and "
+"which MARC fields are indexed in each in the :ref:`Koha search indexes<koha-"
+"search-indexes-label>` section below):"
+msgstr ""
+"對於每個標籤，都會搜尋以下索引(關於索引的更多訊息，以及每個索引中的MARC欄位，"
+"請參見下面的 :ref:`Koha 搜尋索引<koha-search-indexes-label>`部分):"
+
+#: ../../source/searching.rst:222
+msgid "Tab"
+msgstr "標籤"
+
+#: ../../source/searching.rst:224
+msgid "Item type"
+msgstr "館藏類型"
+
+#: ../../source/searching.rst:224 ../../source/searching.rst:2506
+msgid "itype"
+msgstr "類型"
+
+#: ../../source/searching.rst:226 ../../source/searching.rst:1711
+#: ../../source/searching.rst:2123 ../../source/searching.rst:2522
+msgid "location"
+msgstr "位置"
+
+#: ../../source/searching.rst:228
+#, fuzzy
+msgid "Collection"
+msgstr "合集"
+
+#: ../../source/searching.rst:228 ../../source/searching.rst:1703
+#: ../../source/searching.rst:1857 ../../source/searching.rst:2476
+msgid "ccode"
+msgstr "ccode"
+
+#: ../../source/searching.rst:234
+msgid "Date and language limits"
+msgstr "日期和語言限制"
+
+#: ../../source/searching.rst:236
+#, fuzzy
+msgid ""
+"The next section only appears if you click 'More option' or if the :ref:"
+"`expandedSearchOption <expandedSearchOption-label>` system preference is set "
+"to 'show'. It allows you to limit your search based on publication date or "
+"language."
+msgstr ""
+"只有當你點擊 '更多選項' 或者當 :ref:`expandedSearchOption`系統偏好設定為 '顯"
+"示' 時，才會出現下一個部分。它允許你根據出版日期或語言來限制你的搜尋。"
+
+#: ../../source/searching.rst:240
+msgid "|advancedsearch-date|"
+msgstr "|advancedsearch-date|"
+
+#: ../../source/searching.rst:244
+#, fuzzy
+msgid ""
+"In the OPAC, this section can be hidden with the :ref:"
+"`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>` or the :ref:"
+"`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences "
+"(uncheck the 'Publication date' or the 'Language' option)."
+msgstr ""
+"在OPAC中，這個部分可以通過 :ref:`OpacAdvSearchMoreOptions`或 :ref:"
+"`OpacAdvSearchOptions`系統偏好來隱藏（取消勾選 '出版日期' 或 '語言' 選項）。"
+
+#: ../../source/searching.rst:250
+msgid ""
+"The 'Year' limit allows you to search for titles published in a specific "
+"year as well as a range of years."
+msgstr "'年份' 的限制允許你搜尋在特定年份以及一系列年份出版的題名。"
+
+#: ../../source/searching.rst:253
+msgid "'2005' will search for titles published in 2005"
+msgstr "'2005' 將搜尋 2005 年出版的題名"
+
+#: ../../source/searching.rst:255
+msgid ""
+"'2005-2010' will search for titles published between 2005 and 2010 "
+"(including 2005 and 2010)"
+msgstr "'2005-2010' 將搜尋2005年至2010年期間出版的題名（包括2005和2010）"
+
+#: ../../source/searching.rst:258
+msgid "'-2010' will search for titles published in 2010 and before"
+msgstr "'-2010' 將搜尋 2010 年及之前出版的題名"
+
+#: ../../source/searching.rst:260
+msgid "'<2010' will search for titles published before 2010 (excluding 2010)"
+msgstr "'<2010' 將搜尋 2010 年之前出版的題名（不包括 2010 年）"
+
+#: ../../source/searching.rst:262
+msgid "'2005-' will search for titles published in 2005 and after"
+msgstr "'2005-' 將搜尋 2005 年及之後出版的題名"
+
+#: ../../source/searching.rst:264
+msgid "'>2005' will search for titles published after 2005 (excluding 2005)"
+msgstr "'>2005'將搜尋2005年以後出版的題名（不包括2005年）"
+
+#: ../../source/searching.rst:266
+msgid ""
+"The 'Language' and 'Language of original' limits allow you to search for "
+"titles in specific languages or translated from specific languages."
+msgstr ""
+"'語言' 和 '原始語言' 限制允許您搜尋特定語言的題名或從特定語言翻譯的題名。"
+
+#: ../../source/searching.rst:271
+#, fuzzy
+msgid ""
+"By default, the languages drop-down menus are populated by all languages. It "
+"is possible to limit the list with the :ref:`AdvancedSearchLanguages "
+"<AdvancedSearchLanguages-label>` system preference."
+msgstr ""
+"預設情況下，語言下拉選單由所有語言填充。可以用 :ref:`AdvancedSearchLanguages`"
+"系統偏好來限制該清單。"
+
+#: ../../source/searching.rst:275 ../../source/searching.rst:404
+#: ../../source/searching.rst:459
+msgid ""
+"For each search field, the following indexes are searched (see more about "
+"indexes and which MARC fields are indexed in each in the :ref:`Koha search "
+"indexes<koha-search-indexes-label>` section below):"
+msgstr ""
+"對於每個搜尋欄位，都會搜尋以下索引 (關於索引的更多訊息，以及每個索引中包含哪"
+"些MARC欄位，請參見下面的 :ref:`Koha 搜尋索引<koha-search-indexes-label>`部"
+"分):"
+
+#: ../../source/searching.rst:280 ../../source/searching.rst:409
+#: ../../source/searching.rst:464
+msgid "Search field"
+msgstr "搜尋欄位"
+
+#: ../../source/searching.rst:282
+msgid "Year"
+msgstr "年"
+
+#: ../../source/searching.rst:286
+msgid "Language of original"
+msgstr "原始語言"
+
+#: ../../source/searching.rst:286 ../../source/searching.rst:1365
+#: ../../source/searching.rst:2099
+msgid "language-original"
+msgstr "原文"
+
+#: ../../source/searching.rst:292
+msgid "Subtype limits"
+msgstr "次類型的限制"
+
+#: ../../source/searching.rst:294
+msgid "The next section allows you to limit your search with coded values."
+msgstr "下一節允許你用編碼值來限制你的搜尋。"
+
+#: ../../source/searching.rst:296
+msgid "|advancedsearch-subtypes|"
+msgstr "|advancedsearch-subtypes|"
+
+#: ../../source/searching.rst:300
+#, fuzzy
+msgid ""
+"In the OPAC, this section can be hidden with the :ref:"
+"`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>` or the :ref:"
+"`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences "
+"(uncheck the 'Subtypes' option)."
+msgstr ""
+"在OPAC中，這部分可以通過 :ref:`OpacAdvSearchMoreOptions`或 :ref:"
+"`OpacAdvSearchOptions`系統偏好來隱藏（取消勾選 '子類型' 選項）。"
+
+#: ../../source/searching.rst:306
+msgid ""
+"The 'Audience' drop down menu can be used to limit the results to a specific "
+"target audience."
+msgstr "'受眾群體' 下拉選單可用於將結果限制為特定目標受眾群體。"
+
+#: ../../source/searching.rst:309
+msgid "Preschool"
+msgstr "學齡前"
+
+#: ../../source/searching.rst:311
+msgid "Primary"
+msgstr "主要"
+
+#: ../../source/searching.rst:313
+msgid "Pre-adolescent"
+msgstr "青少年前期"
+
+#: ../../source/searching.rst:315
+msgid "Adolescent"
+msgstr "青年"
+
+#: ../../source/searching.rst:317
+msgid "Adult"
+msgstr "成人"
+
+#: ../../source/searching.rst:319
+msgid "Specialized"
+msgstr "特別的"
+
+#: ../../source/searching.rst:321
+msgid "General"
+msgstr "一般"
+
+#: ../../source/searching.rst:323
+msgid "Juvenile"
+msgstr "少年"
+
+#: ../../source/searching.rst:325
+msgid ""
+"The 'Content' drop down menu can be used to limit the results to a specific "
+"type of content."
+msgstr "'內容' 下拉選單可用於將結果限制為特定類型的內容。"
+
+#: ../../source/searching.rst:328
+msgid "Fiction"
+msgstr "小說"
+
+#: ../../source/searching.rst:330
+msgid "Non-fiction"
+msgstr "非小說"
+
+#: ../../source/searching.rst:332
+msgid "Biography"
+msgstr "傳記"
+
+#: ../../source/searching.rst:334
+msgid "Musical recording"
+msgstr "音樂性錄音資料"
+
+#: ../../source/searching.rst:336
+msgid "Non-musical recording"
+msgstr "非音樂性錄音資料"
+
+#: ../../source/searching.rst:338
+msgid ""
+"The 'Format' drop down menu can be used to limit the results to a specific "
+"type of format."
+msgstr "'格式' 下拉選單可用於將結果限制為特定類型的格式。"
+
+#: ../../source/searching.rst:341
+msgid "Regular print"
+msgstr "正常列印"
+
+#: ../../source/searching.rst:343
+msgid "Large print"
+msgstr "大字印刷"
+
+#: ../../source/searching.rst:345
+msgid "Braille"
+msgstr "點字"
+
+#: ../../source/searching.rst:347
+msgid "CD audio"
+msgstr "音樂光碟"
+
+#: ../../source/searching.rst:349
+msgid "Cassette recording"
+msgstr "卡帶錄音"
+
+#: ../../source/searching.rst:351
+msgid "VHS tape / Videocassette"
+msgstr "VHS 錄影帶 / 錄影卡帶"
+
+#: ../../source/searching.rst:353
+msgid "DVD video / Videodisc"
+msgstr "DVD / 影碟"
+
+#: ../../source/searching.rst:355
+msgid "CD software"
+msgstr "軟體光碟"
+
+#: ../../source/searching.rst:357
+msgid "Website"
+msgstr "網站"
+
+#: ../../source/searching.rst:359
+msgid ""
+"The 'Additional content types' drop down menu can be used to further limit "
+"results to a specific type of content."
+msgstr "'其他內容類型' 下拉選單可用於進一步將結果限制為特定類型的內容。"
+
+#: ../../source/searching.rst:362
+msgid "Abstract / Summaries"
+msgstr "摘要/總結"
+
+#: ../../source/searching.rst:364
+msgid "Bibliographies"
+msgstr "參考書目"
+
+#: ../../source/searching.rst:366
+msgid "Catalogs"
+msgstr "目錄"
+
+#: ../../source/searching.rst:368
+msgid "Encyclopedias"
+msgstr "百科全書"
+
+#: ../../source/searching.rst:370
+msgid "Handbooks"
+msgstr "手冊"
+
+#: ../../source/searching.rst:372
+msgid "Legal articles"
+msgstr "法律條文"
+
+#: ../../source/searching.rst:374 ../../source/searching.rst:1009
+msgid "Indexes"
+msgstr "索引"
+
+#: ../../source/searching.rst:376
+msgid "Patent documents"
+msgstr "專利文件"
+
+#: ../../source/searching.rst:378
+msgid "Discographies"
+msgstr "唱片分類目錄"
+
+#: ../../source/searching.rst:380
+msgid "Legislation"
+msgstr "立法"
+
+#: ../../source/searching.rst:382
+msgid "Theses"
+msgstr "論文"
+
+#: ../../source/searching.rst:384
+msgid "Surveys"
+msgstr "調查"
+
+#: ../../source/searching.rst:386
+msgid "Reviews"
+msgstr "審核"
+
+#: ../../source/searching.rst:388
+msgid "Programmed texts"
+msgstr "程式化文字"
+
+#: ../../source/searching.rst:390
+msgid "Filmographies"
+msgstr "影片目錄"
+
+#: ../../source/searching.rst:392
+msgid "Directories"
+msgstr "指南"
+
+#: ../../source/searching.rst:394
+msgid "Statistics"
+msgstr "統計"
+
+#: ../../source/searching.rst:396
+msgid "Technical reports"
+msgstr "技術報告"
+
+#: ../../source/searching.rst:398
+msgid "Legal cases and case notes"
+msgstr "法律個案與個案說明"
+
+#: ../../source/searching.rst:400
+msgid "Law reports and digests"
+msgstr "法律報告與摘要"
+
+#: ../../source/searching.rst:402
+msgid "Treaties"
+msgstr "條約"
+
+#: ../../source/searching.rst:411
+msgid "Audience"
+msgstr "受眾"
+
+#: ../../source/searching.rst:411 ../../source/searching.rst:2351
+#: ../../source/searching.rst:2556
+msgid "ta"
+msgstr "ta"
+
+#: ../../source/searching.rst:413
+msgid "Content"
+msgstr "內容"
+
+#: ../../source/searching.rst:413
+msgid "lf bio rtype"
+msgstr "如果生物 rtype"
+
+#: ../../source/searching.rst:417
+msgid "Format"
+msgstr "格式"
+
+#: ../../source/searching.rst:417 ../../source/searching.rst:1947
+msgid "ff7-01-02"
+msgstr "ff7-01-02"
+
+#: ../../source/searching.rst:419
+msgid "Additional content types"
+msgstr "其他內容類型"
+
+#: ../../source/searching.rst:419 ../../source/searching.rst:1071
+#: ../../source/searching.rst:1915 ../../source/searching.rst:2478
+msgid "ctype"
+msgstr "ctype"
+
+#: ../../source/searching.rst:425
+msgid "Location and availability"
+msgstr "位置與可及性"
+
+#: ../../source/searching.rst:427
+msgid ""
+"The 'location and availability' section allows you to limit your search "
+"further."
+msgstr "'位置和可用性' 部分允許您進一步限制搜尋。"
+
+#: ../../source/searching.rst:429
+msgid "|advancedsearch-location-availability|"
+msgstr "|advancedsearch-location-availability|"
+
+#: ../../source/searching.rst:433
+#, fuzzy
+msgid ""
+"In the OPAC, this section can be hidden with the :ref:"
+"`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>` or the :ref:"
+"`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences "
+"(uncheck the 'Location and availability' option)."
+msgstr ""
+"在OPAC中，可以通過 :ref:`OpacAdvSearchMoreOptions`或 :ref:"
+"`OpacAdvSearchOptions`系統偏好來隱藏這一部分（取消勾選 '位置和可用性' 選"
+"項）。"
+
+#: ../../source/searching.rst:439
+msgid ""
+"The 'Limit to available items' box can be checked to show only available "
+"items in the results."
+msgstr "可以勾選 '限於可用館藏' 的框，以便在結果中只顯示可取用的館藏。"
+
+#: ../../source/searching.rst:444
+msgid ""
+"The 'Limit to available items' option only removes items that are currently "
+"checked out. It does *not* remove items that are withdrawn, lost, or "
+"otherwise not for loan."
+msgstr ""
+"'限制可用的館藏' 選項只刪除目前已借出的館藏。它 *不會* 刪除被撤回、丟失或其他"
+"不被借出的館藏。"
+
+#: ../../source/searching.rst:448
+msgid ""
+"The 'Individual libraries' drop down menu can be used to limit the search to "
+"a specific library."
+msgstr "'個別圖書館' 下拉選單可用於將搜尋限制在一個特定的圖書館。"
+
+#: ../../source/searching.rst:451
+msgid ""
+"If you have :ref:`library groups<library-groups-label>` that are selected to "
+"be search groups, they will appear under 'Groups of libraries'."
+msgstr ""
+"如果你有 :ref:`圖書館組<library-groups-label>`被選為搜尋組，它們將出現在'圖書"
+"館組'下。"
+
+#: ../../source/searching.rst:456
+#, fuzzy
+msgid ""
+"By default, the location limit looks for the item's home library. This can "
+"be changed with the :ref:`SearchLimitLibrary <SearchLimitLibrary-label>` "
+"system preference."
+msgstr ""
+"預設情況下，位置限制是尋找館藏的本館。這可以通過 :ref:`SearchLimitLibrary`系"
+"統偏好來改變。"
+
+#: ../../source/searching.rst:466
+msgid "Available items"
+msgstr "可用館藏"
+
+#: ../../source/searching.rst:466 ../../source/searching.rst:2233
+#: ../../source/searching.rst:2528
+msgid "onloan"
+msgstr "外借中"
+
+#: ../../source/searching.rst:468
+msgid "Individual libraries or groups of libraries"
+msgstr "個別圖書館或圖書館群組"
+
+#: ../../source/searching.rst:468
+msgid "homebranch holdingbranch"
+msgstr "homebranch holdingbranch"
+
+#: ../../source/searching.rst:476
+msgid "Sorting"
+msgstr "排序"
+
+#: ../../source/searching.rst:478
+msgid "Finally, you can choose how the results will be sorted."
+msgstr "最後，你可以選擇如何對結果進行排序。"
+
+#: ../../source/searching.rst:480
+msgid "|advancedsearch-sortby|"
+msgstr "|advancedsearch-sortby|"
+
+#: ../../source/searching.rst:484
+#, fuzzy
+msgid ""
+"In the OPAC, this section can be hidden with the :ref:"
+"`OpacAdvSearchMoreOptions <OpacAdvSearchMoreOptions-label>` or the :ref:"
+"`OpacAdvSearchOptions <OpacAdvSearchOptions-label>` system preferences "
+"(uncheck the 'Sorting' option)."
+msgstr ""
+"在OPAC中，可以通過 :ref:`OpacAdvSearchMoreOptions`或 :ref:"
+"`OpacAdvSearchOptions`系統偏好來隱藏這一部分（取消勾選 '排序' 選項）。"
+
+#: ../../source/searching.rst:490
+msgid ""
+"The default sort is set in the :ref:`defaultSortField and defaultSortOrder "
+"<defaultsortfield-and-defaultsortorder-label>` system preferences, but you "
+"can choose to sort by author, by title, by call number, by dates, or by "
+"popularity (which uses the information on total issues found in the items "
+"table)."
+msgstr ""
+"預設排序是在 :ref:`defaultSortField和defaultSortOrder <defaultsortfield-and-"
+"defaultsortorder-label>`系統偏好中設定的，但你可以選擇按作者、按標題、按書"
+"號、按日期或按受歡迎程度（使用在館藏表中發現的總發行量訊息）進行排序。"
+
+#: ../../source/searching.rst:496
+msgid ""
+"Relevance: when using ElasticSearch, the relevance is calculated with the "
+"weight of fields and the number of occurrences of the search terms in each "
+"field."
+msgstr ""
+"相關性：當使用 ElasticSearch 時，相關性是透過欄位的權重和每個欄位中搜尋詞的出"
+"現次數來計算的。"
+
+#: ../../source/searching.rst:500
+msgid ""
+"Popularity: this sort uses the issues index, the number of issues for each "
+"item on a record."
+msgstr "受歡迎程度：這種排序使用問題索引，即記錄每個館藏中的問題數量。"
+
+#: ../../source/searching.rst:503
+msgid "Author: this sort uses the author index"
+msgstr "作者：這種排序使用作者索引"
+
+#: ../../source/searching.rst:505
+msgid ""
+"Call number: this sort uses the cn-sort index, which is built using the "
+"classification scheme and the call number"
+msgstr "索書號：該排序使用cn-sort索引，它是使用分類方案和索書號建立的。"
+
+#: ../../source/searching.rst:508
+msgid ""
+"Publication/Copyright date: this sort uses the date-of-publication index"
+msgstr "出版/版權日期：該排序使用出版日期索引"
+
+#: ../../source/searching.rst:510
+msgid "Acquisition date: this sort uses the date-of-acquisition index"
+msgstr "採訪日期：該排序使用採訪日期的索引"
+
+#: ../../source/searching.rst:512
+msgid "Title: this sort uses the title index"
+msgstr "題名：這種排序使用題名索引"
+
+#: ../../source/searching.rst:514
+msgid ""
+"See more about indexes and which MARC fields are indexed in each in the :ref:"
+"`Koha search indexes<koha-search-indexes-label>` section below."
+msgstr ""
+"在下面的 :ref:`Koha 搜尋索引<koha-search-indexes-label>`一節中，可以看到更多"
+"關於索引和每個 MARC 欄位被索引的訊息。"
+
+#: ../../source/searching.rst:520
+msgid "Search results"
+msgstr "搜尋結果"
+
+#: ../../source/searching.rst:522
+msgid ""
+"After performing a search the number of results found for your search will "
+"appear above the results."
+msgstr "搜尋結果的數量將顯示在結果頁面。"
+
+#: ../../source/searching.rst:525
+msgid ""
+"There will also be a link to return to the advanced search screen to edit "
+"the search."
+msgstr "還會有一個返回進階搜尋螢幕的連結，以編輯搜尋。"
+
+#: ../../source/searching.rst:530
+#, fuzzy
+msgid ""
+"If :ref:`StaffHighlightedWords <StaffHighlightedWords-label>` is set to "
+"'highlight', the search term(s) will be highlighted in yellow with red text "
+"in every record. You can remove the highlighting by clicking the "
+"'Unhighlight' link at the top of the page."
+msgstr ""
+"如果 :ref:`StaffHighlightedWords` 被設定為 '強調'，搜尋詞將在每條記錄中以黃色"
+"和紅色文字突出顯示。你可以透過點擊頁面頂端的 '取消強調' 連結來取消強調。"
+
+#: ../../source/searching.rst:536
+msgid ""
+"The highlighting does not represent where the search term was found in the "
+"record, it's merely highlighting the string of characters everywhere it can "
+"be found on the page."
+msgstr ""
+"強調顯示並不代表搜尋詞在記錄中的位置，它只是在頁面上可以找到的任何地方強調顯"
+"示這串字符。"
+
+#: ../../source/searching.rst:540
+msgid ""
+"By default, search results will be sorted based on the :ref:"
+"`OPACdefaultSortField and OPACdefaultSortOrder <opacdefaultsortfield-and-"
+"opacdefaultsortorder-label>` system preference values. To change this you "
+"can choose another sorting method from the drop down menu on the right."
+msgstr ""
+"預設情況下，搜尋結果將根據 :ref:`OPACdefaultSortField and "
+"OPACdefaultSortOrder <opacdefaultsortfield-and-opacdefaultsortorder-label>` "
+"系統偏好值進行排序。要改變這一點，你可以從右邊的下拉選單中選擇另一種排序方"
+"法。"
+
+#: ../../source/searching.rst:545
+msgid ""
+"Each search result is displayed in a table with bibliographic information in "
+"the left column and item information in the right column."
+msgstr "每個搜尋結果都顯示在一個表格中，左欄為書目訊息，右欄為館藏訊息。"
+
+#: ../../source/searching.rst:548
+#, fuzzy
+msgid ""
+"Under each title in the list, a series of values from the record's leader "
+"will appear. It is important to note that this has nothing to do with the "
+"item types or collection codes assigned to the items, this data is all "
+"pulled from the record's fixed fields. This can be turned on or off with "
+"the :ref:`DisplayIconsXSLT <DisplayIconsXSLT-label>` system preference."
+msgstr ""
+"在清單中的每個標題下，會出現一系列來自該紀錄標示的數值。需要注意的是，這與分"
+"配給館藏的館藏類型或館藏代碼無關，這些數據都是從記錄的固定欄位中提取的。這可"
+"以透過 :ref:`DisplayIconsXSLT`系統偏好來打開或關閉。"
+
+#: ../../source/searching.rst:554
+msgid ""
+"In the right column, the availability and information of the items attached "
+"to the record are displayed."
+msgstr "在右欄中，顯示附加到記錄的館藏的可用性和訊息。"
+
+#: ../../source/searching.rst:559
+msgid ""
+"Even if you filtered on one library, all libraries that hold the item will "
+"appear on the search results."
+msgstr "即使您篩選了一個圖書館，擁有該館藏的所有圖書館都會出現在搜尋結果中。"
+
+#: ../../source/searching.rst:562
+msgid ""
+"The availability of the items depends on their status. The following will "
+"appear as available:"
+msgstr "館藏的可用性取決於它們的狀態。 以下將顯示為可用："
+
+#: ../../source/searching.rst:565
+msgid "Available (not checked out, no particular status)"
+msgstr "可用（未借出，無特定狀態）"
+
+#: ../../source/searching.rst:567
+msgid ":ref:`Restricted<9525-use-restrictions-label>`"
+msgstr ":ref:`受限制的<9525-use-restrictions-label>`"
+
+#: ../../source/searching.rst:569
+msgid "On hold"
+msgstr "預約中"
+
+#: ../../source/searching.rst:571
+msgid ""
+"An item's hold status doesn't not affect whether or not the item is "
+"'available' until the item is in 'waiting' status. Items with on-shelf holds "
+"will show as available until a staff member has pulled them from the shelf "
+"and checked the item in to confirm the hold and put it aside as awaiting "
+"pick up."
+msgstr ""
+"在館藏處於 '等待' 狀態之前，館藏的預約狀態並不影響該館藏是否 '可用'。在架子上"
+"被放置的館藏將顯示為可用，直到館員將其從架子上取下，並檢查該館藏以確認放置，"
+"並將其放在一邊等待取件。"
+
+#: ../../source/searching.rst:577
+msgid "The following will appear as unavailable:"
+msgstr "以下將顯示為不可用："
+
+#: ../../source/searching.rst:579
+msgid "Checked out"
+msgstr "借出"
+
+#: ../../source/searching.rst:581
+msgid "On hold, awaiting pick up"
+msgstr "預約中，等待取件"
+
+#: ../../source/searching.rst:583
+msgid "In transit"
+msgstr "在途中"
+
+#: ../../source/searching.rst:585
+msgid ":ref:`Lost<9521-lost-status-label>`"
+msgstr ":ref:`遺失<9521-lost-status-label>`"
+
+#: ../../source/searching.rst:587
+msgid ":ref:`Withdrawn<9520-withdrawn-status-label>`"
+msgstr ":ref:`撤回<9520-withdrawn-status-label>`"
+
+#: ../../source/searching.rst:589
+msgid ":ref:`Damaged<9524-damaged-status-label>`"
+msgstr ":ref:`損壞<9524-damaged-status-label>`"
+
+#: ../../source/searching.rst:591
+msgid ":ref:`Not for loan<9527-notforloan-status-label>`"
+msgstr ":ref:`不外借<9527-notforloan-status-label>`"
+
+#: ../../source/searching.rst:593
+#, fuzzy
+msgid ""
+"The availability of items is displayed only for the first twenty items in "
+"the record. This number can be changed with the :ref:"
+"`MaxSearchResultsItemsPerRecordStatusCheck "
+"<MaxSearchResultsItemsPerRecordStatusCheck-label>` system preference."
+msgstr ""
+"館藏的可用性只顯示在記錄的前二十個館藏中。這個數字可以透過 :ref:"
+"`MaxSearchResultsItemsPerRecordStatusCheck`系統偏好來改變。"
+
+#: ../../source/searching.rst:597
+#, fuzzy
+msgid ""
+"If records have a lot of items, only twenty items will be displayed in the "
+"search results by default. This number can be changed with the :ref:"
+"`maxItemsInSearchResults <maxItemsInSearchResults-label>` system preference."
+msgstr ""
+"如果記錄有很多館藏，預設情況下，只有二十個館藏會顯示在搜尋結果中。這個數字可"
+"以透過 :ref:`maxItemsInSearchResults`系統偏好來改變。"
+
+#: ../../source/searching.rst:601
+msgid ""
+"If cover image-related :ref:`Enhanced content system preferences <enhanced-"
+"content-system-preferences-label>` are enabled, cover images will appear "
+"next to the search results."
+msgstr ""
+"如果封面圖片相關 :ref:`強化內容系統偏好<enhanced-content-system-preferences-"
+"label>`被啟用，封面圖片將出現在搜尋結果旁邊。"
+
+#: ../../source/searching.rst:607
+msgid "Facets"
+msgstr "分面"
+
+#: ../../source/searching.rst:609
+msgid "To the left, there are filters, or facets, to refine your search."
+msgstr "在左邊，可以篩選，或分面，可以精簡你的搜尋。"
+
+#: ../../source/searching.rst:611
+msgid "|searchresults-facets|"
+msgstr "|searchresults-facets|"
+
+#: ../../source/searching.rst:613
+msgid "Currently available facets include:"
+msgstr "目前可用的分面包括："
+
+#: ../../source/searching.rst:615
+msgid "Availability"
+msgstr "在館內"
+
+#: ../../source/searching.rst:617
+msgid "Authors"
+msgstr "著者"
+
+#: ../../source/searching.rst:619
+msgid "Item types"
+msgstr "館藏類型"
+
+#: ../../source/searching.rst:621
+msgid "Locations"
+msgstr "位置"
+
+#: ../../source/searching.rst:623
+msgid "Places (geographic name headings)"
+msgstr "地點 (地理名詞標題)"
+
+#: ../../source/searching.rst:625
+msgid "Series"
+msgstr "集叢"
+
+#: ../../source/searching.rst:627
+msgid "Topics (subject headings)"
+msgstr "主題 (主題標目)"
+
+#: ../../source/searching.rst:629
+msgid "Collections (collection codes)"
+msgstr "館藏(館藏代碼)"
+
+#: ../../source/searching.rst:631
+msgid "Home library, holding library or both"
+msgstr "所屬圖書館、館藏圖書館或兩者兼俱"
+
+#: ../../source/searching.rst:635
+#, fuzzy
+msgid ""
+"This depends on your setting for the :ref:`DisplayLibraryFacets "
+"<DisplayLibraryFacets-label>` system preference."
+msgstr "依照 :ref:`DisplayLibraryFacets` 系統偏好的設定。"
+
+#: ../../source/searching.rst:638
+msgid "Titles (uniform title headings) (zebra only)"
+msgstr "題名 (劃一題名標題) (僅限斑馬)"
+
+#: ../../source/searching.rst:642
+msgid ""
+"When using Elasticsearch, it is possible to remove facets and reorder them "
+"from the :ref:`search engine configuration page<search-engine-"
+"configuration>`."
+msgstr ""
+"當使用Elasticsearch時，可以從 :ref:`搜尋引擎配置頁面<search-engine-"
+"configuration>`中刪除面並重新排序。"
+
+#: ../../source/searching.rst:645
+#, fuzzy
+msgid ""
+"By default, facets are constructed using the first twenty records. You can "
+"customize this with the :ref:`maxRecordsForFacets <maxRecordsForFacets-"
+"label>` system preference."
+msgstr ""
+"預設情況下，分面是使用前20條記錄建置的。你可以使用 :ref:`maxRecordsForFacets`"
+"系統偏好來制定。"
+
+#: ../../source/searching.rst:648
+#, fuzzy
+msgid ""
+"If you want to show the number of records that correspond to each facet next "
+"to it, you can make it appear with the :ref:`displayFacetCount "
+"<displayFacetCount-label>` system preference. Note that this number is "
+"dependent on the :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` "
+"system preference."
+msgstr ""
+"如果你想在每個分面的旁邊顯示對應的記錄數，你可以用 :ref:`displayFacetCount`系"
+"統偏好來使其出現。請注意，這個數字取決於 :ref:`maxRecordsForFacets`系統偏好。"
+
+#: ../../source/searching.rst:653
+#, fuzzy
+msgid ""
+"When there are more than five facets in a category, a 'Show more' link will "
+"appear. By default, this link will show up to twenty facets. You can change "
+"the maximum number of facets shown with the :ref:`FacetMaxCount "
+"<FacetMaxCount-label>` system preference."
+msgstr ""
+"當一個類別中有超過五個分面時，會出現一個 '顯示更多' 的連結。預設情況下，這個"
+"連結將顯示最多二十個面。你可以通過 :ref:`FacetMaxCount`系統偏好來改變顯示的最"
+"大分面數。"
+
+#: ../../source/searching.rst:658
+#, fuzzy
+msgid ""
+"By default, when facets are longer than twenty characters, will be "
+"truncated. You can change the number of character after which a facet is "
+"truncated with the :ref:`FacetLabelTruncationLength "
+"<FacetLabelTruncationLength-label>` system preference."
+msgstr ""
+"預設情況下，當分面長度超過20個字元時，將被截斷。你可以通過 :ref:"
+"`FacetLabelTruncationLength`系統偏好來改變截斷的字元數。"
+
+#: ../../source/searching.rst:664
+msgid ""
+"When using Elasticsearch, facets are never truncated. This is only for Zebra "
+"users."
+msgstr "當使用Elasticsearch時，分面不會被截斷。這僅適用於斑馬使用者。"
+
+#: ../../source/searching.rst:667
+#, fuzzy
+msgid ""
+"By default, facets in each category are ordered alphabetically. You can "
+"change the order with the :ref:`FacetOrder <FacetOrder-label>` system "
+"preference."
+msgstr ""
+"預設情況下，每個類別的分面是按字母順序排列的。你可以用 :ref:`FacetOrder`系統"
+"偏好來改變這個順序。"
+
+#: ../../source/searching.rst:670
+#, fuzzy
+msgid ""
+"When using UNIMARC, the default separator for authors' last and first names "
+"in the facets is a comma, but you can change this using the :ref:"
+"`UNIMARCAuthorsFacetsSeparator <UNIMARCAuthorsFacetsSeparator-label>` system "
+"preference, if necessary."
+msgstr ""
+"當使用UNIMARC時，分面中作者的姓和名的預設分隔符是逗號，但如果需要，你可以使"
+"用 :ref:`UNIMARCAuthorsFacetsSeparator'系統偏好來改變它。"
+
+#: ../../source/searching.rst:677
+msgid "Actions on search results"
+msgstr "對搜尋結果的操作"
+
+#: ../../source/searching.rst:679
+msgid ""
+"Along the top, under the number of results, there are buttons to do "
+"different actions on selected records."
+msgstr "上方的結果數量下，有多個按鈕針對選定的紀錄續作業。"
+
+#: ../../source/searching.rst:682
+msgid "Select all: selects all the records on the page."
+msgstr "全選：全選頁面的紀錄。"
+
+#: ../../source/searching.rst:684
+msgid "Clear all: unselects all the records that were selected."
+msgstr "全部清除：清除已選的頁面紀錄。"
+
+#: ../../source/searching.rst:686
+msgid "Unhighlight: removes the red/yellow highlighting of the search term(s)."
+msgstr "不強調：移除搜尋術語的紅/黃色強調。"
+
+#: ../../source/searching.rst:688
+#, fuzzy
+msgid ""
+"If :ref:`StaffHighlightedWords <StaffHighlightedWords-label>` is set to "
+"'highlight', the search term(s) will be highlighted in yellow with red text "
+"in every record. The 'Unhighlight' link removes the highlighting."
+msgstr ""
+"如果 :ref:`StaffHighlightedWords'被設定為 '強調'，搜尋詞將在每條記錄中以黃色"
+"和紅色文字突出顯示。取消強調 \"的連結可以刪除強調的內容。"
+
+#: ../../source/searching.rst:692
+msgid "Add to cart: adds selected record(s) to the :ref:`cart <cart-label>`."
+msgstr "新增至書車：把選定的紀錄新增至 :ref:`書車 <cart-label>`."
+
+#: ../../source/searching.rst:696
+#, fuzzy
+msgid ""
+"The :ref:`intranetbookbag <intranetbookbag-label>` system preference needs "
+"to be set to 'Show' in order for that button to appear."
+msgstr "須把 :ref:`intranetbookbag` 系統偏好設為 '顯示' 才能看到此按鈕。"
+
+#: ../../source/searching.rst:699
+msgid ""
+"Add to list: adds selected record(s) to the chosen :ref:`list <lists-label>`."
+msgstr "新增至虛擬書架：將選定的紀錄新增至 :ref:`虛擬書架 <lists-label>`。"
+
+#: ../../source/searching.rst:701
+msgid "Place hold: places a hold on the selected record(s)."
+msgstr "預約：預約選定的紀錄。"
+
+#: ../../source/searching.rst:703
+msgid ""
+"Browse selected records: goes to the detailed record page of the selected "
+"record(s). Clicking on 'Next' or 'Previous' from the detailed record will "
+"bring you to the next selected record."
+msgstr ""
+"瀏覽選定的紀錄：進入選定紀錄的詳情。按 '下一個' 或 '前一個' 進入下個選定的紀"
+"錄。"
+
+#: ../../source/searching.rst:709
+#, fuzzy
+msgid ""
+"The :ref:`BrowseResultSelection <BrowseResultSelection-label>` system "
+"preference needs to be enabled in order for that button to appear."
+msgstr "需啟用 :ref:`BrowseResultSelection` 系統偏好才能看到此按鈕。"
+
+#: ../../source/searching.rst:712
+msgid ""
+"Z39.50/SRU search: opens the Z39.50/SRU search popup window with the fields "
+"pre-filled with the search terms."
+msgstr "Z39.50/SRU 搜尋：以預填的搜尋術語，在另個視窗開啟 Z39.50/SRU 搜尋。"
+
+#: ../../source/searching.rst:715
+msgid "Edit: batch edit, batch delete or merge selected records."
+msgstr "編輯：批次編輯、批次刪除或合併選定的記錄。"
+
+#: ../../source/searching.rst:717
+msgid ""
+"Sort: changes the sorting field and order. The options are the same as the "
+"ones described in the :ref:`sorting section<advanced-search-sort-label>` "
+"above."
+msgstr ""
+"排序：改變排序欄位和順序。這些選項與上面 :ref:`排序部分<advanced-search-sort-"
+"label>`中描述的選項相同。"
+
+#: ../../source/searching.rst:723
+msgid ""
+"By default, search results will be sorted based on the :ref:"
+"`defaultSortField and defaultSortOrder <defaultsortfield-and-"
+"defaultsortorder-label>` system preferences values."
+msgstr ""
+"預設的排序是依照 :ref: `defaultSortField and defaultSortOrder "
+"<defaultsortfield-&-defaultsortorder-label>` 系統偏好的設定。"
+
+#: ../../source/searching.rst:727
+msgid "|searchresultssort|"
+msgstr "|searchresultssort|"
+
+#: ../../source/searching.rst:729
+msgid "Under each record, at the bottom, there are more action links:"
+msgstr "在每筆紀錄的下方，還有更多其他操作連結："
+
+#: ../../source/searching.rst:731
+msgid ""
+"Holds: links to that record's :ref:`'Holds' tab <placing-holds-in-staff-"
+"client-label>`."
+msgstr ""
+"預約：連結到該記錄 :ref:`'預約' 分頁 <placing-holds-in-staff-client-label>`。"
+
+#: ../../source/searching.rst:734
+msgid "Recalls: links to that record's 'Recalls' tab."
+msgstr "催還：連結到該記錄的 '催還' 標籤。"
+
+#: ../../source/searching.rst:736
+msgid "Add to cart: adds this record to the :ref:`cart <cart-label>`."
+msgstr "新增至書車：把選定的紀錄新增至 :ref:`書車 <cart-label>`."
+
+#: ../../source/searching.rst:740
+#, fuzzy
+msgid ""
+"The :ref:`intranetbookbag <intranetbookbag-label>` system preference needs "
+"to be set to 'Show' in order for that link to appear."
+msgstr "須把 :ref:`intranetbookbag` 系統偏好設為 '顯示' 才能看到此連結。"
+
+#: ../../source/searching.rst:743
+msgid ""
+"Request article: links to that record's :ref:`'Article requests' tab "
+"<article-requests-label>`."
+msgstr ""
+"請求論文：連結到該記錄 :ref:`'論文請求' 分頁 <article-requests-label>`。"
+
+#: ../../source/searching.rst:746
+msgid "Edit record: links to that record's MARC framework for editing."
+msgstr "編輯紀錄：連結到紀錄的 MARC 框架。"
+
+#: ../../source/searching.rst:748
+msgid "Edit items: links to that record's item list for editing."
+msgstr "編輯館藏：連結到紀錄的館藏清單。"
+
+#: ../../source/searching.rst:750
+msgid "OPAC view: links to that record's detail page in the OPAC."
+msgstr "OPC 檢視：連結到紀錄的 OPAC 詳情頁面。"
+
+#: ../../source/searching.rst:754
+#, fuzzy
+msgid ""
+"The 'OPAC view' option needs the :ref:`OPACBaseURL <OPACBaseURL-label>` "
+"system preference to be properly set."
+msgstr "'OPAC 檢視' 需適度地設定 :ref:`OPACBaseURL` 系統偏好。"
+
+#: ../../source/searching.rst:760
+msgid "Search history"
+msgstr "搜尋紀錄"
+
+#: ../../source/searching.rst:762
+#, fuzzy
+msgid ""
+"If the :ref:`EnableSearchHistory <EnableSearchHistory-label>` system "
+"preference set to keep the search history, you can access this information "
+"by clicking on your username in the top right of the staff interface and "
+"choosing 'Search history'."
+msgstr ""
+"如果 :ref:`EnableSearchHistory`系統偏好設定為保留搜尋歷史，你可以通過點擊館員"
+"介面右上方的使用者名稱，選擇'搜尋紀錄'進用此資訊。"
+
+#: ../../source/searching.rst:766
+msgid "|searchhistory|"
+msgstr "|searchhistory|"
+
+#: ../../source/searching.rst:768
+msgid "From this page you will see your bibliographic search history"
+msgstr "在此頁面可看到您的書目搜尋記錄"
+
+#: ../../source/searching.rst:770
+msgid "|searchhistory-bibsearch|"
+msgstr "|searchhistory-bibsearch|"
+
+#: ../../source/searching.rst:772
+msgid "And your authority search history."
+msgstr "及您的權威搜尋記錄。"
+
+#: ../../source/searching.rst:774
+msgid "|searchhistory-authsearch|"
+msgstr "|searchhistory-authsearch|"
+
+#: ../../source/searching.rst:776
+msgid ""
+"From the search history page, it is possible to relaunch a search by "
+"clicking on the search terms."
+msgstr "在搜尋紀錄頁面，可以透過點擊搜尋術語重新啟動搜尋。"
+
+#: ../../source/searching.rst:779
+msgid ""
+"It is also possible to delete previous searches by selecting them and "
+"clicking on the 'Delete' link at the top of the table."
+msgstr "也可以透過選擇以前的搜尋並點擊表格頂端的 '刪除' 連結來刪除它們。"
+
+#: ../../source/searching.rst:785
+msgid "Advanced search prefixes"
+msgstr "進階搜尋文法"
+
+#: ../../source/searching.rst:787
 msgid ""
 "The following prefixes can be added to search terms in the keyword search "
 "box to limit items returned"
 msgstr "以下的搜尋指令可以加在鍵詞搜尋盒的語彙之前，篩選傳回的資料"
 
-#: ../../source/searching.rst:14
+#: ../../source/searching.rst:790
 msgid "ti: title search"
 msgstr "ti: 題名搜尋"
 
-#: ../../source/searching.rst:16
+#: ../../source/searching.rst:792
 msgid "ex. ti:hamlet"
 msgstr "如，ti:臺灣"
 
-#: ../../source/searching.rst:18
+#: ../../source/searching.rst:794
 msgid "su: subject search"
 msgstr "su: 主題搜尋"
 
-#: ../../source/searching.rst:20
+#: ../../source/searching.rst:796
 msgid "ex. su:cooking"
 msgstr "如，su:美食"
 
-#: ../../source/searching.rst:22
+#: ../../source/searching.rst:798
 msgid "pb: publisher search"
 msgstr "pb: 出版社搜尋"
 
-#: ../../source/searching.rst:24
+#: ../../source/searching.rst:800
 msgid "ex. pb:penguin"
 msgstr "如，pb:遠景"
 
-#: ../../source/searching.rst:26
+#: ../../source/searching.rst:802
 msgid "au: author search"
 msgstr "au: 著者搜尋"
 
-#: ../../source/searching.rst:28
+#: ../../source/searching.rst:804
 msgid "ex. au:rowling"
 msgstr "如，au:張大春"
 
-#: ../../source/searching.rst:30
+#: ../../source/searching.rst:806
 msgid "su-geo: geographic subjects"
 msgstr "su-geo: 地名主題"
 
-#: ../../source/searching.rst:32
+#: ../../source/searching.rst:808
 msgid "ex. su-geo:wales and kw:description and kw:travel"
 msgstr "如，su-geo:雲林 and kw:人文 and kw:旅行"
 
-#: ../../source/searching.rst:34
+#: ../../source/searching.rst:810
 msgid "bc: barcode"
 msgstr "bc: 條碼"
 
-#: ../../source/searching.rst:36
+#: ../../source/searching.rst:812
 msgid "ex. bc:502326000912"
 msgstr "如，bc:502326000912"
 
-#: ../../source/searching.rst:38
+#: ../../source/searching.rst:814
 msgid "lex: lexile"
 msgstr "lex: lexile"
 
-#: ../../source/searching.rst:40
+#: ../../source/searching.rst:816
 msgid "levels lex:510"
 msgstr "層次 lex:510"
 
-#: ../../source/searching.rst:45
-msgid "Guide to Searching"
-msgstr "搜尋準則"
+#: ../../source/searching.rst:821
+msgid "Guide to searching"
+msgstr "搜尋指南"
 
-#: ../../source/searching.rst:47 ../../source/searching.rst:76
+#: ../../source/searching.rst:823 ../../source/searching.rst:852
 msgid ""
 "This brief guide will explain a chart that shows a sample of how a MARC21 "
 "database can be configured, as well as a brief introductory searching guide. "
@@ -95,18 +1709,18 @@ msgstr ""
 "本章以圖表簡單介紹 MARC21 資料庫的組態，以及搜尋準則。此章描述的索引欄位與書"
 "目資料有關，不是權威資料庫的索引。"
 
-#: ../../source/searching.rst:56
-msgid "Indexing and Searching Description"
-msgstr "索引與搜尋說明"
+#: ../../source/searching.rst:832
+msgid "Zebra indexing"
+msgstr "Zebra 索引"
 
-#: ../../source/searching.rst:58
+#: ../../source/searching.rst:834
 msgid ""
 "Koha's databases are indexed by the Zebra open-source software. The overview "
 "to the documentation describes Zebra as:"
 msgstr ""
 "Koha 資料庫的索引使用 GPL 2.0 授權的 Zebra 自由軟體。Zebra 的官方文件稱："
 
-#: ../../source/searching.rst:61
+#: ../../source/searching.rst:837
 msgid ""
 "\"...Zebra is a high-performance, general-purpose structured text indexing "
 "and retrieval engine. It reads records in a variety of input formats (eg. "
@@ -117,26 +1731,26 @@ msgstr ""
 "email、XML、MARC 等) 經由強力組合的布林邏輯搜尋與關連排序自由文字詢問近用這些"
 "記錄。"
 
-#: ../../source/searching.rst:67
+#: ../../source/searching.rst:843
 msgid ""
 "Zebra supports large databases (tens of millions of records, tens of "
 "gigabytes of data). It allows safe, incremental database updates on live "
 "systems. Because Zebra supports the industry-standard information retrieval "
 "protocol, Z39.50, you can search Zebra databases using an enormous variety "
 "of programs and toolkits, both commercial and free, which understands this "
-"protocol...\" Zebra - User's Guide and Reference, p. 1, http://www.indexdata."
-"dk/zebra/doc/zebra.pdf"
+"protocol...\" Zebra - User's Guide and Reference, p. 1, https://software."
+"indexdata.com/zebra/doc/idzebra.pdf"
 msgstr ""
 "Zebra 支援大型資料庫 (數千萬筆記錄、數十GB的資料)。允許安全、增量資料地更新即"
 "時系統。因為 Zebra 支援工業標準的資訊擷取協定，Z39.50，可以使用支援標準化的商"
 "業授權或自由軟體式的程式與工具，搜尋 Zebra 資料庫，...\" Zebra - User 使用指"
-"南與參考手冊，第 1 頁，http://www.indexdata.dk/zebra/doc/zebra.pdf"
+"南與參考手冊，第 1 頁，https://software.indexdata.com/zebra/doc/idzebra.pdf"
 
-#: ../../source/searching.rst:82
+#: ../../source/searching.rst:858
 msgid "**Note**"
 msgstr "**說明**"
 
-#: ../../source/searching.rst:84
+#: ../../source/searching.rst:860
 msgid ""
 "The indexing described in this document is the set used by SouthEastern "
 "University. Your local indexing may vary."
@@ -144,15 +1758,15 @@ msgstr ""
 "本章以圖表簡單介紹 MARC21 資料庫的組態，以及搜尋準則。此章描述的索引欄位與書"
 "目資料有關，不是權威資料庫的索引。"
 
-#: ../../source/searching.rst:90
-msgid "Indexing Configuration"
+#: ../../source/searching.rst:866
+msgid "Indexing configuration"
 msgstr "索引組態"
 
-#: ../../source/searching.rst:92
+#: ../../source/searching.rst:868
 msgid "There are three configuration files that Koha uses while indexing."
 msgstr "Koha 索引時用到三個組態檔。"
 
-#: ../../source/searching.rst:94
+#: ../../source/searching.rst:870
 msgid ""
 "The first configuration file (etc/zebradb/biblios/etc/bib1.att) contains the "
 "Z39.50 bib-1 attribute list, plus the Koha local use attributes for Biblio "
@@ -177,7 +1791,7 @@ msgstr ""
 "尋的設定之用，不在本文詳述。請參照在 http://www.loc.gov/z3950/agency/defns/"
 "bib1.html 的 Bib-1 attributes 詳情。"
 
-#: ../../source/searching.rst:109
+#: ../../source/searching.rst:885
 msgid ""
 "The second file is etc/zebradb/marc\\_defs/[marc21\\|unimarc]/biblios/record."
 "abs if you use grs1 indexing [the default until 3.16] or etc/zebradb/marc"
@@ -199,7 +1813,7 @@ msgstr ""
 "biblio-zebra-indexdefs.xsl 標頭瞭解詳情。此檔案設定規則提供 Bath 第 0 層與第 "
 "1 層服務，包括著者、題名、主題、鍵詞與標準號碼的精準服務 (LCCN、ISBN、ISSN等)"
 
-#: ../../source/searching.rst:122
+#: ../../source/searching.rst:898
 msgid ""
 "The third file (etc/zebradb/ccl.properties) is the Common Command Language "
 "(CCL) field mappings. This file combines the bib-1 attribute set file and "
@@ -214,7 +1828,7 @@ msgstr ""
 "su-ut, yr,pubdate, acqdate, ln, pl, ab, nt, rtype, mc-rtype, mus, au, su-na,"
 "kw, pb, ctype 與 an。"
 
-#: ../../source/searching.rst:130
+#: ../../source/searching.rst:906
 msgid ""
 "The :ref:`Koha Indexing Chart <koha-search-indexes-label>` summarizes the "
 "contents of all three of these files in a more readable format. The first "
@@ -230,7 +1844,7 @@ msgstr ""
 "名稱。第三欄是指出各 MARC 欄號對應屬性的 MARC 欄號索引。第四欄內部 CCL 詢問搜"
 "尋縮寫的限義詞。接著的說明則定義 '限義詞' 的內容。"
 
-#: ../../source/searching.rst:139
+#: ../../source/searching.rst:915
 msgid ""
 "*Qualifiers are used to direct the search to a particular searchable index, "
 "such as title (ti) and author indexes (au). The CCL standard itself doesn't "
@@ -245,13 +1859,13 @@ msgstr ""
 "持特定的限義詞集合反應當前的目標群。習慣上，限義詞可能對映至 BIB-1 屬性集裡的"
 "特定使用者屬性。也可能設定其他的屬性，如結構屬性之類。*"
 
-#: ../../source/searching.rst:148
+#: ../../source/searching.rst:924
 msgid ""
 "In the MARC tags indexed column, there are some conventions used that have "
 "specific meanings. They are:"
 msgstr "部份 MARC 的欄位，已經被指定特定的用途。包括："
 
-#: ../../source/searching.rst:151
+#: ../../source/searching.rst:927
 msgid ""
 "A three digit tag (100) means that all subfields in the tag can be used in a "
 "search query. So, if you enter a search for 'Jackson' as an author, you will "
@@ -260,14 +1874,14 @@ msgstr ""
 "祗有三位數的欄號 (如：100)，表示其所有的分欄均可被搜尋。因此，鍵入 'Jackson' "
 "做為著者搜尋，實際上傳回以 Jackson 為姓或名的款目。"
 
-#: ../../source/searching.rst:156
+#: ../../source/searching.rst:932
 msgid ""
 "A three digit tag that has a '$' followed by a letter (600$a) means that a "
 "search query will only search the 'a' subfield."
 msgstr ""
 "三位數的欄號跟著錢號 '$' 以及字母(600$a)，表示祗搜尋該字母 'a' 的分欄。"
 
-#: ../../source/searching.rst:159
+#: ../../source/searching.rst:935
 msgid ""
 "A three digit tag that is followed by a ':' and a letter (240:w) means that "
 "a search query can be further qualified. The letter following the ':' "
@@ -278,7 +1892,7 @@ msgstr ""
 "母表示搜尋的方式，最常見的有：'w' (word)、'p' (phrase)、's' (sort)、以及 "
 "'n' (numeric)。"
 
-#: ../../source/searching.rst:165
+#: ../../source/searching.rst:941
 msgid ""
 "The contents of the MARC tags, subfields, and/or fixed field elements that "
 "are listed in this chart are all indexed. You'll see that every attribute "
@@ -297,7 +1911,7 @@ msgstr ""
 "制號屬性。確認的方法是，於搜尋盒鍵入 72180055。就會找到 Isaac Asimov 寫的 "
 "Ther gods themselves 一書。"
 
-#: ../../source/searching.rst:176
+#: ../../source/searching.rst:952
 msgid ""
 "Examples of fixed field elements indexing can be seen on the chart between "
 "Attribute 8822 and Attribute 8703. These attributes are most commonly used "
@@ -307,268 +1921,74 @@ msgstr ""
 "在屬性 8822 與 8703內可看到索引的固定欄位細目內容。這些屬性係限制使用。目前的"
 "固定欄位屬性代表 BK 代碼。若有需要可定義其他的代碼格式。"
 
-#: ../../source/searching.rst:184
-msgid "Basic Searching"
-msgstr "基本搜尋"
-
-#: ../../source/searching.rst:186
-msgid ""
-"The search box that library staff and library patrons will see most often is "
-"the persistent search box at the top of the page. Koha interprets the "
-"searches as keyword searches."
-msgstr ""
-"館員與讀者最常見到是首頁上方的搜尋盒。在搜尋目錄時 Koha 把它視為鍵詞搜尋。"
-
-#: ../../source/searching.rst:190
-msgid "|image1037|"
-msgstr "|image1037|"
-
-#: ../../source/searching.rst:192
-msgid ""
-"To start a search, you enter a word or multiple words in the search box. "
-"When a single word is entered, a keyword search is performed. You can check "
-"this out by typing one word into the form and note the number of results "
-"located. Then, repeat the search with a minor change. In front of the search "
-"word, type 'kw=' followed by the same search term. The results will be "
-"identical."
-msgstr ""
-"首先，在搜尋盒鍵入一個或多個字。鍵入一個字時，就是鍵詞搜尋，看看搜尋結果的數"
-"量，再修改為 'kw='，其結果應該是一樣的。"
-
-#: ../../source/searching.rst:199
-msgid ""
-"When you have more than one word in the search box, Koha will still do a "
-"keyword search, but a bit differently. Each word will be searched on its "
-"own, then the Boolean connector 'and' will narrow your search to those items "
-"with all words contained in matching records."
-msgstr ""
-"鍵入多個字，仍是鍵詞搜尋，但稍有不同。每個字分別做鍵詞搜尋，再以布林邏輯的交"
-"集運算 'and' 縮小搜尋的結果。"
-
-#: ../../source/searching.rst:204
-msgid ""
-"Suppose you want to find material about how libraries are using mashups. "
-"You'll select the major words and enter them into the persistent search box."
-msgstr "假設我們想找混搭使用圖書館資源。先選取主要的字詞，再把它們鍵入搜尋盒。"
-
-#: ../../source/searching.rst:208
-msgid "|image1038|"
-msgstr "|image1038|"
-
-#: ../../source/searching.rst:210
-msgid "The response to this search is:"
-msgstr "此搜尋的回應是："
-
-#: ../../source/searching.rst:212
-msgid "|image1039|"
-msgstr "|image1039|"
-
-#: ../../source/searching.rst:214
-msgid ""
-"The order of the words does not affect the retrieval results, so you could "
-"also enter the search as \"mashups library\". The response to this search is "
-"results"
-msgstr "鍵詞的順序不影響搜尋的結果，所以也可鍵入 \"混搭圖書館\"。結果是"
-
-#: ../../source/searching.rst:218
-msgid "|image1040|"
-msgstr "|image1040|"
-
-#: ../../source/searching.rst:220
-msgid ""
-"Too many words in the search box will find very few matches, as the "
-"following example illustrates:"
-msgstr "在搜尋盒鍵入過多的字詞將得到較少的結果，如同下例："
-
-#: ../../source/searching.rst:223
-msgid "|image1041|"
-msgstr "|image1041|"
-
-#: ../../source/searching.rst:228
-msgid "Advanced Searching"
-msgstr "進階搜尋"
-
-#: ../../source/searching.rst:230
-msgid ""
-"When you can't find the most appropriate material with a general search, you "
-"can move to the Advanced Search page by clicking on the Search option on the "
-"persistent toolbar."
-msgstr ""
-"以標準搜尋盒找不到適當的資料時 ，試試線上公用目錄搜尋盒左下方的進階搜尋連結。"
-
-#: ../../source/searching.rst:234
-msgid "|image1042|"
-msgstr "|image1042|"
-
-#: ../../source/searching.rst:236
-msgid ""
-"The Advanced Search page offers many ways to limit the results of your "
-"search. You can search using the Boolean operators AND, OR, and NOT; limit "
-"by item type; limit by year and language; limit by subtypes audience, "
-"content, format, or additional content types; by location and by "
-"availability."
-msgstr ""
-"進階搜尋頁面提供多種篩選機制。可以用布林邏輯的運算元 AND、OR 與 NOT；篩選館藏"
-"類型；篩選出版年與語言；篩選預期讀者、內容、格式或其他內容類型；篩選館藏地與"
-"取得性。"
-
-#: ../../source/searching.rst:242
-msgid ""
-"The first limiting section on the Advanced Search page provides a quick and "
-"simple way to use the Boolean operators in your search. Note that this "
-"display depends on a system preference setting. This option can be found on "
-"the Administration > System Preferences > Searching page. The option called :"
-"ref:`expandedSearchOption` must be set to 'show' to see the following "
-"display."
-msgstr ""
-"進階搜尋的第一個區塊是布林邏輯運算元。該區塊的內容由系統偏好設定決定。此選項"
-"可在管理 > 系統偏好 > 搜尋頁看到。系統偏好 :ref:`expandedSearchOption` 必須設"
-"定為 '顯示' 才能順利運作。"
-
-#: ../../source/searching.rst:249
-msgid "|image1043|"
-msgstr "|image1043|"
-
-#: ../../source/searching.rst:251
-msgid ""
-"In this section you can choose among the many indexes by clicking on the "
-"arrow in the first box. The blank box that follows is where you enter your "
-"first search term or terms. On the second line, you can choose the Boolean "
-"operator you want to use in your search. The options are 'and', 'or', and "
-"'not'. Then, you would again choose the index to search, followed by the "
-"second term or terms. If you have more concepts you want to include in your "
-"search, you can click the [+] to add another line for your search."
-msgstr ""
-"在此區塊點選第一盒的箭頭可以選擇多種索引。在空白盒逐一鍵入鍵詞。第二列鍵入布"
-"林邏輯運算元。包括 'and'、'or' 與 'not'。再選擇搜尋的索引，以及鍵詞。不夠的"
-"話，還可以按 [+] 增加更多的搜尋選項。"
-
-#: ../../source/searching.rst:260
-msgid "A sample search is shown next, followed by its results:"
-msgstr "搜尋範例如下，以及其結果："
-
-#: ../../source/searching.rst:262
-msgid "|image1044|"
-msgstr "|image1044|"
-
-#: ../../source/searching.rst:264
-msgid "|image1045|"
-msgstr "|image1045|"
-
-#: ../../source/searching.rst:266
-msgid ""
-"When you use the Boolean operators to broaden or narrow a search, remember "
-"the action of each operator. The 'and' operator narrows the results you'll "
-"retrieve because the search will retrieve the records that include all your "
-"search terms. The 'or' operator expands the results because the search will "
-"look for occurrences of all of your search terms. The 'not' operator "
-"excludes records with the term that follows the operator."
-msgstr ""
-"布林邏輯運算元可以擴大或縮小搜尋的結果，每個運算都需要運算元。'and' 是交集縮"
-"小搜尋的結果。'or' 是聯集擴大搜尋結果。'not' 是差集搜尋不符合該字串的結果。"
-
-#: ../../source/searching.rst:274
-msgid ""
-"Note: If you leave this :ref:`expandedSearchOption` set to 'don't show', "
-"this is the display you will see:"
-msgstr ""
-"說明：若設定 :ref:`expandedSearchOption` 偏好為 '不顯示'，則顯示的畫面略有不"
-"同："
-
-#: ../../source/searching.rst:277
-msgid "|image1046|"
-msgstr "|image1046|"
-
-#: ../../source/searching.rst:279
-msgid ""
-"The Advanced Search page then shows the multiple kinds of limits that can be "
-"applied to your search results. Either check a box or select from the drop "
-"down menus to narrow your search. You will type the year, year range, or a "
-"'greater than (>)' or 'less than (<)' year."
-msgstr ""
-"進階搜尋頁面顯金示多個篩選的機制。從下拉選單勾選或不勾選就能夠縮小或擴大搜尋"
-"的範圍。可以鍵入年份、年份區間、或使用 '大於 (>)' 或 '小於(<)' 年份。"
-
-#: ../../source/searching.rst:284
-msgid "|image1047|"
-msgstr "|image1047|"
-
-#: ../../source/searching.rst:286
-msgid ""
-"Finally, you can choose how the results will be sorted. The pre-defined sort "
-"options are in the final area of the Advanced Search screen."
-msgstr ""
-"最後，選擇搜尋結果的排序方式。預設的排序選項在進階搜尋頁面最得一個區塊。"
-
-#: ../../source/searching.rst:289
-msgid "|image1048|"
-msgstr "|image1048|"
-
-#: ../../source/searching.rst:291
-msgid ""
-"The default sort is by relevance, although you can choose to sort by author, "
-"by title, by call number, by dates, or by popularity (which uses the "
-"information on total issues found in the items table). If you would prefer a "
-"different default sort, you can set :ref:`defaultSortField <defaultsortfield-"
-"&-defaultsortorder-label>` to one of the other choices in Administration > "
-"System Preferences > Searching."
-msgstr ""
-"預設的排序值是相關，還可以依照著者、題名、索書號、日期、熱門程度等方式排序(使"
-"用館藏表單找到的所有內容)。可以從 :ref:`defaultSortField <defaultsortfield-&-"
-"defaultsortorder-label>` 偏好裡，設定管理 &gt; 系統偏好 &gt; 搜尋裡的選項改變"
-"預設的排序值。"
-
-#: ../../source/searching.rst:301
-msgid "Item Searching"
+#: ../../source/searching.rst:960
+msgid "Item search"
 msgstr "館藏搜尋"
 
-#: ../../source/searching.rst:303
+#: ../../source/searching.rst:962
 msgid ""
 "If you are looking for specific items you can use the item search engine in "
 "the staff client to find them."
 msgstr "可用館員介面的館藏搜尋引擎尋找特定的館藏。"
 
-#: ../../source/searching.rst:306
-msgid "*Get there:* Search > Go to item search"
-msgstr "*到那裡：* 搜尋 > 進入館藏搜尋"
+#: ../../source/searching.rst:965
+msgid "*Get there:* Search > Item search"
+msgstr "*到那裡：* 搜尋 > 館藏搜尋"
 
-#: ../../source/searching.rst:308
+#: ../../source/searching.rst:967
+msgid "|image1447|"
+msgstr "|image1447|"
+
+#: ../../source/searching.rst:969
 msgid ""
-"At the top of the advanced search page in the staff client you will see a "
-"link to 'Go to item search'"
-msgstr "在館員介面的進階搜尋頁面您可看到 '至館藏搜尋' 連結"
+"You can also access the item search from the link 'Go to item search' at the "
+"top of the advanced search page in the staff client."
+msgstr "可從館員介面的進階搜尋頁面上方的 '進入館藏搜尋' 連結，執行它。"
 
-#: ../../source/searching.rst:311
+#: ../../source/searching.rst:972
 msgid "|image1313|"
 msgstr "|image1313|"
 
-#: ../../source/searching.rst:313
-msgid "Clicking that link will open up a item specific search engine."
-msgstr "勾選連結開啟館藏搜尋引擎。"
+#: ../../source/searching.rst:974
+msgid "Either of those links will open up a item specific search engine."
+msgstr "這些連結都可以開啟特定的搜尋引擎。"
 
-#: ../../source/searching.rst:315
+#: ../../source/searching.rst:976
 msgid "|image1314|"
 msgstr "|image1314|"
 
-#: ../../source/searching.rst:317
+#: ../../source/searching.rst:978
 msgid ""
 "Using the search form that is presented you can find a list of specific "
-"items that can be output to the screen or to a CSV file. If your results are "
-"printed to the screen you will have the option to narrow your search further "
-"using filters at the top."
+"items that can be output to the screen, to a CSV file or to a barcode file."
 msgstr ""
-"使用搜尋表單找到的指定館藏清單可以顯示在螢幕上或匯出為 CSV 格式檔案。可以使用"
-"上方的篩選單縮小搜尋結果以備列印。"
+"使用搜尋表單找到的指定館藏清單，可以顯示在螢幕、匯出為 CSV 格式檔案或匯出為條"
+"碼檔案。"
 
-#: ../../source/searching.rst:322
+#: ../../source/searching.rst:981
+msgid ""
+"You can add more search fields to this form by going to the :ref:`item "
+"search fields <item-search-fields-label>` section in the Administration "
+"module."
+msgstr ""
+"從管理模組的 :ref:`館藏搜尋欄位 <item-search-fields-label>` 區塊，可以新增搜"
+"尋欄位至此表單。"
+
+#: ../../source/searching.rst:984
+msgid ""
+"If your results are printed to the screen you will have the option to narrow "
+"your search further using filters at the top."
+msgstr "可以使用上方的篩選單縮小螢幕上的搜尋結果。"
+
+#: ../../source/searching.rst:987
 msgid "|image1315|"
 msgstr "|image1315|"
 
-#: ../../source/searching.rst:327
-msgid "Common Command Language Searching"
+#: ../../source/searching.rst:992
+msgid "Common command language searching"
 msgstr "通用指令語言搜尋"
 
-#: ../../source/searching.rst:329
+#: ../../source/searching.rst:994
 msgid ""
 "Koha uses the Common Command Language (CCL) (ISO 8777) as its internal "
 "search protocol. Searches initiated in the graphical interface use this "
@@ -587,11 +2007,7 @@ msgstr ""
 "的使用者及館員仍習慣使用命令的基本結構。本節文件說明 Koha 命令的基本結構，索"
 "引、運算元與限制在圖形介面裡，當成同一件事。"
 
-#: ../../source/searching.rst:344
-msgid "Indexes"
-msgstr "索引"
-
-#: ../../source/searching.rst:346
+#: ../../source/searching.rst:1011
 msgid ""
 "The CCL standard itself doesn't specify a particular set of qualifiers "
 "(indexes), but it does suggest a few short-hand notations such as 'ti', "
@@ -607,7 +2023,7 @@ msgstr ""
 "用-屬性。完整的 Z39.50 Bib-1 屬性參見 http://www.loc.gov/z3950/agency/defns/"
 "bib1.html。"
 
-#: ../../source/searching.rst:354
+#: ../../source/searching.rst:1019
 msgid ""
 "The standard Koha set of indexes is a fairly common example of MARC21 "
 "indexing rules. The indexes that are defined in Koha are indexes typically "
@@ -617,243 +2033,200 @@ msgstr ""
 "標準的 Koha 索引集就是 MARC21 索引規則。Koha 定義的索引與其他圖書館自動化系統"
 "無異。Z39.50Bib-1 Attribute 對應的索引如下："
 
-#: ../../source/searching.rst:360
+#: ../../source/searching.rst:1025
 msgid "Bib-1 Attribute"
 msgstr "Bib-1 屬性"
 
-#: ../../source/searching.rst:360
+#: ../../source/searching.rst:1025
 msgid "Qualifier (index)"
 msgstr "限義詞 (索引)"
 
-#: ../../source/searching.rst:362
+#: ../../source/searching.rst:1027
 msgid "Personal-name"
 msgstr "Personal-name"
 
-#: ../../source/searching.rst:362
+#: ../../source/searching.rst:1027
 msgid "pn"
 msgstr "pn"
 
-#: ../../source/searching.rst:364
+#: ../../source/searching.rst:1029
 msgid "Corporate-name"
 msgstr "Corporate-name"
 
-#: ../../source/searching.rst:364
+#: ../../source/searching.rst:1029
 msgid "cpn"
 msgstr "cpn"
 
-#: ../../source/searching.rst:366 ../../source/searching.rst:863
+#: ../../source/searching.rst:1031 ../../source/searching.rst:1533
 msgid "Conference-name"
 msgstr "Conference-name"
 
-#: ../../source/searching.rst:366
+#: ../../source/searching.rst:1031
 msgid "cfn"
 msgstr "cfn"
 
-#: ../../source/searching.rst:368 ../../source/searching.rst:831
-#: ../../source/searching.rst:957
-msgid "Title"
-msgstr "題名"
-
-#: ../../source/searching.rst:368
+#: ../../source/searching.rst:1033
 msgid "ti"
 msgstr "ti"
 
-#: ../../source/searching.rst:370
+#: ../../source/searching.rst:1035
 msgid "Title-series"
 msgstr "Title-series"
 
-#: ../../source/searching.rst:370
+#: ../../source/searching.rst:1035
 msgid "se"
 msgstr "se"
 
-#: ../../source/searching.rst:372
+#: ../../source/searching.rst:1037
 msgid "Title-uniform"
 msgstr "Title-uniform"
 
-#: ../../source/searching.rst:372
+#: ../../source/searching.rst:1037
 msgid "ut"
 msgstr "ut"
 
-#: ../../source/searching.rst:374
-msgid "ISBN"
-msgstr "ISBN"
-
-#: ../../source/searching.rst:374
+#: ../../source/searching.rst:1039
 msgid "nb"
 msgstr "nb"
 
-#: ../../source/searching.rst:376
-msgid "ISSN"
-msgstr "ISSN"
-
-#: ../../source/searching.rst:376
+#: ../../source/searching.rst:1041
 msgid "ns"
 msgstr "ns"
 
-#: ../../source/searching.rst:378
+#: ../../source/searching.rst:1043
 msgid "Local number"
 msgstr "本地編號"
 
-#: ../../source/searching.rst:378
+#: ../../source/searching.rst:1043
 msgid "sn"
 msgstr "sn"
 
-#: ../../source/searching.rst:380
+#: ../../source/searching.rst:1045
 msgid "Local-classification"
 msgstr "Local-classification"
 
-#: ../../source/searching.rst:380
+#: ../../source/searching.rst:1045
 msgid "lcn and callnum"
 msgstr "lcn and callnum"
 
-#: ../../source/searching.rst:382 ../../source/searching.rst:879
-#: ../../source/searching.rst:897 ../../source/searching.rst:901
-#: ../../source/searching.rst:905 ../../source/searching.rst:909
-msgid "Subject"
-msgstr "主題"
-
-#: ../../source/searching.rst:382
+#: ../../source/searching.rst:1047
 msgid "su, su-to, su-geo, su-ut"
 msgstr "su, su-to, su-geo, su-ut"
 
-#: ../../source/searching.rst:384
+#: ../../source/searching.rst:1049
 msgid "Pubdate"
 msgstr "Pubdate"
 
-#: ../../source/searching.rst:384
+#: ../../source/searching.rst:1049
 msgid "yr,pubdate"
 msgstr "yr,pubdate"
 
-#: ../../source/searching.rst:386
+#: ../../source/searching.rst:1051
 msgid "Date-of-Acquisition"
 msgstr "Date-of-Acquisition"
 
-#: ../../source/searching.rst:386
+#: ../../source/searching.rst:1051
 msgid "acqdate"
 msgstr "acqdate"
 
-#: ../../source/searching.rst:388
-msgid "Language"
-msgstr "語言"
-
-#: ../../source/searching.rst:388 ../../source/searching.rst:699
-msgid "ln"
-msgstr "ln"
-
-#: ../../source/searching.rst:390
+#: ../../source/searching.rst:1055
 msgid "Place-of-publication"
 msgstr "Place-of-publication"
 
-#: ../../source/searching.rst:390
-msgid "pl"
-msgstr "pl"
-
-#: ../../source/searching.rst:392
+#: ../../source/searching.rst:1057
 msgid "Abstract"
 msgstr "Abstract"
 
-#: ../../source/searching.rst:392
+#: ../../source/searching.rst:1057
 msgid "ab"
 msgstr "ab"
 
-#: ../../source/searching.rst:394
+#: ../../source/searching.rst:1059
 msgid "Notes"
 msgstr "說明"
 
-#: ../../source/searching.rst:394
+#: ../../source/searching.rst:1059
 msgid "nt"
 msgstr "nt"
 
-#: ../../source/searching.rst:396
+#: ../../source/searching.rst:1061
 msgid "Record-type"
 msgstr "Record-type"
 
-#: ../../source/searching.rst:396
+#: ../../source/searching.rst:1061
 msgid "rtype, mc-rtype, mus"
 msgstr "rtype, mc-rtype, mus"
 
-#: ../../source/searching.rst:398 ../../source/searching.rst:829
-msgid "Author"
-msgstr "著者"
-
-#: ../../source/searching.rst:398
+#: ../../source/searching.rst:1063
 msgid "au, aut"
 msgstr "au, aut"
 
-#: ../../source/searching.rst:400
+#: ../../source/searching.rst:1065
 msgid "Subject-person-name"
 msgstr "Subject-person-name"
 
-#: ../../source/searching.rst:400
+#: ../../source/searching.rst:1065
 msgid "su-na"
 msgstr "su-na"
 
-#: ../../source/searching.rst:402
+#: ../../source/searching.rst:1067
 msgid "Any (keyword)"
 msgstr "Any (keyword)"
 
-#: ../../source/searching.rst:402
+#: ../../source/searching.rst:1067
 msgid "kw"
 msgstr "kw"
 
-#: ../../source/searching.rst:404
-msgid "Publisher"
-msgstr "出版者"
-
-#: ../../source/searching.rst:404
+#: ../../source/searching.rst:1069
 msgid "pb"
 msgstr "pb"
 
-#: ../../source/searching.rst:406
+#: ../../source/searching.rst:1071
 msgid "Content-type"
 msgstr "Content-type"
 
-#: ../../source/searching.rst:406
-msgid "ctype"
-msgstr "ctype"
-
-#: ../../source/searching.rst:408 ../../source/searching.rst:725
-#: ../../source/searching.rst:729 ../../source/searching.rst:737
-#: ../../source/searching.rst:791 ../../source/searching.rst:801
-#: ../../source/searching.rst:815 ../../source/searching.rst:823
-#: ../../source/searching.rst:851 ../../source/searching.rst:859
-#: ../../source/searching.rst:869 ../../source/searching.rst:877
-#: ../../source/searching.rst:881 ../../source/searching.rst:885
-#: ../../source/searching.rst:889 ../../source/searching.rst:891
-#: ../../source/searching.rst:895 ../../source/searching.rst:899
-#: ../../source/searching.rst:903 ../../source/searching.rst:907
-#: ../../source/searching.rst:911 ../../source/searching.rst:933
-#: ../../source/searching.rst:941 ../../source/searching.rst:949
-#: ../../source/searching.rst:973 ../../source/searching.rst:981
-#: ../../source/searching.rst:987 ../../source/searching.rst:993
+#: ../../source/searching.rst:1073 ../../source/searching.rst:1395
+#: ../../source/searching.rst:1399 ../../source/searching.rst:1407
+#: ../../source/searching.rst:1461 ../../source/searching.rst:1471
+#: ../../source/searching.rst:1485 ../../source/searching.rst:1493
+#: ../../source/searching.rst:1521 ../../source/searching.rst:1529
+#: ../../source/searching.rst:1539 ../../source/searching.rst:1547
+#: ../../source/searching.rst:1551 ../../source/searching.rst:1555
+#: ../../source/searching.rst:1559 ../../source/searching.rst:1561
+#: ../../source/searching.rst:1565 ../../source/searching.rst:1569
+#: ../../source/searching.rst:1573 ../../source/searching.rst:1577
+#: ../../source/searching.rst:1581 ../../source/searching.rst:1603
+#: ../../source/searching.rst:1611 ../../source/searching.rst:1619
+#: ../../source/searching.rst:1643 ../../source/searching.rst:1651
+#: ../../source/searching.rst:1657 ../../source/searching.rst:1663
 msgid "Koha-Auth-Number"
 msgstr "Koha-Auth-Number"
 
-#: ../../source/searching.rst:408
+#: ../../source/searching.rst:1073
 msgid "an"
 msgstr "an"
 
-#: ../../source/searching.rst:410
+#: ../../source/searching.rst:1075
 msgid "Author-personal-bibliography"
 msgstr "Author-personal-bibliography"
 
-#: ../../source/searching.rst:410
+#: ../../source/searching.rst:1075
 msgid "aub"
 msgstr "aub"
 
-#: ../../source/searching.rst:412
+#: ../../source/searching.rst:1077
 msgid "Author-in-order"
 msgstr "Author-in-order"
 
-#: ../../source/searching.rst:412
+#: ../../source/searching.rst:1077
 msgid "auo"
 msgstr "auo"
 
-#: ../../source/searching.rst:415
+#: ../../source/searching.rst:1080
 msgid "Table: Attributes"
 msgstr "表單：屬性"
 
-#: ../../source/searching.rst:417
+#: ../../source/searching.rst:1082
 msgid ""
 "Refer to the :ref:`Koha Indexing Chart <koha-search-indexes-label>` for the "
 "MARC21 tags mapped to each Bib-1 Attribute and index combination."
@@ -861,71 +2234,71 @@ msgstr ""
 "參照至 :ref:`Koha 索引圖表 <koha-search-indexes-label`> 由 MARC21 欄號對映至"
 "每個 Bib-1 屬性與索引的組合。"
 
-#: ../../source/searching.rst:423
-msgid "Audience Examples"
+#: ../../source/searching.rst:1088
+msgid "Audience examples"
 msgstr "讀者範例"
 
-#: ../../source/searching.rst:425
+#: ../../source/searching.rst:1090
 msgid "aud:a Preschool"
 msgstr "aud:a 幼兒園"
 
-#: ../../source/searching.rst:427
+#: ../../source/searching.rst:1092
 msgid "aud:b Primary"
 msgstr "aud:b 小學"
 
-#: ../../source/searching.rst:429
+#: ../../source/searching.rst:1094
 msgid "aud:c Pre-Adolescent"
 msgstr "aud:c 青少年前期"
 
-#: ../../source/searching.rst:431
+#: ../../source/searching.rst:1096
 msgid "aud:d Adolescent"
 msgstr "aud:d 青少年"
 
-#: ../../source/searching.rst:433
+#: ../../source/searching.rst:1098
 msgid "aud:e Adult"
 msgstr "aud:e 成年人"
 
-#: ../../source/searching.rst:435
+#: ../../source/searching.rst:1100
 msgid "aud:f Specialized"
 msgstr "aud:f 特別"
 
-#: ../../source/searching.rst:437
+#: ../../source/searching.rst:1102
 msgid "aud:g General"
 msgstr "aud:g 一般"
 
-#: ../../source/searching.rst:439
+#: ../../source/searching.rst:1104
 msgid "aud:j Juvenile"
 msgstr "aud:j 少年"
 
-#: ../../source/searching.rst:444
-msgid "Contents Examples"
+#: ../../source/searching.rst:1109
+msgid "Contents examples"
 msgstr "內容範例"
 
-#: ../../source/searching.rst:446
+#: ../../source/searching.rst:1111
 msgid "fic:1 Fiction"
 msgstr "fic:1 小說"
 
-#: ../../source/searching.rst:448
+#: ../../source/searching.rst:1113
 msgid "fic:0 Non Fiction"
 msgstr "fic:0 非小說"
 
-#: ../../source/searching.rst:450
+#: ../../source/searching.rst:1115
 msgid "bio:b Biography"
 msgstr "bio:b 傳記"
 
-#: ../../source/searching.rst:452
+#: ../../source/searching.rst:1117
 msgid "mus:j Musical recording"
 msgstr "mus:j 音樂錄音"
 
-#: ../../source/searching.rst:454
+#: ../../source/searching.rst:1119
 msgid "mus:I Non musical record"
 msgstr "mus:I 非音樂記錄"
 
-#: ../../source/searching.rst:459
-msgid "Search Syntax"
+#: ../../source/searching.rst:1124
+msgid "Search syntax"
 msgstr "搜尋語法"
 
-#: ../../source/searching.rst:461
+#: ../../source/searching.rst:1126
 msgid ""
 "In the persistent search box, single words generally retrieve large sets. To "
 "narrow a search, you can use multiple words. Koha automatically uses the "
@@ -942,7 +2315,7 @@ msgstr ""
 "題名或主題，沒有明確的方法可以達成此結果。當然，圖書館使用者可以使用進階搜尋"
 "頁面；若會使用通用指令語言指令，能更精準的找到資訊。"
 
-#: ../../source/searching.rst:471
+#: ../../source/searching.rst:1136
 msgid ""
 "There is a specific order to the CCL search syntax. Although it can be used "
 "for simple searches, it is an especially effective way to perform complex "
@@ -954,27 +2327,27 @@ msgstr ""
 "CCL 搜尋語法有一定的順序。雖然也可用於基本搜尋，但更適用於 進階搜尋，全面控制"
 "搜尋的結果。首先鍵入索引代碼，然後是等號，再來是搜尋的詞彙，以下是幾個範例。"
 
-#: ../../source/searching.rst:478
+#: ../../source/searching.rst:1143
 msgid "ti=principles of accounting"
 msgstr "ti=principles of accounting"
 
-#: ../../source/searching.rst:480
+#: ../../source/searching.rst:1145
 msgid "au=brown joseph"
 msgstr "au=brown joseph"
 
-#: ../../source/searching.rst:482
+#: ../../source/searching.rst:1147
 msgid "su=poetry"
 msgstr "su=poetry"
 
-#: ../../source/searching.rst:484
+#: ../../source/searching.rst:1149
 msgid "su-na=Shakespeare"
 msgstr "su-na=Shakespeare"
 
-#: ../../source/searching.rst:486
+#: ../../source/searching.rst:1151
 msgid "kw=marlin"
 msgstr "kw=marlin"
 
-#: ../../source/searching.rst:488
+#: ../../source/searching.rst:1153
 msgid ""
 "You can refine your search by combining search terms with Boolean operators "
 "'and', 'or', or 'not'. Following are examples of searches using Boolean "
@@ -983,25 +2356,25 @@ msgstr ""
 "以布林邏輯的交集 'and'、聯集 'or' 或差集 'not' 運算元，組合若干搜尋詞彙，篩選"
 "搜尋的結果。以下是使用布林邏輯運算元範例。"
 
-#: ../../source/searching.rst:492
+#: ../../source/searching.rst:1157
 msgid "ti=principles of accounting and au=brown joseph"
 msgstr "ti=principles of accounting and au=brown joseph"
 
-#: ../../source/searching.rst:494
+#: ../../source/searching.rst:1159
 msgid "su=poetry not su-na=Shakespeare"
 msgstr "su=poetry not su-na=Shakespeare"
 
-#: ../../source/searching.rst:496
+#: ../../source/searching.rst:1161
 msgid "kw=communication and su=debate"
 msgstr "kw=communication and su=debate"
 
-#: ../../source/searching.rst:498
+#: ../../source/searching.rst:1163
 msgid ""
 "You can also choose to search for things that start with a character or "
 "series of characters"
 msgstr "可以選擇搜尋開頭的字元或若字串"
 
-#: ../../source/searching.rst:501
+#: ../../source/searching.rst:1166
 msgid ""
 "ti,first-in-subfield=C (will show you all titles that start with the letter "
 "'C')"
@@ -1009,44 +2382,44 @@ msgstr ""
 "ti,first-in-subfield=C (will show you all titles that start with the letter "
 "'C')"
 
-#: ../../source/searching.rst:504
+#: ../../source/searching.rst:1169
 msgid ""
 "Other string location searches can be performed with the following keywords:"
 msgstr "以下的鍵詞可搜尋其他位置的內容："
 
-#: ../../source/searching.rst:507
+#: ../../source/searching.rst:1172
 msgid "rtrn : right truncation"
 msgstr "rtrn : 右方截切"
 
-#: ../../source/searching.rst:509
+#: ../../source/searching.rst:1174
 msgid "ltrn : left truncation"
 msgstr "ltrn : 左方截切"
 
-#: ../../source/searching.rst:511
+#: ../../source/searching.rst:1176
 msgid "lrtrn : left and right truncation"
 msgstr "lrtrn : 左右切截"
 
-#: ../../source/searching.rst:513
+#: ../../source/searching.rst:1178
 msgid "st-date : type date"
 msgstr "st-date : 鍵入日期"
 
-#: ../../source/searching.rst:515
+#: ../../source/searching.rst:1180
 msgid "st-numeric : type number (integer)"
 msgstr "st-numeric : 鍵入數字 (整數)"
 
-#: ../../source/searching.rst:517
+#: ../../source/searching.rst:1182
 msgid "ext : exact search on whole subfield (does not work with icu)"
 msgstr "例如：正確搜尋整個分欄 (不包括 icu)"
 
-#: ../../source/searching.rst:519
+#: ../../source/searching.rst:1184
 msgid "phr : search on phrase anywhere in the subfield"
 msgstr "phr : 搜尋分欄的任何地方"
 
-#: ../../source/searching.rst:521
+#: ../../source/searching.rst:1186
 msgid "startswithnt : subfield starts with"
 msgstr "startswithnt : 分欄的起始"
 
-#: ../../source/searching.rst:523
+#: ../../source/searching.rst:1188
 msgid ""
 "Using specific indexes and Boolean operators are not the only way a search "
 "can be refined. You can also refine your search as a phrase when looking for "
@@ -1056,7 +2429,7 @@ msgstr ""
 "特定的索引與布林邏輯運算元，祗是達成進階搜尋的方法之一。還可以把搜尋詞彙定義"
 "為字串，直接搜尋題名、著者或主題。它的語法是 *index,phr=search words*。"
 
-#: ../../source/searching.rst:528
+#: ../../source/searching.rst:1193
 msgid ""
 "To illustrate the results of various search types, a search was done for the "
 "words 'supreme court'. The results illustrate that the search index and the "
@@ -1068,43 +2441,43 @@ msgstr ""
 "字順序對搜尋結果有不同程度的影響。在此例中祗解釋搜尋結果數與搜尋本身。此搜尋"
 "內容以單引號納入。"
 
-#: ../../source/searching.rst:534
+#: ../../source/searching.rst:1199
 msgid "|image1049|"
 msgstr "|image1049|"
 
-#: ../../source/searching.rst:536
+#: ../../source/searching.rst:1201
 msgid "|image1050|"
 msgstr "|image1050|"
 
-#: ../../source/searching.rst:538
+#: ../../source/searching.rst:1203
 msgid "|image1051|"
 msgstr "|image1051|"
 
-#: ../../source/searching.rst:540
+#: ../../source/searching.rst:1205
 msgid "|image1052|"
 msgstr "|image1052|"
 
-#: ../../source/searching.rst:542
+#: ../../source/searching.rst:1207
 msgid "|image1053|"
 msgstr "|image1053|"
 
-#: ../../source/searching.rst:544
+#: ../../source/searching.rst:1209
 msgid "|image1054|"
 msgstr "|image1054|"
 
-#: ../../source/searching.rst:546
+#: ../../source/searching.rst:1211
 msgid "|image1055|"
 msgstr "|image1055|"
 
-#: ../../source/searching.rst:548
+#: ../../source/searching.rst:1213
 msgid "|image1056|"
 msgstr "|image1056|"
 
-#: ../../source/searching.rst:550
+#: ../../source/searching.rst:1215
 msgid "|image1057|"
 msgstr "|image1057|"
 
-#: ../../source/searching.rst:552
+#: ../../source/searching.rst:1217
 msgid ""
 "You can also choose to use limiters in your search query. Some common "
 "limiters include dates, languages, record types, and item types. In the "
@@ -1116,15 +2489,15 @@ msgstr ""
 "階搜尋裡，您可按日期盒限制搜尋的範圍。同樣的限制也可以語法方式在以下的範例中"
 "納入 CCL。所有的"
 
-#: ../../source/searching.rst:558
+#: ../../source/searching.rst:1223
 msgid "*By Date: su=supreme court and yr,st-numeric=>2000*"
 msgstr "*按日期：su=supreme court and yr,st-numeric=>2000*"
 
-#: ../../source/searching.rst:560
+#: ../../source/searching.rst:1225
 msgid "|image1058|"
 msgstr "|image1058|"
 
-#: ../../source/searching.rst:562
+#: ../../source/searching.rst:1227
 msgid ""
 "When you limit by date, you can use the '>' (greater than), '<' (less than), "
 "'=' (equal), or 'yyyy-yyyy' (range) symbols."
@@ -1132,15 +2505,15 @@ msgstr ""
 "以時間限制時，可以使用 '&gt;' (大於)、'&lt;' (小於)、'=' (等於)、或 'yyyy-"
 "yyyy' (範圍) 等符號。"
 
-#: ../../source/searching.rst:565
+#: ../../source/searching.rst:1230
 msgid "*By Item Type: su=nursing and itype:BK*"
 msgstr "*按館藏類型：su=nursing and itype:BK*"
 
-#: ../../source/searching.rst:567
+#: ../../source/searching.rst:1232
 msgid "|image1059|"
 msgstr "|image1059|"
 
-#: ../../source/searching.rst:569
+#: ../../source/searching.rst:1234
 msgid ""
 "Each library will have a different set of item types defined in their "
 "circulation configuration. When you set up item types, you define a code and "
@@ -1156,101 +2529,101 @@ msgstr ""
 "x' 型式出現，'x' 即為代碼。Koha 預設的館藏類型祗供參考，應該編輯它以反應真實"
 "的館藏，所以您的館藏限制應不同於初始的設定。初始的館藏類型限制詞如下。"
 
-#: ../../source/searching.rst:578
+#: ../../source/searching.rst:1243
 msgid "itype:BKS Books, Booklets, Workbooks"
 msgstr "itype:BKS 圖書、小冊子、練習簿"
 
-#: ../../source/searching.rst:580
+#: ../../source/searching.rst:1245
 msgid "itype:SR Audio Cassettes, CDs"
 msgstr "itype:SR 音樂卡帶、音樂 CD"
 
-#: ../../source/searching.rst:582
+#: ../../source/searching.rst:1247
 msgid "itype:IR Binders"
 msgstr "itype:IR 圓圈裝"
 
-#: ../../source/searching.rst:584
+#: ../../source/searching.rst:1249
 msgid "itype:CF CD-ROMs, DVD-ROMs, General Online Resources"
 msgstr "itype:CF CD-ROMs、DVD-ROMs、一般線上資源"
 
-#: ../../source/searching.rst:586
+#: ../../source/searching.rst:1251
 msgid "itype:VR DVDs, VHS"
 msgstr "itype:VR DVDs、VHS"
 
-#: ../../source/searching.rst:588
+#: ../../source/searching.rst:1253
 msgid "itype:KT Kit"
-msgstr "itype:KT 多媒體組件"
+msgstr "itype:KT 特殊教學資料"
 
-#: ../../source/searching.rst:590
+#: ../../source/searching.rst:1255
 msgid "itype:AR Models"
 msgstr "itype:AR 模型"
 
-#: ../../source/searching.rst:592
+#: ../../source/searching.rst:1257
 msgid "itype:SER Serials"
 msgstr "itype:SER 連續性出版品"
 
-#: ../../source/searching.rst:594
+#: ../../source/searching.rst:1259
 msgid "*By format: su=supreme court not l-format:sr*"
 msgstr "*按格式：su=supreme court not l-format:sr*"
 
-#: ../../source/searching.rst:596
+#: ../../source/searching.rst:1261
 msgid "|image1060|"
 msgstr "|image1060|"
 
-#: ../../source/searching.rst:598
+#: ../../source/searching.rst:1263
 msgid ""
 "The format limiters are derived from a combination of LDR, 006 and 007 "
 "positions. The formats that are currently defined are the following."
 msgstr "格式限制源自於 LDR、006 與 007 位置的內容。這些格式定義如下。"
 
-#: ../../source/searching.rst:601
+#: ../../source/searching.rst:1266
 msgid "l-format:ta Regular print"
 msgstr "l-format:ta 正常列印"
 
-#: ../../source/searching.rst:603
+#: ../../source/searching.rst:1268
 msgid "l-format:tb Large print"
 msgstr "l-format:tb 大字本"
 
-#: ../../source/searching.rst:605
+#: ../../source/searching.rst:1270
 msgid "l-format:fk Braille"
 msgstr "l-format:fk 點字"
 
-#: ../../source/searching.rst:607
+#: ../../source/searching.rst:1272
 msgid "l-format:sd CD audio"
 msgstr "l-format:sd 音樂光碟"
 
-#: ../../source/searching.rst:609
+#: ../../source/searching.rst:1274
 msgid "l-format:ss Cassette recording"
 msgstr "l-format:ss 卡式錄音"
 
-#: ../../source/searching.rst:611
+#: ../../source/searching.rst:1276
 msgid "l-format:vf VHS tape"
 msgstr "l-format:vf VHS 錄影帶"
 
-#: ../../source/searching.rst:613
+#: ../../source/searching.rst:1278
 msgid "l-format:vd DVD video"
 msgstr "l-format:vd DVD 錄影"
 
-#: ../../source/searching.rst:615
+#: ../../source/searching.rst:1280
 msgid "l-format:co CD software"
 msgstr "l-format:co CD 軟體"
 
-#: ../../source/searching.rst:617
+#: ../../source/searching.rst:1282
 msgid "l-format:cr Website"
 msgstr "l-format:cr 網站"
 
-#: ../../source/searching.rst:619
+#: ../../source/searching.rst:1284
 msgid "*By content type: su=supreme court not ctype:l*"
 msgstr "*按內容類型：su=supreme court not ctype:l*"
 
-#: ../../source/searching.rst:621
+#: ../../source/searching.rst:1286
 msgid "|image1061|"
 msgstr "|image1061|"
 
-#: ../../source/searching.rst:623
+#: ../../source/searching.rst:1288
 msgid "The content types are taken from the 008 MARC tag, positions 24-27."
 msgstr "內容類型取自 MARC 欄位 008 的位址 24-27。"
 
-#: ../../source/searching.rst:625
+#: ../../source/searching.rst:1290
 msgid ""
 "There are two other limiter types that are not described in this document. "
 "They are: Audience and Content. The only difference in the syntax of the CCL "
@@ -1260,11 +2633,15 @@ msgstr ""
 "兩種限制類型不在本文件的範圍內。即讀者與內容。在 CCL 語法的不同祗在實際的限制"
 "詞。在此重置僅供您需要時使用。"
 
-#: ../../source/searching.rst:633
-msgid "Koha Search Indexes"
+#: ../../source/searching.rst:1298
+msgid "Koha search indexes"
 msgstr "Koha 搜尋索引"
 
-#: ../../source/searching.rst:635
+#: ../../source/searching.rst:1301
+msgid "Zebra"
+msgstr "Zebra"
+
+#: ../../source/searching.rst:1303
 msgid ""
 "By default, not all fields are indexed in the Zebra search engine, but many "
 "are. Below are the MARC21 fields that are indexed in Zebra."
@@ -1272,59 +2649,61 @@ msgstr ""
 "預設，Zebra 搜尋引擎並未索引全部欄位，祗索引大部份。以下是被 Zebra 索引的 "
 "MARC21 欄位。"
 
-#: ../../source/searching.rst:639
+#: ../../source/searching.rst:1307
 msgid "Field"
 msgstr "欄位"
 
-#: ../../source/searching.rst:639
+#: ../../source/searching.rst:1307
 msgid "Description"
 msgstr "說明"
 
-#: ../../source/searching.rst:641
+#: ../../source/searching.rst:1309
 msgid "Leader/06"
 msgstr "記錄標示/06"
 
-#: ../../source/searching.rst:641
+#: ../../source/searching.rst:1309
 msgid "Record-type, rtype"
 msgstr "記錄類型，rtype"
 
-#: ../../source/searching.rst:643
+#: ../../source/searching.rst:1311
 msgid "Leader/07"
 msgstr "記錄標示/07"
 
-#: ../../source/searching.rst:643
+#: ../../source/searching.rst:1311
 msgid "Bib-level"
 msgstr "Bib-level"
 
-#: ../../source/searching.rst:645
+#: ../../source/searching.rst:1313
 msgid "Leader/06-07"
 msgstr "記錄標示/06-07"
 
-#: ../../source/searching.rst:645 ../../source/searching.rst:827
+#: ../../source/searching.rst:1313 ../../source/searching.rst:1497
 msgid "Material-type"
 msgstr "Material-type"
 
-#: ../../source/searching.rst:647
+#: ../../source/searching.rst:1315 ../../source/searching.rst:1893
+#: ../../source/searching.rst:2520 ../../source/searching.rst:2818
+#: ../../source/searching.rst:2971
 msgid "001"
 msgstr "001"
 
-#: ../../source/searching.rst:647
+#: ../../source/searching.rst:1315
 msgid "Control-number"
 msgstr "Control-number"
 
-#: ../../source/searching.rst:649
+#: ../../source/searching.rst:1317 ../../source/searching.rst:1927
 msgid "005"
 msgstr "005"
 
-#: ../../source/searching.rst:649
+#: ../../source/searching.rst:1317
 msgid "Date/time-last-modified, dtlm, date-time-last-modified"
 msgstr "日期/時間-最後修正，dtlm，日期-時間-最後修正"
 
-#: ../../source/searching.rst:651
+#: ../../source/searching.rst:1319 ../../source/searching.rst:2129
 msgid "007"
 msgstr "007"
 
-#: ../../source/searching.rst:651
+#: ../../source/searching.rst:1319
 msgid ""
 "Microform-generation:n:range(data,11,1), Material-type,ff7-00:w:"
 "range(data,0,1), ff7-01:w:range(data,1,1), ff7-02:w:range(data,2,1), "
@@ -1334,11 +2713,11 @@ msgstr ""
 "range(data,0,1), ff7-01:w:range(data,1,1), ff7-02:w:range(data,2,1), "
 "ff7-01-02:w:range(data,0,2)"
 
-#: ../../source/searching.rst:653
+#: ../../source/searching.rst:1321
 msgid "008"
 msgstr "008"
 
-#: ../../source/searching.rst:653
+#: ../../source/searching.rst:1321
 msgid ""
 "date-entered-on-file:n:range(data,0,5), date-entered-on-file:s:"
 "range(data,0,5), pubdate:w:range(data,7,4), pubdate:n:range(data,7,4), "
@@ -1354,23 +2733,27 @@ msgstr ""
 "lf:w:range(data,33,1), bio:w:range(data,34,1), ln:n:range(data,35,3), ctype:"
 "w:range(data,24,4), Record-source:w:range(data,39,0)"
 
-#: ../../source/searching.rst:655
+#: ../../source/searching.rst:1323 ../../source/searching.rst:1969
+#: ../../source/searching.rst:2103
 msgid "010"
 msgstr "010"
 
-#: ../../source/searching.rst:655 ../../source/searching.rst:657
+#: ../../source/searching.rst:1323 ../../source/searching.rst:1325
 msgid "LC-card-number, Identifier-standard"
 msgstr "LC-card-number, Identifier-standard"
 
-#: ../../source/searching.rst:657
+#: ../../source/searching.rst:1325 ../../source/searching.rst:1971
+#: ../../source/searching.rst:2105
 msgid "011"
 msgstr "011"
 
-#: ../../source/searching.rst:659
+#: ../../source/searching.rst:1327 ../../source/searching.rst:1847
+#: ../../source/searching.rst:1855 ../../source/searching.rst:1973
+#: ../../source/searching.rst:2223 ../../source/searching.rst:2231
 msgid "015"
 msgstr "015"
 
-#: ../../source/searching.rst:659
+#: ../../source/searching.rst:1327
 msgid ""
 "BNB-card-number, BGF-number, Number-db, Number-natl-biblio, Identifier-"
 "standard"
@@ -1378,225 +2761,235 @@ msgstr ""
 "BNB-card-number, BGF-number, Number-db, Number-natl-biblio, Identifier-"
 "standard"
 
-#: ../../source/searching.rst:661
+#: ../../source/searching.rst:1329 ../../source/searching.rst:1975
+#: ../../source/searching.rst:2227
 msgid "017"
 msgstr "017"
 
-#: ../../source/searching.rst:661
+#: ../../source/searching.rst:1329
 msgid "Number-legal-deposit, Identifier-standard"
 msgstr "Number-legal-deposit, Identifier-standard"
 
-#: ../../source/searching.rst:663
+#: ../../source/searching.rst:1331 ../../source/searching.rst:1977
 msgid "018"
 msgstr "018"
 
-#: ../../source/searching.rst:663 ../../source/searching.rst:667
-#: ../../source/searching.rst:671 ../../source/searching.rst:673
-#: ../../source/searching.rst:677 ../../source/searching.rst:679
+#: ../../source/searching.rst:1331 ../../source/searching.rst:1335
+#: ../../source/searching.rst:1339 ../../source/searching.rst:1341
+#: ../../source/searching.rst:1345 ../../source/searching.rst:1347
 msgid "Identifier-standard"
 msgstr "Identifier-standard"
 
-#: ../../source/searching.rst:665
+#: ../../source/searching.rst:1333 ../../source/searching.rst:1979
+#: ../../source/searching.rst:1993
 msgid "020$a"
 msgstr "020$a"
 
-#: ../../source/searching.rst:665
+#: ../../source/searching.rst:1333
 msgid "ISBN:w, Identifier-standard:w"
 msgstr "ISBN:w, Identifier-standard:w"
 
-#: ../../source/searching.rst:667
+#: ../../source/searching.rst:1335
 msgid "020"
 msgstr "020"
 
-#: ../../source/searching.rst:669
+#: ../../source/searching.rst:1337 ../../source/searching.rst:1981
+#: ../../source/searching.rst:1995
 msgid "022$a"
 msgstr "022$a"
 
-#: ../../source/searching.rst:669
+#: ../../source/searching.rst:1337
 msgid "ISSN:w, Identifier-standard:w"
 msgstr "ISSN:w, Identifier-standard:w"
 
-#: ../../source/searching.rst:671
+#: ../../source/searching.rst:1339
 msgid "022"
 msgstr "022"
 
-#: ../../source/searching.rst:673
+#: ../../source/searching.rst:1341
 msgid "023"
 msgstr "023"
 
-#: ../../source/searching.rst:675
+#: ../../source/searching.rst:1343 ../../source/searching.rst:1965
 msgid "024$a"
 msgstr "024$a"
 
-#: ../../source/searching.rst:675
+#: ../../source/searching.rst:1343
 msgid "Identifier-other"
 msgstr "Identifier-other"
 
-#: ../../source/searching.rst:677
+#: ../../source/searching.rst:1345
 msgid "024"
 msgstr "024"
 
-#: ../../source/searching.rst:679
+#: ../../source/searching.rst:1347
 msgid "025"
 msgstr "025"
 
-#: ../../source/searching.rst:681
+#: ../../source/searching.rst:1349 ../../source/searching.rst:2301
 msgid "027"
 msgstr "027"
 
-#: ../../source/searching.rst:681
+#: ../../source/searching.rst:1349
 msgid "Report-number, Identifier-standard"
 msgstr "Report-number, Identifier-standard"
 
-#: ../../source/searching.rst:683
+#: ../../source/searching.rst:1351 ../../source/searching.rst:1967
 msgid "028"
 msgstr "028"
 
-#: ../../source/searching.rst:683
+#: ../../source/searching.rst:1351
 msgid "Number-music-publisher, Identifier-standard"
 msgstr "Number-music-publisher, Identifier-standard"
 
-#: ../../source/searching.rst:685
+#: ../../source/searching.rst:1353 ../../source/searching.rst:1881
 msgid "030"
 msgstr "030"
 
-#: ../../source/searching.rst:685
+#: ../../source/searching.rst:1353
 msgid "CODEN, Identifier-standard"
 msgstr "CODEN, Identifier-standard"
 
-#: ../../source/searching.rst:687
+#: ../../source/searching.rst:1355 ../../source/searching.rst:2127
 msgid "034"
 msgstr "034"
 
-#: ../../source/searching.rst:687
+#: ../../source/searching.rst:1355
 msgid "Map-scale"
 msgstr "Map-scale"
 
-#: ../../source/searching.rst:689
+#: ../../source/searching.rst:1357 ../../source/searching.rst:2235
+msgid "035"
+msgstr "035"
+
+#: ../../source/searching.rst:1357
+msgid "Other-control-number"
+msgstr "Other-control-number"
+
+#: ../../source/searching.rst:1359 ../../source/searching.rst:2311
 msgid "037"
 msgstr "037"
 
-#: ../../source/searching.rst:689
+#: ../../source/searching.rst:1359
 msgid "Identifier-standard, Stock-number"
 msgstr "Identifier-standard, Stock-number"
 
-#: ../../source/searching.rst:691
+#: ../../source/searching.rst:1361 ../../source/searching.rst:1877
 msgid "040"
 msgstr "040"
 
-#: ../../source/searching.rst:691
+#: ../../source/searching.rst:1361
 msgid "Code-institution, Record-source"
 msgstr "Code-institution, Record-source"
 
-#: ../../source/searching.rst:693
+#: ../../source/searching.rst:1363 ../../source/searching.rst:2115
 msgid "041$a"
 msgstr "041$a"
 
-#: ../../source/searching.rst:693
+#: ../../source/searching.rst:1363 ../../source/searching.rst:2115
 msgid "ln-audio"
 msgstr "ln-audio"
 
-#: ../../source/searching.rst:695
+#: ../../source/searching.rst:1365 ../../source/searching.rst:2099
 msgid "041$h"
 msgstr "041$h"
 
-#: ../../source/searching.rst:695
-msgid "language-original"
-msgstr "原文"
-
-#: ../../source/searching.rst:697
+#: ../../source/searching.rst:1367 ../../source/searching.rst:2117
 msgid "041$j"
 msgstr "041$j"
 
-#: ../../source/searching.rst:697
+#: ../../source/searching.rst:1367 ../../source/searching.rst:2117
 msgid "ln-subtitle"
 msgstr "在副書名"
 
-#: ../../source/searching.rst:699
+#: ../../source/searching.rst:1369
 msgid "041"
 msgstr "041"
 
-#: ../../source/searching.rst:701
+#: ../../source/searching.rst:1371 ../../source/searching.rst:1875
 msgid "043"
 msgstr "043"
 
-#: ../../source/searching.rst:701
+#: ../../source/searching.rst:1371
 msgid "Code-geographic"
 msgstr "Code-geographic"
 
-#: ../../source/searching.rst:703
+#: ../../source/searching.rst:1373 ../../source/searching.rst:2101
 msgid "050$b"
 msgstr "050$b"
 
-#: ../../source/searching.rst:703 ../../source/searching.rst:705
+#: ../../source/searching.rst:1373 ../../source/searching.rst:1375
 msgid "LC-call-number:w, LC-call-number:p, LC-call-number:s"
 msgstr "LC-call-number:w, LC-call-number:p, LC-call-number:s"
 
-#: ../../source/searching.rst:705
+#: ../../source/searching.rst:1375
 msgid "050"
 msgstr "050"
 
-#: ../../source/searching.rst:707
+#: ../../source/searching.rst:1377 ../../source/searching.rst:1955
 msgid "052"
 msgstr "052"
 
-#: ../../source/searching.rst:707
+#: ../../source/searching.rst:1377
 msgid "Geographic-class"
 msgstr "Geographic-class"
 
-#: ../../source/searching.rst:709
+#: ../../source/searching.rst:1379 ../../source/searching.rst:2209
 msgid "060"
 msgstr "060"
 
-#: ../../source/searching.rst:709
+#: ../../source/searching.rst:1379
 msgid "NLM-call-number"
 msgstr "NLM-call-number"
 
-#: ../../source/searching.rst:711
+#: ../../source/searching.rst:1381 ../../source/searching.rst:2147
 msgid "070"
 msgstr "070"
 
-#: ../../source/searching.rst:711
+#: ../../source/searching.rst:1381
 msgid "NAL-call-number"
 msgstr "NAL-call-number"
 
-#: ../../source/searching.rst:713
+#: ../../source/searching.rst:1383 ../../source/searching.rst:2449
 msgid "080"
 msgstr "080"
 
-#: ../../source/searching.rst:713
+#: ../../source/searching.rst:1383
 msgid "UDC-classification"
 msgstr "UDC-classification"
 
-#: ../../source/searching.rst:715
+#: ../../source/searching.rst:1385 ../../source/searching.rst:1933
 msgid "082"
 msgstr "082"
 
-#: ../../source/searching.rst:715
+#: ../../source/searching.rst:1385
 msgid "Dewey-classification:w, Dewey-classification:s"
 msgstr "Dewey-classification:w, Dewey-classification:s"
 
-#: ../../source/searching.rst:717
+#: ../../source/searching.rst:1387 ../../source/searching.rst:2225
 msgid "086"
 msgstr "086"
 
-#: ../../source/searching.rst:717
+#: ../../source/searching.rst:1387
 msgid "Number-govt-pub"
 msgstr "Number-govt-pub"
 
-#: ../../source/searching.rst:719
+#: ../../source/searching.rst:1389 ../../source/searching.rst:1909
+#: ../../source/searching.rst:2005
 msgid "100$9"
 msgstr "100$9"
 
-#: ../../source/searching.rst:719 ../../source/searching.rst:767
+#: ../../source/searching.rst:1389 ../../source/searching.rst:1437
 msgid "Cross-Reference:w, Koha-Auth-Number"
 msgstr "Cross-Reference:w, Koha-Auth-Number"
 
-#: ../../source/searching.rst:721
+#: ../../source/searching.rst:1391 ../../source/searching.rst:1789
+#: ../../source/searching.rst:1819 ../../source/searching.rst:1937
+#: ../../source/searching.rst:2712
 msgid "100$a"
 msgstr "100$a"
 
-#: ../../source/searching.rst:721
+#: ../../source/searching.rst:1391
 msgid ""
 "Author,Author:p, Author:s, Editor, Author-personal-bibliography, Author-"
 "personal-bibliography:p, Author-personal-bibliography:s"
@@ -1604,11 +2997,13 @@ msgstr ""
 "Author,Author:p, Author:s, Editor, Author-personal-bibliography, Author-"
 "personal-bibliography:p, Author-personal-bibliography:s"
 
-#: ../../source/searching.rst:723
+#: ../../source/searching.rst:1393 ../../source/searching.rst:1811
+#: ../../source/searching.rst:1821 ../../source/searching.rst:2149
+#: ../../source/searching.rst:2175 ../../source/searching.rst:2237
 msgid "100"
 msgstr "100"
 
-#: ../../source/searching.rst:723
+#: ../../source/searching.rst:1393
 msgid ""
 "Author, Author-title, Author-name-personal, Name, Name-and-title, Personal-"
 "name"
@@ -1616,15 +3011,17 @@ msgstr ""
 "Author, Author-title, Author-name-personal, Name, Name-and-title, Personal-"
 "name"
 
-#: ../../source/searching.rst:725
+#: ../../source/searching.rst:1395 ../../source/searching.rst:2007
 msgid "110$9"
 msgstr "110$9"
 
-#: ../../source/searching.rst:727
+#: ../../source/searching.rst:1397 ../../source/searching.rst:1801
+#: ../../source/searching.rst:1823 ../../source/searching.rst:1899
+#: ../../source/searching.rst:2151 ../../source/searching.rst:2177
 msgid "110"
 msgstr "110"
 
-#: ../../source/searching.rst:727
+#: ../../source/searching.rst:1397
 msgid ""
 "Author, Author-title, Author-name-corporate, Name, Name-and-title, Corporate-"
 "name"
@@ -1632,15 +3029,17 @@ msgstr ""
 "Author, Author-title, Author-name-corporate, Name, Name-and-title, Corporate-"
 "name"
 
-#: ../../source/searching.rst:729
+#: ../../source/searching.rst:1399 ../../source/searching.rst:2009
 msgid "111$9"
 msgstr "111$9"
 
-#: ../../source/searching.rst:731
+#: ../../source/searching.rst:1401 ../../source/searching.rst:1803
+#: ../../source/searching.rst:1825 ../../source/searching.rst:1883
+#: ../../source/searching.rst:2153 ../../source/searching.rst:2179
 msgid "111"
 msgstr "111"
 
-#: ../../source/searching.rst:731
+#: ../../source/searching.rst:1401
 msgid ""
 "Author, Author-title, Author-name-corporate, Name, Name-and-title, "
 "Conference-name"
@@ -1648,587 +3047,623 @@ msgstr ""
 "Author, Author-title, Author-name-corporate, Name, Name-and-title, "
 "Conference-name"
 
-#: ../../source/searching.rst:733
+#: ../../source/searching.rst:1403 ../../source/searching.rst:2353
 msgid "130$n"
 msgstr "130$n"
 
-#: ../../source/searching.rst:733 ../../source/searching.rst:753
-#: ../../source/searching.rst:757 ../../source/searching.rst:873
-#: ../../source/searching.rst:919 ../../source/searching.rst:945
+#: ../../source/searching.rst:1403 ../../source/searching.rst:1423
+#: ../../source/searching.rst:1427 ../../source/searching.rst:1543
+#: ../../source/searching.rst:1589 ../../source/searching.rst:1615
 msgid "Thematic-number"
 msgstr "Thematic-number"
 
-#: ../../source/searching.rst:735
+#: ../../source/searching.rst:1405 ../../source/searching.rst:2135
 msgid "130$r"
 msgstr "130$r"
 
-#: ../../source/searching.rst:735 ../../source/searching.rst:751
-#: ../../source/searching.rst:759 ../../source/searching.rst:875
-#: ../../source/searching.rst:921 ../../source/searching.rst:947
+#: ../../source/searching.rst:1405 ../../source/searching.rst:1421
+#: ../../source/searching.rst:1429 ../../source/searching.rst:1545
+#: ../../source/searching.rst:1591 ../../source/searching.rst:1617
 msgid "Music-key"
 msgstr "Music-key"
 
-#: ../../source/searching.rst:737
+#: ../../source/searching.rst:1407 ../../source/searching.rst:2011
 msgid "130$9"
 msgstr "130$9"
 
-#: ../../source/searching.rst:739
+#: ../../source/searching.rst:1409 ../../source/searching.rst:2365
+#: ../../source/searching.rst:2435
 msgid "130"
 msgstr "130"
 
-#: ../../source/searching.rst:739 ../../source/searching.rst:951
+#: ../../source/searching.rst:1409 ../../source/searching.rst:1621
 msgid "Title, Title-uniform"
 msgstr "Title, Title-uniform"
 
-#: ../../source/searching.rst:741
+#: ../../source/searching.rst:1411 ../../source/searching.rst:2367
+#: ../../source/searching.rst:2403
 msgid "210"
 msgstr "210"
 
-#: ../../source/searching.rst:741 ../../source/searching.rst:743
+#: ../../source/searching.rst:1411 ../../source/searching.rst:1413
 msgid "Title, Title-abbreviated"
 msgstr "Title, Title-abbreviated"
 
-#: ../../source/searching.rst:743
+#: ../../source/searching.rst:1413 ../../source/searching.rst:2369
+#: ../../source/searching.rst:2405
 msgid "211"
 msgstr "211"
 
-#: ../../source/searching.rst:745
+#: ../../source/searching.rst:1415 ../../source/searching.rst:2371
+#: ../../source/searching.rst:2425
 msgid "212"
 msgstr "212"
 
-#: ../../source/searching.rst:745 ../../source/searching.rst:953
+#: ../../source/searching.rst:1415 ../../source/searching.rst:1623
 msgid "Title, Title-other-variant"
 msgstr "Title, Title-other-variant"
 
-#: ../../source/searching.rst:747
+#: ../../source/searching.rst:1417 ../../source/searching.rst:2373
+#: ../../source/searching.rst:2411
 msgid "214"
 msgstr "214"
 
-#: ../../source/searching.rst:747
+#: ../../source/searching.rst:1417
 msgid "Title, Title-expanded"
 msgstr "Title, Title-expanded"
 
-#: ../../source/searching.rst:749
+#: ../../source/searching.rst:1419 ../../source/searching.rst:2375
+#: ../../source/searching.rst:2421
 msgid "222"
 msgstr "222"
 
-#: ../../source/searching.rst:749
+#: ../../source/searching.rst:1419
 msgid "Title, Title-key"
 msgstr "Title, Title-key"
 
-#: ../../source/searching.rst:751
+#: ../../source/searching.rst:1421 ../../source/searching.rst:2137
 msgid "240$r"
 msgstr "240$r"
 
-#: ../../source/searching.rst:753
+#: ../../source/searching.rst:1423 ../../source/searching.rst:2355
 msgid "240$n"
 msgstr "240$n"
 
-#: ../../source/searching.rst:755
+#: ../../source/searching.rst:1425 ../../source/searching.rst:2377
+#: ../../source/searching.rst:2437
 msgid "240"
 msgstr "240"
 
-#: ../../source/searching.rst:755
+#: ../../source/searching.rst:1425
 msgid "Title:w, Title:p, Title-uniform"
 msgstr "Title:w, Title:p, Title-uniform"
 
-#: ../../source/searching.rst:757
+#: ../../source/searching.rst:1427 ../../source/searching.rst:2357
 msgid "243$n"
 msgstr "243$n"
 
-#: ../../source/searching.rst:759
+#: ../../source/searching.rst:1429 ../../source/searching.rst:2139
 msgid "243$r"
 msgstr "243$r"
 
-#: ../../source/searching.rst:761
+#: ../../source/searching.rst:1431
 msgid "243"
 msgstr "243"
 
-#: ../../source/searching.rst:761
+#: ../../source/searching.rst:1431
 msgid "Title:w, Title:p, Title-collective"
 msgstr "Title:w, Title:p, Title-collective"
 
-#: ../../source/searching.rst:763
+#: ../../source/searching.rst:1433 ../../source/searching.rst:2379
+#: ../../source/searching.rst:2409
 msgid "245$a"
 msgstr "245$a"
 
-#: ../../source/searching.rst:763
+#: ../../source/searching.rst:1433
 msgid "Title-cover:w, Title-cover:p, Title-cover:s, Title:w, Title:p, Title:s"
 msgstr "Title-cover:w, Title-cover:p, Title-cover:s, Title:w, Title:p, Title:s"
 
-#: ../../source/searching.rst:765
+#: ../../source/searching.rst:1435 ../../source/searching.rst:1795
+#: ../../source/searching.rst:1799
 msgid "245$c"
 msgstr "245$c"
 
-#: ../../source/searching.rst:765
+#: ../../source/searching.rst:1435
 msgid "Author, Author-in-order:w, Author-in-order:p, Author-in-order:s"
 msgstr "Author, Author-in-order:w, Author-in-order:p, Author-in-order:s"
 
-#: ../../source/searching.rst:767
+#: ../../source/searching.rst:1437 ../../source/searching.rst:1911
+#: ../../source/searching.rst:2013
 msgid "245$9"
 msgstr "245$9"
 
-#: ../../source/searching.rst:769
+#: ../../source/searching.rst:1439
 msgid "245"
 msgstr "245"
 
-#: ../../source/searching.rst:769
+#: ../../source/searching.rst:1439
 msgid "Title:w, Title:p"
 msgstr "Title:w, Title:p"
 
-#: ../../source/searching.rst:771
+#: ../../source/searching.rst:1441 ../../source/searching.rst:2381
+#: ../../source/searching.rst:2407 ../../source/searching.rst:2413
+#: ../../source/searching.rst:2415
 msgid "246"
 msgstr "246"
 
-#: ../../source/searching.rst:771
+#: ../../source/searching.rst:1441
 msgid "Title, Title:p, Title-abbreviated, Title-expanded, Title-former"
 msgstr "Title, Title:p, Title-abbreviated, Title-expanded, Title-former"
 
-#: ../../source/searching.rst:773
+#: ../../source/searching.rst:1443 ../../source/searching.rst:2289
+#: ../../source/searching.rst:2383 ../../source/searching.rst:2417
+#: ../../source/searching.rst:2427
 msgid "247"
 msgstr "247"
 
-#: ../../source/searching.rst:773
+#: ../../source/searching.rst:1443
 msgid "Title, Title:p, Title-former, Title-other-variant, Related-periodical"
 msgstr "Title, Title:p, Title-former, Title-other-variant, Related-periodical"
 
-#: ../../source/searching.rst:775
+#: ../../source/searching.rst:1445 ../../source/searching.rst:2873
 msgid "260$a"
 msgstr "260$a"
 
-#: ../../source/searching.rst:775
+#: ../../source/searching.rst:1445
 msgid "pl:w, pl:p"
 msgstr "pl:w, pl:p"
 
-#: ../../source/searching.rst:777
+#: ../../source/searching.rst:1447 ../../source/searching.rst:2255
 msgid "260$b"
 msgstr "260$b"
 
-#: ../../source/searching.rst:777
+#: ../../source/searching.rst:1447
 msgid "Publisher:w, Publisher:p"
 msgstr "Publisher:w, Publisher:p"
 
-#: ../../source/searching.rst:779
+#: ../../source/searching.rst:1449 ../../source/searching.rst:1895
 msgid "260$c"
 msgstr "260$c"
 
-#: ../../source/searching.rst:779
+#: ../../source/searching.rst:1449
 msgid "copydate, copydate:s"
 msgstr "copydate, copydate:s"
 
-#: ../../source/searching.rst:781
+#: ../../source/searching.rst:1451 ../../source/searching.rst:2251
 msgid "260"
 msgstr "260"
 
-#: ../../source/searching.rst:781
+#: ../../source/searching.rst:1451
 msgid "Provider, pl"
 msgstr "Provider, pl"
 
-#: ../../source/searching.rst:783
+#: ../../source/searching.rst:1453 ../../source/searching.rst:2253
 msgid "264"
 msgstr "264"
 
-#: ../../source/searching.rst:783
+#: ../../source/searching.rst:1453
 msgid "Provider"
 msgstr "提供者"
 
-#: ../../source/searching.rst:785
+#: ../../source/searching.rst:1455 ../../source/searching.rst:1941
 msgid "300"
 msgstr "300"
 
-#: ../../source/searching.rst:785
+#: ../../source/searching.rst:1455
 msgid "Extent:w, Extent:p"
 msgstr "Extent:w, Extent:p"
 
-#: ../../source/searching.rst:787
+#: ../../source/searching.rst:1457
 msgid "400$a"
 msgstr "400$a"
 
-#: ../../source/searching.rst:787 ../../source/searching.rst:797
-#: ../../source/searching.rst:807 ../../source/searching.rst:855
-#: ../../source/searching.rst:865 ../../source/searching.rst:931
-#: ../../source/searching.rst:937 ../../source/searching.rst:969
-#: ../../source/searching.rst:977 ../../source/searching.rst:985
+#: ../../source/searching.rst:1457 ../../source/searching.rst:1467
+#: ../../source/searching.rst:1477 ../../source/searching.rst:1525
+#: ../../source/searching.rst:1535 ../../source/searching.rst:1601
+#: ../../source/searching.rst:1607 ../../source/searching.rst:1639
+#: ../../source/searching.rst:1647 ../../source/searching.rst:1655
 msgid "Name-and-title"
 msgstr "Name-and-title"
 
-#: ../../source/searching.rst:789
+#: ../../source/searching.rst:1459 ../../source/searching.rst:1827
 msgid "400$t"
 msgstr "400$t"
 
-#: ../../source/searching.rst:789 ../../source/searching.rst:971
-#: ../../source/searching.rst:979 ../../source/searching.rst:989
+#: ../../source/searching.rst:1459 ../../source/searching.rst:1641
+#: ../../source/searching.rst:1649 ../../source/searching.rst:1659
 msgid "Author-title, Name-and-title, Title, Title-series"
 msgstr "Author-title, Name-and-title, Title, Title-series"
 
-#: ../../source/searching.rst:791
+#: ../../source/searching.rst:1461 ../../source/searching.rst:2015
 msgid "400$9"
 msgstr "400$9"
 
-#: ../../source/searching.rst:793
+#: ../../source/searching.rst:1463 ../../source/searching.rst:1813
+#: ../../source/searching.rst:2155 ../../source/searching.rst:2239
 msgid "400"
 msgstr "400"
 
-#: ../../source/searching.rst:793 ../../source/searching.rst:975
+#: ../../source/searching.rst:1463 ../../source/searching.rst:1645
 msgid "Author, Author-name-personal, Name, Personal-name"
 msgstr "Author, Author-name-personal, Name, Personal-name"
 
-#: ../../source/searching.rst:795 ../../source/searching.rst:803
+#: ../../source/searching.rst:1465 ../../source/searching.rst:1473
+#: ../../source/searching.rst:1901
 msgid "410"
 msgstr "410"
 
-#: ../../source/searching.rst:795 ../../source/searching.rst:927
+#: ../../source/searching.rst:1465 ../../source/searching.rst:1597
 msgid "Author, Corporate-name"
 msgstr "Author, Corporate-name"
 
-#: ../../source/searching.rst:797
+#: ../../source/searching.rst:1467 ../../source/searching.rst:2183
 msgid "410$a"
 msgstr "410$a"
 
-#: ../../source/searching.rst:799
+#: ../../source/searching.rst:1469 ../../source/searching.rst:1829
+#: ../../source/searching.rst:2594
 msgid "410$t"
 msgstr "410$t"
 
-#: ../../source/searching.rst:799
+#: ../../source/searching.rst:1469
 msgid "Author-title, Title, Title-series"
 msgstr "Author-title, Title, Title-series"
 
-#: ../../source/searching.rst:801
+#: ../../source/searching.rst:1471 ../../source/searching.rst:2017
 msgid "410$9"
 msgstr "410$9"
 
-#: ../../source/searching.rst:803 ../../source/searching.rst:811
+#: ../../source/searching.rst:1473 ../../source/searching.rst:1481
 msgid "Author-name-corporate, Name"
 msgstr "Author-name-corporate, Name"
 
-#: ../../source/searching.rst:805 ../../source/searching.rst:811
+#: ../../source/searching.rst:1475 ../../source/searching.rst:1481
+#: ../../source/searching.rst:1885
 msgid "411"
 msgstr "411"
 
-#: ../../source/searching.rst:805
+#: ../../source/searching.rst:1475
 msgid "Author, Conference-name"
 msgstr "Author, Conference-name"
 
-#: ../../source/searching.rst:807
+#: ../../source/searching.rst:1477 ../../source/searching.rst:2185
 msgid "411$a"
 msgstr "411$a"
 
-#: ../../source/searching.rst:809
+#: ../../source/searching.rst:1479 ../../source/searching.rst:1831
+#: ../../source/searching.rst:2596
 msgid "411$t"
 msgstr "411$t"
 
-#: ../../source/searching.rst:809
+#: ../../source/searching.rst:1479
 msgid "Author-title, Title-series"
 msgstr "Author-title, Title-series"
 
-#: ../../source/searching.rst:813
+#: ../../source/searching.rst:1483 ../../source/searching.rst:2431
 msgid "440$a"
 msgstr "440$a"
 
-#: ../../source/searching.rst:813 ../../source/searching.rst:819
+#: ../../source/searching.rst:1483 ../../source/searching.rst:1489
 msgid "Title-series:w, Title-series:p"
 msgstr "Title-series:w, Title-series:p"
 
-#: ../../source/searching.rst:815
+#: ../../source/searching.rst:1485 ../../source/searching.rst:2019
 msgid "440$9"
 msgstr "440$9"
 
-#: ../../source/searching.rst:817
+#: ../../source/searching.rst:1487
 msgid "440"
 msgstr "440"
 
-#: ../../source/searching.rst:817
+#: ../../source/searching.rst:1487
 msgid "Title-series:w, Title-series:p, Title, Title-series"
 msgstr "Title-series:w, Title-series:p, Title, Title-series"
 
-#: ../../source/searching.rst:819
+#: ../../source/searching.rst:1489 ../../source/searching.rst:2385
+#: ../../source/searching.rst:2433
 msgid "490$a"
 msgstr "490$a"
 
-#: ../../source/searching.rst:821
+#: ../../source/searching.rst:1491
 msgid "490"
 msgstr "490"
 
-#: ../../source/searching.rst:821 ../../source/searching.rst:995
-#: ../../source/searching.rst:997
+#: ../../source/searching.rst:1491 ../../source/searching.rst:1665
+#: ../../source/searching.rst:1667
 msgid "Title, Title-series"
 msgstr "Title, Title-series"
 
-#: ../../source/searching.rst:823
+#: ../../source/searching.rst:1493 ../../source/searching.rst:2021
 msgid "490$9"
 msgstr "490$9"
 
-#: ../../source/searching.rst:825
+#: ../../source/searching.rst:1495 ../../source/searching.rst:2213
 msgid "500"
 msgstr "500"
 
-#: ../../source/searching.rst:825 ../../source/searching.rst:833
-#: ../../source/searching.rst:845 ../../source/searching.rst:1079
+#: ../../source/searching.rst:1495 ../../source/searching.rst:1503
+#: ../../source/searching.rst:1515 ../../source/searching.rst:1749
 msgid "Note:w, Note:p"
 msgstr "Note:w, Note:p"
 
-#: ../../source/searching.rst:827
+#: ../../source/searching.rst:1497 ../../source/searching.rst:1935
 msgid "502"
 msgstr "502"
 
-#: ../../source/searching.rst:829
+#: ../../source/searching.rst:1499
 msgid "505$r"
 msgstr "505$r"
 
-#: ../../source/searching.rst:831
+#: ../../source/searching.rst:1501 ../../source/searching.rst:2387
 msgid "505$t"
 msgstr "505$t"
 
-#: ../../source/searching.rst:833
+#: ../../source/searching.rst:1503 ../../source/searching.rst:2215
 msgid "505"
 msgstr "505"
 
-#: ../../source/searching.rst:835
+#: ../../source/searching.rst:1505 ../../source/searching.rst:1987
 msgid "510"
 msgstr "510"
 
-#: ../../source/searching.rst:835
+#: ../../source/searching.rst:1505
 msgid "Indexed-by"
 msgstr "Indexed-by"
 
-#: ../../source/searching.rst:837
+#: ../../source/searching.rst:1507 ../../source/searching.rst:1781
 msgid "520"
 msgstr "520"
 
-#: ../../source/searching.rst:837
+#: ../../source/searching.rst:1507
 msgid "Abstract:w, Abstract:p"
 msgstr "Abstract:w, Abstract:p"
 
-#: ../../source/searching.rst:839
+#: ../../source/searching.rst:1509 ../../source/searching.rst:1989
+#: ../../source/searching.rst:1991 ../../source/searching.rst:2107
+#: ../../source/searching.rst:2257
 msgid "521$a"
 msgstr "521$a"
 
-#: ../../source/searching.rst:839
+#: ../../source/searching.rst:1509
 msgid "lex:n"
 msgstr "lex:n"
 
-#: ../../source/searching.rst:841
+#: ../../source/searching.rst:1511 ../../source/searching.rst:1785
 msgid "526$c"
 msgstr "526$c"
 
-#: ../../source/searching.rst:841
+#: ../../source/searching.rst:1511
 msgid "arl, arl:n"
 msgstr "arl, arl:n"
 
-#: ../../source/searching.rst:843
+#: ../../source/searching.rst:1513 ../../source/searching.rst:1787
 msgid "526$d"
 msgstr "526$d"
 
-#: ../../source/searching.rst:843
+#: ../../source/searching.rst:1513
 msgid "arp, arp:n"
 msgstr "arp, arp:n"
 
-#: ../../source/searching.rst:845
+#: ../../source/searching.rst:1515 ../../source/searching.rst:2217
 msgid "590"
 msgstr "590"
 
-#: ../../source/searching.rst:847
+#: ../../source/searching.rst:1517 ../../source/searching.rst:2157
+#: ../../source/searching.rst:2241 ../../source/searching.rst:2315
+#: ../../source/searching.rst:2347 ../../source/searching.rst:2536
 msgid "600$a"
 msgstr "600$a"
 
-#: ../../source/searching.rst:847
+#: ../../source/searching.rst:1517
 msgid "Name-and-title, Name, Personal-name, Subject-name-personal, Subject"
 msgstr "Name-and-title, Name, Personal-name, Subject-name-personal, Subject"
 
-#: ../../source/searching.rst:849
+#: ../../source/searching.rst:1519 ../../source/searching.rst:2317
 msgid "600$t"
 msgstr "600$t"
 
-#: ../../source/searching.rst:849
+#: ../../source/searching.rst:1519
 msgid "Name-and-title, Title, Subject"
 msgstr "Name-and-title, Title, Subject"
 
-#: ../../source/searching.rst:851
+#: ../../source/searching.rst:1521 ../../source/searching.rst:2023
 msgid "600$9"
 msgstr "600$9"
 
-#: ../../source/searching.rst:853
+#: ../../source/searching.rst:1523 ../../source/searching.rst:2534
 msgid "600"
 msgstr "600"
 
-#: ../../source/searching.rst:853
+#: ../../source/searching.rst:1523
 msgid "Name, Personal-name, Subject-name-personal, Subject"
 msgstr "Name, Personal-name, Subject-name-personal, Subject"
 
-#: ../../source/searching.rst:855
+#: ../../source/searching.rst:1525 ../../source/searching.rst:2319
 msgid "610$a"
 msgstr "610$a"
 
-#: ../../source/searching.rst:857
+#: ../../source/searching.rst:1527
 msgid "610$t"
 msgstr "610$t"
 
-#: ../../source/searching.rst:857 ../../source/searching.rst:867
+#: ../../source/searching.rst:1527 ../../source/searching.rst:1537
 msgid "Name-and-title, Title"
 msgstr "Name-and-title, Title"
 
-#: ../../source/searching.rst:859
+#: ../../source/searching.rst:1529 ../../source/searching.rst:2025
 msgid "610$9"
 msgstr "610$9"
 
-#: ../../source/searching.rst:861
+#: ../../source/searching.rst:1531 ../../source/searching.rst:1903
+#: ../../source/searching.rst:2159 ../../source/searching.rst:2552
 msgid "610"
 msgstr "610"
 
-#: ../../source/searching.rst:861
+#: ../../source/searching.rst:1531
 msgid "Name, Subject, Corporate-name"
 msgstr "Name, Subject, Corporate-name"
 
-#: ../../source/searching.rst:863 ../../source/searching.rst:871
+#: ../../source/searching.rst:1533 ../../source/searching.rst:1541
+#: ../../source/searching.rst:1887 ../../source/searching.rst:2161
+#: ../../source/searching.rst:2321
 msgid "611"
 msgstr "611"
 
-#: ../../source/searching.rst:865
+#: ../../source/searching.rst:1535
 msgid "611$a"
 msgstr "611$a"
 
-#: ../../source/searching.rst:867
+#: ../../source/searching.rst:1537
 msgid "611$t"
 msgstr "611$t"
 
-#: ../../source/searching.rst:869
+#: ../../source/searching.rst:1539 ../../source/searching.rst:2027
 msgid "611$9"
 msgstr "611$9"
 
-#: ../../source/searching.rst:871
+#: ../../source/searching.rst:1541
 msgid "Name, Subject"
 msgstr "Name, Subject"
 
-#: ../../source/searching.rst:873
+#: ../../source/searching.rst:1543 ../../source/searching.rst:2323
+#: ../../source/searching.rst:2359
 msgid "630$n"
 msgstr "630$n"
 
-#: ../../source/searching.rst:875
+#: ../../source/searching.rst:1545 ../../source/searching.rst:2141
+#: ../../source/searching.rst:2325
 msgid "630$r"
 msgstr "630$r"
 
-#: ../../source/searching.rst:877
+#: ../../source/searching.rst:1547 ../../source/searching.rst:2029
 msgid "630$9"
 msgstr "630$9"
 
-#: ../../source/searching.rst:879
+#: ../../source/searching.rst:1549
 msgid "630"
 msgstr "630"
 
-#: ../../source/searching.rst:881
+#: ../../source/searching.rst:1551 ../../source/searching.rst:2033
 msgid "650$9"
 msgstr "650$9"
 
-#: ../../source/searching.rst:883
+#: ../../source/searching.rst:1553
 msgid "650"
 msgstr "650"
 
-#: ../../source/searching.rst:883 ../../source/searching.rst:893
-#: ../../source/searching.rst:913
+#: ../../source/searching.rst:1553 ../../source/searching.rst:1563
+#: ../../source/searching.rst:1583
 msgid "Subject, Subject:p"
 msgstr "Subject, Subject:p"
 
-#: ../../source/searching.rst:885
+#: ../../source/searching.rst:1555 ../../source/searching.rst:2035
 msgid "651$9"
 msgstr "651$9"
 
-#: ../../source/searching.rst:887
+#: ../../source/searching.rst:1557 ../../source/searching.rst:2205
+#: ../../source/searching.rst:2343
 msgid "651"
 msgstr "651"
 
-#: ../../source/searching.rst:887
+#: ../../source/searching.rst:1557
 msgid "Name-geographic, Subject,Subject:p"
 msgstr "Name-geographic, Subject,Subject:p"
 
-#: ../../source/searching.rst:889
+#: ../../source/searching.rst:1559 ../../source/searching.rst:2037
 msgid "652$9"
 msgstr "652$9"
 
-#: ../../source/searching.rst:891
+#: ../../source/searching.rst:1561 ../../source/searching.rst:2039
 msgid "653$9"
 msgstr "653$9"
 
-#: ../../source/searching.rst:893
+#: ../../source/searching.rst:1563
 msgid "653"
 msgstr "653"
 
-#: ../../source/searching.rst:895
+#: ../../source/searching.rst:1565 ../../source/searching.rst:2041
 msgid "654$9"
 msgstr "654$9"
 
-#: ../../source/searching.rst:897
+#: ../../source/searching.rst:1567
 msgid "654"
 msgstr "654"
 
-#: ../../source/searching.rst:899
+#: ../../source/searching.rst:1569 ../../source/searching.rst:2043
 msgid "655$9"
 msgstr "655$9"
 
-#: ../../source/searching.rst:901
+#: ../../source/searching.rst:1571
 msgid "655"
 msgstr "655"
 
-#: ../../source/searching.rst:903
+#: ../../source/searching.rst:1573 ../../source/searching.rst:2045
 msgid "656$9"
 msgstr "656$9"
 
-#: ../../source/searching.rst:905
+#: ../../source/searching.rst:1575
 msgid "656"
 msgstr "656"
 
-#: ../../source/searching.rst:907
+#: ../../source/searching.rst:1577 ../../source/searching.rst:2047
 msgid "657$9"
 msgstr "657$9"
 
-#: ../../source/searching.rst:909
+#: ../../source/searching.rst:1579
 msgid "657"
 msgstr "657"
 
-#: ../../source/searching.rst:911
+#: ../../source/searching.rst:1581 ../../source/searching.rst:2051
 msgid "690$9"
 msgstr "690$9"
 
-#: ../../source/searching.rst:913
+#: ../../source/searching.rst:1583
 msgid "690"
 msgstr "690"
 
-#: ../../source/searching.rst:915
+#: ../../source/searching.rst:1585 ../../source/searching.rst:1913
+#: ../../source/searching.rst:2063
 msgid "700$9"
 msgstr "700$9"
 
-#: ../../source/searching.rst:915
+#: ../../source/searching.rst:1585
 msgid "Cross-Reference, Koha-Auth-Number"
 msgstr "Cross-Reference, Koha-Auth-Number"
 
-#: ../../source/searching.rst:917
+#: ../../source/searching.rst:1587 ../../source/searching.rst:1797
+#: ../../source/searching.rst:2468 ../../source/searching.rst:2472
 msgid "700$a"
 msgstr "700$a"
 
-#: ../../source/searching.rst:917
+#: ../../source/searching.rst:1587
 msgid "Author, Author:p"
 msgstr "Author, Author:p"
 
-#: ../../source/searching.rst:919
+#: ../../source/searching.rst:1589 ../../source/searching.rst:2361
 msgid "700$n"
 msgstr "700$n"
 
-#: ../../source/searching.rst:921
+#: ../../source/searching.rst:1591 ../../source/searching.rst:2143
 msgid "700$r"
 msgstr "700$r"
 
-#: ../../source/searching.rst:923
+#: ../../source/searching.rst:1593 ../../source/searching.rst:1833
+#: ../../source/searching.rst:2193 ../../source/searching.rst:2389
+#: ../../source/searching.rst:2439
 msgid "700$t"
 msgstr "700$t"
 
-#: ../../source/searching.rst:923 ../../source/searching.rst:929
+#: ../../source/searching.rst:1593 ../../source/searching.rst:1599
 msgid "Author-title, Name-and-title, Title, Title-uniform"
 msgstr "Author-title, Name-and-title, Title, Title-uniform"
 
-#: ../../source/searching.rst:925
+#: ../../source/searching.rst:1595 ../../source/searching.rst:1815
+#: ../../source/searching.rst:1939 ../../source/searching.rst:2163
+#: ../../source/searching.rst:2243
 msgid "700"
 msgstr "700"
 
-#: ../../source/searching.rst:925
+#: ../../source/searching.rst:1595
 msgid ""
 "Author, Author-name-corporate, Author-name-personal, Name, Editor, Personal-"
 "name"
@@ -2236,523 +3671,2488 @@ msgstr ""
 "Author, Author-name-corporate, Author-name-personal, Name, Editor, Personal-"
 "name"
 
-#: ../../source/searching.rst:927 ../../source/searching.rst:935
+#: ../../source/searching.rst:1597 ../../source/searching.rst:1605
+#: ../../source/searching.rst:1905 ../../source/searching.rst:2165
 msgid "710"
 msgstr "710"
 
-#: ../../source/searching.rst:929
+#: ../../source/searching.rst:1599 ../../source/searching.rst:1835
+#: ../../source/searching.rst:2391 ../../source/searching.rst:2441
 msgid "710$t"
 msgstr "710$t"
 
-#: ../../source/searching.rst:931
+#: ../../source/searching.rst:1601
 msgid "710$a"
 msgstr "710$a"
 
-#: ../../source/searching.rst:933
+#: ../../source/searching.rst:1603 ../../source/searching.rst:2065
 msgid "710$9"
 msgstr "710$9"
 
-#: ../../source/searching.rst:935
+#: ../../source/searching.rst:1605
 msgid "Author, Name"
 msgstr "Author, Name"
 
-#: ../../source/searching.rst:937
+#: ../../source/searching.rst:1607 ../../source/searching.rst:2197
 msgid "711$a"
 msgstr "711$a"
 
-#: ../../source/searching.rst:939
+#: ../../source/searching.rst:1609 ../../source/searching.rst:1837
+#: ../../source/searching.rst:2393 ../../source/searching.rst:2443
 msgid "711$t"
 msgstr "711$t"
 
-#: ../../source/searching.rst:939
+#: ../../source/searching.rst:1609
 msgid "Author-title, Title, Title-uniform"
 msgstr "Author-title, Title, Title-uniform"
 
-#: ../../source/searching.rst:941
+#: ../../source/searching.rst:1611 ../../source/searching.rst:2067
 msgid "711$9"
 msgstr "711$9"
 
-#: ../../source/searching.rst:943
+#: ../../source/searching.rst:1613 ../../source/searching.rst:1805
+#: ../../source/searching.rst:1889 ../../source/searching.rst:2167
 msgid "711"
 msgstr "711"
 
-#: ../../source/searching.rst:943
+#: ../../source/searching.rst:1613
 msgid "Author-name-corporate, Name, Conference-name"
 msgstr "Author-name-corporate, Name, Conference-name"
 
-#: ../../source/searching.rst:945
+#: ../../source/searching.rst:1615 ../../source/searching.rst:2363
 msgid "730$n"
 msgstr "730$n"
 
-#: ../../source/searching.rst:947
+#: ../../source/searching.rst:1617 ../../source/searching.rst:2145
 msgid "730$r"
 msgstr "730$r"
 
-#: ../../source/searching.rst:949
+#: ../../source/searching.rst:1619 ../../source/searching.rst:2069
 msgid "730$9"
 msgstr "730$9"
 
-#: ../../source/searching.rst:951
+#: ../../source/searching.rst:1621 ../../source/searching.rst:2395
+#: ../../source/searching.rst:2445
 msgid "730"
 msgstr "730"
 
-#: ../../source/searching.rst:953
+#: ../../source/searching.rst:1623 ../../source/searching.rst:2397
+#: ../../source/searching.rst:2429
 msgid "740"
 msgstr "740"
 
-#: ../../source/searching.rst:955
+#: ../../source/searching.rst:1625
 msgid "773$t"
 msgstr "773$t"
 
-#: ../../source/searching.rst:955
+#: ../../source/searching.rst:1625
 msgid "Host-item"
 msgstr "Host-item"
 
-#: ../../source/searching.rst:957
+#: ../../source/searching.rst:1627
 msgid "780$t"
 msgstr "780$t"
 
-#: ../../source/searching.rst:959
+#: ../../source/searching.rst:1629 ../../source/searching.rst:2273
 msgid "780$w"
 msgstr "780$w"
 
-#: ../../source/searching.rst:959 ../../source/searching.rst:963
-#: ../../source/searching.rst:967
+#: ../../source/searching.rst:1629 ../../source/searching.rst:1633
+#: ../../source/searching.rst:1637
 msgid "Record-control-number"
 msgstr "記錄控制號"
 
-#: ../../source/searching.rst:961
+#: ../../source/searching.rst:1631 ../../source/searching.rst:2291
+#: ../../source/searching.rst:2399 ../../source/searching.rst:2419
 msgid "780"
 msgstr "780"
 
-#: ../../source/searching.rst:961
+#: ../../source/searching.rst:1631
 msgid "Title, Title-former, Related-periodical"
 msgstr "Title, Title-former, Related-periodical"
 
-#: ../../source/searching.rst:963
+#: ../../source/searching.rst:1633 ../../source/searching.rst:2275
 msgid "785$w"
 msgstr "785$w"
 
-#: ../../source/searching.rst:965
+#: ../../source/searching.rst:1635 ../../source/searching.rst:2293
+#: ../../source/searching.rst:2401 ../../source/searching.rst:2423
 msgid "785"
 msgstr "785"
 
-#: ../../source/searching.rst:965
+#: ../../source/searching.rst:1635
 msgid "Related-periodical"
 msgstr "Related-periodical"
 
-#: ../../source/searching.rst:967
+#: ../../source/searching.rst:1637 ../../source/searching.rst:2277
 msgid "787$w"
 msgstr "787$w"
 
-#: ../../source/searching.rst:969
+#: ../../source/searching.rst:1639
 msgid "800$a"
 msgstr "800$a"
 
-#: ../../source/searching.rst:971
+#: ../../source/searching.rst:1641 ../../source/searching.rst:1839
 msgid "800$t"
 msgstr "800$t"
 
-#: ../../source/searching.rst:973
+#: ../../source/searching.rst:1643 ../../source/searching.rst:2083
 msgid "800$9"
 msgstr "800$9"
 
-#: ../../source/searching.rst:975
+#: ../../source/searching.rst:1645 ../../source/searching.rst:1817
+#: ../../source/searching.rst:2169 ../../source/searching.rst:2245
 msgid "800"
 msgstr "800"
 
-#: ../../source/searching.rst:977
+#: ../../source/searching.rst:1647
 msgid "810$a"
 msgstr "810$a"
 
-#: ../../source/searching.rst:979
+#: ../../source/searching.rst:1649 ../../source/searching.rst:1841
 msgid "810$t"
 msgstr "810$t"
 
-#: ../../source/searching.rst:981
+#: ../../source/searching.rst:1651 ../../source/searching.rst:2085
 msgid "810$9"
 msgstr "810$9"
 
-#: ../../source/searching.rst:983
+#: ../../source/searching.rst:1653 ../../source/searching.rst:1807
+#: ../../source/searching.rst:1907 ../../source/searching.rst:2171
 msgid "810"
 msgstr "810"
 
-#: ../../source/searching.rst:983
+#: ../../source/searching.rst:1653
 msgid "Author, Corporate-name, Author-name-corporate, Name"
 msgstr "Author, Corporate-name, Author-name-corporate, Name"
 
-#: ../../source/searching.rst:985
+#: ../../source/searching.rst:1655
 msgid "811$a"
 msgstr "811$a"
 
-#: ../../source/searching.rst:987
+#: ../../source/searching.rst:1657 ../../source/searching.rst:2087
 msgid "811$9"
 msgstr "811$9"
 
-#: ../../source/searching.rst:989
+#: ../../source/searching.rst:1659 ../../source/searching.rst:1843
 msgid "811$t"
 msgstr "811$t"
 
-#: ../../source/searching.rst:991
+#: ../../source/searching.rst:1661 ../../source/searching.rst:1809
+#: ../../source/searching.rst:1891 ../../source/searching.rst:2173
 msgid "811"
 msgstr "811"
 
-#: ../../source/searching.rst:991
+#: ../../source/searching.rst:1661
 msgid "Author, Author-name-corporate, Name, Conference-name"
 msgstr "Author, Author-name-corporate, Name, Conference-name"
 
-#: ../../source/searching.rst:993
+#: ../../source/searching.rst:1663 ../../source/searching.rst:2089
 msgid "830$9"
 msgstr "830$9"
 
-#: ../../source/searching.rst:995
+#: ../../source/searching.rst:1665
 msgid "830"
 msgstr "830"
 
-#: ../../source/searching.rst:997
+#: ../../source/searching.rst:1667
 msgid "840"
 msgstr "840"
 
-#: ../../source/searching.rst:999
+#: ../../source/searching.rst:1669
 msgid "942$0"
 msgstr "942$0"
 
-#: ../../source/searching.rst:999
+#: ../../source/searching.rst:1669
 msgid "totalissues:n, totalissues:s"
 msgstr "totalissues:n, totalissues:s"
 
-#: ../../source/searching.rst:1001
+#: ../../source/searching.rst:1671 ../../source/searching.rst:1863
 msgid "942$2"
 msgstr "942$2"
 
-#: ../../source/searching.rst:1001
+#: ../../source/searching.rst:1671 ../../source/searching.rst:1863
 msgid "cn-bib-source"
 msgstr "cn-bib-source"
 
-#: ../../source/searching.rst:1003
+#: ../../source/searching.rst:1673 ../../source/searching.rst:1861
 msgid "942$6"
 msgstr "942$6"
 
-#: ../../source/searching.rst:1003
+#: ../../source/searching.rst:1673
 msgid "cn-bib-sort:n, cn-bib-sort:s"
 msgstr "cn-bib-sort:n, cn-bib-sort:s"
 
-#: ../../source/searching.rst:1005
+#: ../../source/searching.rst:1675 ../../source/searching.rst:2001
 msgid "942$c"
 msgstr "942$c"
 
-#: ../../source/searching.rst:1005
+#: ../../source/searching.rst:1675
 msgid "itemtype:w"
 msgstr "itemtype:w"
 
-#: ../../source/searching.rst:1007
+#: ../../source/searching.rst:1677 ../../source/searching.rst:2349
 msgid "942$n"
 msgstr "942$n"
 
-#: ../../source/searching.rst:1007
+#: ../../source/searching.rst:1677
 msgid "Suppress:w, Suppress:n"
 msgstr "Suppress:w, Suppress:n"
 
-#: ../../source/searching.rst:1009
+#: ../../source/searching.rst:1679 ../../source/searching.rst:1865
 msgid "942$h"
 msgstr "942$h"
 
-#: ../../source/searching.rst:1009
+#: ../../source/searching.rst:1679 ../../source/searching.rst:1865
 msgid "cn-class"
 msgstr "cn-class"
 
-#: ../../source/searching.rst:1011
+#: ../../source/searching.rst:1681 ../../source/searching.rst:1867
 msgid "942$i"
 msgstr "942$i"
 
-#: ../../source/searching.rst:1011
+#: ../../source/searching.rst:1681 ../../source/searching.rst:1867
 msgid "cn-item"
 msgstr "cn-item"
 
-#: ../../source/searching.rst:1013
+#: ../../source/searching.rst:1683 ../../source/searching.rst:1869
 msgid "942$k"
 msgstr "942$k"
 
-#: ../../source/searching.rst:1013
+#: ../../source/searching.rst:1683 ../../source/searching.rst:1869
 msgid "cn-prefix"
 msgstr "cn-prefix"
 
-#: ../../source/searching.rst:1015
+#: ../../source/searching.rst:1685 ../../source/searching.rst:1873
 msgid "942$m"
 msgstr "942$m"
 
-#: ../../source/searching.rst:1015
+#: ../../source/searching.rst:1685 ../../source/searching.rst:1873
 msgid "cn-suffix"
 msgstr "cn-suffix"
 
-#: ../../source/searching.rst:1017
+#: ../../source/searching.rst:1687 ../../source/searching.rst:2453
 msgid "952$0"
 msgstr "952$0"
 
-#: ../../source/searching.rst:1017
+#: ../../source/searching.rst:1687
 msgid "withdrawn:n, withdrawn:w"
 msgstr "withdrawn:n, withdrawn:w"
 
-#: ../../source/searching.rst:1019
+#: ../../source/searching.rst:1689 ../../source/searching.rst:2125
 msgid "952$1"
 msgstr "952$1"
 
-#: ../../source/searching.rst:1019
+#: ../../source/searching.rst:1689
 msgid "lost, lost:n"
 msgstr "lost, lost:n"
 
-#: ../../source/searching.rst:1021
+#: ../../source/searching.rst:1691 ../../source/searching.rst:1859
 msgid "952$2"
 msgstr "952$2"
 
-#: ../../source/searching.rst:1021
+#: ../../source/searching.rst:1691 ../../source/searching.rst:1859
 msgid "classification-source"
 msgstr "classification-source"
 
-#: ../../source/searching.rst:1023
+#: ../../source/searching.rst:1693 ../../source/searching.rst:2131
 msgid "952$3"
 msgstr "952$3"
 
-#: ../../source/searching.rst:1023
+#: ../../source/searching.rst:1693 ../../source/searching.rst:2131
 msgid "materials-specified"
 msgstr "materials-specified"
 
-#: ../../source/searching.rst:1025
+#: ../../source/searching.rst:1695 ../../source/searching.rst:1919
 msgid "952$4"
 msgstr "952$4"
 
-#: ../../source/searching.rst:1025
+#: ../../source/searching.rst:1695
 msgid "damaged:n, damaged:w"
 msgstr "damaged:n, damaged:w"
 
-#: ../../source/searching.rst:1027
+#: ../../source/searching.rst:1697 ../../source/searching.rst:2305
 msgid "952$5"
 msgstr "952$5"
 
-#: ../../source/searching.rst:1027
+#: ../../source/searching.rst:1697
 msgid "restricted:n, restricted:w"
 msgstr "restricted:n, restricted:w"
 
-#: ../../source/searching.rst:1029
+#: ../../source/searching.rst:1699 ../../source/searching.rst:1871
 msgid "952$6"
 msgstr "952$6"
 
-#: ../../source/searching.rst:1029
+#: ../../source/searching.rst:1699
 msgid "cn-sort:n, cn-sort:s"
 msgstr "cn-sort:n, cn-sort:s"
 
-#: ../../source/searching.rst:1031
+#: ../../source/searching.rst:1701 ../../source/searching.rst:2221
 msgid "952$7"
 msgstr "952$7"
 
-#: ../../source/searching.rst:1031
+#: ../../source/searching.rst:1701
 msgid "notforloan:n, notforloan:w"
 msgstr "notforloan:n, notforloan:w"
 
-#: ../../source/searching.rst:1033
+#: ../../source/searching.rst:1703 ../../source/searching.rst:1857
 msgid "952$8"
 msgstr "952$8"
 
-#: ../../source/searching.rst:1033
-msgid "ccode"
-msgstr "ccode"
-
-#: ../../source/searching.rst:1035
+#: ../../source/searching.rst:1705 ../../source/searching.rst:1999
 msgid "952$9"
 msgstr "952$9"
 
-#: ../../source/searching.rst:1035
+#: ../../source/searching.rst:1705
 msgid "itemnumber:n, itemnumber:s"
 msgstr "itemnumber:n, itemnumber:s"
 
-#: ../../source/searching.rst:1037
+#: ../../source/searching.rst:1707 ../../source/searching.rst:1959
 msgid "952$a"
 msgstr "952$a"
 
-#: ../../source/searching.rst:1037
+#: ../../source/searching.rst:1707 ../../source/searching.rst:1959
+#: ../../source/searching.rst:2492
 msgid "homebranch"
 msgstr "homebranch"
 
-#: ../../source/searching.rst:1039
+#: ../../source/searching.rst:1709 ../../source/searching.rst:1957
 msgid "952$b"
 msgstr "952$b"
 
-#: ../../source/searching.rst:1039
+#: ../../source/searching.rst:1709 ../../source/searching.rst:1957
+#: ../../source/searching.rst:2490
 msgid "holdingbranch"
 msgstr "holdingbranch"
 
-#: ../../source/searching.rst:1041
+#: ../../source/searching.rst:1711 ../../source/searching.rst:2123
 msgid "952$c"
 msgstr "952$c"
 
-#: ../../source/searching.rst:1041
-msgid "location"
-msgstr "位置"
-
-#: ../../source/searching.rst:1043
+#: ../../source/searching.rst:1713 ../../source/searching.rst:1923
 msgid "952$d"
 msgstr "952$d"
 
-#: ../../source/searching.rst:1043
+#: ../../source/searching.rst:1713
 msgid "Date-of-acquisition, Date-of-acquisition:d, Date-of-acquisition:s"
 msgstr "Date-of-acquisition, Date-of-acquisition:d, Date-of-acquisition:s"
 
-#: ../../source/searching.rst:1045
+#: ../../source/searching.rst:1715 ../../source/searching.rst:1783
 msgid "952$e"
 msgstr "952$e"
 
-#: ../../source/searching.rst:1045
+#: ../../source/searching.rst:1715 ../../source/searching.rst:1783
 msgid "acqsource"
 msgstr "acqsource"
 
-#: ../../source/searching.rst:1047
+#: ../../source/searching.rst:1717 ../../source/searching.rst:1879
 msgid "952$f"
 msgstr "952$f"
 
-#: ../../source/searching.rst:1047
+#: ../../source/searching.rst:1717 ../../source/searching.rst:1879
 msgid "coded-location-qualifier"
 msgstr "coded-location-qualifier"
 
-#: ../../source/searching.rst:1049
+#: ../../source/searching.rst:1719 ../../source/searching.rst:2249
 msgid "952$g"
 msgstr "952$g"
 
-#: ../../source/searching.rst:1049
+#: ../../source/searching.rst:1719 ../../source/searching.rst:2249
 msgid "price"
 msgstr "price"
 
-#: ../../source/searching.rst:1051
+#: ../../source/searching.rst:1721 ../../source/searching.rst:2309
 msgid "952$j"
 msgstr "952$j"
 
-#: ../../source/searching.rst:1051
+#: ../../source/searching.rst:1721
 msgid "stack:n, stack:w"
 msgstr "stack:n, stack:w"
 
-#: ../../source/searching.rst:1053
+#: ../../source/searching.rst:1723 ../../source/searching.rst:1997
 msgid "952$l"
 msgstr "952$l"
 
-#: ../../source/searching.rst:1053
+#: ../../source/searching.rst:1723
 msgid "issues:n, issues:w, issues:s"
 msgstr "issues:n, issues:w, issues:s"
 
-#: ../../source/searching.rst:1055
+#: ../../source/searching.rst:1725 ../../source/searching.rst:2295
 msgid "952$m"
 msgstr "952$m"
 
-#: ../../source/searching.rst:1055
+#: ../../source/searching.rst:1725
 msgid "renewals:n, renewals:w"
 msgstr "renewals:n, renewals:w"
 
-#: ../../source/searching.rst:1057
+#: ../../source/searching.rst:1727 ../../source/searching.rst:2303
 msgid "952$n"
 msgstr "952$n"
 
-#: ../../source/searching.rst:1057
+#: ../../source/searching.rst:1727
 msgid "reserves:n, reserves:w"
 msgstr "reserves:n, reserves:w"
 
-#: ../../source/searching.rst:1059
+#: ../../source/searching.rst:1729 ../../source/searching.rst:2119
 msgid "952$o"
 msgstr "952$o"
 
-#: ../../source/searching.rst:1059
+#: ../../source/searching.rst:1729
 msgid "Local-classification:w, Local-classification:p, Local-classification:s"
 msgstr "Local-classification:w, Local-classification:p, Local-classification:s"
 
-#: ../../source/searching.rst:1061
+#: ../../source/searching.rst:1731 ../../source/searching.rst:1845
 msgid "952$p"
 msgstr "952$p"
 
-#: ../../source/searching.rst:1061
+#: ../../source/searching.rst:1731
 msgid "barcode, barcode:n"
 msgstr "barcode, barcode:n"
 
-#: ../../source/searching.rst:1063
+#: ../../source/searching.rst:1733 ../../source/searching.rst:2233
 msgid "952$q"
 msgstr "952$q"
 
-#: ../../source/searching.rst:1063
+#: ../../source/searching.rst:1733
 msgid "onloan:n, onloan:w"
 msgstr "onloan:n, onloan:w"
 
-#: ../../source/searching.rst:1065
+#: ../../source/searching.rst:1735 ../../source/searching.rst:1931
 msgid "952$r"
 msgstr "952$r"
 
-#: ../../source/searching.rst:1065
+#: ../../source/searching.rst:1735 ../../source/searching.rst:1931
 msgid "datelastseen"
 msgstr "datelastseen"
 
-#: ../../source/searching.rst:1067
+#: ../../source/searching.rst:1737 ../../source/searching.rst:1929
 msgid "952$s"
 msgstr "952$s"
 
-#: ../../source/searching.rst:1067
+#: ../../source/searching.rst:1737 ../../source/searching.rst:1929
 msgid "datelastborrowed"
 msgstr "datelastborrowed"
 
-#: ../../source/searching.rst:1069
+#: ../../source/searching.rst:1739 ../../source/searching.rst:1897
 msgid "952$t"
 msgstr "952$t"
 
-#: ../../source/searching.rst:1069
+#: ../../source/searching.rst:1739 ../../source/searching.rst:1897
 msgid "copynumber"
 msgstr "copynumber"
 
-#: ../../source/searching.rst:1071
+#: ../../source/searching.rst:1741 ../../source/searching.rst:2451
 msgid "952$u"
 msgstr "952$u"
 
-#: ../../source/searching.rst:1071
+#: ../../source/searching.rst:1741
 msgid "uri:u"
 msgstr "uri:u"
 
-#: ../../source/searching.rst:1073
+#: ../../source/searching.rst:1743 ../../source/searching.rst:2297
 msgid "952$v"
 msgstr "952$v"
 
-#: ../../source/searching.rst:1073
+#: ../../source/searching.rst:1743 ../../source/searching.rst:2297
 msgid "replacementprice"
 msgstr "replacementprice"
 
-#: ../../source/searching.rst:1075
+#: ../../source/searching.rst:1745 ../../source/searching.rst:2299
 msgid "952$w"
 msgstr "952$w"
 
-#: ../../source/searching.rst:1075
+#: ../../source/searching.rst:1745 ../../source/searching.rst:2299
 msgid "replacementpricedate"
 msgstr "replacementpricedate"
 
-#: ../../source/searching.rst:1077
+#: ../../source/searching.rst:1747 ../../source/searching.rst:2003
 msgid "952$y"
 msgstr "952$y"
 
-#: ../../source/searching.rst:1077
+#: ../../source/searching.rst:1747
 msgid "itype:w"
 msgstr "itype:w"
 
-#: ../../source/searching.rst:1079
+#: ../../source/searching.rst:1749 ../../source/searching.rst:2219
 msgid "952$z"
 msgstr "952$z"
 
-#: ../../source/searching.rst:1081
+#: ../../source/searching.rst:1751 ../../source/searching.rst:2121
 msgid "999$c"
 msgstr "999$c"
 
-#: ../../source/searching.rst:1081
+#: ../../source/searching.rst:1751
 msgid "Local-Number:n, Local-Number:w, Local-Number:s"
 msgstr "Local-Number:n, Local-Number:w, Local-Number:s"
 
-#: ../../source/searching.rst:1083
+#: ../../source/searching.rst:1753 ../../source/searching.rst:1851
 msgid "999$d"
 msgstr "999$d"
 
-#: ../../source/searching.rst:1083
+#: ../../source/searching.rst:1753
 msgid "biblioitemnumber:n, biblioitemnumber:w, biblioitemnumber:s"
 msgstr "biblioitemnumber:n, biblioitemnumber:w, biblioitemnumber:s"
 
-#: ../../source/searching.rst:1086
+#: ../../source/searching.rst:1756
 msgid "Table: Indexes"
 msgstr "表單：索引"
+
+#: ../../source/searching.rst:1761
+msgid "Elasticsearch indexes"
+msgstr "Elasticsearch索引"
+
+#: ../../source/searching.rst:1763
+msgid ""
+"The indexes for elasticsearch are available in the mappings.yaml file in :: "
+"admin/searchengine/elasticsearch."
+msgstr ""
+"彈性搜尋的索引可在映射.yaml檔案中獲得，該檔案位於 :: 管理員/搜尋引擎/彈性搜"
+"尋。"
+
+#: ../../source/searching.rst:1766
+msgid "They are copied here for easier reference."
+msgstr "它們被複製到這裡以便於參考。"
+
+#: ../../source/searching.rst:1771
+msgid "Bibliographic record indexes"
+msgstr "書目紀錄索引"
+
+#: ../../source/searching.rst:1776
+msgid "MARC21 bibliographic indexes"
+msgstr "MARC21 書目索引"
+
+#: ../../source/searching.rst:1779 ../../source/searching.rst:2462
+#: ../../source/searching.rst:2688 ../../source/searching.rst:2831
+msgid "Index name"
+msgstr "索引名稱"
+
+#: ../../source/searching.rst:1779 ../../source/searching.rst:2462
+#: ../../source/searching.rst:2688 ../../source/searching.rst:2831
+msgid "MARC fields"
+msgstr "MARC 欄位"
+
+#: ../../source/searching.rst:1781
+msgid "abstract"
+msgstr "摘要"
+
+#: ../../source/searching.rst:1785
+msgid "arl"
+msgstr "arl"
+
+#: ../../source/searching.rst:1787
+msgid "arp"
+msgstr "arp"
+
+#: ../../source/searching.rst:1791 ../../source/searching.rst:2714
+msgid "110$a"
+msgstr "110$a"
+
+#: ../../source/searching.rst:1793 ../../source/searching.rst:2716
+msgid "111$a"
+msgstr "111$a"
+
+#: ../../source/searching.rst:1799
+msgid "author-in-order"
+msgstr "按順序作者"
+
+#: ../../source/searching.rst:1801
+msgid "author-name-corporate"
+msgstr "作者-姓名-公司"
+
+#: ../../source/searching.rst:1811
+msgid "author-name-personal"
+msgstr "作者-姓名-個人"
+
+#: ../../source/searching.rst:1819
+msgid "author-personal-bibliography"
+msgstr "作者-個人-書目"
+
+#: ../../source/searching.rst:1821
+msgid "author-title"
+msgstr "作者-題名"
+
+#: ../../source/searching.rst:1847
+msgid "bgf-number"
+msgstr "bgf-編號"
+
+#: ../../source/searching.rst:1849
+msgid "bib-level"
+msgstr "bib-level"
+
+#: ../../source/searching.rst:1849
+msgid "leader\\/7"
+msgstr "leader\\/7"
+
+#: ../../source/searching.rst:1851
+msgid "biblioitemnumber"
+msgstr "書目編號"
+
+#: ../../source/searching.rst:1853 ../../source/searching.rst:2474
+msgid "bio"
+msgstr "書目"
+
+#: ../../source/searching.rst:1853
+msgid "008\\/34"
+msgstr "008\\/34"
+
+#: ../../source/searching.rst:1855
+msgid "bnb-card-number"
+msgstr "bnb-card-number"
+
+#: ../../source/searching.rst:1861
+msgid "cn-bib-sort"
+msgstr "cn-bib-sort"
+
+#: ../../source/searching.rst:1871
+msgid "cn-sort"
+msgstr "cn-sort"
+
+#: ../../source/searching.rst:1875
+msgid "code-geographic"
+msgstr "代碼-地理"
+
+#: ../../source/searching.rst:1877
+#, fuzzy
+msgid "code-institution"
+msgstr "Code-institution, Record-source"
+
+#: ../../source/searching.rst:1881
+#, fuzzy
+msgid "coden"
+msgstr "ccode"
+
+#: ../../source/searching.rst:1893
+#, fuzzy
+msgid "control-number"
+msgstr "Control-number"
+
+#: ../../source/searching.rst:1895
+#, fuzzy
+msgid "copydate"
+msgstr "acqdate"
+
+#: ../../source/searching.rst:1909
+msgid "cross-reference"
+msgstr ""
+
+#: ../../source/searching.rst:1915
+msgid "008\\/24-27"
+msgstr ""
+
+#: ../../source/searching.rst:1917
+msgid "658$a $b $c"
+msgstr ""
+
+#: ../../source/searching.rst:1919
+msgid "damaged"
+msgstr ""
+
+#: ../../source/searching.rst:1921 ../../source/searching.rst:2480
+msgid "date-entered-on-file"
+msgstr ""
+
+#: ../../source/searching.rst:1921
+msgid "008\\/00-05"
+msgstr ""
+
+#: ../../source/searching.rst:1925
+msgid "008\\/07-10"
+msgstr ""
+
+#: ../../source/searching.rst:1927 ../../source/searching.rst:2486
+msgid "date-time-last-modified"
+msgstr ""
+
+#: ../../source/searching.rst:1933
+#, fuzzy
+msgid "dewey-classification"
+msgstr "UDC-classification"
+
+#: ../../source/searching.rst:1935
+msgid "dissertation-information"
+msgstr ""
+
+#: ../../source/searching.rst:1937
+msgid "editor"
+msgstr ""
+
+#: ../../source/searching.rst:1941
+msgid "extent"
+msgstr ""
+
+#: ../../source/searching.rst:1943
+msgid "ff7-00"
+msgstr ""
+
+#: ../../source/searching.rst:1943
+msgid "007\\/00"
+msgstr ""
+
+#: ../../source/searching.rst:1945
+msgid "ff7-01"
+msgstr ""
+
+#: ../../source/searching.rst:1945
+msgid "007\\/01"
+msgstr ""
+
+#: ../../source/searching.rst:1947
+msgid "007\\/00-01"
+msgstr ""
+
+#: ../../source/searching.rst:1949
+msgid "ff7-02"
+msgstr ""
+
+#: ../../source/searching.rst:1949
+msgid "007\\/02"
+msgstr ""
+
+#: ../../source/searching.rst:1951
+msgid "ff8-23"
+msgstr ""
+
+#: ../../source/searching.rst:1951
+msgid "008\\/23"
+msgstr ""
+
+#: ../../source/searching.rst:1953 ../../source/searching.rst:2488
+msgid "ff8-29"
+msgstr ""
+
+#: ../../source/searching.rst:1953
+msgid "008\\/29"
+msgstr ""
+
+#: ../../source/searching.rst:1955
+#, fuzzy
+msgid "geographic-class"
+msgstr "Geographic-class"
+
+#: ../../source/searching.rst:1961
+#, fuzzy
+msgid "host-item"
+msgstr "Host-item"
+
+#: ../../source/searching.rst:1961
+#, fuzzy
+msgid "773$a $t"
+msgstr "773$t"
+
+#: ../../source/searching.rst:1963 ../../source/searching.rst:2494
+#, fuzzy
+msgid "host-item-number"
+msgstr "Thematic-number"
+
+#: ../../source/searching.rst:1963
+#, fuzzy
+msgid "773$9"
+msgstr "773$t"
+
+#: ../../source/searching.rst:1965
+#, fuzzy
+msgid "identifier-other"
+msgstr "Identifier-other"
+
+#: ../../source/searching.rst:1967
+msgid "identifier-publisher-for-music"
+msgstr ""
+
+#: ../../source/searching.rst:1983
+msgid "index-term-genre"
+msgstr ""
+
+#: ../../source/searching.rst:1983
+#, fuzzy
+msgid "655$a"
+msgstr "655$9"
+
+#: ../../source/searching.rst:1985
+msgid "index-term-uncontrolled"
+msgstr ""
+
+#: ../../source/searching.rst:1985 ../../source/searching.rst:2345
+#, fuzzy
+msgid "653$a"
+msgstr "653$9"
+
+#: ../../source/searching.rst:1987
+#, fuzzy
+msgid "indexed-by"
+msgstr "Indexed-by"
+
+#: ../../source/searching.rst:1989
+msgid "interest-age-level"
+msgstr ""
+
+#: ../../source/searching.rst:1991
+msgid "interest-grade-level"
+msgstr ""
+
+#: ../../source/searching.rst:1997
+msgid "issues"
+msgstr ""
+
+#: ../../source/searching.rst:1999 ../../source/searching.rst:2504
+#, fuzzy
+msgid "itemnumber"
+msgstr "Thematic-number"
+
+#: ../../source/searching.rst:2001
+#, fuzzy
+msgid "itemtype"
+msgstr "itemtype:w"
+
+#: ../../source/searching.rst:2005
+#, fuzzy
+msgid "koha-auth-number"
+msgstr "Koha-Auth-Number"
+
+#: ../../source/searching.rst:2031
+msgid "648$9"
+msgstr ""
+
+#: ../../source/searching.rst:2049
+msgid "662$9"
+msgstr ""
+
+#: ../../source/searching.rst:2053
+msgid "691$9"
+msgstr ""
+
+#: ../../source/searching.rst:2055
+msgid "696$9"
+msgstr ""
+
+#: ../../source/searching.rst:2057
+msgid "697$9"
+msgstr ""
+
+#: ../../source/searching.rst:2059
+msgid "698$9"
+msgstr ""
+
+#: ../../source/searching.rst:2061
+msgid "699$9"
+msgstr ""
+
+#: ../../source/searching.rst:2071
+#, fuzzy
+msgid "751$9"
+msgstr "651$9"
+
+#: ../../source/searching.rst:2073
+msgid "796$9"
+msgstr ""
+
+#: ../../source/searching.rst:2075 ../../source/searching.rst:2077
+msgid "797$9"
+msgstr ""
+
+#: ../../source/searching.rst:2079
+msgid "798$9"
+msgstr ""
+
+#: ../../source/searching.rst:2081
+msgid "799$9"
+msgstr ""
+
+#: ../../source/searching.rst:2091
+msgid "896$9"
+msgstr ""
+
+#: ../../source/searching.rst:2093
+msgid "897$9"
+msgstr ""
+
+#: ../../source/searching.rst:2095
+msgid "898$9"
+msgstr ""
+
+#: ../../source/searching.rst:2097
+msgid "899$9"
+msgstr ""
+
+#: ../../source/searching.rst:2101
+#, fuzzy
+msgid "lc-call-number"
+msgstr "NLM-call-number"
+
+#: ../../source/searching.rst:2103 ../../source/searching.rst:2510
+#: ../../source/searching.rst:2816
+#, fuzzy
+msgid "lc-card-number"
+msgstr "NLM-call-number"
+
+#: ../../source/searching.rst:2107
+#, fuzzy
+msgid "lexile-number"
+msgstr "NLM-call-number"
+
+#: ../../source/searching.rst:2109 ../../source/searching.rst:2512
+msgid "lf"
+msgstr ""
+
+#: ../../source/searching.rst:2109
+msgid "008\\/33"
+msgstr ""
+
+#: ../../source/searching.rst:2111
+msgid "llength"
+msgstr ""
+
+#: ../../source/searching.rst:2111
+#, fuzzy
+msgid "leader\\/00-04"
+msgstr "記錄標示/06-07"
+
+#: ../../source/searching.rst:2113
+msgid "008\\/35-37"
+msgstr ""
+
+#: ../../source/searching.rst:2121 ../../source/searching.rst:2520
+#: ../../source/searching.rst:2818 ../../source/searching.rst:2971
+#, fuzzy
+msgid "local-number"
+msgstr "本地編號"
+
+#: ../../source/searching.rst:2125
+msgid "lost"
+msgstr ""
+
+#: ../../source/searching.rst:2127
+#, fuzzy
+msgid "map-scale"
+msgstr "Map-scale"
+
+#: ../../source/searching.rst:2129
+#, fuzzy
+msgid "material-type"
+msgstr "Material-type"
+
+#: ../../source/searching.rst:2133
+msgid "microform-generation"
+msgstr ""
+
+#: ../../source/searching.rst:2133
+msgid "007\\/11"
+msgstr ""
+
+#: ../../source/searching.rst:2135
+#, fuzzy
+msgid "music-key"
+msgstr "Music-key"
+
+#: ../../source/searching.rst:2147
+#, fuzzy
+msgid "nal-call-number"
+msgstr "NLM-call-number"
+
+#: ../../source/searching.rst:2149
+msgid "name"
+msgstr ""
+
+#: ../../source/searching.rst:2175
+#, fuzzy
+msgid "name-and-title"
+msgstr "Name-and-title"
+
+#: ../../source/searching.rst:2181
+#, fuzzy
+msgid "400$a $t"
+msgstr "400$a"
+
+#: ../../source/searching.rst:2187
+#, fuzzy
+msgid "600$a $t"
+msgstr "600$a"
+
+#: ../../source/searching.rst:2189
+#, fuzzy
+msgid "610$a $t"
+msgstr "610$a"
+
+#: ../../source/searching.rst:2191
+#, fuzzy
+msgid "611$a $t"
+msgstr "611$a"
+
+#: ../../source/searching.rst:2195
+#, fuzzy
+msgid "710$a $t"
+msgstr "710$a"
+
+#: ../../source/searching.rst:2199
+#, fuzzy
+msgid "800$a $t"
+msgstr "800$a"
+
+#: ../../source/searching.rst:2201
+#, fuzzy
+msgid "810$a $t"
+msgstr "810$a"
+
+#: ../../source/searching.rst:2203
+#, fuzzy
+msgid "811$a $t"
+msgstr "811$a"
+
+#: ../../source/searching.rst:2205
+#, fuzzy
+msgid "name-geographic"
+msgstr "Code-geographic"
+
+#: ../../source/searching.rst:2207
+msgid "751$a"
+msgstr ""
+
+#: ../../source/searching.rst:2209
+#, fuzzy
+msgid "nlm-call-number"
+msgstr "NLM-call-number"
+
+#: ../../source/searching.rst:2211 ../../source/searching.rst:2524
+msgid "not-onloan-count"
+msgstr ""
+
+#: ../../source/searching.rst:2211 ../../source/searching.rst:2524
+#, fuzzy
+msgid "999$x"
+msgstr "999$c"
+
+#: ../../source/searching.rst:2221 ../../source/searching.rst:2526
+msgid "notforloan"
+msgstr ""
+
+#: ../../source/searching.rst:2223
+#, fuzzy
+msgid "number-db"
+msgstr "copynumber"
+
+#: ../../source/searching.rst:2225
+#, fuzzy
+msgid "number-govt-pub"
+msgstr "Number-govt-pub"
+
+#: ../../source/searching.rst:2227
+#, fuzzy
+msgid "number-legal-deposit"
+msgstr "Number-legal-deposit, Identifier-standard"
+
+#: ../../source/searching.rst:2229
+#, fuzzy
+msgid "number-local-acquisition"
+msgstr "Date-of-Acquisition"
+
+#: ../../source/searching.rst:2229
+#, fuzzy
+msgid "952$i"
+msgstr "952$0"
+
+#: ../../source/searching.rst:2231
+msgid "number-natl-biblio"
+msgstr ""
+
+#: ../../source/searching.rst:2235
+#, fuzzy
+msgid "other-control-number"
+msgstr "Other-control-number"
+
+#: ../../source/searching.rst:2247
+msgid "008\\/15-17"
+msgstr ""
+
+#: ../../source/searching.rst:2251
+#, fuzzy
+msgid "provider"
+msgstr "提供者"
+
+#: ../../source/searching.rst:2257
+msgid "reading-grade-level"
+msgstr ""
+
+#: ../../source/searching.rst:2259
+#, fuzzy
+msgid "record-control-number"
+msgstr "記錄控制號"
+
+#: ../../source/searching.rst:2259
+msgid "770$w"
+msgstr ""
+
+#: ../../source/searching.rst:2261
+msgid "772$w"
+msgstr ""
+
+#: ../../source/searching.rst:2263
+#, fuzzy
+msgid "773$w"
+msgstr "773$t"
+
+#: ../../source/searching.rst:2265
+msgid "774$w"
+msgstr ""
+
+#: ../../source/searching.rst:2267
+msgid "775$w"
+msgstr ""
+
+#: ../../source/searching.rst:2269
+msgid "776$w"
+msgstr ""
+
+#: ../../source/searching.rst:2271
+msgid "777$w"
+msgstr ""
+
+#: ../../source/searching.rst:2279
+#, fuzzy
+msgid "800$w"
+msgstr "800$a"
+
+#: ../../source/searching.rst:2281
+#, fuzzy
+msgid "810$w"
+msgstr "810$a"
+
+#: ../../source/searching.rst:2283
+#, fuzzy
+msgid "811$w"
+msgstr "811$a"
+
+#: ../../source/searching.rst:2285
+#, fuzzy
+msgid "830$w"
+msgstr "830$9"
+
+#: ../../source/searching.rst:2287 ../../source/searching.rst:2822
+#, fuzzy
+msgid "record-source"
+msgstr "acqsource"
+
+#: ../../source/searching.rst:2287
+msgid "008\\/39"
+msgstr ""
+
+#: ../../source/searching.rst:2289
+#, fuzzy
+msgid "related-periodical"
+msgstr "Related-periodical"
+
+#: ../../source/searching.rst:2295
+msgid "renewals"
+msgstr ""
+
+#: ../../source/searching.rst:2301
+#, fuzzy
+msgid "report-number"
+msgstr "Control-number"
+
+#: ../../source/searching.rst:2303
+msgid "reserves"
+msgstr ""
+
+#: ../../source/searching.rst:2305
+msgid "restricted"
+msgstr ""
+
+#: ../../source/searching.rst:2307
+#, fuzzy
+msgid "rtype"
+msgstr "ctype"
+
+#: ../../source/searching.rst:2307
+#, fuzzy
+msgid "leader\\/06"
+msgstr "記錄標示/06"
+
+#: ../../source/searching.rst:2309
+msgid "stack"
+msgstr ""
+
+#: ../../source/searching.rst:2311
+#, fuzzy
+msgid "stock-number"
+msgstr "Control-number"
+
+#: ../../source/searching.rst:2313 ../../source/searching.rst:2532
+msgid "su-geo"
+msgstr ""
+
+#: ../../source/searching.rst:2313
+#, fuzzy
+msgid "651$a"
+msgstr "651$9"
+
+#: ../../source/searching.rst:2327
+#, fuzzy
+msgid "650$a"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2329
+#, fuzzy
+msgid "650$b"
+msgstr "050$b"
+
+#: ../../source/searching.rst:2331
+#, fuzzy
+msgid "650$c"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2333
+#, fuzzy
+msgid "650$d"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2335
+#, fuzzy
+msgid "650$v"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2337
+#, fuzzy
+msgid "650$x"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2339
+#, fuzzy
+msgid "650$y"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2341
+#, fuzzy
+msgid "650$z"
+msgstr "650$9"
+
+#: ../../source/searching.rst:2347
+#, fuzzy
+msgid "subject-name-personal"
+msgstr "Subject-person-name"
+
+#: ../../source/searching.rst:2349 ../../source/searching.rst:2554
+msgid "suppress"
+msgstr ""
+
+#: ../../source/searching.rst:2351
+msgid "008\\/22"
+msgstr ""
+
+#: ../../source/searching.rst:2353
+#, fuzzy
+msgid "thematic-number"
+msgstr "Thematic-number"
+
+#: ../../source/searching.rst:2403
+#, fuzzy
+msgid "title-abbreviated"
+msgstr "Title, Title-abbreviated"
+
+#: ../../source/searching.rst:2409
+#, fuzzy
+msgid "title-cover"
+msgstr "Title-series"
+
+#: ../../source/searching.rst:2411
+#, fuzzy
+msgid "title-expanded"
+msgstr "Title, Title-expanded"
+
+#: ../../source/searching.rst:2415
+#, fuzzy
+msgid "title-former"
+msgstr "Title-uniform"
+
+#: ../../source/searching.rst:2421
+#, fuzzy
+msgid "title-key"
+msgstr "Title, Title-key"
+
+#: ../../source/searching.rst:2423
+#, fuzzy
+msgid "title-later"
+msgstr "Title-series"
+
+#: ../../source/searching.rst:2425
+#, fuzzy
+msgid "title-other-variant"
+msgstr "Title, Title-other-variant"
+
+#: ../../source/searching.rst:2435
+#, fuzzy
+msgid "title-uniform"
+msgstr "Title-uniform"
+
+#: ../../source/searching.rst:2447
+msgid "totalissues"
+msgstr ""
+
+#: ../../source/searching.rst:2447
+#, fuzzy
+msgid "942$9"
+msgstr "942$0"
+
+#: ../../source/searching.rst:2449
+#, fuzzy
+msgid "udc-classification"
+msgstr "Local-classification"
+
+#: ../../source/searching.rst:2451
+#, fuzzy
+msgid "uri"
+msgstr "uri:u"
+
+#: ../../source/searching.rst:2453
+msgid "withdrawn"
+msgstr ""
+
+#: ../../source/searching.rst:2459
+msgid "UNIMARC bibliographic indexes"
+msgstr ""
+
+#: ../../source/searching.rst:2464
+msgid "200$f"
+msgstr ""
+
+#: ../../source/searching.rst:2466
+msgid "200$g"
+msgstr ""
+
+#: ../../source/searching.rst:2470
+#, fuzzy
+msgid "701"
+msgstr "001"
+
+#: ../../source/searching.rst:2474
+msgid "105$a\\/12"
+msgstr ""
+
+#: ../../source/searching.rst:2476
+msgid "995$8"
+msgstr ""
+
+#: ../../source/searching.rst:2478
+msgid "105$a\\/04-07"
+msgstr ""
+
+#: ../../source/searching.rst:2480
+#, fuzzy
+msgid "099$c"
+msgstr "999$c"
+
+#: ../../source/searching.rst:2482
+msgid "995$5"
+msgstr ""
+
+#: ../../source/searching.rst:2484
+msgid "100$a\\/09-12"
+msgstr ""
+
+#: ../../source/searching.rst:2486
+#, fuzzy
+msgid "099$d"
+msgstr "999$d"
+
+#: ../../source/searching.rst:2488
+msgid "105$a\\/08"
+msgstr ""
+
+#: ../../source/searching.rst:2490
+msgid "995$c"
+msgstr ""
+
+#: ../../source/searching.rst:2492
+msgid "995$b"
+msgstr ""
+
+#: ../../source/searching.rst:2494
+msgid "461$9"
+msgstr ""
+
+#: ../../source/searching.rst:2496 ../../source/searching.rst:2500
+#: ../../source/searching.rst:2816
+#, fuzzy
+msgid "010$a $z"
+msgstr "410$a"
+
+#: ../../source/searching.rst:2498 ../../source/searching.rst:2502
+msgid "011$a $y $z"
+msgstr ""
+
+#: ../../source/searching.rst:2504
+msgid "995$9"
+msgstr ""
+
+#: ../../source/searching.rst:2506
+msgid "200$b"
+msgstr ""
+
+#: ../../source/searching.rst:2508
+msgid "995$r"
+msgstr ""
+
+#: ../../source/searching.rst:2510
+msgid "995$j"
+msgstr ""
+
+#: ../../source/searching.rst:2512
+msgid "105$a\\/11"
+msgstr ""
+
+#: ../../source/searching.rst:2514
+msgid "101$a"
+msgstr ""
+
+#: ../../source/searching.rst:2516
+#, fuzzy
+msgid "686"
+msgstr "086"
+
+#: ../../source/searching.rst:2518
+msgid "995$k"
+msgstr ""
+
+#: ../../source/searching.rst:2522
+msgid "995$e"
+msgstr ""
+
+#: ../../source/searching.rst:2526
+msgid "995$o"
+msgstr ""
+
+#: ../../source/searching.rst:2528
+msgid "995$n"
+msgstr ""
+
+#: ../../source/searching.rst:2530
+msgid "210$c"
+msgstr ""
+
+#: ../../source/searching.rst:2532
+msgid "607$a"
+msgstr ""
+
+#: ../../source/searching.rst:2538
+#, fuzzy
+msgid "601"
+msgstr "001"
+
+#: ../../source/searching.rst:2540
+#, fuzzy
+msgid "602"
+msgstr "020"
+
+#: ../../source/searching.rst:2542
+#, fuzzy
+msgid "604"
+msgstr "024"
+
+#: ../../source/searching.rst:2544
+#, fuzzy
+msgid "605"
+msgstr "005"
+
+#: ../../source/searching.rst:2546
+#, fuzzy
+msgid "606"
+msgstr "060"
+
+#: ../../source/searching.rst:2548
+#, fuzzy
+msgid "607"
+msgstr "007"
+
+#: ../../source/searching.rst:2550
+#, fuzzy
+msgid "608"
+msgstr "008"
+
+#: ../../source/searching.rst:2554
+msgid "955$n"
+msgstr ""
+
+#: ../../source/searching.rst:2556
+#, fuzzy
+msgid "100$a\\/17"
+msgstr "100$a"
+
+#: ../../source/searching.rst:2558 ../../source/searching.rst:2855
+#, fuzzy
+msgid "200$a"
+msgstr "100$a"
+
+#: ../../source/searching.rst:2560
+msgid "200$c"
+msgstr ""
+
+#: ../../source/searching.rst:2562
+msgid "200$d"
+msgstr ""
+
+#: ../../source/searching.rst:2564
+msgid "200$e"
+msgstr ""
+
+#: ../../source/searching.rst:2566
+msgid "200$h"
+msgstr ""
+
+#: ../../source/searching.rst:2568
+msgid "200$i"
+msgstr ""
+
+#: ../../source/searching.rst:2570
+#, fuzzy
+msgid "205"
+msgstr "005"
+
+#: ../../source/searching.rst:2572
+msgid "304$a"
+msgstr ""
+
+#: ../../source/searching.rst:2574
+msgid "327$a"
+msgstr ""
+
+#: ../../source/searching.rst:2576
+msgid "327$b"
+msgstr ""
+
+#: ../../source/searching.rst:2578
+msgid "327$c"
+msgstr ""
+
+#: ../../source/searching.rst:2580
+msgid "327$d"
+msgstr ""
+
+#: ../../source/searching.rst:2582
+msgid "327$e"
+msgstr ""
+
+#: ../../source/searching.rst:2584
+msgid "327$f"
+msgstr ""
+
+#: ../../source/searching.rst:2586
+msgid "327$g"
+msgstr ""
+
+#: ../../source/searching.rst:2588
+msgid "327$h"
+msgstr ""
+
+#: ../../source/searching.rst:2590
+msgid "327$i"
+msgstr ""
+
+#: ../../source/searching.rst:2592
+msgid "328$t"
+msgstr ""
+
+#: ../../source/searching.rst:2598
+msgid "412$t"
+msgstr ""
+
+#: ../../source/searching.rst:2600
+msgid "413$t"
+msgstr ""
+
+#: ../../source/searching.rst:2602
+msgid "421$t"
+msgstr ""
+
+#: ../../source/searching.rst:2604
+msgid "422$t"
+msgstr ""
+
+#: ../../source/searching.rst:2606
+msgid "423$t"
+msgstr ""
+
+#: ../../source/searching.rst:2608
+msgid "424$t"
+msgstr ""
+
+#: ../../source/searching.rst:2610
+msgid "425$t"
+msgstr ""
+
+#: ../../source/searching.rst:2612
+msgid "430$t"
+msgstr ""
+
+#: ../../source/searching.rst:2614
+msgid "431$t"
+msgstr ""
+
+#: ../../source/searching.rst:2616
+msgid "432$t"
+msgstr ""
+
+#: ../../source/searching.rst:2618
+msgid "433$t"
+msgstr ""
+
+#: ../../source/searching.rst:2620
+msgid "434$t"
+msgstr ""
+
+#: ../../source/searching.rst:2622
+msgid "435$t"
+msgstr ""
+
+#: ../../source/searching.rst:2624
+msgid "436$t"
+msgstr ""
+
+#: ../../source/searching.rst:2626
+msgid "437$t"
+msgstr ""
+
+#: ../../source/searching.rst:2628
+#, fuzzy
+msgid "440$t"
+msgstr "440$a"
+
+#: ../../source/searching.rst:2630
+msgid "441$t"
+msgstr ""
+
+#: ../../source/searching.rst:2632
+msgid "442$t"
+msgstr ""
+
+#: ../../source/searching.rst:2634
+msgid "443$t"
+msgstr ""
+
+#: ../../source/searching.rst:2636
+msgid "444$t"
+msgstr ""
+
+#: ../../source/searching.rst:2638
+msgid "445$t"
+msgstr ""
+
+#: ../../source/searching.rst:2640
+msgid "446$t"
+msgstr ""
+
+#: ../../source/searching.rst:2642
+msgid "447$t"
+msgstr ""
+
+#: ../../source/searching.rst:2644
+msgid "448$t"
+msgstr ""
+
+#: ../../source/searching.rst:2646
+msgid "451$t"
+msgstr ""
+
+#: ../../source/searching.rst:2648
+#, fuzzy
+msgid "452$t"
+msgstr "952$t"
+
+#: ../../source/searching.rst:2650
+msgid "453$t"
+msgstr ""
+
+#: ../../source/searching.rst:2652
+msgid "454$t"
+msgstr ""
+
+#: ../../source/searching.rst:2654
+msgid "455$t"
+msgstr ""
+
+#: ../../source/searching.rst:2656
+msgid "456$t"
+msgstr ""
+
+#: ../../source/searching.rst:2658
+msgid "461$t"
+msgstr ""
+
+#: ../../source/searching.rst:2660
+msgid "462$t"
+msgstr ""
+
+#: ../../source/searching.rst:2662
+msgid "463$t"
+msgstr ""
+
+#: ../../source/searching.rst:2664
+msgid "464$t"
+msgstr ""
+
+#: ../../source/searching.rst:2666
+msgid "470$t"
+msgstr ""
+
+#: ../../source/searching.rst:2668
+msgid "481$t"
+msgstr ""
+
+#: ../../source/searching.rst:2670
+msgid "482$t"
+msgstr ""
+
+#: ../../source/searching.rst:2672
+msgid "488$t"
+msgstr ""
+
+#: ../../source/searching.rst:2674
+msgid "225$a"
+msgstr ""
+
+#: ../../source/searching.rst:2680
+msgid "Authority record indexes"
+msgstr ""
+
+#: ../../source/searching.rst:2685
+msgid "MARC21 authority indexes"
+msgstr ""
+
+#: ../../source/searching.rst:2690
+#, fuzzy
+msgid "Corporate-name-see-also-from"
+msgstr "Corporate-name"
+
+#: ../../source/searching.rst:2690 ../../source/searching.rst:2748
+#: ../../source/searching.rst:2774
+msgid "510(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2692
+#, fuzzy
+msgid "Corporate-name-see-from"
+msgstr "Corporate-name"
+
+#: ../../source/searching.rst:2692 ../../source/searching.rst:2742
+#: ../../source/searching.rst:2754 ../../source/searching.rst:2794
+msgid "410(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2694
+msgid "Descriptive-cataloging-rules"
+msgstr ""
+
+#: ../../source/searching.rst:2694
+msgid "008\\/10"
+msgstr ""
+
+#: ../../source/searching.rst:2696 ../../source/searching.rst:2833
+msgid "Heading"
+msgstr ""
+
+#: ../../source/searching.rst:2696 ../../source/searching.rst:2736
+#: ../../source/searching.rst:2766 ../../source/searching.rst:2820
+msgid "100(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2698
+msgid "110(abcdefghjklnpqstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2700
+msgid "111(acdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2702
+msgid "130(adefghjklnpqstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2704
+msgid "148(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2706
+msgid "150(abgvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2708
+msgid "151(agvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2710
+msgid "155(avxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2712 ../../source/searching.rst:2855
+msgid "Heading-Main"
+msgstr ""
+
+#: ../../source/searching.rst:2718
+#, fuzzy
+msgid "130$a"
+msgstr "130$n"
+
+#: ../../source/searching.rst:2720
+msgid "148$a"
+msgstr ""
+
+#: ../../source/searching.rst:2722
+msgid "150$a"
+msgstr ""
+
+#: ../../source/searching.rst:2724
+msgid "151$a"
+msgstr ""
+
+#: ../../source/searching.rst:2726
+msgid "155$a"
+msgstr ""
+
+#: ../../source/searching.rst:2728
+msgid "Heading-use-main-or-added-entry"
+msgstr ""
+
+#: ../../source/searching.rst:2728
+msgid "008\\/14"
+msgstr ""
+
+#: ../../source/searching.rst:2730
+msgid "Heading-use-series-added-entry"
+msgstr ""
+
+#: ../../source/searching.rst:2730
+msgid "008\\/16"
+msgstr ""
+
+#: ../../source/searching.rst:2732
+msgid "Heading-use-subject-added-entry"
+msgstr ""
+
+#: ../../source/searching.rst:2732
+msgid "008\\/15"
+msgstr ""
+
+#: ../../source/searching.rst:2734
+msgid "Kind-of-record"
+msgstr ""
+
+#: ../../source/searching.rst:2734
+msgid "008\\/09"
+msgstr ""
+
+#: ../../source/searching.rst:2736 ../../source/searching.rst:2877
+msgid "Match"
+msgstr ""
+
+#: ../../source/searching.rst:2738 ../../source/searching.rst:2758
+#: ../../source/searching.rst:2760
+msgid "111(acdefghjklnpqstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2740 ../../source/searching.rst:2752
+#: ../../source/searching.rst:2770 ../../source/searching.rst:2792
+msgid "400(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2744 ../../source/searching.rst:2756
+#: ../../source/searching.rst:2764
+msgid "411(acdefghjklnpqstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2746 ../../source/searching.rst:2768
+#: ../../source/searching.rst:2772
+msgid "500(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2750 ../../source/searching.rst:2762
+msgid "511(acdefghjklnpqstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2752
+msgid "Match-heading-see-from"
+msgstr ""
+
+#: ../../source/searching.rst:2758
+msgid "Meeting-name"
+msgstr ""
+
+#: ../../source/searching.rst:2760
+msgid "Meeting-name-heading"
+msgstr ""
+
+#: ../../source/searching.rst:2762
+msgid "Meeting-name-see-also-from"
+msgstr ""
+
+#: ../../source/searching.rst:2764
+msgid "Meeting-name-see-from"
+msgstr ""
+
+#: ../../source/searching.rst:2766
+#, fuzzy
+msgid "Personal-name-heading"
+msgstr "Personal-name"
+
+#: ../../source/searching.rst:2768
+#, fuzzy
+msgid "Personal-name-see-also-from"
+msgstr "Personal-name"
+
+#: ../../source/searching.rst:2770
+#, fuzzy
+msgid "Personal-name-see-from"
+msgstr "Personal-name"
+
+#: ../../source/searching.rst:2772
+msgid "See-also-from"
+msgstr ""
+
+#: ../../source/searching.rst:2776
+msgid "511a(bcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2778
+msgid "530(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2780
+msgid "547(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2782
+msgid "548(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2784
+msgid "550(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2786
+msgid "551(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2788
+msgid "555(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2790
+msgid "562(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2792
+msgid "See-from"
+msgstr ""
+
+#: ../../source/searching.rst:2796
+msgid "411(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2798
+msgid "430(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2800
+msgid "440(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2802
+msgid "441(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2804
+msgid "444(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2806
+msgid "447(abcdefghjklmnopqrstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2808
+msgid "448(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2810
+msgid "462(abcdefghklmnoprstvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2812
+msgid "Subject-heading-thesaurus"
+msgstr ""
+
+#: ../../source/searching.rst:2812
+msgid "008\\/11"
+msgstr ""
+
+#: ../../source/searching.rst:2814 ../../source/searching.rst:2969
+#, fuzzy
+msgid "authtype"
+msgstr "ctype"
+
+#: ../../source/searching.rst:2814
+#, fuzzy
+msgid "942$a"
+msgstr "942$0"
+
+#: ../../source/searching.rst:2822
+msgid "040(acd)"
+msgstr ""
+
+#: ../../source/searching.rst:2828
+msgid "UNIMARC authority indexes"
+msgstr ""
+
+#: ../../source/searching.rst:2833
+msgid "200(abcdfgjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2835
+msgid "210(abcdefghjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2837
+msgid "215(ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2839
+msgid "216(afcjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2841
+msgid "220(afjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2843
+msgid "230(abhijklmnqrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2845
+msgid "235(abejkmrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2847
+msgid "240(atjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2849
+msgid "250(ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2851
+msgid "260(abcdjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2853
+msgid "280(ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2857
+#, fuzzy
+msgid "210$a"
+msgstr "410$a"
+
+#: ../../source/searching.rst:2859
+msgid "215$a"
+msgstr ""
+
+#: ../../source/searching.rst:2861
+msgid "216$a"
+msgstr ""
+
+#: ../../source/searching.rst:2863
+#, fuzzy
+msgid "220$a"
+msgstr "020$a"
+
+#: ../../source/searching.rst:2865
+msgid "230$a"
+msgstr ""
+
+#: ../../source/searching.rst:2867
+msgid "235$a"
+msgstr ""
+
+#: ../../source/searching.rst:2869
+#, fuzzy
+msgid "240$a"
+msgstr "240$r"
+
+#: ../../source/searching.rst:2871
+msgid "250$a"
+msgstr ""
+
+#: ../../source/searching.rst:2875
+msgid "280$a"
+msgstr ""
+
+#: ../../source/searching.rst:2877
+msgid "200(3478abcdfgjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2879
+msgid "210(3478abcdefghxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2881
+msgid "215(78ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2883
+msgid "216(378acfjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2885
+msgid "220(378afjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2887
+msgid "230(8abhijklmqrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2889
+msgid "235(378abeijkmratsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2891
+msgid "240(8abcfjtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2893
+msgid "250(8abcdjvxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2895
+msgid "260(378abcd)"
+msgstr ""
+
+#: ../../source/searching.rst:2897
+msgid "280(378ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2899
+msgid "400(0234568abcdfgjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2901
+msgid "410(02345678abcdefghjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2903
+msgid "415(0235678ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2905
+msgid "416(acfjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2907
+msgid "420(afjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2909
+msgid "430(0235678abhijklmnqrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2911
+msgid "435(0235678abejkmrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2913
+msgid "440(0235678abcdfjtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2915
+msgid "445(ajtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2917
+msgid "450(0235678ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2919
+msgid "460(abcd)"
+msgstr ""
+
+#: ../../source/searching.rst:2921
+msgid "480(ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2923
+msgid "500(023456789abcdfgjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2925
+msgid "510(02345678abcdefghjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2927
+msgid "515(0356789ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2929
+msgid "516(9acfjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2931
+msgid "520(9afjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2933
+msgid "530(02356789abhijklmnqrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2935
+msgid "535(02356789abjkmqrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2937
+msgid "540(0235678ajtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2939
+msgid "545(9ajtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2941
+msgid "550(02356789abjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2943
+msgid "560(59abcd)"
+msgstr ""
+
+#: ../../source/searching.rst:2945
+msgid "580(59ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2947
+msgid "700(23478abcdfgjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2949
+msgid "710(23478abcdefghjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2951
+msgid "715(2378ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2953
+msgid "716(acfjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2955
+msgid "720(afjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2957
+msgid "730(2378abhijklmnqrsuwxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2959
+msgid "740(2378ajtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2961
+msgid "745(378ajtxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2963
+msgid "750(23789abjxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2965
+msgid "760(abcd)"
+msgstr ""
+
+#: ../../source/searching.rst:2967
+msgid "780(ajxyz)"
+msgstr ""
+
+#: ../../source/searching.rst:2969
+#, fuzzy
+msgid "152$b"
+msgstr "952$b"
+
+#~ msgid "|image1062|"
+#~ msgstr "|image1062|"
+
+#~ msgid "|image1063|"
+#~ msgstr "|image1063|"
+
+#~ msgid "|image1064|"
+#~ msgstr "|image1064|"
+
+#~ msgid "Indexing and Searching Description"
+#~ msgstr "索引與搜尋說明"
+
+#~ msgid "|image1037|"
+#~ msgstr "|image1037|"
+
+#~ msgid ""
+#~ "Suppose you want to find material about how libraries are using mashups. "
+#~ "You'll select the major words and enter them into the persistent search "
+#~ "box."
+#~ msgstr ""
+#~ "假設我們想找混搭使用圖書館資源。先選取主要的字詞，再把它們鍵入搜尋盒。"
+
+#~ msgid "|image1038|"
+#~ msgstr "|image1038|"
+
+#~ msgid "The response to this search is:"
+#~ msgstr "此搜尋的回應是："
+
+#~ msgid "|image1039|"
+#~ msgstr "|image1039|"
+
+#~ msgid ""
+#~ "The order of the words does not affect the retrieval results, so you "
+#~ "could also enter the search as \"mashups library\". The response to this "
+#~ "search is results"
+#~ msgstr "鍵詞的順序不影響搜尋的結果，所以也可鍵入 \"混搭圖書館\"。結果是"
+
+#~ msgid "|image1040|"
+#~ msgstr "|image1040|"
+
+#~ msgid "|image1041|"
+#~ msgstr "|image1041|"
+
+#~ msgid ""
+#~ "When you can't find the most appropriate material with a general search, "
+#~ "you can move to the Advanced Search page by clicking on the Search option "
+#~ "on the persistent toolbar."
+#~ msgstr ""
+#~ "以標準搜尋盒找不到適當的資料時 ，試試線上公用目錄搜尋盒左下方的進階搜尋連"
+#~ "結。"
+
+#~ msgid "|image1042|"
+#~ msgstr "|image1042|"
+
+#~ msgid ""
+#~ "The first limiting section on the Advanced Search page provides a quick "
+#~ "and simple way to use the Boolean operators in your search. Note that "
+#~ "this display depends on a system preference setting. This option can be "
+#~ "found on the Administration > System Preferences > Searching page. The "
+#~ "option called :ref:`expandedSearchOption` must be set to 'show' to see "
+#~ "the following display."
+#~ msgstr ""
+#~ "進階搜尋的第一個區塊是布林邏輯運算元。該區塊的內容由系統偏好設定決定。此選"
+#~ "項可在管理 > 系統偏好 > 搜尋頁看到。系統偏好 :ref:`expandedSearchOption` "
+#~ "必須設定為 '顯示' 才能順利運作。"
+
+#~ msgid "|image1043|"
+#~ msgstr "|image1043|"
+
+#~ msgid "A sample search is shown next, followed by its results:"
+#~ msgstr "搜尋範例如下，以及其結果："
+
+#~ msgid "|image1044|"
+#~ msgstr "|image1044|"
+
+#~ msgid "|image1045|"
+#~ msgstr "|image1045|"
+
+#~ msgid ""
+#~ "When you use the Boolean operators to broaden or narrow a search, "
+#~ "remember the action of each operator. The 'and' operator narrows the "
+#~ "results you'll retrieve because the search will retrieve the records that "
+#~ "include all your search terms. The 'or' operator expands the results "
+#~ "because the search will look for occurrences of all of your search terms. "
+#~ "The 'not' operator excludes records with the term that follows the "
+#~ "operator."
+#~ msgstr ""
+#~ "布林邏輯運算元可以擴大或縮小搜尋的結果，每個運算都需要運算元。'and' 是交集"
+#~ "縮小搜尋的結果。'or' 是聯集擴大搜尋結果。'not' 是差集搜尋不符合該字串的結"
+#~ "果。"
+
+#~ msgid ""
+#~ "Note: If you leave this :ref:`expandedSearchOption` set to 'don't show', "
+#~ "this is the display you will see:"
+#~ msgstr ""
+#~ "說明：若設定 :ref:`expandedSearchOption` 偏好為 '不顯示'，則顯示的畫面略有"
+#~ "不同："
+
+#~ msgid "|image1046|"
+#~ msgstr "|image1046|"
+
+#~ msgid ""
+#~ "The Advanced Search page then shows the multiple kinds of limits that can "
+#~ "be applied to your search results. Either check a box or select from the "
+#~ "drop down menus to narrow your search. You will type the year, year "
+#~ "range, or a 'greater than (>)' or 'less than (<)' year."
+#~ msgstr ""
+#~ "進階搜尋頁面顯金示多個篩選的機制。從下拉選單勾選或不勾選就能夠縮小或擴大搜"
+#~ "尋的範圍。可以鍵入年份、年份區間、或使用 '大於 (>)' 或 '小於(<)' 年份。"
+
+#~ msgid "|image1047|"
+#~ msgstr "|image1047|"
+
+#~ msgid ""
+#~ "Finally, you can choose how the results will be sorted. The pre-defined "
+#~ "sort options are in the final area of the Advanced Search screen."
+#~ msgstr ""
+#~ "最後，選擇搜尋結果的排序方式。預設的排序選項在進階搜尋頁面最得一個區塊。"
+
+#~ msgid "|image1048|"
+#~ msgstr "|image1048|"
+
+#~ msgid ""
+#~ "The default sort is by relevance, although you can choose to sort by "
+#~ "author, by title, by call number, by dates, or by popularity (which uses "
+#~ "the information on total issues found in the items table). If you would "
+#~ "prefer a different default sort, you can set :ref:`defaultSortField "
+#~ "<defaultsortfield-and-defaultsortorder-label>` to one of the other "
+#~ "choices in Administration > System Preferences > Searching."
+#~ msgstr ""
+#~ "預設的排序值是相關，還可以依照著者、題名、索書號、日期、熱門程度等方式排序"
+#~ "(使用館藏表單找到的所有內容)。可以從 :ref:`defaultSortField "
+#~ "<defaultsortfield-&-defaultsortorder-label>` 偏好裡，設定管理 &gt; 系統偏"
+#~ "好 &gt; 搜尋裡的選項改變預設的排序值。"
+
+#~ msgid "|image1329|"
+#~ msgstr "|image1329|"
+
+#~ msgid ""
+#~ "When there are more than five facets in a category, a 'Show more' link "
+#~ "will appear. You can control the display of the facets using the "
+#~ "following systempreferences: :ref:`displayFacetCount`, :ref:"
+#~ "`DisplayLibraryFacets`, :ref:`FacetLabelTruncationLength`, :ref:"
+#~ "`FacetMaxCount`, :ref:`maxRecordsForFacets`, and :ref:"
+#~ "`UNIMARCAuthorsFacetsSeparator`."
+#~ msgstr ""
+#~ "此範圍內超過5個類型，將出現 '顯示更多' 連結。可以經由系統偏好：:ref:"
+#~ "`displayFacetCount`、:ref:`DisplayLibraryFacets `、:ref:"
+#~ "`FacetLabelTruncationLength`、:ref:`FacetMaxCount`、:ref:"
+#~ "`maxRecordsForFacets` 與 :ref:`UNIMARCAuthorsFacetsSeparator` 控制顯示內"
+#~ "容。"
+
+#~ msgid "'Sort': lets you choose a sorting field and order."
+#~ msgstr "'排序'：選擇排序的欄位及方法。"
+
+#~ msgid "|image1330|"
+#~ msgstr "|image1330|"
+
+#~ msgid ""
+#~ "To the right of each record are the holdings information and availability."
+#~ msgstr "每筆紀錄的右方有預約及可及性資訊。"
+
+#~ msgid "**Important**"
+#~ msgstr "**重要**"
+
+#~ msgid ""
+#~ "At the top of the advanced search page in the staff client you will see a "
+#~ "link to 'Go to item search'"
+#~ msgstr "在館員介面的進階搜尋頁面您可看到 '至館藏搜尋' 連結"
+
+#~ msgid ""
+#~ "<facetlabeltruncationlength-label>`, :ref:`FacetMaxCount <facetmaxcount-"
+#~ "label>`,"
+#~ msgstr ""
+#~ "<facetlabeltruncationlength-label>`, :ref:`FacetMaxCount <facetmaxcount-"
+#~ "label>`,"
+
+#~ msgid ""
+#~ ":ref:`maxRecordsForFacets <maxrecordsforfacets-label>`, and :ref:"
+#~ "`UNIMARCAuthorsFacetsSeparator"
+#~ msgstr ""
+#~ ":ref:`maxRecordsForFacets <maxrecordsforfacets-label>` 和 :ref:"
+#~ "`UNIMARCAuthorsFacetsSeparator"
+
+#~ msgid "<unimarcauthorsfacetsseparator-label>`."
+#~ msgstr "<unimarcauthorsfacetsseparator-label>`。"

@@ -1,149 +1,133 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-hi\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:51-0300\n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-05-25 20:29-0300\n"
 "Language-Team: Koha Translation Team \n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-
-#: ../../source/lists.rst:4
-msgid "Lists & Cart"
-msgstr "सूची और कार्ट"
+"X-Pootle-Path: /hi/manual22.11/lists.po\n"
+"X-Pootle-Revision: 1\n"
 
 #: ../../source/lists.rst:6
+msgid "Lists and cart"
+msgstr "सूची और कार्ट"
+
+#: ../../source/lists.rst:8
 msgid ""
 "Lists are a way to save a collection of content on a specific topic or for a "
-"specific purpose. The Cart is a session specific storage space."
+"specific purpose. The cart is a session specific storage space."
 msgstr ""
 "सूचियाँ एक विशिष्ट विषय पर या किसी विशेष प्रयोजन के लिए सामग्री का एक संग्रह को बचाने "
 "के लिए एक तरीका है। कार्ट एक सत्र के विशिष्ट भंडारण स्थान है।"
 
-#: ../../source/lists.rst:9
+#: ../../source/lists.rst:11
 msgid "*Get there:* More > Lists"
 msgstr "* वहां जाओ: * अधिक> सूची"
 
-#: ../../source/lists.rst:14
+#: ../../source/lists.rst:16
 msgid "Lists"
 msgstr "सूचियाँ"
 
-#: ../../source/lists.rst:19
-msgid "Create a List"
-msgstr "एक सूची बनाएँ"
-
 #: ../../source/lists.rst:21
-msgid ""
-"A list can be created by visiting the Lists page and clicking 'New List'"
-msgstr "एक सूची सूचियाँ पेज पर जाकर और 'नई सूची' पर क्लिक करके बनाया जा सकता है"
+msgid "Create a list"
+msgstr "एक नई सूची बनाएँ"
 
 #: ../../source/lists.rst:23
-msgid "|image868|"
-msgstr "|छवि868|"
+msgid ""
+"A list can be created by visiting the Lists page and clicking 'New list'"
+msgstr "एक सूची सूचियाँ पेज पर जाकर और 'नई सूची' पर क्लिक करके बनाया जा सकता है"
 
 #: ../../source/lists.rst:25
+msgid "|newlistbutton|"
+msgstr ""
+
+#: ../../source/lists.rst:27
 msgid "The new list form offers several options for creating your list:"
 msgstr "नई सूची प्रपत्र अपनी सूची बनाने के लिए कई विकल्प प्रदान करता है:"
 
-#: ../../source/lists.rst:27
-msgid "|image869|"
-msgstr "|छवि869|"
-
 #: ../../source/lists.rst:29
-msgid "The name is what will appear on the list of Lists"
-msgstr "क्या नाम सूचियों की सूची पर दिखाई देगा"
+msgid "|newlistform|"
+msgstr ""
 
 #: ../../source/lists.rst:31
+msgid "The name is what will appear on the list of lists"
+msgstr "क्या नाम सूचियों की सूची पर दिखाई देगा"
+
+#: ../../source/lists.rst:33
 msgid "You can also choose how to sort the list"
 msgstr "तुम भी कैसे सूची को सॉर्ट करने के लिए चुन सकते हैं"
 
-#: ../../source/lists.rst:33
-msgid "Next decide if your list is going to be private or public"
-msgstr "इसके बाद तय अगर अपनी सूची में निजी या सार्वजनिक होने जा रहा है"
-
 #: ../../source/lists.rst:35
-msgid ""
-"A Private List is managed by you and can be seen only by you (depending on "
-"your permissions settings below)"
-msgstr ""
-"एक निजी सूची आप द्वारा किया जाता है और केवल (नीचे अपनी अनुमतियाँ सेटिंग्स पर निर्भर "
-"करता है) आप के द्वारा देखा जा सकता है"
+msgid "Next, decide if your list is going to be private or public"
+msgstr "अगला, तय करें कि आपकी सूची निजी या सार्वजनिक होने जा रही है"
 
-#: ../../source/lists.rst:38
-msgid ""
-"A Public List can be seen by everybody, but managed only by you (depending "
-"on your permissions settings below)"
-msgstr ""
-"एक सार्वजनिक सूची हर किसी के द्वारा देखा जा सकता है, लक्ष्य केवल आपके द्वारा प्रबंधित "
-"(नीचे अपनी अनुमतियाँ सेटिंग्स के आधार पर)"
+#: ../../source/lists.rst:37 ../../source/lists.rst:64
+msgid "A private list can be seen only by you"
+msgstr "एक निजी सूची केवल आपके द्वारा देखी जा सकती है"
+
+#: ../../source/lists.rst:39 ../../source/lists.rst:66
+msgid "A public list can be seen by everybody"
+msgstr "एक सार्वजनिक सूची को हर कोई देख सकता है"
 
 #: ../../source/lists.rst:41
 msgid ""
-"Finally decide what your permissions will be on the list. You can allow or "
-"disallow:"
-msgstr "अंत में तय करें कि आपकी अनुमति सूची में क्या होगी। आप अनुमति या अस्वीकार कर सकते हैं:"
+"Finally decide what your permissions will be on the list. You can allow "
+"changes to the list from:"
+msgstr ""
+"अंत में तय करें कि आपकी अनुमति सूची में क्या होगी। आप सूची से परिवर्तन की अनुमति दे सकते हैं:"
 
 #: ../../source/lists.rst:44
-msgid "anyone else to add entries"
-msgstr "किसी और प्रविष्टियों को जोड़ने के लिए"
+msgid "Nobody: this will close the list to contributions"
+msgstr "कोई नहीं: यह योगदान के लिए सूची को बंद कर देगा"
 
 #: ../../source/lists.rst:46
-msgid "anyone to remove his own contributed entries"
-msgstr "कोई भी अपनी योगदान प्रविष्टियों को हटा सकता हैं"
+msgid "Owner only: only you will be able to add or remove items from the list"
+msgstr "केवल स्वामी: केवल आप सूची से आइटम जोड़ने या निकालने में सक्षम होंगे"
 
 #: ../../source/lists.rst:48
-msgid "**Note**"
-msgstr "**नोट**"
-
-#: ../../source/lists.rst:50
 msgid ""
-"The owner of a list is always allowed to add entries, but needs permission "
-"to remove."
+"Anyone seeing this list: other users will be able to add or remove items "
+"from the list"
 msgstr ""
-"एक सूची के मालिक हमेशा प्रविष्टियों को जोड़ने के लिए अनुमति दी है, लेकिन दूर करने के लिए "
-"अनुमति की जरूरत है।"
+"इस सूची को देखने वाला कोई भी व्यक्ति: अन्य उपयोगकर्ता सूची से आइटम जोड़ने या निकालने में "
+"सक्षम होंगे"
 
-#: ../../source/lists.rst:53
-msgid "anyone to remove other contributed entries"
-msgstr "किसी भी अन्य योगदान प्रविष्टियों को हटाने के लिए"
-
-#: ../../source/lists.rst:55
+#: ../../source/lists.rst:51
 msgid "A list can also be created from the catalog search results"
 msgstr "एक सूची भी सूची खोज परिणामों से बनाया जा सकता है"
 
-#: ../../source/lists.rst:57
-msgid "|image870|"
-msgstr "|छवि870|"
+#: ../../source/lists.rst:53
+msgid "|newlistsearch|"
+msgstr ""
 
-#: ../../source/lists.rst:59
+#: ../../source/lists.rst:55
 msgid "Check the box to the left of the titles you want to add to the new list"
 msgstr "खिताब के बाईं ओर बॉक्स को चेक करें यदि आप नई सूची में जोड़ना चाहते हैं"
 
-#: ../../source/lists.rst:62
-msgid "Choose [New List] from the 'Add to:' pull down menu"
+#: ../../source/lists.rst:58
+msgid "Choose 'New list' from the 'Add to:' pull down menu"
 msgstr "पुलडाउन मेनू: 'में जोड़ें' से [नई सूची] चुनें"
 
-#: ../../source/lists.rst:64
-msgid "|image871|"
-msgstr "|छवि871|"
+#: ../../source/lists.rst:60
+msgid "|newlistfromsearch|"
+msgstr ""
 
-#: ../../source/lists.rst:66
+#: ../../source/lists.rst:62
 msgid "Name the list and choose what type of list this is"
 msgstr "सूची का नाम और चयन सूची की किस प्रकार यह है"
 
 #: ../../source/lists.rst:68
-msgid "A Private List is managed by you and can be seen only by you"
-msgstr "एक निजी सूची आप द्वारा किया जाता है और केवल आप के द्वारा देखा जा सकता है"
+msgid ""
+"The list will have the default sort (title) and the default modification "
+"permissions (owner only)."
+msgstr "सूची में डिफ़ॉल्ट सॉर्ट (शीर्षक) और डिफ़ॉल्ट संशोधन अनुमतियाँ (केवल स्वामी) होंगी।"
 
-#: ../../source/lists.rst:70
-msgid "A Public List can be seen by everybody, but managed only by you"
-msgstr ""
-"एक सार्वजनिक सूची हर किसी के द्वारा देखा जा सकता है, लेकिन आप के द्वारा ही प्रबंधित होगा"
-
-#: ../../source/lists.rst:72
+#: ../../source/lists.rst:71
 msgid ""
 "Once the list is saved it will accessible from the Lists page and from the "
 "'Add to' menu at the top of the search results."
@@ -151,36 +135,36 @@ msgstr ""
 "एक बार सूची सहेजा जाता है यह सूची पेज से और से सुलभ होगा खोज परिणामों के शीर्ष पर मेनू 'में "
 "जोड़ें'।"
 
-#: ../../source/lists.rst:78
-msgid "Add to a List"
-msgstr "एक सूची में जोड़ें: "
+#: ../../source/lists.rst:77
+msgid "Add to a list"
+msgstr "एक सूची में जोड़ें"
 
-#: ../../source/lists.rst:80
+#: ../../source/lists.rst:79
 msgid ""
 "To add titles to an existing list click on the list name from the page of "
 "lists"
 msgstr ""
 "सूचियों के पेज से सूची के नाम पर किसी मौजूदा सूची क्लिक करने के लिए शीर्षक जोड़ने के लिए"
 
-#: ../../source/lists.rst:83
-msgid "|image872|"
-msgstr "|छवि872|"
+#: ../../source/lists.rst:82 ../../source/lists.rst:103
+msgid "|listslist|"
+msgstr ""
 
-#: ../../source/lists.rst:85
+#: ../../source/lists.rst:84
 msgid "To open a list you can click the list name."
 msgstr "एक सूची को खोलने के लिए आप सूची का नाम क्लिक कर सकते हैं।"
 
-#: ../../source/lists.rst:87
+#: ../../source/lists.rst:86
 msgid ""
 "From that page you can add titles by scanning barcodes into the box at the "
 "bottom of the page"
 msgstr "उस पृष्ठ से आप पृष्ठ के नीचे स्थित बॉक्स में बारकोड को स्कैन करके शीर्षक जोड़ सकते हैं"
 
-#: ../../source/lists.rst:90
-msgid "|image873|"
-msgstr "|छवि873|"
+#: ../../source/lists.rst:89 ../../source/lists.rst:107
+msgid "|listcontents|"
+msgstr ""
 
-#: ../../source/lists.rst:92
+#: ../../source/lists.rst:91
 msgid ""
 "A title can also be added to a list by selecting titles on the search "
 "results page and choosing the list from the 'Add to' menu"
@@ -188,99 +172,65 @@ msgstr ""
 "एक शीर्षक भी खोज परिणाम पृष्ठ पर शीर्षक का चयन और 'में जोड़ें' मेनू से सूची का चयन करके एक "
 "सूची में जोड़ा जा सकता है"
 
-#: ../../source/lists.rst:95
-msgid "|image874|"
-msgstr "|छवि874|"
+#: ../../source/lists.rst:94
+#, fuzzy
+msgid "|addtolist|"
+msgstr "एक सूची में जोड़ें"
 
-#: ../../source/lists.rst:100
-msgid "Viewing Lists"
-msgstr "सूचियाँ को देखने"
+#: ../../source/lists.rst:99
+msgid "Viewing lists"
+msgstr "सूची देखना"
 
-#: ../../source/lists.rst:102
+#: ../../source/lists.rst:101
 msgid "To see the contents of a list, visit the Lists page on the staff client"
 msgstr "एक सूची की सामग्री को देखने के लिए, स्टाफ ग्राहक पर सूचियाँ पृष्ठ पर जाएँ"
 
-#: ../../source/lists.rst:104
-msgid "|image875|"
-msgstr "|छवि875|"
+#: ../../source/lists.rst:105
+msgid "Clicking on the 'List name' will show the contents of the list"
+msgstr "'सूची के नाम' पर क्लिक करने पर सूची की सामग्री दिखाई देगी"
 
-#: ../../source/lists.rst:106
-msgid "Clicking on the 'List Name' will show the contents of the list"
-msgstr "'सूची का नाम' पर क्लिक करके सूची की सामग्री दिखाएगा"
-
-#: ../../source/lists.rst:108
-msgid "|image876|"
-msgstr "|छवि876|"
-
-#: ../../source/lists.rst:110 ../../source/lists.rst:169
+#: ../../source/lists.rst:109 ../../source/lists.rst:156
 msgid "From this list of items you can perform several actions"
 msgstr "आइटम में से इस सूची से आप कई कार्यों प्रदर्शन कर सकते हैं"
 
-#: ../../source/lists.rst:112
+#: ../../source/lists.rst:111
 msgid "'New list' will allow you to create another list"
 msgstr "'नई सूची' आप को एक और सूची बनाने के लिए अनुमति देगा"
 
-#: ../../source/lists.rst:114
+#: ../../source/lists.rst:113
 msgid ""
-"'Edit' will allow you to edit the description and permissions for this list"
-msgstr "'संपादन' आप इस सूची के लिए विवरण और अनुमतियाँ संपादित करने की अनुमति देगा"
-
-#: ../../source/lists.rst:117
-msgid ""
-"'Send list' will send the list to the email address you enter (:ref:`view "
-"sample List email <example-email-from-list-label>`)"
+"'Edit' will allow you to edit the description and permissions for this list, "
+"or delete this list"
 msgstr ""
-"'भेजें सूची' आपके द्वारा दर्ज ईमेल पते पर सूची भेजेगी (: रेफरी: `नमूना सूची ईमेल देखें <example-"
-"email-from-list-label>`)"
+"'संपादित करें' आपको इस सूची के विवरण और अनुमतियों को संपादित करने या इस सूची को हटाने "
+"की अनुमति देगा"
 
-#: ../../source/lists.rst:120
+#: ../../source/lists.rst:116
+#, fuzzy
 msgid ""
 "'Download list' will allow you to download the cart using one of 3 default "
-"formats or your :ref:`CSV Profiles`"
+"formats or your :ref:`CSV profiles <csv-profiles-label>`"
 msgstr ""
 "'डाउनलोड सूची' आपको 3 डिफ़ॉल्ट स्वरूपों में से एक का उपयोग करके गाड़ी को डाउनलोड करने की "
 "अनुमति देगा या आपके :संदर्भ: `सीएसवी प्रोफाइल`"
 
-#: ../../source/lists.rst:123
+#: ../../source/lists.rst:119
+msgid "'Send list' will send the list to the email address you enter"
+msgstr "'सूची भेजें' आपके द्वारा दर्ज किए गए ईमेल पते पर सूची भेज देगा"
+
+#: ../../source/lists.rst:121
 msgid "'Print list' will present you with a printable version of the list"
 msgstr "'प्रिंट' की सूची सूची का मुद्रण योग्य संस्करण के साथ पेश करेंगे"
 
-#: ../../source/lists.rst:125
-msgid ""
-"Using the filters at the top of each column you can find specific items in "
-"your list."
-msgstr ""
-"प्रत्येक स्तंभ के शीर्ष पर फिल्टर का उपयोग कर आप अपनी सूची में विशिष्ट वस्तुओं पा सकते हैं।"
+#: ../../source/lists.rst:123
+msgid "You can sort the columns by clicking on the column header."
+msgstr "आप कॉलम हेडर पर क्लिक करके कॉलम को सॉर्ट कर सकते हैं।"
 
-#: ../../source/lists.rst:131
-msgid "Merging Bibliographic Records Via Lists"
-msgstr "सूचियों के माध्यम से ग्रंथ सूची रिकॉर्ड मिलाना"
-
-#: ../../source/lists.rst:133
-msgid ""
-"One way to merge together duplicate bibliographic records is to add them to "
-"a list and use the Merge Tool from there."
-msgstr ""
-"एक साथ विलय ग्रंथ सूची रिकॉर्ड नकल करने के लिए सबसे आसान तरीका है कि उन्हें एक सूची में "
-"जोड़ने और वहाँ से मर्ज उपकरण का उपयोग करने के लिए है।"
-
-#: ../../source/lists.rst:136
-msgid "|image877|"
-msgstr "|छवि877|"
-
-#: ../../source/lists.rst:138
-msgid ""
-"Once you have selected the records to merge together the process is the same "
-"as if you had chosen to :ref:`merge via cataloging <merging-records-label>`."
-msgstr ""
-"एक बार जब आप एक साथ मर्ज करने के लिए रिकॉर्ड्स का चयन कर लेते हैं, तो आप उसी के समान "
-"ही पसंद करते हैं :रेफर: `सूचीकरण के माध्यम से विलय <merging-records-label>`"
-
-#: ../../source/lists.rst:144
+#: ../../source/lists.rst:128
 msgid "Cart"
 msgstr "गाड़ी"
 
-#: ../../source/lists.rst:146
+#: ../../source/lists.rst:130
 msgid ""
 "The cart is a temporary holding place for items in the OPAC and/or staff "
 "client. The cart will be emptied once the session is ended (by closing the "
@@ -293,69 +243,154 @@ msgstr ""
 "अच्छा बैच के संचालन के प्रदर्शन के लिए प्रयोग किया जाता है (होल्ड, मुद्रण, ईमेल) या वस्तुओं "
 "की एक सूची प्राप्त करने के लिए मुद्रित या अपने आप को या एक संरक्षक के लिए ईमेल किया है."
 
-#: ../../source/lists.rst:152
+#: ../../source/lists.rst:136
 msgid ""
-"If you would like to enable the cart in the staff client, you need to set "
-"the :ref:`intranetbookbag` system preference to 'Show.' To add things to the "
-"cart, search the catalog and select the items you would like added to your "
-"cart and choose 'Cart' from the 'Add to' menu"
+"The cart feature can be turned off in the OPAC using the :ref:`opacbookbag "
+"<opacbookbag-label>` system preference."
 msgstr ""
-"यदि आप स्टाफ़ क्लाइंट में कार्ट को सक्षम करना चाहते हैं, तो आपको इसे सेट करने की आवश्यकता "
-"है :रेफरी: `इंट्रानेटबुकबैग` सिस्टम वरीयता के लिए 'दिखाएँ'। कार्ट में चीजों को जोड़ने के लिए, "
-"सूची को खोजें और उन आइटम का चयन करें जिन्हें आप अपनी कार्ट में जोड़ना चाहते हैं और 'जोड़ें' मेनू "
-"से 'कार्ट' चुनें"
 
-#: ../../source/lists.rst:158
-msgid "|image878|"
-msgstr "|छवि878|"
+#: ../../source/lists.rst:139
+#, fuzzy
+msgid ""
+"If you would like to enable the cart in the staff interface, you need to set "
+"the :ref:`intranetbookbag <intranetbookbag-label>` system preference to "
+"'Show.' To add things to the cart, search the catalog and select the items "
+"you would like added to your cart and click on the 'Add to cart' button."
+msgstr ""
+"यदि आप स्टाफ क्लाइंट में कार्ट को सक्षम करना चाहते हैं, तो आपको system शो ’के लिए :ref:"
+"`intranetbookbag` सिस्टम वरीयता निर्धारित करने की आवश्यकता है। कार्ट में चीजों को "
+"जोड़ने के लिए, कैटलॉग को सर्च करें और अपनी कार्ट में आपके द्वारा जोड़ी गई वस्तुओं का चयन करें "
+"और 'कार्ट में जोड़ें' बटन पर क्लिक करें।"
 
-#: ../../source/lists.rst:160
+#: ../../source/lists.rst:145
+msgid "|addtocart|"
+msgstr ""
+
+#: ../../source/lists.rst:147
 msgid ""
 "A confirmation will appear below the cart button at the top of the staff "
 "client"
 msgstr "एक कन्फर्मेशन स्टाफ क्लाइंट के के शीर्ष पर कार्ट बटन के नीचे दिखाई देगा"
 
-#: ../../source/lists.rst:163
-msgid "|image879|"
-msgstr "|छवि879|"
+#: ../../source/lists.rst:150
+#, fuzzy
+msgid "|itemsaddedcart|"
+msgstr "सूची और कार्ट"
 
-#: ../../source/lists.rst:165
+#: ../../source/lists.rst:152
 msgid ""
-"Clicking on the Cart icon will provide you with the contents of the cart"
-msgstr "कार्ट आइकन पर क्लिक करने से आपको कार्ट की सामग्री के साथ प्रदान करेगा"
+"Clicking on the cart icon will provide you with the contents of the cart"
+msgstr "कार्ट आइकन पर क्लिक करने से आपको कार्ट की सामग्री मिल जाएगी"
 
-#: ../../source/lists.rst:167
-msgid "|image880|"
-msgstr "|छवि880|"
+#: ../../source/lists.rst:154
+msgid "|cart|"
+msgstr ""
 
-#: ../../source/lists.rst:171
+#: ../../source/lists.rst:158
 msgid "'More details' will show more information about the items in the cart"
 msgstr "'अधिक विवरण' कार्ट में आइटम के बारे में अधिक जानकारी दिखाएगा"
 
-#: ../../source/lists.rst:173
-msgid ""
-"'Send' will send the list to the email address you enter (:ref:`view sample "
-"Cart email <example-email-from-cart-label>`)"
-msgstr ""
-"'भेजें' आपके द्वारा दर्ज ईमेल पते पर सूची भेजेगा (:रेफर: `नमूना कार्ट ईमेल देखें, <example-"
-"email-from-cart-label>`)"
+#: ../../source/lists.rst:160
+msgid "'Send' will send the list to the email address you enter"
+msgstr "'भेजें' आपके द्वारा दर्ज किए गए ईमेल पते पर सूची भेज देगा"
 
-#: ../../source/lists.rst:176
+#: ../../source/lists.rst:162
+#, fuzzy
 msgid ""
 "'Download' will allow you to download the cart using one of 3 default "
-"formats or your :ref:`CSV Profiles`"
+"formats or your :ref:`CSV profiles <csv-profiles-label>`"
 msgstr ""
 "'डाउनलोड' आपको 3 डिफ़ॉल्ट स्वरूपों में से एक का उपयोग करके कार्ट को डाउनलोड करने की "
 "अनुमति देगा या आपके :संदर्भ: `सीएसवी प्रोफाइल`"
 
-#: ../../source/lists.rst:179
+#: ../../source/lists.rst:165
 msgid "'Print' will present you with a printable version of the cart"
 msgstr "'प्रिंट' आप कार्ट का एक मुद्रण योग्य संस्करण के साथ पेश करेंगे"
 
-#: ../../source/lists.rst:181
-msgid "'Empty and Close' will empty the list and close the window"
+#: ../../source/lists.rst:167
+msgid "'Empty and close' will empty the list and close the window"
 msgstr "'खाली और बंद' सूची खाली और विंडो बंद हो जाएगा"
 
-#: ../../source/lists.rst:183
-msgid "'Hide Window' will close the window"
-msgstr "'छिपाएं विंडो' से विंडो बंद हो जाएगा"
+#: ../../source/lists.rst:169
+msgid "'Hide window' will close the window"
+msgstr "'Hide window ’विंडो को बंद कर देगी"
+
+#: ../../source/lists.rst:172
+msgid "Modifying bibliographic records via the cart"
+msgstr "कार्ट के माध्यम से ग्रंथ सूची को संशोधित करना"
+
+#: ../../source/lists.rst:174
+msgid ""
+"Bibliographic records can be modified in batch from the records added to a "
+"cart. Select the records in the cart you wish to modify and click 'Batch "
+"modify'."
+msgstr ""
+"ग्रंथ सूची में जोड़े गए अभिलेखों से ग्रंथ सूची को संशोधित किया जा सकता है। जिस कार्ट में आप "
+"संशोधित करना चाहते हैं उसमें रिकॉर्ड्स का चयन करें और 'बैच संशोधित करें' पर क्लिक करें।"
+
+#: ../../source/lists.rst:177
+msgid ""
+"You will be taken to the 'Batch record modification tool' and from there the "
+"process to modify the bibliographic records is the same as if you had chosen "
+"to :ref:`modify via Tools <batch-record-modification-label>`."
+msgstr ""
+"आपको 'बैच रिकॉर्ड संशोधन उपकरण' पर ले जाया जाएगा और वहां से ग्रंथ सूची के अभिलेखों को "
+"संशोधित करने की प्रक्रिया वैसी ही है, जैसे आपने चुनी थी :ref:`टूल के माध्यम से संशोधित करें। "
+"<batch-record-modification-label>`."
+
+#~ msgid "|image868|"
+#~ msgstr "|image868|"
+
+#~ msgid "|image869|"
+#~ msgstr "|image869|"
+
+#~ msgid "|image870|"
+#~ msgstr "|image870|"
+
+#~ msgid "|image871|"
+#~ msgstr "|image871|"
+
+#~ msgid "|image872|"
+#~ msgstr "|image872|"
+
+#~ msgid "|image873|"
+#~ msgstr "|image873|"
+
+#~ msgid "|image874|"
+#~ msgstr "|image874|"
+
+#~ msgid "|image875|"
+#~ msgstr "|image875|"
+
+#~ msgid "|image876|"
+#~ msgstr "|image876|"
+
+#~ msgid "Merging bibliographic records via lists"
+#~ msgstr "सूचियों के माध्यम से ग्रंथ सूची रिकॉर्ड मिलाना"
+
+#~ msgid ""
+#~ "One way to merge together duplicate bibliographic records is to add them "
+#~ "to a list and use the merge tool from there."
+#~ msgstr ""
+#~ "डुप्लिकेट ग्रंथ सूची रिकॉर्ड को एक साथ मर्ज करने का एक तरीका उन्हें सूची में जोड़ना और "
+#~ "वहां से मर्ज टूल का उपयोग करना है।"
+
+#~ msgid "|image877|"
+#~ msgstr "|image877|"
+
+#~ msgid ""
+#~ "Once you have selected the records to merge together the process is the "
+#~ "same as if you had chosen to :ref:`merge via cataloging <merging-records-"
+#~ "label>`."
+#~ msgstr ""
+#~ "एक बार जब आप एक साथ मर्ज करने के लिए रिकॉर्ड्स का चयन कर लेते हैं, तो आप उसी के "
+#~ "समान ही पसंद करते हैं :रेफर: `सूचीकरण के माध्यम से विलय <merging-records-label>`"
+
+#~ msgid "|image878|"
+#~ msgstr "|image878|"
+
+#~ msgid "|image879|"
+#~ msgstr "|image879|"
+
+#~ msgid "|image880|"
+#~ msgstr "|image880|"

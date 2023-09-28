@@ -1,0 +1,272 @@
+# Compendium of de.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-07-27 17:58+0000\n"
+"Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1690480737.996806\n"
+"X-Pootle-Path: /de/manual22.11/accountspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/accountspreferences.rst:6
+msgid "Accounting"
+msgstr "Gebühren"
+
+#: ../../source/accountspreferences.rst:8
+msgid ""
+"*Get there:* More > Administration > Global system preferences > Acquisitions"
+msgstr ""
+"*Pfad in Koha:* Mehr > Administration > Globale Systemparameter > Gebühren"
+
+#: ../../source/accountspreferences.rst:14
+msgid "Features"
+msgstr "Funktionen"
+
+#: ../../source/accountspreferences.rst:19
+msgid "AutoCreditNumber"
+msgstr "AutoCreditNumber"
+
+#: ../../source/accountspreferences.rst:21
+msgid "Asks: \\_\\_\\_"
+msgstr "Fragt: \\_\\_\\_"
+
+#: ../../source/accountspreferences.rst:23
+msgid "Default: Do not automatically generate credit numbers"
+msgstr "Voreinstellung: Quittungsnummern nicht automatisch generieren"
+
+#: ../../source/accountspreferences.rst:25
+#: ../../source/accountspreferences.rst:56
+#: ../../source/accountspreferences.rst:80
+#: ../../source/accountspreferences.rst:105
+#: ../../source/accountspreferences.rst:126
+#: ../../source/accountspreferences.rst:147
+msgid "Values:"
+msgstr "Werte:"
+
+#: ../../source/accountspreferences.rst:27
+msgid "Do not automatically generate credit numbers"
+msgstr "Quittungsnummern nicht automatisch generieren"
+
+#: ../../source/accountspreferences.rst:29
+msgid "Automatically generate credit numbers in the form <year>-0001"
+msgstr "Quittungsnummern in der Form <Jahr>-0001 automatisch generieren"
+
+#: ../../source/accountspreferences.rst:31
+msgid ""
+"Automatically generate credit numbers in the form <branchcode>yyyymm0001"
+msgstr ""
+"Quittungsnummern in der Form <Bibliothekscode>jjjjmm0001 automatisch "
+"generieren"
+
+#: ../../source/accountspreferences.rst:33
+msgid "Automatically generate credit numbers in the form 1, 2, 3"
+msgstr "Quittungsnummern in der Form 1, 2, 3 automatisch generieren"
+
+#: ../../source/accountspreferences.rst:35
+#: ../../source/accountspreferences.rst:62
+#: ../../source/accountspreferences.rst:86
+#: ../../source/accountspreferences.rst:111
+#: ../../source/accountspreferences.rst:132
+#: ../../source/accountspreferences.rst:153
+msgid "Description:"
+msgstr "Beschreibung:"
+
+#: ../../source/accountspreferences.rst:37
+msgid ""
+"For auditing purposes, it might be necessary to attach a unique number to "
+"each credit (payments, writeoffs, refunds, etc.). This system preference "
+"allows you to choose the format of this unique number."
+msgstr ""
+"Für Prüfzwecke könnte eine eindeutige Nummer für jede Quittung (für "
+"Zahlungen, Erlasse, Rückerstattungen usw.) erforderlich sein. Über diesen "
+"Systemparameter wird das Format für die eindeutige Nummer festgelegt."
+
+#: ../../source/accountspreferences.rst:41
+#: ../../source/accountspreferences.rst:66
+msgid "**Important**"
+msgstr "**Wichtig**"
+
+#: ../../source/accountspreferences.rst:43
+msgid ""
+"Automatic generation also has to be enabled for each :ref:`credit type "
+"<credit-types-label>`."
+msgstr ""
+"Die automatische Generierung muss für jede :ref:`Gutschriftenart <credit-"
+"types-label>` aktiviert werden."
+
+#: ../../source/accountspreferences.rst:49
+msgid "EnablePointOfSale"
+msgstr "EnablePointOfSale"
+
+#: ../../source/accountspreferences.rst:51
+msgid ""
+"Asks: \\_\\_\\_ the point of sale feature to allow anonymous transactions "
+"with the accounting system."
+msgstr ""
+"Fragt: \\_\\_\\_ die Verkaufsfunktion, um anonyme Transaktionen mit dem "
+"Gebührensystem zu verbuchen. (Erfordert UseCashRegisters)"
+
+#: ../../source/accountspreferences.rst:54
+msgid "Default: Disable"
+msgstr "Voreinstellung: Deaktiviere"
+
+#: ../../source/accountspreferences.rst:58
+msgid "Disable"
+msgstr "Deaktiviere"
+
+#: ../../source/accountspreferences.rst:60
+msgid "Enable"
+msgstr "Aktiviere"
+
+#: ../../source/accountspreferences.rst:64
+msgid ""
+"This system preference controls the :ref:`point of sale module <point-of-"
+"sale-label>`."
+msgstr ""
+"Dieser Systemparameter kontrolliert das Modul :ref:`Verkauf <point-of-sale-"
+"label>`."
+
+#: ../../source/accountspreferences.rst:68
+msgid ""
+"If you enable this system preference, make sure to enable :ref:"
+"`UseCashRegisters <UseCashRegisters-label>` as well."
+msgstr ""
+"Wenn dieser Systemparameter aktiviert ist, muss :ref:`UseCashRegisters "
+"<UseCashRegisters-label>` ebenfalls aktiviert sein."
+
+#: ../../source/accountspreferences.rst:74
+msgid "UseCashRegisters"
+msgstr "UseCashRegisters"
+
+#: ../../source/accountspreferences.rst:76
+msgid ""
+"Asks: \\_\\_\\_ cash registers with the accounting system to track payments."
+msgstr "Fragt: \\_\\_\\_ Kassen, um die Zahlungen zu verwalten."
+
+#: ../../source/accountspreferences.rst:78
+msgid "Default: Don't use"
+msgstr "Standardwert: Verwende keine"
+
+#: ../../source/accountspreferences.rst:82
+msgid "Don't use"
+msgstr "Verwende keine"
+
+#: ../../source/accountspreferences.rst:84
+msgid "Use"
+msgstr "Verwende"
+
+#: ../../source/accountspreferences.rst:88
+msgid ""
+"This preference enables the :ref:`cash registers <cashregisters-label>` "
+"feature in the administration module."
+msgstr ""
+"Dieser Systemparameter aktiviert die Funktionen für die Verwaltung von :ref:"
+"`Kassen <cashregisters-label>` im Administrationsmodul."
+
+#: ../../source/accountspreferences.rst:94
+msgid "Policy"
+msgstr "Regeln"
+
+# Accounting > Policy
+#: ../../source/accountspreferences.rst:99
+msgid "AccountAutoReconcile"
+msgstr "AccountAutoReconcile"
+
+# Accounting > Policy
+#: ../../source/accountspreferences.rst:101
+msgid ""
+"Asks: \\_\\_\\_ reconcile patron balances automatically on each transaction "
+"adding debits or credits."
+msgstr ""
+"Fragt: \\_\\_\\_ das Guthaben auf einem Bibliothekskonto, wenn neue Gebühren "
+"eingetragen werden."
+
+#: ../../source/accountspreferences.rst:103
+msgid "Default: Do not"
+msgstr "Voreinstellung: Verbrauche nicht"
+
+#: ../../source/accountspreferences.rst:107
+#: ../../source/accountspreferences.rst:128
+#: ../../source/accountspreferences.rst:151
+msgid "Do"
+msgstr "Verbrauche"
+
+#: ../../source/accountspreferences.rst:109
+msgid "Do not"
+msgstr "Verbrauche nicht"
+
+#: ../../source/accountspreferences.rst:113
+msgid ""
+"This preference controls whether or not credits are automatically used to to "
+"reduce the owed amounts in a patron's account."
+msgstr ""
+"Dieser Systemparameter steuert ob Guthaben automatisch zum Ausgleich des "
+"Bibliothekskontos verwendet wird."
+
+# Accounting > Policy
+#: ../../source/accountspreferences.rst:119
+msgid "FinePaymentAutoPopup"
+msgstr "FinePaymentAutoPopup"
+
+# Accounting > Policy
+#: ../../source/accountspreferences.rst:121
+msgid ""
+"Asks: \\_\\_\\_ automatically display a print dialog for a payment receipt "
+"when making a payment."
+msgstr ""
+"Fragt: \\_\\_\\_ automatischen Druckdialog für eine Gebührenquittung, wenn "
+"eine Zahlung durchgeführt wird."
+
+#: ../../source/accountspreferences.rst:124
+#: ../../source/accountspreferences.rst:145
+msgid "Default: Don't"
+msgstr "Voreinstellung: Zeige keinen"
+
+#: ../../source/accountspreferences.rst:130
+#: ../../source/accountspreferences.rst:149
+msgid "Don't"
+msgstr "Zeige keinen"
+
+#: ../../source/accountspreferences.rst:134
+msgid ""
+"If activated, when :ref:`making a payment <pay-and-writeoff-fines-label>` in "
+"a patron's account, a printing popup will be displayed automatically instead "
+"of having to click on the 'print' button."
+msgstr ""
+"Wenn aktiviert wird bei einer ref:`Einzahlung <pay-and-writeoff-fines-"
+"label>` auf einem Bibliothekskonto automatisch ein Pop-up mit dem "
+"Quittungsdruck ausgelöst, ohne das die Schaltfläche \"Drucken\" verwendet "
+"werden muss."
+
+# Accounting > Policy
+#: ../../source/accountspreferences.rst:141
+msgid "RoundFinesAtPayment"
+msgstr "RoundFinesAtPayment"
+
+#: ../../source/accountspreferences.rst:143
+msgid ""
+"Asks: \\_\\_\\_ round fines to the nearest cent when collecting payments."
+msgstr ""
+"Fragt: \\_\\_\\_ die Gebühren auf den nächsten Cent, wenn Einzahlungen "
+"gemacht werden. Durch das Aktivieren dieses Parameters ist es möglich auch "
+"Teilbeträge von Cents zu bezahlen, die nicht in der Oberfläche sichtbar sein "
+"können. "
+
+# Accounting > Policy
+#: ../../source/accountspreferences.rst:155
+msgid ""
+"Enabling this preference allows paying fines of partial cents which may not "
+"be visible in the interface."
+msgstr ""
+"Wenn dieser Systemparameter aktiviert ist, ist es möglich Gebühren mit "
+"Teilen von Cents zu bezahlen, die in der Oberfläche ggf. nicht angezeigt "
+"werden."

@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: compendium-cs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:48-0300\n"
+"POT-Creation-Date: 2021-05-25 17:20-0300\n"
+"PO-Revision-Date: 2021-05-25 20:24-0300\n"
 "Language-Team: Koha Translation Team \n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -16,13 +16,15 @@ msgid "Introduction"
 msgstr "Úvod"
 
 #: ../../source/intro.rst:7
-msgid "Koha Basics"
+#, fuzzy
+msgid "Koha basics"
 msgstr "Základní informace o systému Koha"
 
 #: ../../source/intro.rst:9
+#, fuzzy
 msgid ""
-"Koha is the first free and open source software library automation package "
-"(ILS). Development is sponsored by libraries of varying types and sizes, "
+"Koha is the first free and open source integrated library system (ILS). "
+"Development is sponsored by libraries of varying types and sizes, "
 "volunteers, and support companies from around the world."
 msgstr ""
 "Koha je první otevřený integrovaný (automatizovaný) knihovní systém. Vývoj "
@@ -39,7 +41,8 @@ msgstr ""
 "https://koha.cz"
 
 #: ../../source/intro.rst:19
-msgid "Koha Recommendations"
+#, fuzzy
+msgid "Koha recommendations"
 msgstr "Doporučení ohledně používání systému Koha"
 
 #: ../../source/intro.rst:21
@@ -51,28 +54,30 @@ msgstr ""
 "oficiálních wikistránkách systému Koha: http://wiki.koha-community.org"
 
 #: ../../source/intro.rst:24
+#, fuzzy
 msgid ""
-"When working in the Koha staff client it is strongly recommended that you "
-"use an up-to-date version of either Mozilla Firefox or Google Chrome. Koha's "
-"staff client may not work well in Microsoft Internet Explorer, especially "
-"older versions."
+"When working in the Koha staff interface it is strongly recommended that you "
+"use an up-to-date version of either Mozilla Firefox or Google Chrome. The "
+"Koha community doesn't support Internet Explorer for the staff interface. If "
+"your organization only allows Microsoft products, use Edge instead of "
+"Internet Explorer."
 msgstr ""
 "Při práci se systémem Koha důrazně doporučujeme použít prohlížeč Mozilla "
 "Firefox nebo Google Chrome v aktuálních verezích. V Internet Exploreru Koha "
 "pravděpodobně nebude fungovat správně, obzvláště ve starších verzích."
 
-#: ../../source/intro.rst:32
-msgid "Using this Manual"
+#: ../../source/intro.rst:33
+#, fuzzy
+msgid "Using this manual"
 msgstr "Použití manuálu"
 
-#: ../../source/intro.rst:34
+#: ../../source/intro.rst:35
+#, fuzzy
 msgid ""
 "This manual is always changing and suggestions for edits can be sent to the "
-"Koha Documentation Team as a merge request via gitlab or via the `koha-docs "
+"Koha documentation team as a merge request via gitlab or via the `koha-docs "
 "mailing list <https://lists.koha-community.org/cgi-bin/mailman/listinfo/koha-"
-"docs>`__. The manual is organized by Koha module. At the start of most "
-"sections (and throughout) you will find 'Get there' tips. These lines tell "
-"you how to get to the section in Koha."
+"docs>`__."
 msgstr ""
 "Tento manuál se neustále mění a návrhy na jeho úpravu můžete kdykoliv "
 "posílat Dokumentačnímu týmu jako žádost o zapracování (merge requests) na "
@@ -82,17 +87,28 @@ msgstr ""
 "průběhu) se nachází tip \"Naleznete zde\". Na těchto řádcích zjistíte, jak "
 "se k popisované funkci systému dostanete."
 
-#: ../../source/intro.rst:42
+#: ../../source/intro.rst:40
+msgid ""
+"If you see an error or something missing, please file a bug report on "
+"`bugzilla <https://bugs.koha-community.org>`__ using the module "
+"'Documentation'. You can also send an email to the `koha-docs mailing list "
+"<http://lists.koha-community.org/cgi-bin/mailman/listinfo/koha-docs>`__."
+msgstr ""
+
+#: ../../source/intro.rst:45
+msgid ""
+"The manual is organized by Koha module. At the start of most sections (and "
+"throughout) you will find 'Get there' tips. These lines tell you how to get "
+"to the section in Koha."
+msgstr ""
+
+#: ../../source/intro.rst:49
 msgid ""
 "For example: *Get there:* More > Administration > Global system preferences"
 msgstr ""
 "Například: *Naleznete zde:* Více > Administrace > Společná nastavení systému"
 
-#: ../../source/intro.rst:45
-msgid "Get there: More > Administration > Global system preferences"
-msgstr "Naleznete zde: Více > Administrace > Společná nastavení systému"
-
-#: ../../source/intro.rst:47
+#: ../../source/intro.rst:52
 msgid ""
 "The instruction tells you where to find the necessary menu option at the top "
 "of the Koha staff client."
@@ -100,7 +116,7 @@ msgstr ""
 "Tyto instrukce vám ukazují, kde naleznete příslušnou položku menu v "
 "intranetu systému Koha."
 
-#: ../../source/intro.rst:50
+#: ../../source/intro.rst:55
 msgid ""
 "Links will be found throughout the manual to other sections in the manual "
 "and images will depict what should be seen on the screen."
@@ -108,30 +124,82 @@ msgstr ""
 "V textu manuálu se vyskytuje množství odkazů na jiné sekce manuálu. Obrázky "
 "vás mají navést na správné místo na obrazovce."
 
-#: ../../source/intro.rst:56
-msgid "Contributing to the Manual"
+#: ../../source/intro.rst:61
+#, fuzzy
+msgid "Contributing to the manual"
 msgstr "Přispívání do manuálu"
 
-#: ../../source/intro.rst:58
+#: ../../source/intro.rst:63
 msgid ""
 "This manual is an ever-changing document and edits to the manual are welcome "
 "at any time."
 msgstr "Tento manuál se neustále mění a každá úprava je kdykoliv vítána."
 
-#: ../../source/intro.rst:61
+#: ../../source/intro.rst:66
+#, fuzzy
 msgid ""
-"The `Koha Manual <http://manual.koha-community.org/>`__ is managed by the "
-"Documentation Team, but that doesn't mean we can't all participate in making "
+"The `Koha manual <http://manual.koha-community.org/>`__ is managed by the "
+"documentation team, but that doesn't mean we can't all participate in making "
 "the best manual possible."
 msgstr ""
 "`Koha manuál <http://manual.koha-community.org/>` je spravován Dokumentačním "
 "týmem, to ale neznamená, že by se kdokoliv jiný nemohl zapojit a přispět k "
 "vytvoření manuálu tak dobrého jak je jenom možné."
 
-#: ../../source/intro.rst:65
+#: ../../source/intro.rst:70
+#, fuzzy
 msgid ""
-"The manual is stored in git at: http://git.koha-community.org/gitweb/?"
-"p=kohadocs.git;a=summary"
+"The manual is stored in git at: https://gitlab.com/koha-community/koha-"
+"manual (see a summary `here <http://git.koha-community.org/gitweb/?"
+"p=kohadocs.git;a=summary>`__)"
 msgstr ""
 "Manuál je uložen v git repozitáři na adrese: `http://git.koha-community.org/"
 "gitweb/?p=kohadocs.git;a=summary`"
+
+#: ../../source/intro.rst:74
+msgid ""
+"The instructions for contributing to the manual are on the Koha wiki https://"
+"wiki.koha-community.org/wiki/Editing_the_Koha_Manual"
+msgstr ""
+
+#: ../../source/intro.rst:80
+#, fuzzy
+msgid "Contributing to Koha"
+msgstr "Přispívání do manuálu"
+
+#: ../../source/intro.rst:82
+msgid ""
+"As an open source project, contributions are of course not limited to the "
+"documentation, but are also welcomed and encouraged for all aspects of the "
+"project."
+msgstr ""
+
+#: ../../source/intro.rst:86
+msgid ""
+"If you're interesting in contributing new features, bugfixes or even just "
+"bug reports to koha it's worth familiarizing yourself with our release and "
+"development procedures as outlined at the following places:"
+msgstr ""
+
+#: ../../source/intro.rst:90
+msgid ""
+"`Code of Conduct <https://koha-community.org/about/policy/code-of-conduct/>`_"
+msgstr ""
+
+#: ../../source/intro.rst:91
+msgid "`Release Cycle <https://koha-community.org/about/release-schedule/>`_"
+msgstr ""
+
+#: ../../source/intro.rst:92
+#, fuzzy
+msgid ""
+"`Developer Handbook <https://wiki.koha-community.org/wiki/"
+"Developer_handbook>`_"
+msgstr ""
+"Knihovna kódů pro JQuery - http://wiki.koha-community.org/wiki/JQuery_Library"
+
+#: ../../source/intro.rst:93
+msgid ""
+"`Development Workflow <https://wiki.koha-community.org/wiki/"
+"Development_workflow>`_"
+msgstr ""

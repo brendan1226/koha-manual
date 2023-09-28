@@ -1,323 +1,932 @@
 # Compendium of hi.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-hi\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:51-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-06-29 02:31+0000\n"
+"Last-Translator: Nikunj Tyagi <nikunj1@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: hi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1624933905.513488\n"
+"X-Pootle-Path: /hi/manual22.11/serials.po\n"
+"X-Pootle-Revision: 1\n"
 
-#: ../../source/serials.rst:4
+#: ../../source/serials.rst:6
 msgid "Serials"
 msgstr "धारावाहिक"
 
-#: ../../source/serials.rst:6
+#: ../../source/serials.rst:8
 msgid ""
-"Serials actions can be accessed by going to the More menu at the top of your "
-"screen and choosing Serials or by clicking Serials on the main Koha staff "
-"client page. The Serials module in Koha is used for keeping track of "
-"journals, newspapers and other items that come on a regular schedule. As "
-"with all modules, make sure you go through the related :ref:`Implementation "
-"Checklist <serials-configuration-label>` before using the Serials module."
+"Serials actions can be accessed by going to the 'More' menu at the top of "
+"your screen and choosing 'Serials' or by clicking 'Serials' on the main Koha "
+"staff interface page. The serials module in Koha is used for keeping track "
+"of journals, newspapers and other items that come on a regular schedule."
 msgstr ""
-"सीरियल क्रियाओं को आपकी स्क्रीन के शीर्ष पर अधिक मेनू पर जाकर सीरियल चुनने या मुख्य कोहा "
-"स्टाफ़ क्लाइंट पेज पर सीरियल क्लिक करके एक्सेस किया जा सकता है। कोहा में धारावाहिक मॉड्यूल "
-"को नियमित पत्रिकाओं, समाचार पत्रों और अन्य वस्तुओं का ट्रैक रखने के लिए उपयोग किया जाता "
-"है। सभी मॉड्यूल के साथ, सुनिश्चित करें कि आप संबंधित से गुजरते हैं :रेफरी `कार्यान्वयन चेकलिस्ट "
-"<serials-configuration-label>` सीरियल मॉड्यूल का उपयोग करने से पहले"
+"आपकी स्क्रीन के शीर्ष पर 'अधिक' मेनू पर जाकर और 'धारावाहिकों' का चयन करके या मुख्य "
+"कोहा स्टाफ इंटरफ़ेस पृष्ठ पर 'धारावाहिकों' पर क्लिक करके धारावाहिक क्रियाओं तक पहुँचा जा "
+"सकता है। कोहा में धारावाहिक मॉड्यूल का उपयोग पत्रिकाओं, समाचार पत्रों और अन्य वस्तुओं पर "
+"नज़र रखने के लिए किया जाता है जो नियमित समय पर आते हैं।"
 
-#: ../../source/serials.rst:14
+#: ../../source/serials.rst:13
+msgid ""
+"As with all modules, make sure you go through the related :ref:"
+"`implementation checklist <serials-configuration-label>` and :ref:`system "
+"preferences<serials-system-preferences-label>` before using the serials "
+"module."
+msgstr ""
+"सभी मॉड्यूल के साथ, सुनिश्चित करें कि आप संबंधित से गुजरते हैं :ref:`कार्यान्वयन चेकलिस्ट "
+"<serials-configuration-label>` और :ref:`सिस्टम वरीयताओं <serials-system-"
+"preferences-label>` सीरियल मॉड्यूल का उपयोग करने से पहले ।"
+
+#: ../../source/serials.rst:18
 msgid "*Get there:* More > Serials"
 msgstr "* वहां जाओ: * अधिक> सीरियल"
 
-#: ../../source/serials.rst:19
-msgid "Manage Serial Frequencies"
+#: ../../source/serials.rst:23
+msgid "Manage serial frequencies"
 msgstr "सीरियल आवृत्तियों का प्रबंधन करें"
 
-#: ../../source/serials.rst:21
+#: ../../source/serials.rst:25
 msgid ""
 "Koha keeps a record of publication frequencies for easy management and "
 "duplication."
 msgstr "Koha आसान प्रबंधन और दोहराव के लिए प्रकाशन आवृत्तियों की एक रिकॉर्ड रखता है।"
 
-#: ../../source/serials.rst:24
+#: ../../source/serials.rst:28
 msgid "*Get there:* More > Serials > Manage frequencies"
 msgstr "* वहाँ जाओ: * अधिक> सीरियल> आवृत्तियों को प्रबंधित करें"
 
-#: ../../source/serials.rst:26
+#: ../../source/serials.rst:30
 msgid ""
-"From this page you can view all of the existing frequencies in your system"
+"From this page you can view all of the existing frequencies in your system."
 msgstr "इस पृष्ठ से आप अपने सिस्टम में मौजूदा आवृत्तियों के सभी देख सकते हैं"
 
-#: ../../source/serials.rst:29
-msgid "|image738|"
-msgstr "|छवि738|"
+#: ../../source/serials.rst:32
+msgid "|frequencies|"
+msgstr "|frequencies|"
 
-#: ../../source/serials.rst:31
-msgid "and create new ones."
-msgstr "और नए बनाने के लिए."
+#: ../../source/serials.rst:34
+msgid "You can edit, delete and create new ones."
+msgstr "आप नए किसी को संपादित, हटा सकते हैं और बना सकते हैं।"
 
-#: ../../source/serials.rst:33
-msgid "|image739|"
-msgstr "|छवि739|"
+#: ../../source/serials.rst:39
+msgid "Adding a frequency"
+msgstr "एक आवृत्ति जोड़ना"
 
-#: ../../source/serials.rst:38
-msgid "Manage Serial Numbering Patterns"
+#: ../../source/serials.rst:41
+msgid "To add a new frequency, click on the 'New frequency' button."
+msgstr "एक नई आवृत्ति जोड़ने के लिए, 'नई आवृत्ति' बटन पर क्लिक करें।"
+
+#: ../../source/serials.rst:43
+msgid "|newfrequency|"
+msgstr "|newfrequency|"
+
+#: ../../source/serials.rst:45
+msgid ""
+"Description: this is the name that will appear in the drop-down menu when "
+"creating a new serial subscription; make sure it is descriptive"
+msgstr ""
+"विवरण: यह वह नाम है जो एक नई सीरियल सदस्यता बनाते समय ड्रॉप-डाउन मेनू में दिखाई देगा; "
+"सुनिश्चित करें कि यह वर्णनात्मक है"
+
+#: ../../source/serials.rst:48
+msgid ""
+"Unit: this is the unit used for counting the cycle of publication. Choose "
+"either none (for irregular frequencies), day, week, month, or year."
+msgstr ""
+"इकाई: यह प्रकाशन के चक्र को गिनने के लिए प्रयोग की जाने वाली इकाई है। (या तो अनियमित "
+"आवृत्तियों के लिए), दिन, सप्ताह, महीना, या वर्ष चुनें।"
+
+#: ../../source/serials.rst:51
+msgid ""
+"Issues per unit: this is how many issues are published during the unit "
+"chosen above (this will usually be 1)."
+msgstr ""
+"प्रति इकाई इश्यू: यह ऊपर बताई गई इकाई के दौरान कितने इश्यूों को प्रकाशित किया जाता है "
+"(यह आमतौर पर 1 होगा)।"
+
+#: ../../source/serials.rst:54
+msgid ""
+"Units per issue: this is how many units must we count until the next issue "
+"is published."
+msgstr ""
+"प्रति अंक की इकाइयाँ: अगले अंक के प्रकाशित होने तक हमें कितनी इकाइयों की गणना करनी "
+"चाहिए।"
+
+#: ../../source/serials.rst:57 ../../source/serials.rst:159
+msgid ""
+"Display order: this is the display order in the drop-down menu when :ref:"
+"`creating a new subscription<add-a-subscription-label>` (you may want to put "
+"the most used frequencies at the top and the less frequent at the bottom; "
+"the top-most position is 0). Several frequencies can have the same display "
+"order value. If this is the case, they will appear in the order they were "
+"created."
+msgstr ""
+"प्रदर्शन क्रम: यह ड्रॉप-डाउन मेनू में डिस्प्ले ऑर्डर है जब :ref:`एक नई सदस्यता बना रहा है "
+"<add-a-subscription-label>` (आप शीर्ष और सबसे कम उपयोग की जाने वाली आवृत्तियों को "
+"रखना चाहते हैं) सबसे नीचे स्थित; सबसे ऊपरी स्थिति 0 है)। कई आवृत्तियों में एक ही डिस्प्ले "
+"ऑर्डर वैल्यू हो सकती है। यदि यह मामला है, तो वे उस क्रम में दिखाई देंगे जो वे बनाए गए थे।"
+
+#: ../../source/serials.rst:66
+msgid ""
+"To understand 'issues per unit' versus 'units per issue' you can read it as "
+"'<*issues* per unit> issue(s) every <*units* per issues> <unit>'. For "
+"example, a biweekly frenquency (every two weeks) would be '1 issue every 2 "
+"weeks'. So 'issues per unit' would be 1 and 'units per issue' would be 2. "
+"See below for more examples."
+msgstr ""
+"प्रति अंक 'बनाम' प्रति यूनिट 'इश्यूों' को समझने के लिए आप इसे '<*issues* per unit> "
+"इश्यू(ओं) के रूप में हर <*units* per issues> <unit>' के रूप में पढ़ सकते हैं। उदाहरण के लिए, "
+"एक द्विवार्षिक उन्मूलन (हर दो सप्ताह में) 'हर 2 सप्ताह में 1 अंक' होगा। इसलिए 'प्रति "
+"इकाई अंक' 1 होगा और 'प्रति अंक' इकाइयाँ होंगी। 2. अधिक उदाहरणों के लिए नीचे देखें।"
+
+#: ../../source/serials.rst:72 ../../source/serials.rst:151
+#: ../../source/serials.rst:286
+msgid "**Examples**"
+msgstr "**उदाहरण**"
+
+#: ../../source/serials.rst:74
+msgid "Here are some examples for most common serial publication frequencies."
+msgstr "यहाँ सबसे आम धारावाहिक प्रकाशन आवृत्तियों के लिए कुछ उदाहरण हैं।"
+
+#: ../../source/serials.rst:77
+msgid "Frequency"
+msgstr "फ़्रिक्वेंसी"
+
+#: ../../source/serials.rst:77
+msgid "Unit"
+msgstr "इकाई"
+
+#: ../../source/serials.rst:77
+msgid "Issues per unit"
+msgstr "इश्यू प्रति यूनिट"
+
+#: ../../source/serials.rst:77
+msgid "Units per issue"
+msgstr "प्रति यूनिट इश्यू"
+
+#: ../../source/serials.rst:79
+msgid "Daily (\"1 issue every 1 day\")"
+msgstr "दैनिक (\"1 अंक हर 1 दिन\")"
+
+#: ../../source/serials.rst:79
+msgid "Day"
+msgstr "दिन"
+
+#: ../../source/serials.rst:79 ../../source/serials.rst:81
+#: ../../source/serials.rst:83 ../../source/serials.rst:85
+#: ../../source/serials.rst:87 ../../source/serials.rst:89
+#: ../../source/serials.rst:91 ../../source/serials.rst:93
+#: ../../source/serials.rst:95 ../../source/serials.rst:97
+#: ../../source/serials.rst:99 ../../source/serials.rst:210
+#: ../../source/serials.rst:224 ../../source/serials.rst:248
+#: ../../source/serials.rst:297 ../../source/serials.rst:299
+#: ../../source/serials.rst:318 ../../source/serials.rst:320
+#: ../../source/serials.rst:322 ../../source/serials.rst:338
+#: ../../source/serials.rst:340 ../../source/serials.rst:358
+#: ../../source/serials.rst:360 ../../source/serials.rst:362
+msgid "1"
+msgstr "1"
+
+#: ../../source/serials.rst:81
+msgid "Three times per week (\"3 issues every 1 week\")"
+msgstr "प्रति सप्ताह तीन बार (\"हर 1 सप्ताह में 3 इश्यू\")"
+
+#: ../../source/serials.rst:81 ../../source/serials.rst:83
+#: ../../source/serials.rst:85 ../../source/serials.rst:87
+msgid "Week"
+msgstr "सप्ताह"
+
+#: ../../source/serials.rst:81 ../../source/serials.rst:93
+#: ../../source/serials.rst:214 ../../source/serials.rst:228
+#: ../../source/serials.rst:252 ../../source/serials.rst:344
+msgid "3"
+msgstr "3"
+
+#: ../../source/serials.rst:83
+msgid "Semiweekly (\"2 issues every 1 week\")"
+msgstr "अर्धसाप्ताहिक (\"हर 1 सप्ताह में 2 इश्यू\")"
+
+#: ../../source/serials.rst:83 ../../source/serials.rst:87
+#: ../../source/serials.rst:91 ../../source/serials.rst:99
+#: ../../source/serials.rst:212 ../../source/serials.rst:226
+#: ../../source/serials.rst:250
+msgid "2"
+msgstr "2"
+
+#: ../../source/serials.rst:85
+msgid "Weekly (\"1 issue every 1 week\")"
+msgstr "साप्ताहिक (\"हर 1 सप्ताह में 1 इश्यू\")"
+
+#: ../../source/serials.rst:87
+msgid "Biweekly (\"1 issue every 2 weeks\")"
+msgstr "द्विसाप्ताहिक (\"हर 2 सप्ताह में 1 इश्यू\")"
+
+#: ../../source/serials.rst:89
+msgid "Monthly (\"1 issue every 1 month\")"
+msgstr "मासिक (\"हर 1 महीने में 1 इश्यू\")"
+
+#: ../../source/serials.rst:89 ../../source/serials.rst:91
+#: ../../source/serials.rst:93 ../../source/serials.rst:95
+#: ../../source/serials.rst:295
+msgid "Month"
+msgstr "महीना"
+
+#: ../../source/serials.rst:91
+msgid "Bimonthly (\"1 issue every 2 months\")"
+msgstr "द्विमासिक (\"हर 2 महीने में 1 इश्यू\")"
+
+#: ../../source/serials.rst:93
+msgid "Quarterly (\"1 issue every 3 months\")"
+msgstr "त्रैमासिक (\"हर 3 महीने में 1 इश्यू\")"
+
+#: ../../source/serials.rst:95
+msgid "Semiannual (\"1 issue every 6 months\")"
+msgstr "अर्धवार्षिक (\"हर 6 महीने में 1 इश्यू\")"
+
+#: ../../source/serials.rst:95 ../../source/serials.rst:220
+#: ../../source/serials.rst:234
+msgid "6"
+msgstr "6"
+
+#: ../../source/serials.rst:97
+msgid "Annual (\"1 issue every 1 year\")"
+msgstr "वार्षिक (\"1 इश्यू हर 1 वर्ष\")"
+
+#: ../../source/serials.rst:97 ../../source/serials.rst:99
+#: ../../source/serials.rst:295 ../../source/serials.rst:336
+msgid "Year"
+msgstr "साल"
+
+#: ../../source/serials.rst:99
+msgid "Biennal (\"1 issue every 2 years\")"
+msgstr "द्विवार्षिक (\"हर 2 साल में 1 इश्यू\")"
+
+#: ../../source/serials.rst:105
+msgid "Manage serial numbering patterns"
 msgstr "सीरियल नंबरिंग पैटर्न प्रबंधित करें"
 
-#: ../../source/serials.rst:40
+#: ../../source/serials.rst:107
 msgid ""
-"Everytime you create a new numbering pattern in serials you can save it for "
-"later use. These patters are accessible via the Manage numbering patterns "
+"Every time you create a new numbering pattern in serials you can save it for "
+"later use. These patterns are accessible via the 'Manage numbering patterns' "
 "page."
 msgstr ""
 "हर आप एक नया पैटर्न नंबरिंग धारावाहिकों में आप बाद में उपयोग के लिए इसे बचाने के लिए कर "
 "सकते हैं बनाने के लिए। इन नमूनों का प्रबंधन नंबर पैटर्न पेज के माध्यम से सुलभ हैं।"
 
-#: ../../source/serials.rst:44
+#: ../../source/serials.rst:111
 msgid "*Get there:* More > Serials > Manage numbering patterns"
 msgstr "* वहां जाओ: * अधिक> सीरियल> क्रमांकन पैटर्न प्रबंधित करें"
 
-#: ../../source/serials.rst:46
+#: ../../source/serials.rst:113
 msgid ""
 "This page will list for you the numbering patterns you have saved in the "
-"past as well as a few canned patterns."
+"past as well as a few basic patterns."
 msgstr ""
-"यह पृष्ठ आप के लिए आप अतीत के साथ-साथ कुछ डिब्बाबंद पैटर्न में बचाया है नंबरिंग पैटर्न सूची "
-"जाएगा।"
+"यह पृष्ठ आपके लिए पूर्व में सहेजे गए नंबरिंग पैटर्न के साथ-साथ कुछ बुनियादी पैटर्न को सूचीबद्ध "
+"करेगा।"
 
-#: ../../source/serials.rst:49
-msgid "|image740|"
-msgstr "|छवि740|"
+#: ../../source/serials.rst:116
+msgid "|numpatterns|"
+msgstr "|numpatterns|"
 
-#: ../../source/serials.rst:51
-msgid "**Note**"
-msgstr "**नोट**"
-
-#: ../../source/serials.rst:53
+#: ../../source/serials.rst:119
 msgid ""
-"If you have upgraded from a previous version of Koha you will see 'Backup "
-"patterns' listed for patterns used in version before Koha 3.14. This is how "
-"Koha saved your old numbering patterns. You can edit these to give them more "
-"meaningful names from here."
+"If you have upgraded from an old version of Koha (before 3.14) you will see "
+"'Backup patterns' listed for patterns. This is how Koha saved your old "
+"numbering patterns. You can edit these to give them more meaningful names "
+"from here."
 msgstr ""
-"आपने कोहा के पिछले संस्करण से उन्नत किया है, तो आप देखेंगे 'बैकअप पैटर्न' कोहा 3.14 पहले "
-"संस्करण में इस्तेमाल के पैटर्न के लिए सूचीबद्ध किया है। यह कैसे कोहा अपने पुराने पैटर्न नंबरिंग "
-"बचाया है। आप ये यहां से उन्हें और अधिक सार्थक नाम देने के लिए संपादित कर सकते हैं।"
+"यदि आपने कोहा (3.14 से पहले) के पुराने संस्करण से अपग्रेड किया है, तो आप पैटर्न के लिए "
+"सूचीबद्ध 'बैकअप पैटर्न' देखेंगे। इस तरह कोहा ने आपके पुराने नंबरिंग पैटर्न को बचाया। आप उन्हें "
+"यहाँ से और अधिक सार्थक नाम देने के लिए संपादित कर सकते हैं।"
 
-#: ../../source/serials.rst:58
+#: ../../source/serials.rst:127
+msgid "Adding a numbering pattern"
+msgstr "एक क्रमांकन पैटर्न जोड़ना"
+
+#: ../../source/serials.rst:129
+msgid "To add new new pattern click the 'New numbering pattern' button."
+msgstr "नए पैटर्न जोड़ने के लिए 'न्यू नंबरिंग पैटर्न' बटन पर क्लिक करें।"
+
+#: ../../source/serials.rst:131
+msgid "|newnumpattern|"
+msgstr "|newnumpattern|"
+
+#: ../../source/serials.rst:133
 msgid ""
-"It will also allow you to create a new numbering pattern without first "
-"adding a subscription. To add new new pattern click 'New numbering pattern' "
-"at the top of the list of patterns."
+"Name: this is the name that will appear in the drop-down menu when :ref:"
+"`creating a new serial subscription<add-a-subscription-label>`; make sure it "
+"is descriptive."
 msgstr ""
-"यह भी आप पहली बार एक सदस्यता जोड़ने के बिना एक नए नंबरिंग पैटर्न बनाने के लिए अनुमति "
-"देगा। पैटर्न की सूची के शीर्ष पर एक नया पैटर्न 'नई नंबरिंग पैटर्न' को जोड़ने के लिए क्लिक करें।"
+"नाम: यह वह नाम है जो ड्रॉप-डाउन मेनू में दिखाई देगा जब :ref:`एक नया सीरियल सदस्यता "
+"बनाना <add-a-subscription-label>`; सुनिश्चित करें कि यह वर्णनात्मक है।"
 
-#: ../../source/serials.rst:62
-msgid "|image741|"
-msgstr "|छवि741|"
-
-#: ../../source/serials.rst:67
-msgid "Custom Subscription Fields"
-msgstr "कस्टम सदस्यता फ़ील्ड"
-
-#: ../../source/serials.rst:69
+#: ../../source/serials.rst:137
 msgid ""
-"This module will allow you to add custom fields to your serial subscriptions "
-"for reporting and searching."
+"Description: this is to further describe the numbering pattern; this does "
+"not appear when creating a new subscription, it only displays in the :ref:"
+"`numbering patterns table (see above)<manage-serial-numbering-patterns-"
+"label>`."
 msgstr ""
-"यह मॉड्यूल आप रिपोर्टिंग और खोज के लिए अपने सीरियल सदस्यता के लिए कस्टम क्षेत्रों को जोड़ने "
-"के लिए अनुमति देगा।"
+"विवरण: यह संख्या पैटर्न का वर्णन करने के लिए है; नई सदस्यता बनाते समय यह प्रकट नहीं होता "
+"है, यह केवल इसमें प्रदर्शित होता है :ref:`क्रमांकन पैटर्न तालिका (ऊपर देखें)<manage-serial-"
+"numbering-patterns-label>`."
 
-#: ../../source/serials.rst:72
-msgid "*Get there:* Serials > Add subscription fields"
-msgstr "* वहां जाओ: * सीरियल> सदस्यता फ़ील्ड जोड़ें"
-
-#: ../../source/serials.rst:74
+#: ../../source/serials.rst:141
 msgid ""
-"To add custom fields simply click the 'Add subscription fields' link on the "
-"left of the Serial page and choose the 'New field' button"
+"Numbering formula: this is what is used to create the number for each issue. "
+"You can use up to three variables {X}, {Y}, and {Z} (see below). Along with "
+"the variables, you can enter any text you want to have appear in the issue "
+"number. You must also include any spaces you want to see in the issue "
+"numbers. The text will stay the same for each issue and the variables will "
+"vary."
 msgstr ""
-"कस्टम क्षेत्रों को जोड़ने के लिए बस सीरियल पेज के बाईं तरफ के लिंक पर क्लिक करे 'सदस्यता "
-"क्षेत्रों को जोड़े'और 'न्यू क्षेत्र' बटन का चयन करें"
+"क्रमांकन सूत्र: यह वह है जो प्रत्येक समस्या के लिए संख्या बनाने के लिए उपयोग किया जाता है। "
+"आप तीन चर {X}, {Y}, और {Z} (नीचे देखें) का उपयोग कर सकते हैं। चर के साथ, आप किसी भी "
+"पाठ को दर्ज कर सकते हैं जिसे आप अंक संख्या में दिखाना चाहते हैं। आपको किसी भी रिक्त स्थान "
+"को शामिल करना होगा जिसे आप अंक संख्या में देखना चाहते हैं। पाठ प्रत्येक अंक के लिए समान "
+"रहेगा और चर अलग-अलग होंगे।"
 
-#: ../../source/serials.rst:77
-msgid "|image1271|"
-msgstr "|छवि1271|"
+#: ../../source/serials.rst:149
+msgid "The variables must be in capital letters and between curly brackets."
+msgstr "चर बड़े अक्षरों में और घुंघराले कोष्ठक के बीच होने चाहिए।"
 
-#: ../../source/serials.rst:79
+#: ../../source/serials.rst:153
+msgid "Vol. {X} No {Y}"
+msgstr "खंड. {X} अंक. {Y}"
+
+#: ../../source/serials.rst:155
+msgid "Issue {X}"
+msgstr "इश्यू {X}"
+
+#: ../../source/serials.rst:157
+msgid "{X} {Y}"
+msgstr "{X} {Y}"
+
+#: ../../source/serials.rst:166
+msgid "In the table, you need to enter the parameters for each variable."
+msgstr "तालिका में, आपको प्रत्येक चर के लिए मापदंडों को दर्ज करने की आवश्यकता है।"
+
+#: ../../source/serials.rst:168
 msgid ""
-"The form that appears will ask for either an authorized value or a marc "
-"field to populate the field with"
+"Label: this is simply a name for the variable, it is not used anywhere else, "
+"but it helps identify what the variable is supposed to be."
 msgstr ""
-"यह प्रपत्र प्रतीत होता है कि या तो एक अधिकृत मूल्य या एक मार्क क्षेत्र के लिए पूछना होगा "
-"के साथ क्षेत्र आबाद करने के लिए"
+"लेबल: यह केवल चर के लिए एक नाम है, इसका उपयोग कहीं और नहीं किया जाता है, लेकिन यह "
+"पहचानने में मदद करता है कि चर क्या माना जाता है।"
 
-#: ../../source/serials.rst:82
-msgid "|image1272|"
-msgstr "|छवि1272|"
+#: ../../source/serials.rst:172
+msgid "Add: how many numbers or units are added to the variable."
+msgstr "जोड़ें: चर में कितनी संख्या या इकाइयाँ जोड़ी जाती हैं।"
 
-#: ../../source/serials.rst:84
+#: ../../source/serials.rst:174
 msgid ""
-"For example you might want to track which department you're ordering for or "
-"the collection code for this serial"
+"Each: the numbers or units added to the variable are added each how many "
+"issues."
+msgstr "प्रत्येक: चर में जोड़ी गई संख्या या इकाइयां प्रत्येक को कितने मुद्दों से जोड़ा जाता है।"
+
+#: ../../source/serials.rst:177
+msgid ""
+"Set back to: this is used for cyclic numbering; enter the starting number."
 msgstr ""
-"उदाहरण के लिए आप करने के लिए चाहते हो जो विभाग के लिए आदेश दे रहे या इस धारावाहिक के "
-"लिए संग्रह कोड ट्रैक सकता है"
+"वापस सेट करें: यह चक्रीय नंबरिंग के लिए उपयोग किया जाता है; प्रारंभिक संख्या दर्ज करें।"
 
-#: ../../source/serials.rst:87
-msgid "|image1273|"
-msgstr "|छवि1273|"
-
-#: ../../source/serials.rst:89
+#: ../../source/serials.rst:179
 msgid ""
-"This data will then show when you are adding a subscriptionAdd field value"
-msgstr "यह डेटा तब दिखाएगा जब आप कोई सदस्यता जोड़ते हैं फ़ील्ड मान जोड़ें"
+"When more than: this is used for cyclic numbering; enter the last number."
+msgstr ""
+"जब अधिक से अधिक: यह चक्रीय नंबरिंग के लिए उपयोग किया जाता है; अंतिम नंबर दर्ज करें।"
 
-#: ../../source/serials.rst:92 ../../source/serials.rst:301
-msgid "|image1274|"
-msgstr "|छवि1274|"
-
-#: ../../source/serials.rst:94
-msgid "and when you view the subscription"
-msgstr "और जब आप सदस्यता देखते हैं"
-
-#: ../../source/serials.rst:96
-msgid "|image1275|"
-msgstr "|छवि1275|"
-
-#: ../../source/serials.rst:98
+#: ../../source/serials.rst:183
 msgid ""
-"and when you search subscriptions (if you chose to make it 'searchable')"
-msgstr "और जब आप खोज अनुमोदन (यह 'की खोज' बनाने के लिए यदि आप चुनते हैं)"
+"When filling out these four parameter ('add', 'each', 'set back to' and "
+"'when more than'), work column by column and read it as a sentence: \"Add 1 "
+"Every 1 issue, set back to 1 when greater than 10\"."
+msgstr ""
+"इन चार पैरामीटर ('ऐड', 'प्रत्येक', 'सेट टू' और 'जब से अधिक') को भरते समय, कॉलम द्वारा "
+"कॉलम को काम करें और इसे एक वाक्य के रूप में पढ़ें: \"1 हर 1 अंक जोड़ें, 1 पर वापस सेट करें। जब "
+"10 से अधिक हो ”।"
 
-#: ../../source/serials.rst:101
-msgid "|image1276|"
-msgstr "|छवि1276|"
+#: ../../source/serials.rst:187
+msgid ""
+"Formatting: this is used if, instead of numbers, you want words to appear in "
+"your issue number. You can choose"
+msgstr ""
+"स्वरूपण: इसका उपयोग तब किया जाता है, जब संख्याओं के बजाय, आप चाहते हैं कि शब्द आपके अंक "
+"संख्या में दिखाई दें। आप चुन सकते हैं"
 
-#: ../../source/serials.rst:106
-msgid "Add a subscription"
+#: ../../source/serials.rst:190
+msgid "Name of day (Monday, Tuesday, Wednesday, etc.)"
+msgstr "दिन का नाम (सोमवार, मंगलवार, बुधवार, आदि)"
+
+#: ../../source/serials.rst:192
+msgid "Name of day (abbreviated) (Mon, Tue, Wed, etc.)"
+msgstr "दिन का नाम (संक्षिप्त) (सोम, मंगल, आदि)"
+
+#: ../../source/serials.rst:194
+msgid "Name of month (January, February, March, etc.)"
+msgstr "महीने का नाम (जनवरी, फरवरी, मार्च, आदि)"
+
+#: ../../source/serials.rst:196
+msgid "Name of month (abbreviated) (Jan, Feb, Mar, etc.)"
+msgstr "महीने का नाम (संक्षिप्त) (जनवरी, फरवरी, मार्च, आदि)"
+
+#: ../../source/serials.rst:198
+msgid "Name of season (Spring, Summer, Fall, Winter)"
+msgstr "सीजन का नाम (स्प्रिंग, समर, फॉल, विंटर)"
+
+#: ../../source/serials.rst:200
+msgid "Name of season (abbreviated) (Spr, Sum, Fal, Win)"
+msgstr "सीजन का नाम (संक्षिप्त) (स्प्रे, सम, फाल, विन)"
+
+#: ../../source/serials.rst:204
+msgid ""
+"When filling out the table, you must always use numbers, even to represent "
+"names of days, months or seasons. Here are the equivalent for each"
+msgstr ""
+"तालिका को भरते समय, आपको हमेशा संख्याओं का उपयोग करना चाहिए, यहां तक कि दिनों, "
+"महीनों या मौसमों के नामों का प्रतिनिधित्व करने के लिए भी। यहाँ प्रत्येक के लिए बराबर हैं"
+
+#: ../../source/serials.rst:208
+msgid "Days"
+msgstr "दिन"
+
+#: ../../source/serials.rst:208
+msgid "Sunday"
+msgstr "रविवार"
+
+#: ../../source/serials.rst:208 ../../source/serials.rst:222
+#: ../../source/serials.rst:246 ../../source/serials.rst:301
+#: ../../source/serials.rst:322 ../../source/serials.rst:342
+#: ../../source/serials.rst:362
+msgid "0"
+msgstr "0"
+
+#: ../../source/serials.rst:210
+msgid "Monday"
+msgstr "सोमवार"
+
+#: ../../source/serials.rst:212
+msgid "Tuesday"
+msgstr "मंगलवार"
+
+#: ../../source/serials.rst:214
+msgid "Wednesday"
+msgstr "बुधवार"
+
+#: ../../source/serials.rst:216
+msgid "Thursday"
+msgstr "गुरुवार"
+
+#: ../../source/serials.rst:216 ../../source/serials.rst:230
+#: ../../source/serials.rst:340
+msgid "4"
+msgstr "4"
+
+#: ../../source/serials.rst:218
+msgid "Friday"
+msgstr "शुक्रवार"
+
+#: ../../source/serials.rst:218 ../../source/serials.rst:232
+msgid "5"
+msgstr "5"
+
+#: ../../source/serials.rst:220
+msgid "Saturday"
+msgstr "शनिवार"
+
+#: ../../source/serials.rst:222
+msgid "Months"
+msgstr "महिना"
+
+#: ../../source/serials.rst:222
+msgid "January"
+msgstr "जनवरी"
+
+#: ../../source/serials.rst:224
+msgid "February"
+msgstr "फ़रवरी"
+
+#: ../../source/serials.rst:226
+msgid "March"
+msgstr "मार्च"
+
+#: ../../source/serials.rst:228
+msgid "April"
+msgstr "अप्रैल"
+
+#: ../../source/serials.rst:230
+msgid "May"
+msgstr "सकना"
+
+#: ../../source/serials.rst:232
+msgid "June"
+msgstr "जून"
+
+#: ../../source/serials.rst:234
+msgid "July"
+msgstr "जुलाई"
+
+#: ../../source/serials.rst:236
+msgid "August"
+msgstr "अगस्त"
+
+#: ../../source/serials.rst:236
+msgid "7"
+msgstr "7"
+
+#: ../../source/serials.rst:238
+msgid "September"
+msgstr "सितम्बर"
+
+#: ../../source/serials.rst:238
+msgid "8"
+msgstr "8"
+
+#: ../../source/serials.rst:240
+msgid "October"
+msgstr "अक्टूबर"
+
+#: ../../source/serials.rst:240
+msgid "9"
+msgstr "9"
+
+#: ../../source/serials.rst:242
+msgid "November"
+msgstr "नवम्बर"
+
+#: ../../source/serials.rst:242
+msgid "10"
+msgstr "10"
+
+#: ../../source/serials.rst:244
+msgid "December"
+msgstr "दिसंबर"
+
+#: ../../source/serials.rst:244 ../../source/serials.rst:303
+msgid "11"
+msgstr "11"
+
+#: ../../source/serials.rst:246
+msgid "Seasons"
+msgstr "मौसम"
+
+#: ../../source/serials.rst:246
+msgid "Spring"
+msgstr "वसंत"
+
+#: ../../source/serials.rst:248
+msgid "Summer"
+msgstr "गर्मी"
+
+#: ../../source/serials.rst:250
+msgid "Fall"
+msgstr "गिरना"
+
+#: ../../source/serials.rst:252
+msgid "Winter"
+msgstr "सर्दी"
+
+#: ../../source/serials.rst:255
+msgid ""
+"Before you save your numbering pattern, you can test it to make sure it "
+"behaves as you intend."
+msgstr ""
+"इससे पहले कि आप अपने नंबरिंग पैटर्न को बचाएं, आप यह सुनिश्चित करने के लिए इसका परीक्षण कर "
+"सकते हैं कि यह आपके व्यवहार का है।"
+
+#: ../../source/serials.rst:258
+msgid "Frequency: choose a frequency that fits with your numbering pattern."
+msgstr "फ्रीक्वेंसी: एक आवृत्ति चुनें जो आपके नंबरिंग पैटर्न के साथ फिट हो।"
+
+#: ../../source/serials.rst:260
+msgid "First issue publication date: choose a date where your test will start."
+msgstr "पहले अंक प्रकाशन की तारीख: एक तारीख चुनें जहां आपका परीक्षण शुरू होगा।"
+
+#: ../../source/serials.rst:262
+msgid ""
+"Subscription length: enter a number of issues, weeks or months to test your "
+"numbering pattern; if the numbering pattern is cyclic, it is recommended to "
+"try at least two cycles to see the change in cycles and make sure it behaves "
+"correctly."
+msgstr ""
+"सदस्यता की लंबाई: अपने नंबरिंग पैटर्न का परीक्षण करने के लिए कई मुद्दों, हफ्तों या महीनों में "
+"प्रवेश करें; यदि क्रमांकन पैटर्न चक्रीय है, तो चक्रों में परिवर्तन को देखने के लिए कम से कम दो "
+"चक्रों को आज़माने की सलाह दी जाती है और सुनिश्चित करें कि यह सही ढंग से व्यवहार करता है।"
+
+#: ../../source/serials.rst:267 ../../source/serials.rst:547
+msgid ""
+"Locale: if using names of days, months or season, you can choose the "
+"language in which these names will be displayed."
+msgstr ""
+"लोकेल: यदि दिनों, महीनों या मौसम के नामों का उपयोग करते हैं, तो आप उस भाषा को चुन सकते "
+"हैं जिसमें ये नाम प्रदर्शित किए जाएंगे।"
+
+#: ../../source/serials.rst:272 ../../source/serials.rst:552
+msgid "Locale doesn't currently work well with season names."
+msgstr "लोकेल वर्तमान में सीज़न नामों के साथ अच्छी तरह से काम नहीं करता है।"
+
+#: ../../source/serials.rst:274
+msgid "Next enter the parameters for your variables."
+msgstr "अगला अपने चर के लिए पैरामीटर दर्ज करें।"
+
+#: ../../source/serials.rst:276 ../../source/serials.rst:558
+msgid ""
+"Begins with: enter the first value for each variable, these should be the "
+"values of the issue entered in 'First issue publication date' above."
+msgstr ""
+"के साथ शुरू होता है: प्रत्येक चर के लिए पहला मान दर्ज करें, ये ऊपर 'पहले अंक प्रकाशन की "
+"तारीख' में दर्ज किए गए मुद्दे के मान होने चाहिए।"
+
+#: ../../source/serials.rst:279 ../../source/serials.rst:561
+msgid ""
+"Inner counter: enter how many issues have already passed in the cycle, so "
+"that Koha can calculate when to cycle back."
+msgstr ""
+"इनर काउंटर: दर्ज करें कि चक्र में पहले से कितने मुद्दे पास हो गए हैं, ताकि कोहा गणना कर सके "
+"कि कब वापस चक्र करना है।"
+
+#: ../../source/serials.rst:282
+msgid ""
+"Click 'Test pattern' to see the results. If the result is what you expected, "
+"you can save your numbering pattern. If the results does not match your "
+"expectations, go back and tweak the parameters and test again."
+msgstr ""
+"परिणाम देखने के लिए 'टेस्ट पैटर्न' पर क्लिक करें। यदि परिणाम वही है जो आप उम्मीद करते हैं, "
+"तो आप अपने नंबरिंग पैटर्न को बचा सकते हैं। यदि परिणाम आपकी अपेक्षाओं से मेल नहीं खाते हैं, तो "
+"वापस जाएं और मापदंडों को फिर से ट्विक करें और फिर से परीक्षण करें।"
+
+#: ../../source/serials.rst:288
+msgid "Month and year for monthly serials"
+msgstr "मासिक धारावाहिकों के लिए महीना और वर्ष"
+
+#: ../../source/serials.rst:290 ../../source/serials.rst:331
+msgid "Numbering formula: {X} {Y}"
+msgstr "क्रमांकन सूत्र: {X} {Y}"
+
+#: ../../source/serials.rst:293 ../../source/serials.rst:314
+#: ../../source/serials.rst:334 ../../source/serials.rst:354
+msgid "X"
+msgstr "X"
+
+#: ../../source/serials.rst:293 ../../source/serials.rst:314
+#: ../../source/serials.rst:334 ../../source/serials.rst:354
+msgid "Y"
+msgstr "Y"
+
+#: ../../source/serials.rst:293 ../../source/serials.rst:314
+#: ../../source/serials.rst:334 ../../source/serials.rst:354
+msgid "Z"
+msgstr "Z"
+
+#: ../../source/serials.rst:295 ../../source/serials.rst:316
+#: ../../source/serials.rst:336 ../../source/serials.rst:356
+msgid "Label"
+msgstr "लेबल"
+
+#: ../../source/serials.rst:297 ../../source/serials.rst:318
+#: ../../source/serials.rst:338 ../../source/serials.rst:358
+msgid "Add"
+msgstr "जोड़ना"
+
+#: ../../source/serials.rst:299 ../../source/serials.rst:320
+#: ../../source/serials.rst:340 ../../source/serials.rst:360
+msgid "Every"
+msgstr "प्रत्येक"
+
+#: ../../source/serials.rst:299 ../../source/serials.rst:320
+#: ../../source/serials.rst:324
+msgid "12"
+msgstr "12"
+
+#: ../../source/serials.rst:301 ../../source/serials.rst:322
+#: ../../source/serials.rst:342 ../../source/serials.rst:362
+msgid "Set back to"
+msgstr "सेट वापस करने के लिए"
+
+#: ../../source/serials.rst:303 ../../source/serials.rst:324
+#: ../../source/serials.rst:344 ../../source/serials.rst:364
+msgid "When more than"
+msgstr "जब से अधिक"
+
+#: ../../source/serials.rst:303 ../../source/serials.rst:324
+#: ../../source/serials.rst:344 ../../source/serials.rst:364
+msgid "99999"
+msgstr "99999"
+
+#: ../../source/serials.rst:305 ../../source/serials.rst:326
+#: ../../source/serials.rst:346 ../../source/serials.rst:366
+msgid "Formatting"
+msgstr "फार्मेट किया जा रहा है"
+
+#: ../../source/serials.rst:305
+msgid "Name of month"
+msgstr "महीनों का नाम:"
+
+#: ../../source/serials.rst:309
+msgid "Volume and number for monthly serials"
+msgstr "मासिक सीरियलों के लिए महीना और वर्ष"
+
+#: ../../source/serials.rst:311 ../../source/serials.rst:351
+msgid "Numbering formula: Vol.{X} No.{Y}"
+msgstr "क्रमांकन सूत्र: खंड.{X} सं.{Y}"
+
+#: ../../source/serials.rst:316 ../../source/serials.rst:356
+msgid "Volume"
+msgstr "माप"
+
+#: ../../source/serials.rst:316 ../../source/serials.rst:356
+msgid "Number"
+msgstr "संख्या"
+
+#: ../../source/serials.rst:329
+msgid "Season and year for quarterly serials"
+msgstr "त्रैमासिक धारावाहिकों के लिए सीजन और वर्ष"
+
+#: ../../source/serials.rst:336
+msgid "Season"
+msgstr "मौसम"
+
+#: ../../source/serials.rst:346
+msgid "Name of season"
+msgstr "मौसम का नाम"
+
+#: ../../source/serials.rst:349
+msgid "Volume and number for weekly serials"
+msgstr "साप्ताहिक धारावाहिकों के लिए वॉल्यूम और संख्या"
+
+#: ../../source/serials.rst:360 ../../source/serials.rst:364
+msgid "52"
+msgstr "52"
+
+#: ../../source/serials.rst:371
+msgid ""
+"`Find more numbering patterns on Koha's wiki <https://wiki.koha-community."
+"org/wiki/Serial_Pattern_Library>`__."
+msgstr ""
+"`कोहा के विकी पर अधिक नंबरिंग पैटर्न खोजें <https://wiki.koha-community.org/wiki/"
+"Serial_Pattern_Library>`__."
+
+#: ../../source/serials.rst:377
+msgid "Adding a subscription"
 msgstr "एक सदस्यता जोड़ें "
 
-#: ../../source/serials.rst:108
+#: ../../source/serials.rst:379
 msgid ""
 "Subscriptions can be added by clicking the 'New' button on any bibliographic "
-"record"
-msgstr "किसी भी ग्रंथ सूची रिकॉर्ड पर 'नई' बटन पर क्लिक करके सदस्यता जोड़ा जा सकता है"
+"record and choosing 'New subscription'"
+msgstr ""
+"सदस्यता किसी भी ग्रंथ सूची पर 'नया' बटन पर क्लिक करके और 'नई सदस्यता' का चयन करके "
+"जोड़ा जा सकता है"
 
-#: ../../source/serials.rst:111
-msgid "|image742|"
-msgstr "|छवि742|"
+#: ../../source/serials.rst:382
+msgid "|newsubfromrecord|"
+msgstr "|newsubfromrecord|"
 
-#: ../../source/serials.rst:113
-msgid "Or by visiting the Serials module and clicking 'New Subscription'"
-msgstr "या सीरियलों मॉड्यूल पर जाकर और 'नई सदस्यता' पर क्लिक करके"
+#: ../../source/serials.rst:384
+msgid "Or click the 'New subscription' button in the serials module"
+msgstr "या धारावाहिक मॉड्यूल में 'नई सदस्यता' बटन पर क्लिक करें"
 
-#: ../../source/serials.rst:115
-msgid "|image743|"
-msgstr "|छवि743|"
+#: ../../source/serials.rst:386 ../../source/serials.rst:835
+msgid "|serialsmodule|"
+msgstr "|serialsmodule|"
 
-#: ../../source/serials.rst:117
+#: ../../source/serials.rst:388
 msgid ""
 "If you are entering a new subscription from the Serials module you will be "
 "presented with a blank form (if creating new from a bibliographic record the "
-"form will include the bib info)."
+"form will include the record number info)."
 msgstr ""
-"आप धारावाहिकों मॉड्यूल आप एक खाली फार्म के साथ प्रस्तुत किया जाएगा से एक नई सदस्यता "
-"प्रवेश कर रहे हैं (अगर एक ग्रंथ सूची रिकॉर्ड से नया बनाने प्रपत्र बिब जानकारी शामिल होंगे)।"
+"यदि आप धारावाहिक मॉड्यूल से एक नई सदस्यता दर्ज कर रहे हैं, तो आपको एक रिक्त फ़ॉर्म के "
+"साथ प्रस्तुत किया जाएगा (यदि एक ग्रंथ सूची से नया बनाना है तो प्रपत्र में रिकॉर्ड संख्या "
+"जानकारी शामिल होगी)।"
 
-#: ../../source/serials.rst:121
-msgid "|image744|"
-msgstr "|छवि744|"
+#: ../../source/serials.rst:392
+msgid "|addsub|"
+msgstr "|addsub|"
 
-#: ../../source/serials.rst:123
-msgid "'Librarian' field will show the logged in librarian's username"
-msgstr "'Librarian' क्षेत्र लाइब्रेरियन के उपयोगकर्ता नाम में लॉग इन दिखाएगा"
-
-#: ../../source/serials.rst:125
+#: ../../source/serials.rst:394
 msgid ""
-"'Vendor' can be found by either searching vendors entered via the "
-"`Acquisitions module <#acqmodule>`__ or entering the vendor ID number"
+"Vendor: can be found by either searching vendors entered via the :ref:"
+"`Acquisitions module <acquisitions-label>` or manually entering the vendor "
+"ID number"
 msgstr ""
-"'अधिग्रहण मॉड्यूल' के माध्यम से दर्ज किए गए विक्रेताओं द्वारा या तो खोजा जा सकता "
-"है<#acqmodule>`__ या विक्रेता आईडी संख्या दर्ज कर"
+"विक्रेता: वेंडर के माध्यम से दर्ज किए गए खोज विक्रेताओं द्वारा पाया जा सकता है :ref:"
+"`अधिग्रहण मॉड्यूल <acquisitions-label>` या मैन्युअल रूप से विक्रेता आईडी नंबर दर्ज करना"
 
-#: ../../source/serials.rst:128
+#: ../../source/serials.rst:398
 msgid "Vendor information is not required"
 msgstr "वेंडर जानकारी की आवश्यकता नहीं है"
 
-#: ../../source/serials.rst:130
+#: ../../source/serials.rst:400
 msgid ""
 "In order to claim missing and late issues you need to enter vendor "
 "information"
 msgstr ""
 "आदेश में लापता का दावा करने और देर इश्यूज में आप विक्रेता जानकारी दर्ज करने की आवश्यकता"
 
-#: ../../source/serials.rst:133
-msgid "|image745|"
-msgstr "|छवि745|"
+#: ../../source/serials.rst:403
+msgid "|vendorwarning|"
+msgstr "|vendorwarning|"
 
-#: ../../source/serials.rst:135
-msgid "'Biblio' is the MARC record you'd like to link this subscription to"
-msgstr "'बिब्लियो' मार्क रिकॉर्ड है आप के लिए इस सदस्यता लिंक करना चाहते हैं"
-
-#: ../../source/serials.rst:137
-#, fuzzy
+#: ../../source/serials.rst:405
 msgid ""
-"This can be done by searching for an existing record by clicking on the "
-"'Search for Biblio' link below the boxes or by entering the bib number for a "
-"record in the first box. Only if you search will the field between the "
-"parenthesis be filled in."
-msgstr ""
-"इस बक्से नीचे दिए गए लिंक 'Biblio के लिए खोज' पर क्लिक करके या पहले बॉक्स में एक रिकार्ड "
-"के लिए बिब नंबर दर्ज करके एक मौजूदा रिकॉर्ड के लिए खोज के द्वारा किया जा सकता है। सिर्फ "
-"आप कोष्ठक के बीच क्षेत्र के साथ खोज करते हैं।"
+"Record: the biblionumber of the MARC record you'd like to link this "
+"subscription to"
+msgstr "रिकॉर्ड: मार्क रिकॉर्ड के biblionumber आप इस सदस्यता को लिंक करना चाहते हैं"
 
-#: ../../source/serials.rst:142
+#: ../../source/serials.rst:408
 msgid ""
-"Next you can choose whether a new item is created when receiving an issue "
-"(if you barcode issues you'll want to create an item at this time)"
+"If you created a new subscription from a bibliographic record, the "
+"biblionumber and the title will already be filled in"
 msgstr ""
-"इसके बाद आप जब एक मुद्दा प्राप्त (अगर आप मुद्दों बारकोड आप इस समय एक आइटम बनाने के लिए "
-"चाहता हूँ) चुन सकते हैं कि एक नए आइटम बन जाता है"
+"यदि आपने एक ग्रंथ सूची से एक नई सदस्यता बनाई है, तो biblio नंबर और शीर्षक पहले से ही भरे "
+"जाएंगे"
 
-#: ../../source/serials.rst:146
+#: ../../source/serials.rst:411
 msgid ""
-"In order to determine how to handle irregularities in your subscription "
-"answer 'When there is an irregular issue', if the numbers are always "
-"sequential you'll want to pick 'Keep issue number'"
-msgstr ""
-"आदेश में निर्धारित करने के लिए कैसे अपनी सदस्यता जवाब में अनियमितताओं को संभालने के लिए 'जब "
-"एक अनियमित मुद्दा है', यदि संख्या हमेशा अनुक्रमिक हैं तुम्हें लेने के 'मुद्दे संख्या रखें' के लिए "
-"चाहता हूँ"
+"You can search for an existing record by clicking on the 'Search for record' "
+"link below the boxes"
+msgstr "आप बक्से के नीचे 'सर्च फॉर रिकॉर्ड' लिंक पर क्लिक करके मौजूदा रिकॉर्ड खोज सकते हैं"
 
-#: ../../source/serials.rst:150
+#: ../../source/serials.rst:414
 msgid ""
-"Checking the 'Manual history' box will allow you to enter serials outside "
-"the prediction pattern once the subscription is saved by going to the "
-"'Planning' tab on the subscription detail page."
+"If there is no existing bibliographic record for this subscription, you can "
+"create one by clicking on the 'Create record' link below the boxes"
 msgstr ""
-"'मैनुअल इतिहास' बॉक्स चेक एक बार सदस्यता सदस्यता विस्तार पृष्ठ पर 'योजना' टैब पर जाने से "
-"बचाया है क्या आप भविष्यवाणी पैटर्न के बाहर धारावाहिकों में प्रवेश करने की अनुमति देगा।"
+"यदि इस सदस्यता के लिए कोई मौजूदा ग्रंथ सूची रिकॉर्ड नहीं है, तो आप बॉक्स के नीचे 'रिकॉर्ड "
+"बनाएं' लिंक पर क्लिक करके एक बना सकते हैं"
 
-#: ../../source/serials.rst:154
-msgid "|image1277|"
-msgstr "|छवि1277|"
+#: ../../source/serials.rst:417
+msgid ""
+"You can also manually enter the biblionumber for a record in the first box"
+msgstr "आप पहले बॉक्स में रिकॉर्ड के लिए मैन्युअल रूप से biblio नंबर भी दर्ज कर सकते हैं"
 
-#: ../../source/serials.rst:156
-msgid "'Call Number' is for your item's call number or call number prefix"
-msgstr "'कॉल नंबर' अपने मद का कॉल नंबर या कॉल नंबर उपसर्ग के लिए है"
+#: ../../source/serials.rst:420
+msgid ""
+"Next you can choose whether a new item is created when receiving an issue"
+msgstr ""
+"अगला आप चुन सकते हैं कि कोई इश्यू प्राप्त करते समय कोई नया आइटम बनाया गया है या नहीं"
 
-#: ../../source/serials.rst:158
-msgid "'Library' is the branch that owns this subscription."
-msgstr "'लाइब्रेरी' शाखा है जोकि इस सदस्यता का मालिक है."
+#: ../../source/serials.rst:425
+msgid ""
+"If you add barcodes to issues or if your circulate them, choose to create an "
+"item upon reception"
+msgstr ""
+"यदि आप समस्याओं में बारकोड जोड़ते हैं या यदि आपका परिचालित करता है, तो स्वागत पर एक "
+"आइटम बनाना चुनें"
 
-#: ../../source/serials.rst:160
+#: ../../source/serials.rst:428
+msgid ""
+"When there is an irregular issue: choose how to handle irregularities in "
+"your subscription, by either skipping the issue number or keeping the issue "
+"number"
+msgstr ""
+"जब कोई अनियमित समस्या होती है: अपनी सदस्यता में अनियमितताओं को कैसे चुनें, समस्या संख्या "
+"को छोड़ कर या समस्या संख्या को रख कर चुनें"
+
+#: ../../source/serials.rst:434
+msgid "If the numbers are always sequential, choose 'Keep issue number'"
+msgstr "यदि संख्या हमेशा अनुक्रमिक होती है, तो 'जारी रखें संख्या' चुनें"
+
+#: ../../source/serials.rst:436
+msgid ""
+"Manual history: if checked, you will be able to enter serials outside the "
+"prediction pattern once the subscription is saved. For example, 'The library "
+"has issues from June 1974 to December 1996'. To do so, go to the 'Planning' "
+"tab on the subscription detail page once the subscription is saved and click "
+"'Edit history'."
+msgstr ""
+"मैनुअल इतिहास: यदि जाँच की जाती है, तो सदस्यता के सेव होते ही आप भविष्यवाणी पैटर्न के "
+"बाहर धारावाहिकों में प्रवेश कर सकेंगे। उदाहरण के लिए, 'लाइब्रेरी में जून 1974 से दिसंबर 1996 "
+"तक के अंक हैं'। ऐसा करने के लिए, सब्स्क्रिप्शन के सेव होते ही सब्सक्रिप्शन डिटेल पेज पर "
+"'प्लानिंग' टैब पर जाएं और 'एडिट हिस्ट्री' पर क्लिक करें।"
+
+#: ../../source/serials.rst:442
+msgid "|subscriptionplanning|"
+msgstr "|subscriptionplanning|"
+
+#: ../../source/serials.rst:444
+msgid ""
+"Call number: your item's call number or call number prefix, this will be "
+"copied to items if they are created upon receiving."
+msgstr ""
+"कॉल नंबर: आपके आइटम का कॉल नंबर या कॉल नंबर उपसर्ग, यह आइटम पर कॉपी किया जाएगा "
+"यदि वे प्राप्त करने पर बनाए जाते हैं।"
+
+#: ../../source/serials.rst:447
+msgid "Library: the branch that owns this subscription."
+msgstr "पुस्तकालय: वह शाखा जो इस सदस्यता का मालिक है।"
+
+#: ../../source/serials.rst:449
 msgid ""
 "If more than one library subscribes to this serial you will need to create a "
 "subscription for each library"
@@ -325,83 +934,135 @@ msgstr ""
 "यदि एक से अधिक पुस्तकालय इस सिरियल को सब्सक्रराइव करते है आप प्रत्येक पुस्तकालय के लिए एक "
 "सदस्यता बनाने की आवश्यकता होगी"
 
-#: ../../source/serials.rst:163
+#: ../../source/serials.rst:452
 msgid ""
-"This can be done easily by using the 'Edit as New (Duplicate)' option found "
+"This can be done easily by using the 'Edit as new (duplicate)' option found "
 "on the subscription information page and changing only the 'Library' field"
 msgstr ""
 "इस 'नए (डुप्लिकेट) के रूप में संपादित' विकल्प सदस्यता जानकारी पृष्ठ पर पाया का उपयोग कर "
 "और केवल 'लाइब्रेरी' क्षेत्र बदलकर आसानी से किया जा सकता है"
 
-#: ../../source/serials.rst:167
-msgid "|image746|"
-msgstr "|छवि746|"
+#: ../../source/serials.rst:456
+msgid "|newasduplicate|"
+msgstr "|newasduplicate|"
 
-#: ../../source/serials.rst:169
+#: ../../source/serials.rst:458
 msgid ""
-"Use the 'Public Note' for any notes you would like to appear in the OPAC for "
-"the patrons"
-msgstr ""
-"किसी भी नोट के लिए 'सार्वजनिक नोट' का प्रयोग आप संरक्षक के लिए ओपेक में प्रदर्शित करना "
-"चाहते हैं"
+"Public note: any notes you would like to appear in the OPAC for the patrons"
+msgstr "सार्वजनिक नोट: कोई भी नोट जिसे आप संरक्षक के लिए ओपेक में दिखाना चाहते हैं"
 
-#: ../../source/serials.rst:172
+#: ../../source/serials.rst:460
 msgid ""
-"'Nonpublic Note' should be used for notes that are only visible to the "
-"librarians via the staff client"
+"Nonpublic note: should be used for notes that are only visible to staff "
+"members via the staff interface"
 msgstr ""
-"'Nonpublic नोट' नोटों कि कर्मचारियों कलाइन्ट के माध्यम से ही पुस्तकालय के लिए दिखाई दे "
-"रहे हैं के लिए इस्तेमाल किया जाना चाहिए"
+"गैर सार्वजनिक नोट: का उपयोग उन नोटों के लिए किया जाना चाहिए जो केवल स्टाफ इंटरफ़ेस के "
+"माध्यम से स्टाफ सदस्यों को दिखाई देते हैं"
 
-#: ../../source/serials.rst:175
+#: ../../source/serials.rst:463
 msgid ""
-"The 'Patron notification' option lets you pick a notice to send to patrons "
-"who subscribe to updates on this serial via the OPAC."
+"Patron notification: you can pick a notice to send to patrons who subscribe "
+"to updates on this serial via the OPAC."
 msgstr ""
-"'संरक्षक अधिसूचना' विकल्प आपको एक नोटिस लेने संरक्षक जो ओपेक के माध्यम से इस धारावाहिक "
-"पर अद्यतन करने के लिए सदस्यता के लिए भेजने के लिए अनुमति देता है।"
+"संरक्षक सूचना: आप ओपेक के माध्यम से इस धारावाहिक के अपडेट की सदस्यता लेने वाले संरक्षकों को "
+"भेजने के लिए एक नोटिस ले सकते हैं।"
 
-#: ../../source/serials.rst:178
+#: ../../source/serials.rst:466
 msgid ""
-"For this option to appear you need to make sure that you have a Routing List "
-"notice set up in the :ref:`Notices Tool <notices-&-slips-label>`"
+"For this option to appear you need to make sure that you have a 'Serials "
+"(new issue)'-type notice set up in the :ref:`'Notices and slips' tool "
+"<notices-and-slips-label>`"
 msgstr ""
-"इस विकल्प को प्रकट करने के लिए आपको यह सुनिश्चित करने की आवश्यकता है कि आपके पास एक "
-"रूटिंग सूची नोटिस है :रेफर: `नोटिस टूल <notices-&-slips-label>`"
+"इस विकल्प को प्रदर्शित करने के लिए आपको यह सुनिश्चित करने की आवश्यकता है कि आपके पास एक "
+"'धारावाहिक (नया इश्यू)' है - टाइप करें सूचना: में सेट करें :ref:`'नोटिस और स्लिप' टूल "
+"<notices-and-slips-label>`"
 
-#: ../../source/serials.rst:181
-msgid "'Location' is for the shelving location"
-msgstr "'Location' के लिए शैल्विग स्थान है"
-
-#: ../../source/serials.rst:183
+#: ../../source/serials.rst:470
 msgid ""
-"The 'Grace period' is the number of days before an issue is automatically "
-"moved from 'Expected' status to 'Waiting' and how many days before an issue "
-"is automatically moved from 'Waiting' status to 'Late'"
+"Location: the shelving location, this will be copied to items if they are "
+"created upon receiving."
 msgstr ""
-"'ग्रेस अवधि' एक मुद्दा पहले के दिनों की संख्या स्वचालित रूप से 'प्रतीक्षा' के लिए 'उम्मीद' "
-"की स्थिति और कितने दिनों से ले जाया जाता है से पहले एक मुद्दा अपने आप 'देर' करने के लिए "
-"'वेटिंग' स्थिति से ले जाया जाता है"
+"स्थान: शैल्विंग लोकेशन में डालने का स्थान, यह आइटम पर कॉपी किया जाएगा यदि वे प्राप्त करने "
+"पर बनाए जाते हैं।"
 
-#: ../../source/serials.rst:188
+#: ../../source/serials.rst:473
 msgid ""
-"The Staff and OPAC Display options allow you to control how many issues "
-"appear by default on bibliographic records in the Staff Client and the OPAC"
+"Item type: if creating items upon reception, choose the item type of the "
+"items created."
 msgstr ""
-"स्टाफ और ओपेक प्रदर्शन विकल्प आप को कितने मुद्दों डिफ़ॉल्ट रूप से स्टाफ क्लाइंट और ओपेक में ग्रंथ "
-"सूची रिकॉर्ड पर प्रकट की नियंत्रित करने के लिए अनुमति देते हैं"
+"आइटम प्रकार: यदि रिसेप्शन पर आइटम बनाते हैं, तो बनाए गए आइटम का आइटम प्रकार चुनें।"
 
-#: ../../source/serials.rst:192
+#: ../../source/serials.rst:476
+#, fuzzy
 msgid ""
-"If no values are entered in these fields, they will use the :ref:"
-"`OPACSerialIssueDisplayCount` and :ref:`StaffSerialIssueDisplayCount` system "
-"preference values"
+"Item type for older issues: if creating items upon reception, choose the "
+"item type that will be assigned to previous issues when receiving new "
+"issues. This will only appear only if the :ref:`makePreviousSerialAvailable "
+"<makePreviousSerialAvailable-label>` is enabled."
 msgstr ""
-"यदि इन क्षेत्रों में कोई मान दर्ज नहीं किया जाता है, तो वे इसका प्रयोग करेंगे: रेफरी: "
-"`OPACSerialIssueDisplayCount` और  : रेफरी:` StaffSerialIssueDisplayCount` "
-"सिस्टम वरीयता मान"
+"पुराने मुद्दों के लिए आइटम प्रकार: यदि रिसेप्शन पर आइटम बनाते हैं, तो उस आइटम प्रकार को "
+"चुनें जो नए इश्यों को प्राप्त करते समय पिछले इश्यों को सौंपा जाएगा। यह केवल तभी दिखाई देगा "
+"जब :ref:`makePreviousSerialAvailable` सक्षम हो।"
 
-#: ../../source/serials.rst:197
+#: ../../source/serials.rst:481
+msgid ""
+"Grace period: the number of days before an issue is automatically moved from "
+"'Expected' status to 'Late'. This mechanism requires that the :ref:"
+"`SerialsUpdate.pl cron job <cron-serials-update-label>` is set up to run "
+"regularly."
+msgstr ""
+"ग्रेस अवधि: किसी मुद्दे से पहले दिनों की संख्या स्वचालित रूप से 'अपेक्षित' स्थिति से 'लेट' में "
+"चली जाती है। इस तंत्र के लिए यह आवश्यक है कि :ref:`SerialsUpdate.pl क्रॉन जॉब <cron-"
+"serials-update-label>` को नियमित रूप से चलाने के लिए सेट किया गया हो।"
+
+#: ../../source/serials.rst:486
+msgid ""
+"Number of issues to display to staff: this allows you to control how many "
+"issues appear by default in the staff interface catalog, in the "
+"'Subscriptions' tab of the bibliographic record."
+msgstr ""
+"कर्मचारियों को प्रदर्शित करने के लिए मुद्दों की संख्या: यह आपको यह नियंत्रित करने की अनुमति "
+"देता है कि ग्रंथ सूची के 'सब्स्क्रिप्शन' टैब में स्टाफ इंटरफ़ेस कैटलॉग में डिफ़ॉल्ट रूप से कितने मुद्दे "
+"दिखाई देते हैं।"
+
+#: ../../source/serials.rst:490
+#, fuzzy
+msgid ""
+"If this is left empty, the value of the :ref:`StaffSerialIssueDisplayCount "
+"<StaffSerialIssueDisplayCount-label>` system preference will be used."
+msgstr ""
+"यदि इसे खाली छोड़ दिया जाता है, तो :ref:`StaffSerialIssueDisplayCount` सिस्टम "
+"वरीयता का उपयोग किया जाएगा।"
+
+#: ../../source/serials.rst:495 ../../source/serials.rst:508
+msgid ""
+"This does not affect the number of items shown in the 'Holdings' tab if you "
+"create items for issues. It only affects the number of issues displayed in "
+"the 'Subscriptions' tab."
+msgstr ""
+"यदि आप मुद्दों के लिए आइटम बनाते हैं, तो 'होल्डिंग्स' टैब में दिखाए गए आइटम की संख्या को "
+"प्रभावित नहीं करता है। यह केवल 'सदस्यता' टैब में प्रदर्शित मुद्दों की संख्या को प्रभावित "
+"करता है।"
+
+#: ../../source/serials.rst:499
+msgid ""
+"Number of issues to display to the public: this allows you to control how "
+"many issues appear by default in the OPAC, in the 'Subscriptions' tab in "
+"bibliographic records"
+msgstr ""
+"जनता को प्रदर्शित करने के लिए मुद्दों की संख्या: यह आपको यह नियंत्रित करने की अनुमति देता "
+"है कि ग्रंथ सूची के 'सब्स्क्रिप्शन' टैब में ओपीएसी में डिफ़ॉल्ट रूप से कितने मुद्दे दिखाई देते हैं?"
+
+#: ../../source/serials.rst:503
+#, fuzzy
+msgid ""
+"If this is left empty, the value of the :ref:`OPACSerialIssueDisplayCount "
+"<OPACSerialIssueDisplayCount-label>` system preference will be used."
+msgstr ""
+"यदि इसे खाली छोड़ दिया जाता है, तो :ref:`OPACSerialIssueDisplayCount` सिस्टम "
+"वरीयता का उपयोग किया जाएगा।"
+
+#: ../../source/serials.rst:512
 msgid ""
 "Once that data is filled in you can click 'Next' to enter the prediction "
 "pattern information."
@@ -409,194 +1070,89 @@ msgstr ""
 "एक बार जो डाटा आप में भर जाता क्लिक कर सकते हैं 'अगला' भविष्यवाणी पैटर्न की जानकारी "
 "दर्ज करने के लिए।"
 
-#: ../../source/serials.rst:200
-msgid "|image747|"
-msgstr "|छवि747|"
+#: ../../source/serials.rst:515
+msgid "|addsub2|"
+msgstr "|addsub2|"
 
-#: ../../source/serials.rst:202
+#: ../../source/serials.rst:517
 msgid ""
-"In 'First issue publication date' you want to enter the date of the issue "
-"you have in your hand, the date from which the prediction pattern will start"
+"First issue publication date: enter the date of the issue you have in your "
+"hand, the date from which the prediction pattern will start"
 msgstr ""
-"'पहला इश्यू प्रकाशन की तारीख' आप इस इश्यू को आप अपने हाथ में है की तारीख में प्रवेश करना "
-"चाहते में, किस तारीख से भविष्यवाणी पैटर्न शुरू कर देंगे"
+"पहले अंक प्रकाशन की तारीख: आपके हाथ में जारी मुद्दे की तारीख दर्ज करें, जिस तारीख से "
+"भविष्यवाणी पैटर्न शुरू होगा"
 
-#: ../../source/serials.rst:206
+#: ../../source/serials.rst:520
 msgid ""
-"There are several pre-defined options for the 'Frequency' of publication all "
-"of which are visible alongside your own custom frequencies by visiting ':ref:"
-"`Manage frequencies <manage-serial-frequencies-label>`'"
+"Frequency: choose the frequency of your serial. There are several pre-"
+"defined options all of which are visible alongside your own custom "
+"frequencies in ':ref:`manage frequencies <manage-serial-frequencies-"
+"label>`'. If the frequency you are looking for is not there, you can :ref:"
+"`add a custom frequency<adding-serial-frequency-label>`."
 msgstr ""
-"प्रकाशन के 'फ़्रिक्वेंसी' के लिए कई पूर्व-परिभाषित विकल्प हैं, जो आपके सभी कस्टम फ़्रीक्वेंसी के "
-"साथ दिखाई दे रहे हैं 'रेफरी: `फ़्रिक्वेंसीज प्रबंधित करें <manage-serial-frequencies-"
-"label>`'"
+"फ़्रीक्वेंसी: अपने सीरियल की फ़्रीक्वेंसी चुनें। कई पूर्व-परिभाषित विकल्प हैं, जिनमें से सभी अपने "
+"स्वयं के कस्टम आवृत्तियों के साथ दिखाई देते हैं ':ref:`आवृत्तियों का प्रबंधन करें <manage-"
+"serial-frequencies-label>` '. यदि आप जिस आवृत्ति की तलाश कर रहे हैं वह नहीं है, तो "
+"आप कर सकते हैं :ref:`एक कस्टम आवृत्ति जोड़ें<adding-serial-frequency-label>`."
 
-#: ../../source/serials.rst:210
+#: ../../source/serials.rst:526
 msgid ""
-"Without periodicy: some very specific (usually high level science journals) "
-"don't have a true periodicity. When you subscribe to the title, you "
-"subscribe for 6 issues, which can arrive in 1 year... or 2... There is no "
-"regularity or known schedule."
+"Subscription length: enter the number of issues, weeks, or months in the "
+"subscription. This is also used for setting up renewal alerts."
 msgstr ""
-"बिना आवधिकता: कुछ बहुत ही विशेष (आमतौर पर उच्च स्तरीय विज्ञान पत्रिकाओं) एक सच्चे अवधि "
-"की जरूरत नहीं है। जब आप शीर्षक की सदस्यता लें, आप 6 इश्यूों, जो 1 साल में आ सकते हैं ... या "
-"2 के लिए सदस्यता ... कोई नियमितता या ज्ञात अनुसूची है।"
+"सदस्यता की लंबाई: सदस्यता में मुद्दों, सप्ताह या महीनों की संख्या दर्ज करें। इसका उपयोग "
+"नवीकरण अलर्ट स्थापित करने के लिए भी किया जाता है।"
 
-#: ../../source/serials.rst:215
-msgid "Unknown select this if none of the other choices are relevant"
-msgstr "अज्ञात इस चयन ही अन्य विकल्पों में से कोई भी प्रासंगिक हैं"
-
-#: ../../source/serials.rst:217
+#: ../../source/serials.rst:529
 msgid ""
-"Irregular: The journal is not \"regular\" but has a periodicity. You know "
-"that it comes out on January, then in October and December, it is irregular, "
-"but you know when it's going to arrive."
+"Subscription start date: this is the date at which the subscription begins. "
+"This is used for setting up renewal alerts."
 msgstr ""
-"अनियमित: पत्रिका \"नियमित रूप से\" लेकिन एक अवधि है नहीं है। आप जानते हैं कि यह जनवरी "
-"को बाहर आता है, तो अक्टूबर और दिसंबर में, यह अनियमित है, लेकिन आप जानते हैं कि जब यह आ "
-"रहा है।"
+"सदस्यता प्रारंभ तिथि: यह वह तिथि है जिस दिन सदस्यता शुरू होती है। इसका उपयोग नवीकरण "
+"अलर्ट स्थापित करने के लिए किया जाता है।"
 
-#: ../../source/serials.rst:221
-msgid "2/day: Twice daily"
-msgstr "2 / दिन: दो बार दैनिक"
-
-#: ../../source/serials.rst:223
-msgid "1/day: Daily"
-msgstr "1/दिन: दैनिक"
-
-#: ../../source/serials.rst:225
-msgid "3/week: Three times a week"
-msgstr "3 / सप्ताह: तीन बार एक हफ्ते"
-
-#: ../../source/serials.rst:227
-msgid "1/week: Weekly"
-msgstr "1 / सप्ताह: साप्ताहिक"
-
-#: ../../source/serials.rst:229
-msgid "1/ 2 weeks: Twice monthly (fortnightly)"
-msgstr "1/2 सप्ताह: मासिक दो बार (पाक्षिक)"
-
-#: ../../source/serials.rst:231
-msgid "1/ 3 weeks: Tri-weekly"
-msgstr "1/3 सप्ताह: त्रि-साप्ताहिक"
-
-#: ../../source/serials.rst:233
-msgid "1/month: Monthly"
-msgstr "1/माह: मासिक"
-
-#: ../../source/serials.rst:235
-msgid "1/ 2 months (6/year): Bi-monthly"
-msgstr "1/2 महीने (6 / वर्ष): द्विमासिक"
-
-#: ../../source/serials.rst:237
-msgid "1/ 3 months (1/quarter): Quarterly"
-msgstr "1/3 महीने (1 / तिमाही): त्रैमासिक"
-
-#: ../../source/serials.rst:239
+#: ../../source/serials.rst:532
 msgid ""
-"1/quarter (seasonal) : Quarterly related to seasons (ie. Summer, Autumn, "
-"Winter, Spring)"
+"Subscription end date: this should only be entered for subscriptions that "
+"have ended (if you're entering in a backlog of serials)."
 msgstr ""
-"1/तिमाही (मौसमी): तिमाही मौसम (। यानी समर, शरद ऋतु, सर्दी, स्प्रिंग) से संबंधित"
+"सदस्यता समाप्ति तिथि: यह केवल उन सदस्यता के लिए दर्ज किया जाना चाहिए जो समाप्त हो "
+"गए हैं (यदि आप धारावाहिकों के बैकलॉग में प्रवेश कर रहे हैं)।"
 
-#: ../../source/serials.rst:242
-msgid "2/year: Half yearly"
-msgstr "2 / वर्ष: छमाही"
-
-#: ../../source/serials.rst:244
-msgid "1/year: Annual"
-msgstr "1/वर्ष: वार्षिक"
-
-#: ../../source/serials.rst:246
-msgid "1/ 2 years: Bi-annual"
-msgstr "1/2 साल: द्वि-वार्षिक"
-
-#: ../../source/serials.rst:248
+#: ../../source/serials.rst:535
 msgid ""
-"'Subscription length' is the number of issues or months in the subscription. "
-"This is also used for setting up renewal alerts"
+"Numbering pattern: choose how issues are numbered. The options here are the "
+"ones in the :ref:`manage numbering patterns <manage-serial-numbering-"
+"patterns-label>` section."
 msgstr ""
-"'Subscription length' सदस्यता इश्यूज की या महीनों की संख्या है। यह भी नवीकरण अलर्ट "
-"की स्थापना के लिए प्रयोग किया जाता है"
+"नंबरिंग पैटर्न: चुनें कि मुद्दों को कैसे गिना जाता है। यहाँ विकल्प :ref:`क्रमांकन पैटर्न का "
+"प्रबंधन <manage-serial-numbering-patterns-label>` अनुभाग हैं।"
 
-#: ../../source/serials.rst:251
+#: ../../source/serials.rst:539
 msgid ""
-"'Subscription start date' is the date at which the subscription begins. This "
-"is used for setting up renewal alerts"
+"If the numbering pattern you need has not been created yet, you can create a "
+"new one by clicking on 'Show advanced pattern' and then 'Modify pattern'. "
+"This is be the same as :ref:`adding a numbering pattern<adding-serial-"
+"numbering-pattern-label>` (see section above)."
 msgstr ""
-"'सदस्यता शुरू करने की तारीख' तारीख, जिस पर सदस्यता शुरू होता है। इस नवीकरण अलर्ट की "
-"स्थापना के लिए प्रयोग किया जाता है"
+"यदि आपको जिस नंबरिंग पैटर्न की आवश्यकता है, वह अभी तक नहीं बनाया गया है, तो आप 'उन्नत "
+"पैटर्न दिखाएँ' और फिर 'संशोधित करें' पर क्लिक करके एक नया बना सकते हैं। यह समान रूप से :"
+"ref:`एक नंबरिंग पैटर्न जोड़ने वाला <adding-serial-numbering-pattern-label>` (ऊपर "
+"अनुभाग देखें) है।"
 
-#: ../../source/serials.rst:254
-msgid ""
-"'Subscription end date' should only be entered for subscriptions that have "
-"ended (if you're entering in a backlog of serials)"
-msgstr ""
-"'Subscription end date' केवल सदस्यता समाप्त हो गया है कि के लिए दर्ज किया जाना "
-"चाहिए (यदि आप धारावाहिकों का ढेर में प्रवेश कर रहे हैं)"
+#: ../../source/serials.rst:545
+msgid "|advancedpattern|"
+msgstr "|advancedpattern|"
 
-#: ../../source/serials.rst:257
-msgid ""
-"'Numbering pattern' will help you determine how the numbers are printed for "
-"each issue. Patterns entered here are saved and editable at any time by "
-"visiting ':ref:`Manage numbering patterns <manage-serial-numbering-patterns-"
-"label>`'"
-msgstr ""
-"'नंबरिंग पैटर्न' हर समस्या के लिए संख्याओं को मुद्रित करने का तरीका निर्धारित करने में आपकी "
-"सहायता करेगा यहाँ दर्ज किए गए नमूने किसी भी समय सहेजे गए और संपादन योग्य हैं: 'रेफरी: "
-"नंबरिंग पैटर्न प्रबंधित करें' <manage-serial-numbering-patterns-label>`'"
+#: ../../source/serials.rst:554
+msgid "Once a 'Numbering pattern' is chosen the numbering table will appear."
+msgstr "एक बार 'नंबरिंग पैटर्न' चुने जाने के बाद नंबरिंग टेबल दिखाई देगी।"
 
-#: ../../source/serials.rst:262
-msgid ""
-"Start with the numbering on the issue you have in hand, the numbering that "
-"matches the date you entered in the 'First issue publication' field"
-msgstr ""
-"इस इश्यूको आप हाथ में है पर नंबरिंग, नंबरिंग की तारीख तुम 'पहला मुद्दा प्रकाशन' के क्षेत्र में "
-"प्रवेश किया है कि मैच के साथ शुरू"
+#: ../../source/serials.rst:556
+msgid "|numberonly|"
+msgstr "|numberonly|"
 
-#: ../../source/serials.rst:266
-msgid ""
-"You can choose to create your own numbering pattern by choosing 'None of the "
-"above' and clicking the 'Show/Hide Advanced Pattern' button at the bottom of "
-"the form"
-msgstr ""
-"आप फार्म के तल पर 'उपरोक्त में से कोई नहीं' का चयन और 'शो / उन्नत पैटर्न छुपाएं' बटन को "
-"क्लिक करके अपने खुद के नंबरिंग पैटर्न बनाने के लिए चुन सकते हैं"
-
-#: ../../source/serials.rst:270
-msgid "|image748|"
-msgstr "|छवि748|"
-
-#: ../../source/serials.rst:272
-msgid ""
-"The 'Locale' option is useful when you want to display days, month or "
-"season. For example, if you have a German serial, you can use the German "
-"locale option to display days, etc. in German."
-msgstr ""
-"जब आप प्रदर्शित करने के लिए दिन, महीने या मौसम चाहते हैं 'स्थान' विकल्प उपयोगी है। "
-"उदाहरण के लिए, यदि आप एक जर्मन सीरियल है, तो आप जर्मन वातावरण विकल्प जर्मन में, दिन "
-"प्रदर्शित करने के लिए आदि का उपयोग कर सकते हैं।"
-
-#: ../../source/serials.rst:276
-msgid "Once a 'Numbering pattern' is chosen the number formula will appear."
-msgstr "एक बार एक 'क्रमांकन पैटर्न' चुना जाता है नंबर सूत्र दिखाई देगा।"
-
-#: ../../source/serials.rst:279
-msgid "|image1278|"
-msgstr "|छवि1278|"
-
-#: ../../source/serials.rst:281
-msgid ""
-"The 'Begins with' number is the number of the issue you're holding in your "
-"hand."
-msgstr "नंबर मुद्दे को आप अपने हाथ में पकड़ कर रहे हैं की संख्या है 'के साथ शुरू' होता है।"
-
-#: ../../source/serials.rst:284
-msgid ""
-"The 'Inner counter' is used to tell Koha where the \"receiving cycle\" starts"
-msgstr "'इनर काउंटर' प्रयोग किया जाता है कोहा को जहां \"चक्र प्राप्त\" शुरू करने के लिए "
-
-#: ../../source/serials.rst:287
+#: ../../source/serials.rst:564
 msgid ""
 "For example: If the first issue to receive is \"vol. 4, no. 1, iss. 796\", "
 "you need to set up \"inner counter = 0\" But if it's \"vol. 4, no. 2, iss. "
@@ -606,7 +1162,7 @@ msgstr ""
 "\"भीतरी काउंटर = 0\" स्थापित करने के लिए जरूरत है, लेकिन अगर यह \"खंड 4, अंक 2, "
 "आईएसएस। 797\", भीतरी काउंटर जाना चाहिए \"1\""
 
-#: ../../source/serials.rst:291
+#: ../../source/serials.rst:568
 msgid ""
 "After filling in this data click the 'Test prediction pattern' button to see "
 "what issues the system will generate, if there are irregularities you can "
@@ -616,34 +1172,115 @@ msgstr ""
 "होगा अगर वहाँ अनियमितताओं आप चुन सकते हैं जो मुद्दों प्रस्तुत सूची से अस्तित्व में नहीं कर रहे हैं "
 "देखने के लिए।"
 
-#: ../../source/serials.rst:296
-msgid "|image749|"
-msgstr "|छवि749|"
+#: ../../source/serials.rst:573
+msgid "|predictionpattern|"
+msgstr "|predictionpattern|"
 
-#: ../../source/serials.rst:298
+#: ../../source/serials.rst:575
 msgid ""
-"If you have added a :ref:`custom subscription field <custom-subscription-"
-"fields-label>`, it will be editable above the buttons at the bottom of the "
-"screen"
+"If you have added :ref:`custom fields <additional-fields-label>`, they will "
+"be editable above the buttons at the bottom of the screen"
 msgstr ""
-"यदि आपने जोड़ लिया है a : रेफर: `कस्टम सदस्यता फ़ील्ड <custom-subscription-fields-"
-"label>`, यह स्क्रीन के निचले भाग के बटन के ऊपर संपादन योग्य होगा"
+"यदि आपने जोड़ा है :ref:`कस्टम फ़ील्ड <additional-fields-label>`, तो वे स्क्रीन के नीचे "
+"स्थित बटन के ऊपर संपादन योग्य होंगे"
 
-#: ../../source/serials.rst:303
-#, fuzzy
+#: ../../source/serials.rst:578
+msgid "Click 'Save subscription' to save the information you have entered."
+msgstr "आपके द्वारा दर्ज की गई जानकारी को बचाने के लिए 'सदस्यता सहेजें' पर क्लिक करें।"
+
+#: ../../source/serials.rst:582
 msgid ""
-"Click 'Save Subscription' to save the information you have entered. `Find "
-"sample serial examples in the Serial Pattern Library on the wiki <https://"
-"wiki.koha-community.org/wiki/Serial_Pattern_Library>`__."
+"`Find sample serial examples in the serial pattern library on the wiki "
+"<https://wiki.koha-community.org/wiki/Serial_Pattern_Library>`__."
 msgstr ""
-"आपके द्वारा दर्ज की गई जानकारी को सहेजने के लिए 'सदस्यता सहेजें' पर क्लिक करें। `परिशिष्ट "
-"में नमूना सीरियल उदाहरण खोजें <#sampleserialsapp>`__."
+"`विकी पर सीरियल पैटर्न लाइब्रेरी में नमूना सीरियल उदाहरणों का पता लगाएं<https://wiki."
+"koha-community.org/wiki/Serial_Pattern_Library>`__."
 
-#: ../../source/serials.rst:309
-msgid "Receive Issues"
-msgstr "प्राप्त इश्यूज"
+#: ../../source/serials.rst:587
+msgid "Editing a subscription"
+msgstr "संपादित करें सदस्यता"
 
-#: ../../source/serials.rst:311
+#: ../../source/serials.rst:589
+msgid ""
+"To edit a subscription, click on 'Edit' and 'Edit subscription' from the "
+"subscription page. This will take you back to the same form as the one used "
+"when :ref:`creating a new subscription <add-a-subscription-label>`."
+msgstr ""
+"सदस्यता को संपादित करने के लिए, सदस्यता पृष्ठ से 'संपादित करें' और 'सदस्यता संपादित करें' "
+"पर क्लिक करें। यह आपको उसी रूप में वापस ले जाएगा जब उपयोग किया गया था :ref:`एक नई "
+"सदस्यता का निर्माण <add-a-subscription-label>`."
+
+#: ../../source/serials.rst:593
+msgid "|editsubscription|"
+msgstr "|editsubscription|"
+
+#: ../../source/serials.rst:595
+msgid ""
+"You can also batch edit subscriptions. To do so, search for the "
+"subscriptions you want to change. In the results, check the boxes next to "
+"the subscriptions to edit. The link 'Edit selected serials' will appear."
+msgstr ""
+"आप सब्सक्रिप्शन संपादित भी कर सकते हैं। ऐसा करने के लिए, उस सदस्यता को खोजें जिसे आप "
+"बदलना चाहते हैं। परिणामों में, संपादित करने के लिए सदस्यता के बगल में स्थित बक्सों की जाँच "
+"करें। लिंक 'एडिट सेलेक्टेड सीरियल्स' दिखाई देगा।"
+
+#: ../../source/serials.rst:599 ../../source/serials.rst:951
+msgid "|serialsearchresults|"
+msgstr "|serialsearchresults|"
+
+#: ../../source/serials.rst:601
+msgid "From there, you can change:"
+msgstr "वहां से, आप बदल सकते हैं:"
+
+#: ../../source/serials.rst:603
+msgid "the vendor"
+msgstr "विक्रेता"
+
+#: ../../source/serials.rst:605
+msgid "the shelving location"
+msgstr "शैल्विग स्थान"
+
+#: ../../source/serials.rst:607
+msgid "the library"
+msgstr "लाइब्रेरी"
+
+#: ../../source/serials.rst:609
+msgid "the item type"
+msgstr "आइटम प्रकार"
+
+#: ../../source/serials.rst:611
+msgid "the public note"
+msgstr "the public note"
+
+#: ../../source/serials.rst:613
+msgid "the nonpublic note"
+msgstr "नॉन पब्लिक नोट"
+
+#: ../../source/serials.rst:615
+msgid "whether or not to create an item when receiving an issue"
+msgstr "किसी इश्यू को प्राप्त करते समय कोई आइटम बनाना है या नहीं"
+
+#: ../../source/serials.rst:617
+msgid "the expiration date"
+msgstr "समाप्ति की तारीख"
+
+#: ../../source/serials.rst:619
+msgid "any :ref:`custom fields <additional-fields-label>`"
+msgstr "कोई :ref:`कस्टम फील्ड्स <additional-fields-label>`"
+
+#: ../../source/serials.rst:621
+msgid "|editbatch|"
+msgstr "|editbatch|"
+
+#: ../../source/serials.rst:625
+msgid "Leave the field unchanged to keep the original values."
+msgstr "मूल मान रखने के लिए अपरिवर्तित फ़ील्ड को छोड़ दें।"
+
+#: ../../source/serials.rst:630
+msgid "Receiving issues"
+msgstr "इश्यूज को प्राप्त करना"
+
+#: ../../source/serials.rst:632
 msgid ""
 "Issues can be marked as received from several locations. To find a "
 "subscription, use the search box at the top of the Serials page to search "
@@ -653,79 +1290,80 @@ msgstr ""
 "लिए, सीरियल के लिए खोज करने के लिए सीरियलों पेज के शीर्ष पर खोज बॉक्स का उपयोग आप के "
 "लिए मुद्दों को प्राप्त करना चाहते हैं:"
 
-#: ../../source/serials.rst:315
-msgid "|image750|"
-msgstr "|छवि750|"
+#: ../../source/serials.rst:636 ../../source/serials.rst:935
+msgid "|subsearch|"
+msgstr "|subsearch|"
 
-#: ../../source/serials.rst:317
+#: ../../source/serials.rst:638
 msgid ""
-"From the search results you can click the 'Serial Receive' link or you can "
+"From the search results you can click the 'Serial receive' buton or you can "
 "click on the subscription title and then click the 'Receive' button."
 msgstr ""
-"खोज से परिणाम आप 'सीरियल करे' लिंक पर क्लिक कर सकते हैं या आप सदस्यता शीर्षक पर क्लिक "
-"करें और फिर 'प्राप्त' बटन पर क्लिक कर सकते हैं।"
+"खोज परिणामों से आप 'सीरियल प्राप्त करें' बटन पर क्लिक कर सकते हैं या आप सदस्यता शीर्षक "
+"पर क्लिक कर सकते हैं और फिर 'प्राप्त करें' बटन पर क्लिक कर सकते हैं।"
 
-#: ../../source/serials.rst:320
-msgid "|image751|"
-msgstr "|छवि751|"
+#: ../../source/serials.rst:641 ../../source/serials.rst:692
+#: ../../source/serials.rst:719 ../../source/serials.rst:770
+#: ../../source/serials.rst:840 ../../source/serials.rst:901
+msgid "|subscriptiondetails|"
+msgstr "|subscriptiondetails|"
 
-#: ../../source/serials.rst:322
+#: ../../source/serials.rst:643
 msgid ""
-"The final way to receive serials is from the 'Serial Collection' page. To "
+"The final way to receive serials is from the 'Serial collection' page. To "
 "the left of the Subscription summary page there is a menu with a link to "
-"'Serial Collection'"
+"'Serial collection'"
 msgstr ""
 "धारावाहिकों प्राप्त करने के लिए अंतिम रास्ता 'सीरियल संग्रह' पेज से है। सदस्यता सारांश पेज "
 "के बाईं ओर 'सीरियल' संग्रह के लिंक के साथ एक मेनू है"
 
-#: ../../source/serials.rst:326
-msgid "|image752|"
-msgstr "|छवि752|"
-
-#: ../../source/serials.rst:328
+#: ../../source/serials.rst:647
 msgid ""
-"From the page that opens up you can click 'Edit Serial' with the issue you "
-"want to receive checked."
+"From the page that opens up, check the issue(s) you want to receive (the "
+"expected ones should be checked by default) and click 'Edit serials'."
 msgstr ""
-"पेज खुल जाता है कि आप क्लिक कर सकते हैं इस मुद्दे को आप जाँच प्राप्त करना चाहते हैं के साथ "
-"'सीरियल संपादित' से।"
+"खुलने वाले पृष्ठ से, उस मुद्दे की जांच करें जिसे आप प्राप्त करना चाहते हैं (अपेक्षित लोगों को "
+"डिफ़ॉल्ट रूप से जांचना चाहिए) और 'धारावाहिकों को संपादित करें' पर क्लिक करें।"
 
-#: ../../source/serials.rst:331
-msgid "|image753|"
-msgstr "|छवि753|"
+#: ../../source/serials.rst:650 ../../source/serials.rst:697
+msgid "|serialcollection|"
+msgstr "|serialcollection|"
 
-#: ../../source/serials.rst:333
+#: ../../source/serials.rst:652
 msgid "All three of these options will open up the issue receive form:"
 msgstr "इन विकल्पों में इस मुद्दे को खुल जाएगा के सभी तीन प्रपत्र प्राप्त होता है:"
 
-#: ../../source/serials.rst:335
-msgid "|image754|"
-msgstr "|छवि754|"
+#: ../../source/serials.rst:654
+msgid "|receiveissue|"
+msgstr "|receiveissue|"
 
-#: ../../source/serials.rst:337
+#: ../../source/serials.rst:656
 msgid ""
-"Choose 'Arrived' from the status pull down to mark a serial as received."
-msgstr "चुनें के रूप में प्राप्त एक सीरियल चिह्नित करने के लिए नीचे खींच स्थिति से 'आ'।"
+"Choose 'Arrived' from the status drop-down menu to mark an issue as received."
+msgstr "प्राप्त स्थिति को चिह्नित करने के लिए स्थिति ड्रॉप-डाउन मेनू से 'आगमन' चुनें।"
 
-#: ../../source/serials.rst:340
+#: ../../source/serials.rst:659
 msgid ""
 "If you have decided to have an item record created for each issue an :ref:"
-"`item add form <adding-items-label>` will appear after choosing 'Arrived'"
+"`item add form <adding-items-label>` will appear after choosing 'Arrived'. "
+"You can add multiple copies using the 'Number of copies to be made of this "
+"item' option at the bottom of the form."
 msgstr ""
-"यदि आपने प्रत्येक मुद्दे के लिए एक आइटम रिकॉर्ड बनाया है, तो निर्णय लिया है :रेफर: `आइटम "
-"जोड़ना फॉर्म <adding-items-label>` को 'आगमन' चुनने के बाद दिखाई देगा"
+"यदि आपने प्रत्येक अंक के लिए एक आइटम रिकॉर्ड बनाने का निर्णय लिया है :ref:`आइटम जोड़ें "
+"फ़ॉर्म <adding-items-label>` 'आगमन' चुनने के बाद दिखाई देगा। आप फॉर्म के निचले भाग में "
+"'इस आइटम से बनी प्रतियों की संख्या' का उपयोग करके कई प्रतियाँ जोड़ सकते हैं."
 
-#: ../../source/serials.rst:343
-msgid "|image755|"
-msgstr "|छवि755|"
+#: ../../source/serials.rst:664
+msgid "|serialitem|"
+msgstr "|serialitem|"
 
-#: ../../source/serials.rst:345
+#: ../../source/serials.rst:666
 msgid ""
 "If your issue has a supplemental issue with it, fill in the Supplemental "
-"Issue information."
-msgstr "आपकी समस्या इसके साथ एक पूरक मुद्दा है, तो पूरक मुद्दा जानकारी में भरें।"
+"issue information."
+msgstr "यदि आपके इश्यू में इसके साथ एक पूरक इश्यू है, तो पूरक इश्यू की जानकारी भरें।"
 
-#: ../../source/serials.rst:348
+#: ../../source/serials.rst:669
 msgid ""
 "Key the entire numbering in the box after \"Supplemental issue\" no "
 "numbering will be inherited/auto-filled from the main issue, and exactly "
@@ -737,7 +1375,7 @@ msgstr ""
 "कुंजी, और आइटम रिकॉर्ड के सीरियल गणन/कालक्रम में भरे ऑटो वास्तव में क्या आप के बाद \"पूरक "
 "इश्यू को\" बॉक्स में महत्वपूर्ण होगा [MARC21 952$h] (यदि आप आइटम रिकॉर्ड बनाने)।"
 
-#: ../../source/serials.rst:354
+#: ../../source/serials.rst:675
 msgid ""
 "E.g., key this in its entirety if it's what you would like displayed: \"v.69 "
 "no.3 (Mar. 2015) suppl.\""
@@ -745,7 +1383,7 @@ msgstr ""
 "जैसे, अपनी संपूर्णता में इस कुंजी है, तो यह आप प्रदर्शित करना चाहते हैं क्या है: \"v.69 no.3 "
 "(Mar. 2015) suppl.\""
 
-#: ../../source/serials.rst:357
+#: ../../source/serials.rst:678
 msgid ""
 "If you have decided to have an item record created for each issue an :ref:"
 "`item add form <adding-items-label>` will appear for your supplement and for "
@@ -754,229 +1392,270 @@ msgstr ""
 "यदि आपने प्रत्येक मुद्दे के लिए एक आइटम रिकॉर्ड बनाया है, तो निर्णय लिया है: रेफरी: `आइटम "
 "जोड़ना फॉर्म <adding-items-label>` आपके परिशिष्ट के लिए और इस मुद्दे के लिए दिखाई देगा"
 
-#: ../../source/serials.rst:361
+#: ../../source/serials.rst:682
 msgid "Once you have entered your info you can click 'Save'"
 msgstr "एक बार जब आप अपनी जानकारी दर्ज किया है आप 'सहेजें' क्लिक कर सकते हैं"
 
-#: ../../source/serials.rst:363
+#: ../../source/serials.rst:687
+msgid "Serial collection"
+msgstr "सीरियल संग्रह"
+
+#: ../../source/serials.rst:689
 msgid ""
-"If you are receiving multiple issues at once, or have marked an issue as "
-"'Late' or 'Missing' there you can click the 'Generate Next' button below the "
-"list of issues."
-msgstr ""
-"आप एक बार में कई इश्यूज प्राप्त कर रहे हैं, या 'देर' या 'लापता' क्या तुम वहाँ के इश्यूज की "
-"सूची के नीचे 'उत्पन्न अगला' बटन क्लिक कर सकते हैं के रूप में एक इश्यू चिह्नित किया है।"
+"Each subscription has a Serial collection page available from the main "
+"Serials menu."
+msgstr "प्रत्येक सदस्यता में मुख्य सीरियल मेनू से एक सीरियल संग्रह पृष्ठ उपलब्ध है।"
 
-#: ../../source/serials.rst:367
-msgid "|image756|"
-msgstr "|छवि756|"
-
-#: ../../source/serials.rst:369
+#: ../../source/serials.rst:694
 msgid ""
-"Clicking this button will generate the next issue for you and mark the "
-"previously expected issue as 'Late' automatically. You can then check the "
-"'Edit' box to the right of each issue and edit the status on multiple issues "
-"at once."
+"From this page you can manage additional tasks related to subscription "
+"issues such as receiving multiple issues and editing."
 msgstr ""
-"इस बटन को क्लिक करके आप के लिए अगले अंक उत्पन्न होगा और जैसा कि 'देर' से स्वचालित रूप से "
-"पहले की उम्मीद मुद्दा निशान। तुम तो हर मुद्दे की सही करने के लिए 'संपादन' बॉक्स की जाँच "
-"करें और एक बार में कई मुद्दों पर स्थिति संपादित कर सकते हैं।"
+"इस पृष्ठ से आप सदस्यता से संबंधित अतिरिक्त कार्यों को प्रबंधित कर सकते हैं जैसे कई मुद्दे और "
+"संपादन प्राप्त करना।"
 
-#: ../../source/serials.rst:377
-msgid "Create a Routing List"
+#: ../../source/serials.rst:699
+msgid ""
+"Clicking the Generate next button will generate the next issue for you and "
+"mark the previously expected issue as ‘Late’ automatically."
+msgstr ""
+"जनरेट नेक्स्ट बटन पर क्लिक करने से आपके लिए अगला अंक उत्पन्न होगा और पहले से अपेक्षित मुद्दे "
+"को लेट ’के रूप में स्वचालित रूप से चिह्नित किया जाएगा।"
+
+#: ../../source/serials.rst:702
+msgid ""
+"Check the box in the Edit column for one or more previous issues and then "
+"click the Edit serials button. This will bring you to the same screen as "
+"when you are :ref:`receiving issues<receive-issues-label>`. From there, you "
+"can edit the numbering, dates, status, and add notes."
+msgstr ""
+"एक या अधिक पिछले मुद्दों के लिए संपादन कॉलम में बॉक्स को चेक करें और फिर धारावाहिकों को "
+"संपादित करें बटन पर क्लिक करें। यह आपको उसी स्क्रीन पर लाएगा जब आप हैं :ref:`प्राप्त करने "
+"वाले मुद्दे <receive-issues-label>`. वहां से, आप नंबरिंग, दिनांक, स्थिति संपादित कर सकते "
+"हैं और नोट्स जोड़ सकते हैं।"
+
+#: ../../source/serials.rst:710
+msgid "Creating a routing list"
 msgstr "अनुमार्गण सूची बनाएँ "
 
-#: ../../source/serials.rst:379
+#: ../../source/serials.rst:712
+#, fuzzy
 msgid ""
 "A routing list is a list of people who receive the serial before it goes to "
-"the shelf. To enable routing lists you want to set your :ref:"
-"`RoutingSerials` preference to 'Add'."
+"the shelf. To enable routing lists, set your :ref:`RoutingSerials "
+"<RoutingSerials-label>` preference to 'Use'."
 msgstr ""
-"रूटिंग सूची उन लोगों की एक सूची होती है, जो शेर पर जाने से पहले धारावाहिक प्राप्त होती है "
-"रूटिंग सूचियों को सक्षम करने के लिए जिन्हें आप सेट करना चाहते हैं your: ref: "
-"'routingSerials' को 'जोड़ें' के लिए वरीयता"
+"एक रूटिंग सूची उन लोगों की एक सूची है जो शेल्फ पर जाने से पहले धारावाहिक प्राप्त करते हैं। "
+"रूटिंग सूचियों को सक्षम करने के लिए, अपना  सेट करें :ref:`RoutingSerials` वरीयता को "
+"उपयोग’ करें।"
 
-#: ../../source/serials.rst:383
+#: ../../source/serials.rst:716
 msgid ""
 "When on the subscription page you will see a link to the left that reads "
-"'Create Routing List' or 'Edit Routing List'"
+"'Create routing list' or 'Edit routing list'"
 msgstr ""
-"जब सदस्यता पृष्ठ पर आपको लगता है कि पढ़ता है या 'संपादन रूटिंग सूची' 'रूटिंग सूची बनाएं' "
-"बाईं ओर एक लिंक देखेंगे "
+"जब सदस्यता पृष्ठ पर आपको बाईं ओर एक लिंक दिखाई देगा, जिसमें लिखा होगा कि 'रूटिंग सूची "
+"बनाएँ' या 'राउटिंग सूची संपादित करें'"
 
-#: ../../source/serials.rst:386
-msgid "|image757|"
-msgstr "|छवि757|"
-
-#: ../../source/serials.rst:388
+#: ../../source/serials.rst:721
 msgid ""
-"Clicking that link will bring you to the menu to add a new routing list."
-msgstr "उस लिंक पर क्लिक एक नया रूटिंग सूची में जोड़ने के लिए मेनू पर ले जायेगा।"
+"Clicking that link will bring you to the form to add a new routing list."
+msgstr "उस लिंक पर क्लिक करने से आप एक नई रूटिंग सूची जोड़ने के लिए फॉर्म में आ जाएंगे।"
 
-#: ../../source/serials.rst:390
-msgid "|image758|"
-msgstr "|छवि758|"
+#: ../../source/serials.rst:723
+msgid "|createroutinglist|"
+msgstr "|createroutinglist|"
 
-#: ../../source/serials.rst:392
+#: ../../source/serials.rst:725
 msgid ""
-"From here you want to click 'Add recipients' in order to add people to the "
-"routing list. In the menu that appears you can filter patrons by part of "
-"their name, their library and/or patron category."
+"From here, click 'Add recipients' to add users to the routing list. In the "
+"menu that appears you can filter patrons by part of their name, their "
+"library, or their patron category."
 msgstr ""
-"यहाँ से आप क्लिक करने के लिए रूटिंग सूची में लोगों को जोड़ने के लिए 'प्राप्तकर्ताओं को जोड़ें' "
-"चाहते हैं। मेनू प्रकट होता है कि आप उनके नाम, उनके पुस्तकालय और / या संरक्षक वर्ग का हिस्सा "
-"द्वारा संरक्षक को फिल्टर कर सकते हैं।"
+"यहां से उपयोगकर्ताओं को रूटिंग सूची में जोड़ने के लिए 'प्राप्तकर्ता जोड़ें' पर क्लिक करें। दिखाई "
+"देने वाले मेनू में आप संरक्षक को उनके नाम, उनके पुस्तकालय या उनके संरक्षक श्रेणी के अनुसार फ़िल्टर "
+"कर सकते हैं।"
 
-#: ../../source/serials.rst:396
-msgid "|image759|"
-msgstr "|छवि759|"
+#: ../../source/serials.rst:729
+msgid "|addtorouting|"
+msgstr "|addtorouting|"
 
-#: ../../source/serials.rst:398
+#: ../../source/serials.rst:731
 msgid ""
-"Clicking 'Add' to the right of each name will add them to the routing list. "
-"When you have chosen all of the people for the list, click the 'Close' link "
-"to be redirected to the routing list."
+"Click 'Add' to the right of each name to add them to the routing list. When "
+"you have chosen all of the people for the list, click the 'Close' button to "
+"be redirected to the routing list."
 msgstr ""
-"क्लिक करके प्रत्येक नाम के दाईं उन्हें रूटिंग सूची में जोड़ना होगा करने के लिए 'जोड़ें'। आप सूची के "
-"लिए लोगों के सभी जब चुना है, मार्ग सूची पर पुनः निर्देशित किया करने के लिए 'बंद' लिंक पर "
-"क्लिक करें।"
+"रूटिंग सूची में उन्हें जोड़ने के लिए प्रत्येक नाम के दाईं ओर 'जोड़ें' पर क्लिक करें। जब आपने सूची के "
+"सभी लोगों को चुना है, तो रूटिंग सूची पर पुनर्निर्देशित होने के लिए 'बंद करें' बटन पर क्लिक "
+"करें।"
 
-#: ../../source/serials.rst:402
-msgid "|image760|"
-msgstr "|छवि760|"
+#: ../../source/serials.rst:735
+msgid "|editroutinglist|"
+msgstr "|editroutinglist|"
 
-#: ../../source/serials.rst:404
+#: ../../source/serials.rst:737
+#, fuzzy
 msgid ""
-"If the list looks the way you expect it to, then click 'Save'. Next you will "
-"be brought to a preview of the routing list. To print the list click 'Save "
-"and preview routing slip.' This will open a printable version of the list."
+"From this form, you can play with the order of the users and add notes. If "
+"you always add the same note, you can enter it in the :ref:`RoutingListNote "
+"<RoutingListNote-label>` system preference."
 msgstr ""
-"सूची जिस तरह से आप यह उम्मीद लग रहा है, तो 'सहेजें' पर क्लिक करें। इसके बाद आप रूटिंग सूची "
-"के एक पूर्वावलोकन के लिए लाया जाएगा। मुद्रित करने के लिए सूची क्लिक करें 'सहेजें और "
-"पूर्वावलोकन रूटिंग स्लिप।' इस सूची का मुद्रण योग्य संस्करण खुलेगा।"
+"इस फ़ॉर्म से, आप उपयोगकर्ताओं के आदेश के साथ खेल सकते हैं और नोट्स जोड़ सकते हैं। यदि आप हमेशा "
+"एक ही नोट जोड़ते हैं, तो आप इसे :ref:`RoutingListNote` सिस्टम वरीयता में दर्ज कर सकते "
+"हैं।"
 
-#: ../../source/serials.rst:409
-msgid "|image761|"
-msgstr "|छवि761|"
+#: ../../source/serials.rst:741
+msgid "If the list looks the way you expect it to, click 'Save'."
+msgstr "यदि सूची उस तरह दिखती है जिससे आप इसकी अपेक्षा करते हैं, तो 'सहेजें' पर क्लिक करें।"
 
-#: ../../source/serials.rst:411
+#: ../../source/serials.rst:743
 msgid ""
-"If :ref:`RoutingListAddReserves` is set to on then patrons listed in the "
-"routing list will automatically be added to the holds list for the issue."
+"Next, you will be brought to a preview of the routing list. To print the "
+"list click 'Save and preview routing slip.' This will open a printable "
+"version of the list."
 msgstr ""
-"यदि :रेफर: `RoutingListAddReserves' सेट पर सेट किया गया है, इसके बाद रूटिंग सूची में "
-"सूचीबद्ध संरक्षक स्वचालित रूप से इस मुद्दे के लिए होल्ड सूची में जोड़ दिए जाएंगे।"
+"अगला, आपको रूटिंग सूची के पूर्वावलोकन में लाया जाएगा। सूची को प्रिंट करने के लिए 'सेव और "
+"प्रीव्यू रूटिंग स्लिप' पर क्लिक करें। यह सूची का एक मुद्रण योग्य संस्करण खोल देगा।"
 
-#: ../../source/serials.rst:415
+#: ../../source/serials.rst:747
+msgid "|previewroutinglist|"
+msgstr "|previewroutinglist|"
+
+#: ../../source/serials.rst:749
+#, fuzzy
 msgid ""
-"To see a list of all of the routing lists a specific patron is on visit the :"
-"ref:`Routing Lists tab <routing-lists-label>` on their patron record."
+"If :ref:`RoutingListAddReserves <RoutingListAddReserves-label>` is enabled, "
+"patrons listed in the routing list will automatically be added to the holds "
+"list for the issue."
 msgstr ""
-"सभी राउटिंग की सूची देखने के लिए एक विशेष संरक्षक की सूची पर जाएँ :रेफर: `रूटिंग सूची टैब "
-"<routing-lists-label>` अपने संरक्षक रिकॉर्ड पर।"
+"यदि :ref:`RoutingListAddReserves` सक्षम किया गया है, रूटिंग सूची में सूचीबद्ध संरक्षक "
+"स्वचालित रूप से समस्या के लिए होल्ड सूची में जुड़ जाएंगे।"
 
-#: ../../source/serials.rst:421
-msgid "Subscriptions in Staff Client"
-msgstr "स्टाफ क्लाइंट में सदस्यताएं"
+#: ../../source/serials.rst:752
+msgid ""
+"To see a list of all of the routing lists for a specific patron is visit "
+"the :ref:`routing lists tab <routing-lists-label>` on their patron record. "
+"Patrons are able to see a list of their own routing lists when logged into "
+"the OPAC in the :ref:`your routing lists <your-routing-lists-label>` tab."
+msgstr ""
+"किसी विशिष्ट संरक्षक के लिए सभी रूटिंग सूचियों की सूची देखने के लिए :ref:`मार्ग सूचियाँ टैब "
+"<routing-lists-label>` उनके संरक्षक रिकॉर्ड पर जाएँ। ओपेक में :ref:`आपकी रूटिंग सूचियों "
+"<your-routing-lists-label>` टैब में लॉग इन करने पर संरक्षक अपनी स्वयं की रूटिंग सूचियों "
+"की एक सूची देख सकते हैं।"
 
-#: ../../source/serials.rst:423
+#: ../../source/serials.rst:760
+msgid "Subscriptions in the staff interface"
+msgstr "स्टाफ इंटरफ़ेस में सदस्यता"
+
+#: ../../source/serials.rst:762
 msgid ""
 "Subscription information will appear on bibliographic records under the "
 "'Subscriptions' tab"
 msgstr "सदस्यता जानकारी 'सदस्यता' टैब के अंतर्गत ग्रंथ सूची रिकॉर्ड पर दिखाई देगा"
 
-#: ../../source/serials.rst:426
-msgid "|image762|"
-msgstr "|छवि762|"
+#: ../../source/serials.rst:765
+msgid "|subinfoonbib|"
+msgstr "|subinfoonbib|"
 
-#: ../../source/serials.rst:428
+#: ../../source/serials.rst:767
 msgid ""
-"Clicking the 'Subscription Details' link will take you to the Subscription "
-"summary page in the staff client."
+"Clicking the 'Subscription details' link will take you to the Subscription "
+"summary page in the staff interface."
 msgstr ""
-"'सदस्यता विवरण' लिंक पर क्लिक करके स्टाफ क्लाइंट के सदस्यता सारांश पृष्ठ पर ले जाएगा।"
+"'सदस्यता विवरण' लिंक पर क्लिक करने से आप कर्मचारी इंटरफ़ेस में सदस्यता सारांश पृष्ठ पर पहुंच "
+"जाएंगे।"
 
-#: ../../source/serials.rst:431
-msgid "|image763|"
-msgstr "|छवि763|"
-
-#: ../../source/serials.rst:433
+#: ../../source/serials.rst:772
 msgid ""
-"If you are using the `Acquisitions <#acqmodule>`__ module to keep `track of "
-"serial subscriptions <#ordersubscription>`__ you will see that info before "
-"your subscription details."
+"If you are using the :ref:`acquisitions <acquisitions-label>` module to keep "
+"track of :ref:`serial subscriptions <order-from-a-serial-subscription-"
+"label>` you will see an extra 'Acquisition details' tab in your subscription "
+"details."
 msgstr ""
-"यदि आप धारावाहिक सदस्यता का ट्रैक रखने के लिए `अधिग्रहण <#acqmodule>` __ मॉड्यूल का "
-"उपयोग कर रहे हैं तो <#ordersubscription> `__ आप अपनी सदस्यता के विवरण से पहले यह "
-"जानकारी देखेंगे।"
+"यदि आप :ref:`Acquisitions <acquisitions-label>` मॉड्यूल का ट्रैक रखने के लिए उपयोग "
+"कर रहे हैं :ref:`सीरियल सदस्यताएँ <order-from-a-serial-subscription-label>` आपको "
+"एक अतिरिक्त 'अधिग्रहण विवरण' टैब दिखाई देगा आपकी सदस्यता का विवरण."
 
-#: ../../source/serials.rst:437
-msgid "|image764|"
-msgstr "|छवि764|"
+#: ../../source/serials.rst:776
+msgid "|subdetails|"
+msgstr "|subdetails|"
 
-#: ../../source/serials.rst:442
-msgid "Subscriptions in OPAC"
+#: ../../source/serials.rst:780
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: orders)."
+msgstr ""
+"आप इस तालिका के स्तंभों को :ref:`'तालिका सेटिंग्स' <column-settings-label>` "
+"व्यवस्थापन मॉड्यूल के अनुभाग (तालिका आईडी: आदेश) को अनुकूलित कर सकते हैं।"
+
+#: ../../source/serials.rst:787
+msgid "Subscriptions in the OPAC"
 msgstr "ओपेक में सदस्यताए"
 
-#: ../../source/serials.rst:444
+#: ../../source/serials.rst:789
+#, fuzzy
 msgid ""
-"When viewing the subscription in the OPAC there will be several options."
-msgstr "जब ओपेक में सदस्यता को देखने के कई विकल्प होगा।"
+"When viewing the subscription in the OPAC there will be several options. You "
+"can choose which tab appears by default with the :ref:`opacSerialDefaultTab "
+"<opacSerialDefaultTab-label>` system preference."
+msgstr ""
+"ओपेक में सदस्यता को देखने पर कई विकल्प होंगे। आप चुन सकते हैं कि कौन सा टैब डिफ़ॉल्ट रूप से  :"
+"ref:`opacSerialDefaultTab` सिस्टम वरीयता के साथ आता है।"
 
-#: ../../source/serials.rst:446
+#: ../../source/serials.rst:793
 msgid ""
-"Like in the staff client, there will be a Subscriptions tab on the "
+"Like in the staff interface, there will be a Subscriptions tab on the "
 "bibliographic record."
-msgstr "स्टाफ क्लाइंट के की तरह, वहाँ ग्रंथ सूची रिकॉर्ड पर एक सदस्यता के टैब होगा।"
+msgstr "स्टाफ इंटरफ़ेस की तरह, ग्रंथ सूची पर एक सदस्यता टैब होगा।"
 
-#: ../../source/serials.rst:449
-msgid "|image765|"
-msgstr "|छवि765|"
+#: ../../source/serials.rst:796
+msgid "|subopac|"
+msgstr "|subopac|"
 
-#: ../../source/serials.rst:451
+#: ../../source/serials.rst:798
+#, fuzzy
 msgid ""
-"Under this tab will appear the number of issues you chose when setting up "
-"the subscription or in your :ref:`OPACSerialIssueDisplayCount` system "
+"Under this tab will appear the number of issues you chose when :ref:`setting "
+"up the subscription <add-a-subscription-label>` or in your :ref:"
+"`OPACSerialIssueDisplayCount <OPACSerialIssueDisplayCount-label>` system "
 "preference. Clicking the 'More details' link will provide you with "
 "additional information about the serial history. You can set the default "
-"view of a serial in the OPAC with the :ref:`SubscriptionHistory` system "
-"preference."
+"view of the serial history in the OPAC with the :ref:`SubscriptionHistory "
+"<SubscriptionHistory-label>` system preference."
 msgstr ""
-"इस टैब के अंतर्गत सदस्यता की स्थापना करते समय आपके द्वारा चुनी गई समस्याओं की संख्या दिखाई "
-"देगी या आपके संदर्भ में रेफर: `OPACSerialIssueDisplayCount` सिस्टम वरीयता। 'अधिक "
-"विवरण' लिंक पर क्लिक करने से आपको सीरियल इतिहास के बारे में अतिरिक्त जानकारी मिल "
-"जाएगी। आप ओपेक में सीरियल का डिफ़ॉल्ट दृश्य सेट कर सकते हैं :रेफर: `सब्सक्रिप्शन इतिहास "
-"'सिस्टम वरीयता"
+"इस टैब के अंतर्गत आपके द्वारा चुने गए मुद्दों की संख्या दिखाई देगी :ref:`सदस्यता सेट करना "
+"<add-a-subscription-label>` या अपने `में :ref:`OPACSerialIssueDisplayCount` "
+"सिस्टम वरीयता। 'अधिक जानकारी' लिंक पर क्लिक करने से आपको धारावाहिक इतिहास के बारे में "
+"अतिरिक्त जानकारी मिलेगी। आप OPAC में :ref:`SubscriptionHistory` सिस्टम वरीयता के "
+"साथ धारावाहिक इतिहास का डिफ़ॉल्ट दृश्य सेट कर सकते हैं।"
 
-#: ../../source/serials.rst:459
+#: ../../source/serials.rst:805
 msgid ""
-"There are two views, compact and full. The compact serial subscription will "
-"show basic information regarding the subscription"
+"There are two views, brief and full. The brief serial subscription history "
+"will show basic information regarding the subscription."
 msgstr ""
-"इसमें दो दृश्यों, कॉम्पैक्ट और भरे हुए हैं। कॉम्पैक्ट सीरियल सदस्यता सदस्यता के बारे में बुनियादी "
-"जानकारी दिखाएगा"
+"दो विचार हैं, संक्षिप्त और पूर्ण। संक्षिप्त धारावाहिक सदस्यता इतिहास सदस्यता के बारे में "
+"बुनियादी जानकारी दिखाएगा।"
 
-#: ../../source/serials.rst:462
-msgid "|image766|"
-msgstr "|छवि766|"
+#: ../../source/serials.rst:808
+msgid "|SubscriptionHistory-brief|"
+msgstr "|SubscriptionHistory-brief|"
 
-#: ../../source/serials.rst:464
+#: ../../source/serials.rst:810
 msgid ""
-"From this compact display patrons can subscribe to be notified of new issues "
+"From this brief display patrons can subscribe to be notified of new issues "
 "as they are released by clicking the 'Subscribe to email notifications of "
-"new issues' button. For this link to appear you will want to have chosen to "
-"notify patrons :ref:`on the subscription <add-a-subscription-label>` itself."
+"new issues' button. This link will only appear if you have chosen to notify "
+"patrons when :ref:`creating the subscription <add-a-subscription-label>`."
 msgstr ""
-"इस कॉम्पैक्ट डिप्टी संरक्षक से नए मुद्दों के बारे में अधिसूचित होने की सदस्यता ले सकते हैं क्योंकि "
-"उन्हें 'नए मुद्दों के ईमेल सूचनाओं के लिए सदस्यता लें' बटन पर क्लिक करके जारी किया जाता है। "
-"इस लिंक को प्रदर्शित करने के लिए आप संरक्षक को सूचित करने के लिए चुना जाना चाहेंगे: रेफरी: "
-"`सदस्यता पर <add-a-subscription-label>` स्वयं"
+"इस संक्षिप्त प्रदर्शन से संरक्षक नए मुद्दों के अधिसूचित होने के लिए सदस्यता ले सकते हैं क्योंकि वे "
+"'नए मुद्दों की ईमेल सूचनाओं की सदस्यता लें' बटन पर क्लिक करके जारी किए जाते हैं। यह लिंक "
+"केवल तभी दिखाई देगा जब आपने संरक्षक को सूचित करने के लिए चुना है :ref:`सदस्यता बनाना "
+"<add-a-subscription-label>`."
 
-#: ../../source/serials.rst:470
-msgid "|image767|"
-msgstr "|छवि767|"
-
-#: ../../source/serials.rst:472
+#: ../../source/serials.rst:816
 msgid ""
 "You can see those who subscribe to new issue alerts by going to the "
 "subscription page in the staff client and looking on the right of the "
@@ -985,58 +1664,52 @@ msgstr ""
 "आप उन लोगों को देख सकते हैं जो स्टाफ क्लाइंट में सदस्यता पृष्ठ पर जाकर और 'सूचना' टैब के "
 "अधिकार की तरफ देखते हुए नए मुद्दे अलर्ट की सदस्यता लेते हैं।"
 
-#: ../../source/serials.rst:476
-msgid "|image1279|"
-msgstr "|छवि1279|"
+#: ../../source/serials.rst:820
+msgid "|subscriptiondetailsinfo|"
+msgstr "|subscriptiondetailsinfo|"
 
-#: ../../source/serials.rst:478
+#: ../../source/serials.rst:822
 msgid ""
 "Whereas the full view shows extensive details, broken out by year, regarding "
 "the subscription"
 msgstr "जबकि पूर्ण दृश्य व्यापक विवरण, वर्ष से बाहर टूट, सदस्यता के बारे में पता चलता है"
 
-#: ../../source/serials.rst:481
-msgid "|image768|"
-msgstr "|छवि768|"
+#: ../../source/serials.rst:825
+msgid "|SubscriptionHistory-full|"
+msgstr "|SubscriptionHistory-full|"
 
-#: ../../source/serials.rst:486
-msgid "Claim Late Serials"
-msgstr "देर धारावाहिकों का दावा"
+#: ../../source/serials.rst:830
+msgid "Claiming late issues"
+msgstr "देर से आने वाले इश्यूज का दावा करें"
 
-#: ../../source/serials.rst:488
+#: ../../source/serials.rst:832
 msgid ""
 "Koha can send email messages to your serial vendors if you have late issues. "
-"To the left of the main serials page there is a link to 'Claims'"
+"To the left of the main serials page there is a link to 'Claims'."
 msgstr ""
-"Koha अपने सीरियल विक्रेताओं को ईमेल संदेश भेजने के लिए अगर आप देर मुद्दों हो सकता है। मुख्य "
-"धारावाहिकों पेज के बाईं करने के लिए वहाँ के 'दावों' के लिए एक कड़ी है"
+"यदि आपको देर से समस्या आती है, तो कोहा आपके धारावाहिक विक्रेताओं को ईमेल संदेश भेज सकता "
+"है। मुख्य धारावाहिक पृष्ठ के बाईं ओर 'दावा' की एक कड़ी है।"
 
-#: ../../source/serials.rst:491
-msgid "|image769|"
-msgstr "|छवि769|"
-
-#: ../../source/serials.rst:493
+#: ../../source/serials.rst:837
 msgid ""
 "The links to claims also appears to the left of the subscription detail page"
 msgstr "दावों के लिए लिंक भी सदस्यता विस्तार पृष्ठ के बाईं ओर दिखाई देता है"
 
-#: ../../source/serials.rst:496
-msgid "|image770|"
-msgstr "|छवि770|"
-
-#: ../../source/serials.rst:498
+#: ../../source/serials.rst:842
 msgid ""
 "If you don't have a claim notice defined yet you will see a warning message "
-"that you need to first define a notice."
+"that you need to first define a notice in the :ref:`Notices and slips "
+"tool<notices-and-slips-label>`."
 msgstr ""
-"आप एक का दावा नोटिस परिभाषित नहीं है, तो अभी तक आप एक चेतावनी संदेश है कि आप पहले "
-"एक नोटिस को परिभाषित करने की जरूरत है देखेंगे।"
+"यदि आपके पास अभी तक कोई दावा नोटिस परिभाषित नहीं है, तो आपको एक चेतावनी संदेश "
+"दिखाई देगा, जिसे आपको पहले नोटिस में परिभाषित करने की आवश्यकता है :ref:`नोटिस और "
+"स्लिप टूल<notices-and-slips-label>`."
 
-#: ../../source/serials.rst:501
-msgid "|image771|"
-msgstr "|छवि771|"
+#: ../../source/serials.rst:846
+msgid "|noclaimnotice|"
+msgstr "|noclaimnotice|"
 
-#: ../../source/serials.rst:503
+#: ../../source/serials.rst:848
 msgid ""
 "Clicking 'Claims' will open a report that will ask you to choose from your "
 "various serial vendors to generate claims for late issues."
@@ -1044,11 +1717,11 @@ msgstr ""
 "क्लिक 'दावों' एक रिपोर्ट है कि आप देर मुद्दों के लिए दावा उत्पन्न करने के लिए अपने विभिन्न "
 "सीरियल विक्रेताओं से चुनने के लिए पूछना होगा खुल जाएगा।"
 
-#: ../../source/serials.rst:506
-msgid "|image772|"
-msgstr "|छवि772|"
+#: ../../source/serials.rst:851
+msgid "|serialclaims|"
+msgstr "|serialclaims|"
 
-#: ../../source/serials.rst:508
+#: ../../source/serials.rst:853
 msgid ""
 "From the list of late issues you can choose which ones you want to send a "
 "claim email to by clicking the checkbox to the left of late issue, choosing "
@@ -1058,31 +1731,41 @@ msgstr ""
 "करने के लिए नोटिस टेम्पलेट चुनने और 'सूचना भेजें' बटन पर क्लिक करके एक का दावा ईमेल भेजना "
 "चाहते हैं चुन सकते हैं।"
 
-#: ../../source/serials.rst:516
-msgid "Check Serial Expiration"
-msgstr "सीरियल समाप्ति की जाँच करें"
+#: ../../source/serials.rst:858
+msgid ""
+"You can also export the results to a CSV file by choosing a :ref:`CSV "
+"profile <csv-profiles-label>` and clicking 'Download selected claims'."
+msgstr ""
+"आप :ref:`CSV प्रोफ़ाइल <csv-profiles-label>` का चयन करके और 'चयनित चयनित दावों' "
+"पर क्लिक करके CSV फ़ाइल में परिणाम निर्यात कर सकते हैं।"
 
-#: ../../source/serials.rst:518
+#: ../../source/serials.rst:865
+msgid "Checking serial expiration"
+msgstr "सीरियल की समाप्ति की जाँच"
+
+#: ../../source/serials.rst:867
 msgid ""
 "When adding serials you enter a subscription length, using the check "
 "expiration tool you can see when your subscriptions are about to expire. To "
-"use the tool click the link to 'Check expiration' on the serials menu."
+"use the tool, click the link to 'Check expiration' on the serials menu."
 msgstr ""
-"जब सिरियलों को जोड़ने आप जब अपनी सदस्यता समाप्त करने के लिए कर रहे हैं जाँच समाप्ति "
-"उपकरण आप देख सकते हैं का उपयोग कर एक सदस्यता लंबाई दर्ज करें। उपकरण का उपयोग करने के "
-"लिए सिरियलोंमेनू पर 'चेक समाप्ति' के लिए लिंक पर क्लिक करें।"
+"धारावाहिकों को जोड़ते समय आप सदस्यता की लंबाई दर्ज करते हैं, चेक समाप्ति उपकरण का उपयोग "
+"करके आप देख सकते हैं कि आपकी सदस्यता कब समाप्त होने वाली है। टूल का उपयोग करने के लिए, "
+"धारावाहिक मेनू पर 'चेक एक्सपायरेशन' के लिंक पर क्लिक करें।"
 
-#: ../../source/serials.rst:523
-msgid "|image773|"
-msgstr "|छवि773|"
+#: ../../source/serials.rst:872
+msgid "|subexpiresearch|"
+msgstr "|subexpiresearch|"
 
-#: ../../source/serials.rst:525
+#: ../../source/serials.rst:874
 msgid ""
-"In the form that appears you need to enter at least a date to search by."
+"In the form that appears you need to enter at least a date to search by. You "
+"can also search by title, ISBN or library."
 msgstr ""
-"प्रदर्शित फ़ॉर्म में आपके द्वारा खोज करने के लिए कम से कम एक तिथि में प्रवेश करने की जरूरत है।"
+"प्रकट होने वाले फॉर्म में आपको खोज करने के लिए कम से कम एक तिथि दर्ज करनी होगी। आप "
+"शीर्षक, आईएसबीएन या पुस्तकालय द्वारा भी खोज सकते हैं।"
 
-#: ../../source/serials.rst:527
+#: ../../source/serials.rst:877
 msgid ""
 "In your results you will see all subscriptions that will expire before the "
 "date you entered. From there you can choose to view the subscription further "
@@ -1091,15 +1774,35 @@ msgstr ""
 "अपने परिणामों में आप सभी सदस्यता उस तारीख से पहले आपके द्वारा दर्ज समाप्त हो जाएगा देखेंगे। "
 "वहां से आप आगे सदस्यता देखने या एक क्लिक में यह नवीनीकृत करने के लिए चुन सकते हैं।"
 
-#: ../../source/serials.rst:531
-msgid "|image774|"
-msgstr "|छवि774|"
+#: ../../source/serials.rst:881
+msgid "|subscriptionexpiration|"
+msgstr "|subscriptionexpiration|"
 
-#: ../../source/serials.rst:536
-msgid "Renewing Serials"
-msgstr "नवीनीकृत सीरियल"
+#: ../../source/serials.rst:883
+msgid ""
+"If there is more than one subscription, you can check the boxes and click on "
+"'Renew selected subscriptions' to renew all the serials. The serials will be "
+"renewed for the same amount of time as their previous subscription (i.e. if "
+"the last subscription for that serial lasted one year, the serial will be "
+"renewed for one year; if the last subscription was for 16 issues, it will be "
+"renewed for another 16 issues)."
+msgstr ""
+"यदि एक से अधिक सदस्यता है, तो आप बक्से की जांच कर सकते हैं और सभी धारावाहिकों को "
+"नवीनीकृत करने के लिए वीनीकृत चयनित सदस्यताएँ ’पर क्लिक करें। सीरियलों का नवीनीकरण उनकी "
+"पिछली सदस्यता के रूप में उसी समय के लिए किया जाएगा (अर्थात यदि उस सीरियल की अंतिम "
+"सदस्यता एक वर्ष तक चली जाती है, तो धारावाहिक को एक वर्ष के लिए नवीनीकृत किया "
+"जाएगा; यदि अंतिम सदस्यता 16 मुद्दों के लिए थी, तो उसे नवीनीकृत कर दिया जाएगा; अन्य 16 "
+"इश्यूज के लिए)।"
 
-#: ../../source/serials.rst:538
+#: ../../source/serials.rst:890
+msgid "|batchrenew|"
+msgstr "|batchrenew|"
+
+#: ../../source/serials.rst:895
+msgid "Renewing subscriptions"
+msgstr "सीरियलों का नवीनीकरण"
+
+#: ../../source/serials.rst:897
 msgid ""
 "If your serial subscription has expired you won't be able to receive issues. "
 "To renew your subscription you can click the 'Renew' button at the top of "
@@ -1109,56 +1812,69 @@ msgstr ""
 "अपनी सदस्यता को नवीनीकृत करने के लिए आप अपनी सदस्यता विस्तार पृष्ठ के शीर्ष पर "
 "'नवीनीकृत' बटन पर क्लिक कर सकते हैं।"
 
-#: ../../source/serials.rst:542
-msgid "|image775|"
-msgstr "|छवि775|"
-
-#: ../../source/serials.rst:544
+#: ../../source/serials.rst:903
 msgid ""
-"Another option is to click the 'Renew' link to the right of the subscription "
-"on the Serial Collection page."
+"Once you click the 'Renew' button you will be presented with renewal options."
 msgstr ""
-"एक अन्य विकल्प के सीरियल संग्रह पेज पर क्लिक करने के लिए सदस्यता के अधिकार के लिए लिंक "
-"'नवीनीकृत' है।"
-
-#: ../../source/serials.rst:547
-msgid "|image776|"
-msgstr "|छवि776|"
-
-#: ../../source/serials.rst:549
-#, fuzzy
-msgid ""
-"Once you click the 'Renew' link or button you will be presented with renewal "
-"options."
-msgstr ""
-"एक बार जब आप क्लिक करें 'नवीनीकृत' लिंक या बटन आप नवीकरण विकल्प के साथ पेश किया "
+"एक बार जब आप रिन्यू ’बटन पर क्लिक करते हैं तो आपको नवीनीकरण विकल्प के साथ प्रस्तुत किया "
 "जाएगा।"
 
-#: ../../source/serials.rst:552
-msgid "|image777|"
-msgstr "|छवि777|"
+#: ../../source/serials.rst:906
+msgid "|subscriptionrenewal|"
+msgstr "|subscriptionrenewal|"
 
-#: ../../source/serials.rst:554
-msgid "The start date should be the date your subscription period starts."
-msgstr "आरंभ तिथि तारीख अपनी सदस्यता अवधि शुरू होता है किया जाना चाहिए।"
+#: ../../source/serials.rst:908
+msgid "Start date: enter the date your subscription period starts."
+msgstr "आरंभ तिथि: वह तिथि दर्ज करें, जब आपकी सदस्यता अवधि शुरू होती है।"
 
-#: ../../source/serials.rst:556
+#: ../../source/serials.rst:910
 msgid ""
-"For the subscription length you'll want to fill in one of the three fields "
-"presented: Number of num (issues), Number of months or Number of weeks."
+"Subscription length: enter the number of issues, weeks or months your "
+"subscription lasts"
+msgstr "सदस्यता की लंबाई: आपकी सदस्यता पिछले सप्ताह, या महीनों की संख्या दर्ज करें"
+
+#: ../../source/serials.rst:913
+#, fuzzy
+msgid ""
+"Library: enter the library for which this subscription is, this will only "
+"appear if :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` "
+"is set to 'Add'"
 msgstr ""
-"सदस्यता लंबाई के लिए आप प्रस्तुत तीन क्षेत्रों में से एक में भरने के लिए चाहता हूँ: num (इश्यू) "
-"की संख्या, महीनों की संख्या या सप्ताह की संख्या।"
+"पुस्तकालय: उस पुस्तकालय में प्रवेश करें जिसके लिए यह सदस्यता है, यह केवल तभी दिखाई देगा जब :"
+"ref:`RenewSerialAddsSuggestion` को 'जोड़ें' पर सेट किया गया है"
 
-#: ../../source/serials.rst:560
-msgid "Finally enter any notes you might have about this renewal."
-msgstr "अंत में किसी भी नोट को दर्ज करें आप इस नवीकरण के बारे में हो सकता है ."
+#: ../../source/serials.rst:916
+#, fuzzy
+msgid ""
+"Note for the librarian that will manage your renewal request: enter any "
+"notes you might have about this renewal. This will only appear if :ref:"
+"`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` is set to 'Add'"
+msgstr ""
+"लाइब्रेरियन के लिए नोट जो आपके नवीनीकरण अनुरोध का प्रबंधन करेगा: इस नवीनीकरण के बारे में "
+"आपके पास कोई भी नोट दर्ज करें। यह केवल तभी दिखाई देगा जब: ref: "
+"`RenewSerialAddsSuggestion` को 'जोड़ें' पर सेट किया गया हो"
 
-#: ../../source/serials.rst:565
-msgid "Searching Serials"
-msgstr "खोज सीरियल"
+#: ../../source/serials.rst:920
+msgid "Click 'Submit'."
+msgstr "'सबमिट' पर क्लिक करें"
 
-#: ../../source/serials.rst:567
+#: ../../source/serials.rst:922
+#, fuzzy
+msgid ""
+"If your :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` "
+"system preference is enabled, renewing a subscription will create a purchase "
+"suggestion in the :ref:`acquisitions module<acquisitions-label>` so that "
+"your acquisitions staff can manage it."
+msgstr ""
+"आपकाr :ref:`RenewSerialAddsSuggestion` प्रणाली वरीयता सक्षम है, सदस्यता को "
+"नवीनीकृत करने से :ref:`अधिग्रहण मॉड्यूल <acquisitions-label>` खरीद होगी ताकि आपके "
+"अधिग्रहण कर्मचारी इसे प्रबंधित कर सकें।"
+
+#: ../../source/serials.rst:930
+msgid "Searching serials"
+msgstr "सीरियल खोज रहा है"
+
+#: ../../source/serials.rst:932
 msgid ""
 "Once in the Serials module there is basic search box at the top that you can "
 "use to find subscriptions using any part of the ISSN and/or title."
@@ -1166,23 +1882,27 @@ msgstr ""
 "एक बार जब सीरियलों मॉड्यूल में वहाँ शीर्ष पर बुनियादी खोज बॉक्स है कि आप ISSN और / या "
 "शीर्षक के किसी भी भाग का उपयोग कर सदस्यता खोजने के लिए उपयोग कर सकते है।"
 
-#: ../../source/serials.rst:570
-msgid "|image778|"
-msgstr "|छवि778|"
-
-#: ../../source/serials.rst:572
+#: ../../source/serials.rst:937
 msgid ""
-"You can also click the 'Advanced Search' link to the right of the 'Submit' "
+"You can also click the 'Advanced search' link to the right of the 'Submit' "
 "button to do a more thorough search of your serials."
 msgstr ""
-"तुम भी 'सबमिट' बटन के दाईं ओर 'उन्नत खोज' लिंक पर क्लिक करें अपने धारावाहिकों की एक और "
-"अधिक गहन खोज कर सकते हैं।"
+"आप अपने सीरियलों की अधिक गहन खोज करने के लिए 'सबमिट' बटन के दाईं ओर 'उन्नत खोज' लिंक "
+"पर भी क्लिक कर सकते हैं।"
 
-#: ../../source/serials.rst:575
-msgid "|image779|"
-msgstr "|छवि779|"
+#: ../../source/serials.rst:940
+msgid "|advancedserialsearch|"
+msgstr "|advancedserialsearch|"
 
-#: ../../source/serials.rst:577
+#: ../../source/serials.rst:944
+msgid ""
+"If you have :ref:`additional fields<additional-fields-label>` that are "
+"searchable, they will appear in this form."
+msgstr ""
+"यदि आपके पास :ref:`अतिरिक्त फ़ील्ड <additional-fields-label>` जो खोजे जाने योग्य हैं, "
+"तो वे इस रूप में दिखाई देंगे।"
+
+#: ../../source/serials.rst:947
 msgid ""
 "From your results you can filter by using the search boxes at the bottom of "
 "each column and adjust the number of results using the toolbar at the top of "
@@ -1191,7 +1911,3 @@ msgstr ""
 "अपने परिणामों से आप प्रत्येक कॉलम के निचले भाग में स्थित खोज बॉक्स का उपयोग करके फ़िल्टर कर "
 "सकते हैं और परिणाम सेट के शीर्ष पर उपकरण पट्टी का उपयोग करके परिणामों की संख्या को "
 "समायोजित कर सकते हैं।"
-
-#: ../../source/serials.rst:581
-msgid "|image780|"
-msgstr "|छवि780|"

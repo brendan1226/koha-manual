@@ -1,26 +1,30 @@
 # Compendium of pt_BR.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-pt_BR\n"
+"Project-Id-Version: Koha Manual 20.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:52-0300\n"
-"Language-Team: Koha Translation Team \n"
-"Language: pt\n"
+"POT-Creation-Date: 2021-05-25 17:20-0300\n"
+"PO-Revision-Date: 2023-05-12 16:51+0000\n"
+"Last-Translator: Tiago Murakami <trmurakami@gmail.com>\n"
+"Language-Team: Koha Translation Team\n"
+"Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: application/x-publican; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /pt_BR/man18.05/index.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1683910310.817688\n"
 
 #: ../../source/index.rst:3
-#, fuzzy
-msgid "Koha 18.05 Manual (en)"
-msgstr "Manual do Koha %s"
-
-#: ../../source/index.rst
-msgid "Author"
-msgstr "Autor"
+msgid "Koha |release| Manual (en)"
+msgstr "Koha |release| Manual (en)"
 
 #: ../../source/index.rst:5
 #, fuzzy
-msgid "The Koha Community"
+msgid "Author: The Koha Community"
 msgstr "Tipo de unidade"
+
+#~ msgid "Author"
+#~ msgstr "Autor"

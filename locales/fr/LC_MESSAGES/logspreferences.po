@@ -1,0 +1,1121 @@
+# French translations for Koha Manual package.
+# Copyright (C) 2020, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-08-04 09:52+0000\n"
+"Last-Translator: ManuB. <e.betemps@ville-caluire.fr>\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-Pootle-Path: /fr/manual22.11/logspreferences.po\n"
+"X-Pootle-Revision: 1\n"
+"X-POOTLE-MTIME: 1691142751.540383\n"
+
+#: ../../source/logspreferences.rst:6
+msgid "Logs"
+msgstr "Logs"
+
+#: ../../source/logspreferences.rst:8
+msgid ""
+"Logs keep track of transactions in the system. You can decide which actions "
+"you want to log and which you don't using these preferences. Logs can then "
+"be viewed in the :ref:`Log viewer tool<log-viewer-label>`."
+msgstr ""
+"Les logs gardent la trace des transactions dans le système. Vous pouvez "
+"décider quelles actions vous voulez enregistrer et celles dont vous ne "
+"voulez pas conserver trace en utilisant ces préférences. Les logs peuvent "
+"alors être consultés dans :ref:`l'outil de visualisation des logs<log-viewer-"
+"label>`."
+
+#: ../../source/logspreferences.rst:12
+msgid "*Get there:* More > Administration > Global system preferences > Logs"
+msgstr "*Aller à :* Plus > Administration > Préférences système > Logs"
+
+#: ../../source/logspreferences.rst:17
+msgid "Debugging"
+msgstr "Débogage"
+
+#: ../../source/logspreferences.rst:22
+msgid "DumpSearchQueryTemplate"
+msgstr "DumpSearchQueryTemplate"
+
+#: ../../source/logspreferences.rst:24
+msgid "Asks: \\_\\_\\_ dump search query as a template parameter."
+msgstr "Action : \\_\\_\\_ la requête comme paramètre de template."
+
+#: ../../source/logspreferences.rst:26 ../../source/logspreferences.rst:53
+#: ../../source/logspreferences.rst:81
+msgid "Default: Don't"
+msgstr "Par défaut : Ne pas"
+
+#: ../../source/logspreferences.rst:28 ../../source/logspreferences.rst:55
+#: ../../source/logspreferences.rst:83
+msgid "Value:"
+msgstr "Valeur :"
+
+#: ../../source/logspreferences.rst:30 ../../source/logspreferences.rst:57
+#: ../../source/logspreferences.rst:85
+msgid "Don't"
+msgstr "Ne pas"
+
+#: ../../source/logspreferences.rst:32 ../../source/logspreferences.rst:59
+#: ../../source/logspreferences.rst:87
+msgid "Do"
+msgstr "Oui,"
+
+#: ../../source/logspreferences.rst:34 ../../source/logspreferences.rst:61
+#: ../../source/logspreferences.rst:89 ../../source/logspreferences.rst:121
+#: ../../source/logspreferences.rst:219 ../../source/logspreferences.rst:248
+#: ../../source/logspreferences.rst:282 ../../source/logspreferences.rst:311
+#: ../../source/logspreferences.rst:359 ../../source/logspreferences.rst:400
+#: ../../source/logspreferences.rst:429 ../../source/logspreferences.rst:457
+#: ../../source/logspreferences.rst:495 ../../source/logspreferences.rst:539
+#: ../../source/logspreferences.rst:571 ../../source/logspreferences.rst:600
+#: ../../source/logspreferences.rst:636 ../../source/logspreferences.rst:670
+#: ../../source/logspreferences.rst:706 ../../source/logspreferences.rst:734
+#: ../../source/logspreferences.rst:768 ../../source/logspreferences.rst:796
+msgid "Description:"
+msgstr "Description :"
+
+#: ../../source/logspreferences.rst:36
+msgid ""
+"This system preference allows you to view the search query used by Zebra or "
+"Elasticsearch, to help with troubleshooting."
+msgstr ""
+"Cette préférence système vous permet de visualiser la syntaxe "
+"d'interrogation utilisée par Zebra ou Elasticsearch, afin d'améliorer la "
+"résolution de problèmes."
+
+#: ../../source/logspreferences.rst:39
+msgid ""
+"Make sure to enable :ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-"
+"label>` and/or :ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>` "
+"otherwise this system preference will have no effect."
+msgstr ""
+"Assurez-vous d'activer :ref:`DumpTemplateVarsIntranet "
+"<DumpTemplateVarsIntranet-label>` et/ou :ref:`DumpTemplateVarsOpac "
+"<DumpTemplateVarsOpac-label>` sinon cette préférence système sera sans effet."
+
+#: ../../source/logspreferences.rst:43
+msgid "The dumped query will be in the page source under 'search_query'."
+msgstr "La requête copiée sera dans le code source, sous 'search_query'."
+
+#: ../../source/logspreferences.rst:48
+msgid "DumpTemplateVarsIntranet"
+msgstr "DumpTemplateVarsIntranet"
+
+#: ../../source/logspreferences.rst:50
+msgid ""
+"Asks: \\_\\_\\_ dump all Template Toolkit variable to a comment in the HTML "
+"source for the staff interface."
+msgstr ""
+"Action : \\_\\_\\_ copie toutes les variables du Template Toolkit dans un "
+"commentaire des sources HTML de l'interface professionnelle."
+
+#: ../../source/logspreferences.rst:63
+msgid ""
+"This system preference allows you to view the Template Toolkit variables "
+"used on a staff interface page, to help with troubleshooting."
+msgstr ""
+"Cette préférence système vous permet de visualiser les variables du Template "
+"Toolkit utilisées, afin d'améliorer la résolution de problèmes."
+
+#: ../../source/logspreferences.rst:66 ../../source/logspreferences.rst:94
+msgid ""
+"The dumped information will be in the page source, in a comment at the "
+"beginning of the file."
+msgstr ""
+
+#: ../../source/logspreferences.rst:69 ../../source/logspreferences.rst:97
+msgid "See also:"
+msgstr "Voir aussi :"
+
+#: ../../source/logspreferences.rst:71
+msgid ":ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>`"
+msgstr ":ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>`"
+
+#: ../../source/logspreferences.rst:76
+msgid "DumpTemplateVarsOpac"
+msgstr "DumpTemplateVarsOpac"
+
+#: ../../source/logspreferences.rst:78
+msgid ""
+"Asks: \\_\\_\\_ dump all Template Toolkit variable to a comment in the HTML "
+"source for the OPAC."
+msgstr ""
+"Action : \\_\\_\\_ copie toutes les variables du Template Toolkit dans un "
+"commentaire des sources HTML de l'OPAC."
+
+#: ../../source/logspreferences.rst:91
+msgid ""
+"This system preference allows you to view the Template Toolkit variables "
+"used on an OPAC page, to help with troubleshooting."
+msgstr ""
+"Cette préférence système vous permet de visualiser les variables du Template "
+"Toolkit utilisées sur la page de l'OPAC, afin d'améliorer la résolution de "
+"problèmes."
+
+#: ../../source/logspreferences.rst:99
+msgid ":ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-label>`"
+msgstr ":ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-label>`"
+
+#: ../../source/logspreferences.rst:104
+msgid "Logging"
+msgstr "Journaliser"
+
+#: ../../source/logspreferences.rst:109
+msgid "AcquisitionLog"
+msgstr "AcquisitionLog"
+
+#: ../../source/logspreferences.rst:111
+msgid "Asks: \\_\\_\\_ when acquisition actions take place."
+msgstr "Action : \\_\\_\\_ quand les actions d'acquisition ont lieu."
+
+#: ../../source/logspreferences.rst:113 ../../source/logspreferences.rst:211
+#: ../../source/logspreferences.rst:274 ../../source/logspreferences.rst:421
+#: ../../source/logspreferences.rst:487 ../../source/logspreferences.rst:531
+#: ../../source/logspreferences.rst:592 ../../source/logspreferences.rst:628
+#: ../../source/logspreferences.rst:726
+msgid "Default: Don't log"
+msgstr "Par défaut : Ne pas journaliser"
+
+#: ../../source/logspreferences.rst:115 ../../source/logspreferences.rst:213
+#: ../../source/logspreferences.rst:242 ../../source/logspreferences.rst:276
+#: ../../source/logspreferences.rst:305 ../../source/logspreferences.rst:353
+#: ../../source/logspreferences.rst:394 ../../source/logspreferences.rst:423
+#: ../../source/logspreferences.rst:451 ../../source/logspreferences.rst:489
+#: ../../source/logspreferences.rst:533 ../../source/logspreferences.rst:565
+#: ../../source/logspreferences.rst:594 ../../source/logspreferences.rst:630
+#: ../../source/logspreferences.rst:664 ../../source/logspreferences.rst:700
+#: ../../source/logspreferences.rst:728 ../../source/logspreferences.rst:762
+#: ../../source/logspreferences.rst:790
+msgid "Values:"
+msgstr "Valeurs :"
+
+#: ../../source/logspreferences.rst:117 ../../source/logspreferences.rst:215
+#: ../../source/logspreferences.rst:244 ../../source/logspreferences.rst:278
+#: ../../source/logspreferences.rst:307 ../../source/logspreferences.rst:355
+#: ../../source/logspreferences.rst:396 ../../source/logspreferences.rst:425
+#: ../../source/logspreferences.rst:453 ../../source/logspreferences.rst:491
+#: ../../source/logspreferences.rst:535 ../../source/logspreferences.rst:567
+#: ../../source/logspreferences.rst:596 ../../source/logspreferences.rst:632
+#: ../../source/logspreferences.rst:666 ../../source/logspreferences.rst:702
+#: ../../source/logspreferences.rst:730 ../../source/logspreferences.rst:764
+#: ../../source/logspreferences.rst:792
+msgid "Don't log"
+msgstr "Ne pas journaliser"
+
+#: ../../source/logspreferences.rst:119 ../../source/logspreferences.rst:217
+#: ../../source/logspreferences.rst:246 ../../source/logspreferences.rst:280
+#: ../../source/logspreferences.rst:309 ../../source/logspreferences.rst:357
+#: ../../source/logspreferences.rst:398 ../../source/logspreferences.rst:427
+#: ../../source/logspreferences.rst:455 ../../source/logspreferences.rst:493
+#: ../../source/logspreferences.rst:537 ../../source/logspreferences.rst:569
+#: ../../source/logspreferences.rst:598 ../../source/logspreferences.rst:634
+#: ../../source/logspreferences.rst:668 ../../source/logspreferences.rst:704
+#: ../../source/logspreferences.rst:732 ../../source/logspreferences.rst:766
+#: ../../source/logspreferences.rst:794
+msgid "Log"
+msgstr "Journaliser"
+
+#: ../../source/logspreferences.rst:123
+msgid ""
+"This system preference controls whether or not Koha will log various actions "
+"done in the :ref:`acquisitions module<acquisitions-label>`. These actions "
+"include:"
+msgstr ""
+"Cette préférence système définit si oui ou non Koha journalise diverses "
+"actions effectuées dans le module :ref:'Acquisitions<acquisitions-label>'. "
+"Ces actions incluent :"
+
+#: ../../source/logspreferences.rst:127
+msgid "Adding new baskets"
+msgstr "Ajouter de nouveaux paniers"
+
+#: ../../source/logspreferences.rst:129
+msgid "Re-opening closed baskets"
+msgstr "Ré-ouvrir des paniers fermés"
+
+#: ../../source/logspreferences.rst:131
+msgid "Modifying baskets"
+msgstr "Modifier des paniers"
+
+#: ../../source/logspreferences.rst:133
+msgid "Modifying basket headers"
+msgstr "Modifier l'entête de paniers"
+
+#: ../../source/logspreferences.rst:135
+msgid "Modifying basket users"
+msgstr "Modifier les utilisateurs des paniers"
+
+#: ../../source/logspreferences.rst:137
+msgid "Closing baskets"
+msgstr "Fermer des paniers"
+
+#: ../../source/logspreferences.rst:139
+msgid "Approving baskets"
+msgstr "Approuver des paniers"
+
+#: ../../source/logspreferences.rst:141
+msgid "Creating a new order line"
+msgstr "Créer une nouvelle ligne de commande"
+
+#: ../../source/logspreferences.rst:143
+msgid "Cancelling an order line"
+msgstr "Annuler une ligne de commande"
+
+#: ../../source/logspreferences.rst:145
+msgid "Adding an invoice adjustment"
+msgstr "Créer un ajustement de facture"
+
+#: ../../source/logspreferences.rst:147
+msgid "Editing an invoice adjustment"
+msgstr "Modifier un ajustement de facture"
+
+#: ../../source/logspreferences.rst:149
+msgid "Deleting an invoice adjustment"
+msgstr "Supprimer un ajustement de facture"
+
+#: ../../source/logspreferences.rst:151
+msgid "Receiving an order line against an invoice"
+msgstr ""
+
+#: ../../source/logspreferences.rst:153
+msgid "Editing a budget"
+msgstr "Modifier un budget"
+
+#: ../../source/logspreferences.rst:155
+msgid "Editing a fund"
+msgstr "Modifier un fond budgétaire"
+
+#: ../../source/logspreferences.rst:157
+msgid "Order release date (EDIFACT)"
+msgstr ""
+
+#: ../../source/logspreferences.rst:159 ../../source/logspreferences.rst:225
+#: ../../source/logspreferences.rst:253 ../../source/logspreferences.rst:288
+#: ../../source/logspreferences.rst:316 ../../source/logspreferences.rst:364
+#: ../../source/logspreferences.rst:406 ../../source/logspreferences.rst:434
+#: ../../source/logspreferences.rst:462 ../../source/logspreferences.rst:500
+#: ../../source/logspreferences.rst:544 ../../source/logspreferences.rst:576
+#: ../../source/logspreferences.rst:607 ../../source/logspreferences.rst:641
+#: ../../source/logspreferences.rst:675 ../../source/logspreferences.rst:711
+#: ../../source/logspreferences.rst:739 ../../source/logspreferences.rst:773
+#: ../../source/logspreferences.rst:801
+msgid ""
+"These logs are searchable through the :ref:`log viewer tool <log-viewer-"
+"label>`."
+msgstr ""
+"Ces logs peuvent se retrouver avec :ref:'l'outil de visualisation des "
+"logs<log-viewer-label>'."
+
+#: ../../source/logspreferences.rst:161 ../../source/logspreferences.rst:227
+#: ../../source/logspreferences.rst:255 ../../source/logspreferences.rst:290
+#: ../../source/logspreferences.rst:318 ../../source/logspreferences.rst:366
+#: ../../source/logspreferences.rst:408 ../../source/logspreferences.rst:436
+#: ../../source/logspreferences.rst:464 ../../source/logspreferences.rst:502
+#: ../../source/logspreferences.rst:546 ../../source/logspreferences.rst:578
+#: ../../source/logspreferences.rst:609 ../../source/logspreferences.rst:643
+#: ../../source/logspreferences.rst:677 ../../source/logspreferences.rst:713
+#: ../../source/logspreferences.rst:741 ../../source/logspreferences.rst:775
+#: ../../source/logspreferences.rst:803
+msgid "These logs are kept in the action\\_logs table in the database."
+msgstr ""
+"Ces logs sont conservés dans la table action\\_logs de la base de données."
+
+#: ../../source/logspreferences.rst:163
+msgid "The module is 'ACQUISITIONS'."
+msgstr "Le module est 'ACQUISITIONS'."
+
+#: ../../source/logspreferences.rst:165 ../../source/logspreferences.rst:259
+#: ../../source/logspreferences.rst:322 ../../source/logspreferences.rst:370
+#: ../../source/logspreferences.rst:468 ../../source/logspreferences.rst:506
+#: ../../source/logspreferences.rst:550 ../../source/logspreferences.rst:613
+#: ../../source/logspreferences.rst:647 ../../source/logspreferences.rst:681
+#: ../../source/logspreferences.rst:745 ../../source/logspreferences.rst:807
+msgid "Possible actions are"
+msgstr "Les actions possibles sont"
+
+#: ../../source/logspreferences.rst:167
+msgid "ADD\\_BASKET: a :ref:`new basket was created<create-a-basket-label>`"
+msgstr ""
+"ADD\\_BASKET : un :ref:`nouveau panier a été créé<create-a-basket-label>`"
+
+#: ../../source/logspreferences.rst:169
+msgid "APPROVE\\_BASKET: an EDI basket was approved"
+msgstr "APPROVE\\_BASKET : un panier EDI a été approuvé"
+
+#: ../../source/logspreferences.rst:171
+msgid "CANCEL\\_ORDER: an order was cancelled"
+msgstr "CANCEL\\_ORDER : une commande a été annulée"
+
+#: ../../source/logspreferences.rst:173
+msgid ""
+"CLOSE\\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`"
+msgstr ""
+"CLOSE\\_BASKET : un :ref:`panier a été fermé<ordering-closing-basket-label>`"
+
+#: ../../source/logspreferences.rst:175
+msgid "CREATE\\_FUND: a :ref:`fund was created<add-a-fund-label>`"
+msgstr "CREATE\\_FUND : un :ref:`fond budgétaire a été créé<add-a-fund-label>`"
+
+#: ../../source/logspreferences.rst:177
+msgid "CREATE\\_INVOICE\\_ADJUSTMENT: an adjustment was added to an invoice"
+msgstr ""
+"CREATE\\_INVOICE\\_ADJUSTMENT : un ajustement a été ajouté à une facture"
+
+#: ../../source/logspreferences.rst:179
+msgid ""
+"CREATE\\_ORDER: an :ref:`order was added to a basket<add-to-basket-label>`"
+msgstr ""
+"CREATE\\_ORDER : une :ref:`commande a été ajoutée au panier<add-to-basket-"
+"label>`"
+
+#: ../../source/logspreferences.rst:181
+msgid "DELETE\\_FUND: a fund was deleted"
+msgstr "DELETE\\_FUND : un fond budgétaire a été supprimé"
+
+#: ../../source/logspreferences.rst:183
+msgid ""
+"DELETE\\_INVOICE\\_ADJUSTMENT: an adjustment was deleted from an invoice"
+msgstr ""
+"DELETE\\_INVOICE\\_ADJUSTMENT : un ajustement à une facture a été supprimé"
+
+#: ../../source/logspreferences.rst:185
+msgid ""
+"MODIFY\\_BASKET: a :ref:`basket was edited<edit-basket-label>` (adding or "
+"modifying orders)"
+msgstr ""
+"MODIFY\\_BASKET : un :ref:`panier a été modifié<edit-basket-label>` (ajout "
+"ou modification de commandes)"
+
+#: ../../source/logspreferences.rst:187
+msgid ""
+"MODIFY\\_BASKET\\_HEADER: a basket's information (such as the basket name or "
+"billing place) was edited"
+msgstr ""
+"MODIFY\\_BASKET\\_HEADER : une information sur un panier (comme son nom ou "
+"son adresse de facturation) a été modifiée"
+
+#: ../../source/logspreferences.rst:190
+msgid "MODIFY\\_BASKET\\_USERS: a basket's users were edited"
+msgstr ""
+"MODIFY\\_BASKET\\_USERS : les utilisateurs d'un panier ont été modifiés"
+
+#: ../../source/logspreferences.rst:192
+msgid "MODIFY\\_BUDGET: a budget was edited (this does not include clo)"
+msgstr ""
+"MODIFY\\_BUDGET : un budget a été modifié (ça n'inclut pas sa fermeture)"
+
+#: ../../source/logspreferences.rst:194
+msgid "MODIFY\\_FUND: a fund was edited"
+msgstr "MODIFY\\_FUND : un fond budgétaire a été modifié"
+
+#: ../../source/logspreferences.rst:196
+msgid "MODIFY\\_ORDER: an order was edited"
+msgstr "MODIFY\\_ORDER : une commande a été modifiée"
+
+#: ../../source/logspreferences.rst:198
+msgid "RECEIVE\\_ORDER: an :ref:`order was received<receiving-orders-label>`"
+msgstr ""
+"RECEIVE\\_ORDER : une :ref:`commande a été réceptionnée<receiving-orders-"
+"label>`"
+
+#: ../../source/logspreferences.rst:200
+msgid "REOPEN\\_BASKET: a closed basket was reopened"
+msgstr "REOPEN\\_BASKET : un panier fermé a été ré-ouvert"
+
+#: ../../source/logspreferences.rst:202
+msgid "UPDATE\\_INVOICE\\_ADJUSTMENT: an adjustment to an invoice was edited"
+msgstr ""
+"UPDATE\\_INVOICE\\_ADJUSTMENT : un ajustement à une facture a été modifié"
+
+#: ../../source/logspreferences.rst:207
+msgid "AuthFailureLog"
+msgstr "AuthFailureLog"
+
+#: ../../source/logspreferences.rst:209
+msgid "Asks: \\_\\_\\_ authentication failures."
+msgstr "Action : \\_\\_\\_ les échecs d'authentification."
+
+#: ../../source/logspreferences.rst:221
+msgid ""
+"This system preference controls whether or not Koha should log when a patron "
+"fails to successfully authenticate on the OPAC (or a staff member in the "
+"staff interface)."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace ou non des échecs à "
+"l'authentification à l'OPAC par un adhérent (ou à l'interface "
+"professionnelle, pour un professionnel)."
+
+#: ../../source/logspreferences.rst:229 ../../source/logspreferences.rst:292
+msgid "The module is 'AUTH'"
+msgstr "Le module est 'AUTH'"
+
+#: ../../source/logspreferences.rst:231
+msgid "The action is 'FAILURE'"
+msgstr "L'action est 'FAILURE'"
+
+#: ../../source/logspreferences.rst:236
+msgid "AuthoritiesLog"
+msgstr "AuthoritiesLog"
+
+#: ../../source/logspreferences.rst:238
+msgid "Asks: \\_\\_\\_ changes to authority records."
+msgstr "Action : \\_\\_\\_ les modifications des notices autorités."
+
+#: ../../source/logspreferences.rst:240 ../../source/logspreferences.rst:303
+#: ../../source/logspreferences.rst:351 ../../source/logspreferences.rst:392
+#: ../../source/logspreferences.rst:449 ../../source/logspreferences.rst:563
+#: ../../source/logspreferences.rst:662 ../../source/logspreferences.rst:760
+#: ../../source/logspreferences.rst:788
+msgid "Default: Log"
+msgstr "Par défaut : Journaliser"
+
+#: ../../source/logspreferences.rst:250
+msgid ""
+"This system preference controls whether or not Koha should log when an :ref:"
+"`authority record<authorities-label>` is created, modified or deleted."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve une trace quand une :ref:"
+"`notice autorité<authorities-label>` est créée, modifiée ou supprimée."
+
+#: ../../source/logspreferences.rst:257
+msgid "The module is 'AUTHORITIES'."
+msgstr "Le module est 'AUTHORITIES'."
+
+#: ../../source/logspreferences.rst:261
+msgid "ADD: authority record was created"
+msgstr "ADD : une notice autorité a été créée"
+
+#: ../../source/logspreferences.rst:263
+msgid "DELETE: authority record was deleted"
+msgstr "DELETE : une notice autorité a été supprimée"
+
+#: ../../source/logspreferences.rst:265
+msgid "MODIFY: authority record was modified"
+msgstr "MODIFY : une notice autorité a été modifiée"
+
+#: ../../source/logspreferences.rst:270
+msgid "AuthSuccessLog"
+msgstr "AuthSuccessLog"
+
+#: ../../source/logspreferences.rst:272
+msgid "Asks: \\_\\_\\_ successful authentications."
+msgstr "Action : \\_\\_\\_ les authentifications réussies."
+
+#: ../../source/logspreferences.rst:284
+msgid ""
+"This system preference controls whether or not Koha should log when a patron "
+"successfully authenticates on the OPAC (or a staff member in the staff "
+"interface)"
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace ou non des "
+"authentifications réussies à l'OPAC par un adhérent (ou à l'interface "
+"professionnelle, pour un professionnel)."
+
+#: ../../source/logspreferences.rst:294
+msgid "The action is 'SUCCESS'"
+msgstr "L'action est 'SUCCESS'"
+
+#: ../../source/logspreferences.rst:299
+msgid "BorrowersLog"
+msgstr "BorrowersLog"
+
+#: ../../source/logspreferences.rst:301
+msgid "Asks: \\_\\_\\_ changes to patron records."
+msgstr "Action : \\_\\_\\_ les modifications des adhérents."
+
+#: ../../source/logspreferences.rst:313
+msgid ""
+"This system preference controls whether or not Koha should log when a "
+"patron's account is edited."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace ou non les "
+"modifications du compte d'un adhérent."
+
+#: ../../source/logspreferences.rst:320
+msgid "The module is 'MEMBERS'."
+msgstr "Le module est 'MEMBERS'."
+
+#: ../../source/logspreferences.rst:324
+msgid ""
+"ADDCIRCMESSAGE: an internal message or OPAC message was added to the "
+"patron's account"
+msgstr ""
+"ADDCIRCMESSAGE : une note interne ou un message à l'OPAC a été ajouté au "
+"compte de l'adhérent"
+
+#: ../../source/logspreferences.rst:327
+msgid "CHANGE PASS: a patron's password was changed"
+msgstr "CHANGE PASS : le mot de passe d'un adhérent a été modifié"
+
+#: ../../source/logspreferences.rst:329
+msgid "CREATE: a :ref:`new patron was added<add-a-new-patron-label>`"
+msgstr "CREATE : un :ref:`nouvel adhérent a été créé<add-a-new-patron-label>`"
+
+#: ../../source/logspreferences.rst:331
+msgid "DELCIRCMESSAGE: an internal message or OPAC message was deleted"
+msgstr ""
+"DELCIRCMESSAGE : une note interne ou un message à l'OPAC a été supprimé"
+
+#: ../../source/logspreferences.rst:333
+msgid ""
+"DELETE: a :ref:`patron's account was deleted<delete-patron-account-label>`"
+msgstr ""
+"DELETE : le :ref:`compte d'un adhérent a été supprimé<delete-patron-account-"
+"label>`"
+
+#: ../../source/logspreferences.rst:335
+msgid "MODIFY: a :ref:`patron's account was edited<editing-patrons-label>`"
+msgstr ""
+"MODIFY : le :ref:`compte d'un adhérent a été modifié<editing-patrons-label>`"
+
+#: ../../source/logspreferences.rst:337
+msgid ""
+"RENEW: a :ref:`patron's membership was renewed<renew-patron-account-label>`"
+msgstr ""
+"RENEW : :ref:`l'adhésion d'un adhérent a été renouvelée<renew-patron-account-"
+"label>`"
+
+#: ../../source/logspreferences.rst:341
+msgid ""
+"Enabling this system preference allows the tracking of cardnumber changes "
+"for patrons."
+msgstr ""
+"Activer cette préférence système permet de conserver trace des modifications "
+"de numéros de carte des adhérents."
+
+#: ../../source/logspreferences.rst:347
+msgid "CataloguingLog"
+msgstr "CataloguingLog"
+
+#: ../../source/logspreferences.rst:349
+msgid "Asks: \\_\\_\\_ any changes to bibliographic or item records."
+msgstr ""
+"Action : \\_\\_\\_ les modifications des notices bibliographiques et des "
+"exemplaires."
+
+#: ../../source/logspreferences.rst:361
+msgid ""
+"This system preference controls whether or not Koha should log when a "
+"bibliographic record or an item is created, modified or deleted."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace ou non de la "
+"création, modification ou suppression d'une notice bibliographique ou "
+"exemplaire."
+
+#: ../../source/logspreferences.rst:368
+msgid "The module is 'CATALOGUING'."
+msgstr "Le module est 'CATALOGUING'."
+
+#: ../../source/logspreferences.rst:372
+msgid "ADD: bibliographic record or item was created"
+msgstr "ADD : une notice bibliographique ou exemplaire a été créée"
+
+#: ../../source/logspreferences.rst:374
+msgid "DELETE: bibliographic record or item was deleted"
+msgstr "DELETE : une notice bibliographique ou exemplaire a été supprimée"
+
+#: ../../source/logspreferences.rst:376
+msgid ""
+"MODIFY: bibliographic record or item was modified, or a cover image was "
+"added to the record"
+msgstr ""
+"MODIFY : une notice bibliographique ou exemplaire a été modifiée, ou une "
+"image de couverture a été ajoutée à la notice"
+
+#: ../../source/logspreferences.rst:381
+msgid ""
+"Since this occurs whenever a title is catalogued or edited, and the whole "
+"record is saved in the action\\_logs table, it can be very resource "
+"intensive, thus slowing down your system or taking a lot of space."
+msgstr ""
+"Comme ça se produit à chaque fois qu'un document est catalogué ou modifié, "
+"et comme la notice entière est sauvegardée dans la table action\\_logs, cela "
+"peut consommer beaucoup de ressources et ralentir votre système."
+
+#: ../../source/logspreferences.rst:388
+msgid "ClaimsLog"
+msgstr "ClaimsLog"
+
+#: ../../source/logspreferences.rst:390
+msgid ""
+"Asks: \\_\\_\\ when an acquisitions claim or a serials claim notice is sent."
+msgstr ""
+"Action : \\_\\_\\_ les envois de réclamation d'une commande ou de périodique."
+
+#: ../../source/logspreferences.rst:402
+msgid ""
+"This system preference controls whether or not Koha should log when a notice "
+"is sent for a :ref:`late order<claims-and-late-orders-label>` or a :ref:"
+"`late serial issue<claim-late-serials-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace ou non quand une "
+"notification est envoyée pour une :ref:`commande en retard<claims-and-late-"
+"orders-label>` ou un :ref:`fascicule en retard<claim-late-serials-label>`."
+
+#: ../../source/logspreferences.rst:410
+msgid "The module is 'CLAIMS'."
+msgstr "Le module est 'CLAIMS'."
+
+#: ../../source/logspreferences.rst:412
+msgid "The action is 'ACQUISITION CLAIM'."
+msgstr "L'action est 'ACQUISITION CLAIM'."
+
+#: ../../source/logspreferences.rst:417
+msgid "CronjobLog"
+msgstr "CronjobLog"
+
+#: ../../source/logspreferences.rst:419
+msgid "Asks: \\_\\_\\_ information from cron jobs."
+msgstr "Action : \\_\\_\\_ les informations en provenance des cron jobs."
+
+#: ../../source/logspreferences.rst:431
+msgid ""
+"This system preference controls whether or not Koha should log when a :ref:"
+"`cron job<cron-jobs-label>` is run."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace quand un :ref:`cron "
+"job<cron-jobs-label>` est exécuté."
+
+#: ../../source/logspreferences.rst:438
+msgid "The module is 'CRONJOBS'."
+msgstr "Le module est 'CRONJOBS'."
+
+#: ../../source/logspreferences.rst:440
+msgid "The action is 'Run'."
+msgstr "L'action est 'Run'."
+
+#: ../../source/logspreferences.rst:445
+msgid "FinesLog"
+msgstr "FinesLog"
+
+#: ../../source/logspreferences.rst:447
+msgid "Asks: \\_\\_\\_ when fines are charged, paid or forgiven."
+msgstr ""
+"Action : \\_\\_\\_ les amendes sont ajoutées, payées ou font l'objet d'une "
+"remise."
+
+#: ../../source/logspreferences.rst:459
+msgid ""
+"This system preference controls whether or not Koha should log actions done "
+"on :ref:`charges<fines-label>` in patron's accounts."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace des actions "
+"effectuées sur les :ref:`amendes<fines-label>` dans les comptes des "
+"adhérents."
+
+#: ../../source/logspreferences.rst:466
+msgid "The module is 'FINES'."
+msgstr "Le module est 'FINES'."
+
+#: ../../source/logspreferences.rst:470
+msgid ""
+"CREATE: a charge was added to a patron's account (manually or automatically)"
+msgstr ""
+"CREATE : des frais ont été ajoutés sur le compte de l'adhérent (manuellement "
+"ou automatiquement)"
+
+#: ../../source/logspreferences.rst:473
+msgid "MODIFY: a charge was modified (forgiven)"
+msgstr "MODIFY : des frais ont été modifiés (remise)"
+
+#: ../../source/logspreferences.rst:475
+msgid ""
+"UPDATE: a charge was updated (only in the case of fines that are still "
+"accruing)"
+msgstr ""
+"UPDATE : des frais ont été mis à jour (seulement dans le cas d'amendes qui "
+"s'accroissent encore)"
+
+#: ../../source/logspreferences.rst:478
+msgid "VOID: a :ref:`payment was voided<void-payments-label>`"
+msgstr "VOID : un :ref:`paiement a été annulé<void-payments-label>`"
+
+#: ../../source/logspreferences.rst:483
+msgid "HoldsLog"
+msgstr "HoldsLog"
+
+#: ../../source/logspreferences.rst:485
+msgid ""
+"Asks: \\_\\_\\_ any actions on holds (create, cancel, suspend, resume, etc.)."
+msgstr ""
+"Action : \\_\\_\\_ n'importe quelle action sur les réservations (créer, "
+"annuler, suspendre, reprendre, etc)."
+
+#: ../../source/logspreferences.rst:497
+msgid ""
+"This system preference controls whether or not Koha should log actions done "
+"on :ref:`holds<holds-circulation-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace des actions "
+"effectuées sur les :ref:`réservations<holds-circulation-label>`."
+
+#: ../../source/logspreferences.rst:504
+msgid "The module is 'HOLDS'."
+msgstr "Le module est 'HOLDS'."
+
+#: ../../source/logspreferences.rst:508
+msgid "CANCEL: a hold was cancelled"
+msgstr "CANCEL : une réservation a été annulée"
+
+#: ../../source/logspreferences.rst:510
+msgid "CREATE: a hold was placed"
+msgstr "CREATE : une réservation a été créée"
+
+#: ../../source/logspreferences.rst:512
+msgid ""
+"DELETE: a hold was deleted, an item on hold was checked out by the patron"
+msgstr ""
+"DELETE : une réservation a été supprimée, un document réservé a été emprunté "
+"par l'adhérent"
+
+#: ../../source/logspreferences.rst:515
+msgid ""
+"FILL: a hold was :ref:`confirmed and put aside to await pickup<receiving-"
+"holds-label>`"
+msgstr ""
+"FILL : une réservation a été :ref:`confirmée et mise de côté en attendant sa "
+"récupération<receiving-holds-label>`"
+
+#: ../../source/logspreferences.rst:517
+msgid ""
+"MODIFY: a hold was modified (the priority was changed, the expiration date "
+"changed, etc.)"
+msgstr ""
+"MODIFY : une réservation a été modifiée (la priorité a changé, sa date "
+"d'expiration a été modifiée, etc.)"
+
+#: ../../source/logspreferences.rst:520
+msgid "RESUME: a suspended hold was resumed"
+msgstr "RESUME : une réservation suspendue a vu cette suspension levée"
+
+#: ../../source/logspreferences.rst:522
+msgid "SUSPEND: a hold was suspended"
+msgstr "SUSPEND : une réservation a été suspendue"
+
+#: ../../source/logspreferences.rst:527
+msgid "IllLog"
+msgstr "IllLog"
+
+#: ../../source/logspreferences.rst:529
+msgid "Asks: \\_\\_\\_ when changes to ILL requests take place."
+msgstr ""
+"Action : \\_\\_\\_ les modifications aux demandes de prêt entre "
+"bibliothèques."
+
+#: ../../source/logspreferences.rst:541
+msgid ""
+"This system preference controls whether or not Koha should log changes on :"
+"ref:`ILL requests<ill-requests-label>`"
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace des changements "
+"dans les :ref:`demandes ILL<ill-requests-label>`"
+
+#: ../../source/logspreferences.rst:548
+msgid "The module is 'ILL'."
+msgstr "Le module est 'ILL'."
+
+#: ../../source/logspreferences.rst:552
+msgid ""
+"PATRON\\_NOTICE: a notice was sent to a patron regarding their ILL request"
+msgstr ""
+"PATRON\\_NOTICE : une notification a été envoyée à l'adhérent concernant sa "
+"demande de PEB"
+
+#: ../../source/logspreferences.rst:554
+msgid "STATUS\\_CHANGE: the status of an ILL request was modified"
+msgstr "STATUS\\_CHANGE : le statut d'une demande de PEB a été modifié"
+
+#: ../../source/logspreferences.rst:559
+msgid "IssueLog"
+msgstr "IssueLog"
+
+#: ../../source/logspreferences.rst:561
+msgid "Asks: \\_\\_\\_ when items are checked out."
+msgstr "Action : \\_\\_\\_ les prêts."
+
+#: ../../source/logspreferences.rst:573
+msgid ""
+"This system preference controls whether or not Koha should log when :ref:`an "
+"item is checked out<check-out-(issuing)-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace quand :ref:`un "
+"exemplaire est prêté<check-out-(issuing)-label>`."
+
+#: ../../source/logspreferences.rst:580 ../../source/logspreferences.rst:715
+#: ../../source/logspreferences.rst:777
+msgid "The module is 'CIRCULATION'."
+msgstr "Le module est 'CIRCULATION'."
+
+#: ../../source/logspreferences.rst:582
+msgid "The action is 'ISSUE'."
+msgstr "L'action est 'ISSUE'."
+
+#: ../../source/logspreferences.rst:587
+msgid "NewsLog"
+msgstr "NewsLog"
+
+#: ../../source/logspreferences.rst:589
+msgid ""
+"Asks: \\_\\_\\_ changes to news entries and other contents managed in the "
+"news tool."
+msgstr ""
+"Action : \\_\\_\\_ les modifications des annonces et autres contenus gérés "
+"dans l'outil Annonces."
+
+#: ../../source/logspreferences.rst:602
+msgid ""
+"This system preference controls whether or not Koha should log when a :ref:"
+"`news item<news-label>` or :ref:`HTML customization<html-customizations-"
+"label>` is created, modified or deleted."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace quand un :ref:"
+"`article de nouveautés<news-label>` or :ref:`HTML customization<html-"
+"customizations-label>` est créé, modifié ou supprimé."
+
+#: ../../source/logspreferences.rst:611
+msgid "The module is 'NEWS'."
+msgstr "Le module est 'NEWS'."
+
+#: ../../source/logspreferences.rst:615
+msgid "ADD: a new news item or HTML customization was created"
+msgstr "ADD : une nouvelle annonce ou personnalisation HTML a été créée"
+
+#: ../../source/logspreferences.rst:617
+msgid "DELETE: a news item or HTML customization was deleted"
+msgstr "DELETE : une annonce ou personnalisation HTML a été supprimée"
+
+#: ../../source/logspreferences.rst:619
+msgid "MODIFY: a news item or HTML customization was edited"
+msgstr "MODIFY : une annonce ou personnalisation HTML a été modifiée"
+
+#: ../../source/logspreferences.rst:624
+msgid "NoticesLog"
+msgstr "NoticesLog"
+
+#: ../../source/logspreferences.rst:626
+msgid "Asks: \\_\\_\\_ changes to notice templates."
+msgstr "Action : \\_\\_\\_ les modifications des modèles de message."
+
+#: ../../source/logspreferences.rst:638
+msgid ""
+"This system preference controls whether or not Koha should log changes to :"
+"ref:`notice or slip templates<notices-and-slips-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace des changements "
+"dans les :ref:`modèles de notifications et tickets<notices-and-slips-label>`."
+
+#: ../../source/logspreferences.rst:645
+msgid "The module is 'NOTICES'."
+msgstr "Le module est 'NOTICES'."
+
+#: ../../source/logspreferences.rst:649
+msgid ""
+"CREATE: a :ref:`new notice or slip template was created<adding-notices-and-"
+"slips-label>`"
+msgstr ""
+"CREATE : un :ref:`nouveau modèle de ticket ou modification a été créé<adding-"
+"notices-and-slips-label>`"
+
+#: ../../source/logspreferences.rst:651
+msgid "DELETE: a notice or slip template was deleted"
+msgstr "DELETE : un modèle de ticket ou modification a été supprimé"
+
+#: ../../source/logspreferences.rst:653
+msgid "MODIFY: a notice or slip template was edited"
+msgstr "MODIFY : un modèle de ticket ou modification a été modifié"
+
+#: ../../source/logspreferences.rst:658
+msgid "RecallsLog"
+msgstr "RecallsLog"
+
+#: ../../source/logspreferences.rst:660
+#, fuzzy
+msgid ""
+"Asks: \\_\\_\\_ any actions on recalls (create, cancel, expire, fulfill)."
+msgstr ""
+"Action : \\_\\_\\_ n'importe quelle action sur les réservations (créer, "
+"annuler, suspendre, reprendre, etc)."
+
+#: ../../source/logspreferences.rst:672
+msgid ""
+"This system preference controls whether or not Koha should log actions "
+"related to recalls."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace ou non les actions "
+"liées aux rappels."
+
+#: ../../source/logspreferences.rst:679
+msgid "The module is 'RECALLS'."
+msgstr "Le module est 'RECALLS'."
+
+#: ../../source/logspreferences.rst:683
+msgid "CANCEL: a recall was cancelled"
+msgstr "CANCEL : le rappel a été annulé"
+
+#: ../../source/logspreferences.rst:685
+msgid "EXPIRE: a recall expired"
+msgstr "EXPIRE : le rappel a expiré"
+
+#: ../../source/logspreferences.rst:687
+#, fuzzy
+msgid "FILL: a recall was filled (confirmed and set aside to wait for pickup)"
+msgstr ""
+"FULFILL : le rappel a été satisfait (confirmé et mis de côté pour retrait)"
+
+#: ../../source/logspreferences.rst:689
+msgid "OVERDUE: the status of a recall was set to 'overdue'"
+msgstr "OVERDUE : le statut du rappel est passé à 'en retard'"
+
+#: ../../source/logspreferences.rst:694
+msgid "RenewalLog"
+msgstr "RenewalLog"
+
+#: ../../source/logspreferences.rst:696
+msgid "Asks: \\_\\_\\_ when items are renewed."
+msgstr "Action : \\_\\_\\_ les renouvellements de prêts."
+
+#: ../../source/logspreferences.rst:698
+msgid "Default:  Don't log"
+msgstr "Par défaut : Ne pas journaliser"
+
+#: ../../source/logspreferences.rst:708
+msgid ""
+"This system preference controls whether or not Koha should log when a :ref:"
+"`checkout is renewed<renewing-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace quand un :ref:`prêt "
+"est renouvelé<renewing-label>`."
+
+#: ../../source/logspreferences.rst:717
+msgid "The action is 'RENEWAL'"
+msgstr "L'action est 'RENEWAL'"
+
+#: ../../source/logspreferences.rst:722
+msgid "ReportsLog"
+msgstr "ReportsLog"
+
+#: ../../source/logspreferences.rst:724
+msgid "Asks: \\_\\_\\_ when reports are added, deleted or changed."
+msgstr ""
+"Action : \\_\\_\\_ les ajouts, suppressions ou modifications de rapports."
+
+#: ../../source/logspreferences.rst:736
+msgid ""
+"This system preference controls whether or not Koha should log changes to :"
+"ref:`reports<reports-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace des changements "
+"dans les :ref:`rapports<reports-label>`."
+
+#: ../../source/logspreferences.rst:743
+msgid "The module is 'REPORTS'."
+msgstr "Le module est 'REPORTS'."
+
+#: ../../source/logspreferences.rst:747
+msgid "ADD: a new report was created"
+msgstr "ADD : un nouveau rapport a été créé"
+
+#: ../../source/logspreferences.rst:749
+msgid "DELETE: a report was deleted"
+msgstr "DELETE : un rapport a été supprimé"
+
+#: ../../source/logspreferences.rst:751
+msgid "MODIFY: a report was edited"
+msgstr "MODIFY : un rapport a été modifié"
+
+#: ../../source/logspreferences.rst:756
+msgid "ReturnLog"
+msgstr "ReturnLog"
+
+#: ../../source/logspreferences.rst:758
+msgid "Asks: \\_\\_\\_ when items are checked in."
+msgstr "Action : \\_\\_\\_ les retours."
+
+#: ../../source/logspreferences.rst:770
+msgid ""
+"This system preference controls whether or not Koha should log when an :ref:"
+"`item is checked in<check-in-(returning)-label>`"
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace quand un :ref:"
+"`exemplaire est retourné<check-in-(returning)-label>`"
+
+#: ../../source/logspreferences.rst:779
+msgid "The action is 'RETURN'"
+msgstr "L'action est 'RETURN'"
+
+#: ../../source/logspreferences.rst:784
+msgid "SubscriptionLog"
+msgstr "SubscriptionLog"
+
+#: ../../source/logspreferences.rst:786
+msgid "Asks: \\_\\_\\_ when serials are added, deleted or changed."
+msgstr ""
+"Action : \\_\\_\\_ les ajouts, suppressions et modifications de périodiques."
+
+#: ../../source/logspreferences.rst:798
+msgid ""
+"This system preference controls whether or not Koha should log changes to :"
+"ref:`serial subscriptions<serials-label>`."
+msgstr ""
+"Cette préférence système contrôle si Koha conserve trace des changements "
+"dans les :ref:`abonnements de périodiques<serials-label>`."
+
+#: ../../source/logspreferences.rst:805
+msgid "The module is 'SERIAL'."
+msgstr "Le module est 'SERIAL'."
+
+#: ../../source/logspreferences.rst:809
+msgid ""
+"ADD: a new :ref:`serial subscription was created<add-a-subscription-label>`"
+msgstr ""
+"ADD : un nouvel :ref:`abonnement à un périodique a été créé<add-a-"
+"subscription-label>`"
+
+#: ../../source/logspreferences.rst:811
+msgid "DELETE: a serial subscription was deleted"
+msgstr "DELETE : un abonnement à un périodique a été supprimé"
+
+#: ../../source/logspreferences.rst:813
+msgid ""
+"MODIFY: a :ref:`serial subscription was edited<edit-subscription-label>`"
+msgstr ""
+"MODIFY : un :ref:`abonnement à un périodique a été modifié<edit-subscription-"
+"label>`"
+
+#: ../../source/logspreferences.rst:815
+msgid "RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`"
+msgstr ""
+"RENEW : un :ref:`abonnement à un périodique a été renouvelé<renewing-serials-"
+"label>`"
+
+#~ msgid "**Note**"
+#~ msgstr "**Note**"
+
+#~ msgid "**Important**"
+#~ msgstr "**Important**"
+
+#~ msgid "LetterLog"
+#~ msgstr "LetterLog"
+
+#~ msgid ""
+#~ "This log tracks all notices that go to patrons including the overdue "
+#~ "notices."
+#~ msgstr ""
+#~ "Ce log enregistre toutes les notifications envoyées aux adhérents, y "
+#~ "compris les avis de retard."
+
+#~ msgid "Asks: \\_\\_\\_ when items are returned."
+#~ msgstr "Action : \\_\\_\\_ les retours."

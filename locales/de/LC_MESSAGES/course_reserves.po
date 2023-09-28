@@ -1,21 +1,27 @@
 # Compendium of de.
 msgid ""
 msgstr ""
-"Project-Id-Version: compendium-de\n"
+"Project-Id-Version: Koha Manual 22.11\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:49-0300\n"
-"Language-Team: Koha Translation Team \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2023-07-27 18:01+0000\n"
+"Last-Translator: Katrin Fischer <katrin.fischer@bsz-bw.de>\n"
+"Language-Team: Koha Translation Team\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-
-#: ../../source/course_reserves.rst:4
-msgid "Course Reserves"
-msgstr "Semesterapparate"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Pootle 2.8\n"
+"X-POOTLE-MTIME: 1690480863.250720\n"
+"X-Pootle-Path: /de/manual22.11/course_reserves.po\n"
+"X-Pootle-Revision: 1\n"
 
 #: ../../source/course_reserves.rst:6
+msgid "Course reserves"
+msgstr "Semesterapparate"
+
+#: ../../source/course_reserves.rst:8
 msgid ""
 "The course reserves module in Koha allows you to temporarily move items to "
 "'reserve' and assign different circulation rules to these items while they "
@@ -25,25 +31,26 @@ msgstr ""
 "in einen Semesterapparat zu stellen und mit anderen Ausleihkonditionen zu "
 "verknüpfen, während Sie für den Kurs verwendet werden."
 
-#: ../../source/course_reserves.rst:13
-msgid "Course Reserves Setup"
-msgstr "Setup Semesterapparate"
-
 #: ../../source/course_reserves.rst:15
-msgid "Before using Course Reserves you will need to do some set up."
-msgstr ""
-"Bevor Sie das Modul für die Verwaltung von Semesterapparaten verwenen "
-"können, müssen Sie dieses zunächst konfigurieren."
+msgid "Course reserves setup"
+msgstr "Konfiguration der Semesterapparate"
 
 #: ../../source/course_reserves.rst:17
+msgid "Before using course reserves you will need to do some set up."
+msgstr ""
+"Bevor Sie das Modul für die Verwaltung von Semesterapparaten verwenden "
+"können, müssen Sie dieses zunächst konfigurieren."
+
+#: ../../source/course_reserves.rst:19
 msgid ""
 "First you will need to enable course reserves by setting the :ref:"
-"`UseCourseReserves` preference to 'Use'."
+"`UseCourseReserves <UseCourseReserves-label>` preference to 'Use'."
 msgstr ""
 "Als erstes müssen Sie das Modul für die Verwaltung von Semesterapparaten "
-"über den Systemparameter :ref:`UseCourseReserves` aktivieren."
+"über den Systemparameter ref:`UseCourseReserves <UseCourseReserves-label>` "
+"aktivieren."
 
-#: ../../source/course_reserves.rst:20
+#: ../../source/course_reserves.rst:22
 msgid ""
 "Next you will need to have all of your course instructors :ref:`added as "
 "patrons <add-a-new-patron-label>`."
@@ -51,48 +58,47 @@ msgstr ""
 "Als nächstes müssen Sie alle Ihre Dozenten als Benutzer anlegen: :ref:`added "
 "as patrons <add-a-new-patron-label>`."
 
-#: ../../source/course_reserves.rst:23
-#, fuzzy
+#: ../../source/course_reserves.rst:25
 msgid ""
 "Next you will want to add a couple of new :ref:`authorized values <add-new-"
 "authorized-value-label>` for Departments and Terms."
 msgstr ""
-"Als nächstes sollten Sie einige neue normierte Werte für Abteilungen und "
-"Semester anlegen."
+"Als nächstes sollten Sie einige neue :ref:`normierte Werte <add-new-"
+"authorized-value-label>` für Abteilungen und Semester anlegen."
 
-#: ../../source/course_reserves.rst:26
-#, fuzzy
+#: ../../source/course_reserves.rst:28
 msgid ""
 "You may also want to create new :ref:`item types <adding-item-types-label>`, "
 "`collection codes <#ccode>`__ and/or `shelving locations <#shelvelocvals>`__ "
 "to make it clear that the items are on reserve to your patrons. You will "
-"also want to be sure to confirm that your :ref:`circulation and fine rules "
-"<circulation-and-fine-rules-label>` are right for your new item types "
+"also want to be sure to confirm that your :ref:`circulation and fines rules "
+"<circulation-and-fines-rules-label>` are right for your new item types "
 "(whether they be hourly or daily loans)."
 msgstr ""
-"Sie können neue Medientypen, Sammlungen und Standorte verwenden, um Ihren "
-"Benutzern zu zeigen, dass die Exemplare in einem Semesterapparat stehen. Sie "
-"können außerdem neue Ausleihkonditionen für diese Medientypen definieren."
-
-#: ../../source/course_reserves.rst:36
-#, fuzzy
-msgid "Adding Courses"
-msgstr "Exemplare katalogisieren"
+"Sie können auch neue :ref:`Medientypen <adding-item-types-label>`, "
+"`Sammlungen <#ccode>`__ und/oder `Standorte <#shelvelocvals>`__ verwenden, "
+"um Ihren Benutzern zu zeigen, dass die Exemplare in einem Semesterapparat "
+"stehen. Sie können außerdem neue :ref:`Ausleihkonditionen <circulation-and-"
+"fines-rules-label>` für diese Medientypen definieren (ob es sich zum "
+"Beispiel um stündliche, oder tägliche Ausleihen handelt)."
 
 #: ../../source/course_reserves.rst:38
+msgid "Adding courses"
+msgstr "Semesterapparate anlegen"
+
+#: ../../source/course_reserves.rst:40
 msgid ""
-"Once you have completed your set up for Course Reserves you can start "
+"Once you have completed your set up for course reserves you can start "
 "creating courses and adding titles to the reserve list."
 msgstr ""
-"Sobald Sie die Konfiguration des Moduls beended haben, können Sie beginnen "
-"Kurse anzulegen."
-
-#: ../../source/course_reserves.rst:41
-#, fuzzy
-msgid "|image726|"
-msgstr "|image426|"
+"Sobald Sie die Konfiguration des Moduls beendet haben, können Sie beginnen "
+"Kurse/Semesterapparate anzulegen und diesen Titel hinzuzufügen."
 
 #: ../../source/course_reserves.rst:43
+msgid "|image726|"
+msgstr "|image726|"
+
+#: ../../source/course_reserves.rst:45
 msgid ""
 "From the main course reserves page you can add a new course by clicking the "
 "'New course' button at the top left."
@@ -100,30 +106,28 @@ msgstr ""
 "Von der Startseite des Moduls für Semesterapparate können Sie einen neuen "
 "Kurs über die Schaltfläche 'Neuer Kurs' anlegen."
 
-#: ../../source/course_reserves.rst:46
-#, fuzzy
-msgid "|image727|"
-msgstr "|image427|"
-
 #: ../../source/course_reserves.rst:48
+msgid "|newcourse|"
+msgstr "|newcourse|"
+
+#: ../../source/course_reserves.rst:50
 msgid ""
-"Your new course will need a Department, Number and Name at the bare minimum. "
+"Your new course will need a department, number and name at the bare minimum. "
 "You can also add in additional details like course section number and term. "
 "To link an instructor to this course simply start typing their name and Koha "
 "will search your patron database to find you the right person."
 msgstr ""
-"Jeder Kurs benötigt mindestens eine Abteilung, eine Nummer und eien Namen. "
+"Jeder Kurs benötigt mindestens eine Abteilung, eine Nummer und einen Namen. "
 "Sie können weitere Details, wie eine Abschnittsnummer und das Semester "
 "angeben. Um einen Dozenten in den Kurs einzutragen, können Sie einfach den "
 "Namen eingeben und Koha wird die Datenbank nach dem richtigen Benutzer "
 "durchsuchen."
 
-#: ../../source/course_reserves.rst:54
-#, fuzzy
-msgid "|image728|"
-msgstr "|image428|"
-
 #: ../../source/course_reserves.rst:56
+msgid "|instructorsearch|"
+msgstr "|instructorsearch|"
+
+#: ../../source/course_reserves.rst:58
 msgid ""
 "Once the instructor you want appears just click their name and they will be "
 "added. You can repeat this for all instructors on this course. Each "
@@ -135,20 +139,19 @@ msgstr ""
 "wiederholen. Jeder Dozent wird über der Suchmaske angezeigt und kann über "
 "'Löschen' rechts neben dem Namen entfernt werden."
 
-#: ../../source/course_reserves.rst:61
-#, fuzzy
-msgid "|image729|"
-msgstr "|image429|"
-
 #: ../../source/course_reserves.rst:63
+msgid "|instructorremove|"
+msgstr "|instructorremove|"
+
+#: ../../source/course_reserves.rst:65
 msgid ""
 "If you would like your course to show publicly you'll want to be sure to "
 "check the 'Enabled?' box before saving your new course."
 msgstr ""
 "Wenn Sie möchten, dass der Kurs im OPAC angezeigt wird, müssen Sie darauf "
-"achten, dass  'Aktiviert?' angehakt ist, bevor Sie den Kurs speichern."
+"achten, dass 'Aktiviert?' angehakt ist, bevor Sie den Kurs speichern."
 
-#: ../../source/course_reserves.rst:66
+#: ../../source/course_reserves.rst:68
 msgid ""
 "Once your course is saved it will show on the main course reserves page and "
 "be searchable by any field in the course."
@@ -156,17 +159,30 @@ msgstr ""
 "Nachdem der Kurs gespeichert wurde, wird er auf der Startseite des Moduls "
 "angezeigt und kann gesucht werden."
 
-#: ../../source/course_reserves.rst:69
-#, fuzzy
+#: ../../source/course_reserves.rst:71 ../../source/course_reserves.rst:87
 msgid "|image730|"
-msgstr "|image430|"
+msgstr "|image730|"
 
-#: ../../source/course_reserves.rst:74
-#, fuzzy
-msgid "Adding Reserve Materials"
-msgstr "Gemischte Materialien"
+#: ../../source/course_reserves.rst:73 ../../source/course_reserves.rst:111
+#: ../../source/course_reserves.rst:140 ../../source/course_reserves.rst:152
+msgid "**Note**"
+msgstr "**Hinweis**"
 
-#: ../../source/course_reserves.rst:76
+#: ../../source/course_reserves.rst:75
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: courses page, course_reserves_table)."
+msgstr ""
+"Sie können die Spalten dieser Tabelle über die ref:`Tabellenkonfiguration "
+"<column-settings-label>` im Administrationsmodul anpassen (Tabellen-ID: "
+"course_reserves_table)."
+
+#: ../../source/course_reserves.rst:82
+msgid "Adding reserve materials"
+msgstr "Kursmaterialien hinzufügen"
+
+#: ../../source/course_reserves.rst:84
 msgid ""
 "Before adding reserve materials you will need at least one course to add "
 "them to. To add materials visit the Course Reserves module."
@@ -174,23 +190,17 @@ msgstr ""
 "Um Exemplare in einen Semesterapparat zu stellen, muss zunächst der Kurs "
 "angelegt werden. Dies erfolgt über das Modul für die Semesterapparate."
 
-#: ../../source/course_reserves.rst:79
-#, fuzzy
-msgid "|image731|"
-msgstr "|image431|"
-
-#: ../../source/course_reserves.rst:81
+#: ../../source/course_reserves.rst:89
 msgid "Click on the title of the course you would like to add materials to."
 msgstr ""
 "Klicken Sie auf den Titel des Semesterapparates zu dem Sie Exemplare "
 "hinzufügen möchten."
 
-#: ../../source/course_reserves.rst:83
-#, fuzzy
+#: ../../source/course_reserves.rst:91
 msgid "|image732|"
-msgstr "|image432|"
+msgstr "|image732|"
 
-#: ../../source/course_reserves.rst:85
+#: ../../source/course_reserves.rst:93
 msgid ""
 "At the top of the course description click the 'Add reserves' button to add "
 "titles to this reserve list. You will be asked to enter the barcode for the "
@@ -200,60 +210,139 @@ msgstr ""
 "Semesterapparat hinzuzufügen. Sie werden nach dem Barcode des Exemplars "
 "gefragt."
 
-#: ../../source/course_reserves.rst:89
-#, fuzzy
+#: ../../source/course_reserves.rst:97
 msgid "|image733|"
-msgstr "|image433|"
+msgstr "|image733|"
 
-#: ../../source/course_reserves.rst:91
-#, fuzzy
+#: ../../source/course_reserves.rst:99
+msgid ""
+"For each item, you can change the item type, collection code, shelving "
+"location or holding library. These changes will only apply while the course "
+"is active. When you deactivate the course, the items will go back to their "
+"original settings."
+msgstr ""
+"Sie können für jedes Exemplar den Medienty, die Sammlung, den Standort oder "
+"die aktuelle Bibliothek ändern. Diese Änderungen finden nur solange "
+"Anwendung, solange der Kurs aktiv ist. Wenn Sie den Kurs löschen, bekommt "
+"die Exemplare Ihre ehemalige Einstellung zurück."
+
+#: ../../source/course_reserves.rst:104
+msgid "|image1357|"
+msgstr "|image1357|"
+
+#: ../../source/course_reserves.rst:106
 msgid ""
 "After you are done scanning the barcodes to add to the course you can see "
 "them on the course page"
 msgstr ""
-"Wenn Sie alle Barcodes gescannt haben, können Sie diese auf der Kursseite "
-"sehen."
+"Wenn Sie die Barcodes eingescannt und dem Semesterapparat hinzugefügt haben, "
+"werden sie auf der Seite des Kurses angezeigt."
 
-#: ../../source/course_reserves.rst:94
-#, fuzzy
+#: ../../source/course_reserves.rst:109
 msgid "|image734|"
-msgstr "|image434|"
+msgstr "|image734|"
 
-#: ../../source/course_reserves.rst:99
-#, fuzzy
-msgid "Course Reserves in the OPAC"
-msgstr "Semesterapparate"
-
-#: ../../source/course_reserves.rst:101
+#: ../../source/course_reserves.rst:113
 msgid ""
-"Once you have enabled Course Reserves and added courses you will see a link "
-"to Course Reserves below your search box in the OPAC."
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: reserves page, course_reserves_table)."
 msgstr ""
+"Sie können die Spalten dieser Tabelle über die ref:`Tabellenkonfiguration "
+"<column-settings-label>` im Administrationsmodul anpassen (Tabellen-ID: "
+"course_reserves_table)."
 
-#: ../../source/course_reserves.rst:104
-#, fuzzy
+#: ../../source/course_reserves.rst:117
+msgid ""
+"You also have the possibility of adding several items at the same time. "
+"Click on 'Batch add reserves'."
+msgstr ""
+"Sie haben auch die Möglichkeit mehrere Exemplare gleichzeitig hinzuzufügen, "
+"indem Sie auf die Schaltfläche 'Mehrere Exemplare hinzufügen' klicken."
+
+#: ../../source/course_reserves.rst:120
+msgid "|image1358|"
+msgstr "|image1358|"
+
+#: ../../source/course_reserves.rst:122
+msgid ""
+"Scan the barcodes of the items you want to add to the reserve and change the "
+"item type, collection code, shelving location or holding library, if needed."
+msgstr ""
+"Scannen Sie die Barcodes der Exemplar, die Sie hinzufügen möchten ein und "
+"ändern Sie den Medientyp, die Sammlung, den Standort oder die aktuelle "
+"Bibliothek, wenn nötig."
+
+#: ../../source/course_reserves.rst:128
+msgid "Course reserves in the OPAC"
+msgstr "Semesterapparate im OPAC"
+
+#: ../../source/course_reserves.rst:130
+msgid ""
+"Once you have enabled course reserves and added courses you will see a link "
+"to course reserves below your search box in the OPAC."
+msgstr ""
+"Wenn Sie das Modul für die Semesterapparate aktiviert haben und Kurse "
+"angelegt haben, wird Ihnen im OPAC ein Link zu den Semesterapparaten "
+"unterhalb der Suchleiste angezeigt."
+
+#: ../../source/course_reserves.rst:133
 msgid "|image735|"
-msgstr "|image435|"
+msgstr "|image735|"
 
-#: ../../source/course_reserves.rst:106
+#: ../../source/course_reserves.rst:135
 msgid ""
 "Clicking that link will show you your list of enabled courses (if you have "
 "only one course you will just see the contents of that one course)."
 msgstr ""
+"Klicken Sie auf diesen Link, wird Ihnen eine Liste aller aktiven Kurse "
+"angezeigt (haben Sie nur einen Kurs angelegt, bekommen Sie nur den Inhalt "
+"dieses einen Kurses angezeigt)."
 
-#: ../../source/course_reserves.rst:109
-#, fuzzy
+#: ../../source/course_reserves.rst:138
 msgid "|image736|"
-msgstr "|image436|"
+msgstr "|image736|"
 
-#: ../../source/course_reserves.rst:111
+#: ../../source/course_reserves.rst:142
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: course_reserves_table)."
+msgstr ""
+"Sie können die Spalten dieser Tabelle über die ref:`Tabellenkonfiguration "
+"<column-settings-label>` im Administrationsmodul anpassen (Tabellen-ID: "
+"course_reserves_table)."
+
+#: ../../source/course_reserves.rst:146
 msgid ""
 "You can search course reserves by any field (course number, course name, "
 "instructor name, department) that is visible in the list of courses. "
 "Clicking a course name will show you the details and reserve items."
 msgstr ""
+"Die Semesterapparate sind durch jedes Feld (Kursnummer, Kursname, Dozent, "
+"Abteilung), welches in der Liste sichtbar ist, suchbar. Wenn Sie auf den "
+"Kursnamen klicken, werden Ihnen alle Details zum Kurs und die dazugehörigen "
+"Exemplare angezeigt."
 
-#: ../../source/course_reserves.rst:115
-#, fuzzy
+#: ../../source/course_reserves.rst:150
 msgid "|image737|"
-msgstr "|image437|"
+msgstr "|image737|"
+
+#: ../../source/course_reserves.rst:154
+msgid ""
+"You can customize the columns of this table in the :ref:`'Table "
+"settings'<column-settings-label>` section of the Administration module "
+"(table id: course-items-table)."
+msgstr ""
+"Sie können die Spalten dieser Tabelle über die ref:`Tabellenkonfiguration "
+"<column-settings-label>` im Administrationsmodul anpassen (Tabellen-ID: "
+"course-items-table)."
+
+#~ msgid "|image727|"
+#~ msgstr "|image727|"
+
+#~ msgid "|image728|"
+#~ msgstr "|image728|"
+
+#~ msgid "|image729|"
+#~ msgstr "|image729|"

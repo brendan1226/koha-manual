@@ -3,40 +3,40 @@ msgid ""
 msgstr ""
 "Project-Id-Version: compendium-cs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-05-15 19:31-0300\n"
-"PO-Revision-Date: 2018-05-15 19:48-0300\n"
+"POT-Creation-Date: 2021-05-25 17:20-0300\n"
+"PO-Revision-Date: 2021-05-25 20:24-0300\n"
 "Language-Team: Koha Translation Team \n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: application/x-publican; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../../source/apis_protocols.rst:4
+#: ../../source/apis_protocols.rst:6
 msgid "Other APIs and protocols"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:9
+#: ../../source/apis_protocols.rst:11
 msgid "SIP2"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:11
+#: ../../source/apis_protocols.rst:13
 msgid ""
 "SIP2 (Session Initiation Protocol) is a protocol for communication between "
 "devices."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:13
+#: ../../source/apis_protocols.rst:15
 msgid ""
 "In the context of Koha SIP2 is used for communication between Self Check "
 "(SC) machines i.e. self checkout machines, and the Automated Circulation "
 "System (also known as ACS which in this case is the server running Koha)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:15
+#: ../../source/apis_protocols.rst:17
 msgid "SIP2 communications consist of requests and responses."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:17
+#: ../../source/apis_protocols.rst:19
 msgid ""
 "The self checkout machines are ‘dumb’ and so they send requests to the Koha "
 "server which runs logic which determines a particular outcome which is sent "
@@ -44,19 +44,19 @@ msgid ""
 "then conveyed to the user."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:19
+#: ../../source/apis_protocols.rst:21
 msgid ""
 "Security notice regarding using SIP2 service: To ensure that your SIP2 "
 "traffic is secure as it passes over the internet you need to make sure that "
-"you are using a VPN or   stunnel."
+"you are using a VPN or stunnel."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:26
+#: ../../source/apis_protocols.rst:27
 #, fuzzy
 msgid "Setting up SIP2"
 msgstr "Nastavení "
 
-#: ../../source/apis_protocols.rst:28
+#: ../../source/apis_protocols.rst:29
 msgid ""
 "If you installed Koha using Debian packages then SIP2 setup is easy, simply "
 "follow these steps:"
@@ -68,7 +68,7 @@ msgid ""
 "sip <instancename>*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:35
+#: ../../source/apis_protocols.rst:34
 msgid ""
 "2. Now you need to configure the SIP2 settings, to do this you need to edit "
 "the SIPconfig.xml file which exists in the /etc/koha/sites/<instancename>/ "
@@ -76,29 +76,29 @@ msgid ""
 "passwords (to do so write ‘sudo’  at the start of your command)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:38
+#: ../../source/apis_protocols.rst:37
 msgid "e.g. *sudo vi /etc/koha/sites/<instancename>/SIPconfig.xml*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:41
+#: ../../source/apis_protocols.rst:40
 msgid ""
 "Important note: There are three areas of interest in the SIPconfig.xml file "
 "that you need to change. These are: service, account and institution."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:44
+#: ../../source/apis_protocols.rst:42
 #, fuzzy
 msgid "**Service**"
 msgstr "GetServices"
 
-#: ../../source/apis_protocols.rst:47
+#: ../../source/apis_protocols.rst:44
 msgid ""
 "2.1 Change the port value near the top of the SIPconfig.xml file (identified "
 "by the number 1 in the below screen shot), so it has the same IP address as "
 "set further down the SIPconfig.xml file identified by 2."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:49
+#: ../../source/apis_protocols.rst:46
 msgid ""
 "Make sure the two port values don’t have the same port number as you cannot "
 "have the same port being listened to by two different services. When "
@@ -106,24 +106,24 @@ msgid ""
 "1000) because all ports below 1000 require root permissions."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:51
+#: ../../source/apis_protocols.rst:48
 #, fuzzy
 msgid "|image1122|"
 msgstr "|image1152|"
 
-#: ../../source/apis_protocols.rst:55
+#: ../../source/apis_protocols.rst:50
 #, fuzzy
 msgid "**Account**"
 msgstr "Účet"
 
-#: ../../source/apis_protocols.rst:57
+#: ../../source/apis_protocols.rst:52
 msgid ""
 "The account(s) you define in the SIPconfig.xml file are simply account(s) "
 "permitted to use the SIP2 service i.e. you're defining who can send and "
 "receive SIP2 commands."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:59
+#: ../../source/apis_protocols.rst:54
 msgid ""
 "Account information that you write here must also exist in the Koha database "
 "i.e. you need to create a patron in the Koha staff interface with the same "
@@ -131,20 +131,20 @@ msgid ""
 "user account you write into the SIPconfig.xml file."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:61
+#: ../../source/apis_protocols.rst:56
 msgid ""
 "It is highly recommended that you only write in Koha user accounts with "
 "circulate permissions."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:63
+#: ../../source/apis_protocols.rst:58
 msgid ""
 "The reason we want SIP2 users to only have circulate permissions rather than "
 "superlibrarian permissions is to reduce the access SIP2 users have to "
 "confidential patron data in case the system was compromised."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:65
+#: ../../source/apis_protocols.rst:60
 msgid ""
 "If the ACS or the SC were compromised then having all SIP2 users only having "
 "circulation permissions means that an intruder would only be able to access "
@@ -153,34 +153,34 @@ msgid ""
 "matter of protecting your users."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:67
+#: ../../source/apis_protocols.rst:62
 #, fuzzy
 msgid "|image1119|"
-msgstr "|image1169|"
+msgstr "|image119|"
 
-#: ../../source/apis_protocols.rst:70
+#: ../../source/apis_protocols.rst:64
 #, fuzzy
 msgid "**Account value definitions:**"
 msgstr "Definice slovníku"
 
-#: ../../source/apis_protocols.rst:73
+#: ../../source/apis_protocols.rst:66
 msgid "Login id: This is the account username. - Modify this accordingly"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:74
+#: ../../source/apis_protocols.rst:67
 msgid "Password: Account password - Modify this accordingly"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:75
+#: ../../source/apis_protocols.rst:68
 msgid ""
 "Delimiter: The type of delimiter for account information - Leave as default"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:76
+#: ../../source/apis_protocols.rst:69
 msgid "error-detect -  Leave as default"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:77
+#: ../../source/apis_protocols.rst:70
 msgid ""
 "Institution: This is the branchcode for the library that the user belongs "
 "to. NOTE: This institution needs to be defined further down in the "
@@ -189,77 +189,89 @@ msgid ""
 "Koha staff interface."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:78
+#: ../../source/apis_protocols.rst:71
 msgid "encoding: This is the standard used to encode the account data"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:79
+#: ../../source/apis_protocols.rst:72
 msgid ""
 "Terminator: This needs to match the terminator value of the SIP2 server. - "
 "Modify this if you know the terminator value of the SIP2 server."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:81
+#: ../../source/apis_protocols.rst:74
+msgid ""
+"It is also possible to add custom patron attributes to SIP2 profiles using "
+"the format such as:"
+msgstr ""
+
+#: ../../source/apis_protocols.rst:76
+msgid ""
+"<patron_attribute field=\"XX\" code=\"CODE1\" /> <patron_attribute field=\"XY"
+"\" code=\"CODE2\" /> <patron_attribute field=\"XZ\" code=\"CODE3\" />"
+msgstr ""
+
+#: ../../source/apis_protocols.rst:80
 #, fuzzy
 msgid "**Institution**"
 msgstr "Návod"
 
-#: ../../source/apis_protocols.rst:84
+#: ../../source/apis_protocols.rst:82
 msgid ""
 "The institution information you define here must match a library created in "
 "the Koha staff interface."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:86
+#: ../../source/apis_protocols.rst:84
 msgid ""
 "You need to make sure all the institutions that accounts are assigned to "
 "further up in the SIPconfig.xml file are also defined in the institution "
 "area of the same file."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:88
+#: ../../source/apis_protocols.rst:86
 #, fuzzy
 msgid "|image1120|"
-msgstr "|image1152|"
+msgstr "|image120|"
 
-#: ../../source/apis_protocols.rst:90
+#: ../../source/apis_protocols.rst:88
 #, fuzzy
 msgid "**Institution value definitions:**"
 msgstr "Definice slovníku"
 
-#: ../../source/apis_protocols.rst:93
+#: ../../source/apis_protocols.rst:90
 msgid ""
 "1. Institution id: The branchcode of the library. - Modify this accordingly. "
 "Must be the same as created in Koha and the account area."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:96
+#: ../../source/apis_protocols.rst:93
 msgid "Implementation: Defines the code that will be run. - Leave as default"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:98
+#: ../../source/apis_protocols.rst:95
 msgid ""
 "3. Policy: Policy defines the permitted SIP2 commands allowed from SC’s in "
 "this institution. For example: renewal=”true” means that SC’s at that "
 "institution have permission to send renewal item SIP2 commands."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:101
+#: ../../source/apis_protocols.rst:98
 msgid ""
 "4. Starting SIP2 Simply write in the command: *sudo koha-start-sip "
 "<instancename>*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:105
+#: ../../source/apis_protocols.rst:102
 msgid "Now you have a running SIP2 server."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:111
+#: ../../source/apis_protocols.rst:107
 #, fuzzy
 msgid "Using SIP2"
 msgstr "Užívat"
 
-#: ../../source/apis_protocols.rst:113
+#: ../../source/apis_protocols.rst:109
 msgid ""
 "SIP2 is a communication protocol. The messages sent in SIP2 are either "
 "requests or responses. The SC’s send request messages to the ACS which will "
@@ -267,89 +279,89 @@ msgid ""
 "message."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:115
+#: ../../source/apis_protocols.rst:111
 msgid ""
 "The request messages contain arguments, which are data values used by the "
 "ACS in its functions to perform the required task such as renewing items."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:117
+#: ../../source/apis_protocols.rst:113
 msgid "**SIP2 commands**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:119
+#: ../../source/apis_protocols.rst:115
 msgid ""
 "If you want to manually use/test SIP2 then you will be writing and receiving "
 "messages via the Linux terminal."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:121
+#: ../../source/apis_protocols.rst:117
 msgid ""
 "To be able to send and receive messages with the SIP2 server you need to use "
 "telnet to open a SIP2 connection. You need to specify the port number you "
 "want telnet to use."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:123
+#: ../../source/apis_protocols.rst:119
 msgid ""
 "To find this information look at the service area at the top of the "
 "SIPconfig.xml file (look for the port number as pointed out by the arrow in "
 "the below screenshot)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:125
+#: ../../source/apis_protocols.rst:121
 #, fuzzy
 msgid "|image1121|"
-msgstr "|image1152|"
+msgstr "|image121|"
 
-#: ../../source/apis_protocols.rst:128
+#: ../../source/apis_protocols.rst:123
 #, fuzzy
 msgid "Write into the terminal"
 msgstr "Přispívání do manuálu"
 
-#: ../../source/apis_protocols.rst:130 ../../source/apis_protocols.rst:138
+#: ../../source/apis_protocols.rst:125 ../../source/apis_protocols.rst:133
 msgid "*telnet localhost <portnumber>*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:132
+#: ../../source/apis_protocols.rst:127
 msgid "e.g. *telnet localhost 8023*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:134
+#: ../../source/apis_protocols.rst:129
 msgid ""
 "Now write in the username and password set in one of the accounts in the     "
 "SIPconfig.xml file."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:136
+#: ../../source/apis_protocols.rst:131
 msgid ""
 "Now you are connected to the SIP2 server you can start writing and sending "
 "request commands. The connection to the SIP2 server does time out fast so if "
 "haven’t finished writing and receiving commands simply write in:"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:140
+#: ../../source/apis_protocols.rst:135
 msgid "to restart the SIP2 connection."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:142
+#: ../../source/apis_protocols.rst:137
 msgid "**SIP2 command syntax**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:144
+#: ../../source/apis_protocols.rst:139
 msgid ""
 "Every SIP2 command has a 2 digit numerical prefix which defines what the "
 "command is doing."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:146
+#: ../../source/apis_protocols.rst:141
 msgid ""
 "e.g. To get information about a patron you start your command with the "
 "prefix: 63. The response from the server also has a corresponding numerical "
 "prefix."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:148
+#: ../../source/apis_protocols.rst:143
 msgid ""
 "Below is an example of a SIP2 request message to request patron information "
 "(in this example a Koha patron account with the user name ‘joe’, password "
@@ -357,136 +369,136 @@ msgid ""
 "interface)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:150
+#: ../../source/apis_protocols.rst:145
 msgid ""
 "Additionally a library with the branchcode of ‘WEL’ has been created in the "
 "Koha staff interface and is also defined in the institution area of the "
 "SIPconfig.xml file):"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:152
+#: ../../source/apis_protocols.rst:147
 #, fuzzy
 msgid "|image1123|"
-msgstr "|image1152|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:154
+#: ../../source/apis_protocols.rst:149
 msgid "So the format of this SIP2 request message is:"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:156
+#: ../../source/apis_protocols.rst:151
 #, fuzzy
 msgid "|image1124|"
-msgstr "|image1152|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:158
+#: ../../source/apis_protocols.rst:153
 msgid ""
 "The summary value is a 10 character value. If a Y is written in for the "
 "summary value then you will be able to get both a summary and more detailed "
 "informational output."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:160
+#: ../../source/apis_protocols.rst:155
 msgid ""
-"The value in the <YYYYMMDD>       <HHMMSS> is the current datetime, by "
-"leaving a 4 space gap between the YYYYMMDD and HHMMSS this indicates you "
-"want to use local time rather than UTC."
+"The value in the <YYYYMMDD> <HHMMSS> is the current datetime, by leaving a 4 "
+"space gap between the YYYYMMDD and HHMMSS this indicates you want to use "
+"local time rather than UTC."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:162
+#: ../../source/apis_protocols.rst:157
 msgid ""
 "In this manual letter codes for the various fields are used where possible "
 "in describing the SIP2 message fields e.g. AO<institutionid>."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:164
+#: ../../source/apis_protocols.rst:159
 msgid ""
 "These letter codes can be written in the SIP2 commands into the Linux "
 "terminal, but make sure when substituting values in for the fields (values "
 "inside the <>) that you do not write in the <> brackets."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:167
+#: ../../source/apis_protocols.rst:161
 msgid "**SIP2 messages:**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:170
+#: ../../source/apis_protocols.rst:163
 #, fuzzy
 msgid "**Block patron**"
 msgstr "Blokovat čtenáře, kterým vypršela registrace:"
 
-#: ../../source/apis_protocols.rst:172
+#: ../../source/apis_protocols.rst:165
 msgid ""
 "This uses the prefix 01 for request messages and 24 for response messages."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:174 ../../source/apis_protocols.rst:195
-#: ../../source/apis_protocols.rst:226 ../../source/apis_protocols.rst:243
-#: ../../source/apis_protocols.rst:257 ../../source/apis_protocols.rst:273
-#: ../../source/apis_protocols.rst:291 ../../source/apis_protocols.rst:301
-#: ../../source/apis_protocols.rst:332 ../../source/apis_protocols.rst:344
-#: ../../source/apis_protocols.rst:365 ../../source/apis_protocols.rst:381
-#: ../../source/apis_protocols.rst:397 ../../source/apis_protocols.rst:424
+#: ../../source/apis_protocols.rst:167 ../../source/apis_protocols.rst:185
+#: ../../source/apis_protocols.rst:216 ../../source/apis_protocols.rst:232
+#: ../../source/apis_protocols.rst:246 ../../source/apis_protocols.rst:262
+#: ../../source/apis_protocols.rst:279 ../../source/apis_protocols.rst:289
+#: ../../source/apis_protocols.rst:319 ../../source/apis_protocols.rst:331
+#: ../../source/apis_protocols.rst:351 ../../source/apis_protocols.rst:367
+#: ../../source/apis_protocols.rst:383 ../../source/apis_protocols.rst:408
 #, fuzzy
 msgid "Request message:"
 msgstr "Číslo požadavku:"
 
-#: ../../source/apis_protocols.rst:176
+#: ../../source/apis_protocols.rst:169
 #, fuzzy
 msgid "|image1125|"
-msgstr "|image1152|"
+msgstr "|image115|"
 
-#: ../../source/apis_protocols.rst:179
+#: ../../source/apis_protocols.rst:171
 msgid ""
 "Card retained is a single character field of either ‘Y’ or ‘N’  which tells "
 "the ACS that a card has been retained by the self checkout machine."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:181 ../../source/apis_protocols.rst:205
-#: ../../source/apis_protocols.rst:232 ../../source/apis_protocols.rst:251
-#: ../../source/apis_protocols.rst:263 ../../source/apis_protocols.rst:277
-#: ../../source/apis_protocols.rst:295 ../../source/apis_protocols.rst:313
-#: ../../source/apis_protocols.rst:336 ../../source/apis_protocols.rst:354
-#: ../../source/apis_protocols.rst:369 ../../source/apis_protocols.rst:385
-#: ../../source/apis_protocols.rst:436
+#: ../../source/apis_protocols.rst:173 ../../source/apis_protocols.rst:195
+#: ../../source/apis_protocols.rst:222 ../../source/apis_protocols.rst:240
+#: ../../source/apis_protocols.rst:252 ../../source/apis_protocols.rst:266
+#: ../../source/apis_protocols.rst:283 ../../source/apis_protocols.rst:301
+#: ../../source/apis_protocols.rst:323 ../../source/apis_protocols.rst:341
+#: ../../source/apis_protocols.rst:355 ../../source/apis_protocols.rst:371
+#: ../../source/apis_protocols.rst:419
 #, fuzzy
 msgid "Response message:"
 msgstr "Povolených odpovědí: "
 
-#: ../../source/apis_protocols.rst:183
+#: ../../source/apis_protocols.rst:175
 #, fuzzy
 msgid "|image1126|"
-msgstr "|image1152|"
+msgstr "|image116|"
 
-#: ../../source/apis_protocols.rst:185
+#: ../../source/apis_protocols.rst:177
 msgid ""
 "<patronstatus> is a 14 character long value. The value Y in the string means "
 "true. Each position in this string (starting at 0) has a single "
 "corresponding value (Y or N) in the string."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:187
+#: ../../source/apis_protocols.rst:179
 msgid ""
 "e.g. a Y at position 1 (the second value in the string) means that the "
 "patrons renewal privileges are denied."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:190
+#: ../../source/apis_protocols.rst:181
 #, fuzzy
 msgid "**Check-in items**"
 msgstr "Vrácené jednotky"
 
-#: ../../source/apis_protocols.rst:193
+#: ../../source/apis_protocols.rst:183
 msgid ""
 "This uses the request message (messages sent to the ACS) prefix of 09 and "
 "the response prefix of 10 (sent to the SC)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:197
+#: ../../source/apis_protocols.rst:187
 #, fuzzy
 msgid "|image1127|"
-msgstr "|image1152|"
+msgstr "|image117|"
 
-#: ../../source/apis_protocols.rst:199
+#: ../../source/apis_protocols.rst:189
 msgid ""
 "<no block (Offline)> is a single character field of either ‘Y’ or ‘N’ which "
 "indicates if the transaction is being performed offline. As offline "
@@ -494,242 +506,242 @@ msgid ""
 "message out manually."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:201
+#: ../../source/apis_protocols.rst:191
 msgid ""
 "<transactiondate> this is a 18 character field with the date is the format: "
 "YYYYMMDDZZZZHHMMSS."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:203
+#: ../../source/apis_protocols.rst:193
 msgid ""
 "ZZZZ is the timezone, if you want to set it to local you need to leave 4 "
 "blank spaces, but if you want to set it to the UTC (Coordinated Universal "
 "Time) then you need to write in 3 blank spaces and a Z."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:207
+#: ../../source/apis_protocols.rst:197
 #, fuzzy
 msgid "|image1128|"
-msgstr "|image1152|"
+msgstr "|image118|"
 
-#: ../../source/apis_protocols.rst:209
+#: ../../source/apis_protocols.rst:199
 msgid ""
 "Alert type could have one of several values: 00 : Unknown 01: local hold 02: "
 "remote hold 03: ILL Transfer 04: transfer 99: Other"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:217
+#: ../../source/apis_protocols.rst:207
 msgid ""
-"If an item is resensitized then the value of <resentitize> should be Y "
+"If an item is resensitized then the value of <resensitize> should be Y "
 "otherwise it should be N. Rensensitizing items is done to ensure that if "
 "someone tries to steal the item they are detected."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:219
+#: ../../source/apis_protocols.rst:209
 #, fuzzy
 msgid "**Checkout items**"
-msgstr "Datum výpůjčky"
+msgstr "Poznámky k výpůjčkám"
 
-#: ../../source/apis_protocols.rst:221
+#: ../../source/apis_protocols.rst:211
 msgid ""
 "This uses the request message prefix of 11 and the response message prefix "
 "of 12. It has similar syntax to the check-in command, outlined above except "
 "the prefixes are different."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:224
+#: ../../source/apis_protocols.rst:214
 msgid ""
 "**Hold** – May not yet be supported on some systems. This has a request "
 "message numerical prefix of 15 and a response message prefix of 16."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:228
+#: ../../source/apis_protocols.rst:218
 #, fuzzy
 msgid "|image1129|"
-msgstr "|image1152|"
+msgstr "|image119|"
 
-#: ../../source/apis_protocols.rst:230
+#: ../../source/apis_protocols.rst:220
 msgid ""
 "<holdmode> is a single character value. + means add a hold, - means delete a "
 "hold and * means change a hold."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:234
+#: ../../source/apis_protocols.rst:224
 #, fuzzy
 msgid "|image1130|"
-msgstr "|image1170|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:236
+#: ../../source/apis_protocols.rst:226
 msgid ""
 "<ok> is a single length value which is either 0 (for hold is not permitted "
 "or was not successful) or 1 (for hold is permitted and was successful)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:238
+#: ../../source/apis_protocols.rst:228
 msgid ""
 "<available> is a single length value which is either Y or N. Y means the "
 "item is currently in the library, whilst N means the item is currently on "
 "loan/someone else has created a hold on the item."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:241
+#: ../../source/apis_protocols.rst:230
 msgid ""
 "**Item information: This uses the request command prefix of 17, and the "
 "response command prefix of 18**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:245
+#: ../../source/apis_protocols.rst:234
 #, fuzzy
 msgid "|image1131|"
-msgstr "|image1171|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:247
+#: ../../source/apis_protocols.rst:236
 msgid ""
 "See the check-in items command (described above) to find out what the "
 "<xact_date> value is."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:249
+#: ../../source/apis_protocols.rst:238
 #, fuzzy
 msgid "The terminal password is optional."
 msgstr "Zadaná hesla se neshodují"
 
-#: ../../source/apis_protocols.rst:253
+#: ../../source/apis_protocols.rst:242
 #, fuzzy
 msgid "|image1132|"
-msgstr "|image1152|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:255
+#: ../../source/apis_protocols.rst:244
 msgid ""
 "**Item status update  This uses the request message prefix of 19 and the "
 "response message prefix of 20**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:259
+#: ../../source/apis_protocols.rst:248
 #, fuzzy
 msgid "|image1133|"
-msgstr "|image1173|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:261
+#: ../../source/apis_protocols.rst:250
 msgid ""
 "<itemproperties> is not a fixed length value, and you can optionally write "
 "in values such as item size and these values will be stored in the Koha "
 "database for the item."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:265
+#: ../../source/apis_protocols.rst:254
 #, fuzzy
 msgid "|image1134|"
-msgstr "|image1173|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:267
+#: ../../source/apis_protocols.rst:256
 msgid ""
 "<itempropertiesok> is a single length character value which is either 0 or "
 "1. 1 identifies that the <itemproperties> value defined in the item status "
 "update request message was successfully stored in the Koha database."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:269
+#: ../../source/apis_protocols.rst:258
 #, fuzzy
 msgid "**Patron status**"
 msgstr "Stav čtenáře"
 
-#: ../../source/apis_protocols.rst:271
+#: ../../source/apis_protocols.rst:260
 msgid ""
 "This uses the request message prefix 23 and the response message prefix of "
 "24."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:275
+#: ../../source/apis_protocols.rst:264
 #, fuzzy
 msgid "|image1135|"
-msgstr "|image1152|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:279
+#: ../../source/apis_protocols.rst:268
 #, fuzzy
 msgid "|image1136|"
-msgstr "|image1166|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:281
+#: ../../source/apis_protocols.rst:270
 msgid ""
 "The value displayed for <patronvalidity> is Y (valid) and N (invalid) The "
 "value in the <YYYYMMDD>    < HHMMSS> is the current date/time."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:284
+#: ../../source/apis_protocols.rst:273
 msgid ""
 "The reason for the gap between the two values is to define that you want to "
 "use localtime rather than UTC."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:287
+#: ../../source/apis_protocols.rst:275
 msgid ""
 "**Patron enable - This is not yet supported. This uses the request message "
 "prefix of 25 and the response message prefix of 26**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:289
+#: ../../source/apis_protocols.rst:277
 msgid "This command undoes the block patron command."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:293
+#: ../../source/apis_protocols.rst:281
 #, fuzzy
 msgid "|image1137|"
-msgstr "|image1167|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:297
+#: ../../source/apis_protocols.rst:285
 #, fuzzy
 msgid "|image1138|"
-msgstr "|image1168|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:299
+#: ../../source/apis_protocols.rst:287
 msgid ""
 "**Renew This uses the request message prefix of 29 and the response message "
 "prefix of 30**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:303
+#: ../../source/apis_protocols.rst:291
 #, fuzzy
 msgid "|image1139|"
-msgstr "|image1169|"
+msgstr "|image113|"
 
-#: ../../source/apis_protocols.rst:305
+#: ../../source/apis_protocols.rst:293
 msgid ""
 "<thirdpartyallowed> is  a single character value which is either Y or N. If "
 "it is Y then third parties can renew items."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:307
+#: ../../source/apis_protocols.rst:295
 msgid ""
 "<noblock> is a single character value which is either Y or N. If it is Y "
 "then this means that the item was checkin/out when the ACS was offline."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:309
+#: ../../source/apis_protocols.rst:297
 msgid ""
 "<nbduedate> is the transaction date of checkin/checkout when the ACS was "
 "offline."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:311
+#: ../../source/apis_protocols.rst:299
 msgid ""
 "<feeacknowledged> is a single character value which is either Y or N. This "
 "indicates if the user accepts the fee associated with the item they are "
 "renewing."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:315
+#: ../../source/apis_protocols.rst:303
 #, fuzzy
 msgid "|image1140|"
-msgstr "|image1170|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:317
+#: ../../source/apis_protocols.rst:305
 msgid ""
 "<ok> is a single character value which is either 0 or 1. A value of 1 means "
 "the item was successfully renewed, 0 means item was not successfully renewed."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:319
+#: ../../source/apis_protocols.rst:307
 msgid ""
 "<renewalok> is a single character value which is either Y or N. The logic "
 "for the setting of the value of <renewalok> is Y is set when the item is "
@@ -738,221 +750,221 @@ msgid ""
 "patron and so it should not be renewed."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:321
+#: ../../source/apis_protocols.rst:309
 msgid ""
 "In other words don’t let patrons renew books when they are not currently "
 "checked out to them."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:323
+#: ../../source/apis_protocols.rst:311
 msgid ""
 "<magneticmedia> is a single character value which is either Y (for yes), N "
 "( for no), or U (for unknown)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:325
+#: ../../source/apis_protocols.rst:313
 msgid ""
 "<mediatype> is a three numerical character long value. For a list of the "
 "values go to: http://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:328
+#: ../../source/apis_protocols.rst:315
 #, fuzzy
 msgid "**End session**"
-msgstr "sessions"
+msgstr "Ukončit sezení"
 
-#: ../../source/apis_protocols.rst:330
+#: ../../source/apis_protocols.rst:317
 msgid ""
 "This uses the request message prefix of 35 and the response message prefix "
 "of 36"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:334
+#: ../../source/apis_protocols.rst:321
 #, fuzzy
 msgid "|image1141|"
-msgstr "|image1171|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:338
+#: ../../source/apis_protocols.rst:325
 #, fuzzy
 msgid "|image1142|"
-msgstr "|image1152|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:340
+#: ../../source/apis_protocols.rst:327
 msgid "<success_or_failure> is either Y for success or N for failure."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:342
+#: ../../source/apis_protocols.rst:329
 msgid ""
 "**Fee Paid – May not be implemented yet. This uses a request message prefix "
 "of 37 and a response message prefix of 38**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:346
+#: ../../source/apis_protocols.rst:333
 #, fuzzy
 msgid "|image1143|"
-msgstr "|image1173|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:348
+#: ../../source/apis_protocols.rst:335
 msgid ""
 "<feetype> is a two numerical character value which is between 01 and 99. To "
 "see a list of fee type values go to http://multimedia.3m.com/mws/"
 "media/355361O/sip2-protocol.pdf"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:350
+#: ../../source/apis_protocols.rst:337
 msgid ""
 "<paymenttype> is a two character numerical value between 00 and 99. 00 is "
 "cash, 01 is Visa, and 02 is credit card."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:352
+#: ../../source/apis_protocols.rst:339
 msgid ""
 "<currencytype> is a 3 alphanumeric character long value identifying the "
 "currency the fee paid was in."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:356
+#: ../../source/apis_protocols.rst:343
 #, fuzzy
 msgid "|image1144|"
-msgstr "|image1174|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:358
+#: ../../source/apis_protocols.rst:345
 msgid ""
 "<paymentaccepted> is a single alphanumeric character long value which is "
 "either Y (payment has been accepted) or N (payment has not been accepted)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:361
+#: ../../source/apis_protocols.rst:347
 #, fuzzy
 msgid "**Patron information**"
 msgstr "Informace o čtenáři"
 
-#: ../../source/apis_protocols.rst:363
+#: ../../source/apis_protocols.rst:349
 msgid ""
 "This uses the request message prefix of 63 and the response message prefix "
 "of 64"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:367
+#: ../../source/apis_protocols.rst:353
 #, fuzzy
 msgid "|image1145|"
-msgstr "|image1152|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:371
+#: ../../source/apis_protocols.rst:357
 #, fuzzy
 msgid "|image1146|"
-msgstr "|image1166|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:373
+#: ../../source/apis_protocols.rst:359
 msgid "<valid patron> is Y for valid and N for not valid."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:375
+#: ../../source/apis_protocols.rst:361
 msgid ""
 "<hold "
 "itemcount><overdueitemcount><chargeditemscount><fienitemscount><recallitemscount><unavaliableholdscount> "
 "are all 4 numerical character long values."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:377
+#: ../../source/apis_protocols.rst:363
 #, fuzzy
 msgid "**Renew all**"
 msgstr "Prodloužit vše"
 
-#: ../../source/apis_protocols.rst:379
+#: ../../source/apis_protocols.rst:365
 msgid ""
 "This uses the request message prefix of 65 and the  response message prefix "
 "of 66."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:383
+#: ../../source/apis_protocols.rst:369
 #, fuzzy
 msgid "|image1147|"
-msgstr "|image1167|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:387
+#: ../../source/apis_protocols.rst:373
 #, fuzzy
 msgid "|image1148|"
-msgstr "|image1168|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:389
+#: ../../source/apis_protocols.rst:375
 msgid ""
 "<renewedcount> is a 4 numerical character long value denoting the number of "
 "items that were renewed."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:391
+#: ../../source/apis_protocols.rst:377
 msgid ""
 "<unrenewedcount>, has the same format as the <renewedcount> but it denotes "
 "the number of items not renewed."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:393
+#: ../../source/apis_protocols.rst:379
 #, fuzzy
 msgid "**Login**"
 msgstr "Přihlásit se"
 
-#: ../../source/apis_protocols.rst:395
+#: ../../source/apis_protocols.rst:381
 msgid ""
 "This uses the request message prefix of 93, and the response message prefix "
 "of 94."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:399
+#: ../../source/apis_protocols.rst:385
 #, fuzzy
 msgid "|image1149|"
-msgstr "|image1169|"
+msgstr "|image114|"
 
-#: ../../source/apis_protocols.rst:401
+#: ../../source/apis_protocols.rst:387
 msgid ""
 "<UIDalgorithm> and <PWDalgorithm> are one character long values indicating "
 "the type of algorithm to use to encrypt the loginuserid and loginpassword "
 "respectively."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:403
+#: ../../source/apis_protocols.rst:389
 msgid "Writing in the value of 0 means these values will not be encrypted."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:405
+#: ../../source/apis_protocols.rst:391
 msgid ""
 "Response message: *941* is a successful login. *940* is an unsuccessful "
 "login *[connection closed by foreign host.]* is a unsuccessful login"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:411
+#: ../../source/apis_protocols.rst:396
 #, fuzzy
 msgid "**Resend**"
 msgstr "Poslat znovu"
 
-#: ../../source/apis_protocols.rst:413
+#: ../../source/apis_protocols.rst:398
 msgid "This requests the receiving device to resend its last message."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:415
+#: ../../source/apis_protocols.rst:400
 msgid "SC -> ACS resend request is *97*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:417
+#: ../../source/apis_protocols.rst:402
 msgid "ACS -> SC resend request is *96*"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:420
+#: ../../source/apis_protocols.rst:404
 msgid "**Status of the ACS and SC**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:422
+#: ../../source/apis_protocols.rst:406
 msgid ""
 "This has the request message prefix of 99 and the response message prefix of "
 "98."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:426
+#: ../../source/apis_protocols.rst:410
 #, fuzzy
 msgid "|image1150|"
-msgstr "|image1152|"
+msgstr "|image115|"
 
-#: ../../source/apis_protocols.rst:429
+#: ../../source/apis_protocols.rst:412
 msgid ""
 "The status code is one of 3 values. * 0: SC is ok * 1: SC is out of paper * "
 "2: SC is shutting down max print width is a 3 character long value which is "
@@ -960,106 +972,107 @@ msgid ""
 "4 character value in the format x.xx"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:438
+#: ../../source/apis_protocols.rst:421
 #, fuzzy
 msgid "|image1151|"
-msgstr "|image1152|"
+msgstr "|image115|"
 
-#: ../../source/apis_protocols.rst:440
+#: ../../source/apis_protocols.rst:423
 msgid ""
 "If you get the response message ‘96’ this means that the request message is "
 "not valid/understood."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:443
+#: ../../source/apis_protocols.rst:425
 #, fuzzy
 msgid "**Troubleshooting SIP2**"
 msgstr "Řešení problémů"
 
-#: ../../source/apis_protocols.rst:445
+#: ../../source/apis_protocols.rst:427
 msgid ""
 "Can’t connect to remote host when writing in the command telnet localhost "
 "<portnumber>"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:447
+#: ../../source/apis_protocols.rst:429
+#, fuzzy
 msgid "3 solutions for this issue to try are:"
-msgstr ""
+msgstr "Nové předplatné pro toto periodikum"
 
-#: ../../source/apis_protocols.rst:449
+#: ../../source/apis_protocols.rst:431
 msgid ""
-"1. Check the portnumber your writing in the above command is the port number "
+"Check the portnumber your writing in the above command is the port number "
 "written in the SIPconfig.xml file at the location indicated by the number 1. "
 "i.e. in the below example because the portnumber is 6001 the correct command "
-"would be: telnet localhost 6001"
+"would be: telnet localhost 6001."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:453
+#: ../../source/apis_protocols.rst:433
 msgid ""
-"2. Check if any userid is written more than once in the SIPconfig.xml file. "
-"The userid (which is simply the username of the Koha user)  needs to be "
-"unique within the SIPconfig.xml file. If you have the same userid multiple "
-"times in your SIPconfig.xml file this will cause the connection to SIP2 to "
-"fail before you get a chance to authenticate."
+"Check if any userid is written more than once in the SIPconfig.xml file. The "
+"userid (which is simply the username of the Koha user) needs to be unique "
+"within the SIPconfig.xml file. If you have the same userid multiple times in "
+"your SIPconfig.xml file this will cause the connection to SIP2 to fail "
+"before you get a chance to authenticate."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:456
+#: ../../source/apis_protocols.rst:435
 msgid ""
-"3. Check the account defined in the SIPconfig.xml file also exists in the "
-"Koha database with the same username, password and has circulate "
-"permissions. If you have dropped and recreated the Koha database after "
-"creating the patron account in the Koha staff interface and the SIPconfig."
-"xml file then that patron account will not exist in the Koha database and so "
-"you will need to recreate them in the Koha staff interface."
+"Check the account defined in the SIPconfig.xml file also exists in the Koha "
+"database with the same username, password and has circulate permissions. If "
+"you have dropped and recreated the Koha database after creating the patron "
+"account in the Koha staff interface and the SIPconfig.xml file then that "
+"patron account will not exist in the Koha database and so you will need to "
+"recreate them in the Koha staff interface."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:459
+#: ../../source/apis_protocols.rst:437
 msgid ""
 "To access the SIP2 logs in your Koha home directory navigate to the "
 "following directory: /var/log/koha/<instancename>"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:462
+#: ../../source/apis_protocols.rst:440
 msgid ""
 "Then view the output of the sip-error.log and the sip-output.log files which "
 "give more detailed information about the SIP2 error."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:464
+#: ../../source/apis_protocols.rst:442
 msgid "cat sip-error.log"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:465
+#: ../../source/apis_protocols.rst:443
 msgid "cat sip-output.log"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:468
+#: ../../source/apis_protocols.rst:445
 msgid "**Useful links on SIP2 commands:**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:470
+#: ../../source/apis_protocols.rst:447
 msgid "http://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:475
+#: ../../source/apis_protocols.rst:452
 msgid "LDAP"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:477
+#: ../../source/apis_protocols.rst:454
 msgid ""
 "Setting up LDAP (Lightweight Directory Access Protocol) for Koha allows you "
 "to store all user information in a central database which is accessed both "
-"by your organisations Koha instance and for users to authenticate on other "
+"by your organisation's Koha instance and for users to authenticate on other "
 "existing systems."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:479
+#: ../../source/apis_protocols.rst:456
 msgid ""
 "LDAP is a protocol used for file discovery over networks and network "
 "authentication."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:481
+#: ../../source/apis_protocols.rst:458
 msgid ""
 "LDAP configurations are powerful allowing you to customise how Koha and LDAP "
 "interact. LDAP  can be configured so that new accounts created in LDAP can "
@@ -1067,109 +1080,109 @@ msgid ""
 "account are synced down to the Koha database."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:483
+#: ../../source/apis_protocols.rst:460
 msgid ""
 "However Koha cannot sync data up to the LDAP server, thus the data traffic "
 "when using LDAP is only one directional."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:485
+#: ../../source/apis_protocols.rst:462
 msgid ""
 "Auth_By_Bind is set to 1 where a Microsoft Windows Active Directory system "
 "is in use in the LDAP database."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:487
+#: ../../source/apis_protocols.rst:464
 msgid ""
 "**Before going through the steps to configure LDAP you will need the "
 "following information/actions from the organisation**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:490
+#: ../../source/apis_protocols.rst:467
 msgid ""
 "The organisation will need to open a port to allow access to their AD from "
 "the server."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:492
+#: ../../source/apis_protocols.rst:469
 msgid ""
 "Information on the access to the AD server (IP address/hostname, port, SSL "
 "info)"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:494
+#: ../../source/apis_protocols.rst:471
 msgid ""
 "Information on the configuration of the AD server (relevant OUs, DCs, CN "
 "formats relative to usernames)"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:496
+#: ../../source/apis_protocols.rst:473
 msgid "Mapping between AD fields and Koha fields, including defaults"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:498
+#: ../../source/apis_protocols.rst:475
 msgid ""
 "Default values for things not provided by AD (categorycode, branchcode for "
 "example)"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:500
+#: ../../source/apis_protocols.rst:477
 msgid ""
 "To authenticate a user do we bind as them (seems to be common for AD) or do "
 "we use an account and login with that and then check? If the latter, we'll "
 "need details of how to log in"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:502
+#: ../../source/apis_protocols.rst:479
 msgid ""
 "Do the existing usernames in Koha match the usernames that we'll be using to "
 "look them up in AD? If so, good. If not, how will we deal with duplicate "
 "users?"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:504
+#: ../../source/apis_protocols.rst:481
 msgid "**Steps to set up LDAP with your Koha instance**"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:507
+#: ../../source/apis_protocols.rst:483
 msgid ""
 "1 In Linux terminal navigate to the directory containing the koha-conf.xml "
 "file which will either be in: * /etc/koha/sites/<instance-name>/ OR *  /etc/"
 "koha/"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:512
+#: ../../source/apis_protocols.rst:488
 msgid ""
 "2 Open the koha-conf.xml file with root permissions: sudo vi koha-conf.xml"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:515
+#: ../../source/apis_protocols.rst:491
 msgid ""
 "3 Scroll down to the line containing ‘<useldapserver>0</useldapserver>’ and "
 "change it to: <useldapserver>1</useldapserver>"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:518
+#: ../../source/apis_protocols.rst:494
 msgid ""
 "4 Then in the next line below write in the LDAP configurations below: Note "
 "all fields highlighted in yellow need to be replaced with the appropriate "
 "values for your organisations LDAP server."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:572
+#: ../../source/apis_protocols.rst:545
 #, fuzzy
 msgid "5 Save and exit the koha-conf.xml file"
 msgstr "ENV a koha-conf.xml"
 
-#: ../../source/apis_protocols.rst:574
+#: ../../source/apis_protocols.rst:547
 msgid "6 Check the LDAP connection works by writing in:"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:576
+#: ../../source/apis_protocols.rst:549
 msgid "ldapsearch -H ldaps://host.name  -s base -x  -w \"\" -d 1"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:579
+#: ../../source/apis_protocols.rst:551
 msgid ""
 "Note about hostname Hostname can either be a alphanumerical name or it can "
 "be the LDAP server IP address (its optional to write port number). By "
@@ -1177,7 +1190,7 @@ msgid ""
 "number is 389"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:583
+#: ../../source/apis_protocols.rst:554
 msgid ""
 "Note about the replicate and update fields The replicate  LDAP config field "
 "for LDAP in the koha-conf.xml file allow the Koha database to be added to "
@@ -1186,7 +1199,7 @@ msgid ""
 "username and password does not already exist in the Koha database)."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:586
+#: ../../source/apis_protocols.rst:557
 msgid ""
 "Whereas the update LDAP config field (in the same file allows) allows for "
 "user information in the LDAP database to be synced down to the Koha "
@@ -1196,19 +1209,19 @@ msgid ""
 "update configuration is set to 1."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:590
+#: ../../source/apis_protocols.rst:560
 msgid ""
 "About the mapping fields (the fields highlighted green) <city is=\"l"
 "\">Athens, OH</city>"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:593
+#: ../../source/apis_protocols.rst:563
 msgid ""
 "The left hand column name (highlighted yellow) is the name of the column in "
 "the LDAP database."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:595
+#: ../../source/apis_protocols.rst:565
 msgid ""
 "The column name inside quote marks (highlighted pink) is the name of the "
 "column in the Koha database. NOTE: This can be filled with any value if "
@@ -1216,19 +1229,19 @@ msgid ""
 "LDAP database."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:597
+#: ../../source/apis_protocols.rst:567
 msgid ""
 "The value highlighted cyan is the default value for the specified Koha and "
 "LDAP columns. So in the above example all user records in the Koha and LDAP "
 "databases  will by default have the city value of ‘Athens, OH’."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:599
+#: ../../source/apis_protocols.rst:569
 #, fuzzy
 msgid "Example of the LDAP configurations:"
 msgstr "Exportovat nastavení"
 
-#: ../../source/apis_protocols.rst:647
+#: ../../source/apis_protocols.rst:613
 msgid ""
 "The values in the mapping area are not always the same, and it depends on "
 "what is in your organisations LDAP database. For example some organisations "
@@ -1236,16 +1249,16 @@ msgid ""
 "field and so no <userid> is written."
 msgstr ""
 
-#: ../../source/apis_protocols.rst:650
+#: ../../source/apis_protocols.rst:615
 #, fuzzy
 msgid "**Troubleshooting LDAP**"
 msgstr "Řešení problémů"
 
-#: ../../source/apis_protocols.rst:652
+#: ../../source/apis_protocols.rst:617
 msgid "The log that LDAP errors are printed to depends on several factors:"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:654
+#: ../../source/apis_protocols.rst:619
 msgid ""
 "If plack is not disabled then LDAP errors are displayed in the plack-error."
 "log file If plack is disabled then the location that LDAP errors are printed "
@@ -1255,6 +1268,6 @@ msgid ""
 "directory:"
 msgstr ""
 
-#: ../../source/apis_protocols.rst:658
+#: ../../source/apis_protocols.rst:623
 msgid "/var/log/koha/<instance>/"
 msgstr ""

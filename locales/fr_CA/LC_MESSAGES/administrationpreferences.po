@@ -1,0 +1,1263 @@
+# French translations for Koha Manual package.
+# Copyright (C) 2020, Koha Community
+# This file is distributed under the same license as the Koha Manual package.
+# Automatically generated, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Koha Manual 22.11\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2023-07-12 07:29-0300\n"
+"PO-Revision-Date: 2021-03-01 20:19-0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr_CA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Pootle-Path: /fr_CA/manual22.11/administrationpreferences.po\n"
+"X-Pootle-Revision: 1\n"
+
+#: ../../source/administrationpreferences.rst:6
+msgid "Administration"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:8
+msgid "These preferences are general settings for your system."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:10
+msgid ""
+"*Get there:* More > Administration > Global system preferences > "
+"Administration"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:13
+msgid "OrderPriceRounding"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:15
+msgid ""
+"This system preference allows you to choose between using the precise value "
+"or a rounded value when charging fees."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:20
+msgid "CAS authentication"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:22
+msgid ""
+"The Central Authentication Service (CAS) is a single sign-on protocol for "
+"the web. If you don't know what this is, leave these preferences set to "
+"their defaults."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:29
+msgid "casAuthentication"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:31
+msgid "Default: Don't use"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:33
+msgid "Asks: \\_\\_\\_ CAS for login authentication."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:38
+msgid "casLogout"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:40
+msgid "Asks: Logout of CAS when logging out of Koha: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:42
+#: ../../source/administrationpreferences.rst:153
+#: ../../source/administrationpreferences.rst:564
+#: ../../source/administrationpreferences.rst:609
+msgid "Default: No"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:44
+#: ../../source/administrationpreferences.rst:164
+#: ../../source/administrationpreferences.rst:187
+#: ../../source/administrationpreferences.rst:291
+#: ../../source/administrationpreferences.rst:319
+#: ../../source/administrationpreferences.rst:340
+#: ../../source/administrationpreferences.rst:361
+#: ../../source/administrationpreferences.rst:381
+#: ../../source/administrationpreferences.rst:431
+#: ../../source/administrationpreferences.rst:505
+#: ../../source/administrationpreferences.rst:539
+#: ../../source/administrationpreferences.rst:566
+#: ../../source/administrationpreferences.rst:615
+#: ../../source/administrationpreferences.rst:631
+#: ../../source/administrationpreferences.rst:661
+#: ../../source/administrationpreferences.rst:709
+#: ../../source/administrationpreferences.rst:734
+#: ../../source/administrationpreferences.rst:762
+#: ../../source/administrationpreferences.rst:822
+#: ../../source/administrationpreferences.rst:860
+msgid "Values:"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:46
+#: ../../source/administrationpreferences.rst:166
+#: ../../source/administrationpreferences.rst:568
+#: ../../source/administrationpreferences.rst:617
+msgid "No"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:48
+#: ../../source/administrationpreferences.rst:168
+#: ../../source/administrationpreferences.rst:570
+#: ../../source/administrationpreferences.rst:619
+msgid "Yes"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:50
+#: ../../source/administrationpreferences.rst:123
+#: ../../source/administrationpreferences.rst:138
+#: ../../source/administrationpreferences.rst:170
+#: ../../source/administrationpreferences.rst:193
+#: ../../source/administrationpreferences.rst:211
+#: ../../source/administrationpreferences.rst:230
+#: ../../source/administrationpreferences.rst:254
+#: ../../source/administrationpreferences.rst:276
+#: ../../source/administrationpreferences.rst:299
+#: ../../source/administrationpreferences.rst:325
+#: ../../source/administrationpreferences.rst:346
+#: ../../source/administrationpreferences.rst:367
+#: ../../source/administrationpreferences.rst:395
+#: ../../source/administrationpreferences.rst:411
+#: ../../source/administrationpreferences.rst:437
+#: ../../source/administrationpreferences.rst:456
+#: ../../source/administrationpreferences.rst:470
+#: ../../source/administrationpreferences.rst:485
+#: ../../source/administrationpreferences.rst:511
+#: ../../source/administrationpreferences.rst:545
+#: ../../source/administrationpreferences.rst:572
+#: ../../source/administrationpreferences.rst:637
+#: ../../source/administrationpreferences.rst:673
+#: ../../source/administrationpreferences.rst:687
+#: ../../source/administrationpreferences.rst:768
+#: ../../source/administrationpreferences.rst:782
+#: ../../source/administrationpreferences.rst:803
+#: ../../source/administrationpreferences.rst:836
+#: ../../source/administrationpreferences.rst:882
+#: ../../source/administrationpreferences.rst:902
+msgid "Description:"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:52
+msgid ""
+"CAS single logout means that a user gets logged out not only from the CAS "
+"server but also from all visited CAS client applications when logged out in "
+"one of them or after reaching a timeout."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:56
+msgid "**Note**"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:58
+msgid ""
+"The CAS server has to be set up to allow single logout for this to take "
+"effect, otherwise the behavior will remain unchanged"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:64
+msgid "casServerUrl"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:66
+msgid "Asks: The CAS Authentication Server can be found at \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:71
+msgid "Google OpenID Connect"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:73
+msgid ""
+"Visit the `Google Developers Console <https://console.developers.google.com/"
+">`__ to obtain OAuth 2.0 credentials such as a client ID and client secret "
+"that are known to both Google and your application."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:78
+msgid "|image1179|"
+msgstr "|image1179|"
+
+#: ../../source/administrationpreferences.rst:80
+msgid ""
+"Create a project, and give it some details to help you identify it later"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:83
+msgid "|image5|"
+msgstr "|image5|"
+
+#: ../../source/administrationpreferences.rst:85
+msgid "Next search for the Google Identity and Access Management API"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:87
+msgid "|image6|"
+msgstr "|image6|"
+
+#: ../../source/administrationpreferences.rst:89
+msgid "Enable the Google Identity and Access Management API"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:91
+msgid "|image7|"
+msgstr "|image7|"
+
+#: ../../source/administrationpreferences.rst:93
+msgid "Go to 'Credentials' and set the OAuth cosent screen values"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:95
+msgid "|image8|"
+msgstr "|image8|"
+
+#: ../../source/administrationpreferences.rst:97
+msgid "Next choose to 'Create credentials' from the 'Credentials' page"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:99
+msgid "|image9|"
+msgstr "|image9|"
+
+#: ../../source/administrationpreferences.rst:101
+msgid ""
+"Choose 'Web application' from the 'Application type' menu and fill in the "
+"form presented"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:104
+msgid "|image10|"
+msgstr "|image10|"
+
+#: ../../source/administrationpreferences.rst:106
+msgid "Set 'Authorized JavaScript origins' to your OPACBaseURL"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:108
+msgid ""
+"Change the 'Authorized Redirect URIs' to http://YOUROPAC/cgi-bin/koha/svc/"
+"auth/googleopenidconnect"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:111
+msgid ""
+"You will be presented with your values for your client ID and your client "
+"secret after saving"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:114
+msgid "|image11|"
+msgstr "|image11|"
+
+#: ../../source/administrationpreferences.rst:119
+msgid "GoogleOAuth2ClientID"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:121
+msgid "Asks: Google OAuth2 Client ID: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:125
+#: ../../source/administrationpreferences.rst:140
+msgid ""
+"Enter the client ID provided when setting up the Google API (see :ref:"
+"`Google OpenID Connect<google-openid-connect-label>` above)"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:128
+msgid ""
+"You will also need to enter the client secret in :ref:"
+"`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>` and enable :ref:"
+"`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` to use Google Open ID in "
+"the OPAC."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:134
+msgid "GoogleOAuth2ClientSecret"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:136
+msgid "Asks: Google OAuth2 Client Secret: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:143
+msgid ""
+"You will also need to enter the client secret in :ref:`GoogleOAuth2ClientID "
+"<GoogleOAuth2ClientID-label>` and enable :ref:`GoogleOpenIDConnect "
+"<GoogleOpenIDConnect-label>` to use Google Open ID in the OPAC."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:149
+msgid "GoogleOpenIDConnect"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:151
+msgid "Asks: Use Google OpenID Connect login in the OPAC: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:157
+msgid ""
+"You will need to select OAuth2 when creating an app in the google cloud "
+"console, and set the web origin to your\\_opac\\_url and the redirect url to "
+"your\\_opac\\_url/cgi-bin/koha/svc/auth/googleopenidconnect ."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:162
+msgid "|image12|"
+msgstr "|image12|"
+
+#: ../../source/administrationpreferences.rst:172
+msgid ""
+"This system preference enables the ability to connect to the OPAC using "
+"Google OpenID Connect."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:175
+msgid ""
+"Make sure to also configure :ref:`GoogleOAuth2ClientID <GoogleOAuth2ClientID-"
+"label>` and :ref:`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>`"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:181
+msgid "GoogleOpenIDConnectAutoRegister"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:183
+msgid ""
+"Asks: \\_\\_\\_ patrons logging in with Google Open ID to automatically "
+"register."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:185
+msgid "Default: Don't Allow"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:189
+#: ../../source/administrationpreferences.rst:509
+msgid "Don't Allow"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:191
+#: ../../source/administrationpreferences.rst:507
+msgid "Allow"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:195
+msgid ""
+"When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` is enabled, this "
+"system preference enables the automatic creation of patrons in Koha when "
+"they log in using Google OpenID Connect."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:199
+msgid ""
+"Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch "
+"<GoogleOpenIDConnectDefaultBranch-label>` and :ref:"
+"`GoogleOpenIDConnectDefaultCategory <GoogleOpenIDConnectDefaultCategory-"
+"label>` to set the default library and category code for those patrons "
+"created automatically."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:206
+msgid "GoogleOpenIDConnectDefaultBranch"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:208
+msgid ""
+"Asks: Use this branchcode when automatically registering a Google OpenID "
+"patron: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:213
+msgid ""
+"When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:"
+"`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` "
+"are enabled, this system preference determines the default home library for "
+"those patrons created automatically."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:217
+msgid ""
+"Enter a branchcode. Branchcodes can be found in the :ref:"
+"`libraries<libraries-label>` section of the administration module."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:220
+msgid ""
+"Make sure to fill out :ref:`GoogleOpenIDConnectDefaultCategory "
+"<GoogleOpenIDConnectDefaultCategory-label>` also."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:225
+msgid "GoogleOpenIDConnectDefaultCategory"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:227
+msgid ""
+"Asks: Use this category code when automatically registering a Google OpenID "
+"patron: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:232
+msgid ""
+"When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:"
+"`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` "
+"are enabled, this system preference determines the default patron category "
+"for those patrons created automatically."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:236
+msgid ""
+"Enter a category code. Category codes can be found in the :ref:`patron "
+"categories<patron-categories-label>` section of the administration module."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:240
+msgid ""
+"Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch "
+"<GoogleOpenIDConnectDefaultBranch-label>` also."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:245
+msgid "GoogleOpenIDConnectDomain"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:247
+msgid ""
+"Asks: Restrict Google OpenID Connect to this domain (or subdomain of this "
+"domain): \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:252
+msgid "Leave blank for all google domains"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:256
+msgid "This system preference limits the log in of patrons to certain domains."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:261
+msgid "Interface options"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:263
+msgid "These preference are related to your Koha interface"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:268
+msgid "AddressForFailedOverdueNotices"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:270
+msgid "Default: Blank"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:272
+msgid ""
+"Asks: Email address failed overdue notices are sent to: \\_\\_\\_ If left "
+"empty then it will fallback to the first defined address in the following "
+"list: Library ReplyTo, Library Email, ReplytoDefault and "
+"KohaAdminEmailAddress."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:278
+msgid ""
+"This system preference controls where the summarized overdue email for "
+"patrons without email addresses is sent to."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:284
+msgid "DebugLevel"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:286
+msgid "Default: lots of"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:288
+msgid ""
+"Asks: Show \\_\\_\\_ debugging information in the browser when an internal "
+"error occurs."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:293
+msgid "lots of - will show as much information as possible"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:295
+msgid "no - will only show basic error messages"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:297
+msgid "some - will show only some of the information available"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:301
+msgid ""
+"This system preference determines how much information will be sent to the "
+"user's screen when the system encounters an error. The most detail will be "
+"sent when the value level is set at 2, some detail will be sent when the "
+"value is set at 1, and only a basic error message will display when the "
+"value is set at 0. This setting is especially important when a system is new "
+"and the administration is interested in working out the bugs (errors or "
+"problems) quickly. Having detailed error messages makes quick fixes more "
+"likely in problem areas."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:313
+msgid "DefaultToLoggedInLibraryCircRules"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:315
+#: ../../source/administrationpreferences.rst:335
+#: ../../source/administrationpreferences.rst:356
+msgid "Default: all libraries"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:317
+msgid ""
+"Asks: When editing circulation rules show \\_\\_\\_ the rules by default."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:321
+#: ../../source/administrationpreferences.rst:342
+#: ../../source/administrationpreferences.rst:363
+msgid "all libraries"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:323
+#: ../../source/administrationpreferences.rst:344
+#: ../../source/administrationpreferences.rst:365
+msgid "logged in library's"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:327
+msgid ""
+"This system preference controls the default value in the library pull down "
+"found at the top of the :ref:`circulation and fines rules <circulation-and-"
+"fines-rules-label>`."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:333
+msgid "DefaultToLoggedInLibraryNoticesSlips"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:337
+msgid ""
+"Asks: When editing notices and slips show the \\_\\_\\_ notices and slips by "
+"default."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:348
+msgid ""
+"This system preference controls the default value in the library pull down "
+"found at the top of the :ref:`notices and slips <notices-and-slips-label>` "
+"tool."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:354
+msgid "DefaultToLoggedInLibraryOverdueTriggers"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:358
+msgid ""
+"Asks: When editing overdue notice/status triggers show the \\_\\_\\_ rules "
+"by default."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:369
+msgid ""
+"This system preference controls the default value in the library pull down "
+"found at the top of the :ref:`overdue notice/status triggers <overdue-notice/"
+"status-triggers-label>`."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:375
+msgid "CSVDelimiter"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:377
+msgid "Asks: Default separator for columns in an exported CSV file: \\_\\_\\_."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:379
+msgid "Default: semicolons"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:383
+msgid "#'s"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:385
+msgid "backslashes"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:387
+msgid "commas"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:389
+msgid "semicolons"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:391
+msgid "slashes"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:393
+msgid "tabs"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:397
+msgid ""
+"This system preference determines how reports exported from Koha will "
+"separate data. In many cases you will be able to change this option when "
+"exporting if you'd like."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:404
+msgid "KohaAdminEmailAddress"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:406
+msgid ""
+"This is the default 'From' address for emails unless there is one for the "
+"particular library, and is referred to when an internal error occurs."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:409
+msgid "Asks: Use \\_\\_\\_ as the email address for the administrator of Koha."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:413
+msgid ""
+"This system preference allows one email address to be used in warning "
+"messages set to the OPAC. If no email address is set for the library this "
+"address will receive messages from patrons regarding modification requests, "
+"purchase suggestions, and questions or information regarding overdue "
+"notices. It is recommended that a email address that can be accessed by "
+"multiple staff members be used for this purpose so that if one librarian is "
+"out the others can address these requests. This email address can be changed "
+"when needed."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:425
+msgid "noItemTypeImages"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:427
+msgid "Asks: \\_\\_\\_ itemtype icons in the staff interface."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:429
+msgid "Default: Show"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:433
+msgid "Don't show"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:435
+msgid "Show"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:439
+msgid ""
+"This system preference allows the system administrator to determine if users "
+"will be able to set and see an item type icon in the catalog in the staff "
+"interface."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:442
+msgid ""
+"If images of item types are disabled, text labels for item types will still "
+"appear in the staff interface."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:445
+msgid ""
+"The :ref:`OpacNoItemTypeImages <OpacNoItemTypeImages-label>` system "
+"preference is used to show or hide the itemtype images in the OPAC."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:451
+msgid "ReplytoDefault"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:453
+msgid ""
+"Asks: Use \\_\\_\\_ as the email address that will be set as the replyto in "
+"emails"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:458
+msgid ""
+"By default replies to notice emails will go to the `library email address "
+"<#libraries-groups>`__, if you would like to specify a default email address "
+"for all replies to notices you can do that here."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:465
+msgid "ReturnpathDefault"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:467
+msgid ""
+"Asks: Use \\_\\_\\_ as the email address set as the return path, if you "
+"leave this empty the KohaAdminEmailAddress will be used."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:472
+msgid ""
+"The return path is the email address that bounces will be delivered to. By "
+"default bounced notices will go to the `library email address <#libraries-"
+"groups>`__, if you would like to specify a default email address for bounces "
+"to go to then fill in this system preference."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:480
+msgid "SendAllEmailsTo"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:482
+msgid ""
+"Asks: Email to redirect all messages to: \\_\\_\\_ (Leave this field empty "
+"to send messages to their normal recipient)"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:487
+msgid ""
+"This system preference is used to override any patron email address with "
+"this one when sending notices. This is meant to be used in a testing "
+"environment to test notices and to avoid spamming patrons."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:491
+#: ../../source/administrationpreferences.rst:645
+#: ../../source/administrationpreferences.rst:669
+#: ../../source/administrationpreferences.rst:789
+#: ../../source/administrationpreferences.rst:843
+#: ../../source/administrationpreferences.rst:889
+#: ../../source/administrationpreferences.rst:909
+msgid "**Important**"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:493
+msgid ""
+"This is not to be used in a production environment. Otherwise, no patron "
+"will receive their intended notices."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:499
+msgid "virtualshelves"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:501
+msgid "Default: Allow"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:503
+msgid ""
+"Asks: \\_\\_\\_ staff and patrons to create and view saved lists of books."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:513
+msgid ""
+"This system preference controls whether the lists functionality will be "
+"available in the staff interface and OPAC. If this is set to \"Don't allow\" "
+"then no one will be able to save items to public or private lists."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:521
+msgid "Login options"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:523
+msgid "These preferences are related to logging into your Koha system"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:528
+msgid "AutoLocation"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:530
+msgid "Default: Don't require"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:532
+msgid ""
+"Asks: \\_\\_\\_ staff to log in from a computer in the IP address range "
+"specified by their library (if any)."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:535
+msgid "Set IP address range in the library administration area"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:537
+msgid ""
+"*Get there:* More > Administration > Basic Parameters > :ref:`Libraries "
+"<libraries-label>`"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:541
+msgid "Don't require"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:543
+msgid "Require"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:547
+msgid ""
+"This system preference protects the system by blocking unauthorized users "
+"from accessing the staff interface program and settings. Authorized and "
+"unauthorized users are determined by their computer's IP addresses. When the "
+"preference is set to 'Require', IP authorization is in effect and "
+"unauthorized IP addresses will be blocked. This means that staff cannot work "
+"from home unless their IP address has been authorized. When set to 'Don't "
+"require', anyone with a staff interface login will have access no matter "
+"which IP address they are using."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:559
+msgid "IndependentBranches"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:561
+msgid ""
+"Asks: Prevent staff (but not superlibrarians) from modifying objects (holds, "
+"items, patrons, etc.) belonging to other libraries: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:574
+msgid ""
+"This system preference should only be used by library systems which are "
+"sharing a single Koha installation among multiple branches but are "
+"considered independent organizations, meaning they do not share material or "
+"patrons with other branches and do not plan to change that in the future. If "
+"set to 'Yes' it increases the security between library branches by:"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:581
+msgid ""
+"prohibiting staff users from logging into another library from within the "
+"staff interface,"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:584
+msgid ""
+"filtering out patrons from patron searches who are not a part of the login "
+"library conducting the search,"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:587
+msgid ""
+"limiting the location choices to the login library when adding or modifying "
+"an item record,"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:590
+msgid ""
+"preventing users from other library locations from placing holds or checking "
+"out materials from library branches other than their own, and"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:593
+msgid ""
+"preventing staff from editing item records which belong to other library "
+"branches."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:596
+msgid ""
+"All of these security safeguards can be overridden only by the "
+"superlibrarian, the highest level of privileges."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:601
+msgid ""
+"It is important that this value be set before going live and that it **NOT** "
+"be changed while in production."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:607
+msgid "IndependentBranchesPatronModifications"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:611
+msgid ""
+"Asks: Prevent staff (but not superlibrarians) from viewing and approving/"
+"denying patron modification requests for patrons belonging to other "
+"libraries. \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:624
+msgid "SessionRestrictionByIP"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:626
+msgid "Default: Enable"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:628
+msgid ""
+"Asks: \\_\\_\\_ check for change in remote IP address for session security. "
+"Disable only when remote IP address changes frequently."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:633
+msgid "Disable"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:635
+msgid "Enable"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:639
+msgid ""
+"When this system preference is set to 'Enable' Koha will log you out of the "
+"staff interface if your IP address changes as a security measure. For some "
+"systems the IP address changes frequently so you'll want to set this system "
+"preference to 'Disable' to prevent Koha from logging you out of the staff "
+"interface every time that happens."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:647
+msgid ""
+"This is meant to help those whose IP address changes several times during "
+"the day, setting this system preference to 'Disable' is not recommended "
+"otherwise because it is removing important security features from your staff "
+"interface."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:655
+msgid "SessionStorage"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:657
+msgid "Default: in the MySQL database"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:659
+msgid "Asks: Store login session information \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:663
+msgid "as temporary files"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:665
+msgid "in the MySQL database"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:667
+msgid "in the PostgreSQL database"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:671
+msgid "PostgreSQL is not yet supported"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:675
+msgid ""
+"This system preference allows administrators to choose what format session "
+"data is stored in during web sessions."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:681
+msgid "timeout"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:683
+msgid "Default: 12000000"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:685
+msgid ""
+"Asks: Automatically log out users after \\_\\_\\_ seconds of inactivity."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:689
+msgid ""
+"This system preference sets the length of time the staff interface or OPAC "
+"accounts can be left inactive before re-logging in is necessary. The value "
+"of this system preference is in seconds. At this time, the amount of time "
+"before a session times out must be the same for both the Staff Client and "
+"the OPAC."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:698
+msgid "SSL client certificate authentication"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:703
+msgid "AllowPKIAuth"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:705
+msgid "Default: no"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:707
+msgid "Asks: Use \\_\\_\\_ field for SSL client certificate authentication"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:711
+msgid "no"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:713
+msgid "the common name"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:715
+msgid "the email address"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:719
+msgid "System preferences"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:721
+msgid "UnsubscribeReflectionDelay, PatronAnonymizeDelay & Patron Removal Delay"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:723
+msgid ""
+"This is a new feature that allows you to set a certain amount of days after "
+"a patron has submitted an unsubscribe request(refused consent), anonymize "
+"accounts that are locked/expired and remove anonymized patrons."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:728
+msgid "SearchEngine"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:730
+msgid "Default: Zebra"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:732
+msgid "Asks: Use following search engine: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:736
+msgid "Elasticsearch"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:738
+msgid "Zebra"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:743
+msgid "Share anonymous usage statistics"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:745
+msgid ""
+"As an open source project Koha is used all over the world. These preference "
+"will help us keep more accurate statistics on where Koha is being used. If "
+"you choose to share your information, it will be published on the `Hea Koha "
+"community website <http://hea.koha-community.org>`__. You will need to "
+"enable the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob "
+"to send this information at regular intervals to the community."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:756
+msgid "UsageStats"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:758
+msgid "Default: Don't share"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:760
+msgid "Asks: \\_\\_\\_ anonymous Koha usage data with the Koha community."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:764
+msgid "Don't share"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:766
+#: ../../source/administrationpreferences.rst:826
+msgid "Share"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:770
+#: ../../source/administrationpreferences.rst:784
+#: ../../source/administrationpreferences.rst:884
+#: ../../source/administrationpreferences.rst:904
+msgid ""
+"This data is stored to help track usage of Koha around the world. If you "
+"choose to share your information, it will be published on the `Hea Koha "
+"community website <http://hea.koha-community.org>`__. This information is "
+"sent using the :ref:`share usage stats <cron-share-usage-stats-label>` "
+"cronjob."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:778
+msgid "UsageStatsCountry"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:780
+msgid "Asks: The country where your library is located: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:791
+#: ../../source/administrationpreferences.rst:891
+#: ../../source/administrationpreferences.rst:911
+msgid ""
+"This system preference depends on the `UsageStats <#usagestats>`__ "
+"preference. Set that to 'Share' to share your information."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:797
+msgid "UsageStatsGeolocation"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:799
+msgid "Asks: Geolocation of the main library: \\_\\_\\_"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:801
+msgid "Default: blank"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:805
+msgid ""
+"Note that this value has no effect if the :ref:`UsageStats <UsageStats-"
+"label>` system preference is set to 'Don't share'."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:808
+msgid ""
+"The information in this system preference is populated by the geolocation "
+"information on the :ref:`usage statistics administration page<share-your-"
+"usage-statistics-label>`."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:814
+msgid "UsageStatsLibrariesInfo"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:816
+msgid "Default: Do not Share"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:818
+msgid ""
+"Asks: \\_\\_\\_ libraries information (name, url, country) Note that this "
+"value has no effect if the :ref:`UsageStats <UsageStats-label>` system "
+"preference is set to \"Don't share\""
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:824
+msgid "Do not Share"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:831
+msgid "UsageStatsLibraryName"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:833
+msgid ""
+"Asks: The library name \\_\\_\\_ will be shown on the `Hea Koha community "
+"website <http://hea.koha-community.org>`__."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:838
+msgid ""
+"This data is stored to help track usage of Koha around the world. If you "
+"choose to share your information, it will be published on the `Hea Koha "
+"community website <http://hea.koha-community.org>`__. This information is "
+"sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron "
+"job."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:845
+msgid ""
+"This system preference depends on the `UsageStats <#usagestats>`__ "
+"preference. Set that to 'Share' to share your information. If this field is "
+"empty data will be sent anonymously if you choose 'Share' for the "
+"`UsageStats <#usagestats>`__ preference."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:853
+msgid "UsageStatsLibraryType"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:855
+msgid "Default: public"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:857
+msgid ""
+"Asks: The library type \\_\\_\\_ will be shown on the `Hea Koha community "
+"website <http://hea.koha-community.org>`__."
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:862
+msgid "academic"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:864
+msgid "corporate"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:866
+msgid "government"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:868
+msgid "private"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:870
+msgid "public"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:872
+msgid "religious organization"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:874
+msgid "research"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:876
+msgid "school"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:878
+msgid "society or association"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:880
+msgid "subscription"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:897
+msgid "UsageStatsLibraryUrl"
+msgstr ""
+
+#: ../../source/administrationpreferences.rst:899
+msgid ""
+"Asks: The library URL \\_\\_\\_ will be shown on the `Hea Koha community "
+"website <http://hea.koha-community.org>`__."
+msgstr ""
