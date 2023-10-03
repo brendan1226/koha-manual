@@ -75,6 +75,12 @@ uncomment one or all.
       <org_name>ptfs-europe</org_name>
       <service>github</service>
     </repo>
+     <repo>
+       <name>Solutions inLibro</name>
+       <org_name>inLibro</org_name>
+       <service>github</service>
+   </repo>
+     -->
   </plugin_repos>
 
 .. _use-plugins-label:
