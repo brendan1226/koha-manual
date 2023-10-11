@@ -3649,6 +3649,11 @@ Description:
 
    This setting does not affect :ref:`anonymous suggestions <anonsuggestions-label>`.
 
+.. Note::
+
+   This affects only suggestions that are 'pending'. Once the status of the
+   suggestion changes, it is no longer considered 'open'.
+
 .. _maxtotalsuggestions-numberofsuggestionsdays-label:
 
 MaxTotalSuggestions and NumberOfSuggestionDays
