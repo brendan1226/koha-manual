@@ -6284,14 +6284,16 @@ Adding a Z39.50 target
          this. Koha ships with some sample XSLT files in the
          /koha-tmpl/intranet-tmpl/prog/en/xslt/ directory ready for use:
 
-         -  Del952.xsl: Remove items (MARC21)
+         -  Del952.xsl: Remove Koha items (field 952) (MARC21)
 
-         -  Del995.xsl: Remove items (UNIMARC)
+         -  Del995.xsl: Remove Koha items (field 995) (UNIMARC)
 
-         -  Del9LinksExcept952.xsl: Remove $9 links. Skip item fields
+         -  Del9LinksExcept952.xsl: Remove links to authorities in
+            bibliographic records ($9), except in the case of 952$9 (itemnumber)
             (MARC21)
 
-         -  Del9LinksExcept995.xsl: Remove $9 links. Skip item fields
+         -  Del9LinksExcept995.xsl: Remove links to authorities in
+            bibliographic records ($9), except in the case of 995$9 (itemnumber)
             (UNIMARC)
 
 - Click 'Save'.
