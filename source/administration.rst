@@ -6200,91 +6200,101 @@ Once the form is completed, click 'Submit' to save the new email domain.
 .. _z39.50/sru-servers-label:
 
 Z39.50/SRU servers
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Z39.50 is a client/server protocol for searching and retrieving
-information from remote computer databases, in short it's a tool used
+information from remote computer databases. In short, it's a tool used
 for copy cataloging.
 
-SRU- Search/Retrieve via URL - is a standard XML-based protocol for
-search queries, utilizing CQL - Contextual Query Language - a standard
+SRU (Search/Retrieve via URL) is a standard XML-based protocol for
+search queries, utilizing CQL (Contextual Query Language), a standard
 syntax for representing queries.
 
 Using Koha you can connect to any Z39.50 or SRU target that is publicly
-available or that you have the log in information to and copy both
-bibliographic and/or authority records from that source.
+available or that you have the log in information to and copy
+bibliographic or authority records from that source.
 
 -  *Get there:* More > Administration > Additional parameters >
    Z39.50/SRU servers
 
 Koha comes with a default list of Z39.50/SRU targets set up that you can
-add to, edit or delete
+add to, edit or delete.
 
-|image232|
+|z39list|
 
 To find additional Z39.50 targets you use IndexData's IRSpy:
 `http://irspy.indexdata.com <http://irspy.indexdata.com/>`__ or the
-Library of Congress's list of targets http://www.loc.gov/z3950/
+Library of Congress's list of targets http://www.loc.gov/z3950/.
 
 .. _add-a-z39.50-target-label:
 
-Add a Z39.50 target
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding a Z39.50 target
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  From the main Z39.50 page, click 'New Z39.50 server'
+-  From the main Z39.50 page, click 'New Z39.50 server'.
 
-   |image233|
+   |newz39|
 
-   -  'Z39.50 server' should be populated with a name that will help you
-      identify the source (such as the library name).
+   -  Server name: enter a name that will help you identify the source (such as
+      the library name). It will be saved in capital letters.
 
-   -  'Hostname' will be the address to the Z39.50 target.
+   -  Hostname: enter the address to the Z39.50 target.
 
-   -  'Port' tells Koha what port to listen on to get results from this
-      target.
+   -  Port: enter the port number to listen on to get results from this target.
 
-   -  'Userid' and 'Password' are only required for servers that are
-      password protected.
+   -  Database: enter the name of the database.
 
-   -  Check the 'Preselected' box if you want this target to always be
+   -  Userid: some servers might be password protected. If that is the case for
+      the server you are trying to add, enter your user ID for that source.
+
+   -  Password: if the server is password protected, enter your password for
+      that source.
+
+   -  Preselected: check this box if you want this target to always be
       selected by default.
 
-   -  'Rank' lets you enter where in the list you'd like this target to
-      appear.
+   -  Rank: enter a number representing where in the list you'd like this target
+      to appear. 0 is the top position, then 1, 2, etc.
 
-      -  If this is left blank the targets will be in alphabetical
-         order.
+      -  If this is left blank the targets will be in alphabetical order.
 
-   -  'Attributes' lets you define PQF attributes to be added to all queries.
+   -  Attributes: enter PQF attributes to be added to all queries.
 
-   -  'Syntax' is the MARC flavor you use.
+   -  Syntax: choose the MARC flavor used by this target.
 
-   -  'Encoding' tells the system how to read special characters.
+   -  Encoding: choose the character encoding used by this target.
 
-   -  'Timeout' is helpful for targets that take a long while. You can
-      set the timeout so that it doesn't keep trying the target if
-      results aren't found in a reasonable amount of time.
+      .. Note::
 
-   -  'Record type' lets you define if this is a bibliographic or an
-      authority target.
+         If you notice special characters don't appear correctly when you
+         import records through Z39.50, it means the encoding is wrong. Change
+         it to another and try importing again.
 
-   -  'XSLT file(s)' lets enter one or more (comma-separated) XSLT file
-      names that you want to apply on the search results.
+   -  Timeout: enter a number of seconds after which to stop trying to search
+      the target if results aren't found in a reasonable amount of time. It is
+      helpful for targets that take a long while.
+
+   -  Record type: choose if this is a bibliographic or an authority target.
+
+   -  XSLT file(s) for transforming results: enter one or more (comma-separated)
+      XSLT file names that you want to apply on the search results.
 
       -  When retrieving records from external targets you may wish to
          automate some changes to those records. XSLT's allow you to do
          this. Koha ships with some sample XSLT files in the
          /koha-tmpl/intranet-tmpl/prog/en/xslt/ directory ready for use:
 
-         -  Del952.xsl: Remove items (MARC21/NORMARC)
+         -  Del952.xsl: Remove items (MARC21)
 
          -  Del995.xsl: Remove items (UNIMARC)
 
          -  Del9LinksExcept952.xsl: Remove $9 links. Skip item fields
-            (MARC21/NORMARC)
+            (MARC21)
 
          -  Del9LinksExcept995.xsl: Remove $9 links. Skip item fields
             (UNIMARC)
+
+- Click 'Save'.
 
 .. _suggested-bibliographic-z39.50-targets-label:
 
@@ -6297,8 +6307,9 @@ http://wiki.koha-community.org/wiki/Koha_Open_Z39.50_Sources. You can
 also find open Z39.50 targets by visiting IRSpy:
 http://irspy.indexdata.com.
 
-The following targets have been used successfully by other Koha
-libraries (in the Americas):
+The following targets have been used successfully by other Koha libraries:
+
+.. Check if they still work! 
 
 -  ACCESS PENNSYLVANIA 205.247.101.11:210 INNOPAC
 
@@ -6346,6 +6357,8 @@ Suggested authority Z39.50 targets
 
 The following targets have been used successfully by other Koha
 libraries (in the Americas):
+
+.. Check if they still work! 
 
 -  LIBRARIESAUSTRALIA AUTHORITIES
    z3950-test.librariesaustralia.nla.gov.au:210 AuthTraining Userid:

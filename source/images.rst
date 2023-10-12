@@ -374,6 +374,9 @@
 .. |newsmtpserver| image:: images/admin/additional/newsmtpserver.png
         :alt: New SMTP server form
 
+.. |newz39| image:: images/admin/additional/newz39.png
+        :alt: New Z39.50 server form
+
 .. |setcurrencyhide| image:: images/admin/additional/setcurrencyhide.png
         :alt: The currencies table settings, the symbol and ISO code columns are marked as hidden
 
@@ -389,6 +392,8 @@
 .. |togglecolumns| image:: images/admin/additional/togglecolumns.png
         :alt: The button 'Columns' above the currencies administration table is clicked open and all the column names appear
 
+.. |z39list| image:: images/admin/additional/z39list.png
+        :alt: List of Z39.50 and SRU servers
 
 .. BASIC PARAMETERS
 
@@ -2924,8 +2929,6 @@
         :alt: Classification sources, classification filing rules and classification splitting rules tables
 .. |image208| image:: images/admin/cataloging/addclasssource.png
         :alt: Form to add a new classification source
-.. |image232| image:: images/admin/additional/z39list.png
-.. |image233| image:: images/admin/additional/newz39.png
 .. |image234| image:: images/admin/additional/newsru.png
 .. |image235| image:: images/admin/additional/didyoumean.png
 .. |image236| image:: images/admin/additional/didyoumeandrag.png
