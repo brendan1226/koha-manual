@@ -3654,6 +3654,16 @@ Description:
    This affects only suggestions that are 'pending'. Once the status of the
    suggestion changes, it is no longer considered 'open'.
 
+   .. Bug 35049
+
+.. Note::
+
+   This setting only affects suggestions made by the patron in the OPAC. It does
+   not prevent staff from
+   :ref:`making suggestions in the name of the patron in the staff interface <purchase-suggestions-label>`.
+
+   .. Bug 21889
+
 .. _maxtotalsuggestions-numberofsuggestionsdays-label:
 
 MaxTotalSuggestions and NumberOfSuggestionDays
