@@ -6222,14 +6222,15 @@ add to, edit or delete.
 
 |z39list|
 
-To find additional Z39.50 targets you use IndexData's IRSpy:
-`http://irspy.indexdata.com <http://irspy.indexdata.com/>`__ or the
-Library of Congress's list of targets http://www.loc.gov/z3950/.
-
 .. _add-a-z39.50-target-label:
 
 Adding a Z39.50 target
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To find additional Z39.50 targets, you can use IndexData's IRSpy:
+`http://irspy.indexdata.com <http://irspy.indexdata.com/>`__ or the
+Library of Congress's list of targets http://www.loc.gov/z3950/. You can also
+contact individual libraries and ask for their Z39.50 information.
 
 -  From the main Z39.50 page, click 'New Z39.50 server'.
 
