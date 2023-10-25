@@ -1,2 +1,3 @@
 # See BUILDDIR in Makefile.
 build/
+locales/
