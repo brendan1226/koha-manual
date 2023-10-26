@@ -8,7 +8,7 @@ About Koha
 The **About Koha** area will give you important server information as well
 as general information about Koha.
 
--  *Get there:* More > About Koha
+-  *Get there:* More > About Koha xxx
 
 .. _server-information-label:
 
