@@ -60,4 +60,5 @@ And it will list all the available options. Some useful ones are
 > make linkcheck
 
 ### Generate .po files for translation
-> make gettext
+
+Have a look at the [koha-manual-i18n](https://gitlab.com/koha-community.org/koha-manual-i18n) project.
