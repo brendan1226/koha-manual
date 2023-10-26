@@ -35,5 +35,5 @@ production:
     - make all_html # build/LANG/html
     - rsync -c -u -r -e "ssh" --del --progress build/* chrisc@www.koha-community.org:/var/www/manual/23.11/
     only:
-        - master@koha-community/koha-manual
+        - main@koha-community/koha-manual
     environment: production
