@@ -413,6 +413,12 @@ Description:
 TrackLastPatronActivity
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version note
+  
+  This system preference was replaced by
+  :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+  in version 23.11.
+
 Asks: \_\_\_ track last patron activity. Everytime a patron will connect,
 the borrowers.lastseen will be updated with the current time.
 
@@ -423,6 +429,71 @@ Values:
 -  Don't
 
 -  Do
+
+.. _tracklastpatronactivitytriggers-label:
+
+TrackLastPatronActivityTriggers
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version note
+
+   This system preference was added in version 23.11. It replaces
+   :ref:`TrackLastPatronActivity <tracklastpatronactivity-label>`.
+
+Asks: Select which patron activities should be tracked to signify patron
+activity. The first time each day that one of these activities occurs,
+borrowers.lastseen will update with the current date and time. \_\_\_
+
+Default: none
+
+Values:
+
+-  [Select all]
+
+-  Checking out an item
+
+-  Connection to Koha via SIP or ILSDI
+
+-  Login
+
+-  Places an article request
+
+-  Placing a hold on an item
+
+-  Renewing an item
+
+-  Returning an item
+
+Description:
+
+-  This system preference allows libraries to decide which action triggers an
+   update of the patron's "Date last seen".
+
+   -  Checking out an item: date last seen is updated when staff
+      :ref:`checks out an item to the patron <check-out-(issuing)-label>`.
+
+   -  Connection to Koha via SIP or ILSDI: date last seen is updated when the
+      patron logs into a third-party service using SIP or ILSDI (online
+      resources, for example).
+
+   -  Login: date last seen is updated when
+      :ref:`the patron logs into the OPAC <your-account-label>` or when
+      a staff member logs into the staff interface.
+
+   -  Places an article request: date last seen is updated when the patron
+      places an article request in the OPAC, or when a staff member
+      :ref:`places an article request in the staff interface <placing-article-requests-label>`
+      on behalf of the patron.
+
+   -  Renewing an item: date last seen is updated either when
+      :ref:`staff renews a checked out item for the patron <renewing-label>`, or
+      :ref:`the patron renews their checkout through their OPAC account <your-summary-label>`.
+
+   -  Returning an item: date last seen is updated when
+      :ref:`staff checks in an item <check-in-(returning)-label>` for the patron.
+
+-  If no activities are selected, patron activity is not tracked and the
+   borrowers.lastseen field is not updated.
 
 .. _usedischarge-label:
 
