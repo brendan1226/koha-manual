@@ -88,8 +88,8 @@ is at least one search term or one limit selected.
 |advancedsearchform|
 
 The option to see the Search History within the Advanced Search feature exists if the 
-system preference, EnableSearchHistory is set to Keep.  This system preference controls 
-whether the staff interface keeps search history for logged in users.Search history
+system preference, EnableSearchHistory is set to Keep. This system preference controls 
+whether the staff interface keeps search history for logged in users. Search history
 will be accessible under the link to your account at the top right of the staff interface 
 and additionally under the Advanced Search option.
 
