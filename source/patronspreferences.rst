@@ -413,11 +413,11 @@ Description:
 TrackLastPatronActivity
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. Admonition:: Version note
+.. Attention::
   
   This system preference was replaced by
   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
-  in version 23.11.
+  from version 23.11.
 
 Asks: \_\_\_ track last patron activity. Everytime a patron will connect,
 the borrowers.lastseen will be updated with the current time.
@@ -437,7 +437,7 @@ TrackLastPatronActivityTriggers
 
 .. Admonition:: Version note
 
-   This system preference was added in version 23.11. It replaces
+   This system preference was added from version 23.11. It replaces
    :ref:`TrackLastPatronActivity <tracklastpatronactivity-label>`.
 
 Asks: Select which patron activities should be tracked to signify patron
