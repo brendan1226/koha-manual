@@ -1901,6 +1901,15 @@
 .. |biboptions| image:: images/opac/bibdetail/biboptions.png
         :alt: List of options: Place hold, Place recall, Print, Request article, Save to your lists, Add to your cart, Suggest for purchase, Report a concern, Unhighlight, Send to device, Save record, More searches
 
+.. |browsesearchopac| image:: images/opac/bibdetail/browsesearchopac.png
+        :alt: Opac search bar and "More searches" area, with "Browse search" one of the links displayed alongside "Advanced search", "Tag cloud" and "Libraries".
+
+.. |browsesearchpage| image:: images/opac/bibdetail/browsesearchpage.png
+        :alt: Browse search page on the Opac, with a search box and search options.
+
+.. |browsesearchresults| image:: images/opac/bibdetail/browsesearchresults.png
+        :alt: Browse search page on the Opac. The term "yousafzai" is in the search box. Search type "Author" and "Fuzzy" are selected. There are four results displayed underneath the search button. The section for the result "Yousafzai, Malala," is open showing a list of three titles.
+
 .. |cartcontents| image:: images/opac/cartcontents.png
         :alt: Content of the cart
 

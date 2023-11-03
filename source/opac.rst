@@ -16,6 +16,8 @@ perform a more detailed search.
 
 |searchboxopac|
 
+If Elasticsearch is used and the :ref:`OpacBrowseSearch system preference <opacbrowsesearch-label>` is enabled, you will also see the :ref:`Browse search <browse-search-label>` option.
+
 .. Note:: 
    
    For more on searching check the :ref:`Searching<searching-label>` chapter in

@@ -1914,6 +1914,34 @@ Description:
 -  This system preference will control the option to return to your results
    and/or browse them from the detail page in the OPAC.
 
+.. _opacbrowsesearch-label:
+
+OpacBrowseSearch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ interface for browsing all holdings (Elasticsearch only).
+
+Values:
+  
+-  Disable
+  
+-  Enable
+
+Default: Disable
+
+Description:
+
+-  This system preference allows Opac users to browse records by Author, Title or Subject.
+
+-  When set to "Enable", the "Browse search" option appears in the Opac "More searches" area.
+
+.. Warning ::
+
+     This system preference only has an effect when Elasticsearch is set up as the search engine.
+     
+     If you are not sure which search engine your Koha system is using, start by checking the :ref:`SearchEngine system preference <searchengine-label>`.
+
+
 .. _opaccatalogconcerns-label:
 
 OpacCatalogConcerns

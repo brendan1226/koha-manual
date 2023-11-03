@@ -537,6 +537,29 @@ the information on total issues found in the items table).
 See more about indexes and which MARC fields are indexed in each in the
 :ref:`Koha search indexes<koha-search-indexes-label>` section below.
 
+.. _browse-search-label:
+
+Opac browse search
+-------------------------------------------------------------------------------
+
+When Elasticsearch is used, a browse search option is available on the Opac. It is enabled using the :ref:`OpacBrowseSearch system preference <opacbrowsesearch-label>`. The option then appears as a link in the Opac "More searches" area.
+
+|browsesearchopac|
+
+On the browse search page, enter your terms in the "Search for" box.
+Use the "Search type" menu to select either the Author, Subject or Title search.
+Underneath the search box, radio buttons allow you to choose between an "Exact", "Fuzzy" or "Really fuzzy" search.
+
+When you land on the page, the "Author" search type and "Fuzzy" search mode are selected by default.
+
+|browsesearchpage|
+
+When you click the search button, you will see a list of results that begin with the text you entered in the search box.
+Clicking on a result opens a section listing the catalogue records that match this search result.
+From there, it is possible to click through to the full record.
+
+|browsesearchresults|
+
 .. _search-results-label:
 
 Search results
