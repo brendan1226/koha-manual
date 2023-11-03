@@ -300,6 +300,22 @@ It will also be an option when :ref:`creating a basket<create-a-basket-label>`.
 
 |addbasket|
 
+.. _vendor-issues-label:
+
+Recording issues with vendors
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version note
+
+   This feature is available from version 23.11.
+
+Vendor issues are a way to keep track of problems that might arise with vendors.
+This helps when comes the time to renegociate contracts.
+
+To add an issue,
+
+-  Click 'Issues'
+
 .. _managing-purchase-suggestions-label:
 
 Managing purchase suggestions
