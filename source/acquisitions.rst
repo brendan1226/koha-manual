@@ -1070,7 +1070,7 @@ Accounting information.
       See the section :ref:`Dealing with uncertain prices <uncertain-prices-label>` 
       below to learn how to manage uncertain prices.
 
--  Tax rate: ff you are charged sales tax, choose the rate.
+-  Tax rate: if you are charged sales tax, choose the rate.
    
    -  This field is populated by the :ref:`TaxRates <TaxRates-label>` system preference.
 
