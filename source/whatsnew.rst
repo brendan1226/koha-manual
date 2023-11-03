@@ -36,5 +36,6 @@ system preference replaces the
 and allows a more granular control of which action triggers the update of the
 patron's "last seen" date (borrowers.lastseen). Previously, this database column
 was only updated when the patron logged into the OPAC or via SIP2. But this
-excluded patrons who might check out a lot from the library, but never log into
-the OPAC. The library can now decide which activities to track from a list.
+excluded patrons who might check out a lot of items from the library, but never
+log into the OPAC. The library can now decide which activities to track from a
+list.
