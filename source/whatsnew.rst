@@ -23,6 +23,16 @@ notes to find an exhaustive list of all changes in Koha for each version.
 
    .. Update with link when it is available.
 
+.. _whats-new-23-11-vendor-issues-label:
+
+Vendor issues
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to :ref:`record problems with vendors <vendor-issues-label>`
+in the acquisitions module. It is a way to keep track of the various issues that
+might arise in the course of a contract, and it might be helpful when the time
+comes to renegociate.
+
 .. _whats-new-23-11-sysprefs-label:
 
 New system preferences

@@ -173,6 +173,9 @@
 .. |newvendor-interfaces| image:: images/acquisitions/newvendor-interfaces.png
         :alt: Interfaces section of the new vendor form
 
+.. |newvendorissue| image:: images/acquisitions/newvendorissue.png
+        :alt: New vendor issue form
+
 .. |noinvoicefiles| image:: images/acquisitions/noinvoicefiles.png
         :alt: A message says 'This invoice has no files attached.' above a form to upload files
 
@@ -319,6 +322,9 @@
 
 .. |uncertainprices| image:: images/acquisitions/uncertainprices.png
         :alt: Uncertain prices page
+
+.. |vendorissues| image:: images/acquisitions/vendorissues.png
+        :alt: Table of vendor issues, showing the issue ID, the issue type, and the started on and ended on dates. Action buttons are Edit and Delete.
 
 .. |vendorpage| image:: images/acquisitions/vendorpage.png
         :alt: Vendor information page

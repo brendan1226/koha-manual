@@ -312,9 +312,42 @@ Recording issues with vendors
 Vendor issues are a way to keep track of problems that might arise with vendors.
 This helps when comes the time to renegociate contracts.
 
-To add an issue,
+To access vendor issues, go to the vendor's page and click on 'Issues' from the
+menu on the left side.
 
--  Click 'Issues'
+|vendorpage|
+
+This page will show all the issues that have been recorded for this vendor.
+
+|vendorissues|
+
+To record a new issue,
+
+-  Click 'New issue'
+
+-  Fill out the form with the issue information.
+
+   |newvendorissue|
+
+   -  Type: choose the type of issue.
+
+      .. Note::
+
+         Values in this drop-down menu are managed in the VENDOR\_ISSUE\_TYPE
+         :ref:`authorized value category <existing-values-label>`.
+
+   -  Started on: choose the date on which the issue started.
+
+   -  Ended on: choose the date on which the issue ended, if that is the case.
+
+   -  Notes: enter details about the issue.
+
+-  Click 'Submit'.
+
+To edit an existing issue, click the 'Edit' button in the table.
+
+If an issue is no longer relevant, you can delete it by clicking the 'Delete'
+button in the table.
 
 .. _managing-purchase-suggestions-label:
 

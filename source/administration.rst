@@ -1339,6 +1339,11 @@ is likely to use or that are used by the system.
    -  Values used as types of interfaces for :ref:`vendor <add-a-vendor-label>`
       interfaces in the acquisitions module.
 
+-  VENDOR\_ISSUE\_TYPE
+
+   -  Values used as a type of issue with a vendor when
+      :ref:`adding an issue <vendor-issues-label>` in the acquisitions module.
+
 -  VENDOR\_TYPE
 
    -  Values used to categorize :ref:`vendors <add-a-vendor-label>` in the
