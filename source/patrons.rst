@@ -3093,19 +3093,19 @@ files can be uploaded from.
 .. _purchase-suggestions-label:
 
 Purchase suggestions
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If the patron has made any purchase suggestions you will see a purchase
 suggestions tab on the patron record.
 
-|image1247|
+|purchasesuggestions|
 
 From here you can see all suggestions made by the patron and their
 status, you can also create a purchase suggestion on the patron's behalf
 by clicking the 'New purchase suggestion' button at the top.
 
 Learn more about :ref:`managing purchase suggestions <managing-purchase-suggestions-label>` in the
-`Acquisitions <#acqmodule>`__ chapter of this manual.
+Acquisitions chapter of this manual.
 
 .. _patron-discharges-label:
 

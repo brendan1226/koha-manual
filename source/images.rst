@@ -2374,6 +2374,9 @@
 .. |payselected-select| image:: images/patrons/payselected-select.png
         :alt: Make a payment tab in the patron's accounting section, two of the three charges are selected
 
+.. |purchasesuggestions| image:: images/patrons/purchasesuggestions.png
+        :alt: Purchase suggestions page in the patron's account
+
 .. |relativescheckouts| image:: images/patrons/relativescheckouts.png
         :alt: List of the patron's relatives' checkouts
 
@@ -3442,7 +3445,6 @@
 .. |image1244| image:: images/tools/upload/uploadresult.png
 .. |image1245| image:: images/tools/upload/uploadsearch.png
 .. |image1246| image:: images/circ/paypalpaid.png
-.. |image1247| image:: images/patrons/purchasesuggestions.png
 .. |image1253| image:: images/patrons/patronsearchfilters.png
 .. |image1258| image:: images/circ/SpecifyReturnDate.png
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png
