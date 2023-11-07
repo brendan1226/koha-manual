@@ -676,3 +676,136 @@ Click through to the title detail and use the Edit button
 At the bottom of the screen use the “Remove from this package” link
 
 .. image:: ./images/erm/image42.png
+
+Data Providers
+--------------
+
+Data Providers (or Data Platforms) are the organisations who provide usage statistics for your electronic resources. This could be a vendor or a platform provider. The data provider record contains information about SUSHI credentials and any COUNTER data which has been harvested from the provider.
+
+Definitions:
+
+**SUSHI** (Standardized Usage Statistics Harvesting Initiative) - `SUSHI https://www.niso.org/standards-committees/sushi`_ is an ANSI/NISO standard that defines the model for harvesting e-resource usage data. It is designed to work with 
+
+**COUNTER** provides the standard that enables the knowledge community to count the use of electronic resources. Known as the `Code of Practice https://www.projectcounter.org/code-of-practice-five-zero-two/`_, the standard ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data. Koha currently only supports version 5 of the COUNTER standard. 
+
+
+**Set up**
+
+Before you start to create new Agreement records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also, ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
+
+Create a Data Provider record
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+From the ERM Home page click on the Data providers link in the left hand menu
+
+Get there: More > E-Resource management > Data providers
+
+Use the + New data provider button at the top of the Agreements table
+
+.. image:: ./images/erm/imagexxx.png
+
+You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the Project Counter Registry and add the provider details automatically for you unless you select the Create manually button. 
+
+Start typing in the Data provider name box to see a list of providers registered on the Project Counter Registry. 
+
+.. image:: ./images/erm/imagexxx.png
+
+By setting the Harvester status to “Active” it will be picked up by the background harvesting cronjob (erm_run_harvester.pl).  
+
+Report types is a required field and this defines which report type data is harvester from the provider. For more information about the report types, see here. If you are unsure which report types your provider supports, check the Project Counter Registry and search for the provider. 
+
+.. image:: ./images/erm/imagexxx.png
+
+.. image:: ./images/erm/imagexxx.png
+
+If you do not create the provider manually, the SUSHI credentials will be completed with information from the Registry. The Credentials information is also pulled through to assist you with the information you need to request from the provider. This will always include a Customer Id and Requester Id. You may also be required to provide an API key or requester name and email. 
+
+.. image:: ./images/erm/imagexxx.png
+
+You can toggle between the "Create manually" and "Create from registry" buttons depending on whether you want to input the information yourself or take it from the registry. You can also take the information from the registry and then toggle to "Create manually" if you want to update things like the name. 
+
+Data providers home screen
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The Data providers home screen provides you with a list of your current data providers. You can see at a glance whether they are active or inactive and when the last harvest of that platform took place. Use the table filters to search for a specific Data provider. The four action buttons work as follows: -
+
+**Test**
+The Test now button will access the SUSHI endpoint you have configured and test your credentials to ensure they are valid. If the Data provider is Inactive you will receive a warning that the test cannot be completed.
+
+.. image:: ./images/erm/image58.png
+
+If the Data provider is Active you will receive a success or failure message.
+
+.. image:: ./images/erm/image59.png
+
+**Run now**
+This will trigger an immediate harvest of the source. Run now also prompts you to provide and start and end harvest date.
+
+.. image:: ./images/erm/image57.png
+
+You will also see a link to the background job. There is one background job per report.
+
+.. image:: ./images/erm/image61.png
+
+The summary page will give you a list of report rows processed and the number of titles imported into Koha. In addition how many statistics count have been added to the tables. 
+Each successfully added title will have a check mark next to it to indicate it is a newly added title.
+
+
+.. image:: ./images/erm/image63.png
+If the title already exists in Koha then you will see an alert that it exists but any counts have been updated. 
+
+.. image:: ./images/erm/image64.png
+
+**Edit**
+To Edit an existing Data Provider
+
+**Delete**
+To Delete a Data Provider
+
+Data provider summary
+~~~~~~~~~~~~~~~~~~~~~
+Next to the New data provider button you will see a link to the Data provider summary. This gives you an, at a glance, view of all your Data providers, and the earliest and most recent data you have for each report type. 
+
+.. image:: ./images/erm/imagexxx.png
+
+Search and View an Agreement record
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+From the ERM Home page click on the Data providers link in the left hand menu
+
+Get there: More > E-Resource management > Data providers
+
+You will be presented with a list of existing Data providers in the system. You can use the table or column filters to search and filter data you are looking for (for example, all Data providers with the Status: Active).
+Clicking on the Name of the Data providers will take you through to the full view.
+
+From here you can see a summary of the report types and SUSHI credentials but also some tabs which contain harvested data for Titles (TR), Platforms (PR), Items (IR) and Database (DR) reports. 
+
+.. image:: ./images/erm/image60.png
+
+If we look at Titles as an example, you can see a list of all harvested titles from this platform along with identifiers from the COUNTER report. Use the search boxes to narrow down your results. 
+
+.. image:: ./images/erm/image65.png
+
+The Import logs tab gives an audit trail of all harvests including the import date and time. You will also see a Download button which allows you to download the original COUNTER 5 file if you want to use it in another application or import it into a spreadsheet. You can also Delete the file from here along with the log entry. 
+
+.. image:: ./images/erm/image66.png
+
+The Manual upload tab allows you to manually upload a COUNTER 5 file from your desktop. Use this for providers who don’t provide a SUSHI endpoint but can provide you with COUNTER compatible files via email or some other mechanism.
+
+.. image:: ./images/erm/image67.png
+
+Reports
+-------
+
+Harvesting Cron Job
+~~~~~~~~~~~~~~~~~~~
+This script will run the SUSHI harvesting for any Active usage data providers. Ask you system administrator to set up the job in the crontab at a regular interval (monthly would be usual as providers produce statistics data monthly).
+
+Parameters:
+    --help or -h                         get help
+    --begin-date                         begin date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
+    --end-date                           end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
+    --dry-run                            only produce a run report, without actually doing anything permanent
+    --debug                              print additional debugging info during run
+
+Usage example:
+./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug
