@@ -702,25 +702,25 @@ Get there: More > E-Resource management > Data providers
 
 Use the + New data provider button at the top of the Agreements table
 
-.. image:: ./images/erm/imagexxx.png
+.. image:: ./images/erm/image68.png
 
 You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the Project Counter Registry and add the provider details automatically for you unless you select the Create manually button. 
 
 Start typing in the Data provider name box to see a list of providers registered on the Project Counter Registry. 
 
-.. image:: ./images/erm/imagexxx.png
+.. image:: ./images/erm/image69.png
 
 By setting the Harvester status to “Active” it will be picked up by the background harvesting cronjob (erm_run_harvester.pl).  
 
 Report types is a required field and this defines which report type data is harvester from the provider. For more information about the report types, see here. If you are unsure which report types your provider supports, check the Project Counter Registry and search for the provider. 
 
-.. image:: ./images/erm/imagexxx.png
+.. image:: ./images/erm/image70.png
 
-.. image:: ./images/erm/imagexxx.png
+.. image:: ./images/erm/image71.png
 
 If you do not create the provider manually, the SUSHI credentials will be completed with information from the Registry. The Credentials information is also pulled through to assist you with the information you need to request from the provider. This will always include a Customer Id and Requester Id. You may also be required to provide an API key or requester name and email. 
 
-.. image:: ./images/erm/imagexxx.png
+.. image:: ./images/erm/image72.png
 
 You can toggle between the "Create manually" and "Create from registry" buttons depending on whether you want to input the information yourself or take it from the registry. You can also take the information from the registry and then toggle to "Create manually" if you want to update things like the name. 
 
