@@ -806,11 +806,11 @@ This script will run the SUSHI harvesting for any Active usage data providers. A
 
 Parameters:
 
---help or -h                         get help
---begin-date                         begin date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
---end-date                           end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
---dry-run                            only produce a run report, without actually doing anything permanent
---debug                              print additional debugging info during run
+``--help or -h                         get help``
+``--begin-date                         begin date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')``
+``--end-date                           end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')``
+``--dry-run                            only produce a run report, without actually doing anything permanent``
+``--debug                              print additional debugging info during run``
 
 Usage example:
 ./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug
