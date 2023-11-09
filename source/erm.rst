@@ -700,7 +700,7 @@ From the ERM Home page click on the Data providers link in the left hand menu
 
 Get there: More > E-Resource management > Data providers
 
-Use the + New data provider button at the top of the Agreements table
+Use the + New data provider button at the top of the Data Providers table
 
 .. image:: ./images/erm/image68.png
 
