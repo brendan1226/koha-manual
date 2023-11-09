@@ -771,7 +771,7 @@ Next to the New data provider button you will see a link to the Data provider su
 
 .. image:: ./images/erm/image88.png
 
-Search and View an Agreement record
+Search and View a Data Provider record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 From the ERM Home page click on the Data providers link in the left hand menu
 
