@@ -800,6 +800,118 @@ The Manual upload tab allows you to manually upload a COUNTER 5 file from your d
 Reports
 -------
 
+On the Reports home page you will see a list of any "Saved reports" and also the ability to "Create report"
+
+.. image:: ./images/erm/image73.png
+
+Create Report
+~~~~~~~~~~~~~
+
+Usage statistics reports are located under the ERM module rather than the general Koha reporting module because of the unique nature of the statistical data. 
+
+.. image:: ./images/erm/image74.png
+
+Select report data
+~~~~~~~~~~~~~~~~~~
+
+**Data Display**
+
+(Required) Depending on the nature of the data you are looking at you have a number of data displays. Both monthly and annual counts, with or without totals. Counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
+
+.. image:: ./images/erm/image75.png
+
+**Choose Data Provider**
+
+You can specifically look at data for a single Data Provider (platform) by selecting the data provider from the drop-down list. 
+
+.. image:: ./images/erm/image76.png
+
+**Choose report**
+
+(Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the data provider support TR-J1 and TR_J2, these are the only report types you will see listed. 
+
+If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type(s).
+
+.. image:: ./images/erm/image77.png
+
+**Choose metric type**
+
+The metric types which display are depenant on the report type you have selected. Some metric types only apply to certain report types. For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
+
+If you don't select a metric type, all metric types will be displayed in your report. 
+
+.. image:: ./images/erm/image78.png
+
+**Choose access type**
+
+For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these reports you will see that the access type field becomes active and offers and option of Controlled and OA_Gold.  
+
+**Start year**
+
+(Required) You must provide a start year for your report data. 
+
+**Start month**
+
+You can (optionally) specify a specfic month if you are trying to look at data for a specific period. 
+
+**End year**
+
+(Required) You must provide an end year for your report data. 
+
+**End month**
+
+You can (optionally) specify a specfic month if you are trying to look at data for a specific period.
+
+.. image:: ./images/erm/image79.png
+
+**Keyword**
+
+Once you have selected a specific data provider you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
+
+.. image:: ./images/erm/image80.png
+
+Select report columns
+~~~~~~~~~~~~~~~~~~~~~
+
+By default, the Provider name is output to your report but you can also include additional data which is included in your COUNTER report such as Publisher, DOI etc. 
+
+.. image:: ./images/erm/image81.png
+
+For more information about all the COUNTER reports see `here https://cop5.projectcounter.org/en/5.1/04-reports/index.html`_.
+
+Select date display method
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When set to Yes, the data will always be listed by a 12 month period from January to December. This is to make the report readable on the screen. On the report output you will have the option to toggle by year if you have selected data for more than one year. 
+
+When set to No, you will have one column for every month selected. Obviously, if you have many months selected you maybe required to use your scrollbar to navigate the results on the page. 
+
+You can Save your report by entering a name and selecting "Save report"
+
+.. image:: ./images/erm/image82.png
+
+Once you have done that the report will appear on the "Saved reports" tab for future use.
+
+.. image:: ./images/erm/image83.png
+
+In order to Delete a saved report, use the Delete button on the Saved reports page once you have selected the report you would like to delete. 
+
+.. image:: ./images/erm/image84.png
+
+Once your report is set up select Submit to run the query. A report with data display set to Yes will look like this
+
+.. image:: ./images/erm/image85.png
+
+Take note of the "Display by year" toggle at the top. If there is more than one year you can use this to update the table with data from previous years.
+
+When you select No, you will be offered a list of months to select/deselect. 
+
+.. image:: ./images/erm/image86.png
+
+Because of the number of months selected the report may scroll off to the right of you page. 
+
+.. image:: ./images/erm/image86.png
+
 Harvesting Cron Job
 ~~~~~~~~~~~~~~~~~~~
 This script will run the SUSHI harvesting for any Active usage data providers. Ask your system administrator to set up the job in the crontab at a regular interval (monthly would be usual as providers produce statistics data monthly).
