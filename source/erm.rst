@@ -712,7 +712,7 @@ Start typing in the Data provider name box to see a list of providers registered
 
 By setting the Harvester status to “Active” it will be picked up by the background harvesting cronjob (*erm_run_harvester.pl*).  
 
-Report types is a required field and this defines which report type data is harvested from the provider. For more information about the report types, see `here https://cop5.projectcounter.org/en/5.1/04-reports/index.html`_. If you are unsure which report types your provider supports, check the Project Counter Registry and search for the provider. 
+Report types is a required field and this defines which report type data is harvested from the provider. If you have created the provider from the Project Counter Registry then the report types supported will be automatically pulled through to the report types list and you can choose to select from that list or Select All. For more information about the report types, see `here https://cop5.projectcounter.org/en/5.1/04-reports/index.html`_. If you are unsure which report types your provider supports, and you are creating your provider manually, check the Project Counter Registry and search for the provider. 
 
 .. image:: ./images/erm/image70.png
 
