@@ -769,7 +769,7 @@ Data provider summary
 ~~~~~~~~~~~~~~~~~~~~~
 Next to the New data provider button you will see a link to the Data provider summary. This gives you an, at a glance, view of all your Data providers, and the earliest and most recent data you have for each report type. 
 
-.. image:: ./images/erm/imagexxx.png
+.. image:: ./images/erm/image88.png
 
 Search and View an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
