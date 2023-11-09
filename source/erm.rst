@@ -718,7 +718,7 @@ Report types is a required field and this defines which report type data is harv
 
 .. image:: ./images/erm/image71.png
 
-If you do not create the provider manually, the SUSHI credentials will be completed with information from the Registry. The "Credentials information" is also pulled through to assist you with the information you need to request from the provider. This will always include a Customer Id and Requester Id. You may also be required to provide an API key or requester name and email. 
+If you do not create the provider manually, the SUSHI credentials will be completed with information from the Registry. The "Credentials information" is also pulled through to assist you with the information you need to request from the provider. This may include a Customer Id, Requester Id or API key. You may also be required to provide a requester name and email. 
 
 .. image:: ./images/erm/image72.png
 
@@ -800,7 +800,7 @@ The Manual upload tab allows you to manually upload a COUNTER 5 file from your d
 Reports
 -------
 
-From the ERM Home page click on the DReports link in the left hand menu
+From the ERM Home page click on the Reports link in the left hand menu
 
 Get there: More > E-Resource management > Reports
 
