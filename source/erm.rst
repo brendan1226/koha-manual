@@ -910,7 +910,7 @@ When you select No, you will be offered a list of months to select/deselect.
 
 Because of the number of months selected the report may scroll off to the right of you page. 
 
-.. image:: ./images/erm/image86.png
+.. image:: ./images/erm/image87.png
 
 Harvesting Cron Job
 ~~~~~~~~~~~~~~~~~~~
