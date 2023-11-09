@@ -834,7 +834,7 @@ You can specifically look at data for a single Data Provider (platform) by selec
 
 **Choose report**
 
-(Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the data provider support TR-J1 and TR_J2, these are the only report types you will see listed. 
+(Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the data provider support TR_J1 and TR_J2, these are the only report types you will see listed. 
 
 If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type(s).
 
@@ -842,7 +842,7 @@ If you select the report type **before** the provider, this will limit the drop-
 
 **Choose metric type**
 
-The metric types which display are depenant on the report type you have selected. Some metric types only apply to certain report types. For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
+The metric types which display are dependant on the report type you have selected. Some metric types only apply to certain report types. For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
 
 If you don't select a metric type, all metric types will be displayed in your report. 
 
