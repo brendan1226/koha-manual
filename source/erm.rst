@@ -800,6 +800,12 @@ The Manual upload tab allows you to manually upload a COUNTER 5 file from your d
 Reports
 -------
 
+From the ERM Home page click on the DReports link in the left hand menu
+
+Get there: More > E-Resource management > Reports
+
+Click the "Create Report" tab to create a new report
+
 On the Reports home page you will see a list of any "Saved reports" and also the ability to "Create report"
 
 .. image:: ./images/erm/image73.png
