@@ -309,6 +309,8 @@ always sits at EBSCO, you are just manipulating it through Koha in the
 same way you would if you were using EBSCOadmin. No content data is held
 locally in your Koha system.
 
+.. _packages-label:
+
 Packages
 ^^^^^^^^
 

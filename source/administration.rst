@@ -6619,73 +6619,101 @@ for the current user and session. Once the user logs out, the columns will go
 back to their default settings as set in the table settings administration 
 page. It will not affect any other user.
 
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Module              | Tables                                                                                           |
-+=====================+==================================================================================================+
-| Acquisitions        | - :ref:`Basket summary <create-a-basket-label>` (orders)                                         |
-|                     | - :ref:`Order search results <searching-orders-label>` (histsearcht)                             |
-|                     | - :ref:`Late orders <claims-and-late-orders-label>` (late\_orders)                               |
-|                     | - :ref:`Suggestions <managing-purchase-suggestions-label>` (suggestions)                         |
-|                     | - :ref:`Funds table on the main acquisition page<acquisitions-label>` (accounts)                 |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Administration      | - :ref:`Patron categories <patron-categories-label>` (patron\_categories)                        |
-|                     | - :ref:`Currencies <currencies-and-exchange-rates-label>` (currency)                             |
-|                     | - :ref:`Item types <item-types-label>` (table\_item\_type)                                       |
-|                     | - :ref:`Libraries <libraries-label>` (libraries)                                                 |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Authorities         | There aren't any tables that can be configured from the                                          |
-|                     | Authorities module.                                                                              |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Catalog             | - Acquisition details (acquisitiondetails-table)                                                 |
-|                     | - Checkout history (checkoutshistory-table)                                                      |
-|                     | - Holdings/items (holdings\_table)                                                               |
-|                     | - Holdings/items from other libraries (otherholdings\_table)                                     |
-|                     |   (when :ref:`SeparateHoldings <separateholdings-and-separateholdingsbranch-label>` is enabled)  |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Cataloging          | - :ref:`Item table above edit item form <adding-items-label>` (Items Editor)                     |
-|                     | - :ref:`Z39.50 search results <adding-records-label>` (resultst)                                 |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Circulation         | - :ref:`Checkouts <checking-items-out-label>` (issues-table)                                     |
-|                     | - :ref:`Patron search results <check-out-(issuing)-label>` (table\_borrowers)                    |
-|                     | - :ref:`Holds to pull <holds-to-pull-label>` (holds-to-pull)                                     |
-|                     | - :ref:`Holds awaiting pickup (holds waiting over X days) <holds-awaiting-pickup-label>` (holdso)|
-|                     | - :ref:`Holds awaiting pickup (holds waiting) <holds-awaiting-pickup-label>` (holdst)            |
-|                     | - :ref:`Hold ratios <hold-ratios-label>` (holds-ratios)                                          |
-|                     | - :ref:`Overdues report <overdues-report-label>` (circ-overdues)                                 |
-|                     | - :ref:`Checkins <checking-items-in-label>` (checkedintable)                                     |
-|                     | - :ref:`Holds queue <holds-queue-label>` (holds-table)                                           |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Course reserves     | - :ref:`Courses <adding-courses-label>` (courses page, course\_reserves\_table)                  |
-|                     | - :ref:`Reserves <adding-reserve-materials-label>` (reserves page, course\_reserves\_table)      |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Interlibrary loans  | - :ref:`Requests <viewing-ILL-requests-label>` (ill-requests)                                    |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Patrons             | - :ref:`Patron checkout history <circulation-history-label>` (checkouthistory-table)             |
-|                     | - :ref:`Accounting > Transactions <fines-label>` (account-fines)                                 |
-|                     | - :ref:`Holds history <holds-history-label>` (holdshistory-table)                                |
-|                     | - :ref:`Patron search results <patron-search-label>` (memberresultst)                            |
-|                     | - :ref:`Details > Checkouts <circulation-summary-label>` (issues-table)                          |
-|                     | - :ref:`Patron lists <patron-lists-label>` (patron-list-table)                                   |
-|                     | - :ref:`Accounting > Make a payment <pay-and-writeoff-fines-label>` (pay-fines-table)            |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Point of sale       | - :ref:`Point of sale <making-a-sale-label>` (invoices)                                          |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Tools               | - :ref:`Log viewer <log-viewer-label>` (logst)                                                   |
-|                     | - :ref:`Notices and slips <notices-and-slips-label>` (lettert)                                   |
-|                     | - :ref:`Stock rotation rotas <stock-rotation-label>` (stock\_rotation)                           |
-|                     | - :ref:`Stock rotation items <stock-rotation-label>` (stock\_rotation\_manage\_items)            |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| OPAC                | - :ref:`Course reserves <course-reserves-in-the-opac-label>` (course-items-table)                |
-|                     | - :ref:`Courses <course-reserves-in-the-opac-label>` (course\_reserves\_table)                   |
-|                     | - :ref:`Holdings/Items <bibliographic-record-label>` (holdingst)                                 |
-|                     | - :ref:`Serials issues on subscription tab <bibliographic-record-label>` (subscriptionst)        |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Reports             | - :ref:`Items lost <lost-items-label>` (lostitems-table)                                         |
-|                     | - :ref:`Orders by fund <orders-by-fund-label>` (funds-table)                                     |
-|                     | - :ref:`Saved SQL reports <edit-custom-reports-label>` (table\_reports)                          |
-+---------------------+--------------------------------------------------------------------------------------------------+
-| Serials             | - :ref:`Acquisition details <subscriptions-in-staff-client-label>` (orders)                      |
-+---------------------+--------------------------------------------------------------------------------------------------+
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Module                | Tables                                                                                                   |
++=======================+==========================================================================================================+
+| Acquisitions          | - :ref:`Funds table on the main acquisition page<acquisitions-label>` (accounts)                         |
+|                       | - :ref:`Basket summary <create-a-basket-label>` (orders)                                                 |
+|                       | - :ref:`Order search results <searching-orders-label>` (histsearcht)                                     |
+|                       | - :ref:`Late orders <claims-and-late-orders-label>` (late\_orders)                                       |
+|                       | - :ref:`Suggestions <managing-purchase-suggestions-label>` (suggestions)                                 |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Administration        | - :ref:`Patron categories <patron-categories-label>` (patron\_categories)                                |
+|                       | - :ref:`Cities <cities-and-towns-label>` (table\_cities)                                                 |
+|                       | - :ref:`Currencies <currencies-and-exchange-rates-label>` (currency)                                     |
+|                       | - :ref:`Item types <item-types-label>` (table\_item\_type)                                               |
+|                       | - :ref:`Libraries <libraries-label>` (libraries)                                                         |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Authorities           | There aren't any tables that can be configured from the                                                  |
+|                       | Authorities module.                                                                                      |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Catalog               | - Acquisition details (acquisitiondetails-table)                                                         |
+|                       | - :ref:`Item bundles <adding-items-to-bundles-label>` (bundle\_tables)                                   |
+|                       | - Checkout history (checkoutshistory-table)                                                              |
+|                       | - Holdings/items (holdings\_table)                                                                       |
+|                       | - Holdings/items from other libraries (otherholdings\_table)                                             |
+|                       |   (when :ref:`SeparateHoldings <separateholdings-and-separateholdingsbranch-label>` is enabled)          |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Cataloging            | - Reservoir results (reservoir-table)                                                                    |
+|                       | - :ref:`Item table above edit item form <adding-items-label>` (Items Editor)                             |
+|                       | - :ref:`Catalog concern management <manage-catalog-concerns-label>` (table\_concerns)                    |
+|                       | - :ref:`Z39.50 search results <adding-records-label>` (resultst)                                         |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Circulation           | - Holds tab in the patron's checkout page (holds-table)                                                  |
+|                       | - :ref:`Checkouts <checking-items-out-label>` (issues-table)                                             |
+|                       | - Relatives' checkouts (relatives-issues-table)                                                          |
+|                       | - :ref:`Patron search results <check-out-(issuing)-label>` (table\_borrowers)                            |
+|                       | - :ref:`List of holds on a bibliographic record <managing-holds-label>` (patron\_holds\_table)           |
+|                       |                                                                                                          |
+|                       |   .. Version note::                                                                                      |
+|                       |                                                                                                          |
+|                       |      Table settings for the list of holds on a bibliographic record (patron\_holds\_table)               |
+|                       |      is available from version 23.11.                                                                    |
+|                       |                                                                                                          |
+|                       | - :ref:`Holds awaiting pickup (holds with cancellation requests) <holds-awaiting-pickup-label>` (holdscr)|
+|                       | - :ref:`Holds awaiting pickup (holds waiting over X days) <holds-awaiting-pickup-label>` (holdso)        |
+|                       | - :ref:`Holds awaiting pickup (holds waiting) <holds-awaiting-pickup-label>` (holdst)                    |
+|                       | - :ref:`Hold ratios <hold-ratios-label>` (holds-ratios)                                                  |
+|                       | - :ref:`Overdues report <overdues-report-label>` (circ-overdues)                                         |
+|                       | - Checkouts table when :ref:`printing the summary <printing-receipts-label>` (print-summary-checkouts)   |
+|                       | - Charges table when :ref:`printing the summary <printing-receipts-label>` (print-summary-fines)         |
+|                       | - Holds table when :ref:`printing the summary <printing-receipts-label>` (print-summary-holds)           |
+|                       | - :ref:`Checkins <checking-items-in-label>` (checkedintable)                                             |
+|                       | - :ref:`Holds queue <holds-queue-label>` (holds-table)                                                   |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Course reserves       | - :ref:`Courses <adding-courses-label>` (courses page, course\_reserves\_table)                          |
+|                       | - :ref:`Reserves <adding-reserve-materials-label>` (reserves page, course\_reserves\_table)              |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| E-resource management | - :ref:`Agreements <erm-agreements-label>` (agreements)                                                  |
+|                       | - :ref:`E-holdings packages <erm-eholdings-label>` (packages)                                            |
+|                       | - :ref:`E-holdings titles <erm-eholdings-label>` (titles)                                                |
+|                       | - :ref:`Licenses <erm-licenses-label>` (licenses)                                                        |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Interlibrary loans    | - :ref:`Requests <viewing-ILL-requests-label>` (ill-requests)                                            |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Patrons               | - :ref:`Patron checkout history <circulation-history-label>` (checkouthistory-table)                     |
+|                       | - :ref:`Accounting > Transactions <fines-label>` (account-fines)                                         |
+|                       | - :ref:`Holds history <holds-history-label>` (holdshistory-table)                                        |
+|                       | - :ref:`Patron search results <patron-search-label>` (memberresultst)                                    |
+|                       | - :ref:`Details > Holds <circulation-summary-label>`(holds-table)                                        |
+|                       | - :ref:`Details > Checkouts <circulation-summary-label>` (issues-table)                                  |
+|                       | - :ref:`Details > Relatives' checkouts <circulation-summary-label>` (relatives-issues-table)             |
+|                       | - :ref:`Patron lists <patron-lists-label>` (patron-list-table)                                           |
+|                       | - :ref:`Accounting > Make a payment <pay-and-writeoff-fines-label>` (pay-fines-table)                    |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Point of sale         | - :ref:`Point of sale <making-a-sale-label>` (invoices)                                                  |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Tools                 | - :ref:`Batch patron modification tool <batch-patron-modification-label>` (borrowerst)                   |
+|                       | - :ref:`Log viewer <log-viewer-label>` (logst)                                                           |
+|                       | - :ref:`MARC modification templates <marc-modification-templates-label>` templatest                      |
+|                       | - :ref:`Notices and slips <notices-and-slips-label>` (lettert)                                           |
+|                       | - :ref:`Stock rotation rotas <stock-rotation-label>` (stock\_rotation)                                   |
+|                       | - :ref:`Stock rotation items <stock-rotation-label>` (stock\_rotation\_manage\_items)                    |
+|                       | - :ref:`List of files in upload tool <upload-label>` (uploadresults)                                     |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| OPAC                  | - :ref:`Course reserves <course-reserves-in-the-opac-label>` (course-items-table)                        |
+|                       | - :ref:`Courses <course-reserves-in-the-opac-label>` (course\_reserves\_table)                           |
+|                       | - :ref:`Holdings/Items <bibliographic-record-label>` (holdingst)                                         |
+|                       | - :ref:`Serials issues on subscription tab <bibliographic-record-label>` (subscriptionst)                |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Reports               | - :ref:`Items lost <lost-items-label>` (lostitems-table)                                                 |
+|                       | - :ref:`Orders by fund <orders-by-fund-label>` (funds-table)                                             |
+|                       | - :ref:`Saved SQL reports <edit-custom-reports-label>` (table\_reports)                                  |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+| Serials               | - :ref:`Acquisition details <subscriptions-in-staff-client-label>` (orders)                              |
++-----------------------+----------------------------------------------------------------------------------------------------------+
+
+
 
 .. Note::
 

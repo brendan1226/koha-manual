@@ -262,6 +262,11 @@ circulation information.
 
    The summary cannot be customized.
 
+   However, the tables for the checkouts, holds, and charges are customizable in
+   the :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: print-summary-checkouts,
+   print-summary-holds, and print-summary-fines).
+
 'Print account balance' will generate a summary of outstanding charges and
 unused credits in the patron's account.
 
@@ -981,6 +986,8 @@ has the item type COLLECTION.
 An item record attached to this type of catalogue record can be
 converted into a bundle via the Manage bundle button on the far
 right-hand side of the holdings table for each item as shown below.
+
+.. _adding-items-to-bundles-label:
 
 Adding items to bundles
 ^^^^^^^^^^^^^^^^^^^^^^^
