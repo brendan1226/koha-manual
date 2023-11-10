@@ -4447,6 +4447,11 @@ Description:
       - 'sort bin number' is the expected return value in the CL field of the
         SIP response for an item matching the rule.
 
+.. Tip::
+
+   The mappings will be taken into account in the order the lines are written, starting with the top one.
+   Think carefully about the logic your mappings should follow and which order to write them in to achieve what you want.
+
 Mapping examples
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
@@ -4469,7 +4474,7 @@ Mapping examples
 
    This will return sort bin 'X' for an item returned to CPL where the
    holdingbranch is not equal to the homebranch (i.e. any item belonging to a
-   different library than CPL).
+   different library than 'CPL').
 
 .. Admonition:: Version
 
@@ -4484,36 +4489,37 @@ Mapping examples
 
     CPL:itype:eq:BOOK:ccode:eq:TEEN:5
 
-   This will return sort bin 5 for an item of itemtype code 'BOOK' and of collection code 'TEEN' returned to the library with branchcode 'CPL'.
+   This will return sort bin 5 for an item with the itemtype code 'BOOK' and the collection code 'TEEN' returned to the library with branchcode 'CPL'.
 
 Use case
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 Centerville Library (branchcode 'CPL') has SIP equipment which sorts returned items into 4 bins.
 
--  The Centerville team wants bin number 4 to only contain items that need to be transferred to other libraries (items whose homebranch is not CPL).
-
--  Bin 1 is for CPL items to be shelved on floor 1 (items whose location code is 'FLOOR1').
+-  Bin number 1 is for CPL items to be shelved on floor 1 (items whose location code is 'FLOOR1').
 
 -  Bin 2 is for CPL items to be shelved on floor 2 (items whose location code is 'FLOOR2').
 
--  Bin 3 is for CPL items that require specific attention, e.g. they need to be checked before shelving or they are part of a specific collection. The CPL stock team is currently recalling the floor 1 Parent collection.
+-  Bin 3 is for CPL items that require specific attention, e.g. they need to be checked before shelving or they are part of a specific collection. The CPL stock team is currently recalling the floor 1 Parent collection using this bin.
+
+-  Bin 4 is solely for items that need to be transferred to other libraries (items whose homebranch is not CPL).
 
 Here is the content of their SIP2SortBinMapping system preference.
 
    ::
+      # Items to be transferred go to bin 4
+      CPL:homebranch:ne:$holdingbranch:4
+      # CPL toys, special stock and Floor 1 parent collection go to bin 3
+      CPL:itype:eq:TOY:3
+      CPL:notforloan:>=:1:3
+      CPL:location:eq:FLOOR1:ccode:eq:PARENT:3
+      # Other floor 1 CPL stock to bin 1
+      CPL:location:eq:FLOOR1:1
+      # Floor 2 CPL stock to bin 2
+      CPL:location:eq:FLOOR2:2
 
-   # Items to be transferred go to bin 4
-   CPL:homebranch:ne:$holdingbranch:4
-   # CPL toys, special stock and Floor 1 parent collection go to bin 3
-   CPL:itype:eq:TOY:3
-   CPL:notforloan:>=:1:3
-   CPL:location:eq:FLOOR1:ccode:eq:PARENT:3
-   # Other floor 1 CPL stock to bin 1
-   CPL:location:eq:FLOOR1:1
-   # Floor 2 CPL stock to bin 2
-   CPL:location:eq:FLOOR2:2
-
+Note that the mapping for bin 4 is at the top.
+This ensures that items to be transferred to other libraries are dealt with first; the next mappings will therefore only concern CPL items.
 
 .. _uselocationasaqisip-label:
 
