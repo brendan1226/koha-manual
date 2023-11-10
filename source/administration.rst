@@ -6685,7 +6685,7 @@ page. It will not affect any other user.
 |                       | - :ref:`Accounting > Transactions <fines-label>` (account-fines)                                         |
 |                       | - :ref:`Holds history <holds-history-label>` (holdshistory-table)                                        |
 |                       | - :ref:`Patron search results <patron-search-label>` (memberresultst)                                    |
-|                       | - :ref:`Details > Holds <circulation-summary-label>`(holds-table)                                        |
+|                       | - :ref:`Details > Holds <circulation-summary-label>` (holds-table)                                       |
 |                       | - :ref:`Details > Checkouts <circulation-summary-label>` (issues-table)                                  |
 |                       | - :ref:`Details > Relatives' checkouts <circulation-summary-label>` (relatives-issues-table)             |
 |                       | - :ref:`Patron lists <patron-lists-label>` (patron-list-table)                                           |
