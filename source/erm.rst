@@ -677,6 +677,8 @@ At the bottom of the screen use the “Remove from this package” link
 
 .. image:: ./images/erm/image42.png
 
+.. _erm-dataproviders-label:
+
 Data Providers
 --------------
 
@@ -692,6 +694,8 @@ Data Providers (or Data Platforms) are the organisations who provide usage stati
 **Set up**
 
 Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also, ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
+
+.. _erm-dataproviders-create-label:
 
 Create a Data Provider record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -723,6 +727,8 @@ If you do not create the provider manually, the SUSHI credentials will be comple
 .. image:: ./images/erm/image72.png
 
 You can toggle between the "Create manually" and "Create from registry" buttons depending on whether you want to input the information yourself or take it from the registry. You can also take the information from the registry and then toggle to "Create manually" if you want to update things like the name. 
+
+.. _erm-dataproviders-home-label:
 
 Data providers home screen
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -765,11 +771,15 @@ To Edit an existing Data Provider
 
 To Delete a Data Provider
 
+.. _erm-dataproviders-summary-label:
+
 Data provider summary
 ~~~~~~~~~~~~~~~~~~~~~
 Next to the New data provider button you will see a link to the Data provider summary. This gives you an, at a glance, view of all your Data providers, and the earliest and most recent data you have for each report type. 
 
 .. image:: ./images/erm/image88.png
+
+.. _erm-dataproviders-search-label:
 
 Search and View a Data Provider record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -797,6 +807,8 @@ The Manual upload tab allows you to manually upload a COUNTER 5 file from your d
 
 .. image:: ./images/erm/image67.png
 
+.. _erm-reports-label:
+
 Reports
 -------
 
@@ -809,6 +821,8 @@ Click the "Create Report" tab to create a new report
 On the Reports home page you will see a list of any "Saved reports" and also the ability to "Create report"
 
 .. image:: ./images/erm/image73.png
+
+.. _erm-reports-create-label:
 
 Create Report
 ~~~~~~~~~~~~~
@@ -917,6 +931,8 @@ When you select No, you will be offered a list of months to select/deselect.
 Because of the number of months selected the report may scroll off to the right of your page. 
 
 .. image:: ./images/erm/image87.png
+
+.. _erm-harvester-label:
 
 Harvesting Cron Job
 ~~~~~~~~~~~~~~~~~~~
