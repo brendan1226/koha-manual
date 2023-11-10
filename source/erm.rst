@@ -35,8 +35,7 @@ In ERM terms, Agreements describe what electronic subscriptions you can
 access whereas Licenses are used to describe what you can do with those
 resources.
 
-Set up
-~~~~~~
+.. note::
 
 Before you start to create new Agreement records, ensure your staff
 users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
@@ -72,7 +71,7 @@ license alongside the agreement.
 
 .. image:: ./images/erm/image23.png
 
-**Periods** - Multiple periods can be attached to an Agreement record.
+-  Periods - Multiple periods can be attached to an Agreement record.
 The period describes the duration of the relationship you have with the
 provider. Every time you renew an agreement you can record a new
 agreement period so that you have a historical record of how many times
@@ -84,7 +83,7 @@ initiate the renewal with the provider.
 
 .. image:: ./images/erm/image38.png
 
-**Users** - In this context, a user is a staff user who has some
+-  Users - In this context, a user is a staff user who has some
 involvement with the Agreement. They could be staff involved in
 procuring the e-resource, sorting out the licensing, the subject
 specialist etc. This means we can attach multiple users to an agreement.
@@ -97,7 +96,7 @@ value.
 
 .. image:: ./images/erm/image5.png
 
-**Licenses** - If you want to link an agreement to a license record you
+-  Licenses - If you want to link an agreement to a license record you
 created under licenses use the “Add new license” button. An agreement
 can be attached to one or more license records. Select the license name
 from the drop-down list of licenses you have previously created and give
@@ -107,14 +106,14 @@ and a URI (if the license is actually available online).
 
 .. image:: ./images/erm/image44.png
 
-**Related Agreements** - A related agreement is any agreement which has
+-  Related Agreements - A related agreement is any agreement which has
 some relevance to an agreement already in the system. For example, an
 agreement which has superseded an existing agreement. You can link an
 agreement to one or many other agreements.
 
 .. image:: ./images/erm/image3.png
 
-**Agreement Documents** - You can attach one or more documents to an
+-  Agreement Documents - You can attach one or more documents to an
 agreement record. This is not meant to be for license documents (which
 are attached to license records) but other correspondence with a
 provider, information about the resources etc. If you decide to only
@@ -165,7 +164,7 @@ world with providers. The benefit of buying in packages means that the
 library does not have to undertake individual negotiation with
 publishers for specific titles, this is left to the provider.
 
-**Agreement Filters** - At the top of the Agreements page you will
+-  Agreement Filters - At the top of the Agreements page you will
 notice a Filter box. The purpose of this is to allow you to quickly
 filter expired agreements or agreements which may have an upcoming
 renewal (and therefore might require action).
@@ -209,7 +208,7 @@ from the dates in an agreement period.
 
 .. image:: ./images/erm/image41.png
 
-**Users** - In this context, a user is a staff user who has some
+-  Users - In this context, a user is a staff user who has some
 involvement with the License. They could be staff involved in
 negotiating or signing the license for example. This means we can attach
 multiple users to a license. In order to be attached to a license a
@@ -221,7 +220,7 @@ ERM_USER_ROLES authorized value.
 
 .. image:: ./images/erm/image35.png
 
-**License Documents** - You can attach one or more documents to a
+-  License Documents - You can attach one or more documents to a
 license record. From here you can attach PDF copies of license or terms
 of use. The physical location is where any paper version of the
 correspondence is held in the library and the URI provides a link to any
@@ -229,7 +228,9 @@ online copy.
 
 .. image:: ./images/erm/image7.png
 
-**NB:** The file size of any uploaded documents for both licenses and
+.. note::
+
+The file size of any uploaded documents for both licenses and
 agreements is limited to the value of the *max_allowed_packet* size in
 your MariaDB configuration file. If you exceed this size you will get a
 file size warning. Speak to your system administrator to increase this
@@ -324,9 +325,9 @@ Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
 your Customer ID in the system preference). There are two filters: -
 
--  **Content type** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular content type (as defined by EBSCO).
+-  Content type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular content type (as defined by EBSCO).
 
--  **Select status** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to material that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for packages that you have already subscribed to.
+-  Select status - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to material that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for packages that you have already subscribed to.
 
 Any package which is already selected is indicated by a check mark on
 the right hand side of the title.
@@ -430,9 +431,9 @@ Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
 your Customer ID in the system preference). There are two filters: -
 
--  **Publication type** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular publication type (as defined by EBSCO).
+-  Publication type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular publication type (as defined by EBSCO).
 
--  **Select status** - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to titles that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for titles that you have already subscribed to.
+-  Select status - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to titles that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for titles that you have already subscribed to.
 
 Any title which is already selected is indicated by a check mark on the
 right hand side of the title.
@@ -691,7 +692,7 @@ Data Providers (or Data Platforms) are the organisations who provide usage stati
 **COUNTER** provides the standard that enables the knowledge community to count the use of electronic resources. Known as the `Code of Practice https://www.projectcounter.org/code-of-practice-five-zero-two/`_, the standard ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data. Koha currently only supports version 5 of the COUNTER standard. 
 
 
-**Set up**
+.. note::
 
 Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also, ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
@@ -834,19 +835,19 @@ Usage statistics reports are located under the ERM module rather than the genera
 Select report data
 ~~~~~~~~~~~~~~~~~~
 
-**Data Display**
+-  Data Display
 
 (Required) Depending on the nature of the data you are looking at you have a number of data displays. Both monthly and annual counts, with or without totals. Counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
 
 .. image:: ./images/erm/image75.png
 
-**Choose Data Provider**
+-  Choose Data Provider
 
 You can specifically look at data for a single Data Provider (platform) by selecting the data provider from the drop-down list. 
 
 .. image:: ./images/erm/image76.png
 
-**Choose report**
+-  Choose report
 
 (Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the data provider support TR_J1 and TR_J2, these are the only report types you will see listed. 
 
@@ -854,7 +855,7 @@ If you select the report type **before** the provider, this will limit the drop-
 
 .. image:: ./images/erm/image77.png
 
-**Choose metric type**
+-  Choose metric type
 
 The metric types which display are dependant on the report type you have selected. Some metric types only apply to certain report types. For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
 
@@ -862,29 +863,29 @@ If you don't select a metric type, all metric types will be displayed in your re
 
 .. image:: ./images/erm/image78.png
 
-**Choose access type**
+-  Choose access type
 
 For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these reports you will see that the access type field becomes active and offers and option of Controlled and OA_Gold.  
 
-**Start year**
+-  Start year
 
 (Required) You must provide a start year for your report data. 
 
-**Start month**
+-  Start month
 
 You can (optionally) specify a specfic month if you are trying to look at data for a specific period. 
 
-**End year**
+-  End year
 
 (Required) You must provide an end year for your report data. 
 
-**End month**
+-  End month
 
 You can (optionally) specify a specfic month if you are trying to look at data for a specific period.
 
 .. image:: ./images/erm/image79.png
 
-**Keyword**
+-  Keyword
 
 Once you have selected a specific data provider you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
 
