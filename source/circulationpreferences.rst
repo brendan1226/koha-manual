@@ -4400,7 +4400,7 @@ Asks: Use the following mappings to determine the sort_bin of a returned item.
 Description:
 
 -  This system preference is used to set the 'sort bin' or CL response for SIP
-   equipment when checking in an item.
+   equipment when checking in an item. The mappings entered here will determine which bin the SIP sorter sends an item to.
 
 -  This system preference must be filled with a specific syntax.
 
@@ -4445,22 +4445,23 @@ Description:
            homebranch.
 
       - 'sort bin number' is the expected return value in the CL field of the
-        SIP response for an item matching the rule
+        SIP response for an item matching the rule.
 
--  Mapping examples
+Mapping examples
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
    ::
 
     CPL:itype:eq:BOOK:1
 
-   This will return sort bin 1 for an item of itemtype 'BOOK' returned to CPL.
+   This will return sort bin 1 for an item of itemtype code 'BOOK' returned to the library with branchcode 'CPL'.
 
    ::
 
     CPL:itemcallnumber:<:339.6:3
 
    This will return sort bin 3 for an item with a callnumber less than 339.6
-   returned to CPL .
+   returned to the 'CPL' library.
 
    ::
 
@@ -4468,7 +4469,51 @@ Description:
 
    This will return sort bin 'X' for an item returned to CPL where the
    holdingbranch is not equal to the homebranch (i.e. any item belonging to a
-   different branch than CPL).
+   different library than CPL).
+
+.. Admonition:: Version
+
+   Before Koha version 23.11, each line can only have one 'item field' mapping. From 23.11, each line can use multiple item fields mappings.
+
+   There is no limit on the number of item field mappings that can be used in one line.
+
+   This allows for more refined sorting rules. For example, instead of only sorting by item type, a library may now sort by item type and collection code and not for loan status. 
+
+
+   ::
+
+    CPL:itype:eq:BOOK:ccode:eq:TEEN:5
+
+   This will return sort bin 5 for an item of itemtype code 'BOOK' and of collection code 'TEEN' returned to the library with branchcode 'CPL'.
+
+Use case
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Centerville Library (branchcode 'CPL') has SIP equipment which sorts returned items into 4 bins.
+
+-  The Centerville team wants bin number 4 to only contain items that need to be transferred to other libraries (items whose homebranch is not CPL).
+
+-  Bin 1 is for CPL items to be shelved on floor 1 (items whose location code is 'FLOOR1').
+
+-  Bin 2 is for CPL items to be shelved on floor 2 (items whose location code is 'FLOOR2').
+
+-  Bin 3 is for CPL items that require specific attention, e.g. they need to be checked before shelving or they are part of a specific collection. The CPL stock team is currently recalling the floor 1 Parent collection.
+
+Here is the content of their SIP2SortBinMapping system preference.
+
+   ::
+
+   # Items to be transferred go to bin 4
+   CPL:homebranch:ne:$holdingbranch:4
+   # CPL toys, special stock and Floor 1 parent collection go to bin 3
+   CPL:itype:eq:TOY:3
+   CPL:notforloan:>=:1:3
+   CPL:location:eq:FLOOR1:ccode:eq:PARENT:3
+   # Other floor 1 CPL stock to bin 1
+   CPL:location:eq:FLOOR1:1
+   # Floor 2 CPL stock to bin 2
+   CPL:location:eq:FLOOR2:2
+
 
 .. _uselocationasaqisip-label:
 
