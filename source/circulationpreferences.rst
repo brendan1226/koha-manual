@@ -4480,11 +4480,9 @@ Mapping examples
 
    Before Koha version 23.11, each line can only have one 'item field' mapping. From 23.11, each line can use multiple item fields mappings.
 
-   There is no limit on the number of item field mappings that can be used in one line.
+Having multiple item fields mappings allows for more refined sorting rules. For example, instead of only sorting by item type, a library may now sort by item type and collection code and not for loan status. 
 
-   This allows for more refined sorting rules. For example, instead of only sorting by item type, a library may now sort by item type and collection code and not for loan status. 
-
-
+There is no limit on the number of item field mappings that can be used in one line.
    ::
 
     CPL:itype:eq:BOOK:ccode:eq:TEEN:5
