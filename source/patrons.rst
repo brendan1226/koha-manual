@@ -166,6 +166,16 @@ Once there you can add a new patron.
       daily. If set to ‘No’, items for which automatic renewal is enabled in the
       circulation rules will not be automatically renewed.
 
+   -  Protected: protected patrons cannot be deleted either manually or by batch.
+      Use this for system patrons such as
+      :ref:`statistical patrons <add-a-statistical-patron-label>`,
+      :ref:`SIP2 patrons <sip2-label>`, the
+      :ref:`self checkout user <self-checkout-label>`, or superadmins.
+
+      .. Admonition:: Version
+
+         The 'Protected' option is available from Koha version 23.11.
+
    -  'Check for previous checkouts' is used to set the patron's personal 
       preference regarding checking their circulation history to see if they 
       have borrowed This item in the past. This overrides the setting of the 
@@ -673,6 +683,13 @@ There will be an alert if the patron has checkouts, holds, fines or credits.
    deleted along with the patron, unless the
    :ref:`ListOwnershipUponPatronDeletion <listownershipuponpatrondeletion-label>`
    system preference is set to 'change owner of these lists'.
+
+-  If a patron is protected, the 'Delete' option will be disabled. To delete the
+   patron anyway, :ref:`edit the patron <editing-patrons-label>` and choose
+   'No' under 'Protected' in the 'Library management' section, save, and
+   then delete.
+
+   |deletepatronprotected|
 
 .. _managing-patron-self-edits-label:
 

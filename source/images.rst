@@ -2227,6 +2227,9 @@
 .. |clubstab| image:: images/patrons/clubstab.png
         :alt: Clubs tab in the patron's record
 
+.. |deletepatronprotected| image:: images/patrons/deletepatronprotected.png
+        :alt: The 'More' menu in a patron file is opened, the mouse cursor is on the greyed out 'Delete' option where a tip saying 'Patron is protected' is displayed.
+
 .. |dischargegenerate| image:: images/patrons/dischargegenerate.png
         :alt: Generate discharge button
 

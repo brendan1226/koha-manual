@@ -23,6 +23,21 @@ notes to find an exhaustive list of all changes in Koha for each version.
 
    .. Update with link when it is available.
 
+.. _whats-new-23-11-protected-patrons-label:
+
+Protected patrons
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to protect patrons from deletion. When
+:ref:`adding <add-a-new-patron-label>` or
+:ref:`editing a patron <editing-patrons-label>`, a new 'Protected' flag can be
+set in the 'Library management' section. This will disable the 'Delete' option
+in the patron file. Furthermore, protected patrons cannot be deleted by batch
+deletion, cron jobs, or patron merging.
+
+Use this for your statistical patrons, SIP2 users, self checkout users and
+superadmins.
+
 .. _whats-new-23-11-vendor-issues-label:
 
 Vendor issues
