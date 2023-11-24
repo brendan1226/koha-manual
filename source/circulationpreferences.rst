@@ -4483,6 +4483,7 @@ Mapping examples
 Having multiple item fields mappings allows for more refined sorting rules. For example, instead of only sorting by item type, a library may now sort by item type and collection code and not for loan status. 
 
 There is no limit on the number of item field mappings that can be used in one line.
+
    ::
 
     CPL:itype:eq:BOOK:ccode:eq:TEEN:5
@@ -4505,19 +4506,30 @@ Centerville Library (branchcode 'CPL') has SIP equipment which sorts returned it
 Here is the content of their SIP2SortBinMapping system preference.
 
    ::
-      # Items to be transferred go to bin 4
-      CPL:homebranch:ne:$holdingbranch:4
-      # CPL toys, special stock and Floor 1 parent collection go to bin 3
-      CPL:itype:eq:TOY:3
-      CPL:notforloan:>=:1:3
-      CPL:location:eq:FLOOR1:ccode:eq:PARENT:3
-      # Other floor 1 CPL stock to bin 1
-      CPL:location:eq:FLOOR1:1
-      # Floor 2 CPL stock to bin 2
-      CPL:location:eq:FLOOR2:2
+      
+   # Items to be transferred go to bin 4
 
-Note that the mapping for bin 4 is at the top.
-This ensures that items to be transferred to other libraries are dealt with first; the next mappings will therefore only concern CPL items.
+   CPL:homebranch:ne:$holdingbranch:4
+
+   # CPL toys, special stock and Floor 1 parent collection go to bin 3
+   
+   CPL:itype:eq:TOY:3
+   
+   CPL:notforloan:>=:1:3
+   
+   CPL:location:eq:FLOOR1:ccode:eq:PARENT:3
+   
+   # Other floor 1 CPL stock to bin 1
+   
+   CPL:location:eq:FLOOR1:1
+   
+   # Floor 2 CPL stock to bin 2
+   
+   CPL:location:eq:FLOOR2:2
+
+Note that the mapping for bin 4 is at the top. This ensures that items to be transferred to other libraries are dealt with first; the next mappings will therefore only concern CPL items.
+
+Comments are added to the preference by inserting a hash sign at the beginning of the comment line.
 
 .. _uselocationasaqisip-label:
 
