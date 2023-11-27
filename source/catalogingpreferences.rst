@@ -1176,6 +1176,26 @@ Description:
     This system preference won't have any effect if your records are in
     UNIMARC.
 
+.. _enableitemgroups-label:
+
+EnableItemGroups
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   Before version 23.11 of Koha, this system preference was under
+   :ref:`circulation preferences > holds policy <holds-policy-label>`.
+
+Asks: \_\_\_ the item groups feature to allow collecting groups of items on a
+record together.
+
+Description:
+
+-  This system preference enables the item groups feature.
+
+-  It can be used with :ref:`EnableItemGroupHolds<enableitemgroupholds-label>`
+   to allow holds on item groups.
+
 .. _item-level_itypes-label:
 
 item-level\_itypes

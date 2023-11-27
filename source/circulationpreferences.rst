@@ -2758,10 +2758,15 @@ Description:
 
 -  Requires :ref:`EnableItemGroups<enableitemgroups-label>`
 
-.. _enableitemgroups-label:
-
 EnableItemGroups
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   As of version 23.11 of Koha, this system preference is under
+   :ref:`cataloging preferences <cataloging-system-preferences-label>`.
+
+   See :ref:`EnableItemGroups <enableitemgroups-label>`.
 
 Asks: \_\_\_ the item groups feature to allow collecting groups of items on a
 record together.
