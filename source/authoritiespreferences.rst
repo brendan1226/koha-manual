@@ -183,6 +183,53 @@ Description:
    for headings that don't have any authority link when saving a bibliographic
    record.
 
+.. _defaultauthoritytab-label:
+
+DefaultAuthorityTab
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was introduced in version 23.11 of Koha.
+
+Asks: When viewing authority details default to the \_\_\_  tab. If the
+selected tab does not exist, the view will default to the first tab.
+
+Values:
+
+-  0XX
+
+-  1XX
+
+-  2XX
+
+-  3XX
+
+-  4XX
+
+-  5XX
+
+-  6XX
+
+-  7XX
+
+-  8XX
+
+-  9XX
+
+Default: 0XX
+
+Description:
+
+-  This system preference allows the library to choose which tab is presented
+   first when viewing an authority record.
+
+-  By default, the "0" tab, containing all 0XX MARC fields, is selected when
+   first viewing an authority record.
+
+-  If the selected tab doesn't exist for that particular authority record,
+   the first tab (usually tab "0"), will be selected by default.
+
 .. _generateauthorityfield667-label:
 
 GenerateAuthorityField667

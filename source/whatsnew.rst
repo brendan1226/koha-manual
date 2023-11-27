@@ -53,6 +53,12 @@ comes to renegociate.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**DefaultAuthorityTab**
+
+The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference
+allows libraries to choose which tab is selected first when viewing an authority
+record.
+
 **TrackLastPatronActivityTriggers**
 
 The new :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
