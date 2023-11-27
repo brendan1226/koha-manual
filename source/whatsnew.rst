@@ -53,11 +53,35 @@ comes to renegociate.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**AcquisitionsDefaultEMailAddress**
+
+The new :ref:`AcquisitionsDefaultEMailAddress <acquisitionsdefaultemailaddress-label>`
+allows you to set a specific email address that will be used to send orders and
+late order claims from the acquisitions module.
+
+**AcquisitionsDefaultReplyTo**
+
+The new :ref:`AcquisitionsDefaultReplyTo <acquisitionsdefaultreplyto-label>`
+allows you to set a specific reply-to email address that will receive replies to
+orders and late order claims sent from the acquisitions module.
+
 **DefaultAuthorityTab**
 
 The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference
 allows libraries to choose which tab is selected first when viewing an authority
 record.
+
+**SerialsDefaultEMailAddress**
+
+The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`
+allows you to set a specific email address that will be used to send late serial
+issues claims from the serials module.
+
+**SerialsDefaultReplyTo**
+
+The new :ref:`SerialsDefaultReplyTo <serialsdefaultreplyto-label>`
+allows you to set a specific reply-to email address that will receive replies to
+late serial issues claims sent from the serials module.
 
 **TrackLastPatronActivityTriggers**
 

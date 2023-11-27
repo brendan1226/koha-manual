@@ -179,6 +179,60 @@ Description:
    7=0 in this preference. That will set the Not for Loan status
    (subfield 7) to 0 which is available.
 
+.. _acquisitionsdefaultemailaddress-label:
+
+AcquisitionsDefaultEMailAddress
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: Use the from email address \_\_\_ when sending acquisitions order and
+claim notices.
+
+Description:
+
+-  This system preference allows you to set a different email address for
+   sending orders and claims from the
+   :ref:`acquisitions module <acquisitions-label>`.
+
+-  If left empty, it will use instead the first email address available in this
+   order:
+
+   -  the :ref:`library <libraries-label>`'s email
+
+   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
+
+.. _acquisitionsdefaultreplyto-label:
+
+AcquisitionsDefaultReplyTo
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: Use the reply-to email address \_\_\_ when sending acquisitions order and
+claim notices.
+
+Description:
+
+-  This system preference allows you to set a different reply-to email address
+   for receiving replies to orders and claims in the
+   :ref:`acquisitions module <acquisitions-label>`.
+
+-  If left empty, it will use instead the first email address available in this
+   order:
+
+   -  the :ref:`library <libraries-label>`'s reply-to email
+
+   -  the :ref:`library <libraries-label>`'s' email
+
+   -  :ref:`ReplytoDefault <replytodefault-label>`
+
+   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
+
 .. _acqviewbaskets-label:
 
 AcqViewBaskets
@@ -508,6 +562,59 @@ Description:
 -  This system preference requires the cronjob
    :ref:`purge_suggestions.pl <cron-clean-up-old-suggestions-label>` to be
    active and called without a specific number of days ('--days' parameter).
+
+.. _serialsdefaultemailaddress-label:
+
+SerialsDefaultEMailAddress
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: Use the from email address \_\_\_ when sending serial claim notices.
+
+Description:
+
+-  This system preference allows you to set a different email address for
+   :ref:`sending late serial issues claims <claim-late-serials-label>` from the
+   :ref:`serials module <serials-label>`.
+
+-  If left empty, it will use instead the first email address available in this
+   order:
+
+   -  the :ref:`library <libraries-label>`'s email
+
+   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
+
+.. _serialsdefaultreplyto-label:
+
+SerialsDefaultReplyTo
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: Use the reply-to email address \_\_\_ when sending serial claim notices.
+
+Description:
+
+-  This system preference allows you to set a different reply-to email address
+   for :ref:`sending late serial issues claims <claim-late-serials-label>` from
+   the :ref:`serials module <serials-label>`.
+
+-  If left empty, it will use instead the first email address available in this
+   order:
+
+   -  the :ref:`library <libraries-label>`'s reply-to email
+
+   -  the :ref:`library <libraries-label>`'s' email
+
+   -  :ref:`ReplytoDefault <replytodefault-label>`
+
+   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
+
 
 .. _taxrates-label:
 
