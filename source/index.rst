@@ -21,6 +21,7 @@ Author: The Koha Community
    serials
    acquisitions
    erm
+   preservation
    lists
    reports
    opac

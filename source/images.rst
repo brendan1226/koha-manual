@@ -2402,6 +2402,44 @@
 
 .. |pointofsale| image:: images/pointofsale/pointofsale.png
         :alt: Point of sale page, on the left is a list of items for purchase, on the right is a list of items in this transaction, followed by a payment form
+        
+.. PRESERVATION
+
+.. |addlastitemstotrain| image:: images/preservation/addlastitemstotrain.png
+        :alt: pop-up window to add the last added items to the waiting list into a train  
+
+.. |addpreservationitem| image:: images/preservation/addpreservationitem.png
+        :alt: preservation item form where attributes can be attached  
+
+.. |addtowaitinglist| image:: images/preservation/addtowaitinglist.png
+        :alt: pop-up window to add items into the preservation module
+        
+.. |addpreservationitemmultivalued| image:: images/preservation/addpreservationitemmultivalued.png
+        :alt: item form showing multivalued attributes
+
+.. |eclectictrain| image:: images/preservation/eclectictrain.png
+        :alt: An exemple of a preservation train containing items with diverse processings 
+
+.. |newprocessing| image:: images/preservation/newprocessing.png
+        :alt: A form where you can set the processings used by the preservation module 
+
+.. |mypreservationtrain| image:: images/preservation/mypreservationtrain.png
+        :alt: The inside of a preservation train
+
+.. |newtrain| image:: images/preservation/newtrain.png
+        :alt: Page to create and add a new preservation train to the preservation module
+
+.. |preservationsettings| image:: images/preservation/preservationsettings.png
+        :alt: Settings of the preservation module, on the top are drop-down menus to the NOT_LOAN status, followed by the list of processings 
+
+.. |receivedtrain| image:: images/preservation/receivedtrain.png
+        :alt: The inside of a train after it has been received from the bookbinding provider. Notice the actions on the right of the items
+
+.. |trainspage| image:: images/preservation/trainspage.png
+        :alt: The trains page, where all the preservation trains are listed and archived
+
+.. |waitinglist| image:: images/preservation/waitinglist.png
+        :alt: The waiting list, the entrance hall of items into the preservation module, before being inserted into trains 
 
 .. REPORTS
 
