@@ -227,7 +227,7 @@ Description:
 
    -  the :ref:`library <libraries-label>`'s reply-to email
 
-   -  the :ref:`library <libraries-label>`'s' email
+   -  the :ref:`library <libraries-label>`'s email
 
    -  :ref:`ReplytoDefault <replytodefault-label>`
 
@@ -609,7 +609,7 @@ Description:
 
    -  the :ref:`library <libraries-label>`'s reply-to email
 
-   -  the :ref:`library <libraries-label>`'s' email
+   -  the :ref:`library <libraries-label>`'s email
 
    -  :ref:`ReplytoDefault <replytodefault-label>`
 
