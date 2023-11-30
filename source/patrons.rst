@@ -174,7 +174,7 @@ Once there you can add a new patron.
 
       .. Admonition:: Version
 
-         The 'Protected' option is available from Koha version 23.11.
+         The 'Protected' option was added in version 23.11 of Koha.
 
    -  'Check for previous checkouts' is used to set the patron's personal 
       preference regarding checking their circulation history to see if they 

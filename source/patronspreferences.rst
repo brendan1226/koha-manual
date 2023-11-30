@@ -417,7 +417,7 @@ TrackLastPatronActivity
   
   This system preference was replaced by
   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
-  from version 23.11.
+  from version 23.11 of Koha.
 
 Asks: \_\_\_ track last patron activity. Everytime a patron will connect,
 the borrowers.lastseen will be updated with the current time.
@@ -435,9 +435,9 @@ Values:
 TrackLastPatronActivityTriggers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. Admonition:: Version note
+.. Admonition:: Version
 
-   This system preference was added from version 23.11. It replaces
+   This system preference was added in version 23.11 of Koha. It replaces
    :ref:`TrackLastPatronActivity <tracklastpatronactivity-label>`.
 
 Asks: Select which patron activities should be tracked to signify patron

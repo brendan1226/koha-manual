@@ -20,3 +20,11 @@ color:rgba(255,255,255,1.0)
 .wy-nav-content {
   max-width: 1080px !important;
 }
+
+.rst-content .admonition-version {
+  background: #dffcd7;
+  }
+
+.rst-content .admonition-version .admonition-title {
+  background: #4a9b32;
+  }

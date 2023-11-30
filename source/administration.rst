@@ -6655,10 +6655,10 @@ page. It will not affect any other user.
 |                       | - :ref:`Patron search results <check-out-(issuing)-label>` (table\_borrowers)                            |
 |                       | - :ref:`List of holds on a bibliographic record <managing-holds-label>` (patron\_holds\_table)           |
 |                       |                                                                                                          |
-|                       |   .. Version note::                                                                                      |
+|                       |   .. Admonition:: Version                                                                                |
 |                       |                                                                                                          |
 |                       |      Table settings for the list of holds on a bibliographic record (patron\_holds\_table)               |
-|                       |      is available from version 23.11.                                                                    |
+|                       |      was added in version 23.11 of Koha.                                                                 |
 |                       |                                                                                                          |
 |                       | - :ref:`Holds awaiting pickup (holds with cancellation requests) <holds-awaiting-pickup-label>` (holdscr)|
 |                       | - :ref:`Holds awaiting pickup (holds waiting over X days) <holds-awaiting-pickup-label>` (holdso)        |

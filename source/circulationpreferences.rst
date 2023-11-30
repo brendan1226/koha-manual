@@ -2761,7 +2761,7 @@ Description:
 EnableItemGroups
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. Admonition:: Version
+.. Attention::
 
    As of version 23.11 of Koha, this system preference is under
    :ref:`cataloging preferences <cataloging-system-preferences-label>`.

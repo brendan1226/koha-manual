@@ -305,9 +305,9 @@ It will also be an option when :ref:`creating a basket<create-a-basket-label>`.
 Recording issues with vendors
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. Admonition:: Version note
+.. Admonition:: Version
 
-   This feature is available from version 23.11.
+   This feature was introduced in version 23.11 of Koha.
 
 Vendor issues are a way to keep track of problems that might arise with vendors.
 This helps when comes the time to renegociate contracts.
