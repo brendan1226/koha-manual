@@ -1,6 +1,6 @@
-==========================
-Koha |release| Manual (en)
-==========================
+================
+Koha Manual (en)
+================
 
 Author: The Koha Community
 
