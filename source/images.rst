@@ -2805,6 +2805,9 @@
 .. |commentswaitingtools| image:: images/tools/comments/commentswaitingtools.png
         :alt: View of alert that there are comments wainting on Koha tools page
 
+.. |copynotice| image:: images/tools/notices/copynotice.png
+        :alt: Dropdown with "Centerville" library selected and "Copy" button
+
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
         :alt: Quote deletion confirmation modal
 
