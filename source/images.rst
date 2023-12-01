@@ -6,6 +6,9 @@
 
 .. ABOUT
 
+.. |recordsnotindexed| image:: images/about/recordsnotindexed.png
+        :alt: Warning message that appears in the system information tab of the page "About Koha" about records not indexed in Elasticsearch: "1 record(s) missing on a total of 435 in index koha_kohadev_biblios."
+
 .. ACQUISITIONS
 
 .. |accounting| image:: images/acquisitions/accounting.png
