@@ -92,6 +92,9 @@
 .. |edifactmsg| image:: images/acquisitions/edifactmsg.png
         :alt: List of EDIFACT messages sent and received
 
+.. |ediprocess| image:: images/acquisitions/ediprocess.png
+        :alt: flowchart of the EDI process
+
 .. |existingitemorder| image:: images/acquisitions/existingitemorder.png
         :alt: When ordering from an existing record, the record part of the order form will be automatically filled in
 
