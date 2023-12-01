@@ -1952,6 +1952,9 @@
 .. |emailist| image:: images/opac/emailist.png
         :alt: 'Sending your list' form
 
+.. |emailmustbeunique| image:: images/opac/emailmustbeunique.png
+        :alt: Error message at the top of the self registration page: "The following fields contain invalid information: This email address already exists in our database. Please correct and resubmit." 
+
 .. |emojipicker| image:: images/opac/emojipicker.png
         :alt: The smiling face emoji in the input box is activated and a list of emojis is open underneath
 
