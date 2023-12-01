@@ -2112,9 +2112,9 @@ EAN. This will fill in the :ref:`Library EANs <library-eans-label>` setting.
 MARC order fields or grid ordering
 *******************************************************************************
 
-.. Note::
+.. Note ::
   
-  This is only necessary if your vendor will be sending you files of MARC records for you to import via the :ref:`Stage MARC records for import <stage-marc-records-for-import-label>`tool.  If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
+  This is only necessary if your vendor will be sending you files of MARC records for you to import via the :ref:`Stage MARC records for import <stage-marc-records-for-import-label>` tool. If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
 
 These values will fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference.
 
