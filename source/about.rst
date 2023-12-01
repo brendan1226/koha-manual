@@ -57,3 +57,4 @@ you have set without other required preferences.
 If you are using ElasticSearch as a search engine in Koha, this tab will
 also display a warning if there are records that have not been indexed.
 
+|recordsnotindexed|
