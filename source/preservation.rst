@@ -5,13 +5,17 @@
 Preservation
 ===============================================================================
 
-The preservation module can be accessed in two different ways. On the main page of the staff interface by clicking "Preservation" or through the 'More' menu  on the top of the page. The preservation module in Koha is used for integrating preservation treatments into the workflow and keep track of them. For every single step of the preservation workflow, data is attached to the items. 
+The preservation module can be accessed in two different ways: on the main page of the staff interface by
+clicking 'Preservation' or through the 'More' menu on the top of the page.
+
+The preservation module in Koha is used for integrating preservation treatments into the workflow and
+keep track of them. For every single step of the preservation workflow, data is attached to the items. 
 For each workflow, items go to a waiting list before being added to a train.
 
-In order to use the module, you will first need to enable it in the 
-:ref:`system preferences<preservation-system-preferences-label>` 
-    
-and make sure that your authorized value NOT_LOAN possesses all the values that you will need to track your items throughout your workflow. 
+In order to use the module, you will first need to enable it using the  
+:ref:`PreservationModule system preference<preservationmodule-syspref-label>`. Second,
+:ref: `add to the authorized values <add-new-authorized-value-label>` NOT_LOAN category the values
+you will need to track the status of your items throughout your workflow.
 
 - *Get there:* More > Preservation
 
@@ -21,23 +25,31 @@ Settings
 -------------------------------------------------------------------------------
 
 The preservation settings are meant for two types of information:
-1 - storing the wanted default NOT_LOAN values for the workflow 
-2 - adding new processings that are meant to be attached to trains  
+
+#. storing the chosen statuses (set up as NOT_LOAN :ref:`authorized values <authorized-values-label>`) for the workflow;
+
+#. adding new processings that are meant to be attached to trains.
  
 -  *Get there:* More > Preservation > Settings
 
 |preservationsettings|
 
-NOT_LOAN authorized values 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+.. _preservation-workflow-statuses:
 
-In this section, you can set two different status according to your authorized values contained in NOT_LOAN : 
-- Status for item added to waiting list : default status for items.notforloan for each item entered in the waiting list (beginning of the preservation workflow)
-- Default status doe item added to train : default status for items.notforloan for any items entered in a train (monitoring of preservation workflow)
+Preservation workflow item statuses 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-For both of them, you will be able to select your NOT_LOAN authorized values through a list, that you can also save. 
-It is also possible to do it through the system preferences. 
-:ref:`system preferences<preservation-system-preferences-label>`
+In this section, you can set two different statuses chosen from the NOT_LOAN
+:ref:`authorized values <authorized-values-label>` category: 
+
+-  Status for item added to waiting list: default items.notforloan status for each item entered in the
+waiting list (beginning of the preservation workflow).
+
+-  Default status for item added to train: default items.notforloan status for any items entered in a
+train (monitoring of preservation workflow).
+
+It is also possible to set these through the :ref:`PreservationNotForLoanWaitingListIn <preservationnotforloanwaitinglistin-label>`
+and :ref:`PreservationNotForLoanDefaultTrainIn <preservationnotforloandefaulttrainin-label>` system preferences.
 
 .. _preservation-processing_label:
 
@@ -48,25 +60,30 @@ To add a new processing, click on the 'Add new processing' button.
 
 |newprocessing| 
 
-- Processing name: This is the name that will appear in the drop-down menu when creating a new train. 
+- Processing name: this is the name that will appear in the drop-down menu when creating a new train. 
 
-- Letter template for printing slip: Allows to print slips inside the trains if this processing is chosen.
+- Letter template for printing slip: allows to print slips inside the trains if this processing is chosen.
 
 Each processing owns a list of attributes. To add a new attribute, click on the 'Add new attribute' button. 
 
-- Name: The name of the attribute. It will appear as one of the heads of the train table the processing has been attached to. 
+- Name: the name of the attribute. It will appear as one of the heads of the train table the processing has been attached to. 
 
-- Type: The type of data that will be needed in the train. It can be a Database colum, an authorized value or free text.
+- Type: The type of data that will be needed for the train. It can be an an authorized value, free text or a database column.
 
-- Options: Appears in the case of database column and authorized value types. It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
+- Options: appears if a type of authorized value or database column has been selected.
+It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
 
-    .. Note:: 
-       For 'Type' and 'Options' fields, autocomplet	ion is here to help find the wanted database column or authorized value   
+.. Note ::
 
-    .. Warning:: 
-       While processings may be editable afterwards, we recommend not to edit them in case they have been already attached to a train.
-       Be sure to have your processings well figured out before using them, otherwise, it is advised to create a new one ad-hoc. 
-    
+   For 'Type' and 'Options' fields, autocompletion is available: start typing in the box to quickly find
+   the desired value.
+
+.. Warning ::
+
+   Be sure to have your processings well figured out before creating them on Koha. While processings may be
+   editable afterwards, we recommend not to do so in case they have already been attached to a train.
+   
+   If you do need to make changes, it is advised to create a new one processing instead. 
     
 .. _preservation-waitinglist-label:
 
