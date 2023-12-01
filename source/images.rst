@@ -6,6 +6,9 @@
 
 .. ABOUT
 
+.. |recordsnotindexed| image:: images/about/recordsnotindexed.png
+        :alt: Warning message that appears in the system information tab of the page "About Koha" about records not indexed in Elasticsearch: "1 record(s) missing on a total of 435 in index koha_kohadev_biblios."
+
 .. ACQUISITIONS
 
 .. |accounting| image:: images/acquisitions/accounting.png
@@ -1955,6 +1958,9 @@
 .. |emailist| image:: images/opac/emailist.png
         :alt: 'Sending your list' form
 
+.. |emailmustbeunique| image:: images/opac/emailmustbeunique.png
+        :alt: Error message at the top of the self registration page: "The following fields contain invalid information: This email address already exists in our database. Please correct and resubmit." 
+
 .. |emojipicker| image:: images/opac/emojipicker.png
         :alt: The smiling face emoji in the input box is activated and a list of emojis is open underneath
 
@@ -2801,6 +2807,9 @@
 
 .. |commentswaitingtools| image:: images/tools/comments/commentswaitingtools.png
         :alt: View of alert that there are comments wainting on Koha tools page
+
+.. |copynotice| image:: images/tools/notices/copynotice.png
+        :alt: Dropdown with "Centerville" library selected and "Copy" button
 
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
         :alt: Quote deletion confirmation modal
