@@ -5,6 +5,10 @@
 Preservation
 ===============================================================================
 
+.. Admonition:: Version
+
+   This module was introduced in version 23.11 of Koha.
+
 The preservation module can be accessed in two different ways: on the main page of the staff interface by
 clicking 'Preservation' or through the 'More' menu on the top of the page.
 

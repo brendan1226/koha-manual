@@ -5,6 +5,10 @@
 Preservation
 -------------------------------------------------------------------------------
 
+.. Admonition:: Version
+
+   This set of system preferences were introduced in version 23.11 of Koha.
+
 The preservation management tab in Koha will give you settings to enable and configure the module for the first time. 
 
 -  *Get there:* More > Administration > Global System Preferences > Preservation
