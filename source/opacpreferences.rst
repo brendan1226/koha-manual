@@ -3425,6 +3425,8 @@ Description:
 
 -  If "Consider" is selected, this system preference will prevent the user from creating several 
    accounts with the same email address. An error message will appear at the top of the self-registration page.
+
+|emailmustbeunique|
    
 .. _patronselfregistrationexpiretemporaryaccountsdelay-label:
 
