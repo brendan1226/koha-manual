@@ -3413,19 +3413,19 @@ PatronSelfRegistrationEmailMustBeUnique
 Asks: \_\_\_ patron's email (borrowers.email) as unique on self registering.
 An email won't be accepted if it already exists in the database.
 
-Default: Do not consider
-
 Values:
 
--  Do not consider
+-  Don't consider
 
 -  Consider
 
+Default: Don't consider
+
 Description:
 
--  If enabled, this system preference will prevent user from creating several 
-   accounts with the same email address.
-
+-  If "Consider" is selected, this system preference will prevent the user from creating several 
+   accounts with the same email address. An error message will appear at the top of the self-registration page.
+   
 .. _patronselfregistrationexpiretemporaryaccountsdelay-label:
 
 PatronSelfRegistrationExpireTemporaryAccountsDelay
