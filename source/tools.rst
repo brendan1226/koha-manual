@@ -557,6 +557,16 @@ Which, assuming two items were overdue, would result in a notice like:
        "A Short History of Western Civilization" by Harrison, John B, 909.09821 H2451, Barcode: 08030003 Fine: 3.50
        "History of Western Civilization" by Hayes, Carlton Joseph Huntley, 909.09821 H3261 v.1, Barcode: 08030004 Fine: 3.50
 
+.. _copying-notices-and-slips:
+
+Copying notices and slips
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You can also copy an existing notice to another library by selecting the library
+you want to copy it to in the column "Copy notice" and then clicking on the "Copy" button.
+
+|copynotice|
+
 .. _existing-notices-and-slips-label:
 
 Existing notices and slips
