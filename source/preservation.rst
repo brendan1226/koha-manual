@@ -77,17 +77,17 @@ Each processing owns a list of attributes. To add a new attribute, click on the 
 - Options: appears if a type of authorized value or database column has been selected.
 It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
 
-.. Note ::
+.. Tip ::
 
    For 'Type' and 'Options' fields, autocompletion is available: start typing in the box to quickly find
    the desired value.
 
-.. Warning ::
+.. Note ::
 
    Be sure to have your processings well figured out before creating them on Koha. While processings may be
    editable afterwards, we recommend not to do so in case they have already been attached to a train.
    
-   If you do need to make changes, it is advised to create a new one processing instead. 
+   If you do need to make changes, it is advised to create a new processing instead. 
     
 .. _preservation-waitinglist-label:
 
