@@ -2915,7 +2915,7 @@ top of the page.
 -  Code: enter a code for the restriction. Codes are limited to 50 characters
    and should not contain spaces, diacritics, or special characters.
 
--  Name: enter the name for the restriction. The name will be the one displayed
+-  Label: enter the label for the restriction. The label will be the one displayed
    throughout Koha.
 
 -  Lift after payment: if set to 'Yes', restrictions using this type will be 
