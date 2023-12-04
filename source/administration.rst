@@ -2883,13 +2883,13 @@ Do this for every library that offers curbside pickup.
 
 .. _patron-restriction-types-label:
 
-Patron restrictions
+Patron restriction types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you are using patron restrictions, you can manage the restriction
+If you are using patron restriction types, you can manage the restriction
 types available from here.
 
-Patron restrictions are enabled by the
+Patron restriction types are enabled by the
 :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>` system preference.
 
 .. Note::
@@ -2898,7 +2898,7 @@ Patron restrictions are enabled by the
    this page.
 
 -  *Get there:* More > Administration > Patrons and circulation > Patron
-   restrictions
+   restriction types
 
 |patronrestrictiontypes|
 
@@ -2907,7 +2907,7 @@ Patron restrictions are enabled by the
 Adding a restriction type
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To add a new restriction type, click the 'New restriction' button at the 
+To add a new restriction type, click the 'New restriction type' button at the 
 top of the page.
 
 |newrestriction|
@@ -2918,7 +2918,14 @@ top of the page.
 -  Name: enter the name for the restriction. The name will be the one displayed
    throughout Koha.
 
-Once you click 'Save', your restriction will be saved and will be listed in
+-  Lift after payment: if set to 'Yes', restrictions using this type will be 
+   automatically lifted after payments equal to or exceeding the amount defined in 
+   'Fee Limit'.
+
+-  Fee Limit: enter the amount that must be paid in order to lift a restriction
+   of this type. This field is only used if 'Lift after payment' is set to 'Yes'.
+ 
+Once you click 'Save', your restriction type will be saved and will be listed in
 the table of restriction types.
 
 |patronrestrictiontypes|
