@@ -72,7 +72,7 @@ Each processing owns a list of attributes. To add a new attribute, click on the 
 
 - Name: the name of the attribute. It will appear as one of the heads of the train table the processing has been attached to. 
 
-- Type: The type of data that will be needed for the train. It can be an an authorized value, free text or a database column.
+- Type: The type of data that will be needed for the train. It can be an authorized value, free text or a database column.
 
 - Options: appears if a type of authorized value or database column has been selected.
 It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
