@@ -2928,7 +2928,7 @@ top of the page.
 Once you click 'Save', your restriction type will be saved and will be listed in
 the table of restriction types.
 
-|patronrestrictiontypes|
+|patronrestrictiontypesafternew|
 
 Locally created restriction types can be set to set as the default restriction
 type to use when manually adding a restriction to a patron account. This can be
