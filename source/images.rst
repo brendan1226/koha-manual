@@ -515,7 +515,10 @@
         :alt: Patron categories table
 
 .. |patronrestrictiontypes| image:: images/admin/patroncirc/patronrestrictiontypes.png
-        :alt: Patron restriction types administration page, table with restriction types, each type has an Edit action button, manually added types also have Delete and Make default buttons
+        :alt: Patron restriction types administration page before adding a new restriction type, table with restriction types, each type has an Edit action button
+
+.. |patronrestrictiontypesafternew| image:: images/admin/patroncirc/patronrestrictiontypesafternew.png
+        :alt: Patron restriction types administration page, table with restriction types after adding a new restriction type, each type has an Edit action button, manually added types also have Delete and Make default buttons
 
 .. |showattribute| image:: images/admin/patroncirc/showattribute.png
         :alt: The brief display of patron information on the left of the patron file, it has an extra line with Employee #
