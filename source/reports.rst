@@ -426,7 +426,26 @@ Example 5
 
    In the case of the list parameter, users must write one value per line.
 
+**Formatting**
 
+You can use an SQL alias to rename columns.
+
+Example
+
+.. code-block:: sql
+
+   SELECT surname AS "Last Name"
+   FROM borrowers
+
+For reports whose results you wish to :ref:`send to batch modification tools <send-report-output-to-batch-modification-tools-label>` use :code:`[[batch field\|Column Name]]` to rename the itemnumber, biblionumber or borrowernumber columns. For example, :code:`[[itemnumber\|Item Number]]` will format the :code:`itemnumber` column as "Item Number", while allowing those results to be sent to the batch item modification tool.
+
+Example
+
+.. code-block:: sql
+
+   SELECT [[borrowernumber|Borrower Number]], firstname AS "First Name", surname AS "Last Name"
+   FROM borrowers
+   
 .. ****************************************
 .. **************    TODO    **************
 .. ****************************************
