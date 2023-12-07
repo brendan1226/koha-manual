@@ -18,8 +18,8 @@ For each workflow, items go to a waiting list before being added to a train.
 
 In order to use the module, you will first need to enable it using the  
 :ref:`PreservationModule system preference<preservationmodule-syspref-label>`. Second,
-:ref: `add to the authorized values <add-new-authorized-value-label>` NOT_LOAN category the values
-you will need to track the status of your items throughout your workflow.
+:ref:`add the statuses<add-new-authorized-value-label>` you will need to track your items
+throughout your workflow to the NOT_LOAN authorized value category.
 
 - *Get there:* More > Preservation
 
@@ -47,10 +47,10 @@ In this section, you can set two different statuses chosen from the NOT_LOAN
 :ref:`authorized values <authorized-values-label>` category: 
 
 -  Status for item added to waiting list: default items.notforloan status for each item entered in the
-waiting list (beginning of the preservation workflow).
+   waiting list (beginning of the preservation workflow).
 
 -  Default status for item added to train: default items.notforloan status for any items entered in a
-train (monitoring of preservation workflow).
+   train (monitoring of preservation workflow).
 
 It is also possible to set these through the :ref:`PreservationNotForLoanWaitingListIn <preservationnotforloanwaitinglistin-label>`
 and :ref:`PreservationNotForLoanDefaultTrainIn <preservationnotforloandefaulttrainin-label>` system preferences.
@@ -75,7 +75,7 @@ Each processing owns a list of attributes. To add a new attribute, click on the 
 - Type: The type of data that will be needed for the train. It can be an authorized value, free text or a database column.
 
 - Options: appears if a type of authorized value or database column has been selected.
-It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
+   It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
 
 .. Tip ::
 
