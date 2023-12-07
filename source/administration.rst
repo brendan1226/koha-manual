@@ -1151,7 +1151,16 @@ is likely to use or that are used by the system.
 
 -  RELTERMS
 
-   -  French terms of relations
+   -  List of relator codes and terms
+
+   -  This list is based on the Library of Congress'
+      `MARC21 code list for relators <https://www.loc.gov/marc/relators/>`_
+
+   -  It can be linked to a subfield in a
+      :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`
+      in order to create a dropdown menu for cataloguers to choose from instead
+      of typing the relator code. In MARC21, relator codes are usually in
+      subfield $4.
 
 -  REPORT\_GROUP
 
@@ -2883,13 +2892,13 @@ Do this for every library that offers curbside pickup.
 
 .. _patron-restriction-types-label:
 
-Patron restrictions
+Patron restriction types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you are using patron restrictions, you can manage the restriction
+If you are using patron restriction types, you can manage the restriction
 types available from here.
 
-Patron restrictions are enabled by the
+Patron restriction types are enabled by the
 :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>` system preference.
 
 .. Note::
@@ -2898,7 +2907,7 @@ Patron restrictions are enabled by the
    this page.
 
 -  *Get there:* More > Administration > Patrons and circulation > Patron
-   restrictions
+   restriction types
 
 |patronrestrictiontypes|
 
@@ -2907,7 +2916,7 @@ Patron restrictions are enabled by the
 Adding a restriction type
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To add a new restriction type, click the 'New restriction' button at the 
+To add a new restriction type, click the 'New restriction type' button at the 
 top of the page.
 
 |newrestriction|
@@ -2915,13 +2924,20 @@ top of the page.
 -  Code: enter a code for the restriction. Codes are limited to 50 characters
    and should not contain spaces, diacritics, or special characters.
 
--  Name: enter the name for the restriction. The name will be the one displayed
+-  Label: enter the label for the restriction. The label will be the one displayed
    throughout Koha.
 
-Once you click 'Save', your restriction will be saved and will be listed in
+-  Lift after payment: if set to 'Yes', restrictions using this type will be 
+   automatically lifted after payments equal to or exceeding the amount defined in 
+   'Fee Limit'.
+
+-  Fee Limit: enter the amount that must be paid in order to lift a restriction
+   of this type. This field is only used if 'Lift after payment' is set to 'Yes'.
+ 
+Once you click 'Save', your restriction type will be saved and will be listed in
 the table of restriction types.
 
-|patronrestrictiontypes|
+|patronrestrictiontypesafternew|
 
 Locally created restriction types can be set to set as the default restriction
 type to use when manually adding a restriction to a patron account. This can be
