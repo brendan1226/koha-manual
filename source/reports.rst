@@ -445,6 +445,52 @@ Example
 
    SELECT [[borrowernumber|Borrower Number]], firstname AS "First Name", surname AS "Last Name"
    FROM borrowers
+
+**Links**
+
+It can be useful to add clickable links to reports to make it easier for staff to navigate directly to specific results. Koha will insert HTML links added to the SELECT statement and by using CONCAT, data from the report results can be added to create a clickable link.
+
+Example 1
+
+This example uses the string :code:`/cgi-bin/koha/members/boraccount.pl?borrowernumber=XXXX` to insert a direct link to a borrower. The end user will see the borrower's library barcode number.
+
+.. code-block:: sql
+		
+   SELECT CONCAT('<a href=\"/cgi-bin/koha/members/boraccount.pl?borrowernumber=',borrowernumber,'\">', cardnumber, '</a>'), surname, firstname
+   FROM borrowers
+
+.. Note::
+
+  Koha will automatically insert your library's top level domain when a user clicks the link, so only "cgi-bin" and onward is required.
+
+.. Note::
+
+  The example uses single quotation marks to separate the CONCAT segments, which are joined by commas. Below is a detailed explanation of the sections, each of which is separated by a comma:
+
+  - :code:`CONCAT` - This SQL command combines separate queries and strings into a single column. Parentheses will enclose the next entries.
+  - :code:`'<a href=\"/cgi-bin/koha/members/boraccount.pl?borrowernumber='` - The beginning of an HTML link tag and Koha URL that points to a specific borrower. The single quotation marks ensure the string is printed literally. You must escape the double quotation marks with a backslash to ensure Koha interprets it literally rather than as part of the SQL.
+  - :code:`borrowernumber` - The borrower number from the database. This is not enclosed by single quotation marks because we wish to query Koha.
+  - :code:`'\">'` - The end of an opening HTML tag for a link. Again wrapped in single quotation marks.
+  - :code:`cardnumber` - The borrower's barcode number queried from Koha. This is what will be visible to the user and comprise the clickable link.
+  - :code:`'</a>'` - A closing tag of an HTML link. Wrapped in single quotation marks.
+
+Example 2
+
+This example will link directly to an item, displaying the item's barcode to the user.
+
+.. code-block:: sql
+		
+   SELECT CONCAT('<a href=\"/cgi-bin/koha/catalogue/moredetail.pl?itemnumber=',itemnumber,'\">', barcode , '</a>') 
+   FROM items 
+
+Example 3
+
+This example will link to a bibliographic record and display the item's title.
+
+.. code-block:: sql
+
+   SELECT CONCAT('<a href=\"/cgi-bin/koha/catalogue/detail.pl?biblionumber=',biblionumber,'\">', title , '</a>')
+   FROM biblio
    
 .. ****************************************
 .. **************    TODO    **************
@@ -453,8 +499,6 @@ Example
 .. **Querying MARC**
 
 .. It is possible to query the MARC records with the ExtractValue function.
-
-.. **Links**
 
 .. **Runtime variables**
 
