@@ -1151,7 +1151,16 @@ is likely to use or that are used by the system.
 
 -  RELTERMS
 
-   -  French terms of relations
+   -  List of relator codes and terms
+
+   -  This list is based on the Library of Congress'
+      `MARC21 code list for relators <https://www.loc.gov/marc/relators/>`_
+
+   -  It can be linked to a subfield in a
+      :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`
+      in order to create a dropdown menu for cataloguers to choose from instead
+      of typing the relator code. In MARC21, relator codes are usually in
+      subfield $4.
 
 -  REPORT\_GROUP
 
