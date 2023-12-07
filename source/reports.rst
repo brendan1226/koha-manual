@@ -426,7 +426,7 @@ Example 5
 
    In the case of the list parameter, users must write one value per line.
 
-**Formatting**
+**Column names**
 
 You can use an SQL alias to rename columns.
 
