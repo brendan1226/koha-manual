@@ -17,11 +17,20 @@ notes to find an exhaustive list of all changes in Koha for each version.
 23.11
 -------------------------------------------------------------------------------
 
-.. Note::
+.. Tip::
 
-   Release notes will be available when Koha is released, in November 2023. 
+   `Read the full release notes for Koha 23.11.00<https://koha-community.org/koha-23-11-released/>`_.
 
-   .. Update with link when it is available.
+.. _whats-new-23-11-preservation:
+
+Preservation module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The brand new :ref:`Preservation module <preservation-label>` is used for integrating
+preservation treatments into the Koha workflow and keep track of them. For every single
+step of the preservation workflow, data is attached to the Koha items.
+
+The module comes with its own set of :ref:`system preferences<preservation-system-preferences-label>`.
 
 .. _whats-new-23-11-protected-patrons-label:
 
