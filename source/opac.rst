@@ -85,24 +85,21 @@ edit your advanced search blow the list of results pages.
 
 .. _filters-label:
 
-Filters
-~~~~~~~~~~~~~~~~~~~~~~~~~
+Filters (facets)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To filter your results click on the links below the 'Refine your search'
-menu on the left of your screen
+menu on the left of your screen.
 
-|image944|
-
-Depending on your setting for the
-:ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference you
-will see filters for your home, holding or both libraries.
-
-|image1296|
+|opacsearchresults|
 
 After clicking a facet you can remove that filter from your results by
 clicking the small 'x' that appears to the right of the facet.
 
-|image1297|
+|removefilter|
+
+See the section on :ref:`search results facets <search-results-facets-label>`
+for more details on facets.
 
 .. _search-rss-feeds-label:
 
