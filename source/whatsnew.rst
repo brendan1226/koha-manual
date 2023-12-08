@@ -80,6 +80,11 @@ The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference
 allows libraries to choose which tab is selected first when viewing an authority
 record.
 
+**ForceLibrarySelection**
+
+The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` can be used
+to require staff to choose a library when logging into the staff interface.
+
 **SerialsDefaultEMailAddress**
 
 The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`

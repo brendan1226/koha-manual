@@ -572,6 +572,37 @@ Description:
    authorized. When set to 'Don't require', anyone with a staff interface
    login will have access no matter which IP address they are using.
 
+.. _forcelibraryselection-label:
+
+ForceLibrarySelection
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: \_\_\_ library selection when logging into the staff interface.
+
+Values: 
+
+-  Don't force
+
+-  Force
+
+Default : Don't force
+
+Description:
+
+-  If set to 'Force', the 'Library' field of the
+   :ref:`staff interface login form <login-staff-label>` will be mandatory,
+   without any preselection, and staff will have to manually choose a library
+   in which to log in.
+
+-  If set to "Don't force", the 'Library' field of the
+   :ref:`staff interface login form <login-staff-label>` will default to 'My
+   library', meaning the staff member will log into their home library. They
+   will still have the option to manually change the library, if necessary.
+
 .. _independentbranches-label:
 
 IndependentBranches
