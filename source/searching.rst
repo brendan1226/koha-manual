@@ -686,6 +686,8 @@ Currently available facets include:
 
 -  Titles (uniform title headings) (zebra only)
 
+-  Languages (Elasticsearch only)
+
 .. Note::
 
    When using Elasticsearch, it is possible to remove facets and reorder them

@@ -2087,6 +2087,9 @@
 .. |relativecheckouts| image:: images/opac/relativecheckouts.png
         :alt: The Relatives' checkouts tab in a patron's summary page on the OPAC
 
+.. |removefilter| image:: images/opac/removefilter.png
+        :alt: Close-up view of the facets, in the author facets, "Shakespeare, William" is not longer a clickable link and has a [x] next to it
+
 .. |reportaconcern| image:: images/opac/reportaconcern.png
 				:alt: The report a concern form
 
@@ -3287,7 +3290,6 @@
 .. |image935| image:: images/reports/dictlist.png
 .. |image936| image:: images/reports/dictionarylimit.png
 .. |image943| image:: images/opac/didyoumeanopac.png
-.. |image944| image:: images/opac/refineresults.png
 .. |image945| image:: images/opac/totalresults-rss.png
 .. |image946| image:: images/opac/bibdetail/bibtitle.png
 .. |image947| image:: images/opac/bibdetail/bibauthor.png
@@ -3514,8 +3516,6 @@
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
 .. |image1295| image:: images/opac/editadvanced.png
-.. |image1296| image:: images/opac/locationfacet.png
-.. |image1297| image:: images/opac/removefilter.png
 .. |image1298| image:: images/opac/sharelist.png
 .. |image1299| image:: images/opac/iteminyourcart.png
 .. |image1300| image:: images/opac/cartmoredetails.png
