@@ -1202,6 +1202,12 @@ they will see a tab labeled "Relatives' charges" on their summary tab.
 
 |relativecharges|
 
+The 'Clubs' tab shows all ongoing :ref:`clubs <patron-clubs-label>` which allow
+public enrollment. From here, patrons can
+:ref:`enroll in clubs <enroll-club-opac-label>` by clicking the 'Enroll' button.
+
+|opacclubstab|
+
 The 'Holds' tab shows the patron the status of
 all of the items they have on hold.
 

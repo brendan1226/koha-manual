@@ -1622,6 +1622,9 @@
 .. |ExportCircHistory| image:: images/circ/ExportCircHistory.png
         :alt: Checkouts table in a patron's account, the last column of the table is 'Export', and at the bottom of the table, there is an option to export checkouts and not export specific fields
 
+.. |holdclub| image:: images/circ/holdclub.png
+        :alt: Form to place a hold for a club
+
 .. |holdconfirm| image:: images/circ/holdconfirm.png
         :alt: Hold found pop up message. The options are 'Confirm hold', 'Print slip and confirm' or 'Ignore'
 
@@ -1742,11 +1745,17 @@
 .. |placeholdfor| image:: images/circ/placeholdfor.png
         :alt: Single search result in the staff interface, among the options at the bottom, there is Holds and Place hold for Eva Dillon
 
+.. |placeholdforclub| image:: images/circ/placeholdforclub.png
+        :alt: Single search result in the staff interface, among the options at the bottom, there is Holds and Place hold for March 2024 Book Club
+
 .. |placeholdmultiple| image:: images/circ/placeholdmultiple.png
         :alt: Form for placing holds on multiple bibliographic records
 
 .. |placeholdoptions| image:: images/circ/placeholdoptions.png
         :alt: The arrow button next to the 'Place hold' at the top of the search results in the staff interface is pressed and the options are: Place hold, Place hold for Eva Dillon, and Forget Eva Dillon
+
+.. |placeholdoptionsclub| image:: images/circ/placeholdoptionsclub.png
+        :alt: The arrow button next to the 'Place hold' at the top of the search results in the staff interface is pressed and the options are: Place hold, Place hold for March 2024 Book Club, and Forget March 2024 Book Club
 
 .. |placeholdsingle| image:: images/circ/placeholdsingle.png
         :alt: Form for placing a hold on a single bibliographic record
@@ -2020,6 +2029,9 @@
 
 .. |opacadvancedsearch-itypetabs| image:: images/opac/opacadvancedsearch-itypetabs.png
         :alt: Advanced search tabbed limits for item type, shelving location and collection
+
+.. |opacclubstab| image:: images/opac/opacclubstab.png
+        :alt: A patron's 'Clubs' tab, there are several clubs in which the patron can enroll
 
 .. |opacdetails| image:: images/opac/opacdetails.png
         :alt: Detailed record in the OPAC
@@ -2802,6 +2814,12 @@
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
         :alt: View of patrons in the list and search form to add new patrons to the list
 
+.. |clubenrollments| image:: images/tools/patronclubs/clubenrollments.png
+        :alt: The list of clubs, the Actions button next to one of the clubs is pressed and the mouse cursor is on the Enrollments option
+
+.. |clubsearchtohold| image:: images/tools/patronclubs/clubsearchtohold.png
+        :alt: The list of clubs, the Actions button next to one of the clubs is pressed and the mouse cursor is on the Search to hold option
+
 .. |commentapproved| image:: images/tools/comments/commentapproved.png
         :alt: List of comments to approved with action buttons
 
@@ -2840,6 +2858,18 @@
 
 .. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
+
+.. |newclub| image:: images/tools/patronclubs/newclub.png
+        :alt: Form to create a new club based on a template called 'Adult book club', it includes custom club fields, Title of the book and Day an time of the meeting
+
+.. |newclubtemplate| image:: images/tools/patronclubs/newclubtemplate.png
+        :alt: Form to create a club template
+
+.. |newclubtemplate-clubfields| image:: images/tools/patronclubs/newclubtemplate-clubfields.png
+        :alt: Form to add club fields to a club template
+
+.. |newclubtemplate-enrollmentfields| image:: images/tools/patronclubs/newclubtemplate-enrollmentfields.png
+        :alt: Form to add enrollment fields to a club template
 
 .. |newpatronlist| image:: images/tools/patronlists/newpatronlist.png
         :alt: New patron list form
@@ -3563,13 +3593,6 @@
 .. |image1357| image:: images/coursereserves/additem.png
 .. |image1358| image:: images/coursereserves/batchadditems.png
 .. |image1359| image:: images/patrons/patrondetails.png
-.. |image1364| image:: images/tools/patronclubs/newclubtemplate.png
-.. |image1365| image:: images/tools/patronclubs/newclubtemplate-clubfields.png
-.. |image1366| image:: images/tools/patronclubs/newclubtemplate-enrollmentfields.png
-.. |image1367| image:: images/tools/patronclubs/newclub.png
-.. |image1368| image:: images/tools/patronclubs/enrollpatronstaff.png
-.. |image1369| image:: images/tools/patronclubs/enrollpatronopac.png
-.. |image1370| image:: images/tools/patronclubs/clubenrollments.png
 .. |image1373| image:: images/opac/MyILLrequests.png
 .. |image1374| image:: images/opac/ILLformpicker.png
 .. |image1375| image:: images/opac/ILLform.png

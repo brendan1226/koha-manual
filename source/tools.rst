@@ -73,134 +73,205 @@ Once you have all of the patrons you would like to add you can click the
 .. _patron-clubs-label:
 
 Patron clubs
-~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Tools > Patrons and circulation > Patron clubs
 
 Patron clubs create clubs in which patrons may be enrolled. It is
 useful for tracking summer reading programs, book clubs and other such clubs.
 
-    **Important**
+.. Important::
 
-    Staff will need the :ref:`clubs permissions <patron-permissions-defined-label>`
-    to edit clubs, templates and enroll patrons. To learn how to set patron
-    permissions, go to the :ref:`patron permissions section <setting-patron-permissions-label>`
-    of this manual.
+   Staff will need the :ref:`clubs permissions <patron-permissions-defined-label>`
+   to edit clubs, templates and enroll patrons. To learn how to set patron
+   permissions, go to the :ref:`patron permissions section <setting-patron-permissions-label>`
+   of this manual.
 
 Creating a new club template
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Click on the 'New club template' button. Here you can add fields that can be
-filled out at the time a new club is created based on the template, or a new
-enrollment is created for a given club based on the template.
+A club template is a template that will be used to create clubs. You can add
+fields that can be filled out at the time a new club is created based on the
+template, or a new enrollment is created for a given club based on the template.
 
-|image1364|
+To create a new club template:
 
-The name is required. This could be something like 'Adult book club', 'Children’s
-book club' or 'Summer reading program'. Remember these templates will be starting
-point for each club you create.
+-  Click on the 'New club template' button. 
 
-The description can be any additional information.
+   |newclubtemplate|
 
-Allow public enrollment: if this box is checked it will allow patrons to enroll
-in a club based on this template from the OPAC.
+-  Fill out the form:
 
-Require valid email address: if this box is checked only patrons
-with a valid email address can enroll. So they will need a email address
-to enroll.
+   -  Name (required): enter a name for the club template. This could be
+      something like 'Adult book club', 'Children’s book club' or 'Summer
+      reading program'. Remember, these templates will be starting point for
+      each club you create.
 
-The library drop down gives you the flexibility to let staff from specific
-branches create clubs with this template. If you let it set to blank, staff
-from any branch will be able to create a new club using this template.
+   -  Description: enter any additional information.
 
-Club fields: these fields will be used when creating a club based on this
-template. For example, this can be the name of the club, the name of the animator, the theme, etc.
+   -  Allow public enrollment: if this box is checked, it will allow patrons
+      to enroll in a club based on this template from the OPAC.
 
-|image1365|
+   -  Require valid email address: if this box is checked, only patrons
+      with a valid email address can enroll. So they will need a email address
+      to enroll.
 
-  'Name' is the label of the field
+   -  Library: choose a library to limit the use of this template to create new
+      clubs to staff from a specific library. If you let it set to blank, staff
+      from any library will be able to create a new club using this template.
 
-  'Description' is additional information about this field.
+   -  Club fields: these fields will be used when creating a club based on this
+      template. For example, this can be the name of the club, the name of the
+      animator, the theme, etc. To add a club field, click on 'Add new field'.
 
-  You can connect authorized values here.
+      |newclubtemplate-clubfields|
 
-Enrollment fields: you can add any additional fields you want to have filled
-out by your patrons when they enroll in a club base on this template.
+      -  Name: enter the text that will be used as the label of the field.
 
-|image1366|
+      -  Description: enter any additional information about this field.
 
-  'Name' is the label of the field
+      -  Authorized value category: if you want the field to be a dropdown menu,
+         choose an authorized value category here. If this is left blank, the
+         field will be a simple text field.
 
-  'Description' is additional information about this field.
+   -  Enrollment fields: you can add any additional fields you want to have filled
+      out by your patrons when they enroll in a club base on this template. To
+      add an enrollment field, click on 'Add new field'.
 
-  You can connect authorized values here.
+      |newclubtemplate-enrollmentfields|
+
+      -  Name: enter the text that will be used as the label of the field.
+
+      -  Description: enter any additional information about this field.
+
+      -  Authorized value category: if you want the field to be a dropdown menu,
+         choose an authorized value category here. If this is left blank, the
+         field will be a simple text field.
+
+-  Click 'Save'.
 
 Creating a new club based on a template
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Click on the 'New club' dropdown menu and select the template you want to use.
-Here you can add information about a new club using a template you created.
+Once the templates are created, you can create actual clubs.
 
-|image1367|
+-  Click on the 'New club' dropdown menu and select the template you want to use.
 
-The name is required, this will be the name of the specific club using the
-template you created. For example, 'Summer 2018 reading club'.
+   |newclub|
 
-The description can be any additional information.
+-  Fill out the form with the club information:
 
-Start and End date will depict when this club runs, the entire duration
-of the club. Once the club expires, enrollment will not be possible.
+   -  Name (required): enter the name of the specific club you are creating.
+      This is the name the staff and the patrons will see when enrolling. For
+      example, 'Summer 2018 reading club'.
 
-The library drop down gives you the flexibility to enroll patrons from specific
-branches. If you let it set to blank, patrons from any branch will be able to enroll.
+   -  Description: enter any additional information about the club.
+
+   -  Start date: choose the start date of the enrollment period. Staff and
+      patrons will not be able to enroll in the club before the start date.
+
+   -  End date: choose the end date of the enrollment period. Once the club
+      expires, enrollment will not be possible.
+
+   -  Library: if this club is limited to a specific library, choose it here.
+      Only patrons from this specific library will be able to enroll. If you let
+      it set to blank, patrons from any library will be able to enroll.
+
+   -  If there were 'Club fields' in the template, they will appear at the
+      bottom of the form.
+
+-  Click 'Save'.
 
 Enrolling a patron in a club from the staff interface
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To enroll a patron in a club from the staff client, go to the patron's account.
+To enroll a patron in a club from the staff interface:
 
-On the 'Details' page or the 'Check out' page, click on the 'Clubs' tab. All
-ongoing clubs will be displayed in this tab.
+-  Go to the patron's account.
 
-|image1368|
+-  On the 'Details' page or the 'Check out' page, click on the
+   :ref:`'Clubs' tab <clubs-tab-label>`. All ongoing clubs will be displayed in
+   this tab.
 
-Click on the 'Enroll' button and fill in the fields.
+   |clubstab|
 
-You can also cancel enrollment by clicking on the cancel enrollment.
+-  Click on the 'Enroll' button.
+
+-  If there were any 'Enrollment fields' in the club template, they will
+   appear here.
+
+-  Click 'Finish enrollment'.
+
+You can also modify an enrollment by clicking the 'Modify enrollment' button,
+or cancel an enrollment by clicking on the 'Cancel enrollment' button.
+
+.. _enroll-club-opac-label:
 
 Enrolling a patron in a club from the OPAC
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If you allow public enrollment, the club will be visible on the OPAC.
 
-Patrons have to sign into their account. In the 'Your summary' section, they
-will be able to click on the 'Clubs' tab and enroll.
+-  Patrons have to sign into their account.
 
-|image1369|
+-  In the :ref:`'Your summary' section <your-summary-label>`, they will be able
+   to click on the 'Clubs' tab and click the 'Enroll' button to enroll.
+
+   |opacclubstab|
+
+-  If there were any 'Enrollment fields' in the club template, they will
+   appear here.
+
+-  They can then click 'Finish enrollment'.
+
+Patron can also cancel their enrollment to a club by clicking the 'Cancel
+enrollment' button.
 
 Viewing enrollments
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can monitor the enrollments in each club by going to the 'Patron clubs' tool page
-and choosing 'Enrollment' from the 'Actions' button.
+You can monitor the enrollments in each club by going to the 'Patron clubs' tool
+page and choosing 'Enrollment' from the 'Actions' button next to the club.
 
-|image1370|
+|clubenrollments|
 
 Placing a hold for a patron club
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can place holds for a patron club - holds are placed for club members in a random order.
+You can place holds for a patron club. Holds are placed for club members in a
+random order.
 
-To place a hold for a patron club:
+To place a hold for a patron club from the clubs page:
 
-1. Go to the patron clubs tool ('Home > Tools > Patron clubs').
-2. Click the 'Actions' button for the club and select 'Search to hold'.
-3. Search for a title and select a record.
-4. Select 'Place hold for [CLUBNAME]' from either the action links for the record, or from the 'Place hold' action in the menu bar.
-5. The place holds page is displayed and lists the club members.
-6. Click the 'Place hold' button.
+-  Go to the patron clubs tool ('Home > Tools > Patron clubs').
 
-Result: Holds are placed for all club members.
+-  Click the 'Actions' button for the club and select 'Search to hold'.
+
+   |clubsearchtohold|
+
+-  Search for a title and select a record.
+
+-  Select 'Place hold for [CLUBNAME]' from either the action links for the record, 
+
+   |placeholdforclub|
+
+   or from the 'Place hold' action in the menu bar.
+
+   |placeholdoptionsclub|
+
+The place holds page is displayed and lists the club members.
+
+|holdclub|
+
+-  Click the 'Place hold' button.
+
+Holds are placed for all club members at once, in a random priority order.
+
+You can also place a hold for a patron club from the bibliographic record. When
+:ref:`placing the hold <placing-holds-in-staff-client-label>`, click on the
+'Clubs' tab and search for the club's name. Then click the place hold button.
+
+|placeclubhold|
 
 .. _comments-label:
 
