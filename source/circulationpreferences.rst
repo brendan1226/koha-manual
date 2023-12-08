@@ -3666,7 +3666,7 @@ Description:
 ExportCircHistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the export patron checkout history options.
+Asks: \_\_\_ the option to export patron checkouts.
 
 Default: Don't show
 
@@ -3692,8 +3692,8 @@ Description:
 ExportRemoveFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The following fields should be excluded from the patron checkout history
-CSV or MARC (ISO 2709) export \_\_\_
+Asks: The following fields should be excluded from the patron checkout CSV or
+MARC (ISO 2709) export: \_\_\_
 
 Description:
 
