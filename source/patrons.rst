@@ -2027,6 +2027,8 @@ cumulate their restriction periods or not through the
      you want to prevent patron whose membership has expired to place hold or
      renew their loans from the OPAC.
 
+.. _clubs-tab-label:
+
 Clubs
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
