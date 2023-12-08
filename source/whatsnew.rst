@@ -19,7 +19,7 @@ notes to find an exhaustive list of all changes in Koha for each version.
 
 .. Tip::
 
-   `Read the full release notes for Koha 23.11.00<https://koha-community.org/koha-23-11-released/>`_.
+   `Read the full release notes for Koha 23.11.00 <https://koha-community.org/koha-23-11-released/>`_.
 
 .. _whats-new-23-11-preservation:
 
