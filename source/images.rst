@@ -2817,6 +2817,9 @@
 .. |clubenrollments| image:: images/tools/patronclubs/clubenrollments.png
         :alt: The list of clubs, the Actions button next to one of the clubs is pressed and the mouse cursor is on the Enrollments option
 
+.. |clubenrollmentslist| image:: images/tools/patronclubs/clubenrollmentslist.png
+        :alt: A table of the patrons enrolled in a club, the columns are the patrons' names, their card numbers, and there are two additional columns for enrollment fields answers, in this example, Do you need a large print version of the book? and Do you need an audio version of the book?
+
 .. |clubsearchtohold| image:: images/tools/patronclubs/clubsearchtohold.png
         :alt: The list of clubs, the Actions button next to one of the clubs is pressed and the mouse cursor is on the Search to hold option
 

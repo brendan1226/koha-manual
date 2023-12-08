@@ -235,6 +235,20 @@ page and choosing 'Enrollment' from the 'Actions' button next to the club.
 
 |clubenrollments|
 
+On this page, you will see the patrons enrolled in this club, as well as their
+answers to the enrollment fields.
+
+|clubenrollmentslist|
+
+.. Admonition:: Version
+
+   The values of the club enrollment fields are visible on this page from Koha
+   version 23.11.
+
+   In prior versions, you need to
+   :ref:`create an SQL report <report-from-sql-label>` to get the values.
+   `See this example in the Koha SQL reports library <https://wiki.koha-community.org/wiki/SQL_Reports_Patrons#Enrollment_Questions_Answers_for_All_Patrons_in_Club>`_.
+
 Placing a hold for a patron club
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
