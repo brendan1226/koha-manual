@@ -1216,6 +1216,11 @@ From the basket, you can edit or remove the items that you have added.
 
       |cantdeleteorderline|
 
+.. Note::
+
+   If the order was created from a suggestion, the status of the suggestion
+   will be reset from 'Ordered' back to 'Accepted' if the order is cancelled.
+
 On the summary page, you also have the several option through the buttons
 at the top of the basket header.
 
