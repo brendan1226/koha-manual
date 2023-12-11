@@ -5,7 +5,7 @@
 Patrons
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Patrons
+*Get there:* More > Administration > System preferences > Patrons
 
 .. _patronsgeneral-label:
 

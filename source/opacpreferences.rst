@@ -5,7 +5,7 @@
 OPAC
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > OPAC
+*Get there:* More > Administration > System preferences > OPAC
 
 .. _advanced-search-options-label:
 

@@ -47,7 +47,7 @@ The manual is organized by Koha module. At the start of most sections
 how to get to the section in Koha.
 
 For example:
-*Get there:* More > Administration > Global system preferences
+*Get there:* More > Administration > System preferences
 
 The instruction tells you where to find the necessary menu option at the
 top of the Koha staff client.

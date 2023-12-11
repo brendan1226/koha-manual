@@ -5,7 +5,7 @@
 Acquisitions
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Acquisitions
+*Get there:* More > Administration > System preferences > Acquisitions
 
 .. _acquisitions-edifact-system-preferences-label:
 

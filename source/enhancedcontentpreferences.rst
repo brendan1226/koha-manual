@@ -5,7 +5,7 @@
 Enhanced content
 ---------------------------------------
 
-*Get there:* More > Administration > Global system preferences >
+*Get there:* More > Administration > System preferences >
 Enhanced content
 
     **Important**

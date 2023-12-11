@@ -5,7 +5,7 @@
 Circulation
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Circulation
+*Get there:* More > Administration > System preferences > Circulation
 
 .. _article-requests-sysprefs-label:
 

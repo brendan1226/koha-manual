@@ -7,7 +7,7 @@ Local use
 
 These preferences are defined locally.
 
-*Get there:* More > Administration > Global system preferences > Local
+*Get there:* More > Administration > System preferences > Local
 Use
 
     **Note**
