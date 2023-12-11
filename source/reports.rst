@@ -218,6 +218,8 @@ groups.
 Report writing tips
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+.. _report-writing-tips-autocomplete-label:
+
 **Autocomplete**
 
 When you start typing in the SQL field, autocomplete options will be displayed.
@@ -246,6 +248,8 @@ Autocomplete options include:
 
       |reportautocomplete-column|
 
+.. _report-writing-tips-runtime-parameters-label:
+   
 **Runtime parameters**
 
 If you feel that your report might be too resource intensive you
@@ -426,6 +430,8 @@ Example 5
 
    In the case of the list parameter, users must write one value per line.
 
+.. _report-writing-tips-column-names-label:
+
 **Column names**
 
 You can use an SQL alias to rename columns.
@@ -437,7 +443,7 @@ Example
    SELECT surname AS "Last Name"
    FROM borrowers
 
-For reports whose results you wish to :ref:`send to batch modification tools <send-report-output-to-batch-modification-tools-label>` use :code:`[[batch field\|Column Name]]` to rename the itemnumber, biblionumber or borrowernumber columns. For example, :code:`[[itemnumber\|Item Number]]` will format the :code:`itemnumber` column as "Item Number", while allowing those results to be sent to the batch item modification tool.
+For reports whose results you wish to :ref:`send to batch modification tools <send-report-output-to-batch-modification-tools-label>` or generate :ref:`automatic hyperlinks to <report-writing-tips-hyperlinks-label>` use :code:`[[batch field\|Column Name]]` to rename the itemnumber, biblionumber or borrowernumber columns. For example, :code:`[[itemnumber\|Item Number]]` will format the :code:`itemnumber` column as "Item Number", while allowing those results to be sent to the batch item modification tool.
 
 Example
 
@@ -446,9 +452,31 @@ Example
    SELECT [[borrowernumber|Borrower Number]], firstname AS "First Name", surname AS "Last Name"
    FROM borrowers
 
-**Links**
+.. _report-writing-tips-hyperlinks-label:
 
-It can be useful to add clickable links to reports to make it easier for staff to navigate directly to specific results. Koha will insert HTML links added to the SELECT statement and by using CONCAT, data from the report results can be added to create a clickable link.
+**Hyperlinks**
+
+It can be useful to add clickable links to reports to make it easier for staff to navigate directly to specific results.
+
+Koha will automatically generate hyperlinks for any report that contains a borrowernumber, cardnumber, itemnumber or biblionumber.
+
+.. Note::
+
+   The column name must match the type of data your are inserting. Please see :ref:`Column names <report-writing-tips-column-names-label>` for more details on naming columns for automatic hyperlinks.
+
+When clicking on the number, the menu will prompt the user to click which Koha page they wish to visit.
+
+|autolinking|
+
+Available actions are:
+
+-  borrowernumber: View, edit, check out
+-  cardnumber: Check out
+-  itemnumber: View, edit
+-  biblionumber: View, edit
+
+
+You may wish to make this a single click by directly linking to a specific page, or you may wish to make other data into clickable links; to make a book's title a clickable link that brings the user to the bibliographic record, for example. Koha will insert HTML links added to the SELECT statement and by using CONCAT, data from the report results can be added to create a clickable link.
 
 Example 1
 
