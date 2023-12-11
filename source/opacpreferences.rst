@@ -811,24 +811,10 @@ Description:
 .. _opacmaintenance-label:
 
 OpacMaintenance
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't show
-
-Asks: \_\_\_ a warning that the OPAC is under maintenance, instead of
-the OPAC itself.
-
-    **Note**
-
-    this shows the same warning as when the database needs to be
-    upgraded, but unconditionally.
-
-Description:
-
--  This system preference allows the system administrator to turn off the OPAC
-   during maintenance and display a message to users. When this
-   preference is switched to "Show" the OPAC is not usable. The text of
-   this message is not editable at this time.
+Asks: \_\_\_ a warning that the OPAC is under maintenance, instead of the OPAC
+itself.
 
 Values:
 
@@ -836,17 +822,34 @@ Values:
 
 -  Show
 
-   -  When this preference is set to show the maintenance message the
-      ability to search the OPAC is disabled and a message appears. The
-      default message can be altered by using the
-      :ref:`OpacMaintenanceNotice <OpacMaintenanceNotice-label>` preference.
+Default: Don't show
 
-      |image76|
+Description:
+
+-  This system preference allows the system administrator to turn off the OPAC
+   during maintenance and display a message to users. When this
+   preference is switched to "Show" the OPAC is not usable.
+
+   |opacmaintenance|
+
+.. Note::
+
+   This is the same warning as when the database needs to be upgraded, but
+   unconditionally.
+
+-  The default message can be replaced by a custom one, using the
+   OpacMaintenanceNotice display location in the
+   :ref:`HTML customizations tool <html-customizations-label>`.
 
 .. _opacmaintenancenotice-label:
 
 OpacMaintenanceNotice
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
 
 Asks: Show the following HTML when OpacMaintenance is enabled
 

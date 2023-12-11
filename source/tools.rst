@@ -2853,6 +2853,16 @@ To add content to the OPAC:
          -  OpacLoginInstructions: content will appear under the login box on
             the OPAC's main page
 
+         -  OpacMaintenanceNotice: content will replace the default maintenance
+            message when the :ref:`OpacMaintenance <opacmaintenance-label>`
+            system preference is set to 'Show'.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`OpacMaintenanceNotice <opacmaintenancenotice-label>` for
+               more information.
+
          -  OpacMainUserBlock: content will appear in the middle of the OPAC's
             main page
 

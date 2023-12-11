@@ -87,7 +87,10 @@ There are several new display locations for the
   :ref:`Serials module <serials-label>` main page.
 
 The move of system preferences to HTML customizations continues. These were
-moved in 23.11.
+moved to the :ref:`HTML customization tool <html-customizations-label>` in
+version 23.11.
+
+-  OpacMaintenanceNotice
 
 -  OPACResultsSidebar
 
