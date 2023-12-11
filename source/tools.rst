@@ -2881,6 +2881,16 @@ To add content to the OPAC:
 
          -  OpacNavRight: content will appear on the right side of the OPAC page
 
+         -  OPACResultsSidebar: content will appear on the
+            :ref:`search results <search-results-opac-label>` page below the
+            :ref:`list of facets <filters-label>` on the left side of the screen.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`OPACResultsSidebar <opacresultssidebar-label>` for more
+               information.
+
          -  OpacSuggestionInstructions: content will replace the text at the top
             of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
 

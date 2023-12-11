@@ -101,6 +101,9 @@ clicking the small 'x' that appears to the right of the facet.
 See the section on :ref:`search results facets <search-results-facets-label>`
 for more details on facets.
 
+You can add custom content below the facets with the OPACResultsSidebar display
+location in the :ref:`HTML customizations tool <html-customizations-label>`.
+
 .. _search-rss-feeds-label:
 
 Search RSS feeds
