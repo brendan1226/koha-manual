@@ -2884,6 +2884,20 @@ To add content to the OPAC:
          -  OpacSuggestionInstructions: content will replace the text at the top
             of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
 
+         -  PatronSelfRegistrationAdditionalInstructions: content will be
+            displayed after the patron successfully
+            :ref:`creates a library account via the OPAC <opac-self-registration-label>`.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`PatronSelfRegistrationAdditionalInstructions <patronselfregistrationadditionalinstructions-label>`
+               for more information.
+
+            .. Note::
+
+               Note that this only appears **after** the patron has registered.
+
       -  Staff interface locations
 
          -  StaffAcquisitionsHome: content will appear at the bottom of the
