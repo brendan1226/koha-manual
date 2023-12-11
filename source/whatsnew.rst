@@ -57,6 +57,35 @@ in the acquisitions module. It is a way to keep track of the various issues that
 might arise in the course of a contract, and it might be helpful when the time
 comes to renegociate.
 
+.. _whats-new-23-11-html-customization-new-locations-label:
+
+New display locations for HTML customizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are several new display locations for the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+-  StaffAcquisitionsHome: content will appear at the bottom of the
+  :ref:`Acquisitions module <acquisitions-label>` main page.
+
+-  StaffAuthoritiesHome: content will appear at the bottom of the
+  :ref:`Authorities <authorities-label>` main page.
+
+-  StaffCataloguingHome: content will appear at the bottom of the
+  :ref:`Cataloguing module <cataloging-label>` main page.
+
+-  StaffListsHome: content will appear at the bottom of the
+  :ref:`Lists <lists-label>` main page.
+
+-  StaffPatronsHome: content will appear at the bottom of the
+  :ref:`Patrons module <patrons-label>` main page.
+
+-  StaffPOSHome: content will appear at the bottom of the
+  :ref:`Point of sale <point-of-sale-label>` main page.
+
+-  StaffSerialsHome: content will appear at the bottom of the
+  :ref:`Serials module <serials-label>` main page.
+
 .. _whats-new-23-11-sysprefs-label:
 
 New system preferences
