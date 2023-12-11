@@ -89,7 +89,9 @@ There are several new display locations for the
 The move of system preferences to HTML customizations continues. These were
 moved in 23.11.
 
-- PatronSelfRegistrationAdditionalInstructions
+-  PatronSelfRegistrationAdditionalInstructions
+
+-  OpacSuppressionMessage
 
 .. _whats-new-23-11-sysprefs-label:
 
