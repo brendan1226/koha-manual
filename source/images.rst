@@ -815,6 +815,9 @@
 .. |opaclanguagesdisplayfooter| image:: images/admin/globalprefs/opaclanguagesdisplay.png
         :alt: Language selector in the footer of the Opac, with text: "Languages: English Español Français".
 
+.. |opacmaintenance| image:: images/admin/globalprefs/opacmaintenance.png
+        :alt: A message replaces the content of the OPAC. Other than the message, only the Koha logo at the top left and the 'Powered by Koha' at the bottom right are visible. The message reads: System maintenance The Koha online catalog is offline for system maintenance. We'll be back soon! If you have any questions, please contact the site administrator
+
 .. |OpacNewsLibrarySelect| image:: images/admin/globalprefs/OpacNewsLibrarySelect.png
         :alt: A dropdown menu labeled 'Display news for' allows the OPAC user to choose which library for which to see news
 
@@ -2982,7 +2985,6 @@
 .. |image64| image:: images/admin/globalprefs/LibraryName.png
 .. |image67| image:: images/admin/globalprefs/OPACBaseURL.png
 .. |image75| image:: images/admin/globalprefs/OpacKohaUrl.png
-.. |image76| image:: images/admin/globalprefs/opacmaintenance.png
 .. |image78| image:: images/admin/globalprefs/OPACMySummaryHTML.png
 .. |image82| image:: images/admin/globalprefs/OPACNoResultsFound.png
 .. |image83| image:: images/admin/globalprefs/OpacSeparateHoldings.png
