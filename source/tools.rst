@@ -2938,6 +2938,15 @@ To add content to the OPAC:
                :ref:`SelfCheckHelpMessage <selfcheckhelpmessage-label>`
                for more information.
 
+         -  SelfCheckInMainUserBlock: content will appear in the center of the
+            main page of the :ref:`self check-in <self-checkin-label>` screen.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`SelfCheckInMainUserBlock <selfcheckinmainuserblock-label>`
+               for more information.
+
       -  Staff interface locations
 
          -  StaffAcquisitionsHome: content will appear at the bottom of the

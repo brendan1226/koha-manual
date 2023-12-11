@@ -100,6 +100,8 @@ version 23.11.
 
 -  SelfCheckHelpMessage
 
+-  SelfCheckInMainUserBlock
+
 .. _whats-new-23-11-sysprefs-label:
 
 New system preferences
