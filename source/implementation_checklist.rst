@@ -592,9 +592,6 @@ There are a lot of ways you can customize your OPAC in Koha.
    -  :ref:`OPACNoResultsFound <OPACNoResultsFound-label>` : Enter the HTML that will appear when no 
       results are found
 
-   -  :ref:`OPACResultsSidebar <OPACResultsSidebar-label>` : Enter the HTML that will appear below the 
-      facets on your search results
-
    -  :ref:`OPACMySummaryHTML <OPACMySummaryHTML-label>` : Enter the HTML that will appear in the far 
       right of the circulation summary in the OPAC
 

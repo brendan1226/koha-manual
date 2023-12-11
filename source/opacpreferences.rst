@@ -1158,6 +1158,11 @@ Description:
 OPACResultsSidebar
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
+
 Asks: Include the following HTML under the facets in OPAC search results
 
 Description:
