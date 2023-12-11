@@ -66,25 +66,25 @@ There are several new display locations for the
 :ref:`HTML customization <html-customizations-label>` tool.
 
 -  StaffAcquisitionsHome: content will appear at the bottom of the
-  :ref:`Acquisitions module <acquisitions-label>` main page.
+   :ref:`Acquisitions module <acquisitions-label>` main page.
 
 -  StaffAuthoritiesHome: content will appear at the bottom of the
-  :ref:`Authorities <authorities-label>` main page.
+   :ref:`Authorities <authorities-label>` main page.
 
 -  StaffCataloguingHome: content will appear at the bottom of the
-  :ref:`Cataloguing module <cataloging-label>` main page.
+   :ref:`Cataloguing module <cataloging-label>` main page.
 
 -  StaffListsHome: content will appear at the bottom of the
-  :ref:`Lists <lists-label>` main page.
+   :ref:`Lists <lists-label>` main page.
 
 -  StaffPatronsHome: content will appear at the bottom of the
-  :ref:`Patrons module <patrons-label>` main page.
+   :ref:`Patrons module <patrons-label>` main page.
 
 -  StaffPOSHome: content will appear at the bottom of the
-  :ref:`Point of sale <point-of-sale-label>` main page.
+   :ref:`Point of sale <point-of-sale-label>` main page.
 
 -  StaffSerialsHome: content will appear at the bottom of the
-  :ref:`Serials module <serials-label>` main page.
+   :ref:`Serials module <serials-label>` main page.
 
 The move of system preferences to HTML customizations continues. These were
 moved to the :ref:`HTML customization tool <html-customizations-label>` in
