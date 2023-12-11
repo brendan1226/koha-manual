@@ -2783,105 +2783,129 @@ To add content to the OPAC:
 
       |additionalcontentdisplaylocations|
 
-      
-      The following image shows where each block is displayed on the OPAC's 
-      main page
+      -  OPAC locations
 
-      |image1068|
+         The following image shows where each block is displayed on the OPAC's
+         main page, for the blocks that are displayed on the main page.
 
-      .. Note::
+         |image1068|
 
-         The :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>`
-         feature is found in the tools module, and the news are managed in the
-         :ref:`news tool <news-label>`. The rest of the customizable
-         blocks are managed in the HTML customizations tool.
+         .. Note::
 
-      -  ArticleRequestsDisclaimerText: content will appear and patron will have
-         to accept before they can continue to the article request form; use
-         for any copyright/disclaimer patrons need to be aware of regarding
-         photocopies or scans of articles or chapters
+            The :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>`
+            feature is found in the tools module, and the news are managed in the
+            :ref:`news tool <news-label>`. The rest of the customizable
+            blocks are managed in the HTML customizations tool.
 
-      -  CatalogConcernHelp: content will appear at the bottom of catalog
-         concern form when
-         :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
-         :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
-         The default text is "Please describe your concern clearly and the
-         library will try to deal with it as quickly as possible".
+         -  ArticleRequestsDisclaimerText: content will appear and patron will have
+            to accept before they can continue to the article request form; use
+            for any copyright/disclaimer patrons need to be aware of regarding
+            photocopies or scans of articles or chapters
 
-      -  CatalogConcernTemplate: content will appear in the main text area of
-         the catalog concern form when
-         :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
-         :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
-         The default text is
+         -  CatalogConcernHelp: content will appear at the bottom of catalog
+            concern form when
+            :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+            :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+            The default text is "Please describe your concern clearly and the
+            library will try to deal with it as quickly as possible".
 
-         ::
+         -  CatalogConcernTemplate: content will appear in the main text area of
+            the catalog concern form when
+            :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+            :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+            The default text is
 
-          **Describe the concern**
+            ::
 
-          A clear and concise description of what the concern is.
+             **Describe the concern**
 
-          **To Reproduce**
+             A clear and concise description of what the concern is.
 
-          Steps to reproduce the behavior:
-          1. Go to '...'
-          2. Click on '....'
-          3. Scroll down to '....'
-          4. See error
+             **To Reproduce**
 
-          **Expected behavior**
+             Steps to reproduce the behavior:
+             1. Go to '...'
+             2. Click on '....'
+             3. Scroll down to '....'
+             4. See error
 
-          A clear and concise description of what you expected to happen.
+             **Expected behavior**
 
-         .. Tip::
+             A clear and concise description of what you expected to happen.
 
-            Since this will be in a text field, there is no way to add formatting.
-            Make sure to use the text editor, not the WYSIWYG editor, in order
-            to have line breaks in your text.
+            .. Tip::
 
-      -  opaccredits: content will appear at the bottom of the page
+               Since this will be in a text field, there is no way to add formatting.
+               Make sure to use the text editor, not the WYSIWYG editor, in order
+               to have line breaks in your text.
 
-      -  OpacCustomSearch: content will replace the simple search bar at the
-         top of the page
+         -  opaccredits: content will appear at the bottom of the page
 
-      -  opacheader: content will appear at the top of the OPAC page
+         -  OpacCustomSearch: content will replace the simple search bar at the
+            top of the page
 
-      -  OpacLibraryInfo: content will appear in the
-         :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`, as well
-         as in the holdings table in the OPAC
+         -  opacheader: content will appear at the top of the OPAC page
 
-      -  OpacLoginInstructions: content will appear under the login box on
-         the OPAC's main page
+         -  OpacLibraryInfo: content will appear in the
+            :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`, as well
+            as in the holdings table in the OPAC
 
-      -  OpacMainUserBlock: content will appear in the middle of the OPAC's
-         main page
+         -  OpacLoginInstructions: content will appear under the login box on
+            the OPAC's main page
 
-      -  OpacMoreSearches: content will appear under the search box at the
-         top of the OPAC. By default (and depending on system preferences)
-         there is a link for Advanced Search, Course reserves, Authority search,
-         and Tag cloud. Any new searches will be added to the right of the already
-         present links.
+         -  OpacMainUserBlock: content will appear in the middle of the OPAC's
+            main page
 
-      -  OpacMySummaryNote: content will appear above the patron's summary and
-         below the welcome message when the patron logs in to the OPAC and
-         views their :ref:`'your summary' tab <your-summary-label>`.
+         -  OpacMoreSearches: content will appear under the search box at the
+            top of the OPAC. By default (and depending on system preferences)
+            there is a link for Advanced Search, Course reserves, Authority search,
+            and Tag cloud. Any new searches will be added to the right of the already
+            present links.
 
-         |OpacMySummaryNote|
+         -  OpacMySummaryNote: content will appear above the patron's summary and
+            below the welcome message when the patron logs in to the OPAC and
+            views their :ref:`'your summary' tab <your-summary-label>`.
 
-      -  OpacNav: content will appear on the left hand column of the main page
-         and patron account on the OPAC. When on the patron account page, the
-         content in OpacNav will appear before the account tabs (summary,
-         charges, personal details, etc.)
+            |OpacMySummaryNote|
 
-      -  OpacNavBottom: content will appear on the left hand column of the main
-         page and patron account on the OPAC. When on the patron account page,
-         the content in OpacNavBottom will appear after the account tabs (summary,
-         charges, personal details, etc.). On the main page, the content in
-         OpacNavBottom appears right below the content in OpacNav.
+         -  OpacNav: content will appear on the left hand column of the main page
+            and patron account on the OPAC. When on the patron account page, the
+            content in OpacNav will appear before the account tabs (summary,
+            charges, personal details, etc.)
 
-      -  OpacNavRight: content will appear on the right side of the OPAC page
+         -  OpacNavBottom: content will appear on the left hand column of the main
+            page and patron account on the OPAC. When on the patron account page,
+            the content in OpacNavBottom will appear after the account tabs (summary,
+            charges, personal details, etc.). On the main page, the content in
+            OpacNavBottom appears right below the content in OpacNav.
 
-      -  OpacSuggestionInstructions: content will replace the text at the top
-         of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
+         -  OpacNavRight: content will appear on the right side of the OPAC page
+
+         -  OpacSuggestionInstructions: content will replace the text at the top
+            of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
+
+      -  Staff interface locations
+
+         -  StaffAcquisitionsHome: content will appear at the bottom of the
+            :ref:`Acquisitions module <acquisitions-label>` main page.
+
+         -  StaffAuthoritiesHome: content will appear at the bottom of the
+            :ref:`Authorities <authorities-label>` main page.
+
+         -  StaffCataloguingHome: content will appear at the bottom of the
+            :ref:`Cataloguing module <cataloging-label>` main page.
+
+         -  StaffListsHome: content will appear at the bottom of the
+            :ref:`Lists <lists-label>` main page.
+
+         -  StaffPatronsHome: content will appear at the bottom of the
+            :ref:`Patrons module <patrons-label>` main page.
+
+         -  StaffPOSHome: content will appear at the bottom of the
+            :ref:`Point of sale <point-of-sale-label>` main page.
+
+         -  StaffSerialsHome: content will appear at the bottom of the
+            :ref:`Serials module <serials-label>` main page.
 
    -  Library: choose the library for which this content will be shown
 
