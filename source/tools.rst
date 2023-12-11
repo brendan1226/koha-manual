@@ -2884,6 +2884,16 @@ To add content to the OPAC:
          -  OpacSuggestionInstructions: content will replace the text at the top
             of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
 
+         -  OpacSuppressionMessage: content will appear on the OPAC when a
+            record is blocked. (See the :ref:`OpacSuppression <opacsuppression-label>`
+            system preference for more information.)
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`OpacSuppressionMessage <opacsuppressionmessage-label>`
+               for more information.
+
          -  PatronSelfRegistrationAdditionalInstructions: content will be
             displayed after the patron successfully
             :ref:`creates a library account via the OPAC <opac-self-registration-label>`.
