@@ -2972,6 +2972,10 @@ patrons must go to the librarian for help in these situations.
 
 |image597|
 
+You can add content, like instructions on how to use the self check-out system
+for example, by using the SCOMainUserBlock display location in the
+:ref:`HTML customizations tool <html-customizations-label>`.
+
 .. _self-checkin-label:
 
 Self check-in

@@ -2928,6 +2928,15 @@ To add content to the OPAC:
 
                Note that this only appears **after** the patron has registered.
 
+         -  SCOMainUserBlock: content will appear in the center of the
+            main page of the :ref:`self check-out <self-checkout-label>` screen.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`SCOMainUserBlock <scomainuserblock-label>` for more
+               information.
+
          -  SelfCheckHelpMessage: content will appear above the existing help
             message when clicking the 'Help' link in the top right of the self
             check-out interface.

@@ -98,6 +98,8 @@ version 23.11.
 
 -  PatronSelfRegistrationAdditionalInstructions
 
+-  SCOMainUserBlock
+
 -  SelfCheckHelpMessage
 
 -  SelfCheckInMainUserBlock
