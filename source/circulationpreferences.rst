@@ -4791,6 +4791,11 @@ Description:
 SelfCheckHelpMessage
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
+
 Asks: Include the following HTML in the Help page of the web-based self
 checkout system:
 
