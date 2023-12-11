@@ -3044,7 +3044,8 @@ You can customize the look of your self check-in screens by using the
 the :ref:`SelfCheckInUserJS <SelfCheckInUserJS-label>` system preference.
 
 You can add content, like instructions on how to use the self check-in system
-for example, by using the :ref:`SelfCheckInMainUserBlock <SelfCheckInMainUserBlock-label>` system preference.
+for example, by using the SelfCheckInMainUserBlock display location in the
+:ref:`HTML customizations tool <html-customizations-label>`.
 
 Statistics about the transactions made through the self check-in module
 are logged into the action\_logs table in the Koha database. You can therefore
