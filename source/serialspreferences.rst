@@ -5,7 +5,7 @@
 Serials
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Serials
+*Get there:* More > Administration > System preferences > Serials
 
 .. _makepreviousserialavailable-label:
 

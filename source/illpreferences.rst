@@ -5,7 +5,7 @@
 Interlibrary loans
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Interlibrary
+*Get there:* More > Administration > System preferences > Interlibrary
 loans
 
 .. _ill-features-label:

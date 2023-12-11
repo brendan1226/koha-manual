@@ -5,7 +5,7 @@
 Web services
 -----------------------------------
 
-*Get there:* More > Administration > Global system preferences > Web
+*Get there:* More > Administration > System preferences > Web
 services
 
 .. _webservices-general-system-preferences-label:

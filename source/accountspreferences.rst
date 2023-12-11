@@ -5,7 +5,7 @@
 Accounting
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences >
+*Get there:* More > Administration > System preferences >
 Acquisitions
 
 .. _accounting-features-prefs-label:

@@ -5,7 +5,7 @@
 Staff interface
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Staff 
+*Get there:* More > Administration > System preferences > Staff 
 interface
 
 .. _staff-appearance-preferences-label:
