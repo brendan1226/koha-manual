@@ -98,6 +98,8 @@ version 23.11.
 
 -  PatronSelfRegistrationAdditionalInstructions
 
+-  SelfCheckHelpMessage
+
 .. _whats-new-23-11-sysprefs-label:
 
 New system preferences

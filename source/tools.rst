@@ -2928,6 +2928,16 @@ To add content to the OPAC:
 
                Note that this only appears **after** the patron has registered.
 
+         -  SelfCheckHelpMessage: content will appear above the existing help
+            message when clicking the 'Help' link in the top right of the self
+            check-out interface.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`SelfCheckHelpMessage <selfcheckhelpmessage-label>`
+               for more information.
+
       -  Staff interface locations
 
          -  StaffAcquisitionsHome: content will appear at the bottom of the
