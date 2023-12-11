@@ -86,6 +86,11 @@ There are several new display locations for the
 -  StaffSerialsHome: content will appear at the bottom of the
   :ref:`Serials module <serials-label>` main page.
 
+The move of system preferences to HTML customizations continues. These were
+moved in 23.11.
+
+- PatronSelfRegistrationAdditionalInstructions
+
 .. _whats-new-23-11-sysprefs-label:
 
 New system preferences

@@ -991,9 +991,11 @@ preference to require this) or presented with their new username and
 password. If the :ref:`PatronSelfRegistrationPrefillForm <PatronSelfRegistrationPrefillForm-label>` system preference is
 set to 'Show and prefill', they will be presented with the prefilled login form.
 
-|image1001|
+|patronregistrationcomplete|
 
-
+You can add additional instructions on this page by creating an
+:ref:`HTML customization <html-customizations-label>` with the display location
+'PatronSelfRegistrationAdditionalInstructions'.
 
 To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
 

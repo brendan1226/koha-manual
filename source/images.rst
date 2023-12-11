@@ -2084,6 +2084,9 @@
 .. |passwordreset| image:: images/opac/passwordreset.png
         :alt: The reset password form
 
+.. |patronregistrationcomplete| image:: images/opac/patronregistrationcomplete.png
+        :alt: Successful online registration page, it says: Registration complete! You have successfully registered your new account. To log in, use the following credentials: Username: john.smith1 Password: YcDfc5nw7qR9sn For your convenience, the login box on this page has been pre-filled with this data. Please log in.
+
 .. |personaldetails| image:: images/opac/personalDetails.png
         :alt: Personal details tab
 
@@ -3369,7 +3372,6 @@
 .. |image997| image:: images/opac/zoteroaddressbar.png
 .. |image998| image:: images/opac/zoterotitle.png
 .. |image1000| image:: images/opac/patronregistration.png
-.. |image1001| image:: images/opac/patronregistrationcomplete.png
 .. |image1011| image:: images/opac/nocard.png
 .. |image1012| image:: images/opac/noaddress.png
 .. |image1013| image:: images/opac/debarred.png

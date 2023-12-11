@@ -3273,6 +3273,11 @@ Description:
 PatronSelfRegistrationAdditionalInstructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
+
 Asks: Display the following additional instructions for patrons who self
 register via the OPAC ( HTML is allowed ):
 
