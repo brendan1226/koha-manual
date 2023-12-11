@@ -87,6 +87,8 @@ useful for tracking summer reading programs, book clubs and other such clubs.
    permissions, go to the :ref:`patron permissions section <setting-patron-permissions-label>`
    of this manual.
 
+.. _new-club-template-label:
+
 Creating a new club template
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -104,7 +106,7 @@ To create a new club template:
 
    -  Name (required): enter a name for the club template. This could be
       something like 'Adult book club', 'Children’s book club' or 'Summer
-      reading program'. Remember, these templates will be starting point for
+      reading program'. Remember, these templates will be the starting point for
       each club you create.
 
    -  Description: enter any additional information.
@@ -116,9 +118,11 @@ To create a new club template:
       with a valid email address can enroll. So they will need a email address
       to enroll.
 
-   -  Library: choose a library to limit the use of this template to create new
-      clubs to staff from a specific library. If you let it set to blank, staff
-      from any library will be able to create a new club using this template.
+   -  Library: choose a library to limit the use of this template to staff from
+      a specific library. If you leave it blank, staff from any library will be
+      able to create a new club using this template.
+
+.. _new-club-template-club-fields-label:
 
    -  Club fields: these fields will be used when creating a club based on this
       template. For example, this can be the name of the club, the name of the
@@ -134,9 +138,11 @@ To create a new club template:
          choose an authorized value category here. If this is left blank, the
          field will be a simple text field.
 
-   -  Enrollment fields: you can add any additional fields you want to have filled
-      out by your patrons when they enroll in a club base on this template. To
-      add an enrollment field, click on 'Add new field'.
+.. _new-club-template-enrollment-fields-label:
+
+   -  Enrollment fields: you can add any additional fields you want patrons to
+      fill when :ref:`they enroll in a club <enroll-club-opac-label>` based on
+      this template. To add an enrollment field, click on 'Add new field'.
 
       |newclubtemplate-enrollmentfields|
 
@@ -149,6 +155,8 @@ To create a new club template:
          field will be a simple text field.
 
 -  Click 'Save'.
+
+.. _new-club-label:
 
 Creating a new club based on a template
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -174,13 +182,16 @@ Once the templates are created, you can create actual clubs.
       expires, enrollment will not be possible.
 
    -  Library: if this club is limited to a specific library, choose it here.
-      Only patrons from this specific library will be able to enroll. If you let
-      it set to blank, patrons from any library will be able to enroll.
+      Only patrons from this specific library will be able to enroll. If you
+      leave it blank, patrons from any library will be able to enroll.
 
-   -  If there were 'Club fields' in the template, they will appear at the
-      bottom of the form.
+   -  If there were
+      :ref:`'Club fields' in the template <new-club-template-club-fields-label>`,
+      they will appear at the bottom of the form.
 
 -  Click 'Save'.
+
+.. _enroll-club-staff-label:
 
 Enrolling a patron in a club from the staff interface
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -197,8 +208,9 @@ To enroll a patron in a club from the staff interface:
 
 -  Click on the 'Enroll' button.
 
--  If there were any 'Enrollment fields' in the club template, they will
-   appear here.
+-  If there were any
+   :ref:`'Enrollment fields' <new-club-template-enrollment-fields-label>`
+   in the club template, they will appear here.
 
 -  Click 'Finish enrollment'.
 
@@ -219,8 +231,9 @@ If you allow public enrollment, the club will be visible on the OPAC.
 
    |opacclubstab|
 
--  If there were any 'Enrollment fields' in the club template, they will
-   appear here.
+-  If there were any
+   :ref:`'Enrollment fields' <new-club-template-enrollment-fields-label>`
+   in the club template, they will appear here.
 
 -  They can then click 'Finish enrollment'.
 

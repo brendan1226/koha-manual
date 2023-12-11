@@ -2863,7 +2863,7 @@
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
 
 .. |newclub| image:: images/tools/patronclubs/newclub.png
-        :alt: Form to create a new club based on a template called 'Adult book club', it includes custom club fields, Title of the book and Day an time of the meeting
+        :alt: Form to create a new club based on a template called 'Adult book club', it includes custom club fields, Title of the book and Day and time of the meeting
 
 .. |newclubtemplate| image:: images/tools/patronclubs/newclubtemplate.png
         :alt: Form to create a club template
