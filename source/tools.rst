@@ -2149,6 +2149,10 @@ library needs to close unexpectedly and cannot accept returns.
       If needed, you can select multiple options in the dropdown lists by
       holding the CTRL key while selecting the options.
 
+   .. Admonition:: Version
+
+      The option to filter by item type is available from Koha version 23.11.
+
 -  Next, specify a date range for the current due date of the materials on loan.
    For example, you may want to extend the due dates for recent checkouts but
    exclude long overdue loans.
