@@ -1865,6 +1865,9 @@
 
 .. INSTALLER
 
+.. |staffinterface| image:: images/installer/staffinterface.png
+        :alt: View of the staff interface main page
+
 .. INTRODUCTION
 
 .. LISTS
@@ -3499,7 +3502,6 @@
 .. |image1162| image:: images/installer/onboarding_tool_complete.png
 .. |image1163| image:: images/installer/login.png
 .. |image1164| image:: images/installer/login_example.png
-.. |image1165| image:: images/installer/staff_interface.png
 .. |image1166| image:: images/installer/installer_start_screen.png
 .. |image1167| image:: images/installer/perl_modules_installed.png
 .. |image1168| image:: images/installer/database_settings.png
