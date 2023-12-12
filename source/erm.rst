@@ -4,7 +4,6 @@
 
 E-Resource management
 =====================
-
 .. _erm-searchbar-label:
 
 Search Bar
@@ -39,7 +38,7 @@ resources.
 
 Before you start to create new Agreement records, ensure your staff
 users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
-have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also,
+have reviewed the :ref:ERM `authorized values <authorized-values-label>` to suit your needs. Also,
 ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 Create an Agreement record
@@ -683,6 +682,10 @@ At the bottom of the screen use the “Remove from this package” link
 Data Providers
 --------------
 
+.. Admonition:: Version
+
+   This component of ERM was introduced in version 23.11 of Koha.
+
 Data Providers (or Data Platforms) are the organisations who provide usage statistics for your electronic resources. This could be a vendor or a platform provider. The data provider record contains information about SUSHI credentials and any COUNTER data which has been harvested from the provider.
 
 *Definitions*:
@@ -694,7 +697,7 @@ Data Providers (or Data Platforms) are the organisations who provide usage stati
 
 .. note::
 
-Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you have reviewed the :ref:`ERM\_ authorized values <authorized-values-label>` to suit your needs. Also, ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
+Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you have reviewed the :ref:ERM `authorized values <authorized-values-label>` to suit your needs. Also, ensure you have reviewed the :ref:ERM `system preferences <erm-system-preferences-label>`.
 
 .. _erm-dataproviders-create-label:
 
@@ -709,7 +712,7 @@ Use the + New data provider button at the top of the Data Providers table
 
 .. image:: ./images/erm/image68.png
 
-You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the `Project Counter Registry https://registry.projectcounter.org/`_ and add the provider details automatically for you unless you select the "Create manually" button. 
+You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the `Project Counter Registry <https://registry.projectcounter.org/>`_ and add the provider details automatically for you unless you select the "Create manually" button. 
 
 Start typing in the Data provider name box to see a list of providers registered on the Project Counter Registry. 
 
@@ -717,7 +720,7 @@ Start typing in the Data provider name box to see a list of providers registered
 
 By setting the Harvester status to “Active” it will be picked up by the background harvesting cronjob (*erm_run_harvester.pl*).  
 
-Report types is a required field and this defines which report type data is harvested from the provider. If you have created the provider from the Project Counter Registry then the report types supported will be automatically pulled through to the report types list and you can choose to select from that list or Select All. For more information about the report types, see `here https://cop5.projectcounter.org/en/5.1/04-reports/index.html`_. If you are unsure which report types your provider supports, and you are creating your provider manually, check the Project Counter Registry and search for the provider. 
+Report types is a required field and this defines which report type data is harvested from the provider. If you have created the provider from the Project Counter Registry then the report types supported will be automatically pulled through to the report types list and you can choose to select from that list or Select All. For more information about the report types, see `here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_. If you are unsure which report types your provider supports, and you are creating your provider manually, check the Project Counter Registry and search for the provider. 
 
 .. image:: ./images/erm/image70.png
 
