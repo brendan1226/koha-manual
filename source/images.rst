@@ -2850,6 +2850,9 @@
 .. |copynotice| image:: images/tools/notices/copynotice.png
         :alt: Dropdown with "Centerville" library selected and "Copy" button
 
+.. |deletepatronlist| image:: images/tools/patronlists/deletepatronlist.png
+        :alt: View of the list of patron lists, the Actions button to the right of a list is pressed and the mouse cursor is on the Delete list option
+
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
         :alt: Quote deletion confirmation modal
 

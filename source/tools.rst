@@ -70,6 +70,17 @@ Once you have all of the patrons you would like to add you can click the
         :ref:`'Table settings'<column-settings-label>` section of the 
         Administration module (table id: patron-list-table).
 
+To delete a list, click the 'Actions' button and choose the 'Delete list' option.
+
+|deletepatronlist|
+
+To delete multiple lists at once, select the lists and click the 'Delete
+selected lists' button at the top of the table.
+
+.. Admonition:: Version
+
+   The option to delete multiple lists at once was added in Koha version 23.11.
+
 .. _patron-clubs-label:
 
 Patron clubs
