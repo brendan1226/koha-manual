@@ -687,9 +687,9 @@ Data Providers (or Data Platforms) are the organisations who provide usage stati
 
 *Definitions*:
 
-**SUSHI** (Standardized Usage Statistics Harvesting Initiative) - `SUSHI https://www.niso.org/standards-committees/sushi`_ is an ANSI/NISO standard that defines the model for harvesting e-resource usage data. It is designed to work with:- 
+**SUSHI** (Standardized Usage Statistics Harvesting Initiative) - `SUSHI <https://www.niso.org/standards-committees/sushi>`_ is an ANSI/NISO standard that defines the model for harvesting e-resource usage data. It is designed to work with:- 
 
-**COUNTER** provides the standard that enables the knowledge community to count the use of electronic resources. Known as the `Code of Practice https://www.projectcounter.org/code-of-practice-five-zero-two/`_, the standard ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data. Koha currently only supports version 5 of the COUNTER standard. 
+**COUNTER** provides the standard that enables the knowledge community to count the use of electronic resources. Known as the `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_, the standard ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data. Koha currently only supports version 5 of the COUNTER standard. 
 
 
 .. note::
