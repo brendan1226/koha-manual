@@ -144,6 +144,12 @@ The new :ref:`SerialsDefaultReplyTo <serialsdefaultreplyto-label>`
 allows you to set a specific reply-to email address that will receive replies to
 late serial issues claims sent from the serials module.
 
+**showLastPatronCount**
+
+The new :ref:`showLastPatronCount <showlastpatroncount-label>` system preference
+allows you to choose how many patrons are shown by the link created by
+:ref:`showLastPatron <showLastPatron-label>`.
+
 **TrackLastPatronActivityTriggers**
 
 The new :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`

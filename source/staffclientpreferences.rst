@@ -1002,27 +1002,42 @@ Description:
    the 'Search the catalog' tab at the top of the staff interface pages
 
 .. _showLastPatron-label:
+.. _showlastpatroncount-label:
+.. _showlastpatron-showlaspatroncount-label:
 
-showLastPatron
+showLastPatron and showLastPatronCount
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ a link to the last searched patron in the staff interface.
+Asks: \_\_\_ a link to the last \_\_\_ searched patrons in the staff interface.
 
-Values:
+Values for showLastPatron:
 
 -  Don't show
 
 -  Show
 
-Default: Don't Show
+Default for showLastPatron: Don't Show
+
+Default for showLastPatronCount: 10
 
 Description
 
-- If this preference is set to 'Show', then a link to the last patron account
-  you consulted will appear in the right hand corner of the Koha staff interface.
-  This link will be cleared when you log out.
+-  If showLastPatron preference is set to 'Show', a link to the last patron
+   account consulted, as well as a pulldown list to view the last 10 patrons,
+   will appear in the right hand corner of the Koha staff interface.
 
-  |lastpatron|
+   |lastpatron|
+
+-  The number of patrons shown in the pulldown can be changed by changing the
+   value in showLastPatronCount.
+
+.. Admonition:: Version
+
+   The showLastPatronCount system preference was added in version 23.11 of Koha.
+   In prior versions, :ref:`showLastPatron <showLastPatron-label>` only showed
+   the very last patron.
+
+-  This link will be cleared when you log out.
 
 .. _staffdetailitemselection-label:
 
