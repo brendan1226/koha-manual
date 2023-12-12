@@ -1971,6 +1971,12 @@ you need to put manually on a patron record.
    is removed. If there is an expiration date, the restriction will
    automatically be expired and it will show in gray.
 
+   .. Admonition:: Version
+
+      Expired restrictions are marked as such as of Koha version 23.11. In prior
+      versions, if a restriction was expired, it looked the same as an active
+      restriction, but it stopped blocking circulation nonetheless.
+
    .. Note::
 
       Expired restrictions will stay visible in the patron's file, but will not
