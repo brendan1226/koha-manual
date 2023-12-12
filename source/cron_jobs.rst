@@ -1692,7 +1692,8 @@ See http://schema.koha-community.org/ for the Koha database schema.
 
     -  --restrictions DAYS
        
-       -  Purge patrons restrictions from the borrower_debarments table expired since more than DAYS days.
+       -  Purge :ref:`patrons restrictions <patron-restrictions-label>` from the
+          borrower_debarments table expired since more than DAYS days.
        
        -  Defaults to 30 days if no days specified.
 
