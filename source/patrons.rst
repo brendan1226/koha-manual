@@ -1344,6 +1344,10 @@ Patron permissions defined
 
       -  Access to the :ref:`Upload tool <upload-label>`
 
+   -  Perform batch extend due dates (batch\_extend\_due\_dates)
+
+      -  Access to the :ref:`Batch extend due dates tool <batch-extend-due-dates-label>`
+
    -  Upload patron images in batch or one at a time (batch\_upload\_patron\_images)
 
       -  Access to the :ref:`Image upload tool <upload-patron-images-label>`
