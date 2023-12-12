@@ -1969,7 +1969,15 @@ you need to put manually on a patron record.
 -  Expiration: optionally enter an expiration date for this restriction. If
    there is no expiration date, the restriction will stay on the file until it
    is removed. If there is an expiration date, the restriction will
-   automatically be removed.
+   automatically be expired and it will show in gray.
+
+   .. Note::
+
+      Expired restrictions will stay visible in the patron's file, but will not
+      block circulation.
+
+      You can use the :ref:`cleanup\_database.pl cronjob <cron-clean-up-database-label>`
+      with the `--restrictions` flag to automatically remove expired restrictions.
 
 |patronrestrictions|
 
