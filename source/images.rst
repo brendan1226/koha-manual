@@ -398,6 +398,12 @@
 .. |smtpservers| image:: images/admin/additional/smtpservers.png
         :alt: Main page of the SMTP servers configuration section, there are no servers except the default
 
+.. |srumappingauthorities| image:: images/admin/additional/srumappingauthorities.png
+        :alt: Pop up window to add SRU search field mapping for authorities, fields are keyword (any), name (any), author (any), author (personal), author (corporate), author (meeting/conference), control number, subject heading, subject sub-division, title (any), and title (uniform). Each field has a text field to be filled.
+
+.. |srumappingbiblios| image:: images/admin/additional/srumappingbiblios.png
+        :alt: Pop up window to add SRU search field mapping for bibliographic records, visible fields are title, author, ISBN, ISSN, LC call number, subject, control number, dewey, any, and standard ID. Each field has a text field to be filled.
+
 .. |tablesettings| image:: images/admin/additional/tablesettings.png
         :alt: Screenshot of the Table settings page, where we can see all the modules of Koha that have customizable tables
 

@@ -6437,6 +6437,10 @@ Add a SRU target
       the available fields on the Koha search form to the specific
       server dependent index names.
 
+      |srumappingbiblios|
+
+      |srumappingauthorities|
+
       -  To further refine your searches, you could add the following
          index names to the SRU search field mappings. To do this, edit
          the server and click the Modify button next to this field.
