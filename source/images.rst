@@ -2820,6 +2820,12 @@
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
         :alt: View of patrons in the list and search form to add new patrons to the list
 
+.. |batchextendpreview| image:: images/tools/batchextend/batchextendpreview.png
+        :alt: Batch extend due dates preview results page
+
+.. |batchextendselection| image:: images/tools/batchextend/batchextendselection.png
+        :alt: Batch extend due dates selection page
+
 .. |clubenrollments| image:: images/tools/patronclubs/clubenrollments.png
         :alt: The list of clubs, the Actions button next to one of the clubs is pressed and the mouse cursor is on the Enrollments option
 
@@ -2843,6 +2849,9 @@
 
 .. |copynotice| image:: images/tools/notices/copynotice.png
         :alt: Dropdown with "Centerville" library selected and "Copy" button
+
+.. |deletepatronlist| image:: images/tools/patronlists/deletepatronlist.png
+        :alt: View of the list of patron lists, the Actions button to the right of a list is pressed and the mouse cursor is on the Delete list option
 
 .. |deletequote| image:: images/tools/qotd/deletequote.png 
         :alt: Quote deletion confirmation modal
@@ -3652,8 +3661,4 @@
         :alt: Activating call numbers browser in subfield o of field 952
 .. |addauthvalue| image:: images/cataloging/addauthvalue.png
         :alt: Adding a new authorized value from cataloguing
-.. |batchextendselection| image:: images/tools/batchextend/batchextendselection.png
-        :alt: Batch extend due dates selection page
-.. |batchextendpreview| image:: images/tools/batchextend/batchextendpreview.png
-        :alt: Batch extend due dates preview results page
 
