@@ -909,8 +909,17 @@
 
 .. CATALOGING
 
+.. |006builder| image:: images/cataloging/006builder.png
+        :alt: MARC21 006 value builder
+
+.. |007builder| image:: images/cataloging/007builder.png
+        :alt: MARC21 007 value builder
+
+.. |008builderauthority| image:: images/cataloging/008builderauthority.png
+        :alt: MARC21 008 value builder for authority records
+
 .. |008plugin| image:: images/cataloging/008plugin.png
-        :alt: 008 value builder
+        :alt: MARC21 008 value builder
 
 .. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
         :alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
@@ -1180,7 +1189,10 @@
         :alt: Table of currently available layouts
 
 .. |leaderbuilder| image:: images/cataloging/leaderbuilder.png
-        :alt: Leader value builder
+        :alt: MARC21 leader value builder for bibliographic records
+
+.. |leaderbuilderauthority| image:: images/cataloging/leaderbuilderauthority.png
+        :alt: MARC21 leader value builder for authority records
 
 .. |leftpagemargin| image:: images/cataloging/labelcreator/leftpagemargin.png
         :alt: Image showing a barcode label, a double arrow indicates the left page margin, pointing from the left side of the page to the left side of the label
