@@ -17,6 +17,7 @@ Author: The Koha Community
    cash_management
    circulation
    cataloging
+   valuebuilder
    course_reserves
    serials
    acquisitions
@@ -31,7 +32,6 @@ Author: The Koha Community
    ILL_requests
    implementation_checklist
    cron_jobs
-   valuebuilder
    webservices
    apis_protocols
    extending_koha
