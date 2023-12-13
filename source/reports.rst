@@ -464,11 +464,11 @@ Koha will automatically generate hyperlinks for any report that contains a borro
 
    The column name must match the type of data your are inserting. Please see :ref:`Column names <report-writing-tips-column-names-label>` for more details on naming columns for automatic hyperlinks.
 
-When clicking on the number, the menu will prompt the user to click which Koha page they wish to visit.
+When a user clicks on the number, the menu will prompt the user to click which Koha page they wish to visit.
 
 |autolinking|
 
-Available actions are:
+Available actions for each automatic link are:
 
 -  borrowernumber: View, edit, check out
 -  cardnumber: Check out
