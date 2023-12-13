@@ -386,6 +386,9 @@
 .. |newsmtpserver| image:: images/admin/additional/newsmtpserver.png
         :alt: New SMTP server form
 
+.. |newsru| image:: images/admin/additional/newsru.png
+        :alt: New SRU server form
+
 .. |newz39| image:: images/admin/additional/newz39.png
         :alt: New Z39.50 server form
 
@@ -3065,7 +3068,6 @@
         :alt: Classification sources, classification filing rules and classification splitting rules tables
 .. |image208| image:: images/admin/cataloging/addclasssource.png
         :alt: Form to add a new classification source
-.. |image234| image:: images/admin/additional/newsru.png
 .. |image235| image:: images/admin/additional/didyoumean.png
 .. |image236| image:: images/admin/additional/didyoumeandrag.png
 .. |image237| image:: images/admin/additional/didyoumeanopacexplode.png
