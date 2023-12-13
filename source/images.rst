@@ -2387,7 +2387,7 @@
         :alt: The Recalls history page in a patron's file
 
 .. |patronrestrictions| image:: images/patrons/patronrestrictions.png
-        :alt: List of restrictions currently on the patron's file, with the type of restriction, the comment, the expiration date and the date it was added, one of the restrictions expired in the past and is display in gray with the (expired) mention next to the date
+        :alt: List of restrictions currently on the patron's file, with the type of restriction, the comment, the expiration date and the date it was added. One of the restrictions expired in the past and is displayed in gray with the (expired) mention next to the date
 
 .. |patronrestrictions-none| image:: images/patrons/patronrestrictions-none.png
         :alt: Restrictions tab of the patron's file says "Patron is currently unrestricted" and there is an option to add a manual restriction
