@@ -2482,6 +2482,9 @@
 .. |acqform| image:: images/reports/acqform.png
         :alt: Using the form provided, choose which value you would like to appear in the column and which will appear in the row.
 
+.. |autolinking| image:: images/reports/autolinking.png
+	:alt: Options for which page to visit appear in a pop-up menu when clicking on an automatically generated link.
+	      
 .. |averloanform| image:: images/reports/averloanform.png
         :alt: Wizard to generate report for average loan time, with options to select the report parameters (checkout date, patron category, item type...)
 
