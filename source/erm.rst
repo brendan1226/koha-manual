@@ -34,12 +34,12 @@ In ERM terms, Agreements describe what electronic subscriptions you can
 access whereas Licenses are used to describe what you can do with those
 resources.
 
-.. note::
+.. Note ::
 
-Before you start to create new Agreement records, ensure your staff
-users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
-have reviewed the :ref:ERM `authorized values <authorized-values-label>` to suit your needs. Also,
-ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
+   Before you start to create new Agreement records, ensure your staff
+   users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
+   have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also,
+   ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 Create an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -70,56 +70,61 @@ license alongside the agreement.
 
 .. image:: ./images/erm/image23.png
 
--  Periods - Multiple periods can be attached to an Agreement record.
-The period describes the duration of the relationship you have with the
-provider. Every time you renew an agreement you can record a new
-agreement period so that you have a historical record of how many times
-it has been renewed. You can also create agreement periods for future
-dates. So, for example, you may have a current period, some historical
-periods and an upcoming period. The cancellation deadline can be used in
-reporting to alert you to upcoming end dates and therefore alert you to
-initiate the renewal with the provider.
+-  Periods
+   Multiple periods can be attached to an Agreement record.
+   The period describes the duration of the relationship you have with the
+   provider. Every time you renew an agreement you can record a new
+   agreement period so that you have a historical record of how many times
+   it has been renewed. You can also create agreement periods for future
+   dates. So, for example, you may have a current period, some historical
+   periods and an upcoming period. The cancellation deadline can be used in
+   reporting to alert you to upcoming end dates and therefore alert you to
+   initiate the renewal with the provider.
 
 .. image:: ./images/erm/image38.png
 
--  Users - In this context, a user is a staff user who has some
-involvement with the Agreement. They could be staff involved in
-procuring the e-resource, sorting out the licensing, the subject
-specialist etc. This means we can attach multiple users to an agreement.
-In order to be attached to an agreement a staff user **must** have the
-ERM permission, otherwise they will **not** appear in the list when you
-try and select a user. This also keeps the list of patrons to a small,
-manageable, size by excluding your library patrons. When you attach a
-user you also assign them a role from the ERM_USER_ROLES authorized
-value.
+-  Users
+   In this context, a user is a staff user who has some
+   involvement with the Agreement. They could be staff involved in
+   procuring the e-resource, sorting out the licensing, the subject
+   specialist etc. This means we can attach multiple users to an agreement.
+   In order to be attached to an agreement a staff user **must** have 
+   the :ref:`ERM user permission <patron-permissions-label>`, otherwise they will **not** appear in the list when you
+   try and select a user. This also keeps the list of patrons to a small,
+   manageable, size by excluding your library patrons. When you attach a
+   user you also assign them a role from the :ref:`ERM_USER_ROLES authorized
+   value <authorized-values-label>`.
 
 .. image:: ./images/erm/image5.png
 
--  Licenses - If you want to link an agreement to a license record you
-created under licenses use the “Add new license” button. An agreement
-can be attached to one or more license records. Select the license name
-from the drop-down list of licenses you have previously created and give
-it a status. The Physical location is where you may have stored a paper
-version of the document within your library. You can also specify notes
-and a URI (if the license is actually available online).
+-  Licenses
+   If you want to link an agreement to a license record you
+   created under licenses use the “Add new license” button. An agreement
+   can be attached to one or more license records. Select the license name
+   from the drop-down list of licenses you have previously created and give
+   it a status. The Physical location is where you may have stored a paper
+   version of the document within your library. You can also specify notes
+   and a URI (if the license is actually available online).
 
 .. image:: ./images/erm/image44.png
 
--  Related Agreements - A related agreement is any agreement which has
-some relevance to an agreement already in the system. For example, an
-agreement which has superseded an existing agreement. You can link an
-agreement to one or many other agreements.
+-  Related Agreements
+   A related agreement is any agreement which has
+   some relevance to an agreement already in the system. For example, an
+   agreement which has superseded an existing agreement. You can link an
+   agreement to one or many other agreements.
 
 .. image:: ./images/erm/image3.png
 
--  Agreement Documents - You can attach one or more documents to an
-agreement record. This is not meant to be for license documents (which
-are attached to license records) but other correspondence with a
-provider, information about the resources etc. If you decide to only
-record agreement information and not licenses then you can, of course,
-also attach the license documents themselves. The physical location is
-where any paper version of the correspondence is held in the library and
-the URI a link to any online copy.
+-  Agreement Documents
+   You can attach one or more documents to an
+   agreement record. This is not meant to be for license documents (which
+   are attached to license records) but other correspondence with a
+   provider, information about the resources etc. If you decide to only
+   record agreement information and not licenses then you can, of course,
+   also attach the license documents themselves. The physical location is
+   where any paper version of the correspondence is held in the library and
+   the URI a link to any online copy.
 
 .. image:: ./images/erm/image52.png
 
@@ -163,10 +168,11 @@ world with providers. The benefit of buying in packages means that the
 library does not have to undertake individual negotiation with
 publishers for specific titles, this is left to the provider.
 
--  Agreement Filters - At the top of the Agreements page you will
-notice a Filter box. The purpose of this is to allow you to quickly
-filter expired agreements or agreements which may have an upcoming
-renewal (and therefore might require action).
+-  Agreement Filters
+   At the top of the Agreements page you will
+   notice a Filter box. The purpose of this is to allow you to quickly
+   filter expired agreements or agreements which may have an upcoming
+   renewal (and therefore might require action).
 
 .. image:: ./images/erm/image25.png
 
@@ -207,33 +213,34 @@ from the dates in an agreement period.
 
 .. image:: ./images/erm/image41.png
 
--  Users - In this context, a user is a staff user who has some
-involvement with the License. They could be staff involved in
-negotiating or signing the license for example. This means we can attach
-multiple users to a license. In order to be attached to a license a
-staff user must have the ERM permission, otherwise they will not appear
-in the list when you try and select a user. This also keeps the list of
-patrons to a small, manageable, size by excluding your library patrons.
-When you attach a user you also assign them a role from the
-ERM_USER_ROLES authorized value.
+-  Users
+   In this context, a user is a staff user who has some
+   involvement with the License. They could be staff involved in
+   negotiating or signing the license for example. This means we can attach
+   multiple users to a license. In order to be attached to a license a
+   staff user must have the :ref:`ERM user permission <patron-permissions-label>`, otherwise they will not appear
+   in the list when you try and select a user. This also keeps the list of
+   patrons to a small, manageable, size by excluding your library patrons.
+   When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
 .. image:: ./images/erm/image35.png
 
--  License Documents - You can attach one or more documents to a
-license record. From here you can attach PDF copies of license or terms
-of use. The physical location is where any paper version of the
-correspondence is held in the library and the URI provides a link to any
-online copy.
+-  License Documents
+   You can attach one or more documents to a
+   license record. From here you can attach PDF copies of license or terms
+   of use. The physical location is where any paper version of the
+   correspondence is held in the library and the URI provides a link to any
+   online copy.
 
 .. image:: ./images/erm/image7.png
 
-.. note::
+.. Note ::
 
-The file size of any uploaded documents for both licenses and
-agreements is limited to the value of the *max_allowed_packet* size in
-your MariaDB configuration file. If you exceed this size you will get a
-file size warning. Speak to your system administrator to increase this
-value.
+   The file size of any uploaded documents for both licenses and
+   agreements is limited to the value of the *max_allowed_packet* size in
+   your MariaDB configuration file. If you exceed this size you will get a
+   file size warning. Speak to your system administrator to increase this
+   value.
 
 .. image:: ./images/erm/image47.png
 
@@ -270,7 +277,7 @@ eHoldings
 Definition of terms:
 
 
--  **Resource** - a resource is an instance of a title. Consequently a resource would have a separate resource ID for each occurrence of the title in a package. For example:-
+-  **Resource** - a resource is an instance of a title. Consequently a resource would have a separate resource ID for each occurrence of the title in a    package. For example:-
 
    -  Teise / Law belongs in
 
@@ -695,9 +702,11 @@ Data Providers (or Data Platforms) are the organisations who provide usage stati
 **COUNTER** provides the standard that enables the knowledge community to count the use of electronic resources. Known as the `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_, the standard ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data. Koha currently only supports version 5 of the COUNTER standard. 
 
 
-.. note::
+.. note ::
 
-Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you have reviewed the :ref:ERM `authorized values <authorized-values-label>` to suit your needs. Also, ensure you have reviewed the :ref:ERM `system preferences <erm-system-preferences-label>`.
+   Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work 
+   with ERM records and that you have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also, ensure you have 
+   reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 .. _erm-dataproviders-create-label:
 
@@ -708,13 +717,13 @@ From the ERM Home page click on the Data providers link in the left hand menu
 
 Get there: More > E-Resource management > Data providers
 
-Use the + New data provider button at the top of the Data Providers table
+Use the "+ New data provider" button at the top of the Data Providers table
 
 .. image:: ./images/erm/image68.png
 
 You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the `Project Counter Registry <https://registry.projectcounter.org/>`_ and add the provider details automatically for you unless you select the "Create manually" button. 
 
-Start typing in the Data provider name box to see a list of providers registered on the Project Counter Registry. 
+Start typing in the Data provider name box to see a list of providers registered on the `Project Counter Registry <https://registry.projectcounter.org/>`_. 
 
 .. image:: ./images/erm/image69.png
 
@@ -786,7 +795,7 @@ Next to the New data provider button you will see a link to the Data provider su
 .. _erm-dataproviders-search-label:
 
 Search and View a Data Provider record
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 From the ERM Home page click on the Data providers link in the left hand menu
 
 Get there: More > E-Resource management > Data providers
@@ -840,27 +849,30 @@ Select report data
 
 -  Data Display
 
-(Required) Depending on the nature of the data you are looking at you have a number of data displays. Both monthly and annual counts, with or without totals. Counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
+   (Required) Depending on the nature of the data you are looking at you have a number of data displays. Both monthly and annual counts, 
+   with or without    totals. Counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
 
 .. image:: ./images/erm/image75.png
 
 -  Choose Data Provider
 
-You can specifically look at data for a single Data Provider (platform) by selecting the data provider from the drop-down list. 
+   You can specifically look at data for a single Data Provider (platform) by selecting the data provider from the drop-down list. 
 
 .. image:: ./images/erm/image76.png
 
 -  Choose report
 
-(Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the data provider support TR_J1 and TR_J2, these are the only report types you will see listed. 
+   (Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the 
+   data provider support TR_J1 and TR_J2, these are the only report types you will see listed. 
 
-If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type(s).
+   If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type(s).
 
 .. image:: ./images/erm/image77.png
 
 -  Choose metric type
 
-The metric types which display are dependant on the report type you have selected. Some metric types only apply to certain report types. For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
+   The metric types which display are dependant on the report type you have selected. Some metric types only apply to certain report types. 
+   For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
 
 If you don't select a metric type, all metric types will be displayed in your report. 
 
@@ -868,29 +880,30 @@ If you don't select a metric type, all metric types will be displayed in your re
 
 -  Choose access type
 
-For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these reports you will see that the access type field becomes active and offers and option of Controlled and OA_Gold.  
+   For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these 
+   reports you will see that the access type field becomes active and offers and option of Controlled and OA_Gold.  
 
 -  Start year
 
-(Required) You must provide a start year for your report data. 
+   (Required) You must provide a start year for your report data. 
 
 -  Start month
 
-You can (optionally) specify a specfic month if you are trying to look at data for a specific period. 
+   You can (optionally) specify a specfic month if you are trying to look at data for a specific period. 
 
 -  End year
 
-(Required) You must provide an end year for your report data. 
+   (Required) You must provide an end year for your report data. 
 
 -  End month
 
-You can (optionally) specify a specfic month if you are trying to look at data for a specific period.
+   You can (optionally) specify a specfic month if you are trying to look at data for a specific period.
 
 .. image:: ./images/erm/image79.png
 
 -  Keyword
 
-Once you have selected a specific data provider you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
+   Once you have selected a specific data provider you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
 
 .. image:: ./images/erm/image80.png
 
@@ -901,7 +914,7 @@ By default, the Provider name is output to your report but you can also include 
 
 .. image:: ./images/erm/image81.png
 
-For more information about all the COUNTER reports see `here https://cop5.projectcounter.org/en/5.1/04-reports/index.html`_.
+For more information about all the COUNTER reports see `here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_.
 
 Select date display method
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
