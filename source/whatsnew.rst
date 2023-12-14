@@ -144,6 +144,12 @@ The new :ref:`SerialsDefaultReplyTo <serialsdefaultreplyto-label>`
 allows you to set a specific reply-to email address that will receive replies to
 late serial issues claims sent from the serials module.
 
+**SerialsSearchResultsLimit**
+
+The new :ref:`SerialsSearchResultsLimit <serialssearchresultslimit-label>` system
+preference allows you to limit the number of serial subscription search results
+per page, to be used in systems where there are a lot of subscriptions.
+
 **showLastPatronCount**
 
 The new :ref:`showLastPatronCount <showlastpatroncount-label>` system preference
