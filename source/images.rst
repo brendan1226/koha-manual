@@ -1159,10 +1159,10 @@
         :alt: History section of the item details page, showing the accession date, number of total checkouts with possibility of viewing the checkout history, date and time last seen, date last borrowed, public and non-public notes.
 
 .. |itemstab-iteminformation| image:: images/cataloging/itemstab-iteminformation.png
-        :alt: Item information section of the item details page, showing the item's home library, item type, call number, and replacement price.
+        :alt: Item information section of the item details page, showing the item's home library, item type, collection, call number, copy number, shelving location, and replacement price.
 
 .. |itemstab-priority| image:: images/cataloging/itemstab-priority.png
-        :alt: Priority section of the item details page, showing if the item is excluded from local holds priority.
+        :alt: Priority section of the item details page, showing if the item is excluded from local holds priority and if it is bookable.
 
 .. |itemstab-statuses| image:: images/cataloging/itemstab-statuses.png
         :alt: Statuses section of the item details page, showing the current library, checkout status, current renewals, lost status, damaged status, and withdrawn status

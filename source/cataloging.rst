@@ -2498,8 +2498,8 @@ To the left of every bibliographic record there is a tab to view the items.
 Clicking that tab will give you basic information about the items.
 
 The 'Item information' section shows basic information about the item such as
-the home library, item type, collection code, call number, copy number,
-replacement price, and accompanying materials.
+the home library, item type, collection, call number, copy number, shelving
+location, replacement price, and accompanying materials.
 
 |itemstab-iteminformation|
 
