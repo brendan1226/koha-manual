@@ -1141,19 +1141,33 @@ Description:
 .. _defaultlongoverduechargevalue-label:
 
 DefaultLongOverdueChargeValue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Charge a lost item to the borrower's account when the LOST value
-of the item changes to \_\_\_
+Asks: Charge a lost item to the borrower's account when the
+:ref:`LOST authorized value<existing-values-label>` of the item changes to \_\_\_
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
 
 Description:
 
 -  Leave this field empty if you don't want to charge the user for lost
-   items. If you want the user to be charged enter the `LOST authorized
-   value <#lost>`__ you are using in the
+   items. If you want the user to be charged, enter the
+   :ref:`LOST authorized value<existing-values-label>` you are using in the
    :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
-   preference. This preference is used when the :ref:`longoverdue cron
+   preference.
+
+-  This preference is used when the :ref:`longoverdue cron
    job <cron-long-overdues-label>` is called without the --charge parameter.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _defaultlongoverduelostvalue-and-defaultlongoverduedays-label:
 
