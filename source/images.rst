@@ -2811,7 +2811,7 @@
         :alt: Subscription search results, two subscriptions are selected and the option Edit selected serials is available
 
 .. |serialsmodule| image:: images/serials/serialsmodule.png
-        :alt: Main page of the serials module with the left hand side menu and the New subscription button
+        :alt: Main page of the serials module with the left hand side menu, the New subscription button, and the subscription search form
 
 .. |subexpiresearch| image:: images/serials/subexpiresearch.png
         :alt: Check subscription expiration search form
