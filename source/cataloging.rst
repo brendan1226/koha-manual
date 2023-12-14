@@ -1224,13 +1224,13 @@ Once you are all set up you can continue with cataloging as regular. You
 will see a plugin icon next to the 856$u that will open up the upload
 and/or search window
 
-|image1265|
+|uploadfilebib|
 
 From this menu you can click browse to find a file and attach it, or you
 can search files you have uploaded previously using the search box. From
 the search results you can choose which file to attach.
 
-|image1266|
+|uploadfilechoose|
 
 Once the file is chosen it will appear as a link in the MARC record and
 on the detail display.
@@ -1786,7 +1786,9 @@ fields should be entered for new items:
       the call number is in use, if there is a thin Green line instead
       then the call number can be used.
 
-      |image1267|
+      |cnbrowser|
+
+      |cnbrowsermatch|
 
 -  :ref:`p - Barcode <952p-barcode-label>`
 

@@ -921,6 +921,9 @@
 .. |008plugin| image:: images/cataloging/008plugin.png
         :alt: MARC21 008 value builder
 
+.. |856uupload| image:: images/cataloging/856uupload.png
+        :alt: View of the 856 MARC21 field in the basic editor, there is an upload button next to subfield $u
+
 .. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
         :alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
 
@@ -1052,6 +1055,15 @@
 
 .. |checkitems| image:: images/cataloging/marcimport/checkitems.png
         :alt: Dropdown list of available options for importing items
+
+.. |cnbrowser| image:: images/cataloging/cnbrowser.png
+        :alt: Call number browser pop-up window, the search was for 822.33 S in the Dewey Decimal Classification scheme. The results show 15 titles with callnumbers ranging from 822.33 H521 and 822.33 HEN, then a thin green line indicating where 822.33 S would be, followed by more results with the callnumbers 822.33 SHA.
+
+.. |cnbrowserempty| image:: images/cataloging/cnbrowserempty.png
+        :alt: Call number browser pop-up window, with a field to search the call number, and a drop-down menu to choose the classification scheme.
+
+.. |cnbrowsermatch| image:: images/cataloging/cnbrowsermatch.png
+        :alt: Call number browser pop-up window, the search was for 822.33 HEN in the Dewey Decimal Classification scheme. The results show some titles callnumbers that come before 822.33 HEN, and all the results with the callnumber 822.33 HEN are in red.
 
 .. |concerndetails| image:: images/cataloging/concerndetails.png
         :alt: Details of a catalog concern, the text the reporter submitted is visible, there is a field to enter an update, a 'Notify' check box, and buttons are 'Resolve' and 'Comment'
@@ -1457,6 +1469,12 @@
 
 .. |uploadcoverimgtooloptions| image:: images/cataloging/uploadlocalimg/uploadcoverimgtooloptions.png
         :alt: Options after choosing the image file in the upload local cover image tool: ZIP file or image file, bibliographic record number, and the choice to replace existing covers
+
+.. |uploadfilebib| image:: images/cataloging/uploadfilebib.png
+        :alt: Upload file to a bibliographic record pop-up window
+
+.. |uploadfilechoose| image:: images/cataloging/uploadfilechoose.png
+        :alt: Upload file pop-up window showing the uploaded file with three buttons: Choose, Download, Delete
 
 .. |uploadimage| image:: images/cataloging/uploadlocalimg/uploadimage.png
         :alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
@@ -3581,9 +3599,6 @@
 .. |image1261| image:: images/circ/syncedoffline.png
 .. |image1263| image:: images/cataloging/advancededitor.png
 .. |image1264| image:: images/cataloging/uploadwarning.png
-.. |image1265| image:: images/cataloging/uploadfilebib.png
-.. |image1266| image:: images/cataloging/uploadedfiles.png
-.. |image1267| image:: images/cataloging/cnbrowser.png
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
 .. |image1295| image:: images/opac/editadvanced.png
