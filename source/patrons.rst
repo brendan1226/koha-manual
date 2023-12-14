@@ -3229,101 +3229,102 @@ approve those discharges by clicking 'Allow'.
 .. _housebound-patrons-label:
 
 Housebound patrons
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There are three roles a patron can have in regard to housebound
-circulation: borrower, chooser or deliverer.
+There are three roles a patron can have in regard to housebound circulation:
 
-    **Important**
+-  :ref:`borrower <housebound-borrower-label>`
 
-    In order to use the housebound module, the :ref:`HouseboundModule <HouseboundModule-label>`
-    and :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>` system preferences must be
-    enabled.
+-  :ref:`chooser <housebound-chooser-label>`
+
+-  :ref:`deliverer <housebound-deliverer-label>`
+
+.. Important::
+
+   In order to use the housebound module, the
+   :ref:`HouseboundModule <HouseboundModule-label>` and
+   :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>` system
+   preferences must be enabled.
 
 .. _housebound-chooser-label:
 
 Chooser
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The chooser is in charge of choosing the materials for the housebound patron.
 
 If you have enabled the housebound module, with the
-:ref:`HouseboundModule <HouseboundModule-label>` system preference, you will see that
-patrons now have a new section in their record called 'Housebound
+:ref:`HouseboundModule <HouseboundModule-label>` system preference, you will
+see that patrons now have a new section in their record called 'Housebound
 roles'.
 
 |houseboundroles|
 
-Click the 'Add' button to mark this
-patron as a 'Chooser'.
+Click the 'Add' button to mark this patron as a 'Chooser'.
 
 |houseboundroleschooser|
-
-The chooser is in charge of choosing the materials for the
-housebound patron.
 
 .. _housebound-deliverer-label:
 
 Deliverer
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-In the 'Housebound roles', click the 'Add' button to mark
-this patron as a 'Deliverer'.
+The deliverer is in charge of delivering the chosen materials to the housebound
+patron on a specific day at a specific time.
+
+In the 'Housebound roles', click the 'Add' button to mark this patron as a
+'Deliverer'.
 
 |houseboundrolesdeliverer|
-
-The deliverer is in charge of delivering the chosen materials
-to the housebound patron on a specific day at a specific time.
 
 .. _housebound-borrower-label:
 
 Housebound borrowers
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To create a housebound profile for an housebound patron, click on
-the 'Housebound' tab in their record.
+To create a housebound profile for a housebound patron, click on the
+'Housebound' tab in their record.
 
 From there, you can edit their housebound profile information.
 
 |houseboundprofile|
 
-- Delivery day: choose which day (or 'Any') the patron prefers to
-  receive their delivery.
+- Delivery day: choose which day (or 'Any') the patron prefers to receive their
+  delivery.
 
-- Frequency: choose the frequency at which they want to receive
-  their deliveries.
+- Frequency: choose the frequency at which they want to receive their
+  deliveries.
 
-    **Note**
+  .. Note::
 
-    The frequencies are managed through the HSBND\_FREQ list of
-    :ref:`authorized values <existing-values-label>`.
+     The frequencies are managed through the HSBND\_FREQ list of
+     :ref:`authorized values <existing-values-label>`.
 
-- Preferred materials: enter notes that will help the chooser
-  choose appropriate documents for the housebound patron.
+- Preferred materials: enter notes that will help the chooser choose appropriate
+  documents for the housebound patron.
 
   For example: books, dvds, magazines, etc.
 
-- Subjects: if the housebound patron has a preference for
-  particular subjects, enter it here. This will help the
-  chooser choose interesting documents for the patron.
+- Subjects: if the housebound patron has a preference for particular subjects,
+  enter them here. This will help the chooser select interesting documents for
+  the patron.
 
   For example: romance, cookbooks, thrillers, etc.
 
-- Authors: if the housebound patron has favorite authors,
-  enter them here.
+- Authors: if the housebound patron has favorite authors, enter them here.
 
   For example: Danielle Steel, James Patterson, etc.
 
-- Referral: if the housebound patron has a referral, enter
-  it here.
+- Referral: if the housebound patron has a referral, enter it here.
 
-- Notes: enter any other notes that may help the chooser or
-  the deliverer.
+- Notes: enter any other notes that may help the chooser or the deliverer.
 
 Click the 'Save changes' button to save the housebound profile.
 
 .. _housebound-deliveries-label:
 
 Coordinating deliveries
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To plan visits, go to the housebound patron's record.
 
@@ -3337,21 +3338,36 @@ Click on 'Add a new delivery'.
 
 Fill out the information :
 
-  - Date: Enter the date of the delivery.
+  - Date: enter the date of the delivery.
 
-  - Time: Select a time of day for the delivery. The choices are
-    morning, afternoon, or evening.
+  - Time: select a time of day for the delivery. The choices are morning,
+    afternoon, or evening.
 
-  - Chooser: Select a chooser who will be in charge of selecting
-    the materials for this housebound patron.
+  - Chooser: select a chooser who will be in charge of selecting the materials
+    for this housebound patron.
 
-  - Deliverer: Select a deliverer who will be in charge of picking
-    up the materials and bringing them over to the housebound
-    patron.
+    .. Note::
+
+       This list is populated by the patrons having the
+       :ref:`chooser role <housebound-chooser-label>`.
+
+  - Deliverer: select a deliverer who will be in charge of picking up the
+    materials and bringing them over to the housebound patron.
+
+    .. Note::
+
+       This list is populated by the patrons having the
+       :ref:`deliverer role <housebound-deliverer-label>`.
 
 |housebounddeliveries2|
 
-Choosers and Deliverers can be notified of planned deliveries via reports.  Example reports be found in the SQL Reports Library at https://wiki.koha-community.org/wiki/SQL_Reports_Patrons#Patron_Characteristics.
+.. Note::
+
+   Choosers and Deliverers can be notified of planned deliveries via
+   :ref:`reports <reports-label>`.
+
+   Example reports can be found in the SQL Reports Library at
+   https://wiki.koha-community.org/wiki/SQL_Reports_Patrons#Patron_Characteristics.
 
 .. _patron-recall-history-label:
 
