@@ -4130,20 +4130,27 @@ BundleLostValue
 Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to 
 represent 'missing from bundle' at return.
 
-Default: 5
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: Missing from bundle
 
 Description:
 
 -  This system preference is used when circulating item bundles to set the lost
    status of the item when it is missing from it's bundle upon checkin.
 
--  The value in this system preference should be a number, representing a lost 
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
-
--  The default value for this preference is 5, which is the 'Missing from bundle'
+-  The default value for this preference is the 'Missing from bundle'
    status in the default values for the LOST category. If you didn't install the
    default values, make sure the system preference value refers to an actual
    lost status.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost 
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _bundlenotloanvalue-label:
 
