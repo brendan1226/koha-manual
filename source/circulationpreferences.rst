@@ -4366,13 +4366,28 @@ Description:
 .. _claimreturnedlostvalue-label:
 
 ClaimReturnedLostValue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the LOST authorised value  \_\_\_ to represent returns claims.
+Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to
+represent returns claims.
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
 
 Description:
 
--  Add a LOST authorized value - this enables the return claims feature. Add a new authorized value to the LOST category to represent the library's return claims.
+-  This system preference enables the :ref:`return claims feature <return-claim-label>`
+
+-  This will be the status assigned to items that have been claimed as returned.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _claimreturnedwarningthreshold-label:
 
