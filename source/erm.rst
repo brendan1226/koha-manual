@@ -969,5 +969,4 @@ Parameters:
 
 Usage example:
 
-::
- ./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug
+:code:`./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug`
