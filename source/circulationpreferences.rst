@@ -4160,7 +4160,11 @@ BundleNotLoanValue
 Asks: Use the :ref:`NOT_LOAN authorized value<existing-values-label>` \_\_\_ to
 represent 'added to bundle' when an item is attached to bundle.
 
-Default: 3
+Values:
+
+-  Values are from the :ref:`NOT_LOAN authorized value category <existing-values-label>`
+
+Default: Added to bundle
 
 Description:
 
@@ -4168,15 +4172,17 @@ Description:
    loan status of the item when it is added to a bundle so that the item itself
    cannot be circulated by itself, but only as part as the bundle.
 
--  The value in this system preference should be a number, representing a not
-   for loan status in the
-   :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
-
--  The default value for this preference is 3, which is the 'Added to bundle'
+-  The default value for this preference is the 'Added to bundle'
    status in the default values for the NOT\_LOAN category. If you didn't
    install the default values, make sure the system preference value refers to
    an actual not for loan status (the status should be positive so that patrons
    cannot place holds on the bundled item).
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a not for loan
+   status in the :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
 
 .. _patron-restrictions-preferences-label:
 
