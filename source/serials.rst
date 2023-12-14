@@ -949,3 +949,10 @@ of each column and adjust the number of results using the toolbar at the
 top of the results set.
 
 |serialsearchresults|
+
+.. Note::
+
+   If you have a lot of subscriptions and loading results takes a lot of time or
+   resources, you can use the
+   :ref:`SerialsSearchResultsLimit <serialssearchresultslimit-label>` system
+   preference to limit the number of results per page.
