@@ -3250,12 +3250,12 @@ If you have enabled the housebound module, with the
 patrons now have a new section in their record called 'Housebound
 roles'.
 
-|image1349|
+|houseboundroles|
 
 Click the 'Add' button to mark this
 patron as a 'Chooser'.
 
-|image1350|
+|houseboundroleschooser|
 
 The chooser is in charge of choosing the materials for the
 housebound patron.
@@ -3268,7 +3268,7 @@ Deliverer
 In the 'Housebound roles', click the 'Add' button to mark
 this patron as a 'Deliverer'.
 
-|image1351|
+|houseboundrolesdeliverer|
 
 The deliverer is in charge of delivering the chosen materials
 to the housebound patron on a specific day at a specific time.
@@ -3281,11 +3281,9 @@ Housebound borrowers
 To create a housebound profile for an housebound patron, click on
 the 'Housebound' tab in their record.
 
-|image1347|
-
 From there, you can edit their housebound profile information.
 
-|image1348|
+|houseboundprofile|
 
 - Delivery day: choose which day (or 'Any') the patron prefers to
   receive their delivery.
@@ -3331,11 +3329,11 @@ To plan visits, go to the housebound patron's record.
 
 In their housebound tab, you will be able to create deliveries.
 
-|image1352|
+|housebounddeliveries|
 
 Click on 'Add a new delivery'.
 
-|image1353|
+|housebounddeliveries1|
 
 Fill out the information :
 
@@ -3351,7 +3349,7 @@ Fill out the information :
     up the materials and bringing them over to the housebound
     patron.
 
-|image1354|
+|housebounddeliveries2|
 
 Choosers and Deliverers can be notified of planned deliveries via reports.  Example reports be found in the SQL Reports Library at https://wiki.koha-community.org/wiki/SQL_Reports_Patrons#Patron_Characteristics.
 

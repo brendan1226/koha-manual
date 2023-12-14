@@ -2335,6 +2335,27 @@
 .. |holdssummary| image:: images/patrons/holdssummary.png
         :alt: Table of patron's current holds
 
+.. |housebounddeliveries| image:: images/patrons/housebounddeliveries.png
+        :alt: Housebound profile in a patron's file. Under the preferences (delivery day, frequency, preferred materials, etc.), there is a 'Deliveries' section, with a 'Add a new delivery' button
+
+.. |housebounddeliveries1| image:: images/patrons/housebounddeliveries1.png
+        :alt: New housebound delivery form
+
+.. |housebounddeliveries2| image:: images/patrons/housebounddeliveries2.png
+        :alt: Housebound profile in a patron's file. Under the 'Deliveries' section, there is a table with delivery information (date, chooser, deliverer, and action buttons)
+
+.. |houseboundprofile| image:: images/patrons/houseboundprofile.png
+        :alt: Housebound form in a patron account, fields are Delivery day, Frequency, Preferred materials, Subjects, Authors, Referral, and Notes
+
+.. |houseboundroles| image:: images/patrons/houseboundroles.png
+        :alt: View of a patron file, after the main block with the patron's contact information, there is a 'Housebound roles' block
+
+.. |houseboundroleschooser| image:: images/patrons/houseboundroleschooser.png
+        :alt: 'Housebound roles' section of the patron form, the 'Chooser' role is set to 'Yes'
+
+.. |houseboundrolesdeliverer| image:: images/patrons/houseboundrolesdeliverer.png
+        :alt: 'Housebound roles' section of the patron form, the 'Deliverer' role is set to 'Yes'
+
 .. |internalnote| image:: images/patrons/internalnote.png
         :alt: Pop-up modal for 'Add message' with the option 'Add a message for Staff - Internal note' chosen
 
@@ -3637,14 +3658,6 @@
 .. |image1341| image:: images/opac/emojipicker.png
 .. |image1342| image:: images/tools/notices/preview-data.png
 .. |image1343| image:: images/reports/senditemnumberstobatch.png
-.. |image1347| image:: images/patrons/houseboundtab.png
-.. |image1348| image:: images/patrons/houseboundprofile.png
-.. |image1349| image:: images/patrons/houseboundroles.png
-.. |image1350| image:: images/patrons/houseboundroleschooser.png
-.. |image1351| image:: images/patrons/houseboundrolesdeliverer.png
-.. |image1352| image:: images/patrons/housebounddeliveries.png
-.. |image1353| image:: images/patrons/housebounddeliveries1.png
-.. |image1354| image:: images/patrons/housebounddeliveries2.png
 .. |image1355| image:: images/tools/importpatrons/patronattributes.png
 .. |image1357| image:: images/coursereserves/additem.png
 .. |image1358| image:: images/coursereserves/batchadditems.png
