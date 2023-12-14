@@ -211,6 +211,10 @@ Description:
 SerialsSearchResultsLimit
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Admonition:: Version
+
+   This system preference was added in Koha version 23.11
+
 Asks: Show only the \_\_\_ first serials when performing an advanced serials
 search.
 
