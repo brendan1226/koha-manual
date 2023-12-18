@@ -704,25 +704,29 @@ for example), you can add it to your crontab.
 
     **PARAMETERS**
 
-    -  --doit
+    -  :code:`--help`
+
+       -  Display help message.
+
+    -  :code:`--doit`
     
-       Update the patrons. The script will not update patrons' messaging 
-       preferences without this option. It will only list the patrons who 
-       would have been updated.
+       -  Update the patrons. The script will not update patrons' messaging
+          preferences without this option. It will only list the patrons who
+          would have been updated.
     
-    -  --not-expired
+    -  :code:`--not-expired`
     
-       Only update patrons who are still active (whose files are not yet
-       expired).
+       -  Only update patrons who are still active (whose files are not yet
+          expired).
        
-    -  --no-overwrite
+    -  :code:`--no-overwrite`
     
-       Only update patrons without any messaging preferences. This option will 
-       skip patrons who have already set their preferences.
+       -  Only update patrons without any messaging preferences. This option will
+          skip patrons who have already set their preferences.
        
-    -  --category
+    -  :code:`--category`
     
-       Only update patrons from the specified category.
+       -  Only update patrons from the specified category.
        
        .. Warning::
          
@@ -733,10 +737,31 @@ for example), you can add it to your crontab.
             borrowers-force-messaging-defaults.pl --doit --category PT --category B
           
           will only update patrons from category B (the last category specified).
-       
-    -  --since
+
+    -  :code:`--library`
+
+       -  Will only update patrons whose home library matches the given branchcode.
+
+        .. Admonition:: Version
+
+           The :code:`--library` parameter was added in Koha version 23.11.
+
+    -  :code:`--message-name`
+
+       -  Will only update preferences for the specific message.
+
+       -  The list of values can be found in
+          installer/data/mysql/mandatory/sample_notices_message_attributes.sql,
+          in message_attributes.message_name in the database, or in the
+          :ref:`notices and slips tool <existing-notices-and-slips-label>`.
+
+        .. Admonition:: Version
+
+           The :code:`--message-name` parameter was added in Koha version 23.11.
+
+    -  :code:`--since`
     
-       Only update patrons enrolled since the specified date.
+       -  Only update patrons enrolled since the specified date.
        
        .. Note::
          
@@ -783,6 +808,25 @@ for example), you can add it to your crontab.
       
     Updates patrons who do not have any messaging preferences set and who are 
     enrolled since March 1st, 2022.
+
+    .. code-block::
+
+       borrowers-force-messaging-defaults.pl --doit --since `date -d "1 day ago" '+%Y-%m-%d'
+
+    Updates patrons who do not have any messaging preferences set and who are
+    enrolled since yesterday.
+
+    .. code-block::
+
+      borrowers-force-messaging-defaults.pl --doit --library CPL
+
+    Updates patrons whose home library is CPL.
+
+    .. code-block::
+
+      borrowers-force-messaging-defaults.pl --doit --message-name Item_due
+
+    Updates preferences for the "Item due" message only.
 
 .. _cron-notices-label:
 

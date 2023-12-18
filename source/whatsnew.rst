@@ -187,3 +187,11 @@ The :ref:`writeoff_debts.pl <cron-writeoff-debt-label>` has two new parameters:
 
 -  :code:`--added-after` adds the option to limit writeoffs to charges added
    after a specific or calculated date
+
+The :ref:`borrowers-force-messaging-defaults.pl <cron-borrowers-messaging-preferences-label>`
+has two new parameters:
+
+-  :code:`--library` adds the option to limit updates to patrons from a
+   specific library
+
+-  :code:`--message-name` adds the option to limit updates to a specific message
