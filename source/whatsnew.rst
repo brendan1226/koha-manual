@@ -179,3 +179,11 @@ The :ref:`runereport.pl <cron-runreport-label>` has two new parameters:
    returns no results
 
 -  :code:`--quote` adds the option to specify the quote character for CSV output
+
+The :ref:`writeoff_debts.pl <cron-writeoff-debt-label>` has two new parameters:
+
+-  :code:`--category-code` adds the option to limit writeoffs to a specific
+   patron category
+
+-  :code:`--added-after` adds the option to limit writeoffs to charges added
+   after a specific or calculated date

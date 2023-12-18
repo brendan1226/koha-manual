@@ -282,6 +282,101 @@ Frequency suggestion: nightly
     **Note**
     Fines won't be applied on a holiday.
 
+.. _cron-writeoff-debt-label:
+
+Batch writeoff charges
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: :code:`misc/cronjobs/writeoff_debts.pl`
+
+Does: writes off outstanding charges in patron accounts.
+
+    **PARAMETERS**
+
+    .. Note::
+
+       The options to select the debt records to writeoff are cumulative. For
+       example, supplying both :code:`--added_before` and :code:`--type`
+       specifies that the accountline must meet *both* conditions to be selected
+       for writeoff.
+
+    .. Note::
+
+       You must use at least one of the filtering options for the script to run.
+       This is to prevent an accidental 'writeoff all' operation.
+
+    -  :code:`-h | --help`
+
+       -  Displays help message.
+
+    -  :code:`-v | --verbose`
+
+       -  Verbose output.
+
+    -  :code:`--added-before`
+
+       -  Write off charges added before the specified date.
+
+       -  Dates should be in ISO format, e.g., 2013-07-19, and can be generated
+          with :code:`date -d '-3 month' --iso-8601`.
+
+    -  :code:`--added-after`
+
+       -  Write off charges added after the specified date.
+
+       -  Dates should be in ISO format, e.g., 2013-07-19, and can be generated
+          with :code:`date -d '-3 month' --iso-8601`.
+
+       .. Admonition:: Version
+
+          The :code:`--added-after` parameter was added in Koha version 23.11.
+
+    -  :code:`--category-code`
+
+       -  Write off charges of patrons belonging to the specified
+          :ref:`categories <patron-categories-label>`.
+
+       -  Repeatable.
+
+       .. Admonition:: Version
+
+          The :code:`--category-code` parameter was added in Koha version 23.11.
+
+    -  :code:`--type`
+
+       -  Write off charges of the specified type.
+
+       -  Accepts a list of :ref:`debit type codes <debit-types-label>`.
+
+    -  :code:`--file`
+
+       -  Write off charges passed as one accountlines_id per line in this file.
+
+       -  If other criteria are defined it will only writeoff those in the file
+          that match those criteria.
+
+    -  :code:`--confirm`
+
+       -  This parameter is needed to actually writeoff the charges.
+
+       -  Running the script without this parameter will only output which
+          charges would have been written off.
+
+     **USAGE EXAMPLES**
+
+     ::
+
+      writeoff_debts.pl --added_after 2023-06-20 --confirm
+
+     Will write off charges added after 2023-06-20.
+
+     ::
+
+      writeoff_debts.pl --added_before `date -d '-3 month' --iso-8601` --category-code K --confirm
+
+     Will write off charges older than 3 months for patrons in the 'K' category.
+
+
 .. _cron-long-overdues-label:
 
 Long overdues
