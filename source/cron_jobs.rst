@@ -1896,54 +1896,178 @@ Reports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Run report
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Script path: misc/cronjobs/runreport.pl
+Script path: :code:`misc/cronjobs/runreport.pl`
 
-Does: runs pre-existing saved reports
+Does: runs pre-existing :ref:`saved reports <running-custom-reports-label>`,
+optionally sends the results by email.
 
      **PARAMETERS**
 
-     -  -v|--verbose
-        Verbose output
+     -  :code:`-h | --help`
 
-     -  --format=s
-        Selects format. Choice of text, html, csv or tsv
+        -  Displays help message
 
-     -  -e|--email
-        Whether or not to use e-mail (implied by --to or --from)
+     -  :code:`-m | --man`
 
-     -  -a|--attachment
-        Attach the report as a file. Cannot be used with html format
+        -  Displays full documentation
 
-     -  --username
-        Username to pass to the SMTP server for authentication
+        -  Same as :code:`--help --verbose`
 
-     -  --password
-        Password to pass to the SMTP server for authentication
+     -  :code:`-v | --verbose`
 
-     -  --method
-        The type of authentication, i.e. LOGIN, DIGEST-MD5, etc.
+        -  Verbose output
 
-     -  --to=s
-        E-mail address to send report to
+        -  Without this parameter, only fatal errors are reported
 
-     -  --from=s
-        E-mail address to send report from
+     -  :code:`--format=s`
 
-     -  --subject=s
-        Subject for the e-mail
+        -  Selects output format
 
-     -  --store-results
-        Store the result of the report
+        -  Possible values:
 
-     -  --csv-header
-        Add column names as first line of csv output
+           -  text
+
+           -  html
+
+           -  csv
+
+           -  tsv
+
+        -  At the moment, 'text' and 'tsv' both produce tab-separated output
+
+        -  Defaults to 'text'
+
+     -  :code:`-e | --email`
+
+        -  Send the output by email (implied by :code:`--to` or :code:`--from`)
+
+     -  :code:`--send_empty`
+
+        -  Send the email even if the report returns no results
+
+     -  :code:`-a | --attachment`
+
+        -  Attach the report as a file
+
+        -  Cannot be used with html format
+
+     -  :code:`--username`
+
+        -  Username to pass to the SMTP server for authentication
+
+     -  :code:`--password`
+
+        -  Password to pass to the SMTP server for authentication
+
+     -  :code:`--method`
+
+        -  The type of authentication, i.e. LOGIN, DIGEST-MD5, etc.
+
+     -  :code:`--to=s`
+
+        -  E-mail address which to send report results
+
+        -  If :code:`--email` is specified, but :code:`--to` is not, the address
+           in :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` is used
+
+     -  :code:`--from=s`
+
+        -  E-mail address from which to send report
+
+        -  If :code:`--email` is specified, but :code:`--from` is not, the address
+           in :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` is used
+
+     -  :code:`--subject=s`
+
+        -  Subject for the e-mail
+
+     -  :code:`--param=s`
+
+        -  Pass value for the
+           :ref:`runtime parameter <report-writing-tips-runtime-parameters-label>`
+
+        -  Repeatable
+
+        -  Provide one :code:`--param` per runtime parameter requested for the
+           report. Report parameters are not combined as they are on the staff
+           side, so you may need to repeat parameters.
+
+     -  :code:`--separator=s`
+
+        -  Separator character
+
+        -  Only for csv format
+
+        -  Defaults to comma
+
+     -  :code:`--quote=s`
+
+        -  Quote character
+
+        -  Only for csv format
+
+        -  Defaults to double quote
+
+        -  Empty string is allowed
+
+     -  :code:`--store-results`
+
+        -  Store the result of the report into the saved\_reports database table.
+
+        -  To access the results, go to
+           :ref:`Reports > Guided reports > Saved report <running-custom-reports-label>`.
+
+     -  :code:`--csv-header`
+
+        -  Add column names as first line of csv output
 
      **ARGUMENTS**
 
      -  reportID
-        Report ID Number from saved_sql.id, multiple ID's may be specified
+
+        -  Report ID Number from saved_sql.id
+
+        -  Multiple ID's may be specified
+
+        -  Mandatory
+
+     **USAGE EXAMPLES**
+
+     ::
+
+      runreport.pl 1
+
+     Will output results from report 1 in the terminal (STDOUT).
+
+     ::
+
+      runreport.pl 1 5
+
+     Will output results from reports 1 and 5 in the terminal (STDOUT).
+
+     ::
+
+      runreport.pl --format html --to admin@myDNSname.org 1
+
+     Will send results from report 1 to admin@myDNSname.org in HTML format.
+
+     ::
+
+      runreport.pl --format html --to admin@myDNSname.org --param CPL --param FICTION 1
+
+     Will send results from report 1 to admin@myDNSname.org in HTML format.
+     'CPL' will be passed to the first runtime parameter, and 'FICTION' will be
+     passed to the second runtime parameter.
+
+     ::
+
+      runreport.pl --store-results 1
+
+     Will save the report results in the saved\_reports database table, and they
+     will be available from the staff interface in
+     :ref:`Reports > Guided reports > Saved report <running-custom-reports-label>`.
 
 Social data
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
