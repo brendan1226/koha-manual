@@ -167,3 +167,15 @@ was only updated when the patron logged into the OPAC or via SIP2. But this
 excluded patrons who might check out a lot of items from the library, but never
 log into the OPAC. The library can now decide which activities to track from a
 list.
+
+.. _whats-new-23-11-command-line-tools-label:
+
+New options for command line tools
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The :ref:`runereport.pl <cron-runreport-label>` has two new parameters:
+
+-  :code:`--send_empty` adds the option to send the email even if the report
+   returns no results
+
+-  :code:`--quote` adds the option to specify the quote character for CSV output
