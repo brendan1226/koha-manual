@@ -1947,6 +1947,10 @@ optionally sends the results by email.
 
         -  Send the email even if the report returns no results
 
+        .. Admonition:: Version
+
+           The :code:`--send_empty` parameter was added in Koha version 23.11.
+
      -  :code:`-a | --attachment`
 
         -  Attach the report as a file
@@ -2011,6 +2015,10 @@ optionally sends the results by email.
         -  Defaults to double quote
 
         -  Empty string is allowed
+
+        .. Admonition:: Version
+
+           The :code:`--quote` parameter was added in Koha version 23.11.
 
      -  :code:`--store-results`
 
