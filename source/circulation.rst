@@ -1460,6 +1460,10 @@ selected' button.
 
 .. _receiving-holds-label:
 
+
+
+
+
 Receiving holds
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -1551,9 +1555,15 @@ presented with a warning message.
 -  No, don't check out: this option will cancel the check out, the hold will
    remain.
 
-If you try to :ref:`check in<check-in-(returning)-label>` an item that is
+If you checkin :ref:`check in<check-in-(returning)-label>` an item that is
 already waiting to be picked up, a pop up indicating that a hold was found and
-the item is already waiting will appear.
+the item is already waiting will appear. In addition to this, there is an option to allow staff
+to cancel the hold.  There is a HOLD_CANCELLATION option that staff can choose from to indicate 
+why this hold was cancelled.
+
+.. Note::
+
+   Hold cancellation reasons are connected to the Authorized Value :ref:`<hold_cancellation_label>`
 
 |holdwaitingcheckinwarn|
 
@@ -1566,7 +1576,14 @@ the item is already waiting will appear.
 
    -  If you cancel the hold and further holds exist for the item you will be
       presented with a new option to confirm the hold for the next patron.
+   -  A reason can be allocated to the cancellation of the hold. A notice can be sent to the patron
+      why this hold was cancelled.
 
+.. Note::
+
+   The content of this email can be customized with the :ref:`notices and slips tool <notices-and-slips-label>.
+
+   
 .. _curbside-pickups-label:
 
 Curbside pickups
