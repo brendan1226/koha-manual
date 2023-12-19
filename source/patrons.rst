@@ -182,6 +182,11 @@ Once there you can add a new patron.
       :ref:`patron category <adding-a-patron-category-label>` and of the 
       :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` system preference.
 
+   -  Preferred language for notices: if :ref:`TranslateNotices <translatenotices-label>`
+      is set to allow, you will be able to choose among the installed languages
+      the language in which the patron would prefer to received notices (such
+      as overdue notices and advanced notices).
+
 -  Next, the library set-up section includes additional library settings
 
    |addlibsetup|

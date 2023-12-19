@@ -609,7 +609,8 @@ To add a new notice or slip
    -  The system preference :ref:`TranslateNotices <translatenotices-label>` will add tabs for each
       installed language to the notices editor. The notice defined in the
       'Default' tab will be used if there is no preferred language set
-      for a patron.
+      for a patron ('Preferred language for notices' field in the
+      :ref:`patron file <add-a-new-patron-label>`).
 
       |image1335|
 
