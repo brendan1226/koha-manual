@@ -811,7 +811,7 @@ for example), you can add it to your crontab.
 
     .. code-block::
 
-       borrowers-force-messaging-defaults.pl --doit --since `date -d "1 day ago" '+%Y-%m-%d'
+       borrowers-force-messaging-defaults.pl --doit --no-overwrite --since `date -d "1 day ago" '+%Y-%m-%d'
 
     Updates patrons who do not have any messaging preferences set and who are
     enrolled since yesterday.
