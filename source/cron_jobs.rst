@@ -1307,7 +1307,8 @@ Notify patrons of expiration
 Script path: misc/cronjobs/membership\_expiry.pl
 
 Does: sends messages to warn patrons of their card expiration to the
-:ref:`message queue <cron-message-queue-label>` cron.
+:ref:`message queue <cron-message-queue-label>` cron. Can optionally renew
+patron accounts as well.
 
 Requires: :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
 
@@ -1408,6 +1409,9 @@ Frequency: nightly
              :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
              system preference.
 
+          -  Cannot be used with :code:`-inactive` below, the two parameters
+             are mutually exclusive
+
            .. Admonition:: Version
 
               The :code:`-active` parameter was added in Koha version 23.11.
@@ -1422,6 +1426,9 @@ Frequency: nightly
           -  This parameter needs the
              :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
              system preference.
+
+          -  Cannot be used with :code:`-active` above, the two parameters are
+             mutually exclusive
 
            .. Admonition:: Version
 
@@ -1439,6 +1446,66 @@ Frequency: nightly
            .. Admonition:: Version
 
               The :code:`-renew` parameter was added in Koha version 23.11.
+
+    **USAGE EXAMPLES**
+
+   ::
+
+    membership\_expiry.pl -c
+
+   Will generate MEMBERSHIP\_EXPIRY notices for patrons whose membership expires
+   in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`.
+
+   ::
+
+    membership_expiry.pl -c -renew
+
+   Will renew patrons whose membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   generate MEMBERSHIP\_RENEWED notices for them.
+
+   ::
+
+    membership_expiry.pl -c -renew -letter_renew PATRON_RENEWAL
+
+   Will renew patrons whose membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   generate the custom "PATRON\_RENEWAL" notices for them. A "PATRON\_RENEWAL"
+   notice would have to have been created in the
+   :ref:`notices and slips tool <adding-notices-and-slips-label>` beforehand.
+
+   ::
+
+    membership\_expiry.pl -c -before 30
+
+   Will generate MEMBERSHIP\_EXPIRY notices for patrons whose membership expires
+   30 days before the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`.
+
+   ::
+
+    membership_expiry.pl -c -renew -active 3
+
+   Will renew patrons whose membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   who have been active in the last three months ("activity" is determined by
+   the :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference), and generate MEMBERSHIP\_RENEWED notices for them.
+
+   ::
+
+    membership_expiry.pl -c -inactive 6 -letter INACTIVE_PATRON
+
+   Will generate the custom "INACTIVE\_PATRON" notices for patrons whose
+   membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   who have been inactive for the last six months ("activity" is determined by
+   the :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference). An "INACTIVE\_PATRON" notice would have to have been
+   created in the :ref:`notices and slips tool <adding-notices-and-slips-label>`
+   beforehand.
+
 
 .. _cron-in-processing/book-cart-label:
 
