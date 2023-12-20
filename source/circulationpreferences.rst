@@ -1141,27 +1141,47 @@ Description:
 .. _defaultlongoverduechargevalue-label:
 
 DefaultLongOverdueChargeValue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Charge a lost item to the borrower's account when the LOST value
-of the item changes to \_\_\_
+Asks: Charge a lost item to the borrower's account when the
+:ref:`LOST authorized value<existing-values-label>` of the item changes to \_\_\_
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
 
 Description:
 
 -  Leave this field empty if you don't want to charge the user for lost
-   items. If you want the user to be charged enter the `LOST authorized
-   value <#lost>`__ you are using in the
+   items. If you want the user to be charged, enter the
+   :ref:`LOST authorized value<existing-values-label>` you are using in the
    :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
-   preference. This preference is used when the :ref:`longoverdue cron
+   preference.
+
+-  This preference is used when the :ref:`longoverdue cron
    job <cron-long-overdues-label>` is called without the --charge parameter.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _defaultlongoverduelostvalue-and-defaultlongoverduedays-label:
 
 DefaultLongOverdueLostValue and DefaultLongOverdueDays
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: By default, set the LOST value of an item to \_\_\_ when the item
-has been overdue for more than \_\_\_ days.
+Asks: By default, set the :ref:`LOST authorized value<existing-values-label>`
+of an item to \_\_\_ when the item has been overdue for more than \_\_\_ days.
+
+Values for DefaultLongOverdueLostValue:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
 
 Description:
 
@@ -1169,9 +1189,14 @@ Description:
    job <cron-long-overdues-label>` is called without the --lost parameter. It
    allows users to set the values of the :ref:`longoverdue
    cron <cron-long-overdues-label>` without having to edit the crontab.
-   Setting the values to 1 and 30 for example will mark the item with
-   the `LOST authorized value <#lost>`__ of 1 after the item is 30 days
-   overdue.
+   Setting the values to 'Lost' and 30 for example will mark the item with
+   the 'Lost' status after the item is 30 days overdue.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in
+   DefaultLongOverdueLostValue, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _homeorholdingbranch-label:
 
@@ -4130,20 +4155,27 @@ BundleLostValue
 Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to 
 represent 'missing from bundle' at return.
 
-Default: 5
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: Missing from bundle
 
 Description:
 
 -  This system preference is used when circulating item bundles to set the lost
    status of the item when it is missing from it's bundle upon checkin.
 
--  The value in this system preference should be a number, representing a lost 
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
-
--  The default value for this preference is 5, which is the 'Missing from bundle'
+-  The default value for this preference is the 'Missing from bundle'
    status in the default values for the LOST category. If you didn't install the
    default values, make sure the system preference value refers to an actual
    lost status.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost 
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _bundlenotloanvalue-label:
 
@@ -4153,7 +4185,11 @@ BundleNotLoanValue
 Asks: Use the :ref:`NOT_LOAN authorized value<existing-values-label>` \_\_\_ to
 represent 'added to bundle' when an item is attached to bundle.
 
-Default: 3
+Values:
+
+-  Values are from the :ref:`NOT_LOAN authorized value category <existing-values-label>`
+
+Default: Added to bundle
 
 Description:
 
@@ -4161,15 +4197,17 @@ Description:
    loan status of the item when it is added to a bundle so that the item itself
    cannot be circulated by itself, but only as part as the bundle.
 
--  The value in this system preference should be a number, representing a not
-   for loan status in the
-   :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
-
--  The default value for this preference is 3, which is the 'Added to bundle'
+-  The default value for this preference is the 'Added to bundle'
    status in the default values for the NOT\_LOAN category. If you didn't
    install the default values, make sure the system preference value refers to
    an actual not for loan status (the status should be positive so that patrons
    cannot place holds on the bundled item).
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a not for loan
+   status in the :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
 
 .. _patron-restrictions-preferences-label:
 
@@ -4353,13 +4391,28 @@ Description:
 .. _claimreturnedlostvalue-label:
 
 ClaimReturnedLostValue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the LOST authorised value  \_\_\_ to represent returns claims.
+Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to
+represent returns claims.
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
 
 Description:
 
--  Add a LOST authorized value - this enables the return claims feature. Add a new authorized value to the LOST category to represent the library's return claims.
+-  This system preference enables the :ref:`return claims feature <return-claim-label>`
+
+-  This will be the status assigned to items that have been claimed as returned.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
 
 .. _claimreturnedwarningthreshold-label:
 
