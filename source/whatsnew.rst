@@ -235,7 +235,17 @@ script has two new parameters:
 -  :code:`--message-name` adds the option to limit updates to a specific message
 
 The :ref:`membership\_expiry.pl <cron-notify-patrons-of-expiration-label>`
-script has two new parameters:
+script has four new parameters:
+
+-  :code:`-active` adds the option to send notices to "active" patrons only.
+   Activity is determined by the new
+   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference.
+
+-  :code:`-inactive` adds the option to send notices to "inactive" patrons only.
+   Activity is determined by the new
+   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference.
 
 -  :code:`-renew` adds the option to automatically renew patron memberships
    instead of simply advising them that their membership is about to expire.

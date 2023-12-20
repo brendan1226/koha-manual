@@ -1397,6 +1397,36 @@ Frequency: nightly
 
               The :code:`-letter_renew` parameter was added in Koha version 23.11.
 
+       -  :code:`-active`
+
+          -  Followed by a number of months.
+
+          -  Optional parameter to include active patrons only (active within
+             passed number of months).
+
+          -  This parameter needs the
+             :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+             system preference.
+
+           .. Admonition:: Version
+
+              The :code:`-active` parameter was added in Koha version 23.11.
+
+       -  :code:`-inactive`
+
+          -  Followed by a number of months.
+
+          -  Optional parameter to include inactive patrons only (inactive since
+             passed number of months).
+
+          -  This parameter needs the
+             :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+             system preference.
+
+           .. Admonition:: Version
+
+              The :code:`-inactive` parameter was added in Koha version 23.11.
+
        -  :code:`-renew`
 
           -  Optional parameter to automatically renew patrons instead of
