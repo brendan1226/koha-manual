@@ -914,7 +914,7 @@ By default, the Provider name is output to your report but you can also include 
 
 .. image:: ./images/erm/image81.png
 
-Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html[close chevron]>`_ for information about all the COUNTER reports.
+Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_ for information about all the COUNTER reports.
 
 Select date display method
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
