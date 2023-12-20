@@ -1973,7 +1973,7 @@ optionally sends the results by email.
 
      -  :code:`--to=s`
 
-        -  E-mail address which to send report results
+        -  E-mail address to which to send report results
 
         -  If :code:`--email` is specified, but :code:`--to` is not, the address
            in :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` is used
