@@ -1388,6 +1388,28 @@ Frequency: nightly
           -  Optional parameter to use another notice than the default:
              MEMBERSHIP\_EXPIRY
 
+       -  :code:`-letter_renew`
+
+           -  Optional parameter to use another renewal notice than the default:
+              MEMBERSHIP\_RENEWED
+
+           .. Admonition:: Version
+
+              The :code:`-letter_renew` parameter was added in Koha version 23.11.
+
+       -  :code:`-renew`
+
+          -  Optional parameter to automatically renew patrons instead of
+             sending them an expiry notice.
+
+          -  They will be informed by a membership renewal notice (the default
+             MEMBERSHIP\_RENEWED or a custom one specified by
+             :code:`-letter_renew`)
+
+           .. Admonition:: Version
+
+              The :code:`-renew` parameter was added in Koha version 23.11.
+
 .. _cron-in-processing/book-cart-label:
 
 In processing/book cart
