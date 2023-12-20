@@ -184,7 +184,7 @@ Once there you can add a new patron.
 
    -  Preferred language for notices: if :ref:`TranslateNotices <translatenotices-label>`
       is set to allow, you will be able to choose among the installed languages
-      the language in which the patron would prefer to received notices (such
+      the language in which the patron would prefer to receive notices (such
       as overdue notices and advanced notices).
 
 -  Next, the library set-up section includes additional library settings
