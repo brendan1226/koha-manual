@@ -1316,40 +1316,77 @@ Frequency: nightly
 
     **PARAMETERS**
 
-       -  --man    Prints the manual page and exits.
+       -  :code:`--man`
 
-       -   -v      Verbose. Without this flag set, only fatal errors are reported.
+          -  Prints the manual page and exits.
 
-       -   -n      Do not send any email. Membership expiry notices that would have
-                   been sent to the patrons are printed to standard out.
+       -  :code:`--help`
 
-       -   -c      Confirm flag: Add this option. The script will only print a
-                   usage statement otherwise.
+          -  Prints a brief help message and exits.
 
-       -   -branch Optional branchcode to restrict the cronjob to that branch.
+       -  :code:`-v`
 
-       -   -before Optional parameter to extend the selection with a number of days
-                   BEFORE the date set by the preference.
+          -  Verbose.
 
-       -   -after  Optional parameter to extend the selection with a number of days
-                   AFTER the date set by the preference.
+          -  Without this flag set, only fatal errors are reported.
 
-             e.g. --before 100 --after 100 will notify patrons who have accounts expiring within a date range
-                    of 100 days before and 100 days after the preference.
+       -  :code:`-n`
 
+          -  Do not send any email. Membership expiry notices that would have
+             been sent to the patrons are printed to standard out.
 
-       -   -where  Use this option to specify a condition. Add "me" (alias) followed by the column name from
-                   the borrowers table.
+       -  :code:`-c`
 
-             e.g. --where="me.categorycode !='YA'" will notify patrons from categories other than 'YA'
+          -  Confirm flag: Add this option. The script will only print a
+             usage statement otherwise.
 
-                  --where="me.categorycode = 'S'" will notify patrons from the category 'S' only
+       -  :code:`-branch`
 
-                  --where 'me.lastseen IS NOT NULL' will only notify patrons who have been seen.
+          -  Optional branchcode to restrict the cronjob to that branch.
 
-       -   -letter Optional parameter to use another notice than the default:
-               MEMBERSHIP\_EXPIRY
+       -  :code:`-before`
 
+          -  Optional parameter to extend the selection with a number of days
+             BEFORE the date set by the
+             :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
+             system preference.
+
+       -  :code:`-after`
+
+          -  Optional parameter to extend the selection with a number of days
+             AFTER the date set by the
+             :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
+             system preference.
+
+          -  For example, :code:`--before 100 --after 100` will notify patrons
+             who have accounts expiring within a date range of 100 days before
+             and 100 days after the
+             :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
+             system preference.
+
+       -  :code:`-where`
+
+          -  Use this option to specify a condition. Add "me" (alias) followed
+             by the column name from the borrowers table.
+
+          .. Is the "me."" really necessary? In the script, the example is
+             --where 'lastseen IS NOT NULL' CCLR 2023-12-20
+
+          -  For example:
+
+             -  :code:`--where="me.categorycode !='YA'"` will notify patrons
+                from categories other than 'YA'
+
+             -  :code:`--where="me.categorycode = 'S'"` will notify patrons from
+                the category 'S' only
+
+             -  :code:`--where 'me.lastseen IS NOT NULL'` will only notify
+                patrons who have been seen.
+
+       -  :code:`-letter`
+
+          -  Optional parameter to use another notice than the default:
+             MEMBERSHIP\_EXPIRY
 
 .. _cron-in-processing/book-cart-label:
 
