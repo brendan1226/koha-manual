@@ -1482,6 +1482,11 @@ Description:
    :ref:`opaclayoutstylesheet <opaclayoutstylesheet-label>` this preference will
    embed the CSS directly on your OPAC pages.
 
+.. Note::
+
+   Custom CSS can also be added to the OPAC at the library-level, using the
+   'UserCSS' field in the :ref:`library form <adding-a-library-label>`.
+
 .. _opacuserjs-label:
 
 OPACUserJS
@@ -1504,6 +1509,11 @@ Description:
    prompts, for example. Sample JQuery scripts used by Koha libraries
    can be found on the wiki:
    http://wiki.koha-community.org/wiki/JQuery_Library.
+
+.. Note::
+
+   Custom JavaScript can also be added to the OPAC at the library-level, using
+   the 'UserJS' field in the :ref:`library form <adding-a-library-label>`.
 
 .. _opacusersummary-label:
 

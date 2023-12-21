@@ -57,6 +57,22 @@ in the acquisitions module. It is a way to keep track of the various issues that
 might arise in the course of a contract, and it might be helpful when the time
 comes to renegociate.
 
+.. _whats-new-23-11-brach-level-userjs-usercss-label:
+
+Library-level OPAC CSS and JS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to add custom CSS and JavaScript to an OPAC for a specific
+library. Two new fields were added to the
+:ref:`library form <adding-a-library-label>`:
+
+-  UserJS
+
+-  UserCSS
+
+This code will be used when a patron logs in to the OPAC, or if the system has
+more than one OPAC (through apache configuration files).
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations

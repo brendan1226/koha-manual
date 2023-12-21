@@ -166,6 +166,32 @@ To add a new library:
       :ref:`'Libraries' page on the OPAC <opaclibrariespage-label>`, as well as
       as a limit option in the OPAC advanced search.
 
+   -  UserJS: use this field to add custom JavaScript to the OPAC of this
+      library (when patrons are logged in, or if there is a
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+
+      .. Admonition:: Version
+
+         This feature was added in Koha version 23.11.
+
+      .. Note::
+
+         General modifications applicable to all libraries can be put in the
+         :ref:`OPACUserJS <opacuserjs-label>` system preference.
+
+   -  UserCSS: use this field to add custom CSS to the OPAC of this
+      library (when patrons are logged in, or if there is a
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+
+      .. Admonition:: Version
+
+         This feature was added in Koha version 23.11.
+
+      .. Note::
+
+         General modifications applicable to all libraries can be put in the
+         :ref:`OPACUserCSS <opacusercss-label>` system preference.
+
 .. _editing/deleting-a-library-label:
 
 Editing/deleting a library
