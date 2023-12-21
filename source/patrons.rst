@@ -460,6 +460,10 @@ click the 'Change password' button.
    labeled "Click to fill with a randomly generated suggestion. Passwords will
    be displayed as text."
 
+.. Warning::
+
+   Note that changing *your own* username here will log you out of Koha.
+
 Changing the password through this form will also update the password expiry
 date, as set in the :ref:`patron category<patron-categories-label>`.
 
