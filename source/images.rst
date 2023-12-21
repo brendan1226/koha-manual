@@ -2955,11 +2955,32 @@
 .. |newclubtemplate-enrollmentfields| image:: images/tools/patronclubs/newclubtemplate-enrollmentfields.png
         :alt: Form to add enrollment fields to a club template
 
+.. |newemail| image:: images/tools/notices/newemail.png
+        :alt: Form to create a new notice, the Email section is expanded
+
+.. |newnotice| image:: images/tools/notices/newnotice.png
+        :alt: New notice button is pressed and the list of notice types is displayed
+
+.. |newnoticeform| image:: images/tools/notices/newnoticeform.png
+        :alt: Form to create a new notice
+
 .. |newpatronlist| image:: images/tools/patronlists/newpatronlist.png
         :alt: New patron list form
 
+.. |newphone| image:: images/tools/notices/newphone.png
+        :alt: Form to create a new notice, the Phone section is expanded
+
+.. |newphoneitiva| image:: images/tools/notices/newphoneitiva.png
+        :alt: Form to create a new notice, the Phone (i-tiva) section is expanded
+
+.. |newprint| image:: images/tools/notices/newprint.png
+        :alt: Form to create a new notice, the Print section is expanded
+
 .. |newquote| image:: images/tools/qotd/newquote.png 
         :alt: New quote form
+
+.. |newsms| image:: images/tools/notices/newsms.png
+        :alt: Form to create a new notice, the SMS section is expanded
 
 .. |news| image:: images/tools/additionalcontent/news.png
         :alt: News tool main page
@@ -2969,6 +2990,12 @@
 
 .. |nocomments| image:: images/tools/comments/nocomments.png
         :alt: List of comments moderation when no comments
+
+.. |notice_translation| image:: images/tools/notices/notice_translation.png
+        :alt: Form to create a new notice, the email, print and sms sections are inside a tab called "Default", other tabs available are Français (fr-CA) and English (en)
+
+.. |notices| image:: images/tools/notices/notices.png
+        :alt: List of notices
 
 .. |opacnavexample| image:: images/tools/additionalcontent/opacnavexample.png
         :alt: Example of an OpacNav HTML customization with links to pages
@@ -3127,8 +3154,6 @@
 .. |image255| image:: images/tools/importpatrons/importpatrons.png
 .. |image256| image:: images/tools/importpatrons/patronmatch.png
 .. |image257| image:: images/tools/importpatrons/patronmatching.png
-.. |image258| image:: images/tools/notices/notices.png
-.. |image259| image:: images/tools/notices/newnotice.png
 .. |image260| image:: images/tools/triggers.png
 .. |image261| image:: images/tools/patroncards/addlayout.png
 .. |image263| image:: images/tools/patroncards/managelayouts.png
@@ -3597,10 +3622,6 @@
 .. |image1215| image:: images/admin/additional/smsproviders.png
 .. |image1216| image:: images/admin/additional/smsadd.png
 .. |image1217| image:: images/admin/additional/smsopacoptions.png
-.. |image1220| image:: images/tools/notices/newemail.png
-.. |image1221| image:: images/tools/notices/newphone.png
-.. |image1222| image:: images/tools/notices/newprint.png
-.. |image1223| image:: images/tools/notices/newsms.png
 .. |image1224| image:: images/tools/patroncards/newlayout.png
 .. |image1225| image:: images/tools/patroncards/noitemsbatch.png
 .. |image1227| image:: images/tools/patroncards/addpatrons.png
@@ -3649,7 +3670,6 @@
 .. |image1332| image:: images/circ/selfcheckinaddbarcode.png
 .. |image1333| image:: images/circ/selfcheckincheckin.png
 .. |image1334| image:: images/cataloging/uploadedfiledetail.png
-.. |image1335| image:: images/tools/notices/notice_translation.png
 .. |image1336| image:: images/webservices/manageapikeysmenu.png
 .. |image1337| image:: images/webservices/noapikeysdefined.png
 .. |image1338| image:: images/webservices/clientid-secret-description.png
