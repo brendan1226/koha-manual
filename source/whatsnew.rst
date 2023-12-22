@@ -59,6 +59,16 @@ Go to :ref:`Tools > Notices and slips <notices-and-slips-label>` and
 :ref:`create a new slip <adding-notices-and-slips-label>` with the new 'Patrons
 (custom slip)' category.
 
+.. _whats-new-23-11-custom-report-templates-label:
+
+Custom report templates
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to create templates in the
+:ref:`notices and slips tool <notices-and-slips-label>` and use those in the
+:ref:`reports module <reports-label>` when
+:ref:`running SQL reports <running-custom-reports-label>`.
+
 .. _whats-new-23-11-vendor-issues-label:
 
 Vendor issues

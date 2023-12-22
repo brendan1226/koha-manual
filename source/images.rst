@@ -2629,6 +2629,9 @@
 .. |reportgroup| image:: images/reports/reportgroup.png
         :alt: New report from SQL form, the group drop-down menu is open
 
+.. |reportresults| image:: images/reports/reportresults.png
+        :alt: Page showing results from a report called New patrons. Buttons at the top are: New report, Edit, Run report, Schedule, Download, Show SQL code, Create chart, Fetch all data for chart. The report ID (4) is displayed next to the report name (New patrons). There is a note saying "Note: Will ask for month and year". Total number of results: 6. Columns are branchcode, categorycode, and COUNT(*). There are various values in the table.
+
 .. |reportsmain| image:: images/reports/reportsmain.png
         :alt: Reports main page
 
@@ -2649,6 +2652,9 @@
 
 .. |runtimeparameters| image:: images/reports/runtimeparameters.png
         :alt: The Insert runtime parameter button is pressed and the different options are shown
+
+.. |runwithtemplateex| image:: images/reports/runwithtemplateex.png
+        :alt: Report results where patrons are displayed one after the other in separate 'cards' with the surname, name, expiration date and ID (borrowernumber).
 
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
@@ -3400,9 +3406,6 @@
 .. |image736| image:: images/coursereserves/coursesopac.png
 .. |image737| image:: images/coursereserves/courseopac.png
 .. |image895| image:: images/reports/duplicatereport.png
-.. |image899| image:: images/reports/runreport.png
-.. |image900| image:: images/reports/reportparameters.png
-.. |image901| image:: images/reports/reportresults.png
 .. |image903| image:: images/reports/acqnumbers.png
 .. |image904| image:: images/reports/acqtotal.png
 .. |image905| image:: images/reports/acqamounts.png
