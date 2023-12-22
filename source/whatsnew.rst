@@ -47,6 +47,18 @@ deletion, cron jobs, or patron merging.
 Use this for your statistical patrons, SIP2 users, self checkout users and
 superadmins.
 
+.. _whats-new-23-11-custom-slips-label:
+
+Custom slips
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to create custom slips that will be available from the
+:ref:`'Print' menu in a patron's account <printing-receipts-label>`.
+
+Go to :ref:`Tools > Notices and slips <notices-and-slips-label>` and
+:ref:`create a new slip <adding-notices-and-slips-label>` with the new 'Patrons
+(custom slip)' category.
+
 .. _whats-new-23-11-vendor-issues-label:
 
 Vendor issues
