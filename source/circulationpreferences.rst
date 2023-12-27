@@ -4563,7 +4563,7 @@ Centerville Library (branchcode 'CPL') has SIP equipment which sorts returned it
 
 Here is the content of their SIP2SortBinMapping system preference.
 
-   ::
+.. code-block::
       
    # Items to be transferred go to bin 4
 
