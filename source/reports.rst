@@ -215,12 +215,13 @@ groups.
 
 .. _report-writing-tips-label:
 
-Report writing tips
-'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+SQL Report writing tips
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. _report-writing-tips-autocomplete-label:
 
-**Autocomplete**
+Autocomplete
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 When you start typing in the SQL field, autocomplete options will be displayed.
 
@@ -250,7 +251,8 @@ Autocomplete options include:
 
 .. _report-writing-tips-runtime-parameters-label:
    
-**Runtime parameters**
+Runtime parameters
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you feel that your report might be too resource intensive you
 might want to consider using runtime parameters to your query.
@@ -432,7 +434,8 @@ Example 5
 
 .. _report-writing-tips-column-names-label:
 
-**Column names**
+Column names
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 You can use an SQL alias to rename columns.
 
@@ -454,7 +457,8 @@ Example
 
 .. _report-writing-tips-hyperlinks-label:
 
-**Hyperlinks**
+Hyperlinks
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 It can be useful to add clickable links to reports to make it easier for staff to navigate directly to specific results.
 
