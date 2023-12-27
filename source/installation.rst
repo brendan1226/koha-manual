@@ -490,9 +490,6 @@ The staff interface should now appear
 
    |staffinterface|
 
-.. seealso::
-  For more information about how to use the staff interface, please visit `<https://koha-community.org/documentation/>`_
-
 .. _advanced-configurations-label:
 
 Advanced configurations
