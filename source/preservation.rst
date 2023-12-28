@@ -177,31 +177,32 @@ This is the list of all your trains. The table contains the following informatio
    - Delete: to remove the train from the page
 
    - Add items: to directly add items from the waiting list to the train with a barcode
-    
 
 .. _preservation-train-label:
  
 New train
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To create a train, click on the 'New train' button.
+To add a train, click on the 'New train' button.
 
 |newtrain|
 
-The new train page is a form that you will need to fill for it to appear on the trains pages.
-Here are the fields to fill :
+-  Name: the name you want to give to the train
 
-- Name: The name you want to give to the train
+-  Description: anything you would need to explain about this train
 
-- Description: a free form to write anything you would need to tell about this train
+-  Status for item added to this train: choose from options set up in the NOT_LOAN
+:ref:`authorized values <authorized-values-label>` category. The default value proposed
+is the one you set in the :ref:`Preservation module settings <preservation-settings-label>`
+or :ref:`PreservationNotForLoanDefaultTrainIn <preservationnotforloandefaulttrainin-label>`
+system preference.
 
-- Status for item added to this train: Drop-down menu with the NOT_LOAN authorized values. The default value proposed is the one you did set in
-  :ref:`system preferences<preservation-system-preferences-label>`
-  or in the Preservation module settings page.
+-  Default processing: the processing you want your train attached to. New processing are
+added in the :ref:`Preservation module settings <preservation-settings-label>`.
 
-- default processing: the processing you want your train attached to, in a drop-down menu.
+Click on the 'Submit' button to create the new train and return to the trains page.
 
-Click on the 'Submit' button to validate and return to the trains page.
+.. _show-train-label:
 
 Show train
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
