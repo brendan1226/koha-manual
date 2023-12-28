@@ -94,15 +94,20 @@ Each processing owns a list of attributes. To add a new attribute, click on the 
 Waiting list	
 -------------------------------------------------------------------------------
 
-The waiting list is the first step of the preservation workflow. It is to be considered as the Preservation module entrance hall for the items.
+The waiting list is the first step of the preservation workflow. It is to be considered as the Preservation module
+entrance hall for the items.
  
 -  *Get there:* More > Preservation > Waiting list
 
-When added to the waiting list, the item will have its items.notforloan modified. As long as its status don't change, it will remain in the waiting list. 
-It permits to render the item unavailable to the public even though its preservation processes to apply are not sorted yed. 
+Adding an item the waiting list will update its 'Not for loan' status according to the value defined in the
+:ref:`preservation settings <preservation-workflow-statuses>`. As long as its status does not change again, the item
+will remain in the waiting list.
+
+This allows staff to make the item unavailable even though it has not yet been sent away for preservation. 
 
 |waitinglist| 
 
+.. _addto-waitinglist-label:
 
 Add to waiting list
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -111,21 +116,25 @@ To add items to the waiting list, click on the 'Add to waiting list' button.
 
 |addtowaitinglist| 
 
-A pop-up window appears, with a list box waiting for items.barcodes to be filled with.
-    .. Note::
-       If entering a list of barcodes, be sure to have one barcode per line, without space or comas at the end of the barcode. 
-       It would not be able to add the whole list, only the last barcode it encounters. 
+A pop-up window appears, with an input field. Type in or scan your barcodes.
+
+.. Tip::
+
+   Enter one barcode per line, without spaces or commas. If barcodes are entered incorrectly, only the 
+   last one in the list will be added.
+
+.. _add-lastxitems-train-label:
  
 Add last x items to a train
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Right after adding a list of items in the waiting list, to directly add those items to a train, click on the 'Add last x items to a train' button. 
-x refers to the number of items you just added. 
-It helps fastforwarding a list of items into a train. 
+To gain time, you can add items to a train immediately after adding them to the waiting list.
+Click on the 'Add last x items to a train' button (where x refers to the number of items you just added).
 
 |addlastitemstotrain| 
 
-You will find a drop-down menu containing the list of currently available preservation trains. Select the train, then click 'Submit'. 
+In the pop-up window that appears, select the desired train from the list of currently available
+preservation trains; then click 'Submit'.
 
 .. _preservation-trainspage-label:
 
