@@ -62,7 +62,7 @@ Add a new processing
 
 To add a new processing, click on the 'Add new processing' button.
 
-|newprocessing| 
+|newprocessing|
 
 - Processing name: this is the name that will appear in the drop-down menu when creating a new train. 
 
@@ -75,7 +75,7 @@ Each processing owns a list of attributes. To add a new attribute, click on the 
 - Type: The type of data that will be needed for the train. It can be an authorized value, free text or a database column.
 
 - Options: appears if a type of authorized value or database column has been selected.
-   It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
+It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
 
 .. Tip ::
 
@@ -114,7 +114,7 @@ Add to waiting list
 
 To add items to the waiting list, click on the 'Add to waiting list' button.
 
-|addtowaitinglist| 
+|addtowaitinglist|
 
 A pop-up window appears, with an input field. Type in or scan your barcodes.
 
@@ -141,35 +141,42 @@ preservation trains; then click 'Submit'.
 Trains
 -------------------------------------------------------------------------------
 
-The trains page is the hub of the preservation module. This is where you will create and monitor all your preservation trains. 
+The trains page is the hub of the preservation module. This is where you will create and monitor
+all your preservation trains. 
 
-    .. Note:: 
-       The term "train" has been chosen for two main reasons. Firstly because all of the other terminology 'cart', 'basket', batch, etc. were already used for other modules in Koha.
-       Secondly, this is a commonly used terminology by French librarians, since the physical carts aligned look like linked wagons.   
+.. Note:: 
+
+   The term 'train' has been chosen for two main reasons.
+   
+   -  Firstly, because other terminology - 'cart', 'basket', 'batch', etc. - was already in use
+   for specific features in other Koha modules.
+   
+   -  Secondly, the term 'train' is commonly used by French librarians because the physical book carts
+   look like linked wagons when lined up.
    
 -  *Get there:* More > Preservation > Trains
 
 |trainspage| 
 
-The table contains the list of all your trains. The table contains the following information : 
+This is the list of all your trains. The table contains the following information: 
 
-- Name : the name you gave to the train
+- Name: the name you gave to the train
 
-- Created on : the date the train was initiated 
+- Created on: the date the train was initiated 
 
-- Closed on : the date you decided no item can be added to the train anymore
+- Closed on: the date you decided no item can be added to the train anymore
 
-- Sent on : the date all the train is physically sent to the bookbinder
+- Sent on: the date all the train items are physically sent to the bookbinder
 
-- Received on : the date the train is physically returned to the library
+- Received on: the date the train items are physically returned to the library
 
-- Actions : 
+- Actions: 
 
-  - Edit : button that sends back to the settings of the train 
+   - Edit: to edit the train's settings 
 
-  - Delete : to remove the train from the page
+   - Delete: to remove the train from the page
 
-  - Add items : to directly add items from the waiting list to the train with a barcode
+   - Add items: to directly add items from the waiting list to the train with a barcode
     
 
 .. _preservation-train-label:
