@@ -1205,6 +1205,19 @@ summary.
 
 From the basket, you can edit or remove the items that you have added.
 
+-  Choosing to 'Modify' the order will take you back into the order form in case
+   you need to modify the accounting details or the items.
+
+-  Choosing to 'Transfer' the order will allow you to move this order from this
+   vendor's basket into a different vendor's basket. 
+
+.. Note::
+
+   The vendor that you are trying to transfer to must have at least one open
+   basket to be able to transfer to.
+
+-  Choosing to 'Place Hold' will allow you to place a hold for a patron on this order.
+
 -  Choosing to 'Cancel the order' will delete the order line but leave
    the record in the catalog.
 
