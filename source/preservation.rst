@@ -178,7 +178,7 @@ This is the list of all your trains. The table contains the following informatio
 
    - Add items: to directly add items from the waiting list to the train with a barcode
 
-.. _preservation-train-label:
+.. _new-train-label:
  
 New train
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -202,74 +202,102 @@ added in the :ref:`Preservation module settings <preservation-settings-label>`.
 
 Click on the 'Submit' button to create the new train and return to the trains page.
 
-.. _show-train-label:
+.. _train-management-label:
 
-Show train
+Train management
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To get into a preservation train, click on the train name in the trains page table.
+To view a preservation train, click on the train name on the trains page table.
 
 -  *Get there:* More > Preservation > Trains > Show train
 
-The train allows you four different actions:
+The train allows you to perform four different actions:
 
-- Add items: click on the button and a pop-up to add an item into the preservation train will appear.
+-  Add items: click on the button and a pop-up to add an item into the preservation train will appear.
 
-- Edit: the edit button will send you back to the train settings you did complete in order to create the train.
+-  Edit: the edit button will send you back to the train settings you completed in order to :ref:`create
+the train <preservation-train-label>`.
 
-- Delete: deletes the entire train, and also what's in it.
+-  Delete: deletes the entire train. The list of items in this train will disappear.
 
-- Close/Sent/Received: a button to timestamp and monitor the workflow of your preservation train.
+   .. Warning:: 
+      
+      When deleting an entire train, the items' Not for loan status does not automatically
+      revert to the Available status.
 
-Under those four buttons appears the information about the current train settings with, below the items tables included in the train.
+-  Close / Sent / Received: a button to timestamp and monitor the workflow of your preservation train.
 
-    .. Note::
-       The head columns in the table match exactly the attributes of the processing you did set beforehand.
-       If the default NOT_LOAN for the waiting list and the train are different, the item disappears from the waiting when added to the train. 
-       It appears in both otherwise.
+Under those four buttons you will see the displayed train's settings and the table of items included
+in the train.
 
-    .. Warning::
-       We recommend to keep the default processing the same the whole workflow of the preservation train.
-       Changing it while the train is full of items will disable the table view of items. 
+   .. Note::
+      
+      The column headers in the items table exactly match the attributes of the chosen :ref:`processing <preservation-processing_label>`.
+      
+      If the default NOT_LOAN values for the waiting list and the train are different, the item disappears
+      from the waiting list when added to the train. It appears in both otherwise.
+
+   .. Warning::
+      
+      It is recommended to keep the default processing the same throughout the whole workflow of the preservation
+      train. Changing it while the train has items will disable the table view of items. 
 
 |mypreservationtrain| 
 
-In the items table inside the preservation train, you will find all the information you did set when adding an item. 
-On the right of the same table,  you have three actions : 
+The preservation train's items table contains the information selected when adding an item. 
+On the right of the same table, you have three actions : 
 
-- Edit : goes to the item edition page to change the values of its attributes.
+-  Edit: to change the values of its preservation processing attributes.
 
-- Remove : to remove the item from the train.  
+-  Remove: to remove the item from the train.
 
-- Print slip : When enabled in the processings' default settings, the 'Print slip' button appears in the actions. 
-  It edits a slip with all the information containes in the table for the said item. The style is editable with CSS. 
+   .. Warning:: 
+      
+      When removing an item, the item's Not for loan status does not
+      automatically revert to the Available status. 
 
-    .. Warning:: 
-       When removing an item or deleting an entire train, the items.notforloan does not go back automatically to the Available status. 
-    
-    .. Note:: 
-       You can also print slips in batch by checking the box on the left of the wanted items, then click on 'Print slips' at the top of the items table.
+-  Print slip: When enabled in the processings' default settings, the 'Print slip' button appears in the actions. 
+If the default 'Train item slip' notice (notice code PRES_TRAIN_ITEM) is used, the generated slip will contain
+all of the item's information displayed in the table.
 
-Following the train workflow, once all the items were added and edited. You will need to close the train. Click on the 'Close' button on the top of the page.
-The information of the train will add a 'Closed on' information in date format. From this moment, it becomes impossible to add next items to the train.
+   .. Tip:: 
+      
+      You can print slips in batch. Check the box on the left of the items, then click on 'Print slips'
+      at the top of the items table.
 
-The next step is sending physically the train to the bookbinder, and to keep track of this information in Koha, at the exact same space the 'Close' button was, you will find a 'Send' button. 
-It will change the status of the train to Sent and add an 'Sent on' information in date format.
+Once all the items have been added and edited, you will need to close the train.
+Click on the 'Close' button on the top of the page. This adds a 'Closed on' date to the train details.
 
-Finally, when the train is physically returned to the library, you can click on the 'Receive' button which adds a 'Received on' information in date format. 
+When a train has been closed, no new items can be added to it.
+
+The next step is to physically send the train to the bookbinder. To keep track of this information in Koha,
+click the 'Send' button where the 'Close' button used to be. 
+It will update the status of the train to Sent and add a 'Sent on' date to the train details.
+
+Finally, when the train is physically returned to the library, click on the 'Receive' button.
+This adds a 'Received on' date to the train details. 
 
 |receivedtrain|
 
-From this moment on, let us say the results were not as good as expected, you can move any item in another created preservation train. 
-It will keep the preservation data from the previous train, which will be also editable. 
+Occasionally items arriving from the bookbinder have defects and need to be sent back.
 
+You can move any items from your received train to another open train: use the 'Copy' button
+in the Actions column and select the next train for this item to be sent on. Doing this
+will keep the preservation data from the first train, though you can edit it.
 
-    .. Note:: 
-       If the preservation train possesses items with diverse processings, the table won't show as it different tables with different columns cannot coexist together in a unique view.
-       In this case, instead of the table will appear a raw item list with all its concording processing data. 
-       |eclectictrain|
+   .. Note:: 
+      
+      If the preservation train contains items with different processings, the items table won't
+      display. This is because each item would require a different table with different columns; they
+      cannot coexist together in a unique view.
+      
+      In this case, the table will instead appear as a raw list of items with their processing data.
+      
+      |eclectictrain|
 
-Add items
+.. _add-items-train-label:
+
+Add items to the train
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To add an item to the train, click on the 'Add items' button on the top of the page, inside a preservation train.
