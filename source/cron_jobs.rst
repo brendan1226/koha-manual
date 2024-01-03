@@ -1595,7 +1595,8 @@ batch deletion tool for items, suitable for running in a cron job.
        -  The following argument must be a syntactically valid SQL statement
           which is part of the WHERE clause querying the items table.
 
-       -  Repeatable. These are joined by AND.
+       -  Repeatable. If there are multiple :code:`--where` parameters, they
+          will be joined by AND.
 
     -  :code:`--commit`
 
@@ -1607,7 +1608,7 @@ batch deletion tool for items, suitable for running in a cron job.
 
      delete_items.pl --where "items.withdrawn != 0" --where "items.withdrawn_on < $(date --date="13 month ago" --rfc-3339=date)" --commit
 
-    This will delete items where the withdrawn status is not zero and where the
+    This will delete items where the withdrawn status is not zero AND where the
     withdrawn date is older than 13 months ago.
 
     ::
@@ -1615,7 +1616,7 @@ batch deletion tool for items, suitable for running in a cron job.
      delete_items.pl --where "itemlost >= '1'" --where "itemlost <='4'" --where "itemlost_on < '2014-04-28'" --commit
 
    This will delete items where the lost status is between 1 and 4 (inclusively)
-   and that were lost before 2014-04-28.
+   AND that were lost before 2014-04-28.
 
 .. _cron-check-url-quick-label:
 
