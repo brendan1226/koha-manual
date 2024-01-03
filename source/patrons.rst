@@ -436,6 +436,10 @@ Patrons in Koha can be edited using one of many edit buttons.
 
 Edit the patron's file and click 'Save'.
 
+.. Warning::
+
+   Note that changing *your own* username will log you out of Koha.
+
 .. _patron-password-label:
 
 Modifying patron passwords
