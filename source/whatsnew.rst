@@ -211,7 +211,7 @@ list.
 New options for command line tools
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The :ref:`runereport.pl <cron-runreport-label>` script has two new parameters:
+The :ref:`runreport.pl <cron-runreport-label>` script has two new parameters:
 
 -  :code:`--send_empty` adds the option to send the email even if the report
    returns no results
