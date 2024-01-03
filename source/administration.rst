@@ -166,6 +166,32 @@ To add a new library:
       :ref:`'Libraries' page on the OPAC <opaclibrariespage-label>`, as well as
       as a limit option in the OPAC advanced search.
 
+   -  UserJS: use this field to add custom JavaScript to the OPAC of this
+      library (when patrons are logged in, or if there is a
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+
+      .. Admonition:: Version
+
+         This feature was added in Koha version 23.11.
+
+      .. Note::
+
+         General modifications applicable to all libraries can be put in the
+         :ref:`OPACUserJS <opacuserjs-label>` system preference.
+
+   -  UserCSS: use this field to add custom CSS to the OPAC of this
+      library (when patrons are logged in, or if there is a
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+
+      .. Admonition:: Version
+
+         This feature was added in Koha version 23.11.
+
+      .. Note::
+
+         General modifications applicable to all libraries can be put in the
+         :ref:`OPACUserCSS <opacusercss-label>` system preference.
+
 .. _editing/deleting-a-library-label:
 
 Editing/deleting a library
@@ -1151,7 +1177,16 @@ is likely to use or that are used by the system.
 
 -  RELTERMS
 
-   -  French terms of relations
+   -  List of relator codes and terms
+
+   -  This list is based on the Library of Congress'
+      `MARC21 code list for relators <https://www.loc.gov/marc/relators/>`_
+
+   -  It can be linked to a subfield in a
+      :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`
+      in order to create a dropdown menu for cataloguers to choose from instead
+      of typing the relator code. In MARC21, relator codes are usually in
+      subfield $4.
 
 -  REPORT\_GROUP
 
@@ -2883,13 +2918,13 @@ Do this for every library that offers curbside pickup.
 
 .. _patron-restriction-types-label:
 
-Patron restrictions
+Patron restriction types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you are using patron restrictions, you can manage the restriction
+If you are using patron restriction types, you can manage the restriction
 types available from here.
 
-Patron restrictions are enabled by the
+Patron restriction types are enabled by the
 :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>` system preference.
 
 .. Note::
@@ -2898,7 +2933,7 @@ Patron restrictions are enabled by the
    this page.
 
 -  *Get there:* More > Administration > Patrons and circulation > Patron
-   restrictions
+   restriction types
 
 |patronrestrictiontypes|
 
@@ -2907,7 +2942,7 @@ Patron restrictions are enabled by the
 Adding a restriction type
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To add a new restriction type, click the 'New restriction' button at the 
+To add a new restriction type, click the 'New restriction type' button at the 
 top of the page.
 
 |newrestriction|
@@ -2915,13 +2950,20 @@ top of the page.
 -  Code: enter a code for the restriction. Codes are limited to 50 characters
    and should not contain spaces, diacritics, or special characters.
 
--  Name: enter the name for the restriction. The name will be the one displayed
+-  Label: enter the label for the restriction. The label will be the one displayed
    throughout Koha.
 
-Once you click 'Save', your restriction will be saved and will be listed in
+-  Lift after payment: if set to 'Yes', restrictions using this type will be 
+   automatically lifted after payments equal to or exceeding the amount defined in 
+   'Fee Limit'.
+
+-  Fee Limit: enter the amount that must be paid in order to lift a restriction
+   of this type. This field is only used if 'Lift after payment' is set to 'Yes'.
+ 
+Once you click 'Save', your restriction type will be saved and will be listed in
 the table of restriction types.
 
-|patronrestrictiontypes|
+|patronrestrictiontypesafternew|
 
 Locally created restriction types can be set to set as the default restriction
 type to use when manually adding a restriction to a patron account. This can be
@@ -6378,48 +6420,63 @@ libraries (in the Americas):
 
 .. _add-a-sru-target-label:
 
-Add a SRU target
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding an SRU target
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 -  From the main Z39.50/SRU page, click 'New SRU server'
 
-   |image234|
+   |newsru|
 
-   -  'Server name' should be populated with a name that will help you
-      identify the source (such as the library name).
+   -  Server name: enter a name that will help you identify the source (such as
+      the library name).
 
-   -  'Hostname' will be the address to the Z39.50 target.
+   -  Hostname: enter the address (URL) to the SRU target.
 
-   -  'Port' tells Koha what port to listen on to get results from this
-      target.
+   -  Port: enter which port to listen on to get results from this target.
 
-   -  'Userid' and 'Password' are only required for servers that are
-      password protected.
+   -  Database: enter the name of the database.
 
-   -  Check the 'Preselected' box if you want this target to always be
+   -  Userid: some servers might be password protected. If that is the case for
+      the server you are trying to add, enter your user ID for that source.
+
+   -  Password: if the server is password protected, enter your password for
+      that source.
+
+   -  Preselected: check this box if you want this target to always be
       selected by default.
 
-   -  'Rank' lets you enter where in the list you'd like this target to
-      appear.
+   -  Rank: enter a number representing where in the list you'd like this target
+      to appear. 0 is the top position, then 1, 2, etc.
 
-      -  If this is left blank the targets will be in alphabetical
-         order.
+      -  If this is left blank the targets will be in alphabetical order.
 
-   -  'Syntax' is the MARC flavor you use.
+   -  Syntax: choose the MARC flavor used by this target.
 
-   -  'Encoding' tells the system how to read special characters.
+   -  Encoding: choose the character encoding used by this target.
 
-   -  'Timeout' is helpful for targets that take a long while. You can
-      set the timeout so that it doesn't keep trying the target if
-      results aren't found in a reasonable amount of time.
+      .. Note::
 
-   -  'Additional SRU options' is where you can enter additional options
-      of the external server here, like sru\_version=1.1 or
-      schema=marc21, etc. Note that these options are server dependent.
+         If you notice special characters don't appear correctly when you
+         import records through Z39.50, it means the encoding is wrong. Change
+         it to another and try importing again.
 
-   -  'SRU Search field mapping' lets you add or update the mapping from
+   -  Timeout: enter a number of seconds after which to stop trying to search
+      the target if results aren't found in a reasonable amount of time. It is
+      helpful for targets that take a long while.
+
+   -  Record type: choose if this is a bibliographic or an authority target.
+
+   -  Additional SRU options: enter additional options of the external server
+      here, like :code:`sru\_version=1.1` or :code:`schema=marc21`, etc. Note
+      that these options are server dependent.
+
+   -  SRU Search field mapping: click 'Modify' to add or update the mapping from
       the available fields on the Koha search form to the specific
       server dependent index names.
+
+      |srumappingbiblios|
+
+      |srumappingauthorities|
 
       -  To further refine your searches, you could add the following
          index names to the SRU search field mappings. To do this, edit
@@ -6443,23 +6500,27 @@ Add a SRU target
 
          Table: SRU mapping
 
-   -  'XSLT file(s)' lets enter one or more (comma-separated) XSLT file
-      names that you want to apply on the search results.
+   -  XSLT file(s) for transforming results: enter one or more (comma-separated)
+      XSLT file names that you want to apply on the search results.
 
       -  When retrieving records from external targets you may wish to
          automate some changes to those records. XSLT's allow you to do
          this. Koha ships with some sample XSLT files in the
          /koha-tmpl/intranet-tmpl/prog/en/xslt/ directory ready for use:
 
-         -  Del952.xsl: Remove items (MARC21/NORMARC)
+         -  Del952.xsl: Remove Koha items (field 952) (MARC21)
 
-         -  Del995.xsl: Remove items (UNIMARC)
+         -  Del995.xsl: Remove Koha items (field 995) (UNIMARC)
 
-         -  Del9LinksExcept952.xsl: Remove $9 links. Skip item fields
-            (MARC21/NORMARC)
+         -  Del9LinksExcept952.xsl: Remove links to authorities in
+            bibliographic records ($9), except in the case of 952$9 (itemnumber)
+            (MARC21)
 
-         -  Del9LinksExcept995.xsl: Remove $9 links. Skip item fields
+         -  Del9LinksExcept995.xsl: Remove links to authorities in
+            bibliographic records ($9), except in the case of 995$9 (itemnumber)
             (UNIMARC)
+
+-  Click 'Save'.
 
 .. _smtp-servers-label:
 

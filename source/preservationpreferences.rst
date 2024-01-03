@@ -3,50 +3,79 @@
 .. _preservation-system-preferences-label:
 
 Preservation
-===============================================================================
+-------------------------------------------------------------------------------
 
-The preservation managment tab in Koha will give you settings to enable and configure the module for the first time. 
+.. Admonition:: Version
 
--  Get there: More > Administration > Global System Preferences > Preservation
+   This set of system preferences was introduced in version 23.11 of Koha.
+
+The preservation management tab in Koha will give you settings to enable and configure the module for the first time. 
+
+-  *Get there:* More > Administration > System Preferences > Preservation
 
 .. _preservation-interface-label: 
 
 Interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _preservation-preservationmodule-label:
+.. _preservationmodule-syspref-label:
 
 PreservationModule
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Disable 
+Asks: \_\_\_ the preservation module
 
-Values: 
-- Disable
-- Enable
+Values:
 
-Description: 
-- This preference controls whether the staff can use the preservation module. 
-- This is the main switch for the preservation module functionality.
+-  Disable
 
+-  Enable
 
-.. _preservation-notforloandefaulttrainin-label:
+Default: Disable
+
+Description:
+
+-  This preference controls whether or not staff can use the preservation module.
+
+-  This is the main switch for the preservation module.
+
+.. _preservationnotforloandefaulttrainin-label:
 
 PreservationNotForLoanDefaultTrainIn
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: for a NOT_LOAN authorized value. If left empty, the items.notforloan won't be updated when moving to a preservation train.
+Asks: Use the NOT_LOAN authorized value \_\_\_ to apply to items added to a train
 
-Description: 
-This preference allows libraries to choose the default notforloan the item will be updated to when an item comes from the preservation waitinglist to a preservation train.
+Description:
+
+-  This preference allows libraries to choose the default 'Not for loan' status applied to an item
+   when it moves from the preservation waiting list to a preservation train.
+
+-  The authorized value (not its description) from the NOT_LOAN :ref:`authorized values <authorized-values-label>`
+   category, should be entered here; e.g., :code:`5`.
+
+-  If left empty, the item's 'Not for loan' status will not be updated when it moves to a preservation train.
+
+-  This system preference corresponds to the :ref:`Preservation module setting<preservation-workflow-statuses>`
+   'Default status for item added to train'. Updating one will update the other. 
 
 
-.. _preservation-notforloanwaitinglistin-label:
+.. _preservationnotforloanwaitinglistin-label:
 
 PreservationNotForLoanWaitingListIn
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: for a NOT_LOAN authorized value. If left empty, the items.notforloan won't be updated when added to the preservation module.
+Asks: Use the NOT_LOAN authorized value \_\_\_ to apply to items added to the waiting list
 
 Description: 
-This preference allows libraries to choose the default notforloan the item will be updated to when an item is added to the preservation module.
+
+-  This preference allows libraries to choose the default  'Not for loan' status applied to an item
+   when it is added in the preservation module.
+
+-  The authorized value (not its description) from the NOT_LOAN :ref:`authorized values <authorized-values-label>`
+   category, should be entered here; e.g., :code:`-2`.
+
+-  If left empty, the item's 'Not for loan' status will not be updated when it is added to the preservation waiting list.
+
+-  This system preference corresponds to the :ref:`Preservation module setting<preservation-workflow-statuses>`
+   'Status for item added to waiting list'. Updating one will update the other. 

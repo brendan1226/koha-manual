@@ -144,7 +144,8 @@ html_theme = 'sphinx_rtd_theme'
 html_theme_options = {
 
     'prev_next_buttons_location': 'both',
-    'style_nav_header_background': '#4a9b32'
+    'style_nav_header_background': '#4a9b32',
+    'navigation_depth': '-1',
 
 }
 

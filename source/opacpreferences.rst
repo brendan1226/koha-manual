@@ -5,7 +5,7 @@
 OPAC
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > OPAC
+*Get there:* More > Administration > System preferences > OPAC
 
 .. _advanced-search-options-label:
 
@@ -811,24 +811,10 @@ Description:
 .. _opacmaintenance-label:
 
 OpacMaintenance
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't show
-
-Asks: \_\_\_ a warning that the OPAC is under maintenance, instead of
-the OPAC itself.
-
-    **Note**
-
-    this shows the same warning as when the database needs to be
-    upgraded, but unconditionally.
-
-Description:
-
--  This system preference allows the system administrator to turn off the OPAC
-   during maintenance and display a message to users. When this
-   preference is switched to "Show" the OPAC is not usable. The text of
-   this message is not editable at this time.
+Asks: \_\_\_ a warning that the OPAC is under maintenance, instead of the OPAC
+itself.
 
 Values:
 
@@ -836,17 +822,34 @@ Values:
 
 -  Show
 
-   -  When this preference is set to show the maintenance message the
-      ability to search the OPAC is disabled and a message appears. The
-      default message can be altered by using the
-      :ref:`OpacMaintenanceNotice <OpacMaintenanceNotice-label>` preference.
+Default: Don't show
 
-      |image76|
+Description:
+
+-  This system preference allows the system administrator to turn off the OPAC
+   during maintenance and display a message to users. When this
+   preference is switched to "Show" the OPAC is not usable.
+
+   |opacmaintenance|
+
+.. Note::
+
+   This is the same warning as when the database needs to be upgraded, but
+   unconditionally.
+
+-  The default message can be replaced by a custom one, using the
+   OpacMaintenanceNotice display location in the
+   :ref:`HTML customizations tool <html-customizations-label>`.
 
 .. _opacmaintenancenotice-label:
 
 OpacMaintenanceNotice
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
 
 Asks: Show the following HTML when OpacMaintenance is enabled
 
@@ -1157,6 +1160,11 @@ Description:
 
 OPACResultsSidebar
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
 
 Asks: Include the following HTML under the facets in OPAC search results
 
@@ -1474,6 +1482,11 @@ Description:
    :ref:`opaclayoutstylesheet <opaclayoutstylesheet-label>` this preference will
    embed the CSS directly on your OPAC pages.
 
+.. Note::
+
+   Custom CSS can also be added to the OPAC at the library-level, using the
+   'UserCSS' field in the :ref:`library form <adding-a-library-label>`.
+
 .. _opacuserjs-label:
 
 OPACUserJS
@@ -1496,6 +1509,11 @@ Description:
    prompts, for example. Sample JQuery scripts used by Koha libraries
    can be found on the wiki:
    http://wiki.koha-community.org/wiki/JQuery_Library.
+
+.. Note::
+
+   Custom JavaScript can also be added to the OPAC at the library-level, using
+   the 'UserJS' field in the :ref:`library form <adding-a-library-label>`.
 
 .. _opacusersummary-label:
 
@@ -3273,6 +3291,11 @@ Description:
 PatronSelfRegistrationAdditionalInstructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
+
 Asks: Display the following additional instructions for patrons who self
 register via the OPAC ( HTML is allowed ):
 
@@ -3413,19 +3436,21 @@ PatronSelfRegistrationEmailMustBeUnique
 Asks: \_\_\_ patron's email (borrowers.email) as unique on self registering.
 An email won't be accepted if it already exists in the database.
 
-Default: Do not consider
-
 Values:
 
--  Do not consider
+-  Don't consider
 
 -  Consider
 
+Default: Don't consider
+
 Description:
 
--  If enabled, this system preference will prevent user from creating several 
-   accounts with the same email address.
+-  If "Consider" is selected, this system preference will prevent the user from creating several 
+   accounts with the same email address. An error message will appear at the top of the self-registration page.
 
+|emailmustbeunique|
+   
 .. _patronselfregistrationexpiretemporaryaccountsdelay-label:
 
 PatronSelfRegistrationExpireTemporaryAccountsDelay

@@ -5,7 +5,7 @@
 Serials
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Serials
+*Get there:* More > Administration > System preferences > Serials
 
 .. _makepreviousserialavailable-label:
 
@@ -205,6 +205,30 @@ Description:
    This preference can be used to ensure each person who needs to see a
    serial when it arrives at the library will get it. Learn more in the
    :ref:`routing list <create-a-routing-list-label>` section of this manual.
+
+.. _serialssearchresultslimit-label:
+
+SerialsSearchResultsLimit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 23.11
+
+Asks: Show only the \_\_\_ first serials when performing an advanced serials
+search.
+
+Default: empty
+
+Description:
+
+-  This system preference can be used to limit the number of results shown in
+   a serials search.
+
+-  In systems with a lot of subscriptions, loading all the results can take a
+   lot of resources.
+
+-  An empty value will show all the results (no limit).
 
 .. _staffserialissuedisplaycount-label:
 

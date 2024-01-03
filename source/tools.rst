@@ -70,137 +70,246 @@ Once you have all of the patrons you would like to add you can click the
         :ref:`'Table settings'<column-settings-label>` section of the 
         Administration module (table id: patron-list-table).
 
+To delete a list, click the 'Actions' button and choose the 'Delete list' option.
+
+|deletepatronlist|
+
+To delete multiple lists at once, select the lists and click the 'Delete
+selected lists' button at the top of the table.
+
+.. Admonition:: Version
+
+   The option to delete multiple lists at once was added in Koha version 23.11.
+
 .. _patron-clubs-label:
 
 Patron clubs
-~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Tools > Patrons and circulation > Patron clubs
 
 Patron clubs create clubs in which patrons may be enrolled. It is
 useful for tracking summer reading programs, book clubs and other such clubs.
 
-    **Important**
+.. Important::
 
-    Staff will need the :ref:`clubs permissions <patron-permissions-defined-label>`
-    to edit clubs, templates and enroll patrons. To learn how to set patron
-    permissions, go to the :ref:`patron permissions section <setting-patron-permissions-label>`
-    of this manual.
+   Staff will need the :ref:`clubs permissions <patron-permissions-defined-label>`
+   to edit clubs, templates and enroll patrons. To learn how to set patron
+   permissions, go to the :ref:`patron permissions section <setting-patron-permissions-label>`
+   of this manual.
+
+.. _new-club-template-label:
 
 Creating a new club template
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Click on the 'New club template' button. Here you can add fields that can be
-filled out at the time a new club is created based on the template, or a new
-enrollment is created for a given club based on the template.
+A club template is a template that will be used to create clubs. You can add
+fields that can be filled out at the time a new club is created based on the
+template, or a new enrollment is created for a given club based on the template.
 
-|image1364|
+To create a new club template:
 
-The name is required. This could be something like 'Adult book club', 'Children’s
-book club' or 'Summer reading program'. Remember these templates will be starting
-point for each club you create.
+-  Click on the 'New club template' button. 
 
-The description can be any additional information.
+   |newclubtemplate|
 
-Allow public enrollment: if this box is checked it will allow patrons to enroll
-in a club based on this template from the OPAC.
+-  Fill out the form:
 
-Require valid email address: if this box is checked only patrons
-with a valid email address can enroll. So they will need a email address
-to enroll.
+   -  Name (required): enter a name for the club template. This could be
+      something like 'Adult book club', 'Children’s book club' or 'Summer
+      reading program'. Remember, these templates will be the starting point for
+      each club you create.
 
-The library drop down gives you the flexibility to let staff from specific
-branches create clubs with this template. If you let it set to blank, staff
-from any branch will be able to create a new club using this template.
+   -  Description: enter any additional information.
 
-Club fields: these fields will be used when creating a club based on this
-template. For example, this can be the name of the club, the name of the animator, the theme, etc.
+   -  Allow public enrollment: if this box is checked, it will allow patrons
+      to enroll in a club based on this template from the OPAC.
 
-|image1365|
+   -  Require valid email address: if this box is checked, only patrons
+      with a valid email address can enroll. So they will need a email address
+      to enroll.
 
-  'Name' is the label of the field
+   -  Library: choose a library to limit the use of this template to staff from
+      a specific library. If you leave it blank, staff from any library will be
+      able to create a new club using this template.
 
-  'Description' is additional information about this field.
+.. _new-club-template-club-fields-label:
 
-  You can connect authorized values here.
+   -  Club fields: these fields will be used when creating a club based on this
+      template. For example, this can be the name of the club, the name of the
+      animator, the theme, etc. To add a club field, click on 'Add new field'.
 
-Enrollment fields: you can add any additional fields you want to have filled
-out by your patrons when they enroll in a club base on this template.
+      |newclubtemplate-clubfields|
 
-|image1366|
+      -  Name: enter the text that will be used as the label of the field.
 
-  'Name' is the label of the field
+      -  Description: enter any additional information about this field.
 
-  'Description' is additional information about this field.
+      -  Authorized value category: if you want the field to be a dropdown menu,
+         choose an authorized value category here. If this is left blank, the
+         field will be a simple text field.
 
-  You can connect authorized values here.
+.. _new-club-template-enrollment-fields-label:
+
+   -  Enrollment fields: you can add any additional fields you want patrons to
+      fill when :ref:`they enroll in a club <enroll-club-opac-label>` based on
+      this template. To add an enrollment field, click on 'Add new field'.
+
+      |newclubtemplate-enrollmentfields|
+
+      -  Name: enter the text that will be used as the label of the field.
+
+      -  Description: enter any additional information about this field.
+
+      -  Authorized value category: if you want the field to be a dropdown menu,
+         choose an authorized value category here. If this is left blank, the
+         field will be a simple text field.
+
+-  Click 'Save'.
+
+.. _new-club-label:
 
 Creating a new club based on a template
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Click on the 'New club' dropdown menu and select the template you want to use.
-Here you can add information about a new club using a template you created.
+Once the templates are created, you can create actual clubs.
 
-|image1367|
+-  Click on the 'New club' dropdown menu and select the template you want to use.
 
-The name is required, this will be the name of the specific club using the
-template you created. For example, 'Summer 2018 reading club'.
+   |newclub|
 
-The description can be any additional information.
+-  Fill out the form with the club information:
 
-Start and End date will depict when this club runs, the entire duration
-of the club. Once the club expires, enrollment will not be possible.
+   -  Name (required): enter the name of the specific club you are creating.
+      This is the name the staff and the patrons will see when enrolling. For
+      example, 'Summer 2018 reading club'.
 
-The library drop down gives you the flexibility to enroll patrons from specific
-branches. If you let it set to blank, patrons from any branch will be able to enroll.
+   -  Description: enter any additional information about the club.
+
+   -  Start date: choose the start date of the enrollment period. Staff and
+      patrons will not be able to enroll in the club before the start date.
+
+   -  End date: choose the end date of the enrollment period. Once the club
+      expires, enrollment will not be possible.
+
+   -  Library: if this club is limited to a specific library, choose it here.
+      Only patrons from this specific library will be able to enroll. If you
+      leave it blank, patrons from any library will be able to enroll.
+
+   -  If there were
+      :ref:`'Club fields' in the template <new-club-template-club-fields-label>`,
+      they will appear at the bottom of the form.
+
+-  Click 'Save'.
+
+.. _enroll-club-staff-label:
 
 Enrolling a patron in a club from the staff interface
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To enroll a patron in a club from the staff client, go to the patron's account.
+To enroll a patron in a club from the staff interface:
 
-On the 'Details' page or the 'Check out' page, click on the 'Clubs' tab. All
-ongoing clubs will be displayed in this tab.
+-  Go to the patron's account.
 
-|image1368|
+-  On the 'Details' page or the 'Check out' page, click on the
+   :ref:`'Clubs' tab <clubs-tab-label>`. All ongoing clubs will be displayed in
+   this tab.
 
-Click on the 'Enroll' button and fill in the fields.
+   |clubstab|
 
-You can also cancel enrollment by clicking on the cancel enrollment.
+-  Click on the 'Enroll' button.
+
+-  If there were any
+   :ref:`'Enrollment fields' <new-club-template-enrollment-fields-label>`
+   in the club template, they will appear here.
+
+-  Click 'Finish enrollment'.
+
+You can also modify an enrollment by clicking the 'Modify enrollment' button,
+or cancel an enrollment by clicking on the 'Cancel enrollment' button.
+
+.. _enroll-club-opac-label:
 
 Enrolling a patron in a club from the OPAC
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If you allow public enrollment, the club will be visible on the OPAC.
 
-Patrons have to sign into their account. In the 'Your summary' section, they
-will be able to click on the 'Clubs' tab and enroll.
+-  Patrons have to sign into their account.
 
-|image1369|
+-  In the :ref:`'Your summary' section <your-summary-label>`, they will be able
+   to click on the 'Clubs' tab and click the 'Enroll' button to enroll.
+
+   |opacclubstab|
+
+-  If there were any
+   :ref:`'Enrollment fields' <new-club-template-enrollment-fields-label>`
+   in the club template, they will appear here.
+
+-  They can then click 'Finish enrollment'.
+
+Patron can also cancel their enrollment to a club by clicking the 'Cancel
+enrollment' button.
 
 Viewing enrollments
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can monitor the enrollments in each club by going to the 'Patron clubs' tool page
-and choosing 'Enrollment' from the 'Actions' button.
+You can monitor the enrollments in each club by going to the 'Patron clubs' tool
+page and choosing 'Enrollment' from the 'Actions' button next to the club.
 
-|image1370|
+|clubenrollments|
+
+On this page, you will see the patrons enrolled in this club, as well as their
+answers to the enrollment fields.
+
+|clubenrollmentslist|
+
+.. Admonition:: Version
+
+   The values of the club enrollment fields are visible on this page from Koha
+   version 23.11.
+
+   In prior versions, you need to
+   :ref:`create an SQL report <report-from-sql-label>` to get the values.
+   `See this example in the Koha SQL reports library <https://wiki.koha-community.org/wiki/SQL_Reports_Patrons#Enrollment_Questions_Answers_for_All_Patrons_in_Club>`_.
 
 Placing a hold for a patron club
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can place holds for a patron club - holds are placed for club members in a random order.
+You can place holds for a patron club. Holds are placed for club members in a
+random order.
 
-To place a hold for a patron club:
+To place a hold for a patron club from the clubs page:
 
-1. Go to the patron clubs tool ('Home > Tools > Patron clubs').
-2. Click the 'Actions' button for the club and select 'Search to hold'.
-3. Search for a title and select a record.
-4. Select 'Place hold for [CLUBNAME]' from either the action links for the record, or from the 'Place hold' action in the menu bar.
-5. The place holds page is displayed and lists the club members.
-6. Click the 'Place hold' button.
+-  Go to the patron clubs tool ('Home > Tools > Patron clubs').
 
-Result: Holds are placed for all club members.
+-  Click the 'Actions' button for the club and select 'Search to hold'.
+
+   |clubsearchtohold|
+
+-  Search for a title and select a record.
+
+-  Select 'Place hold for [CLUBNAME]' from either the action links for the record, 
+
+   |placeholdforclub|
+
+   or from the 'Place hold' action in the menu bar.
+
+   |placeholdoptionsclub|
+
+The place holds page is displayed and lists the club members.
+
+|holdclub|
+
+-  Click the 'Place hold' button.
+
+Holds are placed for all club members at once, in a random priority order.
+
+You can also place a hold for a patron club from the bibliographic record. When
+:ref:`placing the hold <placing-holds-in-staff-client-label>`, click on the
+'Clubs' tab and search for the club's name. Then click the place hold button.
+
+|placeclubhold|
 
 .. _comments-label:
 
@@ -366,7 +475,7 @@ All notices and circulation receipts (or slips) generated by Koha can be
 customized using the Notices & slips tool. The system comes with several
 predefined templates that will appear when you first visit this tool.
 
-|image258|
+|notices|
 
      **Note**
 
@@ -391,118 +500,197 @@ wiki page for more information on formatting these notices.
 .. _adding-notices-and-slips-label:
 
 Adding notices and slips
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To add a new notice or slip
 
 -  Click 'New notice'
 
-   |image259|
+   |newnotice|
 
--  Choose which library this notice or slip is for
+-  Choose the type of notice, or module this notice is related to
 
-   -  **Important**
+   -  Acquisition: notice to be used in the :ref:`acquisitions module <acquisitions-label>`
 
-          Not all notices can be branch specific for more information
-          review the `Customising notices and slips <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
-          wiki page.
+   -  Catalog: notice to be used in the catalog
 
--  Choose the module this notice is related to
+   -  Circulation: notice or slip to be used for circulation (such as overdue
+      notices)
 
--  The Code is limited to 20 characters
+   -  Claim acquisition: notice to be used when
+      :ref:`claiming late orders <claims-and-late-orders-label>` in the
+      :ref:`acquisitions module <acquisitions-label>`
 
--  Use the name field to expand on your Code
+   -  Claim serial issue: notice to be used when
+      :ref:`claiming late serial issues <claim-late-serials-label>` in the
+      :ref:`serials module <serials-label>`
 
-   -  **Note**
+   -  Holds: notice or slip to be used in the
+      :ref:`holds<holds-circulation-label>` process
 
-          With overdue notices, be sure to put your branch name in the
-          description as well so that it will be visible when setting up
-          your :ref:`triggers <overdue-notice/status-triggers-label>`.
+   -  Interlibrary loans: notice to be used in the
+      :ref:`ILL request process <ill-requests-label>`
 
--  Next you can customize the notice for every possible delivery method
+   -  Order acquisition: notice to be used when
+      :ref:`ordering acquisitions <ordering-closing-basket-label>`
 
-   -  Every notice should have an Email template set for it
+   -  Patrons: notice or slip to be used in :ref:`patron accounts <patrons-label>`
 
-      |image1220|
+   -  Patrons (custom slip): slip to be used in
+      :ref:`patron accounts <patrons-label>`
+
+      .. Admonition:: Version
+
+         This type of notice was added in Koha version 23.11.
+
+   -  Preservation: notice or slip to be used in the
+      :ref:`preservation process <preservation-label>`
+
+      .. Admonition:: Version
+
+         This type of notice was added in Koha version 23.11.
+
+   -  Serials (new issue): notice to be used to notify patrons of the arrival
+      of a new serial issue
+
+   -  Suggestions: notice to be used in the
+      :ref:`purchase suggestion process <managing-purchase-suggestions-label>`
+
+   -  Point of sale: notice or slip to be used in the
+      :ref:`point of sale module <point-of-sale-label>`
+
+   -  Reports: notice to format :ref:`custom report results <custom-reports-label>`
+
+      .. Admonition:: Version
+
+         This type of notice was added in Koha version 23.11.
+
+   |newnoticeform|
+
+-  Fill out the notice information
+
+   -  Library: choose which library this notice or slip is for.
+
+      .. Important::
+
+         Not all notices can be library specific. For more information
+         review the `Customising notices and slips <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
+         wiki page.
+
+   -  Koha module: if you didn't choose the correct module or type of notice
+      previously, you can change it here.
+
+   -  Code: enter a unique alphanumeric code for this notice.
+
+      .. Important::
+
+         Note that codes are limited to 20 characters.
+
+   -  Name: enter a descriptive name for the notice.
+
+      .. Note::
+
+         For overdue notices, be sure to put your library name in the
+         description, so that it will be visible when setting up
+         your :ref:`triggers <overdue-notice/status-triggers-label>`.
+
+-  Next, you can customize the notice for every possible delivery method.
+
+   -  Every notice should have an email template set for it.
+
+      |newemail|
+
+   -  If the :ref:`PhoneNotification <phonenotification-label>` system preference
+      is enabled, you will have the option to add a phone template.
+
+      |newphone|
 
    -  If you're using the
       :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotification-label>`
-      service you can set up a Phone notification
+      service you can set up a notification specific to that service.
 
-      |image1221|
+      |newphoneitiva|
 
-   -  If you plan on printing this notice you can set the Print template
-      next
+   -  If you plan on printing this notice, you can set the print template
 
-      |image1222|
+      |newprint|
 
    -  If you have enabled SMS notices with the
-      :ref:`SMSSendDriver <smssenddriver-label>` preference you can set the text
-      for your SMS notices next
+      :ref:`SMSSendDriver <smssenddriver-label>` system preference, you can set
+      the text for your SMS notices
 
-      |image1223|
+      |newsms|
 
--  Each notice offers you the same options
+      .. Important::
 
-   -  If you plan on writing the notice or slip in HTML check the 'HTML
-      message' box, otherwise the content will be generated as plain
-      text
+         Text messages are limited to 1600 characters. Make sure to keep
+         messages short and avoid adding variables that could be very long
+         (such as the list of items due, for example).
 
-   -  Message subject is what will appear in the subject line of the
-      email
+-  Each notice offers the same options
 
-   -  In the message body feel free to type whatever message you feel is
+   -  HTML message: if you plan on writing the notice or slip in HTML check the
+      'HTML message' box, otherwise the content will be generated as plain text
+
+   -  Message subject: for emails, this is what will appear in the subject line
+      of the email
+
+   -  Message body: feel free to type whatever message you feel is
       best, use the fields on the left hand side to enter individualized
       data from the from database.
 
-      -  **Note**
+      You can also use Template toolkit syntax for more flexibility. See the
+      `Notices with Template Toolkit <https://wiki.koha-community.org/wiki/Notices_with_Template_Toolkit>`_
+      wiki page for more information.
 
-             Review the `Customising notices and slips <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
-             wiki page for more information.
+      .. Note::
 
-      -  **Important**
+         Review the `Customising notices and slips <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
+         wiki page for more information.
 
-             Overdue notices can use <<items.content>> tags by
-             themselves, or use <item></item> to span all of the tags.
-             Learn more about the :ref:`Overdue notice
-             markup <overdue-notice-markup-label>`
+      .. Important::
 
-             -  On overdue notices make sure to use <<items.content>>
-                tags to print out the data related to all items that are
-                overdue.
+         Overdue notices can use :code:`<<items.content>>` tags by
+         themselves, or use :code:`<item></item>` to span all of the tags.
+         Learn more about the :ref:`Overdue notice markup <overdue-notice-markup-label>`.
 
-             -  The other option, only for overdue notices, is to use
-                the <item></item> tags to span the line so that it will
-                print out multiple lines. One example for the
-                <item></item> tag option is:
+         -  On overdue notices make sure to use :code:`<<items.content>>`
+            tags to print out the data related to all items that are
+            overdue.
 
-                <item>"<<biblio.title>>" by <<biblio.author>>,
-                <<items.itemcallnumber>>, Barcode: <<items.barcode>> ,
-                Checkout date: <<issues.issuedate>>, Due date:
-                <<issues.date\_due>> Fine: <<items.fine>> </item>
+         -  The other option, only for overdue notices, is to use
+            the :code:`<item></item>` tags to span the line so that it will
+            print out multiple lines. One example for the
+            :code:`<item></item>` tag option is::
 
-      -  **Important**
+              <item>"<<biblio.title>>" by <<biblio.author>>,
+              <<items.itemcallnumber>>, Barcode: <<items.barcode>> ,
+              Checkout date: <<issues.issuedate>>, Due date:
+              <<issues.date\_due>> Fine: <<items.fine>> </item>
 
-             Only the overdue notices take advantage of the
-             <item></item> tags, all other notices referencing items
-             need to use <<items.content>>
+      .. Important::
 
-      -  **Note**
+         Only the overdue notices take advantage of the
+         :code:`<item></item>` tags, all other notices referencing items
+         need to use :code:`<<items.content>>`.
 
-             To add today's date you can use the <<today>> syntax
+      .. Tip::
 
-      -  **Note**
+         To add today's date you can use the :code:`<<today>>` tag.
 
-             If you don't want to print the patron's full name on your
-             slips or notice you can enter data in the Other name or
-             Initials field for each patron and use that value instead.
+      .. Tip::
 
-   -  The system preference :ref:`TranslateNotices <translatenotices-label>` will add tabs for each
-      installed language to the notices editor. The notice defined in the
-      'Default' tab will be used if there is no preferred language set
-      for a patron.
+         If you don't want to print the patron's full name on your
+         slips or notice you can enter data in the Other name or
+         Initials field for each patron and use that value instead.
 
-      |image1335|
+-  The system preference :ref:`TranslateNotices <translatenotices-label>` will
+   add tabs for each installed language to the notices editor. The notice
+   defined in the 'Default' tab will be used if there is no preferred language set
+   for a patron ('Preferred language for notices' field in the
+   :ref:`patron file <add-a-new-patron-label>`).
+
+   |notice_translation|
 
 .. _preview-notice-templates-label:
 
@@ -556,6 +744,16 @@ Which, assuming two items were overdue, would result in a notice like:
 
        "A Short History of Western Civilization" by Harrison, John B, 909.09821 H2451, Barcode: 08030003 Fine: 3.50
        "History of Western Civilization" by Hayes, Carlton Joseph Huntley, 909.09821 H3261 v.1, Barcode: 08030004 Fine: 3.50
+
+.. _copying-notices-and-slips:
+
+Copying notices and slips
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You can also copy an existing notice to another library by selecting the library
+you want to copy it to in the column "Copy notice" and then clicking on the "Copy" button.
+
+|copynotice|
 
 .. _existing-notices-and-slips-label:
 
@@ -2023,27 +2221,47 @@ Batch extend due dates
 
 -  *Get there:* More > Tools > Patrons and circulation > Batch extend due dates
 
-This tool allows you to update due dates in bulk, this can be useful if a library needs to close unexpectedly and cannot accept returns.
+.. Note::
+
+   Access to this tool requires the batch\_extend\_due\_dates
+   :ref:`permission <patron-permissions-defined-label>`.
+
+This tool allows you to update due dates in bulk, this can be useful if a
+library needs to close unexpectedly and cannot accept returns.
 
 |batchextendselection|
 
--  You can filter the selection of checkouts based on patron category, library or a combination of both.  You can select multiple options in the dropdown lists if needed.
+-  You can filter the selection of checkouts based on patron category, item
+   types, library or a combination.
 
--  Next, specify a date range for the current due date of the materials on loan.  For example, you may want to extend the due dates for recent checkouts but exclude long overdue loans.
+   .. Tip::
 
--  Choose to extend the due dates either to a new hard due date or by a number of days.  Using the number of days option can prevent large numbers of loans being due on the same date.
+      If needed, you can select multiple options in the dropdown lists by
+      holding the CTRL key while selecting the options.
+
+   .. Admonition:: Version
+
+      The option to filter by item type is available from Koha version 23.11.
+
+-  Next, specify a date range for the current due date of the materials on loan.
+   For example, you may want to extend the due dates for recent checkouts but
+   exclude long overdue loans.
+
+-  Choose to extend the due dates either to a new hard due date or by a number
+   of days. Using the number of days option can prevent large numbers of loans
+   being due on the same date.
 
 -  You can choose whether to preview the results of your selections.
 
-|batchextendpreview|
+   |batchextendpreview|
 
--  If you preview the results you will see a table which shows you the current due date and the new due date so that you can check your selections.  You can untick checkouts if they are incorrect or go back and change your selection.
+   -  If you preview the results, you will see a table which shows you the
+      current due date and the new due date so that you can check your
+      selections. You can untick checkouts if they are incorrect or go back and
+      change your selection.
 
--  Click on the Modify selected checkouts button to see a confirmation screen showing the checkouts that have been modified.
-
-.. Note::
-   Access to this tool requires the Tools permission `batch_extend_due_dates`.
-
+-  Click on the 'Modify selected checkouts' button to see a confirmation screen
+   showing the checkouts that have been modified.
 
 .. _tag-moderation-label:
 
@@ -2675,105 +2893,201 @@ To add content to the OPAC:
 
       |additionalcontentdisplaylocations|
 
-      
-      The following image shows where each block is displayed on the OPAC's 
-      main page
+      -  OPAC locations
 
-      |image1068|
+         The following image shows where each block is displayed on the OPAC's
+         main page, for the blocks that are displayed on the main page.
 
-      .. Note::
+         |image1068|
 
-         The :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>`
-         feature is found in the tools module, and the news are managed in the
-         :ref:`news tool <news-label>`. The rest of the customizable
-         blocks are managed in the HTML customizations tool.
+         .. Note::
 
-      -  ArticleRequestsDisclaimerText: content will appear and patron will have
-         to accept before they can continue to the article request form; use
-         for any copyright/disclaimer patrons need to be aware of regarding
-         photocopies or scans of articles or chapters
+            The :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>`
+            feature is found in the tools module, and the news are managed in the
+            :ref:`news tool <news-label>`. The rest of the customizable
+            blocks are managed in the HTML customizations tool.
 
-      -  CatalogConcernHelp: content will appear at the bottom of catalog
-         concern form when
-         :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
-         :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
-         The default text is "Please describe your concern clearly and the
-         library will try to deal with it as quickly as possible".
+         -  ArticleRequestsDisclaimerText: content will appear and patron will have
+            to accept before they can continue to the article request form; use
+            for any copyright/disclaimer patrons need to be aware of regarding
+            photocopies or scans of articles or chapters
 
-      -  CatalogConcernTemplate: content will appear in the main text area of
-         the catalog concern form when
-         :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
-         :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
-         The default text is
+         -  CatalogConcernHelp: content will appear at the bottom of catalog
+            concern form when
+            :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+            :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+            The default text is "Please describe your concern clearly and the
+            library will try to deal with it as quickly as possible".
 
-         ::
+         -  CatalogConcernTemplate: content will appear in the main text area of
+            the catalog concern form when
+            :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+            :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+            The default text is
 
-          **Describe the concern**
+            ::
 
-          A clear and concise description of what the concern is.
+             **Describe the concern**
 
-          **To Reproduce**
+             A clear and concise description of what the concern is.
 
-          Steps to reproduce the behavior:
-          1. Go to '...'
-          2. Click on '....'
-          3. Scroll down to '....'
-          4. See error
+             **To Reproduce**
 
-          **Expected behavior**
+             Steps to reproduce the behavior:
+             1. Go to '...'
+             2. Click on '....'
+             3. Scroll down to '....'
+             4. See error
 
-          A clear and concise description of what you expected to happen.
+             **Expected behavior**
 
-         .. Tip::
+             A clear and concise description of what you expected to happen.
 
-            Since this will be in a text field, there is no way to add formatting.
-            Make sure to use the text editor, not the WYSIWYG editor, in order
-            to have line breaks in your text.
+            .. Tip::
 
-      -  opaccredits: content will appear at the bottom of the page
+               Since this will be in a text field, there is no way to add formatting.
+               Make sure to use the text editor, not the WYSIWYG editor, in order
+               to have line breaks in your text.
 
-      -  OpacCustomSearch: content will replace the simple search bar at the
-         top of the page
+         -  opaccredits: content will appear at the bottom of the page
 
-      -  opacheader: content will appear at the top of the OPAC page
+         -  OpacCustomSearch: content will replace the simple search bar at the
+            top of the page
 
-      -  OpacLibraryInfo: content will appear in the
-         :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`, as well
-         as in the holdings table in the OPAC
+         -  opacheader: content will appear at the top of the OPAC page
 
-      -  OpacLoginInstructions: content will appear under the login box on
-         the OPAC's main page
+         -  OpacLibraryInfo: content will appear in the
+            :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`, as well
+            as in the holdings table in the OPAC
 
-      -  OpacMainUserBlock: content will appear in the middle of the OPAC's
-         main page
+         -  OpacLoginInstructions: content will appear under the login box on
+            the OPAC's main page
 
-      -  OpacMoreSearches: content will appear under the search box at the
-         top of the OPAC. By default (and depending on system preferences)
-         there is a link for Advanced Search, Course reserves, Authority search,
-         and Tag cloud. Any new searches will be added to the right of the already
-         present links.
+         -  OpacMaintenanceNotice: content will replace the default maintenance
+            message when the :ref:`OpacMaintenance <opacmaintenance-label>`
+            system preference is set to 'Show'.
 
-      -  OpacMySummaryNote: content will appear above the patron's summary and
-         below the welcome message when the patron logs in to the OPAC and
-         views their :ref:`'your summary' tab <your-summary-label>`.
+            .. Admonition:: Version
 
-         |OpacMySummaryNote|
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`OpacMaintenanceNotice <opacmaintenancenotice-label>` for
+               more information.
 
-      -  OpacNav: content will appear on the left hand column of the main page
-         and patron account on the OPAC. When on the patron account page, the
-         content in OpacNav will appear before the account tabs (summary,
-         charges, personal details, etc.)
+         -  OpacMainUserBlock: content will appear in the middle of the OPAC's
+            main page
 
-      -  OpacNavBottom: content will appear on the left hand column of the main
-         page and patron account on the OPAC. When on the patron account page,
-         the content in OpacNavBottom will appear after the account tabs (summary,
-         charges, personal details, etc.). On the main page, the content in
-         OpacNavBottom appears right below the content in OpacNav.
+         -  OpacMoreSearches: content will appear under the search box at the
+            top of the OPAC. By default (and depending on system preferences)
+            there is a link for Advanced Search, Course reserves, Authority search,
+            and Tag cloud. Any new searches will be added to the right of the already
+            present links.
 
-      -  OpacNavRight: content will appear on the right side of the OPAC page
+         -  OpacMySummaryNote: content will appear above the patron's summary and
+            below the welcome message when the patron logs in to the OPAC and
+            views their :ref:`'your summary' tab <your-summary-label>`.
 
-      -  OpacSuggestionInstructions: content will replace the text at the top
-         of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
+            |OpacMySummaryNote|
+
+         -  OpacNav: content will appear on the left hand column of the main page
+            and patron account on the OPAC. When on the patron account page, the
+            content in OpacNav will appear before the account tabs (summary,
+            charges, personal details, etc.)
+
+         -  OpacNavBottom: content will appear on the left hand column of the main
+            page and patron account on the OPAC. When on the patron account page,
+            the content in OpacNavBottom will appear after the account tabs (summary,
+            charges, personal details, etc.). On the main page, the content in
+            OpacNavBottom appears right below the content in OpacNav.
+
+         -  OpacNavRight: content will appear on the right side of the OPAC page
+
+         -  OPACResultsSidebar: content will appear on the
+            :ref:`search results <search-results-opac-label>` page below the
+            :ref:`list of facets <filters-label>` on the left side of the screen.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`OPACResultsSidebar <opacresultssidebar-label>` for more
+               information.
+
+         -  OpacSuggestionInstructions: content will replace the text at the top
+            of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
+
+         -  OpacSuppressionMessage: content will appear on the OPAC when a
+            record is blocked. (See the :ref:`OpacSuppression <opacsuppression-label>`
+            system preference for more information.)
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`OpacSuppressionMessage <opacsuppressionmessage-label>`
+               for more information.
+
+         -  PatronSelfRegistrationAdditionalInstructions: content will be
+            displayed after the patron successfully
+            :ref:`creates a library account via the OPAC <opac-self-registration-label>`.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`PatronSelfRegistrationAdditionalInstructions <patronselfregistrationadditionalinstructions-label>`
+               for more information.
+
+            .. Note::
+
+               Note that this only appears **after** the patron has registered.
+
+         -  SCOMainUserBlock: content will appear in the center of the
+            main page of the :ref:`self check-out <self-checkout-label>` screen.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`SCOMainUserBlock <scomainuserblock-label>` for more
+               information.
+
+         -  SelfCheckHelpMessage: content will appear above the existing help
+            message when clicking the 'Help' link in the top right of the self
+            check-out interface.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`SelfCheckHelpMessage <selfcheckhelpmessage-label>`
+               for more information.
+
+         -  SelfCheckInMainUserBlock: content will appear in the center of the
+            main page of the :ref:`self check-in <self-checkin-label>` screen.
+
+            .. Admonition:: Version
+
+               Prior to Koha version 23.11, this was a system preference. See
+               :ref:`SelfCheckInMainUserBlock <selfcheckinmainuserblock-label>`
+               for more information.
+
+      -  Staff interface locations
+
+         -  StaffAcquisitionsHome: content will appear at the bottom of the
+            :ref:`Acquisitions module <acquisitions-label>` main page.
+
+         -  StaffAuthoritiesHome: content will appear at the bottom of the
+            :ref:`Authorities <authorities-label>` main page.
+
+         -  StaffCataloguingHome: content will appear at the bottom of the
+            :ref:`Cataloguing module <cataloging-label>` main page.
+
+         -  StaffListsHome: content will appear at the bottom of the
+            :ref:`Lists <lists-label>` main page.
+
+         -  StaffPatronsHome: content will appear at the bottom of the
+            :ref:`Patrons module <patrons-label>` main page.
+
+         -  StaffPOSHome: content will appear at the bottom of the
+            :ref:`Point of sale <point-of-sale-label>` main page.
+
+         -  StaffSerialsHome: content will appear at the bottom of the
+            :ref:`Serials module <serials-label>` main page.
 
    -  Library: choose the library for which this content will be shown
 

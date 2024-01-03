@@ -1216,6 +1216,11 @@ From the basket, you can edit or remove the items that you have added.
 
       |cantdeleteorderline|
 
+.. Note::
+
+   If the order was created from a suggestion, the status of the suggestion
+   will be reset from 'Ordered' back to 'Accepted' if the order is cancelled.
+
 On the summary page, you also have the several option through the buttons
 at the top of the basket header.
 
@@ -1931,10 +1936,9 @@ the parts related to EDI or EDIFACT ordering to help those who are using EDI for
 
 EDI allows order files to be sent between vendors and Koha.  When the files are processed the order information is loaded directly into Koha.
 
-..
- The full workflow is outlined below.
+The full workflow is outlined below.
 
- |ediprocess|
+|ediprocess|
 
 .. Note::
   
@@ -2113,10 +2117,9 @@ EAN. This will fill in the :ref:`Library EANs <library-eans-label>` setting.
 MARC order fields or grid ordering
 *******************************************************************************
 
-.. Note::
+.. Note ::
   
-  This is only necessary if your vendor will be sending you files of MARC records for you to import via the :ref:`Stage MARC records for import <stage-marc-records-for-import-label>`
-   tool.   If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
+  This is only necessary if your vendor will be sending you files of MARC records for you to import via the :ref:`Stage MARC records for import <stage-marc-records-for-import-label>` tool. If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
 
 These values will fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference.
 

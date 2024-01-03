@@ -85,24 +85,24 @@ edit your advanced search blow the list of results pages.
 
 .. _filters-label:
 
-Filters
-~~~~~~~~~~~~~~~~~~~~~~~~~
+Filters (facets)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To filter your results click on the links below the 'Refine your search'
-menu on the left of your screen
+menu on the left of your screen.
 
-|image944|
-
-Depending on your setting for the
-:ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference you
-will see filters for your home, holding or both libraries.
-
-|image1296|
+|opacsearchresults|
 
 After clicking a facet you can remove that filter from your results by
 clicking the small 'x' that appears to the right of the facet.
 
-|image1297|
+|removefilter|
+
+See the section on :ref:`search results facets <search-results-facets-label>`
+for more details on facets.
+
+You can add custom content below the facets with the OPACResultsSidebar display
+location in the :ref:`HTML customizations tool <html-customizations-label>`.
 
 .. _search-rss-feeds-label:
 
@@ -994,9 +994,11 @@ preference to require this) or presented with their new username and
 password. If the :ref:`PatronSelfRegistrationPrefillForm <PatronSelfRegistrationPrefillForm-label>` system preference is
 set to 'Show and prefill', they will be presented with the prefilled login form.
 
-|image1001|
+|patronregistrationcomplete|
 
-
+You can add additional instructions on this page by creating an
+:ref:`HTML customization <html-customizations-label>` with the display location
+'PatronSelfRegistrationAdditionalInstructions'.
 
 To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
 
@@ -1204,6 +1206,12 @@ system preference and this setting is turned on, when the guarantor logs in
 they will see a tab labeled "Relatives' charges" on their summary tab.
 
 |relativecharges|
+
+The 'Clubs' tab shows all ongoing :ref:`clubs <patron-clubs-label>` which allow
+public enrollment. From here, patrons can
+:ref:`enroll in clubs <enroll-club-opac-label>` by clicking the 'Enroll' button.
+
+|opacclubstab|
 
 The 'Holds' tab shows the patron the status of
 all of the items they have on hold.

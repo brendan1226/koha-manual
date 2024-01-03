@@ -8,7 +8,7 @@ I18N/L10N
 These preferences control your Internationalization and Localization
 settings.
 
-*Get there:* More > Administration > Global system preferences >
+*Get there:* More > Administration > System preferences >
 I18N/L10N
 
 .. _addressformat-label:
@@ -194,11 +194,12 @@ Default: 24 hour format (e.g. "14:18")
 .. _translatenotices-label:
 
 TranslateNotices
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ notices to be translated. If set, notices will be translatable from
-the "Notices and Slips" interface. The language used to send a notice to a patron
-will be the one defined for the patron.
+the :ref:`"Notices and Slips" interface <adding-notices-and-slips-label>`. The
+language used to send a notice to a patron will be the one defined for the
+patron.
 
 Values:
 
@@ -211,7 +212,9 @@ Default: Don't allow
 Description:
 
 -  If set to 'Allow' it is possible to choose a 'Preferred language for notices' 
-   when creating a new patron account in the staff interface, or for the patron to 
-   do this themselves from their messaging options when logged into their account on the OPAC.
+   when :ref:`creating a new patron account in the staff interface <add-a-new-patron-label>`,
+   or for the patron to do this themselves from their
+   :ref:`messaging options <your-messaging-label>` when logged into their
+   account on the OPAC.
 
 

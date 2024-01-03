@@ -9,7 +9,7 @@ Logs keep track of transactions in the system. You can decide which
 actions you want to log and which you don't using these preferences.
 Logs can then be viewed in the :ref:`Log viewer tool<log-viewer-label>`.
 
-*Get there:* More > Administration > Global system preferences > Logs
+*Get there:* More > Administration > System preferences > Logs
 
 .. _debugging-label:
 

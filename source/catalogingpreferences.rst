@@ -5,7 +5,7 @@
 Cataloging
 --------------------------
 
-*Get there:* More > Administration > Global system preferences >
+*Get there:* More > Administration > System preferences >
 Cataloging
 
 .. _display-label:
@@ -249,8 +249,8 @@ Description:
 
 .. _opacsuppression-preferences-label:
 
-OpacSuppression, OpacSuppressionByIPRange, OpacSuppressionRedirect, and OpacSuppressionMessage
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OpacSuppression, OpacSuppressionByIPRange, OpacSuppressionRedirect
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. _opacsuppression-label:
 
@@ -305,7 +305,7 @@ Description:
 
    |suppressedstyled|
 
-   Fot the example above, the following snippet was added to 
+   For the example above, the following snippet was added to
    :ref:`IntranetUserCSS <IntranetUserCSS-label>`
 
    .. code-block:: css
@@ -348,12 +348,18 @@ Description:
    a record is suppressed. You can either show the patron a 404 error page or 
    an explanatory page when they try to see a suppressed record. You can change 
    the message of the explanatory page with the 
-   :ref:`OpacSuppressionMessage <OpacSuppressionMessage-label>` system preference.
+   OpacSuppressionMessage display location in the
+   :ref:`HTML customizations tool <html-customizations-label>`.
 
 .. _opacsuppressionmessage-label:
 
 OpacSuppressionMessage
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+.. Attention::
+
+   This system preference no longer exists in Koha version 23.11 and above. It
+   has been moved to :ref:`HTML customizations <html-customizations-label>`.
+
 Asks: Display the following message on the redirect page for suppressed 
 bibliographic records \_\_\_.
 

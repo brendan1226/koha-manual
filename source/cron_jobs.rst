@@ -282,6 +282,101 @@ Frequency suggestion: nightly
     **Note**
     Fines won't be applied on a holiday.
 
+.. _cron-writeoff-debt-label:
+
+Batch writeoff charges
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: :code:`misc/cronjobs/writeoff_debts.pl`
+
+Does: writes off outstanding charges in patron accounts.
+
+    **PARAMETERS**
+
+    .. Note::
+
+       The options to select the debt records to writeoff are cumulative. For
+       example, supplying both :code:`--added_before` and :code:`--type`
+       specifies that the accountline must meet *both* conditions to be selected
+       for writeoff.
+
+    .. Note::
+
+       You must use at least one of the filtering options for the script to run.
+       This is to prevent an accidental 'writeoff all' operation.
+
+    -  :code:`-h | --help`
+
+       -  Displays help message.
+
+    -  :code:`-v | --verbose`
+
+       -  Verbose output.
+
+    -  :code:`--added-before`
+
+       -  Write off charges added before the specified date.
+
+       -  Dates should be in ISO format, e.g., 2013-07-19, and can be generated
+          with :code:`date -d '-3 month' --iso-8601`.
+
+    -  :code:`--added-after`
+
+       -  Write off charges added after the specified date.
+
+       -  Dates should be in ISO format, e.g., 2013-07-19, and can be generated
+          with :code:`date -d '-3 month' --iso-8601`.
+
+       .. Admonition:: Version
+
+          The :code:`--added-after` parameter was added in Koha version 23.11.
+
+    -  :code:`--category-code`
+
+       -  Write off charges of patrons belonging to the specified
+          :ref:`categories <patron-categories-label>`.
+
+       -  Repeatable.
+
+       .. Admonition:: Version
+
+          The :code:`--category-code` parameter was added in Koha version 23.11.
+
+    -  :code:`--type`
+
+       -  Write off charges of the specified type.
+
+       -  Accepts a list of :ref:`debit type codes <debit-types-label>`.
+
+    -  :code:`--file`
+
+       -  Write off charges passed as one accountlines_id per line in this file.
+
+       -  If other criteria are defined it will only writeoff those in the file
+          that match those criteria.
+
+    -  :code:`--confirm`
+
+       -  This parameter is needed to actually writeoff the charges.
+
+       -  Running the script without this parameter will only output which
+          charges would have been written off.
+
+     **USAGE EXAMPLES**
+
+     ::
+
+      writeoff_debts.pl --added_after 2023-06-20 --confirm
+
+     Will write off charges added after 2023-06-20.
+
+     ::
+
+      writeoff_debts.pl --added_before `date -d '-3 month' --iso-8601` --category-code K --confirm
+
+     Will write off charges older than 3 months for patrons in the 'K' category.
+
+
 .. _cron-long-overdues-label:
 
 Long overdues
@@ -609,25 +704,29 @@ for example), you can add it to your crontab.
 
     **PARAMETERS**
 
-    -  --doit
+    -  :code:`--help`
+
+       -  Display help message.
+
+    -  :code:`--doit`
     
-       Update the patrons. The script will not update patrons' messaging 
-       preferences without this option. It will only list the patrons who 
-       would have been updated.
+       -  Update the patrons. The script will not update patrons' messaging
+          preferences without this option. It will only list the patrons who
+          would have been updated.
     
-    -  --not-expired
+    -  :code:`--not-expired`
     
-       Only update patrons who are still active (whose files are not yet
-       expired).
+       -  Only update patrons who are still active (whose files are not yet
+          expired).
        
-    -  --no-overwrite
+    -  :code:`--no-overwrite`
     
-       Only update patrons without any messaging preferences. This option will 
-       skip patrons who have already set their preferences.
+       -  Only update patrons without any messaging preferences. This option will
+          skip patrons who have already set their preferences.
        
-    -  --category
+    -  :code:`--category`
     
-       Only update patrons from the specified category.
+       -  Only update patrons from the specified category.
        
        .. Warning::
          
@@ -638,10 +737,31 @@ for example), you can add it to your crontab.
             borrowers-force-messaging-defaults.pl --doit --category PT --category B
           
           will only update patrons from category B (the last category specified).
-       
-    -  --since
+
+    -  :code:`--library`
+
+       -  Will only update patrons whose home library matches the given branchcode.
+
+        .. Admonition:: Version
+
+           The :code:`--library` parameter was added in Koha version 23.11.
+
+    -  :code:`--message-name`
+
+       -  Will only update preferences for the specific message.
+
+       -  The list of values can be found in
+          installer/data/mysql/mandatory/sample_notices_message_attributes.sql,
+          in message_attributes.message_name in the database, or in the
+          :ref:`notices and slips tool <existing-notices-and-slips-label>`.
+
+        .. Admonition:: Version
+
+           The :code:`--message-name` parameter was added in Koha version 23.11.
+
+    -  :code:`--since`
     
-       Only update patrons enrolled since the specified date.
+       -  Only update patrons enrolled since the specified date.
        
        .. Note::
          
@@ -688,6 +808,25 @@ for example), you can add it to your crontab.
       
     Updates patrons who do not have any messaging preferences set and who are 
     enrolled since March 1st, 2022.
+
+    .. code-block::
+
+       borrowers-force-messaging-defaults.pl --doit --no-overwrite --since `date -d "1 day ago" '+%Y-%m-%d'
+
+    Updates patrons who do not have any messaging preferences set and who are
+    enrolled since yesterday.
+
+    .. code-block::
+
+      borrowers-force-messaging-defaults.pl --doit --library CPL
+
+    Updates patrons whose home library is CPL.
+
+    .. code-block::
+
+      borrowers-force-messaging-defaults.pl --doit --message-name Item_due
+
+    Updates preferences for the "Item due" message only.
 
 .. _cron-notices-label:
 
@@ -1692,7 +1831,8 @@ See http://schema.koha-community.org/ for the Koha database schema.
 
     -  --restrictions DAYS
        
-       -  Purge patrons restrictions from the borrower_debarments table expired since more than DAYS days.
+       -  Purge :ref:`patrons restrictions <patron-restrictions-label>` from the
+          borrower_debarments table expired since more than DAYS days.
        
        -  Defaults to 30 days if no days specified.
 
@@ -1894,55 +2034,189 @@ Does: removes temporary EDI files that are older than 5 days
 Reports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _cron-runreport-label:
+
 Run report
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Script path: misc/cronjobs/runreport.pl
+Script path: :code:`misc/cronjobs/runreport.pl`
 
-Does: runs pre-existing saved reports
+Does: runs pre-existing :ref:`saved reports <running-custom-reports-label>`,
+optionally sends the results by email.
 
      **PARAMETERS**
 
-     -  -v|--verbose
-        Verbose output
+     -  :code:`-h | --help`
 
-     -  --format=s
-        Selects format. Choice of text, html, csv or tsv
+        -  Displays help message
 
-     -  -e|--email
-        Whether or not to use e-mail (implied by --to or --from)
+     -  :code:`-m | --man`
 
-     -  -a|--attachment
-        Attach the report as a file. Cannot be used with html format
+        -  Displays full documentation
 
-     -  --username
-        Username to pass to the SMTP server for authentication
+        -  Same as :code:`--help --verbose`
 
-     -  --password
-        Password to pass to the SMTP server for authentication
+     -  :code:`-v | --verbose`
 
-     -  --method
-        The type of authentication, i.e. LOGIN, DIGEST-MD5, etc.
+        -  Verbose output
 
-     -  --to=s
-        E-mail address to send report to
+        -  Without this parameter, only fatal errors are reported
 
-     -  --from=s
-        E-mail address to send report from
+     -  :code:`--format=s`
 
-     -  --subject=s
-        Subject for the e-mail
+        -  Selects output format
 
-     -  --store-results
-        Store the result of the report
+        -  Possible values:
 
-     -  --csv-header
-        Add column names as first line of csv output
+           -  text
+
+           -  html
+
+           -  csv
+
+           -  tsv
+
+        -  At the moment, 'text' and 'tsv' both produce tab-separated output
+
+        -  Defaults to 'text'
+
+     -  :code:`-e | --email`
+
+        -  Send the output by email (implied by :code:`--to` or :code:`--from`)
+
+     -  :code:`--send_empty`
+
+        -  Send the email even if the report returns no results
+
+        .. Admonition:: Version
+
+           The :code:`--send_empty` parameter was added in Koha version 23.11.
+
+     -  :code:`-a | --attachment`
+
+        -  Attach the report as a file
+
+        -  Cannot be used with html format
+
+     -  :code:`--username`
+
+        -  Username to pass to the SMTP server for authentication
+
+     -  :code:`--password`
+
+        -  Password to pass to the SMTP server for authentication
+
+     -  :code:`--method`
+
+        -  The type of authentication, i.e. LOGIN, DIGEST-MD5, etc.
+
+     -  :code:`--to=s`
+
+        -  E-mail address to which to send report results
+
+        -  If :code:`--email` is specified, but :code:`--to` is not, the address
+           in :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` is used
+
+     -  :code:`--from=s`
+
+        -  E-mail address from which to send report
+
+        -  If :code:`--email` is specified, but :code:`--from` is not, the address
+           in :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` is used
+
+     -  :code:`--subject=s`
+
+        -  Subject for the e-mail
+
+     -  :code:`--param=s`
+
+        -  Pass value for the
+           :ref:`runtime parameter <report-writing-tips-runtime-parameters-label>`
+
+        -  Repeatable
+
+        -  Provide one :code:`--param` per runtime parameter requested for the
+           report. Report parameters are not combined as they are on the staff
+           side, so you may need to repeat parameters.
+
+     -  :code:`--separator=s`
+
+        -  Separator character
+
+        -  Only for csv format
+
+        -  Defaults to comma
+
+     -  :code:`--quote=s`
+
+        -  Quote character
+
+        -  Only for csv format
+
+        -  Defaults to double quote
+
+        -  Empty string is allowed
+
+        .. Admonition:: Version
+
+           The :code:`--quote` parameter was added in Koha version 23.11.
+
+     -  :code:`--store-results`
+
+        -  Store the result of the report into the saved\_reports database table.
+
+        -  To access the results, go to
+           :ref:`Reports > Guided reports > Saved report <running-custom-reports-label>`.
+
+     -  :code:`--csv-header`
+
+        -  Add column names as first line of csv output
 
      **ARGUMENTS**
 
      -  reportID
-        Report ID Number from saved_sql.id, multiple ID's may be specified
+
+        -  Report ID Number from saved_sql.id
+
+        -  Multiple ID's may be specified
+
+        -  Mandatory
+
+     **USAGE EXAMPLES**
+
+     ::
+
+      runreport.pl 1
+
+     Will output results from report 1 in the terminal (STDOUT).
+
+     ::
+
+      runreport.pl 1 5
+
+     Will output results from reports 1 and 5 in the terminal (STDOUT).
+
+     ::
+
+      runreport.pl --format html --to admin@myDNSname.org 1
+
+     Will send results from report 1 to admin@myDNSname.org in HTML format.
+
+     ::
+
+      runreport.pl --format html --to admin@myDNSname.org --param CPL --param FICTION 1
+
+     Will send results from report 1 to admin@myDNSname.org in HTML format.
+     'CPL' will be passed to the first runtime parameter, and 'FICTION' will be
+     passed to the second runtime parameter.
+
+     ::
+
+      runreport.pl --store-results 1
+
+     Will save the report results in the saved\_reports database table, and they
+     will be available from the staff interface in
+     :ref:`Reports > Guided reports > Saved report <running-custom-reports-label>`.
 
 Social data
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -488,12 +488,7 @@ ____________________
 
 The staff interface should now appear
 
-   |image1165|
-
-   Staff interface
-
-.. seealso::
-  For more information about how to use the staff interface, please visit `<https://koha-community.org/documentation/>`_
+   |staffinterface|
 
 .. _advanced-configurations-label:
 

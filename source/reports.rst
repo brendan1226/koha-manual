@@ -215,10 +215,13 @@ groups.
 
 .. _report-writing-tips-label:
 
-Report writing tips
-'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+SQL Report writing tips
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Autocomplete**
+.. _report-writing-tips-autocomplete-label:
+
+Autocomplete
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 When you start typing in the SQL field, autocomplete options will be displayed.
 
@@ -246,7 +249,10 @@ Autocomplete options include:
 
       |reportautocomplete-column|
 
-**Runtime parameters**
+.. _report-writing-tips-runtime-parameters-label:
+   
+Runtime parameters
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you feel that your report might be too resource intensive you
 might want to consider using runtime parameters to your query.
@@ -426,7 +432,98 @@ Example 5
 
    In the case of the list parameter, users must write one value per line.
 
+.. _report-writing-tips-column-names-label:
 
+Column names
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+You can use an SQL alias to rename columns.
+
+Example
+
+.. code-block:: sql
+
+   SELECT surname AS "Last Name"
+   FROM borrowers
+
+For reports whose results you wish to :ref:`send to batch modification tools <send-report-output-to-batch-modification-tools-label>` or generate :ref:`automatic hyperlinks to <report-writing-tips-hyperlinks-label>` use :code:`[[batch field\|Column Name]]` to rename the itemnumber, biblionumber or borrowernumber columns. For example, :code:`[[itemnumber\|Item Number]]` will format the :code:`itemnumber` column as "Item Number", while allowing those results to be sent to the batch item modification tool.
+
+Example
+
+.. code-block:: sql
+
+   SELECT [[borrowernumber|Borrower Number]], firstname AS "First Name", surname AS "Last Name"
+   FROM borrowers
+
+.. _report-writing-tips-hyperlinks-label:
+
+Hyperlinks
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+It can be useful to add clickable links to reports to make it easier for staff to navigate directly to specific results.
+
+Koha will automatically generate hyperlinks for any report that contains a borrowernumber, cardnumber, itemnumber or biblionumber.
+
+.. Note::
+
+   The column name must match the type of data your are inserting. Please see :ref:`Column names <report-writing-tips-column-names-label>` for more details on naming columns for automatic hyperlinks.
+
+When a user clicks on the number, the menu will prompt the user to click which Koha page they wish to visit.
+
+|autolinking|
+
+Available actions for each automatic link are:
+
+-  borrowernumber: View, edit, check out
+-  cardnumber: Check out
+-  itemnumber: View, edit
+-  biblionumber: View, edit
+
+
+You may wish to make this a single click by directly linking to a specific page, or you may wish to make other data into clickable links; to make a book's title a clickable link that brings the user to the bibliographic record, for example. Koha will insert HTML links added to the SELECT statement and by using CONCAT, data from the report results can be added to create a clickable link.
+
+Example 1
+
+This example uses the string :code:`/cgi-bin/koha/members/boraccount.pl?borrowernumber=XXXX` to insert a direct link to a borrower. The end user will see the borrower's library barcode number.
+
+.. code-block:: sql
+		
+   SELECT CONCAT('<a href=\"/cgi-bin/koha/members/boraccount.pl?borrowernumber=',borrowernumber,'\">', cardnumber, '</a>'), surname, firstname
+   FROM borrowers
+
+.. Note::
+
+  Koha will automatically insert your library's top level domain when a user clicks the link, so only "cgi-bin" and onward is required.
+
+.. Note::
+
+  The example uses single quotation marks to separate the CONCAT segments, which are joined by commas. Below is a detailed explanation of the sections, each of which is separated by a comma:
+
+  - :code:`CONCAT` - This SQL command combines separate queries and strings into a single column. Parentheses will enclose the next entries.
+  - :code:`'<a href=\"/cgi-bin/koha/members/boraccount.pl?borrowernumber='` - The beginning of an HTML link tag and Koha URL that points to a specific borrower. The single quotation marks ensure the string is printed literally. You must escape the double quotation marks with a backslash to ensure Koha interprets it literally rather than as part of the SQL.
+  - :code:`borrowernumber` - The borrower number from the database. This is not enclosed by single quotation marks because we wish to query Koha.
+  - :code:`'\">'` - The end of an opening HTML tag for a link. Again wrapped in single quotation marks.
+  - :code:`cardnumber` - The borrower's barcode number queried from Koha. This is what will be visible to the user and comprise the clickable link.
+  - :code:`'</a>'` - A closing tag of an HTML link. Wrapped in single quotation marks.
+
+Example 2
+
+This example will link directly to an item, displaying the item's barcode to the user.
+
+.. code-block:: sql
+		
+   SELECT CONCAT('<a href=\"/cgi-bin/koha/catalogue/moredetail.pl?itemnumber=',itemnumber,'\">', barcode , '</a>') 
+   FROM items 
+
+Example 3
+
+This example will link to a bibliographic record and display the item's title.
+
+.. code-block:: sql
+
+   SELECT CONCAT('<a href=\"/cgi-bin/koha/catalogue/detail.pl?biblionumber=',biblionumber,'\">', title , '</a>')
+   FROM biblio
+   
 .. ****************************************
 .. **************    TODO    **************
 .. ****************************************
@@ -434,8 +531,6 @@ Example 5
 .. **Querying MARC**
 
 .. It is possible to query the MARC records with the ExtractValue function.
-
-.. **Links**
 
 .. **Runtime variables**
 
@@ -531,33 +626,112 @@ The form to edit the report will appear. Use the "update button" to save your mo
 .. _running-custom-reports-label:
 
 Running custom reports
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Once custom reports are saved to Koha, you can run them by going to the
-Saved Reports page and clicking the 'Actions' button to the right of the
-report and choosing 'Run'.
+Saved Reports page and clicking the 'Run' button to the right of the
+report.
 
-|image899|
+|savedreports|
 
-When you report runs you will either be asked for some values
+When your report runs, you will either be asked for some values,
 
-|image900|
+|runtimeparameterex1|
 
-or you will see the results right away
+or you will see the results right away.
 
-|image901|
+|reportresults|
 
-From the results you can choose to rerun the report by clicking 'Run
-report' at the top, edit the report by clicking the 'Edit' button or
-starting over and creating a new report by using the 'New' button. You
-can also download your results by choosing a file type at the bottom of
-the results next to the 'Download the report' label and clicking
-'Download.'
+From the results you can do various actions with the button bar at the top of
+the page.
 
-    **Note**
+-  New report: create a brand new report.
 
-    A comma separated text file is a CSV file and it can be opened by
-    any spreadsheet application.
+   -  New guided report: goes to the
+      :ref:`guided report wizard <guided-report-wizard-label>`
+
+   -  New SQL report: goes to the :ref:`create from SQL <report-from-sql-label>`
+      section
+
+   -  New SQL from Mana: this option only appears if
+      :ref:`Mana is set up <share-with-mana-kb-label>`, to
+      :ref:`search Mana for an existing SQL report <mana-SQL-report-label>`.
+
+-  Edit:
+
+   -  Edit: :ref:`edit the current report <edit-custom-reports-label>`
+
+   -  Duplicate:
+      :ref:`create a new report from the existing one <duplicate-report-label>`
+
+   -  Delete: delete the current report
+
+-  Run report: rerun the report
+
+-  Run with template: this button only appears if you have notice templates in
+   the :ref:`notices and slips tool <notices-and-slips-label>` that are for
+   reports.
+
+   .. Tip::
+
+      To view the results in a format other than the traditional table, you can
+      create a template in the :ref:`notices and slips tool <notices-and-slips-label>`.
+
+      For example, to view patron information in 'card' form,
+
+      -  Go to :ref:`Tools > Notices and slips <notices-and-slips-label>`.
+
+      -  Click ':ref:`New notice <adding-notices-and-slips-label>`', and choose
+         'Reports'.
+
+      -  Fill out the code and name for the slip. The name will be what appears
+         in the 'Run with template' menu.
+
+      -  In the 'Print' template section, paste the code::
+
+          [% FOREACH b IN data %]
+          <div class="panel panel-default">
+            <div class="panel-heading">[% b.surname %], [% b.firstname %]</div>
+            <div class="panel-body">Expiration: [% b.dateexpiry %]</div>
+            <div class="panel-footer">ID: [% b.borrowernumber %]</div>
+          </div>
+          [% END %]
+
+      -  Click 'Save'.
+
+      -  In a report with patron information, for example,
+
+         ::
+
+           SELECT * FROM borrowers LIMIT 50
+
+         Click 'Run with template' and choose the template.
+
+      Instead of a table, the results will appear in 'card' form.
+
+      |runwithtemplateex|   
+
+-  Schedule: schedule the report to be run at a later time with the
+   :ref:`task scheduler tool <task-scheduler-label>`
+
+-  Download: download the results
+
+   -  Comma separated text (.csv): a comma separated text file is a CSV file
+      and it can be opened by any spreadsheet application or a text editor
+
+   -  Tab separated text: a tab separated text can also be opened by any
+      spreadsheet or a text editor
+
+   -  Open Document Spreadsheet: ODS is an open-source spreadsheet file that can
+      be opened in most spreadsheet applications
+
+-  Show SQL code: show the SQL query used to get those results
+
+-  Create chart: create a pie chart or a line/bar chart with the visible results
+
+-  Fetch all data for chart: make all the data visible to make a chart with all
+   the data
+
 
 .. _send-report-output-to-batch-modification-tools-label:
 

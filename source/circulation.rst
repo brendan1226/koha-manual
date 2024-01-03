@@ -295,6 +295,38 @@ checked in today.
    The checkin slip uses the CHECKINSLIP notice. You can customize the notice
    in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
+.. Tip::
+
+   You can add custom slips in this menu by
+   :ref:`adding a new notice <adding-notices-and-slips-label>` in the notices
+   and slips tool in the 'Patrons (custom slip)' module.
+
+   For example, to have a slip with all the patron's current holds,
+
+   -  Go to :ref:`Tools > Notices and slips <notices-and-slips-label>`
+
+   -  Click ':ref:`New notice <adding-notices-and-slips-label>`', and choose
+      'Patrons (custom slip)'
+
+   -  Fill out the code and name for the slip. The name will be what appears
+      in the 'Print' menu.
+
+   -  In the 'Print' template section, paste the code::
+
+       Patron has [% borrower.holds.count %] holds
+
+       List of holds:
+       [% FOREACH hold IN borrower.holds %]
+       ===============================
+       Reserve id: [% hold.reserve_id %]
+       Title [% hold.biblio.title %]
+       [% END %]
+
+   -  Click 'Save'
+
+   Now, in a patron account, when you click on 'Print' the new custom slip
+   should be available.
+
 .. _export-checkouts-label:
 
 Exporting checkouts
@@ -2972,6 +3004,10 @@ patrons must go to the librarian for help in these situations.
 
 |image597|
 
+You can add content, like instructions on how to use the self check-out system
+for example, by using the SCOMainUserBlock display location in the
+:ref:`HTML customizations tool <html-customizations-label>`.
+
 .. _self-checkin-label:
 
 Self check-in
@@ -3044,7 +3080,8 @@ You can customize the look of your self check-in screens by using the
 the :ref:`SelfCheckInUserJS <SelfCheckInUserJS-label>` system preference.
 
 You can add content, like instructions on how to use the self check-in system
-for example, by using the :ref:`SelfCheckInMainUserBlock <SelfCheckInMainUserBlock-label>` system preference.
+for example, by using the SelfCheckInMainUserBlock display location in the
+:ref:`HTML customizations tool <html-customizations-label>`.
 
 Statistics about the transactions made through the self check-in module
 are logged into the action\_logs table in the Koha database. You can therefore

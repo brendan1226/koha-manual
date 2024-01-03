@@ -5,7 +5,7 @@
 Tools
 -------------------------------------------------------------------------------
 
-*Get there:* More > Administration > Global system preferences > Tools
+*Get there:* More > Administration > System preferences > Tools
 
 .. _barcodes-label:
 

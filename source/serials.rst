@@ -930,22 +930,33 @@ Searching serials
 -------------------------------------------------------------------------------
 
 Once in the Serials module there is basic search box at the top that you
-can use to find subscriptions using any part of the ISSN and/or title.
+can use to find subscriptions using any part of the ISSN and/or title, as well
+as a search form in the middle of the page.
+
+|serialsmodule|
 
 |subsearch|
 
-You can also click the 'Advanced search' link to the right of the
-'Submit' button to do a more thorough search of your serials.
+You can also click the 'More options' icon in the search box at the top of the
+page and click the 'Advanced search' link to do a more thorough search of your
+serials.
 
 |advancedserialsearch|
 
 .. Note::
    
    If you have :ref:`additional fields<additional-fields-label>` that are
-   searchable, they will appear in this form.
+   searchable, they will appear in this advanced search form.
 
 From your results you can filter by using the search boxes at the bottom
 of each column and adjust the number of results using the toolbar at the
 top of the results set.
 
 |serialsearchresults|
+
+.. Note::
+
+   If you have a lot of subscriptions and loading results takes a lot of time or
+   resources, you can use the
+   :ref:`SerialsSearchResultsLimit <serialssearchresultslimit-label>` system
+   preference to limit the number of results per page.
