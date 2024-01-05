@@ -65,17 +65,25 @@ To add a new processing, click on the 'Add new processing' button.
 
 |newprocessing|
 
-- Processing name: this is the name that will appear in the drop-down menu when creating a new train. 
+-  Processing name: this is the name that will appear in the drop-down menu when creating a new train. 
 
-- Letter template for printing slip: allows to print slips inside the trains if this processing is chosen.
+-  Letter template for printing slip: notice used to print a list of items in a train.
+
+   -  If none are selected, you will not be able to generate a slip to print.
+
+   -  You can use the default Train item slip (PRES_TRAIN_ITEM notice) or :ref:`create a new notice <adding-notices-and-slips-label>`.
+
+   -  If you choose to :ref:`create a new notice <adding-notices-and-slips-label>`, make sure you
+   select the module as Preservation. It may be easier to start by :ref:`copying the PRES_TRAIN_ITEM
+   notice <copying-notices-and-slips>` rather than starting from scratch.
 
 Each processing owns a list of attributes. To add a new attribute, click on the 'Add new attribute' button. 
 
-- Name: the name of the attribute. It will appear as one of the heads of the train table the processing has been attached to. 
+-  Name: the name of the attribute. It will appear as one of the heads of the train table the processing has been attached to. 
 
-- Type: The type of data that will be needed for the train. It can be an authorized value, free text or a database column.
+-  Type: The type of data that will be needed for the train. It can be an authorized value, free text or a database column.
 
-- Options: appears if a type of authorized value or database column has been selected.
+-  Options: appears if a type of authorized value or database column has been selected.
 It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
 
 .. Tip ::
@@ -338,14 +346,13 @@ On the right of the same table, you have three actions :
       When removing an item, the item's Not for loan status does not
       automatically revert to the Available status. 
 
--  Print slip: When enabled in the processings' default settings, the 'Print slip' button appears in the actions. 
-If the default 'Train item slip' notice (notice code PRES_TRAIN_ITEM) is used, the generated slip will contain
-all of the item's information displayed in the table.
+-  Print slip: when enabled in the :ref:`processing's default settings <preservation-processing-label>`,
+the 'Print slip' button appears in the actions.
 
-   .. Tip:: 
-      
-      You can print slips in batch. Check the box on the left of the items, then click on 'Print slips'
-      at the top of the items table.
+   -  Check the box on the left of the items, then click on 'Print slips' at the top of the items table.
+
+   -  If the default 'Train item slip' (notice code PRES_TRAIN_ITEM) is used, the generated slip will contain
+all of the items' information displayed in the table.
 
 .. _close-send-train-label:
 

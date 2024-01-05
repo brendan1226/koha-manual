@@ -1351,6 +1351,15 @@ Here are some of what those notices do:
          -  Staff can select this notice for a patron in their
             :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
+-  PRES_TRAIN_ITEM
+
+   -  This notice is the default slip used in the Preservation module to print a list of
+   :ref:`items in a train <train-management-label>`.
+
+   .. Admonition:: Version
+
+      The PRES_TRAIN_ITEM notice was introduced in version 23.11 of Koha.
+
 -  PROBLEM\_REPORT
 
    -  This notice is sent to the email address in the
