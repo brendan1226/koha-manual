@@ -35,7 +35,7 @@ Default: Disable
 
 Description:
 
--  This preference controls whether or not staff can use the preservation module.
+-  This preference controls whether or not staff can use the :ref:`preservation module <preservation-label>`.
 
 -  This is the main switch for the preservation module.
 
