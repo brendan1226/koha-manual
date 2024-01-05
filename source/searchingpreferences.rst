@@ -451,6 +451,31 @@ Results display
 
 .. _biblioitemtypeinfo-label:
 
+AuthorLinkSortBy and AuthorLinkSortOrder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: By default, sort search results from author links in MARC21 detail pages and result lists by \_\_\_, \_\_\_.
+
+Default: default sort field and order specified in defaultSortField or OPACdefaultSortField, ascending
+
+Values:
+
+-  date added
+-  call number
+-  default sort field and order specified in defaultSortField or OPACdefaultSortField
+-  date of publication
+-  title
+|
+-  ascending
+-  from A to Z
+-  descending
+-  from Z to A
+
+Description: 
+
+-  Authors and contributors in the detail pages are linked to search for more materials of the same persons or institutions. These 
+   preferences allow to change the sort order for these links specifically.
+
 BiblioItemtypeInfo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
