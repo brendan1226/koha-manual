@@ -18,7 +18,7 @@ General
 AdditionalFieldsInZ3950ResultAuthSearch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Display the MARC field/subfields ___ in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: "001, 035$a").
+Asks: Display the MARC field/subfields \_\_\_ in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: "001, 035$a").
 
 Description:
 
