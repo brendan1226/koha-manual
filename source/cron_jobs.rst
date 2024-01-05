@@ -1307,7 +1307,8 @@ Notify patrons of expiration
 Script path: misc/cronjobs/membership\_expiry.pl
 
 Does: sends messages to warn patrons of their card expiration to the
-:ref:`message queue <cron-message-queue-label>` cron.
+:ref:`message queue <cron-message-queue-label>` cron. Can optionally renew
+patron accounts as well.
 
 Requires: :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
 
@@ -1316,39 +1317,194 @@ Frequency: nightly
 
     **PARAMETERS**
 
-       -  --man    Prints the manual page and exits.
+       -  :code:`--man`
 
-       -   -v      Verbose. Without this flag set, only fatal errors are reported.
+          -  Prints the manual page and exits.
 
-       -   -n      Do not send any email. Membership expiry notices that would have
-                   been sent to the patrons are printed to standard out.
+       -  :code:`--help`
 
-       -   -c      Confirm flag: Add this option. The script will only print a
-                   usage statement otherwise.
+          -  Prints a brief help message and exits.
 
-       -   -branch Optional branchcode to restrict the cronjob to that branch.
+       -  :code:`-v`
 
-       -   -before Optional parameter to extend the selection with a number of days
-                   BEFORE the date set by the preference.
+          -  Verbose.
 
-       -   -after  Optional parameter to extend the selection with a number of days
-                   AFTER the date set by the preference.
+          -  Without this flag set, only fatal errors are reported.
 
-             e.g. --before 100 --after 100 will notify patrons who have accounts expiring within a date range
-                    of 100 days before and 100 days after the preference.
+       -  :code:`-n`
 
+          -  Do not send any email. Membership expiry notices that would have
+             been sent to the patrons are printed to standard out.
 
-       -   -where  Use this option to specify a condition. Add "me" (alias) followed by the column name from
-                   the borrowers table.
+       -  :code:`-c`
 
-             e.g. --where="me.categorycode !='YA'" will notify patrons from categories other than 'YA'
+          -  Confirm flag: Add this option. The script will only print a
+             usage statement otherwise.
 
-                  --where="me.categorycode = 'S'" will notify patrons from the category 'S' only
+       -  :code:`-branch`
 
-                  --where 'me.lastseen IS NOT NULL' will only notify patrons who have been seen.
+          -  Optional branchcode to restrict the cronjob to that branch.
 
-       -   -letter Optional parameter to use another notice than the default:
-               MEMBERSHIP\_EXPIRY
+       -  :code:`-before`
+
+          -  Optional parameter to extend the selection with a number of days
+             BEFORE the date set by the
+             :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
+             system preference.
+
+       -  :code:`-after`
+
+          -  Optional parameter to extend the selection with a number of days
+             AFTER the date set by the
+             :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
+             system preference.
+
+          -  For example, :code:`--before 100 --after 100` will notify patrons
+             who have accounts expiring within a date range of 100 days before
+             and 100 days after the
+             :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`
+             system preference.
+
+       -  :code:`-where`
+
+          -  Use this option to specify a condition. Add "me" (alias) followed
+             by the column name from the borrowers table.
+
+          .. Is the "me."" really necessary? In the script, the example is
+             --where 'lastseen IS NOT NULL' CCLR 2023-12-20
+
+          -  For example:
+
+             -  :code:`--where="me.categorycode !='YA'"` will notify patrons
+                from categories other than 'YA'
+
+             -  :code:`--where="me.categorycode = 'S'"` will notify patrons from
+                the category 'S' only
+
+             -  :code:`--where 'me.lastseen IS NOT NULL'` will only notify
+                patrons who have been seen.
+
+       -  :code:`-letter`
+
+          -  Optional parameter to use another notice than the default:
+             MEMBERSHIP\_EXPIRY
+
+       -  :code:`-letter_renew`
+
+           -  Optional parameter to use another renewal notice than the default:
+              MEMBERSHIP\_RENEWED
+
+           .. Admonition:: Version
+
+              The :code:`-letter_renew` parameter was added in Koha version 23.11.
+
+       -  :code:`-active`
+
+          -  Followed by a number of months.
+
+          -  Optional parameter to include active patrons only (active within
+             passed number of months).
+
+          -  This parameter needs the
+             :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+             system preference.
+
+          -  Cannot be used with :code:`-inactive` below, the two parameters
+             are mutually exclusive
+
+           .. Admonition:: Version
+
+              The :code:`-active` parameter was added in Koha version 23.11.
+
+       -  :code:`-inactive`
+
+          -  Followed by a number of months.
+
+          -  Optional parameter to include inactive patrons only (inactive since
+             passed number of months).
+
+          -  This parameter needs the
+             :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+             system preference.
+
+          -  Cannot be used with :code:`-active` above, the two parameters are
+             mutually exclusive
+
+           .. Admonition:: Version
+
+              The :code:`-inactive` parameter was added in Koha version 23.11.
+
+       -  :code:`-renew`
+
+          -  Optional parameter to automatically renew patrons instead of
+             sending them an expiry notice.
+
+          -  They will be informed by a membership renewal notice (the default
+             MEMBERSHIP\_RENEWED or a custom one specified by
+             :code:`-letter_renew`)
+
+           .. Admonition:: Version
+
+              The :code:`-renew` parameter was added in Koha version 23.11.
+
+    **USAGE EXAMPLES**
+
+   ::
+
+    membership\_expiry.pl -c
+
+   Will generate MEMBERSHIP\_EXPIRY notices for patrons whose membership expires
+   in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`.
+
+   ::
+
+    membership_expiry.pl -c -renew
+
+   Will renew patrons whose membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   generate MEMBERSHIP\_RENEWED notices for them.
+
+   ::
+
+    membership_expiry.pl -c -renew -letter_renew PATRON_RENEWAL
+
+   Will renew patrons whose membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   generate the custom "PATRON\_RENEWAL" notices for them. A "PATRON\_RENEWAL"
+   notice would have to have been created in the
+   :ref:`notices and slips tool <adding-notices-and-slips-label>` beforehand.
+
+   ::
+
+    membership\_expiry.pl -c -before 30
+
+   Will generate MEMBERSHIP\_EXPIRY notices for patrons whose membership expires
+   30 days before the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`.
+
+   ::
+
+    membership_expiry.pl -c -renew -active 3
+
+   Will renew patrons whose membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   who have been active in the last three months ("activity" is determined by
+   the :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference), and generate MEMBERSHIP\_RENEWED notices for them.
+
+   ::
+
+    membership_expiry.pl -c -inactive 6 -letter INACTIVE_PATRON
+
+   Will generate the custom "INACTIVE\_PATRON" notices for patrons whose
+   membership expires in the number of days set in
+   :ref:`MembershipExpiryDaysNotice <MembershipExpiryDaysNotice-label>`, and
+   who have been inactive for the last six months ("activity" is determined by
+   the :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference). An "INACTIVE\_PATRON" notice would have to have been
+   created in the :ref:`notices and slips tool <adding-notices-and-slips-label>`
+   beforehand.
 
 
 .. _cron-in-processing/book-cart-label:
@@ -1403,36 +1559,64 @@ parameters from a configuration file and forwards it to svc/import_bib
 .. _cron-delete-items-label:
 
 Batch item deletion
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Script path: misc/cronjobs/delete\_items.pl
 
-Does: generates a query against the items
-database and deletes the items matching the criteria specified in the
-command line arguments.
+Does: generates a query against the items database and deletes the items
+matching the criteria specified in the command line arguments. A lightweight
+batch deletion tool for items, suitable for running in a cron job.
 
     **PARAMETERS**
 
-    -  --verbose
-       Send the "WHERE" clause generated by the collected C<--where>
-       arguments, as well as items affected to Standard Out.
+    -  :code:`--help`
 
-    -  --where
-       The C<--where> option may called multiple times. The following
-       argument must be a syntactically valid SQL statement which is
-       part of the C<WHERE> clause querying the items table.
-       These are joined by C<AND>.
+       -  Prints a brief help message.
 
-    -  --commit
-       No items will be deleted unless the C<--commit> flag is present.
+    -  :code:`--man`
 
-    **EXAMPLES**
+       -  Prints the manual, with examples.
 
-    The following are examples of this script:
+    -  :code:`--verbose`
 
-    delete_items.pl --where "items.withdrawn ! 0" --where "items.withdrawn_on < $(date --date="13 month ago" --rfc-3339=date)" --commit
+       -  Prints the "WHERE" clause generated by the collected :code:`--where`
+          arguments, as well as items affected to Standard Out.
 
-    delete_items.pl --where "itemlost >= '1'" --where "itemlost <='4'" --where "itemlost_on < '2014-04-28'" --commit
+       -  The item information printed is
+
+          -  itemnumber
+
+          -  barcode
+
+          -  title
+
+    -  :code:`--where`
+
+       -  The following argument must be a syntactically valid SQL statement
+          which is part of the WHERE clause querying the items table.
+
+       -  Repeatable. If there are multiple :code:`--where` parameters, they
+          will be joined by AND.
+
+    -  :code:`--commit`
+
+       -  No items will be deleted unless this parameter is present.
+
+    **USAGE EXAMPLES**
+
+    ::
+
+     delete_items.pl --where "items.withdrawn != 0" --where "items.withdrawn_on < $(date --date="13 month ago" --rfc-3339=date)" --commit
+
+    This will delete items where the withdrawn status is not zero AND where the
+    withdrawn date is older than 13 months ago.
+
+    ::
+
+     delete_items.pl --where "itemlost >= '1'" --where "itemlost <='4'" --where "itemlost_on < '2014-04-28'" --commit
+
+   This will delete items where the lost status is between 1 and 4 (inclusively)
+   AND that were lost before 2014-04-28.
 
 .. _cron-check-url-quick-label:
 

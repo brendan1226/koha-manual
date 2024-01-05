@@ -211,14 +211,14 @@ list.
 New options for command line tools
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The :ref:`runereport.pl <cron-runreport-label>` has two new parameters:
+The :ref:`runreport.pl <cron-runreport-label>` script has two new parameters:
 
 -  :code:`--send_empty` adds the option to send the email even if the report
    returns no results
 
 -  :code:`--quote` adds the option to specify the quote character for CSV output
 
-The :ref:`writeoff_debts.pl <cron-writeoff-debt-label>` has two new parameters:
+The :ref:`writeoff_debts.pl <cron-writeoff-debt-label>` script has two new parameters:
 
 -  :code:`--category-code` adds the option to limit writeoffs to a specific
    patron category
@@ -227,9 +227,28 @@ The :ref:`writeoff_debts.pl <cron-writeoff-debt-label>` has two new parameters:
    after a specific or calculated date
 
 The :ref:`borrowers-force-messaging-defaults.pl <cron-borrowers-messaging-preferences-label>`
-has two new parameters:
+script has two new parameters:
 
 -  :code:`--library` adds the option to limit updates to patrons from a
    specific library
 
 -  :code:`--message-name` adds the option to limit updates to a specific message
+
+The :ref:`membership\_expiry.pl <cron-notify-patrons-of-expiration-label>`
+script has four new parameters:
+
+-  :code:`-active` adds the option to send notices to "active" patrons only.
+   Activity is determined by the new
+   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference.
+
+-  :code:`-inactive` adds the option to send notices to "inactive" patrons only.
+   Activity is determined by the new
+   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference.
+
+-  :code:`-renew` adds the option to automatically renew patron memberships
+   instead of simply advising them that their membership is about to expire.
+
+-  :code:`-letter_renew` adds the option to use a different notice than the
+   default one, MEMBERSHIP\_RENEWED.

@@ -436,6 +436,10 @@ Patrons in Koha can be edited using one of many edit buttons.
 
 Edit the patron's file and click 'Save'.
 
+.. Warning::
+
+   Note that changing *your own* username will log you out of Koha.
+
 .. _patron-password-label:
 
 Modifying patron passwords
@@ -459,6 +463,10 @@ click the 'Change password' button.
 -  This form can automatically generate a random password if you click the link
    labeled "Click to fill with a randomly generated suggestion. Passwords will
    be displayed as text."
+
+.. Warning::
+
+   Note that changing *your own* username here will log you out of Koha.
 
 Changing the password through this form will also update the password expiry
 date, as set in the :ref:`patron category<patron-categories-label>`.
