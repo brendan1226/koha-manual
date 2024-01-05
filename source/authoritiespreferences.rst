@@ -13,7 +13,7 @@ Authorities
 General
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _authdisplayhierarchy-label:
+.. _additionalFieldsInZ3950ResultAuthSearch-label:
 
 AdditionalFieldsInZ3950ResultAuthSearch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
