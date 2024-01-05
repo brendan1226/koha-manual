@@ -300,27 +300,62 @@ will keep the preservation data from the first train, though you can edit it.
 Add items to the train
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To add an item to the train, click on the 'Add items' button on the top of the page, inside a preservation train.
+There are three ways to add items to a train:
+
+-  from the Waiting list page;
+
+-  :ref:`from the Trains page <adding-items-from-train>`;
+
+-  :ref:`from inside a train <adding-items-from-inside-train>`.
+
+.. _adding-items-from-train-page:
+
+Adding items from the Trains page
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+ .. Note::
+
+      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>` before you can add them to a train.
+
+.. _adding-items-from-inside-train:
+
+Adding items from inside a train
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+   .. Note::
+
+      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>` before you can add them to a train.
+
+From the Trains page:
+
+-  Click on a train's name.
+
+-  Click the 'Add items' button on the top of the page.
+
+-  Enter the first barcode.
 
 |addpreservationitem| 
 
-You arrive on a form, where all the attributes of the processing you chose beforehand are written. 
-All the fields that expect data from the koha database are extracted and the authorized values' drop-down menu are available.   
-All of the fields possess two features : 
+The form displayed shows the item number and attributes for the default processing chosen when creating the train.
 
-   - They are all editable, even when extracted from the koha database or the authorized values. 
+-  All the processing attributes that are database columns are filled with data from the relevant fields.
+ 
+-  All the attributes are editable, even when extracted from the Koha database or the authorized values.
+
+   .. Note:: 
+      
+      None of the modifications here will update the Marc data or the authorized values.
+      The modified data is solely meant for use in the preservation module.
    
-   - All the fields can be duplicated to have multivaluated fields.
+-  Each attribute can be duplicated.
     
 |addpreservationitemmultivalued| 
 
-You can also change the needed fields for this specific item, by choosing the concording processing for this item. 
+You can also change the fields you need for this specific item by switching to another processing. 
 
-    .. Warning::
-       Beware of changing the processings of an item, the train won't be able to show a correct table. 
-
-    .. Note:: 
-       None of the modifications here will update the Marc or the authorized values. The modified data are solely meant for the preservation module.
+   .. Note::
+      
+      If switching to another processing, the train's page will nbe unable to display a table summary. 
 
 
 
