@@ -30,7 +30,8 @@ Settings
 
 The preservation settings are meant for two types of information:
 
-#. storing the chosen statuses (set up as NOT_LOAN :ref:`authorized values <authorized-values-label>`) for the workflow;
+#. storing the chosen item statuses (set up as NOT_LOAN :ref:`authorized values <authorized-values-label>`)
+for the workflow;
 
 #. adding new processings that are meant to be attached to trains.
  
@@ -38,12 +39,12 @@ The preservation settings are meant for two types of information:
 
 |preservationsettings|
 
-.. _preservation-workflow-statuses:
+.. _preservation-general-settings:
 
-Preservation workflow item statuses 
+General settings
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In this section, you can set two different statuses chosen from the NOT_LOAN
+In this section, you can set two different item statuses chosen from the NOT_LOAN
 :ref:`authorized values <authorized-values-label>` category: 
 
 -  Status for item added to waiting list: default items.notforloan status for each item entered in the
@@ -55,9 +56,9 @@ In this section, you can set two different statuses chosen from the NOT_LOAN
 It is also possible to set these through the :ref:`PreservationNotForLoanWaitingListIn <preservationnotforloanwaitinglistin-label>`
 and :ref:`PreservationNotForLoanDefaultTrainIn <preservationnotforloandefaulttrainin-label>` system preferences.
 
-.. _preservation-processing_label:
+.. _preservation-processing-label:
 
-Add a new processing
+Processings
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To add a new processing, click on the 'Add new processing' button.
@@ -100,7 +101,7 @@ entrance hall for the items.
 -  *Get there:* More > Preservation > Waiting list
 
 Adding an item the waiting list will update its 'Not for loan' status according to the value defined in the
-:ref:`preservation settings <preservation-workflow-statuses>`. As long as its status does not change again, the item
+:ref:`preservation settings <preservation-general-settings>`. As long as its status does not change again, the item
 will remain in the waiting list.
 
 This allows staff to make the item unavailable even though it has not yet been sent away for preservation. 
@@ -208,14 +209,15 @@ You can add items to a train:
 
 -  in a batch, :ref:`from the Waiting list page <adding-items-from-waiting-list>`.
 
-.. _adding-items-from-train-page:
+.. _adding-items-from-train:
 
 Adding items from the Trains page
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
    .. Note::
 
-      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>` before you can add them to a train.
+      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>`
+      before you can add them to a train.
 
 From the Trains page, either:
 
@@ -280,7 +282,12 @@ the 'Edit' button in the Items table.
 Train management
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To view a preservation train, click on the train name on the trains page table.
+To view a preservation train, click on the train name on the Trains page table.
+
+.. _show-train-label:
+
+Show train
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 -  *Get there:* More > Preservation > Trains > Show train
 
@@ -307,7 +314,7 @@ in the train.
    .. Note::
       
       The column headers in the items table exactly match the attributes of the chosen
-      :ref:`processing <preservation-processing_label>`.
+      :ref:`processing <preservation-processing-label>`.
       
       If the default NOT_LOAN values for the waiting list and the train are different, the item disappears
       from the waiting list when added to the train. It appears in both otherwise.
@@ -340,6 +347,11 @@ all of the item's information displayed in the table.
       You can print slips in batch. Check the box on the left of the items, then click on 'Print slips'
       at the top of the items table.
 
+.. _close-send-train-label:
+
+Close and send
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 Once all the items have been added and edited, you will need to close the train.
 Click on the 'Close' button on the top of the page. This adds a 'Closed on' date to the train details.
 
@@ -349,12 +361,17 @@ The next step is to physically send the train to the bookbinder. To keep track o
 click the 'Send' button where the 'Close' button used to be. 
 It will update the status of the train to Sent and add a 'Sent on' date to the train details.
 
+.. _receive-train-label:
+
+Receive train
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 Finally, when the train is physically returned to the library, click on the 'Receive' button.
 This adds a 'Received on' date to the train details. 
 
 |receivedtrain|
 
-Occasionally items arriving from the bookbinder have defects and need to be sent back.
+Occasionally, items arriving from the bookbinder have defects and need to be sent back.
 
 You can move any items from your received train to another open train: use the 'Copy' button
 in the Actions column and select the next train for this item to be sent on. Doing this
