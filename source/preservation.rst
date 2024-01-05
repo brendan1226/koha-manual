@@ -123,18 +123,10 @@ A pop-up window appears, with an input field. Type in or scan your barcodes.
    Enter one barcode per line, without spaces or commas. If barcodes are entered incorrectly, only the 
    last one in the list will be added.
 
-.. _add-lastxitems-train-label:
- 
-Add last x items to a train
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+After clicking 'Submit', your new items will show in the table.
 
-To gain time, you can add items to a train immediately after adding them to the waiting list.
-Click on the 'Add last x items to a train' button (where x refers to the number of items you just added).
-
-|addlastitemstotrain| 
-
-In the pop-up window that appears, select the desired train from the list of currently available
-preservation trains; then click 'Submit'.
+A new button to 'Add last x items to a train' also appears. You can use this
+if you want to immediately :ref:`add your items to a train <adding-items-from-waiting-list>` in a batch.
 
 .. _preservation-trainspage-label:
 
@@ -202,6 +194,87 @@ added in the :ref:`Preservation module settings <preservation-settings-label>`.
 
 Click on the 'Submit' button to create the new train and return to the trains page.
 
+.. _add-items-train-label:
+
+Add items
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Once your train has been created, the next step is to add the items that will be sent away for
+this round of preservation.
+
+You can add items to a train:
+
+-  one by one, :ref:`from the Trains page <adding-items-from-train>`;
+
+-  in a batch, :ref:`from the Waiting list page <adding-items-from-waiting-list>`.
+
+.. _adding-items-from-train-page:
+
+Adding items from the Trains page
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+   .. Note::
+
+      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>` before you can add them to a train.
+
+From the Trains page, either:
+
+-  Click the 'Add items' button in the Actions column.
+
+   -  Enter the item's barcode.
+
+-  Or, click on a train's name.
+
+   -  Click the 'Add items' button at the top of the page.
+
+   -  Enter the item's barcode.
+
+|addpreservationitem| 
+
+The form displayed shows the item number and the attributes for the default processing (chosen when creating the train).
+
+-  All the processing attributes that are database columns are filled with data from the relevant fields.
+ 
+-  All the attributes are editable, even when extracted from the Koha database or the authorized values.
+
+   .. Note:: 
+      
+      None of the modifications here will update the Marc data or the authorized values.
+      The modified data is solely meant for use in the preservation module.
+   
+-  Each attribute can be duplicated.
+    
+|addpreservationitemmultivalued| 
+
+You can also change the fields you need for this specific item by switching to another processing. 
+
+   .. Note::
+      
+      If switching to another processing, the train's page will be unable to display a table summary. 
+
+.. _adding-items-from-waiting-list:
+ 
+Adding items from the waiting list
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To gain time, you can add items to a train immediately after :ref:`adding them to the waiting
+list <addto-waitinglist-label>`.
+
+Click on the 'Add last x items to a train' button (where x refers to the number of items you just added).
+
+|addlastitemstotrain| 
+
+In the pop-up window that appears, select the desired train from the list of currently available
+preservation trains; then click 'Submit'.
+
+   .. Note::
+
+      This will add your items to the train as a batch. You will not get the option to edit the
+      processing attributes for individual items.
+
+If you need to edit the processing attributes afterwards, you can do so from the train: use
+the 'Edit' button in the Items table.
+
 .. _train-management-label:
 
 Train management
@@ -213,7 +286,8 @@ To view a preservation train, click on the train name on the trains page table.
 
 The train allows you to perform four different actions:
 
--  Add items: click on the button and a pop-up to add an item into the preservation train will appear.
+-  :ref:`Add item <adding-items-from-train-page>`: click on the button and a pop-up to add an item
+will appear.
 
 -  Edit: the edit button will send you back to the train settings you completed in order to :ref:`create
 the train <preservation-train-label>`.
@@ -232,7 +306,8 @@ in the train.
 
    .. Note::
       
-      The column headers in the items table exactly match the attributes of the chosen :ref:`processing <preservation-processing_label>`.
+      The column headers in the items table exactly match the attributes of the chosen
+      :ref:`processing <preservation-processing_label>`.
       
       If the default NOT_LOAN values for the waiting list and the train are different, the item disappears
       from the waiting list when added to the train. It appears in both otherwise.
@@ -294,68 +369,3 @@ will keep the preservation data from the first train, though you can edit it.
       In this case, the table will instead appear as a raw list of items with their processing data.
       
       |eclectictrain|
-
-.. _add-items-train-label:
-
-Add items to the train
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-There are three ways to add items to a train:
-
--  from the Waiting list page;
-
--  :ref:`from the Trains page <adding-items-from-train>`;
-
--  :ref:`from inside a train <adding-items-from-inside-train>`.
-
-.. _adding-items-from-train-page:
-
-Adding items from the Trains page
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
- .. Note::
-
-      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>` before you can add them to a train.
-
-.. _adding-items-from-inside-train:
-
-Adding items from inside a train
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-   .. Note::
-
-      You have to :ref:`add your items to the waiting list <addto-waitinglist-label>` before you can add them to a train.
-
-From the Trains page:
-
--  Click on a train's name.
-
--  Click the 'Add items' button on the top of the page.
-
--  Enter the first barcode.
-
-|addpreservationitem| 
-
-The form displayed shows the item number and attributes for the default processing chosen when creating the train.
-
--  All the processing attributes that are database columns are filled with data from the relevant fields.
- 
--  All the attributes are editable, even when extracted from the Koha database or the authorized values.
-
-   .. Note:: 
-      
-      None of the modifications here will update the Marc data or the authorized values.
-      The modified data is solely meant for use in the preservation module.
-   
--  Each attribute can be duplicated.
-    
-|addpreservationitemmultivalued| 
-
-You can also change the fields you need for this specific item by switching to another processing. 
-
-   .. Note::
-      
-      If switching to another processing, the train's page will nbe unable to display a table summary. 
-
-
-
