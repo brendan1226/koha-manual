@@ -1558,7 +1558,7 @@ to cancel the hold and choose a hold cancellation reason.
 
 .. Note::
 
-   Hold cancellation reasons are connected to the Authorized Value :ref:`HOLD\_CANCELLATION <hold_cancellation_label>`.
+   Hold cancellation reasons are connected to the :ref:`authorized values<existing-values-label>`.
 
 |holdwaitingcheckinwarn|
 
@@ -1572,12 +1572,12 @@ to cancel the hold and choose a hold cancellation reason.
    -  If you cancel the hold and further holds exist for the item you will be
       presented with a new option to confirm the hold for the next patron.
    -  A reason can be allocated to the cancellation of the hold. A notice can be sent to the patron
-      why this hold was cancelled.
+      explaining why this hold was cancelled.
 
-.. Note::
+.. Warning::
 
-   A notice can be created, "HOLD_CANCELLATION" to customize the content of this email with the :ref:`notices and slips tool <notices-and-slips-label>.
-
+   If you want to send a notice with the cancellation reason, you will need to :ref:`add a new notice     
+   <adding-notices-and-slips-label>` with code "HOLD_CANCELLATION" if you do not have one already.
    
 .. _curbside-pickups-label:
 
