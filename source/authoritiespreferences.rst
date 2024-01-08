@@ -18,6 +18,10 @@ General
 AdditionalFieldsInZ3950ResultAuthSearch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was introduced in version 23.11 of Koha.
+
 Asks: Display the MARC field/subfields \_\_\_ in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: "001, 035$a").
 
 Description:
@@ -32,6 +36,8 @@ Asks: Display the MARC field/subfields ___ in the 'Additional fields' column of 
 Description:
 
 -  This system preference lets you display additional information from the MARC record in the authority Z39.50/SRU search result lists.
+
+.. _authdisplayhierarchy-label:
 
 AuthDisplayHierarchy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
