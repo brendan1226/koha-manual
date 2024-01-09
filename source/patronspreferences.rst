@@ -845,6 +845,47 @@ Description:
 -  The notification sent is based on the PASSWORD\_CHANGE template. It can be
    customized in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
+.. _phonenotification-label:
+
+PhoneNotification
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patron phone notifications generation. A plugin will be required
+to process the phone notifications.
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Default: Disable
+
+Description:
+
+-  This system preference is used to enable phone notifications with a vendor
+   other than Talking Tech i-tiva.
+
+-  A plugin must be installed to manage phone notifications (handling phone
+   calls, changing the notice status, etc.), Koha by itself will not do
+   anything with phone notifications.
+
+See also: :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotification-label>`
+
+.. Note::
+
+   This system preference requires that the
+   :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` be
+   set to 'Allow'.
+
+.. Warning::
+
+   PhoneNotification and
+   :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotification-label>`
+   cannot be enabled at the same time. If PhoneNotification is enabled,
+   :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotification-label>`
+   should be disabled.
+
 .. _smssenddriver-label:
 
 SMSSendDriver
@@ -923,24 +964,36 @@ TalkingTechItivaPhoneNotification
 Asks: \_\_\_ patron phone notifications using Talking Tech i-tiva
 (overdue notices, advance notices and holds notices are currently supported).
 
-Default: Disable
-
 Values:
 
 -  Disable
 
 -  Enable
 
+Default: Disable
+
 Description:
+
+-  This system preference is used to enable automatic phone call notifications
+   with the :ref:`Talking Tech i-tiva <talking-tech-label>` vendor.
 
 -  To learn more about setting up this third party product view the
    :ref:`Talking Tech <talking-tech-label>` chapter.
 
-    **Important**
+See also: :ref:`PhoneNotification <phonenotification-label>`
 
-    Requires that you have
-    :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` set
-    to Allow to use.
+.. Note::
+
+   This system preference requires that the
+   :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` be
+   set to 'Allow'.
+
+.. Warning::
+
+   :ref:`PhoneNotification <phonenotification-label>` and
+   TalkingTechItivaPhoneNotification cannot be enabled at the same time. If
+   :ref:`PhoneNotification <phonenotification-label>` is enabled,
+   TalkingTechItivaPhoneNotification should be disabled.
 
 .. _useemailreceipts-label:
 

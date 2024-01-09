@@ -166,6 +166,32 @@ To add a new library:
       :ref:`'Libraries' page on the OPAC <opaclibrariespage-label>`, as well as
       as a limit option in the OPAC advanced search.
 
+   -  UserJS: use this field to add custom JavaScript to the OPAC of this
+      library (when patrons are logged in, or if there is a
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+
+      .. Admonition:: Version
+
+         This feature was added in Koha version 23.11.
+
+      .. Note::
+
+         General modifications applicable to all libraries can be put in the
+         :ref:`OPACUserJS <opacuserjs-label>` system preference.
+
+   -  UserCSS: use this field to add custom CSS to the OPAC of this
+      library (when patrons are logged in, or if there is a
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+
+      .. Admonition:: Version
+
+         This feature was added in Koha version 23.11.
+
+      .. Note::
+
+         General modifications applicable to all libraries can be put in the
+         :ref:`OPACUserCSS <opacusercss-label>` system preference.
+
 .. _editing/deleting-a-library-label:
 
 Editing/deleting a library
@@ -6394,48 +6420,63 @@ libraries (in the Americas):
 
 .. _add-a-sru-target-label:
 
-Add a SRU target
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Adding an SRU target
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 -  From the main Z39.50/SRU page, click 'New SRU server'
 
-   |image234|
+   |newsru|
 
-   -  'Server name' should be populated with a name that will help you
-      identify the source (such as the library name).
+   -  Server name: enter a name that will help you identify the source (such as
+      the library name).
 
-   -  'Hostname' will be the address to the Z39.50 target.
+   -  Hostname: enter the address (URL) to the SRU target.
 
-   -  'Port' tells Koha what port to listen on to get results from this
-      target.
+   -  Port: enter which port to listen on to get results from this target.
 
-   -  'Userid' and 'Password' are only required for servers that are
-      password protected.
+   -  Database: enter the name of the database.
 
-   -  Check the 'Preselected' box if you want this target to always be
+   -  Userid: some servers might be password protected. If that is the case for
+      the server you are trying to add, enter your user ID for that source.
+
+   -  Password: if the server is password protected, enter your password for
+      that source.
+
+   -  Preselected: check this box if you want this target to always be
       selected by default.
 
-   -  'Rank' lets you enter where in the list you'd like this target to
-      appear.
+   -  Rank: enter a number representing where in the list you'd like this target
+      to appear. 0 is the top position, then 1, 2, etc.
 
-      -  If this is left blank the targets will be in alphabetical
-         order.
+      -  If this is left blank the targets will be in alphabetical order.
 
-   -  'Syntax' is the MARC flavor you use.
+   -  Syntax: choose the MARC flavor used by this target.
 
-   -  'Encoding' tells the system how to read special characters.
+   -  Encoding: choose the character encoding used by this target.
 
-   -  'Timeout' is helpful for targets that take a long while. You can
-      set the timeout so that it doesn't keep trying the target if
-      results aren't found in a reasonable amount of time.
+      .. Note::
 
-   -  'Additional SRU options' is where you can enter additional options
-      of the external server here, like sru\_version=1.1 or
-      schema=marc21, etc. Note that these options are server dependent.
+         If you notice special characters don't appear correctly when you
+         import records through Z39.50, it means the encoding is wrong. Change
+         it to another and try importing again.
 
-   -  'SRU Search field mapping' lets you add or update the mapping from
+   -  Timeout: enter a number of seconds after which to stop trying to search
+      the target if results aren't found in a reasonable amount of time. It is
+      helpful for targets that take a long while.
+
+   -  Record type: choose if this is a bibliographic or an authority target.
+
+   -  Additional SRU options: enter additional options of the external server
+      here, like :code:`sru\_version=1.1` or :code:`schema=marc21`, etc. Note
+      that these options are server dependent.
+
+   -  SRU Search field mapping: click 'Modify' to add or update the mapping from
       the available fields on the Koha search form to the specific
       server dependent index names.
+
+      |srumappingbiblios|
+
+      |srumappingauthorities|
 
       -  To further refine your searches, you could add the following
          index names to the SRU search field mappings. To do this, edit
@@ -6459,23 +6500,27 @@ Add a SRU target
 
          Table: SRU mapping
 
-   -  'XSLT file(s)' lets enter one or more (comma-separated) XSLT file
-      names that you want to apply on the search results.
+   -  XSLT file(s) for transforming results: enter one or more (comma-separated)
+      XSLT file names that you want to apply on the search results.
 
       -  When retrieving records from external targets you may wish to
          automate some changes to those records. XSLT's allow you to do
          this. Koha ships with some sample XSLT files in the
          /koha-tmpl/intranet-tmpl/prog/en/xslt/ directory ready for use:
 
-         -  Del952.xsl: Remove items (MARC21/NORMARC)
+         -  Del952.xsl: Remove Koha items (field 952) (MARC21)
 
-         -  Del995.xsl: Remove items (UNIMARC)
+         -  Del995.xsl: Remove Koha items (field 995) (UNIMARC)
 
-         -  Del9LinksExcept952.xsl: Remove $9 links. Skip item fields
-            (MARC21/NORMARC)
+         -  Del9LinksExcept952.xsl: Remove links to authorities in
+            bibliographic records ($9), except in the case of 952$9 (itemnumber)
+            (MARC21)
 
-         -  Del9LinksExcept995.xsl: Remove $9 links. Skip item fields
+         -  Del9LinksExcept995.xsl: Remove links to authorities in
+            bibliographic records ($9), except in the case of 995$9 (itemnumber)
             (UNIMARC)
+
+-  Click 'Save'.
 
 .. _smtp-servers-label:
 

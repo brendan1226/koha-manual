@@ -68,9 +68,9 @@ fill out the 'Collect payment' form.
    attached to a patron file, it cannot be partially paid.
 
 -  Amount tendered: enter the actual amount handed to you by the patron. The
-   amount tendered must be equal or greater than 'Amoung being paid'.
+   amount tendered must be equal or greater than 'Amount being paid'.
 
--  Change to give: if the amount tendered is greater than the amoung being paid,
+-  Change to give: if the amount tendered is greater than the amount being paid,
    Koha will calculate how much change should be returned to the patron.
 
 -  Payment type: choose the type of payment.

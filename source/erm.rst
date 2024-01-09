@@ -760,7 +760,7 @@ If the Data provider is Active you will receive a success or failure message.
 
 **Run now**
 
-This will trigger an immediate harvest of the source. Run now also prompts you to provide and start and end harvest date.
+This will trigger an immediate harvest of the source. Run now also prompts you to provide a start and end harvest date.
 
 .. image:: ./images/erm/image57.png
 
@@ -768,7 +768,7 @@ You will also see a link to the background job. There is one background job per 
 
 .. image:: ./images/erm/image61.png
 
-The summary page will give you a list of report rows processed and the number of titles imported into Koha. In addition how many statistic counts have been added to the tables. Each successfully added title will have a check mark next to it to indicate it is a newly added title.
+The summary page will give you a list of the report rows processed from the incoming COUNTER file and the number of provider title records imported into Koha. In addition it shows the number of usage statistic counts that have been added to the data provider title tables. Each successfully added new title will have a check mark next to it to indicate it has been newly added.
 
 .. image:: ./images/erm/image63.png
 
@@ -863,9 +863,9 @@ Select report data
 -  Choose report
 
    (Required) Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the 
-   data provider support TR_J1 and TR_J2, these are the only report types you will see listed. 
+   data provider supports TR_J1 and TR_J2 for example, these are the only report types you will see listed. 
 
-   If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type(s).
+   If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type.
 
 .. image:: ./images/erm/image77.png
 
@@ -881,7 +881,7 @@ If you don't select a metric type, all metric types will be displayed in your re
 -  Choose access type
 
    For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these 
-   reports you will see that the access type field becomes active and offers and option of Controlled and OA_Gold.  
+   reports you will see that the access type field becomes active and offers an option of Controlled and OA_Gold.  
 
 -  Start year
 
@@ -889,7 +889,7 @@ If you don't select a metric type, all metric types will be displayed in your re
 
 -  Start month
 
-   You can (optionally) specify a specfic month if you are trying to look at data for a specific period. 
+   You can (optionally) specify a month if you are trying to look at data for a specific period. 
 
 -  End year
 
@@ -914,14 +914,14 @@ By default, the Provider name is output to your report but you can also include 
 
 .. image:: ./images/erm/image81.png
 
-For more information about all the COUNTER reports see `here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_.
+Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_ for information about all the COUNTER reports.
 
 Select date display method
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 When set to Yes, the data will always be listed by a 12 month period from January to December. This is to make the report readable on the screen. On the report output you will have the option to toggle by year if you have selected data for more than one year. 
 
-When set to No, you will have one column for every month selected. Obviously, if you have many months selected you maybe required to use your scrollbar to navigate the results on the page. 
+When set to No, you will have one column for every month selected. Obviously, if you have many months selected you may be required to use your scrollbar to navigate the results on the page. 
 
 You can Save your report by entering a name and selecting "Save report"
 
@@ -957,16 +957,16 @@ This script will run the SUSHI harvesting for any Active usage data providers. A
 
 Parameters:
 
-``--help or -h (get help)``
+:code:`--help or -h` (get help)
 
-``--begin-date (begin date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21'))``
+:code:`--begin-date` (begin date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21'))
 
-``--end-date (end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21'))``
+:code:`--end-date` (end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21'))
 
-``--dry-run (only produce a run report, without actually doing anything permanent)``
+:code:`--dry-run` (only produce a run report, without actually doing anything permanent)
 
-``--debug (print additional debugging info during run)``
+:code:`--debug` (print additional debugging info during run)
 
 Usage example:
 
-`./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug`
+:code:`./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug`

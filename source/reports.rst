@@ -215,12 +215,13 @@ groups.
 
 .. _report-writing-tips-label:
 
-Report writing tips
-'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+SQL Report writing tips
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. _report-writing-tips-autocomplete-label:
 
-**Autocomplete**
+Autocomplete
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 When you start typing in the SQL field, autocomplete options will be displayed.
 
@@ -250,7 +251,8 @@ Autocomplete options include:
 
 .. _report-writing-tips-runtime-parameters-label:
    
-**Runtime parameters**
+Runtime parameters
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you feel that your report might be too resource intensive you
 might want to consider using runtime parameters to your query.
@@ -432,7 +434,8 @@ Example 5
 
 .. _report-writing-tips-column-names-label:
 
-**Column names**
+Column names
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 You can use an SQL alias to rename columns.
 
@@ -454,7 +457,8 @@ Example
 
 .. _report-writing-tips-hyperlinks-label:
 
-**Hyperlinks**
+Hyperlinks
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 It can be useful to add clickable links to reports to make it easier for staff to navigate directly to specific results.
 
@@ -622,33 +626,112 @@ The form to edit the report will appear. Use the "update button" to save your mo
 .. _running-custom-reports-label:
 
 Running custom reports
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Once custom reports are saved to Koha, you can run them by going to the
-Saved Reports page and clicking the 'Actions' button to the right of the
-report and choosing 'Run'.
+Saved Reports page and clicking the 'Run' button to the right of the
+report.
 
-|image899|
+|savedreports|
 
-When you report runs you will either be asked for some values
+When your report runs, you will either be asked for some values,
 
-|image900|
+|runtimeparameterex1|
 
-or you will see the results right away
+or you will see the results right away.
 
-|image901|
+|reportresults|
 
-From the results you can choose to rerun the report by clicking 'Run
-report' at the top, edit the report by clicking the 'Edit' button or
-starting over and creating a new report by using the 'New' button. You
-can also download your results by choosing a file type at the bottom of
-the results next to the 'Download the report' label and clicking
-'Download.'
+From the results you can do various actions with the button bar at the top of
+the page.
 
-    **Note**
+-  New report: create a brand new report.
 
-    A comma separated text file is a CSV file and it can be opened by
-    any spreadsheet application.
+   -  New guided report: goes to the
+      :ref:`guided report wizard <guided-report-wizard-label>`
+
+   -  New SQL report: goes to the :ref:`create from SQL <report-from-sql-label>`
+      section
+
+   -  New SQL from Mana: this option only appears if
+      :ref:`Mana is set up <share-with-mana-kb-label>`, to
+      :ref:`search Mana for an existing SQL report <mana-SQL-report-label>`.
+
+-  Edit:
+
+   -  Edit: :ref:`edit the current report <edit-custom-reports-label>`
+
+   -  Duplicate:
+      :ref:`create a new report from the existing one <duplicate-report-label>`
+
+   -  Delete: delete the current report
+
+-  Run report: rerun the report
+
+-  Run with template: this button only appears if you have notice templates in
+   the :ref:`notices and slips tool <notices-and-slips-label>` that are for
+   reports.
+
+   .. Tip::
+
+      To view the results in a format other than the traditional table, you can
+      create a template in the :ref:`notices and slips tool <notices-and-slips-label>`.
+
+      For example, to view patron information in 'card' form,
+
+      -  Go to :ref:`Tools > Notices and slips <notices-and-slips-label>`.
+
+      -  Click ':ref:`New notice <adding-notices-and-slips-label>`', and choose
+         'Reports'.
+
+      -  Fill out the code and name for the slip. The name will be what appears
+         in the 'Run with template' menu.
+
+      -  In the 'Print' template section, paste the code::
+
+          [% FOREACH b IN data %]
+          <div class="panel panel-default">
+            <div class="panel-heading">[% b.surname %], [% b.firstname %]</div>
+            <div class="panel-body">Expiration: [% b.dateexpiry %]</div>
+            <div class="panel-footer">ID: [% b.borrowernumber %]</div>
+          </div>
+          [% END %]
+
+      -  Click 'Save'.
+
+      -  In a report with patron information, for example,
+
+         ::
+
+           SELECT * FROM borrowers LIMIT 50
+
+         Click 'Run with template' and choose the template.
+
+      Instead of a table, the results will appear in 'card' form.
+
+      |runwithtemplateex|   
+
+-  Schedule: schedule the report to be run at a later time with the
+   :ref:`task scheduler tool <task-scheduler-label>`
+
+-  Download: download the results
+
+   -  Comma separated text (.csv): a comma separated text file is a CSV file
+      and it can be opened by any spreadsheet application or a text editor
+
+   -  Tab separated text: a tab separated text can also be opened by any
+      spreadsheet or a text editor
+
+   -  Open Document Spreadsheet: ODS is an open-source spreadsheet file that can
+      be opened in most spreadsheet applications
+
+-  Show SQL code: show the SQL query used to get those results
+
+-  Create chart: create a pie chart or a line/bar chart with the visible results
+
+-  Fetch all data for chart: make all the data visible to make a chart with all
+   the data
+
 
 .. _send-report-output-to-batch-modification-tools-label:
 

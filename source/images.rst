@@ -386,6 +386,9 @@
 .. |newsmtpserver| image:: images/admin/additional/newsmtpserver.png
         :alt: New SMTP server form
 
+.. |newsru| image:: images/admin/additional/newsru.png
+        :alt: New SRU server form
+
 .. |newz39| image:: images/admin/additional/newz39.png
         :alt: New Z39.50 server form
 
@@ -397,6 +400,12 @@
 
 .. |smtpservers| image:: images/admin/additional/smtpservers.png
         :alt: Main page of the SMTP servers configuration section, there are no servers except the default
+
+.. |srumappingauthorities| image:: images/admin/additional/srumappingauthorities.png
+        :alt: Pop up window to add SRU search field mapping for authorities, fields are keyword (any), name (any), author (any), author (personal), author (corporate), author (meeting/conference), control number, subject heading, subject sub-division, title (any), and title (uniform). Each field has a text field to be filled.
+
+.. |srumappingbiblios| image:: images/admin/additional/srumappingbiblios.png
+        :alt: Pop up window to add SRU search field mapping for bibliographic records, visible fields are title, author, ISBN, ISSN, LC call number, subject, control number, dewey, any, and standard ID. Each field has a text field to be filled.
 
 .. |tablesettings| image:: images/admin/additional/tablesettings.png
         :alt: Screenshot of the Table settings page, where we can see all the modules of Koha that have customizable tables
@@ -900,8 +909,20 @@
 
 .. CATALOGING
 
+.. |006builder| image:: images/cataloging/006builder.png
+        :alt: MARC21 006 value builder
+
+.. |007builder| image:: images/cataloging/007builder.png
+        :alt: MARC21 007 value builder
+
+.. |008builderauthority| image:: images/cataloging/008builderauthority.png
+        :alt: MARC21 008 value builder for authority records
+
 .. |008plugin| image:: images/cataloging/008plugin.png
-        :alt: 008 value builder
+        :alt: MARC21 008 value builder
+
+.. |856uupload| image:: images/cataloging/856uupload.png
+        :alt: View of the 856 MARC21 field in the basic editor, there is an upload button next to subfield $u
 
 .. |addaction| image:: images/cataloging/marcmodtemplates/addaction.png
         :alt: Add a new action box where the following values are chosen: Update existing or add new field(s) 942 c with value EBOOK Description: Add the record-level itemtype
@@ -1035,6 +1056,15 @@
 .. |checkitems| image:: images/cataloging/marcimport/checkitems.png
         :alt: Dropdown list of available options for importing items
 
+.. |cnbrowser| image:: images/cataloging/cnbrowser.png
+        :alt: Call number browser pop-up window, the search was for 822.33 S in the Dewey Decimal Classification scheme. The results show 15 titles with callnumbers ranging from 822.33 H521 and 822.33 HEN, then a thin green line indicating where 822.33 S would be, followed by more results with the callnumbers 822.33 SHA.
+
+.. |cnbrowserempty| image:: images/cataloging/cnbrowserempty.png
+        :alt: Call number browser pop-up window, with a field to search the call number, and a drop-down menu to choose the classification scheme.
+
+.. |cnbrowsermatch| image:: images/cataloging/cnbrowsermatch.png
+        :alt: Call number browser pop-up window, the search was for 822.33 HEN in the Dewey Decimal Classification scheme. The results show some titles callnumbers that come before 822.33 HEN, and all the results with the callnumber 822.33 HEN are in red.
+
 .. |concerndetails| image:: images/cataloging/concerndetails.png
         :alt: Details of a catalog concern, the text the reporter submitted is visible, there is a field to enter an update, a 'Notify' check box, and buttons are 'Resolve' and 'Comment'
 
@@ -1129,10 +1159,10 @@
         :alt: History section of the item details page, showing the accession date, number of total checkouts with possibility of viewing the checkout history, date and time last seen, date last borrowed, public and non-public notes.
 
 .. |itemstab-iteminformation| image:: images/cataloging/itemstab-iteminformation.png
-        :alt: Item information section of the item details page, showing the item's home library, item type, call number, and replacement price.
+        :alt: Item information section of the item details page, showing the item's home library, item type, collection, call number, copy number, shelving location, and replacement price.
 
 .. |itemstab-priority| image:: images/cataloging/itemstab-priority.png
-        :alt: Priority section of the item details page, showing if the item is excluded from local holds priority.
+        :alt: Priority section of the item details page, showing if the item is excluded from local holds priority and if it is bookable.
 
 .. |itemstab-statuses| image:: images/cataloging/itemstab-statuses.png
         :alt: Statuses section of the item details page, showing the current library, checkout status, current renewals, lost status, damaged status, and withdrawn status
@@ -1171,7 +1201,10 @@
         :alt: Table of currently available layouts
 
 .. |leaderbuilder| image:: images/cataloging/leaderbuilder.png
-        :alt: Leader value builder
+        :alt: MARC21 leader value builder for bibliographic records
+
+.. |leaderbuilderauthority| image:: images/cataloging/leaderbuilderauthority.png
+        :alt: MARC21 leader value builder for authority records
 
 .. |leftpagemargin| image:: images/cataloging/labelcreator/leftpagemargin.png
         :alt: Image showing a barcode label, a double arrow indicates the left page margin, pointing from the left side of the page to the left side of the label
@@ -1436,6 +1469,12 @@
 
 .. |uploadcoverimgtooloptions| image:: images/cataloging/uploadlocalimg/uploadcoverimgtooloptions.png
         :alt: Options after choosing the image file in the upload local cover image tool: ZIP file or image file, bibliographic record number, and the choice to replace existing covers
+
+.. |uploadfilebib| image:: images/cataloging/uploadfilebib.png
+        :alt: Upload file to a bibliographic record pop-up window
+
+.. |uploadfilechoose| image:: images/cataloging/uploadfilechoose.png
+        :alt: Upload file pop-up window showing the uploaded file with three buttons: Choose, Download, Delete
 
 .. |uploadimage| image:: images/cataloging/uploadlocalimg/uploadimage.png
         :alt: The Edit menu in a bibliographic record is opened and the cursor is on the 'Upload image' option
@@ -2296,6 +2335,27 @@
 .. |holdssummary| image:: images/patrons/holdssummary.png
         :alt: Table of patron's current holds
 
+.. |housebounddeliveries| image:: images/patrons/housebounddeliveries.png
+        :alt: Housebound profile in a patron's file. Under the preferences (delivery day, frequency, preferred materials, etc.), there is a 'Deliveries' section, with a 'Add a new delivery' button
+
+.. |housebounddeliveries1| image:: images/patrons/housebounddeliveries1.png
+        :alt: New housebound delivery form
+
+.. |housebounddeliveries2| image:: images/patrons/housebounddeliveries2.png
+        :alt: Housebound profile in a patron's file. Under the 'Deliveries' section, there is a table with delivery information (date, chooser, deliverer, and action buttons)
+
+.. |houseboundprofile| image:: images/patrons/houseboundprofile.png
+        :alt: Housebound form in a patron account, fields are Delivery day, Frequency, Preferred materials, Subjects, Authors, Referral, and Notes
+
+.. |houseboundroles| image:: images/patrons/houseboundroles.png
+        :alt: View of a patron file, after the main block with the patron's contact information, there is a 'Housebound roles' block
+
+.. |houseboundroleschooser| image:: images/patrons/houseboundroleschooser.png
+        :alt: 'Housebound roles' section of the patron form, the 'Chooser' role is set to 'Yes'
+
+.. |houseboundrolesdeliverer| image:: images/patrons/houseboundrolesdeliverer.png
+        :alt: 'Housebound roles' section of the patron form, the 'Deliverer' role is set to 'Yes'
+
 .. |internalnote| image:: images/patrons/internalnote.png
         :alt: Pop-up modal for 'Add message' with the option 'Add a message for Staff - Internal note' chosen
 
@@ -2569,6 +2629,9 @@
 .. |reportgroup| image:: images/reports/reportgroup.png
         :alt: New report from SQL form, the group drop-down menu is open
 
+.. |reportresults| image:: images/reports/reportresults.png
+        :alt: Page showing results from a report called New patrons. Buttons at the top are: New report, Edit, Run report, Schedule, Download, Show SQL code, Create chart, Fetch all data for chart. The report ID (4) is displayed next to the report name (New patrons). There is a note saying "Note: Will ask for month and year". Total number of results: 6. Columns are branchcode, categorycode, and COUNT(*). There are various values in the table.
+
 .. |reportsmain| image:: images/reports/reportsmain.png
         :alt: Reports main page
 
@@ -2589,6 +2652,9 @@
 
 .. |runtimeparameters| image:: images/reports/runtimeparameters.png
         :alt: The Insert runtime parameter button is pressed and the different options are shown
+
+.. |runwithtemplateex| image:: images/reports/runwithtemplateex.png
+        :alt: Report results where patrons are displayed one after the other in separate 'cards' with the surname, name, expiration date and ID (borrowernumber).
 
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
@@ -2751,7 +2817,7 @@
         :alt: Subscription search results, two subscriptions are selected and the option Edit selected serials is available
 
 .. |serialsmodule| image:: images/serials/serialsmodule.png
-        :alt: Main page of the serials module with the left hand side menu and the New subscription button
+        :alt: Main page of the serials module with the left hand side menu, the New subscription button, and the subscription search form
 
 .. |subexpiresearch| image:: images/serials/subexpiresearch.png
         :alt: Check subscription expiration search form
@@ -2895,11 +2961,32 @@
 .. |newclubtemplate-enrollmentfields| image:: images/tools/patronclubs/newclubtemplate-enrollmentfields.png
         :alt: Form to add enrollment fields to a club template
 
+.. |newemail| image:: images/tools/notices/newemail.png
+        :alt: Form to create a new notice, the Email section is expanded
+
+.. |newnotice| image:: images/tools/notices/newnotice.png
+        :alt: New notice button is pressed and the list of notice types is displayed
+
+.. |newnoticeform| image:: images/tools/notices/newnoticeform.png
+        :alt: Form to create a new notice
+
 .. |newpatronlist| image:: images/tools/patronlists/newpatronlist.png
         :alt: New patron list form
 
+.. |newphone| image:: images/tools/notices/newphone.png
+        :alt: Form to create a new notice, the Phone section is expanded
+
+.. |newphoneitiva| image:: images/tools/notices/newphoneitiva.png
+        :alt: Form to create a new notice, the Phone (i-tiva) section is expanded
+
+.. |newprint| image:: images/tools/notices/newprint.png
+        :alt: Form to create a new notice, the Print section is expanded
+
 .. |newquote| image:: images/tools/qotd/newquote.png 
         :alt: New quote form
+
+.. |newsms| image:: images/tools/notices/newsms.png
+        :alt: Form to create a new notice, the SMS section is expanded
 
 .. |news| image:: images/tools/additionalcontent/news.png
         :alt: News tool main page
@@ -2909,6 +2996,12 @@
 
 .. |nocomments| image:: images/tools/comments/nocomments.png
         :alt: List of comments moderation when no comments
+
+.. |notice_translation| image:: images/tools/notices/notice_translation.png
+        :alt: Form to create a new notice, the email, print and sms sections are inside a tab called "Default", other tabs available are Français (fr-CA) and English (en)
+
+.. |notices| image:: images/tools/notices/notices.png
+        :alt: List of notices
 
 .. |opacnavexample| image:: images/tools/additionalcontent/opacnavexample.png
         :alt: Example of an OpacNav HTML customization with links to pages
@@ -3059,7 +3152,6 @@
         :alt: Classification sources, classification filing rules and classification splitting rules tables
 .. |image208| image:: images/admin/cataloging/addclasssource.png
         :alt: Form to add a new classification source
-.. |image234| image:: images/admin/additional/newsru.png
 .. |image235| image:: images/admin/additional/didyoumean.png
 .. |image236| image:: images/admin/additional/didyoumeandrag.png
 .. |image237| image:: images/admin/additional/didyoumeanopacexplode.png
@@ -3068,8 +3160,6 @@
 .. |image255| image:: images/tools/importpatrons/importpatrons.png
 .. |image256| image:: images/tools/importpatrons/patronmatch.png
 .. |image257| image:: images/tools/importpatrons/patronmatching.png
-.. |image258| image:: images/tools/notices/notices.png
-.. |image259| image:: images/tools/notices/newnotice.png
 .. |image260| image:: images/tools/triggers.png
 .. |image261| image:: images/tools/patroncards/addlayout.png
 .. |image263| image:: images/tools/patroncards/managelayouts.png
@@ -3316,9 +3406,6 @@
 .. |image736| image:: images/coursereserves/coursesopac.png
 .. |image737| image:: images/coursereserves/courseopac.png
 .. |image895| image:: images/reports/duplicatereport.png
-.. |image899| image:: images/reports/runreport.png
-.. |image900| image:: images/reports/reportparameters.png
-.. |image901| image:: images/reports/reportresults.png
 .. |image903| image:: images/reports/acqnumbers.png
 .. |image904| image:: images/reports/acqtotal.png
 .. |image905| image:: images/reports/acqamounts.png
@@ -3538,10 +3625,6 @@
 .. |image1215| image:: images/admin/additional/smsproviders.png
 .. |image1216| image:: images/admin/additional/smsadd.png
 .. |image1217| image:: images/admin/additional/smsopacoptions.png
-.. |image1220| image:: images/tools/notices/newemail.png
-.. |image1221| image:: images/tools/notices/newphone.png
-.. |image1222| image:: images/tools/notices/newprint.png
-.. |image1223| image:: images/tools/notices/newsms.png
 .. |image1224| image:: images/tools/patroncards/newlayout.png
 .. |image1225| image:: images/tools/patroncards/noitemsbatch.png
 .. |image1227| image:: images/tools/patroncards/addpatrons.png
@@ -3561,9 +3644,6 @@
 .. |image1261| image:: images/circ/syncedoffline.png
 .. |image1263| image:: images/cataloging/advancededitor.png
 .. |image1264| image:: images/cataloging/uploadwarning.png
-.. |image1265| image:: images/cataloging/uploadfilebib.png
-.. |image1266| image:: images/cataloging/uploadedfiles.png
-.. |image1267| image:: images/cataloging/cnbrowser.png
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
 .. |image1295| image:: images/opac/editadvanced.png
@@ -3593,7 +3673,6 @@
 .. |image1332| image:: images/circ/selfcheckinaddbarcode.png
 .. |image1333| image:: images/circ/selfcheckincheckin.png
 .. |image1334| image:: images/cataloging/uploadedfiledetail.png
-.. |image1335| image:: images/tools/notices/notice_translation.png
 .. |image1336| image:: images/webservices/manageapikeysmenu.png
 .. |image1337| image:: images/webservices/noapikeysdefined.png
 .. |image1338| image:: images/webservices/clientid-secret-description.png
@@ -3602,14 +3681,6 @@
 .. |image1341| image:: images/opac/emojipicker.png
 .. |image1342| image:: images/tools/notices/preview-data.png
 .. |image1343| image:: images/reports/senditemnumberstobatch.png
-.. |image1347| image:: images/patrons/houseboundtab.png
-.. |image1348| image:: images/patrons/houseboundprofile.png
-.. |image1349| image:: images/patrons/houseboundroles.png
-.. |image1350| image:: images/patrons/houseboundroleschooser.png
-.. |image1351| image:: images/patrons/houseboundrolesdeliverer.png
-.. |image1352| image:: images/patrons/housebounddeliveries.png
-.. |image1353| image:: images/patrons/housebounddeliveries1.png
-.. |image1354| image:: images/patrons/housebounddeliveries2.png
 .. |image1355| image:: images/tools/importpatrons/patronattributes.png
 .. |image1357| image:: images/coursereserves/additem.png
 .. |image1358| image:: images/coursereserves/batchadditems.png

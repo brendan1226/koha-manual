@@ -47,6 +47,28 @@ deletion, cron jobs, or patron merging.
 Use this for your statistical patrons, SIP2 users, self checkout users and
 superadmins.
 
+.. _whats-new-23-11-custom-slips-label:
+
+Custom slips
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to create custom slips that will be available from the
+:ref:`'Print' menu in a patron's account <printing-receipts-label>`.
+
+Go to :ref:`Tools > Notices and slips <notices-and-slips-label>` and
+:ref:`create a new slip <adding-notices-and-slips-label>` with the new 'Patrons
+(custom slip)' category.
+
+.. _whats-new-23-11-custom-report-templates-label:
+
+Custom report templates
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to create templates in the
+:ref:`notices and slips tool <notices-and-slips-label>` and use those in the
+:ref:`reports module <reports-label>` when
+:ref:`running SQL reports <running-custom-reports-label>`.
+
 .. _whats-new-23-11-vendor-issues-label:
 
 Vendor issues
@@ -56,6 +78,22 @@ It is now possible to :ref:`record problems with vendors <vendor-issues-label>`
 in the acquisitions module. It is a way to keep track of the various issues that
 might arise in the course of a contract, and it might be helpful when the time
 comes to renegociate.
+
+.. _whats-new-23-11-brach-level-userjs-usercss-label:
+
+Library-level OPAC CSS and JS
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to add custom CSS and JavaScript to an OPAC for a specific
+library. Two new fields were added to the
+:ref:`library form <adding-a-library-label>`:
+
+-  UserJS
+
+-  UserCSS
+
+This code will be used when a patron logs in to the OPAC, or if the system has
+more than one OPAC (through apache configuration files).
 
 .. _whats-new-23-11-html-customization-new-locations-label:
 
@@ -144,6 +182,12 @@ The new :ref:`SerialsDefaultReplyTo <serialsdefaultreplyto-label>`
 allows you to set a specific reply-to email address that will receive replies to
 late serial issues claims sent from the serials module.
 
+**SerialsSearchResultsLimit**
+
+The new :ref:`SerialsSearchResultsLimit <serialssearchresultslimit-label>` system
+preference allows you to limit the number of serial subscription search results
+per page, to be used in systems where there are a lot of subscriptions.
+
 **showLastPatronCount**
 
 The new :ref:`showLastPatronCount <showlastpatroncount-label>` system preference
@@ -161,3 +205,50 @@ was only updated when the patron logged into the OPAC or via SIP2. But this
 excluded patrons who might check out a lot of items from the library, but never
 log into the OPAC. The library can now decide which activities to track from a
 list.
+
+.. _whats-new-23-11-command-line-tools-label:
+
+New options for command line tools
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The :ref:`runreport.pl <cron-runreport-label>` script has two new parameters:
+
+-  :code:`--send_empty` adds the option to send the email even if the report
+   returns no results
+
+-  :code:`--quote` adds the option to specify the quote character for CSV output
+
+The :ref:`writeoff_debts.pl <cron-writeoff-debt-label>` script has two new parameters:
+
+-  :code:`--category-code` adds the option to limit writeoffs to a specific
+   patron category
+
+-  :code:`--added-after` adds the option to limit writeoffs to charges added
+   after a specific or calculated date
+
+The :ref:`borrowers-force-messaging-defaults.pl <cron-borrowers-messaging-preferences-label>`
+script has two new parameters:
+
+-  :code:`--library` adds the option to limit updates to patrons from a
+   specific library
+
+-  :code:`--message-name` adds the option to limit updates to a specific message
+
+The :ref:`membership\_expiry.pl <cron-notify-patrons-of-expiration-label>`
+script has four new parameters:
+
+-  :code:`-active` adds the option to send notices to "active" patrons only.
+   Activity is determined by the new
+   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference.
+
+-  :code:`-inactive` adds the option to send notices to "inactive" patrons only.
+   Activity is determined by the new
+   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+   system preference.
+
+-  :code:`-renew` adds the option to automatically renew patron memberships
+   instead of simply advising them that their membership is about to expire.
+
+-  :code:`-letter_renew` adds the option to use a different notice than the
+   default one, MEMBERSHIP\_RENEWED.
