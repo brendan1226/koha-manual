@@ -449,32 +449,42 @@ Description:
 Results display
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _biblioitemtypeinfo-label:
+.. _authorlinksortby-and-authorlinksortorder-label:
 
 AuthorLinkSortBy and AuthorLinkSortOrder
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was introduced in version 23.11 of Koha.
+
 Asks: By default, sort search results from author links in MARC21 detail pages and result lists by \_\_\_, \_\_\_.
 
-Default: default sort field and order specified in defaultSortField or OPACdefaultSortField, ascending
-
-Values:
+AuthorLinkSortBy values:
 
 -  date added
 -  call number
 -  default sort field and order specified in defaultSortField or OPACdefaultSortField
 -  date of publication
 -  title
-|
+
+AuthorLinkSortBy default: default sort field and order specified in defaultSortField or OPACdefaultSortField
+
+AuthorLinkSortOrder values:
+
 -  ascending
 -  from A to Z
 -  descending
 -  from Z to A
 
+AuthorLinkSortOrder default: ascending
+
 Description: 
 
 -  Authors and contributors in the detail pages are linked to search for more materials of the same persons or institutions. These 
    preferences allow to change the sort order for these links specifically.
+
+.. _biblioitemtypeinfo-label:
 
 BiblioItemtypeInfo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
