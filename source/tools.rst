@@ -2620,23 +2620,23 @@ To add a CSV profile
 
 -  Click on 'New CSV profile'
 
-   |image376|
+   |addcsv|
 
    -  The 'Profile name' will appear on the export pull down list when
       choosing 'Download' from your cart or list
 
-      |image378|
+      |cartdownloadcsv|
 
    -  The 'Profile type' determines what type of fields you plan to use
       (MARC or SQL) to define your profile
 
       -  If you choose MARC then you will need to enter MARC fields
 
-         |image1502|
+         |addcsv-marc|
 
       -  If you choose SQL then you will need to enter SQL database fields
 
-         |image377|
+         |addcsv-sql|
 
    -  The 'Usage' field is used to indicate what type of report this CSV 
       profile is used with
@@ -2710,8 +2710,6 @@ When you have entered in all of the information for your profile,
 simply click 'Submit' and you will be presented with a confirmation
 that your profile has been saved.
 
-|image380|
-
 .. _modify-csv-profiles-label:
 
 Modify CSV profiles
@@ -2743,7 +2741,7 @@ Using CSV profiles
 Your CSV profiles will appear on the export list or cart menu under the
 'Download' button in both the staff client and the OPAC
 
-|image384|
+|listdownloadcsv|
 
 .. _log-viewer-label:
 

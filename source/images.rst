@@ -1923,11 +1923,17 @@
 .. |cart| image:: images/lists/cart.png
         :alt: View of 'Your cart' showing list of titles and functions
 
+.. |cartdownloadcsv| image:: images/lists/cartdownloadcsv.png
+        :alt: View of the cart with the 'Download' button open and "CSV - Simple export" is selected, other options are iso2709, RIS, and BibTex.
+
 .. |itemsaddedcart| image:: images/lists/itemsaddedcart.png
         :alt: Message showing items added to your cart
 
 .. |listcontents| image:: images/lists/listcontents.png
         :alt: View of contents of a list showing titles and functions
+
+.. |listdownloadcsv| image:: images/lists/listdownloadcsv.png
+        :alt: View of a list called 'Shakespeare' with the 'Download list' button open and "CSV - Simple export" is selected, other options are iso2709, RIS, and BibTex.
 
 .. |listofdups| image:: images/lists/listofdups.png
         :alt: Contents of a list called 'To merge', two identical titles are selected
@@ -2877,6 +2883,15 @@
 .. |addadditionalcontent| image:: images/tools/additionalcontent/addadditionalcontent.png
         :alt: New additional content entry form
 
+.. |addcsv| image:: images/tools/csvprofiles/addcsv.png
+        :alt: Add new CSV profile form
+
+.. |addcsv-marc| image:: images/tools/csvprofiles/addcsv-marc.png
+        :alt: Add new CSV profile form filled with MARC information
+
+.. |addcsv-sql| image:: images/tools/csvprofiles/addcsv-sql.png
+        :alt: Add new CSV profile form filled with SQL information
+
 .. |additionalcontent| image:: images/tools/additionalcontent/additionalcontent.png
         :alt: Additional content / HTML customizations main page
 
@@ -3203,20 +3218,11 @@
         :alt: Edit holiday form with the option of generating exceptions for repeating holidays
 .. |image375| image:: images/tools/calendar/calendarhelp.png
         :alt: Text under "Delete this holiday": "This will delete this holiday rule. If it is a repeatable holiday, this option checks for possible exceptions. If an exception exists, this option will remove the exception and set the date to a regular holiday."
-.. |image376| image:: images/tools/csvprofiles/addcsv.png
-        :alt: Add new CSV profile form
-.. |image377| image:: images/tools/csvprofiles/addcsv-sql.png
-        :alt: Add new CSV profile form filled with SQL information
-.. |image378| image:: images/tools/csvprofiles/downloadcsv.png
-        :alt: View of the cart with the Download pull down menu open and "CSV - Record export" is selected
 .. |image379| image:: images/tools/csvprofiles/csvfieldsep.png
         :alt: CSV file opened in a spreadsheet software where we can see the pipes separating subject headings when there are more than one
-.. |image380| image:: images/tools/csvprofiles/csvadded.png
-        :alt: Blue box with the confirmation message "CSV profile added successfully."
 .. |image381| image:: images/tools/csvprofiles/modifycsv.png
 .. |image382| image:: images/tools/csvprofiles/csvmodified.png
 .. |image383| image:: images/tools/csvprofiles/deletecsv.png
-.. |image384| image:: images/tools/csvprofiles/exportlist.png
 .. |image391| image:: images/tools/additionalcontent/slipnews.png
         :alt: Issue slip with news at the bottom
 .. |image392| image:: images/tools/tasksched/taskscheduler.png
@@ -3717,8 +3723,6 @@
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
         :alt: Example of a report result of Orders by fund
-.. |image1502| image:: images/tools/csvprofiles/addcsv-marc.png
-        :alt: Add new CSV profile form filled with MARC information
 .. |image1510| image:: images/admin/basicparams/parentitemtype.png
         :alt: Item types DVD and Blu-ray, where DVD is the parent of Blu-ray
 .. |image1511| image:: images/admin/patroncirc/parentitemtypecircrule.png
