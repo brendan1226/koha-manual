@@ -159,6 +159,14 @@ The new :ref:`AcquisitionsDefaultReplyTo <acquisitionsdefaultreplyto-label>`
 allows you to set a specific reply-to email address that will receive replies to
 orders and late order claims sent from the acquisitions module.
 
+**CancelOrdersInClosedBaskets**
+
+The new :ref:`CancelOrdersInClosedBaskets <cancelordersinclosedbaskets-label>`
+system preference can be set to allow
+:ref:`cancelling acquisitions orders <cancelling-an-order-label>` in baskets
+that are closed. This is useful if something cannot be delivered and you don't
+want to reopen the basket or go through the receive shipment process.
+
 **DefaultAuthorityTab**
 
 The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference

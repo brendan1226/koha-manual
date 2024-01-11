@@ -313,6 +313,33 @@ Descriptions:
    reopening a basket. If you skip the confirmation, you do not create a
    new basket group.
 
+.. _cancelordersinclosedbaskets-label:
+
+CancelOrdersInClosedBaskets
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: \_\_\_ cancelling order lines in closed baskets.
+
+Values:
+
+-  Don't allow
+
+-  Allow
+
+Default: Don't allow
+
+Description:
+
+-  This system preference is used to enable the ability to
+   :ref:`cancel orders <cancelling-an-order-label>` in baskets that are already
+   closed (meaning the order was sent to the vendor). This is useful if vendors
+   cannot supply the ordered item and you don't want to reopen the basket or go
+   through the receive shipment process.
+
 .. _claimsbcccopy-label:
 
 ClaimsBccCopy

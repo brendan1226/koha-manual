@@ -1640,17 +1640,20 @@ You will also see that the item is cancelled if you view the basket.
 
 |cancelledorders|
 
-.. Note::
+.. Admonition:: Version
 
-   Whilst it is possible to re-open your basket (unless it is part of a 
+   As of Koha version 23.11, you can cancel orders in closed baskets by enabling
+   the :ref:`CancelOrdersInClosedBaskets <cancelordersinclosedbaskets-label>`
+   system preference.
+
+   In prior versions, it is not possible to cancel orders when the basket is
+   closed. Whilst it is possible to re-open your basket (unless it is part of a
    :ref:`basket group<create-a-basket-group-label>`, in which case the basket 
    cannot be reopened), cancel one or more orders and re-close the basket, this 
    is not recommended. This procedure will update the 'basket closed' date, 
    which in turn will cause your 
    :ref:`'late order' calculations<claims-and-late-orders-label>` to be 
-   incorrect.
-   
-   It is preferable to cancel an order from the 
+   incorrect. In those cases, it is preferable to cancel an order from the
    :ref:`receiving page<receiving-orders-label>`.
 
 .. _invoices-label:
