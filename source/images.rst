@@ -2665,6 +2665,9 @@
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
 
+.. |sendresultstobatch| image:: images/reports/sendresultstobatch.png
+        :alt: Results of a report called 'Batch edit report', the button 'Batch operations with 20 visible records' is open and the options are: for patron records batch patron modification and patron card creator, for bibliographic records batch record modification, batch record deletion, and add to list, and for item records batch item modification and batch item deletion.
+
 .. |serialsform| image:: images/reports/serialsform.png
         :alt: In the reports module, the form to launch statistics in the serials
 
@@ -3683,7 +3686,6 @@
 .. |image1340| image:: images/tools/accessfiles/accessfiles.png
 .. |image1341| image:: images/opac/emojipicker.png
 .. |image1342| image:: images/tools/notices/preview-data.png
-.. |image1343| image:: images/reports/senditemnumberstobatch.png
 .. |image1355| image:: images/tools/importpatrons/patronattributes.png
 .. |image1357| image:: images/coursereserves/additem.png
 .. |image1358| image:: images/coursereserves/batchadditems.png

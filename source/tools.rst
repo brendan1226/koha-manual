@@ -2045,6 +2045,19 @@ indicate that you are done. You will then be presented with your
 batch.
 
 |image1228|
+
+Alternatively, you can use a :ref:`custom report <add-custom-report-label>` to
+create a batch. A report that contains borrowernumbers will have the
+:ref:`option to send the report results <send-report-output-to-batch-modification-tools-label>`
+to the patron card creator.
+
+|sendresultstobatch|
+
+.. Admonition:: Version
+
+   The option to send report results to the patron card creator was added to
+   Koha version 23.11.
+
 If you are satisfied with your batch you can proceed to export. If you
 want to correct or even delete that batch the buttons to do so can be
 found at the top of your screen. You can always come back here through
