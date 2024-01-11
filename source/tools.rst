@@ -2611,137 +2611,336 @@ CSV profiles
 CSV profiles are created to define how you would like your cart or list
 to export.
 
+CSV profiles are also used in the :ref:`acquisitions module <acquisitions-label>`
+to export :ref:`baskets <edit-basket-label>` and
+:ref:`late orders <claims-and-late-orders-label>`, in the
+:ref:`serials module <serials-label>` to export
+:ref:`late issues <claim-late-serials-label>`, and in the
+:ref:`reports module <reports-label>` to export the
+:ref:`list of lost items <lost-items-label>`.
+
 .. _add-csv-profiles-label:
 
-Add CSV profiles
+Adding a CSV profile
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To add a CSV profile
+To add a CSV profile,
 
 -  Click on 'New CSV profile'
 
    |addcsv|
 
-   -  The 'Profile name' will appear on the export pull down list when
-      choosing 'Download' from your cart or list
+   -  Profile name: enter a unique and meaningful name for the profile. This
+      name will appear on the export pull down list when choosing 'Download' from
+      your :ref:`cart or list <lists-and-cart-label>`, or when choosing the
+      profile in the :ref:`acquisitions <acquisitions-label>`,
+      :ref:`serials <serials-label>` or :ref:`reports <reports-label>` module to
+      export baskets, late orders, etc.
 
       |cartdownloadcsv|
 
-   -  The 'Profile type' determines what type of fields you plan to use
-      (MARC or SQL) to define your profile
+   -  Profile type: this determines what type of fields you plan to use
+      (MARC or SQL) to define your profile; it will also affect the 'Usage'
+      options below.
 
-      -  If you choose MARC then you will need to enter MARC fields
+      -  If you choose MARC, you will need to enter MARC fields.
 
          |addcsv-marc|
 
-      -  If you choose SQL then you will need to enter SQL database fields
+      -  If you choose SQL, you will need to enter SQL database fields.
 
          |addcsv-sql|
 
-   -  The 'Usage' field is used to indicate what type of report this CSV 
-      profile is used with
+   -  Usage: this field is used to indicate what type of report this CSV 
+      profile is used with:
 
-      -  'Export records' (only available with MARC profile type): this is 
-         used to export records from your cart or lists
+      -  Export records (only available with MARC profile type): this is used
+         to export records from your cart or lists.
 
-      -  'Late serial issues claims' (only available with SQL profile type):
-         this is used to :ref:`export late issues of serial subscriptions <claim-late-serials-label>`
+      -  Late serial issues claims (only available with SQL profile type): this
+         is used to :ref:`export late issues of serial subscriptions <claim-late-serials-label>`
 
-      -  'Export late orders' (only available with SQL profile type): this is 
-         used to :ref:`export late orders in the acquisitions module 
-         <claims-and-late-orders-label>`
+      -  Export late orders (only available with SQL profile type): this is 
+         used to :ref:`export late orders in the acquisitions module <claims-and-late-orders-label>`.
 
-      -  'Basket export in acquisition' (only available with SQL profile 
-          type): this is used to :ref:`download records from acquisitions 
-          baskets <create-a-basket-label>`
+      -  Basket export in acquisition (only available with SQL profile type):
+         this is used to
+         :ref:`download records from acquisitions baskets <create-a-basket-label>`.
 
-      -  'Export lost items in report' (only available with SQL profile 
-          type): this is used to export a CSV from the :ref:`lost items 
-          report <lost-items-label>`
+      -  Export lost items in report (only available with SQL profile type):
+         this is used to export a CSV from the :ref:`lost items report <lost-items-label>`.
 
-   -  The 'Profile description' is for your own benefit, but will also
-      appear in the OPAC when patrons download content, so make sure
-      it's clear for your patrons as well
+   -  Profile description: you can use this field to expand the profile name.
+      The description will also appear in the OPAC when patrons download
+      content, so make sure it's clear for your patrons as well.
 
-   -  The 'CSV separator' is the character used to separate values and
-      value groups
+   -  CSV separator: this is the character used to separate values and
+      value groups.
 
-          **Note**
+      .. Note::
 
-          The most common option here is comma because most spreadsheet
-          applications know how to open files split by commas.
+         The most common option here is comma because most spreadsheet
+         applications know how to open files split by commas.
 
-   -  The 'Field separator' is the character used to separate duplicate
-      fields
+   -  Field separator (only available with MARC profile type): this is the
+      character used to separate duplicate fields.
 
-      -  Example: You may have multiple 650 fields and this is the
-         character that will appear in between each one in the column
+      -  For example, you may have multiple 650 fields and this is the
+         character that will appear in between each one in the column.
 
          |image379|
 
-   -  The 'Subfield separator' is the character used to separate
-      duplicate subfields
+   -  Subfield separator (only available with MARC profile type): this is the
+      character used to separate duplicate subfields.
 
-      -  Example: You may have multiple $a subfields in a field
+      -  For example, you may have multiple $a subfields in a field.
 
-   -  The 'Encoding' field lets you define the encoding used when saving
-      the file
+   -  Encoding: use this field to define the character encoding used when saving
+      the file.
 
-   -  The 'Only available on the staff interface' checkbox (only for MARC 
-      profile types) lets you limit this CSV profile to staff interface 
+   -  Only available on the staff interface (only available with MARC profile
+      type): check this box to limit this CSV profile to the staff interface 
       only, meaning patrons will not be able to use this profile to export 
-      their cart or lists from the OPAC
+      their cart or lists from the OPAC.
 
-   -  Finally format your CSV file using the 'Profile MARC fields' or 'Profile
-      SQL fields' box
+   -  Profile MARC fields (only available with MARC profile type): enter the
+      fields or subfields to export, separated by pipes.
 
-      -  Define which fields or subfields you want to export, separated
-         by pipes. Example : 200\|210$a\|301 for MARC or
-         biblio.title\|biblio.author for SQL
+      -  For example::
 
-      -  **Note**
+          200\|210$a\|301
 
-             You can also use your own headers (instead of the ones from
-             Koha) by prefixing the field number with a header,
-             followed by the equal sign. Example: Personal
-             name=100\|title=245$a\|300
+      .. Note::
 
-When you have entered in all of the information for your profile,
-simply click 'Submit' and you will be presented with a confirmation
-that your profile has been saved.
+         You can use the dollar sign ($) to separate the field number and
+         subfield code, or simply write the field number and subfield code
+         together.
+
+         For example::
+
+          200\|210$a\|301
+
+         Or without the dollar sign::
+
+          200\|210a\|301
+
+      .. Tip::
+
+         You can use your own headers (instead of the ones from Koha) by
+         prefixing the field number with a header, followed by the equal sign.
+
+         For example::
+
+          Personal name=100\|title=245$a\|300
+
+      .. Note::
+
+         You can customize further the profile with Template Toolkit syntax.
+
+         See :ref:`Using Template Toolkit in MARC CSV profile <csv-profiles-marc-template-toolkit-label>`
+         below for more information and examples.
+
+   -  Profile SQL fields (only available with SQL profile type): enter the
+      database fields to export, including the table name, separated by pipes.
+
+      -  For example::
+
+          biblio.title\|biblio.author
+
+      .. Tip::
+
+         You can use your own headers (instead of the ones from Koha) by
+         prefixing the field with a header, followed by the equal sign.
+
+         For example::
+
+          Title=biblio.title\|Author=biblio.author
+
+      .. Important::
+
+         For late issues claims you can use data from following tables:
+
+         -  serial
+
+         -  subscription
+
+         -  biblio
+
+         -  biblioitems
+
+         -  aqbookseller
+
+         For basket exports you can use data from following tables:
+
+         -  biblio
+
+         -  biblioitems
+
+         -  aqorders
+
+         -  aqbudgets
+
+         -  aqbasket
+
+      .. Important::
+
+         Exporting late orders requires a profile using the Template Toolkit
+         syntax (the same syntax as the notices and slips).
+
+         There is a default profile that comes with Koha that you can use as an
+         example.
+
+         ::
+
+           Title[% separator %]Author[% separator %]Publication year[% separator %]ISBN[% separator %]Quantity[% separator %]Number of claims
+           [%~ SET biblio = order.biblio ~%]
+           "[% biblio.title %]"[% separator ~%]
+           "[% biblio.author %]"[% separator ~%]
+           "[% bibio.biblioitem.publicationyear %]"[% separator ~%]
+           "[% biblio.biblioitem.isbn %]"[% separator ~%]
+           "[% order.quantity%]"[% separator ~%]
+           "[% order.claims.count%][% IF order.claims.count %]([% FOR c IN order.claims %][% c.claimed_on | $KohaDates %][% UNLESS loop.last %], [% END %][% END %])[% END %]"
+           [% END %]
+
+-  Click 'Submit' to save the new profile.
+
+.. _csv-profiles-marc-template-toolkit-label:
+
+Using Template Toolkit in MARC CSV profiles
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Template Toolkit syntax can be used to build complex CSV files.
+
+For MARC information, you have to use the 'fields' variables to access to the
+field list of the current record.
+
+Start with the column heading, equal sign, and the TT variable. Always separate
+CSV columns with a pipe (\|).
+
+For example, this will return a two-column CSV file, with the first column
+titled "Title" and the second column titled "Author". The first column will
+contain 245$a and the second column will contain 100$a::
+
+  Title=[% fields.245.0.a.0 %]|Author=[% fields.100.0.a.0 %]
+
+.. Important::
+
+   It's not possible to display an entire field (e.g. all of 245) you need to
+   list the subfields you want to display.
+
+The '0' indicate which field or subfield to print if there are more than one.
+For example, this will fetch the first subfield 'a' of the first '245' field it
+finds in the record::
+
+  [% fields.245.0.a.0 %]
+
+**Single subfield**
+
+This is the syntax to get a single subfield from a MARC field.
+
+For example, to get 245$a::
+
+  [% fields.245.0.a.0 %]
+
+**Multiple subfields in the same column**
+
+To concatenate multiple subfields in one column, you'll need to use
+:code:`[% FOREACH %]`. Remember to always define the end of the FOREACH loop
+with :code:`[% END %]`.
+
+For example, to get both 245$a and 245$b in the same column::
+
+  [% FOREACH field IN fields.245 %][% field.a.0 %][% field.b.0 %][% END %]
+
+**Multiple subfield values**
+
+The previous examples only fetched the first occurrence of the subfield. In some
+cases, a field might contain more than one subfield of the same code in a field.
+In that case, you'll need to use the :code:`join()` key. The parentheses contain
+the separator character.
+
+For example, to get 260$a, $b, and $c, in a case where there might be more than
+one of each subfield, they will be separated by a semicolon followed by a space::
+
+  [% FOREACH field IN fields.260 %][% field.a.join('; ') %][% field.b.join('; ') %][% field.c.join('; ') %][% END %]
+
+**Indicator values**
+
+The indicators can be accessible using the :code:`indicator` key.
+
+For example, to get the value of the second indicator of the 245 field::
+
+  [% fields.245.0.indicator.2 %]
+
+**Fixed-length data field values**
+
+You can use :code:`substr()` (substring) to get values from specific positions in
+fixed-length data fields.
+
+For example, to get the language from the 008 field (positions 35-37)::
+
+  [% fields.008.0.substr(35,3) %]
+
+**Using conditions**
+
+Template Toolkit allows to add conditions, with :code:`[% IF %]`,
+:code:`[% ELSIF %]`, and :code:`[% ELSE %]`. Remember to always define the end
+of the condition with :code:`[% END %]`.
+
+For example, to get 650$a if indicator 2 for 650 is set::
+
+  Subject=[% FOREACH field IN fields.650 %][% IF field.indicator.2 %][% field.a.0 %][% END %][% END %]
+
+.. Tip::
+
+   If you find you have extra spaces in your CSV, you can add tildes (\~) inside
+   the TT variables to remove extra whitespaces.
+
+   For example, the following code might replace the FOREACH variable with a
+   space, making the title column start with a space::
+
+     Title=[% FOREACH field IN fields.245 %][% field.a.join(' ') %][% field.b.join(' ') %][% END %]
+
+   To correct this, add tildes at the beginning and end of the FOREACH variable::
+
+     Title=[%~ FOREACH field IN fields.245 ~%][% field.a.join(' ') %][% field.b.join(' ') %][% END %]
 
 .. _modify-csv-profiles-label:
 
-Modify CSV profiles
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Modifying CSV profiles
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Once you have created at least one CSV profile an 'Edit profile' tab
-will appear next to the 'New profile' button.
+To modify a CSV profile, click the 'Edit' button next to the profile.
 
-|image381|
+Alter the necessary fields and click 'Submit'.
 
--  Choose the profile you would like to edit and alter the necessary
-   fields.
-
--  After submitting your changes you will be presented with a
-   confirmation message at the top of the screen
-
-   |image382|
-
--  To delete a profile, check the 'Delete selected profile' option
-   before clicking 'Submit Query'
-
-   |image383|
+To delete a profile, click the 'Delete' buttom next to the profile.
 
 .. _using-csv-profiles-label:
 
 Using CSV profiles
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Your CSV profiles will appear on the export list or cart menu under the
-'Download' button in both the staff client and the OPAC
+MARC CSV profiles will appear on the export list or cart menu under the
+'Download' button in both the staff interface and the OPAC.
 
 |listdownloadcsv|
+
+SQL CSV profiles will be available in various Koha modules in the staff interfaces
+depending on their usage.
+
+-  'Late serial issues claims' CSV profiles will appear at the bottom of the
+   :ref:`late issues <claim-late-serials-label>` table in the serials module.
+
+-  'Export late orders' CSV profiles will appear at the bottom of the  
+    :ref:`late orders <claims-and-late-orders-label>` table in the acquisitions
+    module.
+
+-  'Basket export in acquisition' CSV profiles will appear in the 'Download'
+    button in :ref:`acquisitions baskets <create-a-basket-label>`.
+
+-  'Export lost items in report' CSV profiles will appear in the
+   :ref:`lost items report <lost-items-label>`.
 
 .. _log-viewer-label:
 

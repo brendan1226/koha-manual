@@ -3220,9 +3220,6 @@
         :alt: Text under "Delete this holiday": "This will delete this holiday rule. If it is a repeatable holiday, this option checks for possible exceptions. If an exception exists, this option will remove the exception and set the date to a regular holiday."
 .. |image379| image:: images/tools/csvprofiles/csvfieldsep.png
         :alt: CSV file opened in a spreadsheet software where we can see the pipes separating subject headings when there are more than one
-.. |image381| image:: images/tools/csvprofiles/modifycsv.png
-.. |image382| image:: images/tools/csvprofiles/csvmodified.png
-.. |image383| image:: images/tools/csvprofiles/deletecsv.png
 .. |image391| image:: images/tools/additionalcontent/slipnews.png
         :alt: Issue slip with news at the bottom
 .. |image392| image:: images/tools/tasksched/taskscheduler.png
