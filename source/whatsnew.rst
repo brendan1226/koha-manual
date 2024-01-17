@@ -95,6 +95,18 @@ library. Two new fields were added to the
 This code will be used when a patron logs in to the OPAC, or if the system has
 more than one OPAC (through apache configuration files).
 
+.. _whats-new-23-11-offline-circulation-label:
+
+Deprecation of the offline circulation module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The :ref:`offline circulation module <offline-circulation-in-koha-label>` has
+been deprecated. Only the :ref:`Firefox plugin <firefox-plugin-label>` and
+:ref:`Windows tool <offline-circ-tool-for-windows-label>` are now supported.
+
+Accordingly, the :ref:`AllowOfflineCirculation <allowofflinecirculation-label>`
+system preference was removed.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations

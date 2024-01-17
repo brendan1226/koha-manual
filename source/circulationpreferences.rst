@@ -3535,6 +3535,13 @@ seen on the staff side when the item is checked in.
 AllowOfflineCirculation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference was removed in Koha version 23.11. The offline
+   circulation module was deprecated. Only the
+   :ref:`Firefox plugin <firefox-plugin-label>` and
+   :ref:`Windows tool <offline-circ-tool-for-windows-label>` are now supported.
+
 Default: Do not enable
 
 Asks: \_\_\_ offline circulation on regular circulation computers.
