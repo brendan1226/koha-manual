@@ -3108,12 +3108,6 @@ Offline circulation utilities
 Koha allows for you to continue circulation actions while offline by
 using any one of three utilities.
 
-.. Attention::
-
-   The offline circulation module was deprecated in Koha version 23.11. Only the
-   :ref:`Firefox plugin <firefox-plugin-label>` and
-   :ref:`Windows tool <offline-circ-tool-for-windows-label>` are now supported.
-
 .. _offline-circulation-in-koha-label:
 
 Offline circulation in Koha
