@@ -1565,6 +1565,9 @@
 .. |belongstootherbundle| image:: images/circ/bundles/belongstootherbundle.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failure: item xxxx belongs to another bundle'
 
+.. |bookdropmode| image:: images/circ/bookdropmode.png
+        :alt: The check in page of the circulation module. The field to scan the barcode is visible, as well as the checkin settings underneath: specify return date, remember return date for next check in, and book drop mode. The book drop mode box is checked, the barcode field is yellow and there is a message saying "Book drop mode. ( Effective checkin date is 01/16/2024 19:40 )".
+
 .. |bundlecontents| image:: images/circ/bundles/bundlecontents.png
         :alt: 'Bundle contents' pop-up showing the barcode and title of each bundled item; there are two buttons: Close and Print
 
@@ -1604,8 +1607,14 @@
 .. |checkedoutbundle-record| image:: images/circ/bundles/checkedoutbundle-record.png
         :alt: Holdings tab in a detailed record in the staff interface, the item is marked as checked out, with the name of the patron, their cardnumber and the due date
 
+.. |checkedin| image:: images/circ/checkedin.png
+        :alt: The check in page of the circulation module. At the top is a field to scan a barcode, and at the bottom is a table showing the checked in items.
+
 .. |checkinbundleditem| image:: images/circ/bundles/checkinbundleditem.png
         :alt: Warning when checking in an item that says 'Item belongs in bundle This item belongs in a bundle' followed by the title and barcode of the bundle and a button 'Remove from bundle'
+
+.. |checkinsettings| image:: images/circ/checkinsettings.png
+        :alt: The check in page of the circulation module. The field to scan the barcode is visible, as well as the checkin settings underneath: specify return date, remember return date for next check in, and book drop mode.
 
 .. |checkintransfer| image:: images/circ/checkintransfer.png
         :alt: Pop-up indicating an item needs to be transferred back to its home library. Options are OK and Print slip.
@@ -2890,6 +2899,9 @@
 .. |searchbar-admin| image:: images/staffinterface/searchbar-admin.png
         :alt: Menu and search bar at the top of the page in the administration module, the system preferences search option is selected by default, other options are checkout and search catalog
 
+.. |searchbar-checkin| image:: images/staffinterface/searchbar-checkin.png
+        :alt: Menu and search bar at the top of the page in the staff interface, the checkin option is selected
+
 .. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
         :alt: Menu and search bar at the top of the page in the staff interface
 
@@ -3293,10 +3305,6 @@
 .. |image515| image:: images/circ/lostitemconfirm.png
 .. |image516| image:: images/circ/warnings/agewarning.png
 .. |image517| image:: images/circ/warnings/decreaseLoanHighHoldsDuration.png
-.. |image526| image:: images/circ/checkinmain.png
-.. |image527| image:: images/circ/checkinquickbox.png
-.. |image529| image:: images/circ/checkincirc.png
-.. |image530| image:: images/circ/checkin.png
 .. |image535| image:: images/circ/holdfound.png
 .. |image536| image:: images/circ/waitingstatus.png
 .. |image538| image:: images/circ/intransithold.png
@@ -3657,7 +3665,6 @@
 .. |image1245| image:: images/tools/upload/uploadsearch.png
 .. |image1246| image:: images/circ/paypalpaid.png
 .. |image1253| image:: images/patrons/patronsearchfilters.png
-.. |image1258| image:: images/circ/SpecifyReturnDate.png
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png
 .. |image1260| image:: images/circ/pendingonsite.png
 .. |image1261| image:: images/circ/syncedoffline.png

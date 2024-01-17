@@ -728,6 +728,8 @@ in the :ref:`circulation rules <circulation-and-fines-rules-label>`.
 Renewing from the 'Renew' page
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   
 
+-  *Get there:* Circulation > Renew
+
 The last option to renew checkouts is to visit the 'Renew' page found under the
 Circulation menu.
 
@@ -755,63 +757,120 @@ If the item is not actually checked out, you will also receive an error.
 
 .. _check-in-(returning)-label:
 
-Check in (returning)
---------------------------------------
+Checking items in (returning)
+-------------------------------------------------------------------------------
 
-Checking in items can be performed from various different locations
+Checking items in can be performed from various locations: the search
+bar at the top of the staff interface, the 'Check in' column in the patron's
+checkout summary, or the dedicated 'Check in' page of the Circulation module.
 
--  The check in box on the top of the main staff client
+Koha also offers an automatic check-in feature, which can be set in
+:ref:`item types <item-types-label>` and requires the
+:ref:`automatic\_checkin.pl cron job <cron-automatic-checkin-label>`.
 
-   |image526|
+.. _checkin-search-bar-label:
 
--  The check in option on the quick search bar on the Circulation page
+Checking in from the search bar
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-   |image527|
+To quickly check in an item, you can select the 'Check in' option in the search
+bar at the top of the page (or press Alt + r, or Option + r on Mac computers),
+and scan the barcode in the search field.
 
--  The 'Check in' column on the patron's checkout summary (and on the
-   checkout summary page)
+|searchbar-checkin|
 
-   |circsummary-checkin|
+This will check in the item and bring you to the
+:ref:`'Check in' section of the Circulation module <checking-items-in-label>`
+to check in more items.
 
--  The Check in page under the Circulation menu
+.. Note::
 
-   |image529|
+   There is no way to specify a return date, use the book drop mode, or forgive
+   fines from the search bar. You need to go to Circulation > Check in to have
+   access to those options.
 
-- Koha also offers an automatic checkin feature, which can be set in 
-  :ref:`item types <item-types-label>`.
+.. _checkin-patron-checkout-summary-label:
+
+Checking in from the patron's checkout summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Another way to check in items is to visit the patron's details page or
+checkout page and view their checkout summary at the bottom.
+
+|circsummary|
+
+Check the box in the 'Check in' column of the items you would like to check in
+and click the 'Check in selected items' button.
+
+|circsummary-checkin|
+
+.. Attention::
+
+   Prior to Koha version 23.11, the button was called 'Renew or check in
+   selected items' and served both for renewing and for checking in depending on
+   which box was checked.
+
+.. Warning::
+
+   This method doesn't require staff to scan the barcode, which can lead to
+   errors when selecting the items to check in. Be careful when using this
+   method.
 
 .. _checking-items-in-label:
 
-Checking items in
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Checking in from the 'Check in' page
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-To check an item in scan the barcode for the item into the box provided.
-A summary of all items checked in will appear below the checkin box
+-  *Get there:* Circulation > Check in
 
-|image530|
+You can also check items in from the 'Check in' section in the Circulation
+module.
 
-     **Note**
+|circmodulecolumn1|
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: checkedintable).
+To check an item in, scan the barcode of the item into the box provided.
+
+A summary of all items checked in will appear below the check-in box.
+
+|checkedin|
+
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: checkedintable).
+
+Check-in settings are available by clicking on the settings icon in the barcode
+field. These are used for non-standard check-ins, for example, if you need to
+specify a different return date, or if you need to forgive all fines.
+
+|checkinsettings|
+
+If the :ref:`SpecifyReturnDate <SpecifyReturnDate-label>` system preference is
+set to 'Allow' you will be able to arbitrarily set the return date from
+below the check in box.
 
 If you are checking items in that were put in the book drop while the
-library was closed you can check the 'Book drop mode' box before
-scanning items. This will effectively roll back the returned date to the
-last date the library was open.
+library was closed, you can check the 'Book drop mode' box before
+scanning items. This will effectively roll back the return date to the last
+date the library was open.
 
--  This requires that you have your closings added to the :ref:`calendar tool <calendar-label>`
+|bookdropmode|
+
+.. Note::
+
+   This requires that the closed days are added to the
+   :ref:`calendar tool <calendar-label>`.
 
 You can also choose to forgive all overdue charges for items you are
 checking in by checking the 'Forgive overdue charges' box before
 scanning items.
 
-If you have the :ref:`SpecifyReturnDate <SpecifyReturnDate-label>` preference
-set to 'Allow' you will be able to arbitrarily set the return date from
-below the check in box.
+.. Note::
 
-|image1258|
+   This checkbox will only appear if you charge overdue fines, i.e., if the
+   :ref:`finesMode <finesmode-label>` system preference is set to 'Calculate
+   and charge'.
 
 .. _check-in-messages-label:
 
