@@ -2811,7 +2811,7 @@ Using Template Toolkit in MARC CSV profiles
 
 Template Toolkit syntax can be used to build complex CSV files.
 
-For MARC information, you have to use the 'fields' variables to access to the
+For MARC information, you have to use the 'fields' variables to access the
 field list of the current record.
 
 Start with the column heading, equal sign, and the TT variable. Always separate
