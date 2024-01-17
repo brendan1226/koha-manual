@@ -1912,6 +1912,67 @@ Description:
 -  If you activate this preference, make sure to add a value in the 'Unseen 
    renewals allowed (count)' column of the 
 
+.. _updateitemlocationoncheckout-label:
+
+UpdateItemLocationOnCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 23.11.
+
+Asks: This is a list of value pairs. The first value is followed immediately
+by colon, space, then the second value.
+
+Description:
+
+-  This system preference affects the item's current and permanent locations
+   when the item is checked out.
+
+-  If the location value on the left of the colon (:) matches
+   the item's current location, it will be updated to match the location value
+   on the right of the colon (:).
+
+-  The values are the LOC :ref:`authorised values <existing-values-label>`.
+
+-  For example, 'STAFF: GEN' will move an item from the staff office to the
+   general collection when the item is checked out.
+
+-  Special terms
+
+   -  PROC: Processing center. When using PROC, only the current location will
+      be affected.
+
+   -  CART: Shelving cart. When using CART, only the current location will be
+      affected.
+
+   -  \_PERM\_: This will use the item's permanent location, whatever that
+      location is.
+
+   -  \_BLANK\_: Used on the left as a first value, it will add a location if
+       there is none. Used on the right as a second value, it will remove the
+       location.
+
+   -  \_ALL\_: Used on the left as a first value, it will affect all items and
+      override all other rules.
+
+.. Warning::
+
+   Requires YAML syntax to work
+
+   This means
+
+   -  Make sure there is NO space between the first value and the colon
+
+   -  Make sure there IS a space between the colon and the second value
+
+   -  Make sure each pair is on its own line
+
+-  If using PROC or CART, use the 
+   :ref:`cart\_to\_shelf cron job <cron-in-processing/book-cart-label>` to 
+   return the items to their permanent location after a determined number of 
+   hours.
+
 .. _updatenotforloanstatusoncheckout-label:
 
 UpdateNotForLoanStatusOnCheckout

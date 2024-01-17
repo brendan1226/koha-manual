@@ -233,6 +233,12 @@ excluded patrons who might check out a lot of items from the library, but never
 log into the OPAC. The library can now decide which activities to track from a
 list.
 
+**UpdateItemLocationOnCheckout**
+
+The new :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
+system preference allows you to automatically change an item's location when it
+is checked out.
+
 .. _whats-new-23-11-command-line-tools-label:
 
 New options for command line tools

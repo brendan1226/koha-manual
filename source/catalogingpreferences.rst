@@ -1357,8 +1357,10 @@ Description:
 -  Make sure to use location codes, from the 
    :ref:`LOC authorized values list<existing-values-label>`
 
--  You can use the :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preference along 
-   with this one to update the location upon checkin
+-  You can use the :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`
+   system preference or the :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
+   system preference along  with this one to update the location upon checkin or
+   checkout.
 
 .. _prefillitem-label:
 

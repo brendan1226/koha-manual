@@ -5115,6 +5115,10 @@ Uses
 
 -  The :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preference can be used to 
    automatically change location values upon checkin
+
+-  The :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
+   system preference can be used to automatically change location values upon
+   checkout.
    
 Values 
 

@@ -1517,8 +1517,10 @@ Script path: misc/cronjobs/cart\_to\_shelf.pl
 Does: updates all items with a location of CART to the item's permanent
 location.
 
-Required by: :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>`, and
-:ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preferences
+Required by: :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>`,
+:ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`, and
+:ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>` system
+preferences.
 
 Frequency suggestion: hourly
 
