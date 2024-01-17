@@ -2731,7 +2731,7 @@
         :alt: Bibliographic search history
 
 .. |searchresults| image:: images/searching/searchresults.png
-        :alt: Search results screen, 129 results found for 'shakespeare'
+        :alt: Search results screen, 6 results found for 'shakespeare'
 
 .. |searchresults-facets| image:: images/searching/searchresults-facets.png
         :alt: Facets on the search results page
