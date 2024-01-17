@@ -1594,6 +1594,12 @@ Values:
 
 -  checkout library
 
+-  patron home library
+
+   .. Admonition:: Version
+
+      The "patron home library" option was added in Koha version 23.11.
+
 Description:
 
 -  This system preference determines which library's information will be used 
@@ -1616,6 +1622,9 @@ Description:
 
 -  When set to "checkout library", the library information will be that of the 
    library at which the overdue item was checked out.
+
+-  When set to "patron home library", the library information will be that of
+   the library where the patron receiving the notice is from.
 
 .. _overduesblockcirc-label:
 

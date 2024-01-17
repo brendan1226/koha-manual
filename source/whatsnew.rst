@@ -190,6 +190,13 @@ record.
 The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` can be used
 to require staff to choose a library when logging into the staff interface.
 
+**OverdueNoticeFrom**
+
+The :ref:`OverdueNoticeFrom <overduenoticefrom-label>` system preference
+already existed, but a new option was added to it in version 23.11. The new
+option 'patron home library', allows libraries to choose that library as the
+source of information for overdue notices.
+
 **SerialsDefaultEMailAddress**
 
 The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`
