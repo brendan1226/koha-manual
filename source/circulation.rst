@@ -726,10 +726,10 @@ Checking in items can be performed from various different locations
 
    |image527|
 
--  The check in link on the patron's checkout summary (and on the
+-  The 'Check in' column on the patron's checkout summary (and on the
    checkout summary page)
 
-   |image528|
+   |circsummary-checkin|
 
 -  The Check in page under the Circulation menu
 

@@ -1637,6 +1637,9 @@
 .. |circsummary| image:: images/circ/circsummary.png
         :alt: Issues table (circulation summary) in the patron file
 
+.. |circsummary-checkin| image:: images/circ/circsummary-checkin.png
+        :alt: Issues table (circulation summary) in the patron file, the checkbox in the 'Check in' column is checked for one of the items, and at the bottom, the 'Check in selected items' button is enabled
+
 .. |circulationsearchbar| image:: images/circ/circulationmain.png
         :alt: The search bar at the top of the circulation module main page; the selected tab is Check out
 
@@ -3281,7 +3284,6 @@
 .. |image525| image:: images/circ/renewnotchecked.png
 .. |image526| image:: images/circ/checkinmain.png
 .. |image527| image:: images/circ/checkinquickbox.png
-.. |image528| image:: images/circ/checkinlink.png
 .. |image529| image:: images/circ/checkincirc.png
 .. |image530| image:: images/circ/checkin.png
 .. |image535| image:: images/circ/holdfound.png
