@@ -657,11 +657,16 @@ their checkout summary at the bottom.
 
 In the Renew column you will see how many times each item has been
 renewed and a checkbox to renew the item for the patron. Check the box
-of the items you would like to renew and click the 'Renew or return
-checked items' button, or to renew all items checked out to the patron
-simply click the 'Renew all' button.
+of the items you would like to renew and click the 'Renew selected items'
+button. Alternatively, click the 'Renew all' button to renew all items checked
+out to the patron.
 
 |renewbutton|
+
+.. Attention::
+
+   Prior to Koha version 23.11, the button was called 'Renew or check in
+   selected items'.
 
 Sometimes renewals will be blocked based on your circulation rules, to
 override this block you must have your
@@ -680,7 +685,7 @@ where staff has actually seen the item, versus renewals where they didn't see
 it (over the phone, for example). To do this, you must first enable 
 the :ref:`UnseenRenewals <UnseenRenewals-label>` system preference. Once enabled, a checkbox will 
 appear at the bottom left of the circulation summary. Check that box to mark 
-the renewals as 'unseen'. Then click either 'Renew or check in selected items' 
+the renewals as 'unseen'. Then click either 'Renew selected items'
 or 'Renew all'.
 
 |unseenrenewalcheckbox|

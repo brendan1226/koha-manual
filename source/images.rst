@@ -1761,7 +1761,7 @@
         :alt: View of the overdues report
 
 .. |overriderenew| image:: images/circ/overriderenew.png
-        :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
+        :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
 
 .. |patronnotecheckin| image:: images/circ/patronnotecheckin.png
         :alt: Patron note message on checkin, containing the date of the note, the title and author, and the patron's note
@@ -1857,10 +1857,10 @@
         :alt: Pop up indicating the checked in item has been recalled and needs to be transferred to a different library
 
 .. |unseenrenewalcheckbox| image:: images/circ/unseenrenewalcheckbox.png
-        :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by two buttons 'Renew or check in selected items' and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.
+        :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.
 
 .. |renewbutton| image:: images/circ/renewbutton.png
-        :alt: Two buttons 'Renew or check in selected items' and 'Renew all'
+        :alt: Three buttons: 'Check in selected items', 'Renew selected items' and 'Renew all'
 
 .. |stagedready| image:: images/circ/curbsidepickups/stagedready.png
         :alt: Curbside pickup management page, the Staged & ready tab is selected, there are several scheduled pickups already prepared and waiting for pickup
