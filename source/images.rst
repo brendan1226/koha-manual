@@ -1862,8 +1862,20 @@
 .. |unseenrenewalcheckbox| image:: images/circ/unseenrenewalcheckbox.png
         :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.
 
+.. |renewbarcode| image:: images/circ/renewbarcode.png
+        :alt: Text field to renew checked out items, with a date field at the bottom to define a specific due date for the renewal
+
 .. |renewbutton| image:: images/circ/renewbutton.png
         :alt: Three buttons: 'Check in selected items', 'Renew selected items' and 'Renew all'
+
+.. |renewed| image:: images/circ/renewed.png
+        :alt: Message saying "Item renewed: Robert Burns : ( 39999000000771 ) renewed for Jordan Alford ( 23529000050113 ) now due on 01/27/2024". The title, barcode, and patron card number are hyperlinks.
+
+.. |renewnomatch| image:: images/circ/renewnomatch.png
+        :alt: Alert saying "Cannot renew: No item matches this barcode", with a button labeled "Continue without renewing".
+
+.. |renewnotchecked| image:: images/circ/renewnotchecked.png
+        :alt: Alert saying "Cannot renew: CSS : ( 39999000000511 ) is not checked out to a patron.", with a button labeled "Continue without renewing". The title and barcode are hyperlinks.
 
 .. |stagedready| image:: images/circ/curbsidepickups/stagedready.png
         :alt: Curbside pickup management page, the Staged & ready tab is selected, there are several scheduled pickups already prepared and waiting for pickup
@@ -2881,6 +2893,9 @@
 .. |searchbar-checkout| image:: images/staffinterface/searchbar-checkout.png
         :alt: Menu and search bar at the top of the page in the staff interface
 
+.. |searchbar-renew| image:: images/staffinterface/searchbar-renew.png
+        :alt: Menu and search bar at the top of the page in the staff interface, the renew option is selected
+
 .. |updatepatronrecords| image:: images/staffinterface/updatePatronRecords.png
         :alt: Confirm requests to update patron records in the staff interface
 
@@ -3278,10 +3293,6 @@
 .. |image515| image:: images/circ/lostitemconfirm.png
 .. |image516| image:: images/circ/warnings/agewarning.png
 .. |image517| image:: images/circ/warnings/decreaseLoanHighHoldsDuration.png
-.. |image522| image:: images/circ/renewbarcode.png
-.. |image523| image:: images/circ/renewed.png
-.. |image524| image:: images/circ/renewnomatch.png
-.. |image525| image:: images/circ/renewnotchecked.png
 .. |image526| image:: images/circ/checkinmain.png
 .. |image527| image:: images/circ/checkinquickbox.png
 .. |image529| image:: images/circ/checkincirc.png

@@ -637,25 +637,32 @@ Once the item is checked in, the note will be removed permanently from this page
 
 .. _renewing-label:
 
-Renewing
--------------------------
+Renewing checkouts
+-------------------------------------------------------------------------------
 
 Checked out items can be renewed (checked out for another period of
 time) based on your :ref:`circulation rules <circulation-and-fines-rules-label>`
 and :ref:`renewal preferences <renewalperiodbase-label>`.
 
-If :ref:`you allow it <opacrenewalallowed-label>`, patrons can renew their own
-items via the OPAC, but sometimes you'll need to help them by renewing
-their items via the staff client.
+If :ref:`you allow it <opacrenewalallowed-label>`, patrons can
+:ref:`renew their own items via the OPAC <your-summary-label>`, but sometimes
+you'll need to help them by renewing their items via the staff interface.
 
-To renew items checked out to a patron, you can do one of two things.
+To renew items checked out to a patron, you can do one of three things: renew from
+the patron's checkout summary, renew from the search bar at the top of the page,
+or renew from the 'Renew' section of the circulation module.
 
-The first is to visit their details page or checkout page and review
-their checkout summary at the bottom.
+.. _renewing-patron-checkout-summary-label:
+
+Renewing from the patron's checkout summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The first way to renew checkouts is to visit the patron's details page or
+checkout page and view their checkout summary at the bottom.
 
 |circsummary|
 
-In the Renew column you will see how many times each item has been
+In the 'Renew' column, you will see how many times each item has been
 renewed and a checkbox to renew the item for the patron. Check the box
 of the items you would like to renew and click the 'Renew selected items'
 button. Alternatively, click the 'Renew all' button to renew all items checked
@@ -666,19 +673,21 @@ out to the patron.
 .. Attention::
 
    Prior to Koha version 23.11, the button was called 'Renew or check in
-   selected items'.
+   selected items' and served both for renewing and for checking in depending on
+   which box was checked.
 
 Sometimes renewals will be blocked based on your circulation rules, to
-override this block you must have your
-:ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` preference
-set to 'Allow'. If you allow renewal limit overrides, you will see a
-checkbox at the bottom left of the circulation summary. Check that box
-and then choose the items you would like to renew.
+override this block the 
+:ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` system
+preference must be set to 'Allow'. If you allow renewal limit overrides, you
+will see a checkbox at the bottom left of the circulation summary. Checking that
+box will add checkboxes in the renew column above where before the item was not
+renewable.
 
 |overriderenew|
 
-Checking that box will add checkboxes in the renew column above where
-before the item was not renewable.
+Check that box, choose the items you would like to renew, and then
+click 'Renew selected items'.
 
 You can also mark a renewal as 'unseen', to differentiate between renewals
 where staff has actually seen the item, versus renewals where they didn't see 
@@ -690,26 +699,59 @@ or 'Renew all'.
 
 |unseenrenewalcheckbox|
 
-The second option is to visit the 'Renew' page found under the
+If you need to renew the checkout for a period different than the standard
+renewal period, you can pick a due date in the 'Renewal due date' box at the
+bottom of the 'Renewal' column. Make sure to enter the date **before** clicking
+the 'Renew selected items' button or the 'Renew all button'.
+
+.. _renewing-search-bar-label:
+
+Renewing from the search bar
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If you have the items in hand, you can select the 'Renew' option in the search
+bar at the top of the page (or press Alt + w, or Option + w on Mac computers),
+and scan the barcode in the search field.
+
+|searchbar-renew|
+
+If renewing is permitted, the checkout will be renewed for the period specified
+in the :ref:`circulation rules <circulation-and-fines-rules-label>`.
+
+.. Note::
+
+   There is no way to specify a different renewal period or to override renewal
+   limits from here. You need to use one of the other methods.
+
+.. _renewing-circulation-label:
+ 
+Renewing from the 'Renew' page
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   
+
+The last option to renew checkouts is to visit the 'Renew' page found under the
 Circulation menu.
 
 |circmodulecolumn1|
 
-And scan the barcodes of the items you would like to renew.
+Scan the barcodes of the items you would like to renew.
 
-|image522|
+|renewbarcode|
 
-If the item is renewed you will receive a confirmation message.
+If you need to renew the checkout for a period different than the standard
+renewal period, you can pick a due date in the 'Renewal due date' box under the
+barcode field. Make sure to enter the date **before** scanning the barcode.
 
-|image523|
+If the item is renewed, you will receive a confirmation message.
 
-If the barcode is not found you will be presented with an error.
+|renewed|
 
-|image524|
+If the barcode is not found, you will be presented with an error.
 
-If the item is not actually checked out you will also receive an error.
+|renewnomatch|
 
-|image525|
+If the item is not actually checked out, you will also receive an error.
+
+|renewnotchecked|
 
 .. _check-in-(returning)-label:
 
