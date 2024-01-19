@@ -31,7 +31,7 @@ Settings
 The preservation settings are meant for two types of information:
 
 #. storing the chosen item statuses (set up as NOT_LOAN :ref:`authorized values <authorized-values-label>`)
-for the workflow;
+   for the workflow;
 
 #. adding new processings that are meant to be attached to trains.
  
@@ -305,7 +305,7 @@ The train allows you to perform four different actions:
    will appear.
 
 -  Edit: the edit button will send you back to the train settings you completed in order to
-   :ref:`create the train <preservation-train-label>`.
+   :ref:`create the train <new-train-label>`.
 
 -  Delete: deletes the entire train. The list of items in this train will disappear.
 

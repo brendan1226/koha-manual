@@ -1354,7 +1354,7 @@ Here are some of what those notices do:
 -  PRES_TRAIN_ITEM
 
    -  This notice is the default slip used in the Preservation module to print a list of
-   :ref:`items in a train <train-management-label>`.
+      :ref:`items in a train <train-management-label>`.
 
    .. Admonition:: Version
 
