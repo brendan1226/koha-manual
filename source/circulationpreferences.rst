@@ -591,25 +591,25 @@ Description:
 
 -  The values are the LOC :ref:`authorised values <existing-values-label>`.
 
--  For example, 'STAFF: GEN' will move an item from the staff office to the
+-  For example, :code:`STAFF: GEN` will move an item from the staff office to the
    general collection when the item is checked in.
 
 -  Special terms
 
-   -  PROC: Processing center. When using PROC, only the current location will
+   -  :code:`PROC`: Processing center. When using PROC, only the current location will
       be affected.
 
-   -  CART: Shelving cart. When using CART, only the current location will be
+   -  :code:`CART`: Shelving cart. When using CART, only the current location will be
       affected.
 
-   -  \_PERM\_: This will use the item's permanent location, whatever that
+   -  :code:`_PERM_`: This will use the item's permanent location, whatever that
       location is.
 
-   -  \_BLANK\_: Used on the left as a first value, it will add a location if
-       there is none. Used on the right as a second value, it will remove the
-       location.
+   -  :code:`_BLANK_`: Used on the left as a first value, it will add a location if
+      there is none. Used on the right as a second value, it will remove the
+      location.
 
-   -  \_ALL\_: Used on the left as a first value, it will affect all items and
+   -  :code:`_ALL_`: Used on the left as a first value, it will affect all items and
       override all other rules.
 
 .. Warning::
@@ -1935,25 +1935,25 @@ Description:
 
 -  The values are the LOC :ref:`authorised values <existing-values-label>`.
 
--  For example, 'STAFF: GEN' will move an item from the staff office to the
+-  For example, :code:`STAFF: GEN` will move an item from the staff office to the
    general collection when the item is checked out.
 
 -  Special terms
 
-   -  PROC: Processing center. When using PROC, only the current location will
+   -  :code:`PROC`: Processing center. When using PROC, only the current location will
       be affected.
 
-   -  CART: Shelving cart. When using CART, only the current location will be
+   -  :code:`CART`: Shelving cart. When using CART, only the current location will be
       affected.
 
-   -  \_PERM\_: This will use the item's permanent location, whatever that
+   -  :code:`_PERM_`: This will use the item's permanent location, whatever that
       location is.
 
-   -  \_BLANK\_: Used on the left as a first value, it will add a location if
-       there is none. Used on the right as a second value, it will remove the
-       location.
+   -  :code:`_BLANK_`: Used on the left as a first value, it will add a location if
+      there is none. Used on the right as a second value, it will remove the
+      location.
 
-   -  \_ALL\_: Used on the left as a first value, it will affect all items and
+   -  :code:`_ALL_`: Used on the left as a first value, it will affect all items and
       override all other rules.
 
 .. Warning::
