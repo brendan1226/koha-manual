@@ -74,8 +74,8 @@ To add a new processing, click on the 'Add new processing' button.
    -  You can use the default Train item slip (PRES_TRAIN_ITEM notice) or :ref:`create a new notice <adding-notices-and-slips-label>`.
 
    -  If you choose to :ref:`create a new notice <adding-notices-and-slips-label>`, make sure you
-   select the module as Preservation. It may be easier to start by :ref:`copying the PRES_TRAIN_ITEM
-   notice <copying-notices-and-slips>` rather than starting from scratch.
+      select the module as Preservation. It may be easier to start by :ref:`copying the PRES_TRAIN_ITEM
+      notice <copying-notices-and-slips>` rather than starting from scratch.
 
 Each processing owns a list of attributes. To add a new attribute, click on the 'Add new attribute' button. 
 
@@ -84,7 +84,7 @@ Each processing owns a list of attributes. To add a new attribute, click on the 
 -  Type: The type of data that will be needed for the train. It can be an authorized value, free text or a database column.
 
 -  Options: appears if a type of authorized value or database column has been selected.
-It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
+   It will show a drop-down menu of the possible values that are to be extracted for the said attribute. 
 
 .. Tip ::
 
@@ -150,10 +150,10 @@ all your preservation trains.
    The term 'train' has been chosen for two main reasons.
    
    -  Firstly, because other terminology - 'cart', 'basket', 'batch', etc. - was already in use
-   for specific features in other Koha modules.
+      for specific features in other Koha modules.
    
    -  Secondly, the term 'train' is commonly used by French librarians because the physical book carts
-   look like linked wagons when lined up.
+      look like linked wagons when lined up.
    
 -  *Get there:* More > Preservation > Trains
 
@@ -193,13 +193,13 @@ To add a train, click on the 'New train' button.
 -  Description: anything you would need to explain about this train
 
 -  Status for item added to this train: choose from options set up in the NOT_LOAN
-:ref:`authorized values <authorized-values-label>` category. The default value proposed
-is the one you set in the :ref:`Preservation module settings <preservation-settings-label>`
-or :ref:`PreservationNotForLoanDefaultTrainIn <preservationnotforloandefaulttrainin-label>`
-system preference.
+   :ref:`authorized values <authorized-values-label>` category. The default value proposed
+   is the one you set in the :ref:`Preservation module settings <preservation-settings-label>`
+   or :ref:`PreservationNotForLoanDefaultTrainIn <preservationnotforloandefaulttrainin-label>`
+   system preference.
 
 -  Default processing: the processing you want your train attached to. New processing are
-added in the :ref:`Preservation module settings <preservation-settings-label>`.
+   added in the :ref:`Preservation module settings <preservation-settings-label>`.
 
 Click on the 'Submit' button to create the new train and return to the trains page.
 
@@ -301,11 +301,11 @@ Show train
 
 The train allows you to perform four different actions:
 
--  :ref:`Add item <adding-items-from-train-page>`: click on the button and a pop-up to add an item
-will appear.
+-  :ref:`Add item <adding-items-from-train>`: click on the button and a pop-up to add an item
+   will appear.
 
--  Edit: the edit button will send you back to the train settings you completed in order to :ref:`create
-the train <preservation-train-label>`.
+-  Edit: the edit button will send you back to the train settings you completed in order to
+   :ref:`create the train <preservation-train-label>`.
 
 -  Delete: deletes the entire train. The list of items in this train will disappear.
 
@@ -347,12 +347,12 @@ On the right of the same table, you have three actions :
       automatically revert to the Available status. 
 
 -  Print slip: when enabled in the :ref:`processing's default settings <preservation-processing-label>`,
-the 'Print slip' button appears in the actions.
+   the 'Print slip' button appears in the actions.
 
    -  Check the box on the left of the items, then click on 'Print slips' at the top of the items table.
 
    -  If the default 'Train item slip' (notice code PRES_TRAIN_ITEM) is used, the generated slip will contain
-all of the items' information displayed in the table.
+      all of the items' information displayed in the table.
 
 .. _close-send-train-label:
 
