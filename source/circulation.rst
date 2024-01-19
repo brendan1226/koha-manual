@@ -676,8 +676,8 @@ out to the patron.
    selected items' and served both for renewing and for checking in depending on
    which box was checked.
 
-Sometimes renewals will be blocked based on your circulation rules, to
-override this block the 
+Sometimes renewals will be blocked based on your circulation rules. To
+override this block, the
 :ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` system
 preference must be set to 'Allow'. If you allow renewal limit overrides, you
 will see a checkbox at the bottom left of the circulation summary. Checking that
@@ -786,8 +786,9 @@ to check in more items.
 .. Note::
 
    There is no way to specify a return date, use the book drop mode, or forgive
-   fines from the search bar. You need to go to Circulation > Check in to have
-   access to those options.
+   fines from the search bar. You need to go to
+   :ref:`Circulation > Check in <checking-items-in-label>` to have access to
+   those options.
 
 .. _checkin-patron-checkout-summary-label:
 
