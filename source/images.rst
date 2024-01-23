@@ -1697,6 +1697,9 @@
 .. |holdpriority| image:: images/circ/holdpriority.png
         :alt: In the table of existing holds on a record, the Priority drop-down is open
 
+.. |holdratio| image:: images/circ/holdratio.png
+        :alt: Hold ratio report showing a list of items with current holds, the report gives an indication of how many more items are needed to fulfill the holds
+
 .. |HoldsAutoFill| image:: images/circ/HoldsAutoFill.png
         :alt: Hold found and confirmed message. The only option is to print the slip
 
