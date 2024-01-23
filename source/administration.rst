@@ -1823,14 +1823,14 @@ To add a new patron category click 'New category' at the top of the page
 
 .. _circulation-and-fines-rules-label:
 
-Circulation and fines rules
+Circulation and fine rules
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 These rules define how your items are circulated, how and when fines are
 calculated and how holds are handled.
 
 -  *Get there:* More > Administration > Patrons and circulation >
-   Circulation and fines rules
+   Circulation and fine rules
 
 The rules are applied from most specific to less specific, using the
 first found in this order:
