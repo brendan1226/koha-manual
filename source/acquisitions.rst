@@ -1213,8 +1213,7 @@ From the basket, you can edit or remove the items that you have added.
 
 .. Note::
 
-   The vendor that you are trying to transfer to must have at least one open
-   basket to be able to transfer to.
+   The new vendor must have at least one open basket for you to be able to transfer the order.
 
 -  Choosing to 'Place Hold' will allow you to place a hold for a patron on this order.
 
