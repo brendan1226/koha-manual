@@ -508,6 +508,9 @@
 .. |duplicated_patron| image:: images/patrons/duplicated_patron.png
         :alt: Duplicated patron
 
+.. |editpatronpermissions| image:: images/patrons/editpatronpermissions.png
+        :alt: On the patron's account the "More" button is clicked and a dropdown menu is shown with "Set permissions" highlighted
+
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
         :alt: Default holds policy by item type section of the circulation rules
 
@@ -522,6 +525,9 @@
 
 .. |patroncatlist| image:: images/admin/patroncirc/patroncatlist.png
         :alt: Patron categories table
+
+.. |patronpermissions| image:: images/patrons/patronpermissions.png
+        :alt: Form showing all patron permissions with none currently selected
 
 .. |patronrestrictiontypes| image:: images/admin/patroncirc/patronrestrictiontypes.png
         :alt: Patron restriction types administration page before adding a new restriction type, table with restriction types, each type has an Edit action button
@@ -3263,8 +3269,6 @@
         :alt: 'Library use' section of the patron's file
 .. |image438| image:: images/patrons/pendingpatronrequest.png
 .. |image439| image:: images/patrons/managepatronupdates.png
-.. |image440| image:: images/patrons/editpatronpermissions.png
-.. |image441| image:: images/patrons/patronpermissions.png
 .. |image443| image:: images/patrons/child.png
 .. |image444| image:: images/patrons/parent.png
 .. |image450| image:: images/patrons/patronaccount.png
