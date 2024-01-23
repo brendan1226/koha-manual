@@ -2949,6 +2949,8 @@
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
         :alt: View of patrons in the list and search form to add new patrons to the list
 
+.. |attributes1| image:: images/tools/batchpatron/attributes1.png
+
 .. |batchextendpreview| image:: images/tools/batchextend/batchextendpreview.png
         :alt: Batch extend due dates preview results page
 
@@ -3239,7 +3241,6 @@
 .. |image277| image:: images/tools/anonymize/patronbulkdelete.png
 .. |image278| image:: images/tools/anonymize/patronanonconfirm.png
 .. |image279| image:: images/tools/anonymize/patronanoncomplete.png
-.. |image282| image:: images/tools/batchpatron/attributes.png
 .. |image283| image:: images/tools/tagging/pendingtags.png
 .. |image284| image:: images/tools/tagging/tagpending.png
 .. |image285| image:: images/tools/tagging/tagsummary.png
