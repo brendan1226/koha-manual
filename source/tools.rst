@@ -2218,31 +2218,32 @@ With this tool you can make edits to a batch of patron records. Simply
 load in a file of cardnumbers (one per line), choose from a :ref:`list of
 patrons <patron-lists-label>` or scan patron card numbers in to the box
 provided.
+All options are also available for use with borrowernumbers instead of 
+cardnumbers.
 
-|image280|
+|batchmodify|
 
-Once you have the file loaded or the barcodes scanned click 'Continue.'
+Once you have the file loaded or the cardnumbers or borrowernumbers entered click 'Continue.'
 You will be presented with a list of the patrons and the changes you can
 make.
 
-|image281|
+|modifyform|
 
-To the left of each text box there is a checkbox. Clicking that checkbox
+To the right of each text box there is a checkbox. Clicking that checkbox
 will clear our the field values.
 
-    **Important**
+.. Important::
 
-    If the field is mandatory you will not be able to clear the value in
-    it.
+   If the field is mandatory you will not be able to clear the value in
+   it.
 
 If you have multiple patron attributes you can change them all by using
 the '+ New' link to the right of the text box. This will allow you to
 add another attribute value.
 
-|image282|
+|attributes1|
 
-Once you have made the changes you want, you can click 'Save' and Koha
-will present you with the changed patron records.
+Once you have made the changes you want, you can click 'Save' and the job will be enqueued.
 
 
 .. _batch-extend-due-dates-label:
