@@ -778,7 +778,7 @@ Patron permissions
 Patron permissions are used to allow staff members access to the staff
 client.
 
-    **Important**
+   .. Important::
 
     In order for a staff member to log into the staff interface they
     must have (at the very least) 'catalogue' permissions which allow
