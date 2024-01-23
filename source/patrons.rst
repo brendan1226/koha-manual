@@ -792,13 +792,13 @@ Setting patron permissions
 -  On the patron record click 'More' and choose 'Set permissions' to alter
    patron permissions
 
-   |image440|
+   |editpatronpermissions|
 
 -  You will be presented with a list of preferences, some of which can
    be expanded by clicking the 'Show details' link on the right
    title.
 
-   |image441|
+   |patronpermissions|
 
 -  In all cases, if the parent permission is checked, the user has all the
    child permissions. If you want to set permissions on a more granular level,
