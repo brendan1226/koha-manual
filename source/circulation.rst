@@ -2635,13 +2635,13 @@ you should buy more. By default it will be set to the library needing 3
 items per hold that has been placed. The report will tell you how many
 additional items need to be purchased to meet this quota.
 
-|image582|
+|holdratio|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holds-ratios).
+   You can customize the columns of this table in the 
+   :ref:`'Table settings'<column-settings-label>` section of the 
+   Administration module (table id: holds-ratios).
 
 .. _transfers-to-receive-label:
 
