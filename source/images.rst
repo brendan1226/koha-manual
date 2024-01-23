@@ -2952,6 +2952,9 @@
 .. |batchextendselection| image:: images/tools/batchextend/batchextendselection.png
         :alt: Batch extend due dates selection page
 
+.. |batchmodify| image:: images/tools/batchpatron/batchmodify.png
+        :alt: Batch patron modification form with field "Card number list" filled with seven card number entries
+
 .. |clubenrollments| image:: images/tools/patronclubs/clubenrollments.png
         :alt: The list of clubs, the Actions button next to one of the clubs is pressed and the mouse cursor is on the Enrollments option
 
@@ -3230,7 +3233,6 @@
 .. |image277| image:: images/tools/anonymize/patronbulkdelete.png
 .. |image278| image:: images/tools/anonymize/patronanonconfirm.png
 .. |image279| image:: images/tools/anonymize/patronanoncomplete.png
-.. |image280| image:: images/tools/batchpatron/batchmodify.png
 .. |image281| image:: images/tools/batchpatron/modifyform.png
 .. |image282| image:: images/tools/batchpatron/attributes.png
 .. |image283| image:: images/tools/tagging/pendingtags.png
