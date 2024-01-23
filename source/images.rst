@@ -3003,6 +3003,9 @@
 .. |logviewer| image:: images/tools/logs/logviewer.png
         :alt: Screenshot of the log viewer tool
 
+.. |modifyform| image:: images/tools/batchpatron/modifyform.png
+        :alt: Batch patron modification form showing three selected patrons to modify and some of the editable fields below
+
 .. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
 
@@ -3233,7 +3236,6 @@
 .. |image277| image:: images/tools/anonymize/patronbulkdelete.png
 .. |image278| image:: images/tools/anonymize/patronanonconfirm.png
 .. |image279| image:: images/tools/anonymize/patronanoncomplete.png
-.. |image281| image:: images/tools/batchpatron/modifyform.png
 .. |image282| image:: images/tools/batchpatron/attributes.png
 .. |image283| image:: images/tools/tagging/pendingtags.png
 .. |image284| image:: images/tools/tagging/tagpending.png
