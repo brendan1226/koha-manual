@@ -1910,7 +1910,7 @@ Description:
    item.
 
 -  If you activate this preference, make sure to add a value in the 'Unseen 
-   renewals allowed (count)' column of the 
+   renewals allowed (count)' column of the :ref:`circulation and fine rules <circulation-and-fines-rules-label>`.
 
 .. _updateitemlocationoncheckout-label:
 
