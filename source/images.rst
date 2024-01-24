@@ -2950,6 +2950,7 @@
         :alt: View of patrons in the list and search form to add new patrons to the list
 
 .. |attributes1| image:: images/tools/batchpatron/attributes1.png
+        :alt: A new field for patron attributes is created in the batch patron modification form and the drop down selection of patron  attributes is shown
 
 .. |batchextendpreview| image:: images/tools/batchextend/batchextendpreview.png
         :alt: Batch extend due dates preview results page
