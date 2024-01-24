@@ -20,23 +20,25 @@ It will look something like:
 
 ::
 
-    <meta name="generator" content="Koha 18.1200000" /> <!-- leave this for stats -->
+    <meta name="generator" content="Koha 23.1100000" /> <!-- leave this for stats -->
 
 **Question:** Should I use the Debian packages or the tarball to install Koha?
 
-**Answer:** For the beginning user, it is highly recommended to use the
-package install of Koha - it provides many simple commands to do powerful
-things to your Koha installation. Packages should almost always be your
-choice of install on an ordinary production Koha install.
-A relative minimum of system administration skill is required to install
-Koha using the Debian packages.
+**Answer:** It is highly recommended that you use packages to install Koha. It 
+is the easiest way to install Koha, and provides many commands to help manage
+your Koha installation.
 
-Instructions for using the packages with `Debian <https://wiki.koha-community.org/wiki/Debian>`_.
+Use the `Koha on Debian instructions <https://wiki.koha-community.org/wiki/Koha_on_Debian>`_ 
+on the Wiki to install Koha on Debian-based systems (including Debian, Ubuntu, and Mint).
 
-Installing from tarball or git is the only option for people not installing on Debian or Ubuntu.
+The `package commands <https://wiki.koha-community.org/wiki/Commands_provided_by_the_Debian_packages>`_ 
+page on the Wiki has an introduction and basic information about the commands available.
 
-Developers should give the `KohaDevBox <https://gitlab.com/koha-community/kohadevbox>`_
-a look, it's the easiest, quickest way to get a Developer instance of Koha going.
+Only install Koha using the tarball or git if you have a specific need (such as installing 
+Koha on non-Debian-based systems) and are an experienced GNU/Linux system administrator.
+
+Developers should use `KTD (koha-testing-docker) <https://gitlab.com/koha-community/koha-testing-docker>`_
+, as it's the easiest and quickest way to get a development environment running.
 
 .. _faq-opac-and-staff-interface-label:
 
