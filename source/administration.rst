@@ -1357,6 +1357,10 @@ is likely to use or that are used by the system.
          The suggestion status is limited to 10 characters. Make sure your 
          authorized value does not have more than 10 characters.
 
+      .. Warning::
+
+         The suggestion status must **not** contain any spaces.
+
 -  TERM
 
    -  Terms to be used in `Course Reserves <#coursereserves>`__ module.
