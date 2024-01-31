@@ -737,6 +737,8 @@ If you would like to see the entire patron record you can click the
 'Patron details' links to the right of the buttons. This will open in a
 new tab.
 
+.. _merge-patron-records-label:
+
 Merging patron records
 -----------------------------------
 
@@ -3494,46 +3496,67 @@ Clicking on the link to the Patron module will bring you to a
 search/browse screen for patrons. From here you can search for a patron
 by any part of their name or their card number.
 
-|image477|
+|patronsearch|
 
-Clicking the small plus sign [+] to the right of the search box will
+Clicking the 'More options' symbol to the right of the search box will
 open up an advanced patron search with more filters including the
 ability to limit to a specific category and/or library.
 
-|image478|
+|patronsearchexpand|
 
 You can also filter your patron results using the search options on the
 left hand side of the page.
 
-|image1253|
+|patronsearchfilters|
 
 Depending on what you have chosen for the 'Search fields' you can search
 for patrons in various different ways.
 
-|image479|
+|patronfieldsearch|
 
 -  Standard:
 
    -  Enter any part of their name, username, email address or barcode
 
--  Email:
+      .. Note::
 
-   -  Enter any part of their email address and choose 'Contains'
+      You can use the system preference 
+      :ref:`defaultpatronsearchfields <defaultpatronsearchfields-label>`
+      to define other fields to be used for searching with this option.
+
+- Surname:
+
+   -  Enter any part of the patron's surname and choose 'Contains'
       instead of 'Starts with'
 
--  Borrower number:
+- Card number:
 
-   -  Enter the Koha borrower number
+   -  Enter any part of the patron's card number and choose 'Contains'
+      instead of 'Starts with'
 
--  Phone number:
+-  All emails:
 
-   -  Enter the phone number exactly as it is in the system or by using
-      spaces between each batch of numbers.
+   -  Will search all of the defined patron fields for email addresses. Enter any
+      part of their email address and choose 'Contains' instead of 'Starts with'
+
+-  Borrowernumber:
+
+   -  Enter the Koha borrowernumber
+
+- Username:
+
+   -  Enter the patron's username
+
+-  All phones:
+
+   -  Will search all of the defined patron fields for phone numbers. Enter the
+      phone number exactly as it is in the system or by using spaces between each
+      batch of numbers.
 
    -  Example: To find (212) 555-1212 you can search for it exactly as
       it was entered or by searching for 212 555 1212
 
--  Street address:
+-  Full address:
 
    -  Enter any part of the patron's address (includes all address
       fields) and choose 'Contains' instead of 'Starts with' to find the
@@ -3554,16 +3577,31 @@ for patrons in various different ways.
    -  This is a custom field that libraries can use for any type of data
       about the patron.
 
+- First name:
+
+   -  Enter any part of the patron's first name and choose 'Contains'
+      instead of 'Starts with'
+
+- Middle name:
+
+   -  Enter any part of the patron's middle name and choose 'Contains'
+      instead of 'Starts with'
+
+- Other name:
+
+   -  Enter any part of the patron's other names fields and choose 'Contains'
+      instead of 'Starts with'
+
 You can also choose to either search for fields that start with the
 string you entered or contain the string. Choosing 'Contains' will work
 like a wildcard search.
 
-|image480|
+|patronsearchcontains|
 
 You can also browse through the patron records by clicking on the linked
 letters across the top.
 
-|image481|
+|patronbrowse|
 
 If your search only returns one result, you will be taken directly to the 
 patron's file. If your search returns more than one result, you will be given 
@@ -3576,6 +3614,23 @@ a list from which to choose.
    You can customize the columns of this table in the
    :ref:`'Table settings'<column-settings-label>` section of the
    Administration module, under the patrons tab (table id: memberresultst).
+
+Selecting one or more patrons from the list of results by using the checkbox
+in the leftmost column will show other features you can use for the selected patrons.
+
+|patronsearchselectedoptions|
+
+-  Add to patron list:
+
+   -  Add the selected patrons to an already existing :ref:`'patron list'<patron-lists-label>` or create a new list
+
+-  Merge selected patrons:
+
+   -  Allows you to :ref:`'merge the selected patrons'<merge-patron-records-label>`
+
+-  Batch patron modification:
+
+   -  Sends the selected patrons to the :ref:`batch patron modification tool <batch-patron-modification-label>`
 
 .. _communication-with-patrons-label:
 
