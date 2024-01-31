@@ -2482,6 +2482,9 @@
 .. |patronedit| image:: images/patrons/patronedit.png
         :alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
 
+.. |patronfieldsearch| image:: images/patrons/patronfieldsearch.png
+        :alt: Dropdown menu of possible search fields shown in the more options menu of a patron search with the value "Standard" selected
+
 .. |patronflags| image:: images/patrons/patronflags.png
         :alt: Patron account flags section of the patron edit form, options are Gone no address yes/no and lost card yes/no
 
@@ -2506,11 +2509,29 @@
 .. |patronrestrictions-none| image:: images/patrons/patronrestrictions-none.png
         :alt: Restrictions tab of the patron's file says "Patron is currently unrestricted" and there is an option to add a manual restriction
 
+.. |patronsearch| image:: images/patrons/patronsearch.png
+        :alt: Patron search field with hint showing possibility to search for patron's partial name or card number
+
+.. |patronbrowse| image:: images/patrons/patronbrowse.png
+        :alt: Horizontally sorted alphabet list of letters linking to patron searches
+
+.. |patronsearchcontains| image:: images/patrons/patronsearchcontains.png
+        :alt: Expanded patron search field with menu option search type highlighted and value "Starts with" selected
+
+.. |patronsearchexpand| image:: images/patrons/patronsearchexpand.png
+        :alt: Expanded patron search field showing menu options for search field, search type, library or category
+
+.. |patronsearchfilters| image:: images/patrons/patronsearchfilters.png
+        :alt: Form showing a search field and several other fields for filtering patron searches
+
 .. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
         :alt: Pop up window for patron search
 
 .. |patronsearchresults| image:: images/patrons/patronsearchresults.png
         :alt: Patron search results table
+
+.. |patronsearchselectedoptions| image:: images/patrons/patronsearchselectedoptions.png
+        :alt: Patron search results table with the first two results selected and the dropdown menu "Add to patron list" showing the option to create a new list
 
 .. |payamount| image:: images/patrons/payamount.png
         :alt: Form to pay an amount towards all charges
@@ -3310,11 +3331,6 @@
 .. |image471| image:: images/patrons/patronfilestab.png
 .. |image472| image:: images/patrons/nopatronfiles.png
 .. |image473| image:: images/patrons/patronfileslist.png
-.. |image477| image:: images/patrons/patronsearch.png
-.. |image478| image:: images/patrons/patronsearchexpand.png
-.. |image479| image:: images/patrons/patronfieldsearch.png
-.. |image480| image:: images/patrons/patronsearchcontains.png
-.. |image481| image:: images/patrons/patronbrowse.png
 .. |image495| image:: images/admin/globalprefs/DisplayClearScreenButton.png
 .. |image499| image:: images/circ/fineswarning.png
 .. |image500| image:: images/circ/debarwarning.png
@@ -3686,7 +3702,6 @@
 .. |image1244| image:: images/tools/upload/uploadresult.png
 .. |image1245| image:: images/tools/upload/uploadsearch.png
 .. |image1246| image:: images/circ/paypalpaid.png
-.. |image1253| image:: images/patrons/patronsearchfilters.png
 .. |image1259| image:: images/circ/AllowHoldItemTypeSelection.png
 .. |image1260| image:: images/circ/pendingonsite.png
 .. |image1261| image:: images/circ/syncedoffline.png
