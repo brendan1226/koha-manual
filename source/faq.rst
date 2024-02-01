@@ -753,6 +753,12 @@ serial table?
 
 -  8 = Stopped
 
+-  21 = Circulating
+
+-  22 = Out for binding
+
+-  23 = Bound
+
 -  41 = Missing (not received)
 
 -  42 = Missing (sold out)
