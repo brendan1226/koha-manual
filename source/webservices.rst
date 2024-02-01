@@ -413,7 +413,7 @@ The available barcode types are:
 
 If no type is specified, Code39 will be used.
 
-By default, the barcode image will contain the text of the barcode as well. If this is not desired, the parameter "notext" may be passed to supress this behavior.
+By default, the barcode image will contain the text of the barcode as well. If this is not desired, the parameter "notext" may be passed to suppress this behavior.
 
 For example::
 

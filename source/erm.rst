@@ -253,9 +253,9 @@ Get there: More > E-Resource management > Licenses
 
 .. image:: ./images/erm/image14.png
 
-You will be presented with a list of existing licences in the system
+You will be presented with a list of existing licenses in the system
 ordered by the license name. You can use the table or column filters to
-search and filter data you are looking for (for example, all licences
+search and filter data you are looking for (for example, all licenses
 with the Status: expired).
 
 Clicking on the Name of the license will take you through to the full
@@ -693,7 +693,7 @@ Data Providers
 
    This component of ERM was introduced in version 23.11 of Koha.
 
-Data Providers (or Data Platforms) are the organisations who provide usage statistics for your electronic resources. This could be a vendor or a platform provider. The data provider record contains information about SUSHI credentials and any COUNTER data which has been harvested from the provider.
+Data Providers (or Data Platforms) are the organizations who provide usage statistics for your electronic resources. This could be a vendor or a platform provider. The data provider record contains information about SUSHI credentials and any COUNTER data which has been harvested from the provider.
 
 *Definitions*:
 
@@ -702,7 +702,7 @@ Data Providers (or Data Platforms) are the organisations who provide usage stati
 **COUNTER** provides the standard that enables the knowledge community to count the use of electronic resources. Known as the `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_, the standard ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data. Koha currently only supports version 5 of the COUNTER standard. 
 
 
-.. note ::
+.. Note::
 
    Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work 
    with ERM records and that you have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also, ensure you have 
@@ -871,7 +871,7 @@ Select report data
 
 -  Choose metric type
 
-   The metric types which display are dependant on the report type you have selected. Some metric types only apply to certain report types. 
+   The metric types which display depend on the report type you have selected. Some metric types only apply to certain report types.
    For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
 
 If you don't select a metric type, all metric types will be displayed in your report. 
@@ -897,7 +897,7 @@ If you don't select a metric type, all metric types will be displayed in your re
 
 -  End month
 
-   You can (optionally) specify a specfic month if you are trying to look at data for a specific period.
+   You can (optionally) specify a month if you are trying to look at data for a specific period.
 
 .. image:: ./images/erm/image79.png
 

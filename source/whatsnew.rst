@@ -77,7 +77,7 @@ Vendor issues
 It is now possible to :ref:`record problems with vendors <vendor-issues-label>`
 in the acquisitions module. It is a way to keep track of the various issues that
 might arise in the course of a contract, and it might be helpful when the time
-comes to renegociate.
+comes to renegotiate.
 
 .. _whats-new-23-11-brach-level-userjs-usercss-label:
 

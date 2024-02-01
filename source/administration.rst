@@ -1486,7 +1486,7 @@ To add a value:
 
          Some categories, such as SUGGEST\_STATUS, may have stricter limits.
          Refer to the :ref:`Existing authorized values categories <existing-values-label>`
-         section above for specifid limits.
+         section above for specified limits.
 
    -  Description: use this field for the actual value that will be
       displayed.
@@ -2227,7 +2227,7 @@ item types to apply the rules to
 
       .. Note::
 
-         This value supercedes the value in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`
+         This value supersedes the value in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`
          system preference.
 
 When finished, click 'Save' to save your changes. To modify a rule,
@@ -2410,7 +2410,7 @@ category (or any category) needs to pay in order to request the article.
 
    .. Note::
 
-      The fee specific to a patron category will supercede the fee for all
+      The fee specific to a patron category will supersede the fee for all
       categories.
 
       For example, if you set a fee for all categories to 2$ and a fee for
@@ -3564,7 +3564,7 @@ To the right of each job, there are action buttons.
       -  Create eHoldings titles: titles to be
          :ref:`created from a list <import-from-list-label>` in the ERM module.
 
-      -  Update Elasticsearch index: bibliographic or autority records, or items
+      -  Update Elasticsearch index: bibliographic or authority records, or items
          to be updated in the Elasticsearch index. Any changes to a bibliographic
          or authority record, or item trigger an update of the index, including
          changes in circulation status.
@@ -4723,7 +4723,7 @@ Actions
   skip it.
 
 By enabling/disabling updates for these different events 16 different update
-behaviours can be defined. There are presets available for the most
+behaviors can be defined. There are presets available for the most
 common/useful combinations:
 
 
@@ -4770,7 +4770,7 @@ And the following original and incoming records:
 
 
 The 650 field of the original record will retain its original value after the
-update (but since the default behaviour if no rule matches is to overwrite, the
+update (but since the default behavior if no rule matches is to overwrite, the
 500 field will be added):
 
 ::

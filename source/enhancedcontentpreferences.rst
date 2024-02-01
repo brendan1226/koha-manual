@@ -373,12 +373,12 @@ Asks: Access Baker and Taylor using username \_\_\_ and password \_\_\_
 Descriptions:
 
 -  This setting in only applicable if the library has a paid
-   subscription to the external Content CafÃ© service from Baker &
-   Taylor. Use the box provided to enter in the library's Content CafÃ©
+   subscription to the external Content Café service from Baker &
+   Taylor. Use the box provided to enter in the library's Content Café
    username and password. Also, ensure that the
    :ref:`BakerTaylorBookstoreURL <BakerTaylorBookstoreURL-label>` and
    :ref:`BakerTaylorEnabled <BakerTaylorEnabled-label>` settings are properly
-   set. The Content CafÃ© service is a feed of enhanced content such as
+   set. The Content Café service is a feed of enhanced content such as
    cover art, professional reviews, and summaries that is displayed
    along with Staff Client/OPAC search results. For more information on
    this service please see the Baker & Taylor website:

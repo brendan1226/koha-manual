@@ -83,7 +83,7 @@ Values:
 
 Description:
 
--  IdRef is a French service for Sudoc autorities. Using the `Sudoc
+-  IdRef is a French service for Sudoc authorities. Using the `Sudoc
    database <http://www.sudoc.abes.fr/>`__, it allows to request /
    modify / add authorities. If a record comes from the Sudoc (so 009 is
    filled with an integer), at the OPAC you will see "Author: Idref" if

@@ -388,7 +388,7 @@ Items in OCLC
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If you'd like to create your item records in OCLC you can do so by
-addding a 952 for each item to the bib record you're cataloging. The
+adding a 952 for each item to the bib record you're cataloging. The
 :ref:`location and item information <952-location-item-information-label>` cataloging guide will break down what
 subfields you can use in the 952, but at the minimum you want to have
 subfield 2, a, b, and y on your items.

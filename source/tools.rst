@@ -2097,7 +2097,7 @@ When you open the PDF you will see the cards for printing
 
 |image273|
 
-The above image shows a layout that is made up of two textlines. The
+The above image shows a layout that is made up of two text lines. The
 first one is just plain text, the second one is composed of the
 <firstname> <surname> fields. A patron image is printed (if available)
 and the barcode of patrons number is displayed in code 39. All this is
@@ -2937,7 +2937,7 @@ To modify a CSV profile, click the 'Edit' button next to the profile.
 
 Alter the necessary fields and click 'Submit'.
 
-To delete a profile, click the 'Delete' buttom next to the profile.
+To delete a profile, click the 'Delete' button next to the profile.
 
 .. _using-csv-profiles-label:
 

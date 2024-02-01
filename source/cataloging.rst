@@ -2144,7 +2144,7 @@ itemnumbers.
 
 When the report contains the itemnumber, the option 'Batch operations with X 
 visible records' will automatically appear. This option contains batch item 
-modification ans batch item deletion. 
+modification and batch item deletion.
 
 By default, only 20 results are shown when running reports, therefore, the batch 
 modification will only be done on 20 results. If you have more results that you 

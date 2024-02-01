@@ -183,9 +183,9 @@ MARC21 setup
 
 5. **Sample MARC21 bibliographic frameworks for some common types of bibliographic material:** This installs the template you will use to create items.
 
-6. **Default Koha system authorised values:** This installs mandatory authorised values that every Koha installation needs.
+6. **Default Koha system authorized values:** This installs mandatory authorized values that every Koha installation needs.
 
-7. **Default classification sources and filling rules:** This will insert several common library classification sources such as dewey decimal.
+7. **Default classification sources and filling rules:** This will insert several common library classification sources such as Dewey decimal.
 
 8. **Defines default message transports for email and SMS:** This provides the option to the user of being able to change how the library contacts them. They can choose from the following: email address, printed message, SMS, or phone call. Notices will not work without these.
 
@@ -201,7 +201,7 @@ MARC21 setup
 
 14. **Sample numbering patterns for subscriptions:** This option will install sample numbering patterns, saving you having to manually insert them for magazines and other periodicals.
 
-15. **Some basic default authorised values for library locations, item lost status, etc. You can change these at any time after installation:** This installs authorised values, which filter user inputs, to make sure they match specified criteria before the library or other object is created.
+15. **Some basic default authorized values for library locations, item lost status, etc. You can change these at any time after installation:** This installs authorized values, which filter user inputs, to make sure they match specified criteria before the library or other object is created.
 
 16. **CSV profiles:** Using Koha you can export items. The CSV profile defines how you want to export the item(s). CSV/tab exports will not work without these.
 
@@ -428,7 +428,7 @@ ______________________________
 
 This screen will always be displayed no matter what sample data you installed with the web installer.
 
-Here you are creating a rule which applies the pre-defined organisational decisions of your library as to what restrictions you place on patrons borrowing items.
+Here you are creating a rule which applies the pre-defined organizational decisions of your library as to what restrictions you place on patrons borrowing items.
 
    |image1161|
 
@@ -439,8 +439,8 @@ Here you are creating a rule which applies the pre-defined organisational decisi
 
 1. **Item type creation message:** Indicates if the item type was created successfully
 2. *Library branch* dropdown box: This is the library (or libraries) you want to apply the circulation rule to. By default it is set to *all*, however you can select a singular library to apply the rule to from the dropdown box.
-3. *Patron categories* dropdown box: This is the patron categories you want to apply the circulation rule to. As with *library branch* it is set to *all* by default but more options are avaliable.
-4. *Item type* dropdown box: This is the item types that you want the circulation rule to apply to. Again more options are avaliable than the default selected *all* option.
+3. *Patron categories* dropdown box: This is the patron categories you want to apply the circulation rule to. As with *library branch* it is set to *all* by default but more options are available.
+4. *Item type* dropdown box: This is the item types that you want the circulation rule to apply to. Again more options are available than the default selected *all* option.
 5. **Current checkouts allowed:** This is the number of items allowed from the selected library, for selected patron categories and of the selected item type. Set to 50 by default.
 6. **Loan period:** Number of days or hours that an item is allowed out for. Set to 14 by default.
 7. *Units* dropdown box: Set by default to *aays*, the unit selecting in this field is applied to the numerical values written into **loan period** and **renewals period**

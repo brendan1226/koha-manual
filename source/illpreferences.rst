@@ -55,7 +55,7 @@ Description:
    prior to a request being placed. The resources available are installed using
    :ref:`plugins <plugin-system-label>`. These can be located on the Koha
    plugins wiki page at https://wiki.koha-community.org/wiki/Koha_plugins.
-   Currently there are plugins for EDS (Ebsco Discovery Service), Z39.50
+   Currently there are plugins for EDS (EBSCO Discovery Service), Z39.50
    and Unpaywall. When a patron
    :ref:`submits an ILL request <your-interlibrary-loan-requests-label>`, the
    item metadata in the form is used to search the external resource. The patron

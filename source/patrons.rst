@@ -921,7 +921,7 @@ Patron permissions defined
       - The ability to access the :ref:`audio alerts <audio-alerts-label>`
         configuration in the administration module.
 
-   -  Manage authorized value categories and authorised values (manage\_auth\_
+   -  Manage authorized value categories and authorized values (manage\_auth\_
       values)
 
       - The ability to access the :ref:`auhorized values <authorized-values-label>`
@@ -2109,7 +2109,7 @@ The Transactions tab will show you the following columns:
 -  Account type: what type of charge, payment or credit it is
 
    -  In cases where an account type may have an accompanying `status` it will be
-      displayed alongside the accounttype in brackets.
+      displayed alongside the account type in brackets.
 
 -  Description of charges: a description of the charges including the due date for
    overdue items and a link to the item record where one is available

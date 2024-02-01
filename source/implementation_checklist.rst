@@ -9,7 +9,7 @@ The following guide will walk you through the areas of Koha you need to
 look at in order to prepare to start using the system.
 
 It is not an exhaustive list of everything you need to do. Please consider your 
-own library practices and what other checks are necessary for your own libary 
+own library practices and what other checks are necessary for your own library
 and context.
 
 .. _data-migration-label:
@@ -180,7 +180,7 @@ rules and preferences for circulation.
 
 -  Circulation system preferences
 
-   -  :ref:`CircControl <CircControl-label>` : Define whether circ rules are based on item's 
+   -  :ref:`CircControl <CircControl-label>` : Define whether circulation rules are based on item's
       location, patron's location or transaction location
 
    -  :ref:`useDaysMode <useDaysMode-label>` : Define how due dates are calculated
@@ -249,10 +249,10 @@ rules and preferences for circulation.
    -  :ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` : Decide if you want staff to override 
       the limit put on renewals
 
-   -  :ref:`AllowFineOverride <AllowFineOverride-label>` : Decide if you want staff to be able to 
+   -  :ref:`AllowFineOverride <AllowFineOverride-label>` : Decide if you want staff to be able to
       override fine limits
 
-   -  :ref:`AllowTooManyOverride <AllowTooManyOverride-label>` : Descide if you want staff to be able to 
+   -  :ref:`AllowTooManyOverride <AllowTooManyOverride-label>` : Decide if you want staff to be able to 
       check out more than the limit to a patron
 
    -  :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` : Decide what date renewals are based on
@@ -376,7 +376,7 @@ accounts.
       series of notices (other than overdues) for patrons
 
    -  :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`: Decide if patrons can choose 
-      from a series of notices (other than ovedues) for themselves
+      from a series of notices (other than overdues) for themselves
 
    -  :ref:`patronimages <patronimages-label>` : Decide if you want to save patron pictures in your 
       system
@@ -678,7 +678,7 @@ bibliographic records. All of this content can be toggled on and off using the
 
 -  :ref:`FRBR/Editions <frbrizeeditions-label>`
 
-   -  If you would like to have your OPAC and/or staff interdace show an
+   -  If you would like to have your OPAC and/or staff interface show an
       'Editions' tab on the bibliographic record, you want to enable one or the
       other FRBR preferences and then the ISBN service :ref:`ThingISBN <ThingISBN-label>`.
 
@@ -717,7 +717,7 @@ bibliographic records. All of this content can be toggled on and off using the
 
 -  :ref:`Novelist Select <novelist-select-label>`
 
-   -  This is a paid service from Ebsco. Contact Ebsco for the
+   -  This is a paid service from EBSCO. Contact EBSCO for the
       information to enter into these preferences
 
 -  :ref:`Open Library <open-library-label>`

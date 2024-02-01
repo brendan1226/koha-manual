@@ -105,7 +105,7 @@ contacts and ordering information.
 
 -  Interfaces: information regarding the vendor's website, software, or portal
    that you use to manage orders or gather statistics from this vendor or
-   organisation. Entering an interface is not required, use this section only
+   organization. Entering an interface is not required, use this section only
    to keep track of the information within Koha. To add a vendor interface,
    click on 'Add another interface'.
 
@@ -310,7 +310,7 @@ Recording issues with vendors
    This feature was introduced in version 23.11 of Koha.
 
 Vendor issues are a way to keep track of problems that might arise with vendors.
-This helps when comes the time to renegociate contracts.
+This helps when comes the time to renegotiate contracts.
 
 To access vendor issues, go to the vendor's page and click on 'Issues' from the
 menu on the left side.
@@ -2159,7 +2159,7 @@ Ordering via EDI
 The first step in ordering using EDI happens on the book vendor's
 website. Each seller will use different language, but you will need to
 place your order on their site.  Some language that you might see included "basket", "order", "cart",
-and/or "MARC order".  THe vendor will then either send you a file of MARC records to import into Koha OR 
+and/or "MARC order". The vendor will then either send you a file of MARC records to import into Koha OR
 the vendor will send a QUOTE file if you have this enabled in your :ref:`EDI accounts<edi-accounts-label>` settings.
 
 .. _working-with-a-marc-file-label:
@@ -2193,7 +2193,7 @@ You will be asked if you wish to create the EDI order and close the basket.
 Sending the EDIFACT order
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-This will generate an ORDER file with the status 'Pending'in the 
+This will generate an ORDER file with the status 'Pending' in the
 :ref:`EDIFACT messages <edifact-messages-label>` in Koha.
 
 The pending files will be processed by the 

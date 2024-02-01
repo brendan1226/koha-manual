@@ -204,7 +204,7 @@ MARCFieldDocURL
 
 Default: blank
 
-Asks: Use \_\_\_ as the URL for MARC field documentation. Possible substitutions are {MARC} (marc flavour, eg. "MARC21" or "UNIMARC"), {FIELD} (field number, eg. "000" or "048"), {LANG} (user language, eg. "en" or "fi-FI"). If left empty, the format documentation on http://loc.gov (MARC21) or http://archive.ifla.org (UNIMARC) is used. For example http://fielddoc.example.com/?marc={MARC}&field={FIELD}&language={LANG}
+Asks: Use \_\_\_ as the URL for MARC field documentation. Possible substitutions are {MARC} (marc flavor, e.g. "MARC21" or "UNIMARC"), {FIELD} (field number, e.g. "000" or "048"), {LANG} (user language, e.g. "en" or "fi-FI"). If left empty, the format documentation on http://loc.gov (MARC21) or http://archive.ifla.org (UNIMARC) is used. For example http://fielddoc.example.com/?marc={MARC}&field={FIELD}&language={LANG}
 
 Description:
 
@@ -672,7 +672,7 @@ Description:
 -  Use ^@^ ( with quotes ) as the BT\_TAG to replace the bibtex record
    type with a field value of your choosing.
 
-.. Warning ::
+.. Warning::
 
    Requires YAML syntax to work
 
@@ -683,7 +683,7 @@ Description:
    -  Make sure there IS a space between the colon and the value
 
    -  If there are more than one values for the same field, put them in
-      square brakets, separated by comma and space
+      square brackets, separated by comma and space
 
    -  Make sure each pair is on its own line
 
@@ -699,7 +699,7 @@ Description:
 -  Use one line per tag in the format RIS\_TAG: TAG$SUBFIELD ( e.g. LC:
    010$a )
 
--  To specificy multiple marc tags/subfields as targets for a repeating
+-  To specify multiple marc tags/subfields as targets for a repeating
    RIS tag, use the following format: RIS\_TAG: [TAG2$SUBFIELD1,
    TAG2$SUBFIELD2] ( e.g. NT: [501$a, 505$g] )
 
@@ -709,7 +709,7 @@ Description:
 -  Use of TY ( record type ) as a key will *replace* the default TY with
    the field value of your choosing.
 
-.. Warning ::
+.. Warning::
 
    Requires YAML syntax to work
 
@@ -720,7 +720,7 @@ Description:
    -  Make sure there IS a space between the colon and the value
 
    -  If there are more than one values for the same field, put them in
-      square brakets, separated by comma and space
+      square brackets, separated by comma and space
 
    -  Make sure each pair is on its own line
 
@@ -922,7 +922,7 @@ Description:
 -  Choosing 'bibliographic record number' will result in a file name like
    bib-123456.mrc where 123456 is the biblionumber.
 
--  Choosing 'contol number' will result in a file name like record-123456.mrc
+-  Choosing 'control number' will result in a file name like record-123456.mrc
    where 123456 is the record control number (in MARC21, this is the 001 field).
 
 .. _easyanalyticalrecords-label:

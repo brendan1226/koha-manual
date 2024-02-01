@@ -1574,7 +1574,7 @@ your changes.
    The :ref:`auto\_unsuspend\_holds.pl cron job <cron-unsuspend-holds-label>` is
    required to automatically resume suspended holds.
 
-You can also unsuspend holds manually by clicking the 'Unsusped' button.
+You can also unsuspend holds manually by clicking the 'Unsuspend' button.
 
 If the :ref:`SuspendHoldsOpac <SuspendHoldsOpac-label>` system preference is set
 to 'Allow', patrons will be able to suspend and unsuspend their own holds from

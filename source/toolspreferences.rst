@@ -227,7 +227,7 @@ Default: 20
 Description:
 
 -  This system preference lets you determine the number of reports that should 
-   de displayed per page in the saved reports page.
+   be displayed per page in the saved reports page.
 
 .. Note::
 

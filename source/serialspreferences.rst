@@ -269,7 +269,7 @@ Description:
 
 -  When duplicating a subscription (new as duplicate) sometimes you don't want 
    all of the fields duplicated. Using this preference you can list the fields 
-   thatyou don't want to be duplicated. These field names come from the
+   that you don't want to be duplicated. These field names come from the
    subscription table in the Koha database. Learn what fields are in
    that table on the `Koha DB
    Schema <http://schema.koha-community.org/master/tables/subscription.html>`__

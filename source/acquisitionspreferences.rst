@@ -580,7 +580,7 @@ Description:
 -  Enter the number of days after which you want to automatically
    delete accepted or rejected purchase suggestions.
 
--  For example: [30] Sets purgation of suggestions for those older than 30 days.
+-  For example: [30] will purge suggestions older than 30 days.
 
 .. Note::
 

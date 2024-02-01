@@ -65,7 +65,7 @@ To add a new frequency, click on the 'New frequency' button.
 
   To understand 'issues per unit' versus 'units per issue' you can read it as
   '<*issues* per unit> issue(s) every <*units* per issues> <unit>'. For example, a
-  biweekly frenquency (every two weeks) would be '1 issue every 2 weeks'. So
+  biweekly frequency (every two weeks) would be '1 issue every 2 weeks'. So
   'issues per unit' would be 1 and 'units per issue' would be 2. See below for
   more examples.
 
@@ -635,7 +635,7 @@ search for the serial you'd like to receive issues for:
 
 |subsearch|
 
-From the search results you can click the 'Serial receive' buton or you
+From the search results you can click the 'Serial receive' button or you
 can click on the subscription title and then click the 'Receive' button.
 
 |subscriptiondetails|

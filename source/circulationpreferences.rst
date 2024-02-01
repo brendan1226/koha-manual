@@ -692,7 +692,7 @@ Description:
    by the :ref:`AgeRestrictionOverride <AgeRestrictionOverride-label>`
    preference. Enter in this field a series of keywords separated by bar
    (\|) with no spaces. For example PG\|R\|E\|EC\|Age\| will look for PG
-   followed by an age number, R folllowed by an age number, Age followed
+   followed by an age number, R followed by an age number, Age followed
    by an age number, and so on. These values can appear in any MARC
    field, but Library of Congress recommends the 521$a (Target Audience
    Note). Whatever field you decide to use you must map the word
@@ -2095,10 +2095,10 @@ Example:
    -  If this preference is set to 'Ignore the calendar' then the item will 
       remain due on the 25th.
 
-   -  If the preference is set to 'Use the calendar to push the due date to the 
+   -  If the preference is set to 'Use the calendar to push the due date to the
       next open day', then the due date will be December 26th.
 
-   -  If the preference is set to 'Usethe calendar to skip all days the library 
+   -  If the preference is set to 'Use the calendar to skip all days the library
       is closed' then the due date will be pushed to the 27th of December to 
       accommodate for the two closed days.
 

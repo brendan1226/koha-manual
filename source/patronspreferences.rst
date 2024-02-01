@@ -419,7 +419,7 @@ TrackLastPatronActivity
   :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
   from version 23.11 of Koha.
 
-Asks: \_\_\_ track last patron activity. Everytime a patron will connect,
+Asks: \_\_\_ track last patron activity. Every time a patron will connect,
 the borrowers.lastseen will be updated with the current time.
 
 Default: Don't
@@ -1572,7 +1572,7 @@ PseudonymizationTransactionFields values:
 
 -  Item type
 
--  Item's callnumber
+-  Item's call number
 
 -  Itemnumber
 
