@@ -2652,24 +2652,22 @@ additional items need to be purchased to meet this quota.
 .. _transfers-to-receive-label:
 
 Transfers to receive
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-This report will list all of the items that Koha thinks are in transit
-to your library.
+This report lists all the items that are in transit to your library.
 
-|image583|
+|transitreceive|
 
-If your transfers are late in arriving at your library you will see a
-message stating how late your items are.
+If your transfers are late in arriving, you will see a message stating how late
+your items are.
 
-|image584|
+|transferlate|
 
-    **Important**
+.. Note::
 
-    An item is considered late based on the number of days you have
-    entered in the
-    :ref:`TransfersMaxDaysWarning <TransfersMaxDaysWarning-label>` system
-    preference.
+   A transfer is considered late based on the number of days entered in the
+   :ref:`TransfersMaxDaysWarning <TransfersMaxDaysWarning-label>` system
+   preference.
 
 .. _article-requests-circulation-label:
 

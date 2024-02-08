@@ -1872,20 +1872,20 @@ Values:
 .. _transfersmaxdayswarning-label:
 
 TransfersMaxDaysWarning
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Show a warning on the "Transfers to receive" screen if the
+transfer has not been received \_\_\_ days after it is sent.
 
 Default: 3
 
-Asks: Show a warning on the "Transfers to Receive" screen if the
-transfer has not been received \_\_\_ days after it is sent.
-
 Description:
 
--  The TransferMaxDaysWarning preference is set at a default number of
-   days. This preference allows for a warning to appear after a set
-   amount of time if an item being transferred between library branches
-   has not been received. The warning will appear in the :ref:`Transfers to
-   Receive <transfers-to-receive-label>` report.
+-  This system preference allows for a warning to appear after a set
+   amount of time if an item being
+   :ref:`transferred between library branches <transfers-label>` has not been
+   received. The warning will appear in the
+   :ref:`Transfers to receive <transfers-to-receive-label>` report.
 
 .. _unseenrenewals-label:
 
