@@ -2336,7 +2336,7 @@ To transfer an item
 
 -  Click 'Transfer' on the Circulation page
 
-   |image565|
+   |transfer|
 
    -  Enter the library you would like to transfer the item to
 
@@ -2344,18 +2344,18 @@ To transfer an item
 
 -  Click 'Submit'
 
-   |image566|
+   |itemtransferred|
 
 -  The item will now say that it is in transit
 
-   |image567|
+   |itemintransit|
 
 -  When the item arrives at the other branch the librarian must check
    the item in to acknowledge that it is no longer in transit
 
 -  The item will not be permanently moved to the new library
 
-   |image568|
+   |itemlocations|
 
    -  The item shows the same 'Home library' but has updated the
       'Current location' to note where it resides at this time

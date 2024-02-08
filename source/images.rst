@@ -1730,11 +1730,20 @@
 .. |holdwaitingwarn| image:: images/circ/holdwaitingwarn.png
         :alt: Warning message when attempting to checkout an item that is currently on hold and awaiting pickup to another patron. There are two options: Cancel hold and Revert waiting status. And three buttons: Yes, checkout, Don't checkout and print slip, or No, don't checkout.
 
+.. |itemintransit| image:: images/circ/itemintransit.png
+        :alt: Holdings table in the staff interface showing an item whoses status reads "In transit from Centerville to Fairview since <date> Available"
+
 .. |itemonhold| image:: images/circ/bundles/itemonhold.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Warning: Item xxxxx is on hold' and a button to 'Ignore holds and add to bundle'
 
+.. |itemlocations| image:: images/circ/itemlocations.png
+        :alt: Item information showing the barcode, home library, collection, item call number, shelving location, and Statuses section showing current library, checkout status, lost status, damaged status, and withdrawn status. In the shown example, the home library is Centerville and the current library is Fairview.
+
 .. |itemsmissingfrombundle| image:: images/circ/bundles/itemsmissingfrombundle.png
         :alt: Items missing from bundle at checkin pop-up, showing the barcode and title of each missing item; there are two buttons: Close and Print
+
+.. |itemtransferred| image:: images/circ/itemtransferred.png
+        :alt: Form to transfer an item to another library, followed by a table containing items that have been transferred
 
 .. |leader| image:: images/circ/bundles/leader.png
         :alt: The leader cataloging form, the values are the default ones except for position 7 Bibliographic level, which is set to c - Collection
@@ -1901,8 +1910,11 @@
 .. |suspendholds| image:: images/circ/suspendholds.png
         :alt: List of existing holds on a record, the first hold is suspended until 03/14/2023
 
+.. |transfer| image:: images/circ/transfer.png
+        :alt: Form to transfer an item to another library
+
 .. |transfercheckin| image:: images/circ/transfercheckin.png
-        :alt: Check in message Not checked out Item received from Fairview.
+        :alt: Check in warning that reads "Check in message 39999000005417: A grammar of Shakespeare's language / Not checked out. Item received from Centerville"
 
 .. |transferstatus| image:: images/circ/transferstatus.png
         :alt: Item display in the staff interface, the status is 'In transit from Fairview to Centerville since 25/04/2023'.
@@ -3322,10 +3334,6 @@
 .. |image536| image:: images/circ/waitingstatus.png
 .. |image538| image:: images/circ/intransithold.png
 .. |image539| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
-.. |image565| image:: images/circ/transfer.png
-.. |image566| image:: images/circ/itemtransferred.png
-.. |image567| image:: images/circ/itemintransit.png
-.. |image568| image:: images/circ/itemlocations.png
 .. |image572| image:: images/circ/fastadd.png
 .. |image573| image:: images/circ/barcodefastadd.png
 .. |image574| image:: images/circ/fastaddbarcode.png
