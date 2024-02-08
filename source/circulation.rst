@@ -2325,40 +2325,46 @@ expired).
 .. _transfers-label:
 
 Transfers
---------------------------
+-------------------------------------------------------------------------------
 
-If you work in a multi-branch system you can transfer items from one
-library to another by using the Transfer tool.
+If you work in a multi-branch system, you can transfer items from one library
+to another by using the Transfer tool.
 
 -  *Get there*: Circulation > Transfer
 
-To transfer an item
+To transfer an item,
 
--  Click 'Transfer' on the Circulation page
+-  Click 'Transfer' on the Circulation page.
 
    |transfer|
 
-   -  Enter the library you would like to transfer the item to
+-  Select the library to transfer the item to.
 
-   -  Scan or type the barcode on the item you would like to transfer
+-  Scan or type the barcode on the item to transfer.
 
--  Click 'Submit'
+-  Click 'Submit'.
 
    |itemtransferred|
 
--  The item will now say that it is in transit
+The item will now say that it is in transit in the 'Status' column of the
+holdings table in the staff interface and in the OPAC.
 
-   |itemintransit|
+|itemintransit|
 
--  When the item arrives at the other branch the librarian must check
-   the item in to acknowledge that it is no longer in transit
+When the item arrives at the other library, the staff member must
+:ref:`check the item in <check-in-(returning)-label>` to acknowledge that it
+has arrived and is no longer in transit.
 
--  The item will not be permanently moved to the new library
+|transfercheckin|
 
-   |itemlocations|
+The item will not be permanently moved to the new library. The item will keep
+the same 'Home library' and the 'Current location' is updated to note where it
+resides at this time.
 
-   -  The item shows the same 'Home library' but has updated the
-      'Current location' to note where it resides at this time
+|itemlocations|
+
+Staff can check the status of items in transit in the
+:ref:`Transfers to receive <transfers-to-receive-label>` report.
 
 .. _set-library-label:
 
