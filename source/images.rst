@@ -1730,9 +1730,6 @@
 .. |holdwaitingwarn| image:: images/circ/holdwaitingwarn.png
         :alt: Warning message when attempting to checkout an item that is currently on hold and awaiting pickup to another patron. There are two options: Cancel hold and Revert waiting status. And three buttons: Yes, checkout, Don't checkout and print slip, or No, don't checkout.
 
-.. |itemintransit| image:: images/circ/itemintransit.png
-        :alt: Holdings table in the staff interface showing an item whoses status reads "In transit from Centerville to Fairview since <date> Available"
-
 .. |itemonhold| image:: images/circ/bundles/itemonhold.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Warning: Item xxxxx is on hold' and a button to 'Ignore holds and add to bundle'
 

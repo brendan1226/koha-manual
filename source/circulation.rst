@@ -2349,7 +2349,7 @@ To transfer an item,
 The item will now say that it is in transit in the 'Status' column of the
 holdings table in the staff interface and in the OPAC.
 
-|itemintransit|
+|transferstatus|
 
 When the item arrives at the other library, the staff member must
 :ref:`check the item in <check-in-(returning)-label>` to acknowledge that it
