@@ -1914,13 +1914,13 @@
         :alt: Check in warning that reads "Check in message 39999000005417: A grammar of Shakespeare's language / Not checked out. Item received from Centerville"
 
 .. |transferlate| image:: images/circ/transferlate.png
-        :alt: Table of Transfers made to your library as of <date>. Shows a list of items that are in transit. Transfers sent more than 3 days ago are in red with the mention "Transfer is X days late".
+        :alt: Table of Transfers made to your library as of the day's date. Shows a list of items that are in transit. Transfers sent more than 3 days ago are in red with the mention "Transfer is X days late".
 
 .. |transferstatus| image:: images/circ/transferstatus.png
         :alt: Item display in the staff interface, the status is 'In transit from Fairview to Centerville since 25/04/2023'.
 
 .. |transitreceive| image:: images/circ/transitreceive.png
-        :alt: Table of Transfers made to your library as of <date>. Shows a list of items that are in transit.
+        :alt: Table of Transfers made to your library as of the day's date. Shows a list of items that are in transit.
 
 .. COURSE RESERVES
 
