@@ -2554,6 +2554,12 @@
 .. |relativescheckouts| image:: images/patrons/relativescheckouts.png
         :alt: List of the patron's relatives' checkouts
 
+.. |renew_account| image:: images/patrons/renew_account.png
+        :alt: Renew account of the patron
+
+.. |account_renewal_date| image:: images/patrons/account_renewal_date.png
+        :alt: Show renewal date on patron account
+
 .. |SHOW_BCODEattribute| image:: images/patrons/SHOW_BCODEattribute.png
         :alt: Example of modifying patron attributes in a patron's file. The mouse cursor is on the 'Yes' option for "Show barcode on patron's checkouts in the OPAC"
 
@@ -3752,8 +3758,6 @@
 .. |image1375| image:: images/opac/ILLform.png
 .. |image1389| image:: images/illrequests/confirmrequeststaff.png
 .. |image1391| image:: images/opac/checkoutnote.png
-.. |image1392| image:: images/patrons/account_renewal_date.png
-.. |image1393| image:: images/patrons/renew_account.png
 .. |image1426| image:: images/admin/additional/manaconfiguration.png
 .. |image1427| image:: images/admin/additional/manatoken.png
 .. |image1428| image:: images/reports/sqlfrommana.png
