@@ -3526,26 +3526,23 @@ for patrons in various different ways.
 
 - Surname:
 
-   -  Enter any part of the patron's surname and choose 'Contains'
-      instead of 'Starts with'
+   -  Search for the patron's surname
 
 - Card number:
 
-   -  Enter any part of the patron's card number and choose 'Contains'
-      instead of 'Starts with'
+   -  Search for the patron's card number
 
 -  All emails:
 
-   -  Will search all of the defined patron fields for email addresses. Enter any
-      part of their email address and choose 'Contains' instead of 'Starts with'
+   -  Search all of the defined patron fields for email addresses
 
 -  Borrowernumber:
 
-   -  Enter the Koha borrowernumber
+   -  Search for the Koha borrowernumber
 
 - Username:
 
-   -  Enter the patron's username
+   -  Search for the patron's username
 
 -  All phones:
 
@@ -3558,9 +3555,7 @@ for patrons in various different ways.
 
 -  Full address:
 
-   -  Enter any part of the patron's address (includes all address
-      fields) and choose 'Contains' instead of 'Starts with' to find the
-      string anywhere in the address
+   -  Search for the patron's address in all address fields
 
 -  Date of birth
 
@@ -3579,18 +3574,15 @@ for patrons in various different ways.
 
 - First name:
 
-   -  Enter any part of the patron's first name and choose 'Contains'
-      instead of 'Starts with'
+   -  Search for the patron's first name
 
 - Middle name:
 
-   -  Enter any part of the patron's middle name and choose 'Contains'
-      instead of 'Starts with'
+   -  Search for the patron's middle name
 
 - Other name:
 
-   -  Enter any part of the patron's other names fields and choose 'Contains'
-      instead of 'Starts with'
+   -  Search all of the patron's other names fields
 
 You can also choose to either search for fields that start with the
 string you entered or contain the string. Choosing 'Contains' will work
