@@ -1044,6 +1044,9 @@
 .. |bibexport| image:: images/cataloging/exportmarc/bibexport.png
         :alt: Form to export bibliographic records
 
+.. |bibliographicrecorddetails| image:: images/cataloging/bibliographicrecorddetails.png
+        :alt: Bibliographic record details page with the 'Normal' display tab selected showing some details of the record 'Ruby cookbook' 
+
 .. |catalogconcerns| image:: images/cataloging/catalogconcerns.png
         :alt: Catalog concerns report, showing the date, reporter's name, details, title of the concerned bibliographic record, and status, with a 'Details' button
 
@@ -1370,6 +1373,9 @@
 
 .. |quickspinelabelform| image:: images/cataloging/labelcreator/quickspinelabelform.png
         :alt: Quick spine label creator form
+
+.. |recorddetailframework| image:: images/cataloging/recorddetailframework.png
+        :alt: Display of a field in record details showing the framework used to catalog the record
 
 .. |recordstoedit| image:: images/cataloging/batchbibmod/recordstoedit.png
         :alt: Table of records to be edited
