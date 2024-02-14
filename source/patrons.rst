@@ -3521,7 +3521,7 @@ for patrons in various different ways.
       .. Note::
 
       You can use the system preference 
-      :ref:`defaultpatronsearchfields <defaultpatronsearchfields-label>`
+      :ref:`DefaultPatronSearchFields <defaultpatronsearchfields-label>`
       to define other fields to be used for searching with this option.
 
 - Surname:
@@ -3622,7 +3622,7 @@ in the leftmost column will show other features you can use for the selected pat
 
 -  Add to patron list:
 
-   -  Add the selected patrons to an already existing :ref:`'patron list'<patron-lists-label>` or create a new list
+   -  Add the selected patrons to an existing :ref:`'patron list'<patron-lists-label>` or create a new list
 
 -  Merge selected patrons:
 
