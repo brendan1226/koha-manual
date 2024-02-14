@@ -1495,7 +1495,8 @@ of the bibliographic record.
 |holdtab|
 
 From the list of holds you can change the order of the holds, the pickup
-location, :ref:`suspend <suspend-holds-label>`, or :ref:`cancel <cancel-holds-label>`
+location, whether the hold is on a specific item or for the next available item,
+:ref:`suspend <suspend-holds-label>`, or :ref:`cancel <cancel-holds-label>`
 the hold.
 
 |holdslist|
@@ -1547,6 +1548,20 @@ arrows to the right of the priority pull down.
 
    Clicking the double arrow again will put the hold back in regular priority,
    in last place.
+
+.. _change-hold-level-label:
+
+Changing the level of a hold
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Sometimes it can be necessary to change a hold that has been made on a specific
+item (known as an item level hold) to a hold that is not specific to an item
+and will be filled as soon as the next item is returned (often referred to as
+a record level hold).
+To change the level of a hold, make a selection from the 'Details' drop-down and
+confirm the change by clicking the 'Update hold(s)' button above.
+
+|holdlevel|
 
 .. _suspend-holds-label:
 
