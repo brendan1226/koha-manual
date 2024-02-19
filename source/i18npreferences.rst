@@ -217,4 +217,10 @@ Description:
    :ref:`messaging options <your-messaging-label>` when logged into their
    account on the OPAC.
 
+   .. Admonition:: Version
 
+      As of Koha version 23.11, the 'Preferred language for notices' can also be
+      set when the patron :ref:`registers online on the OPAC <opac-self-registration-label>`.
+      If needed, you can disable this field using the
+      :ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
+      system preference.
