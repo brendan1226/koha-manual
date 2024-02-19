@@ -501,6 +501,24 @@ hold, download the list contents, email the list or print the list out.
 
 -  To print the contents of your list out click the 'Print list' link
 
+.. _removing-title-from-lists-label:
+
+Removing titles from lists
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To remove a title from a list,
+
+-  :ref:`View the content of a list <viewing-lists-contents-label>`.
+
+   |listview|
+
+-  Click 'Remove from this list' under the title to remove.
+
+-  Click 'Yes, delete from list' to confirm the removal of the title from the
+   list.
+
+   |confirmremovefromlist|
+
 .. _managing-lists-label:
 
 Managing lists
