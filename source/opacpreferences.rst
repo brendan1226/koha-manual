@@ -3343,24 +3343,19 @@ Description:
 PatronSelfRegistrationBorrowerUnwantedField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The following database columns will not appear on the patron entry
-screen: \_\_\_
+Asks: The following database columns will not appear on the patron
+self-registration screen \_\_\_
 
 Description:
 
--  Using this preference you can hide fields from the patron registration
-   and update form in the OPAC.
+-  Using this preference, you can hide fields from the
+   :ref:`patron registration form in the OPAC<opac-self-registration-label>`.
 
-    **Important**
+See also:
 
-    Separate columns with \|
+-  :ref:`PatronSelfRegistrationBorrowerMandatoryField <patronselfregistrationborrowermandatoryfield-label>`
 
-    **Note**
-
-    For help with field names, ask your system administrator or `view
-    the database
-    structure <http://schema.koha-community.org/master/tables/borrowers.html>`__
-    associated with the borrowers table.
+-  :ref:`PatronSelfModificationBorrowerUnwantedField <patronselfmodificationborrowerunwantedfield-label>`
 
 .. _patronselfregistrationconfirmemail-label:
 
