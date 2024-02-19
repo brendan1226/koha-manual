@@ -1003,7 +1003,7 @@ and the
 :ref:`PatronSelfRegistrationBorrowerUnwantedField <PatronSelfRegistrationBorrowerUnwantedField-label>`
 preferences.
 
-|image1000|
+|patronregistration|
 
 Once the patron has submitted their registration they will
 either be sent an email to confirm their account (if you have the
