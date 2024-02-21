@@ -122,21 +122,21 @@ Description:
 DefaultPatronSearchFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ Comma separated list defining the default fields to be used during 
+.. Attention::
+  
+ As of version 23.11 of Koha, this enhancement changes the `DefaultPatronSearchFields` system preference from an input field where field values separated by a comma are entered, to a modal window listing all patron fields (non-selectable fields are greyed out).
+
+Asks: \_\_\_ Pipe separated list defining the default fields to be used during 
 a patron search
 
-Default: surname,firstname,othernames,cardnumber,userid
-
-    **Important** possible values can be found in the borrowers table of Koha's schema
-    located at http://schema.koha-community.org/
+Default: firstname\|middle_name\|surname\|othernames\|cardnumber\|userid
 
 Description: 
 
 -  This system preference enables you to define which fields are searched when 
    you do a basic patron search.
 
--  These fields will also appear in the drop down menu in the patron search, so 
-   you can search only the specific field.
+-  Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page
 
 .. _enableborrowerfiles-label:
 
