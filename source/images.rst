@@ -2545,6 +2545,9 @@
 .. |2falogincode| image:: images/patrons/2falogincode.png
         :alt: When two-factor authentication is enabled and a user has enabled it in their account, a two-factor authentication code field will appear after they have entered their username and password to log into the staff interface
 
+.. |account_renewal_date| image:: images/patrons/account_renewal_date.png
+        :alt: Show renewal date on patron account
+
 .. |addaltaddress| image:: images/patrons/addaltaddress.png
         :alt: 'Alternate address' section of the patron form
 
@@ -2823,9 +2826,6 @@
 
 .. |renew_account| image:: images/patrons/renew_account.png
         :alt: Renew account of the patron
-
-.. |account_renewal_date| image:: images/patrons/account_renewal_date.png
-        :alt: Show renewal date on patron account
 
 .. |SHOW_BCODEattribute| image:: images/patrons/SHOW_BCODEattribute.png
         :alt: Example of modifying patron attributes in a patron's file. The mouse cursor is on the 'Yes' option for "Show barcode on patron's checkouts in the OPAC"

@@ -641,7 +641,7 @@ When renewing a patron account you can either edit the the expiry date
 manually in the patron record or use the 'Renew patron' option from the
 More menu in the toolbar at the top.
 
-|image1393|
+|renew_account|
 
 Using the latter the new expiry date will be calculated using the
 enrollment period configured for the patron category of the user.
@@ -656,7 +656,7 @@ when using the :ref:`Log viewer <log-viewer-label>` or the
 
 The renewal date of the patron account will be visible on the details tab.
 
-|image1392|
+|account_renewal_date|
 
 If the patron is in a :ref:`patron category <patron-categories-label>` with a 
 membership fee, the charge will also be added upon renewal. You can then manage 
@@ -3520,9 +3520,9 @@ for patrons in various different ways.
 
       .. Note::
 
-      You can use the system preference 
-      :ref:`DefaultPatronSearchFields <defaultpatronsearchfields-label>`
-      to define other fields to be used for searching with this option.
+         You can use the system preference
+         :ref:`DefaultPatronSearchFields <defaultpatronsearchfields-label>`
+         to define other fields to be used for searching with this option.
 
 - Surname:
 
