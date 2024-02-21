@@ -1933,6 +1933,261 @@
 .. |newcourse| image:: images/coursereserves/NewCourse29032023.png
         :alt: Add a new course
 
+.. ERM
+
+.. |adddataprovidername| image:: images/erm/adddataprovidername.png
+        :alt: In the Add data provider screen, the Data provider name has 'wi' typed in the search box. A dropdown menu is open underneath, with the options 'University of Wisconsin Press' and 'Wiley Online Library'.
+
+.. |adddataproviderreporttype| image:: images/erm/adddataproviderreporttype.png
+        :alt: In the Add data provider screen, the Report types dropdown list is open. The options for 'TR - Title master report' and 'TR_J1 - Journal requests (excluding OA_Gold)' are already selected.
+
+.. |adddataprovidersushi| image:: images/erm/adddataprovidersushi.png
+        :alt: The SUSHI credentials section of the Add data provider screen, showing four fields as being required: service URL, report release, customer ID, requestor ID.
+
+.. |agreementalreadylinked| image:: images/erm/agreementalreadylinked.png
+        :alt: In the foreground of the list of titles, an error message says: 'This agreement is already linked with this package.'
+
+.. |agreementfilters| image:: images/erm/agreementfilters.png
+        :alt: Agreements page. At the top, 'Filter by expired on' is ticked and a date has been entered.
+
+.. |agreementfullview| image:: images/erm/agreementfullview.png
+        :alt: Full view of an agreement, with all the agreement's details.
+
+.. |agreementlicenseform| image:: images/erm/agreementlicenseform.png
+        :alt: Form to add a license to an agreement.
+
+.. |agreementperiod| image:: images/erm/agreementperiod.png
+        :alt: Form for a new agreement period.
+
+.. |agreementspage| image:: images/erm/agreementspage.png
+        :alt: Agreements page in the E-Resource management module, showing a table of existing agreements.
+
+.. |agreementselect| image:: images/erm/agreementselect.png
+        :alt: List of agreements; the Select button on the right-hand side is highlighted.
+
+.. |agreementuser| image:: images/erm/agreementuser.png
+        :alt: Form to add a user to the agreement. The Role dropdown is open, showing options for ERM librarian, Metadata librarian, Subject specialist.
+
+.. |counterregistrywiley| image:: images/erm/counterregistrywiley.png
+        :alt: Page for Wiley Online Library on the Counter Registry website. The section Supported reports is highlighted.
+
+.. |dataproviderrunjob| image:: images/erm/dataproviderrunjob.png
+        :alt: Data providers screen with the messages: 'Job for report type TR_J1 has been queued, click here to check its progress.' and 'Job for report type TR_J2 has been queued, click here to check its progress.'
+
+.. |dataproviderrunnow| image:: images/erm/dataproviderrunnow.png
+        :alt: Data providers screen with the yellow alert message: 'Are you sure you want to run the harvester for this data provider? ABC-CLIO'. Begin date and end date are required fields.
+
+.. |dataprovidersempty| image:: images/erm/dataprovidersempty.png
+        :alt: The Data providers page in the eUsage section, with the following message showing: 'There are no usage data providers defined.'
+
+.. |dataprovidersummary| image:: images/erm/dataprovidersummary.png
+        :alt: Data providers summary, with columns for title reports, platform reports, database reports and item reports. All columns have subdivisions for start and end dates.
+
+.. |dataprovidertestinactive| image:: images/erm/dataprovidertestinactive.png
+        :alt: Data providers screen with the yellow alert message: 'This data provider is inactive - connection testing is not possible'.
+
+.. |dataprovidertestsuccess| image:: images/erm/dataprovidertestsuccess.png
+        :alt: Data providers screen with the message: 'Harvester connection was successful for usage data provider ABC-CLIO'.
+
+.. |ebscopackages| image:: images/erm/ebscopackages.png
+        :alt: EBSCO Packages page, showing blank search box at the top.
+
+.. |ebscopackagessearch| image:: images/erm/ebscopackagessearch.png
+        :alt: EBSCO Packages page, showing 'Journal archives' in the Package name field of the search box and a list of results underneath.
+
+.. |ebscotitles| image:: images/erm/ebscotitles.png
+        :alt: EBSCO Titles page, showing blank search box at the top.
+
+.. |ebscotitleslocal| image:: images/erm/ebscotitleslocal.png
+        :alt: EBSCO Titles page with search results; the focus is on the '2 titles found locally' link.
+
+.. |ebscotitlessearch| image:: images/erm/ebscotitlessearch.png
+        :alt: EBSCO Titles page, showing 'tetrahedron' in the Publication title field of the search box and a list of results underneath.
+
+.. |ermaddtitletoholdings|  image:: images/erm/ermaddtitletoholdings.png
+        :alt: Resource information view, with the focus on the 'Add title to holdings' button
+
+.. |ermdocuments| image:: images/erm/ermdocuments.png
+        :alt: Form to upload documents
+
+.. |ermfilesize| image:: images/erm/ermfilesize.png
+        :alt: The Documents section is in the background. In the foreground, the error message 'File size exceeds maximum allowed: 16.00 MB' appears.
+
+.. |ermhomepage| image:: images/erm/ermhomepage.png
+        :alt: E-Resource management module homepage
+
+.. |ermimportfromlist| image:: images/erm/ermimportfromlist.png
+        :alt: Import from a list page. Under 'To the following package', Oxford Clinical Psychology is selected. Below is a table of Koha lists. The focus is on the 'Import' button on the line for one of the lists.
+
+.. |ermjobdetails| image:: images/erm/ermjobdetails.png
+        :alt: Page for a background job showing the job ID, status, progress, type, start and end dates and times. The Type field has the information 'Create eHoldings title'.
+
+.. |ermlocaltitles| image:: images/erm/ermlocaltitles.png
+        :alt: eHoldings Local Titles homepage, showing a list of titles
+
+.. |ermmenu| image:: images/erm/ermmenu.png
+        :alt: E-Resource management module left-hand side navigation, showing configured providers EBSCO and Local under eHoldings.
+
+.. |ermremovetitlefromholdings|  image:: images/erm/ermremovetitlefromholdings.png
+        :alt: Resource information view, with the focus on the 'Remove title from holdings' button
+
+.. |ermsearchbar| image:: images/erm/ermsearchbar.png
+        :alt: Search bar at the top of the E-Resource management module
+
+.. |ermtitleinpackage| image:: images/erm/ermtitleinpackage.png
+        :alt: Resource information view, showing the title, publisher name, package, vendor and other details.
+
+.. |ermtitleinpackage2| image:: images/erm/ermtitleinpackage2.png
+        :alt: Resource information view, with the focus on the package name and vendor.
+
+.. |eusagecreatereport| image:: images/erm/eusagecreatereport.png
+        :alt: Usage statistics reports open on the Create report tab. There are multiple parameters available: data display ('by month' is selected), data provider, report, metric type, access type, start year, start month, end year, end month, keyword, report columns, date display method.
+
+.. |eusagedeletereport| image:: images/erm/eusagedeletereport.png
+        :alt: On the Usage statistics Saved reports tab, the report 'Wiley monthly statistics for 2023' is selected. The focus is on the Delete report button underneath.
+
+.. |eusageharvest1| image:: images/erm/eusageharvest1.png
+        :alt: A view of the harvesting job summary, with a table saying 922 titles were added. A section underneath called Detailed messages has information such as "ANZ Journal of surgery successfully added".
+
+.. |eusageharvest2| image:: images/erm/eusageharvest2.png
+        :alt: A view of the harvesting job summary, with a table saying 50 titles were added. A section underneath called Detailed messages has information such as "AORN Journal already exists in this data provider and was not created. New usage statistics were verified anyway".
+
+.. |eusagereportchoosereport| image:: images/erm/eusagereportchoosereport.png
+        :alt: In the Create report form, the Choose report field has a dropdown with the options: "TR_J1 - Journal requests (excluding OA_Gold)" and "TR_J2 - Journal access denied"
+
+.. |eusagereportcolumns| image:: images/erm/eusagereportcolumns.png
+        :alt: In the Create report form, the Select report columns section has checkboxes for Provider name, Publisher, Platform, Publisher ID, Online ISSN, Print ISSN, DOI, URI.
+
+.. |eusagereportdatadisplay| image:: images/erm/eusagereportdatadisplay.png
+        :alt: In the Create report form, the Data display field has a dropdown with the options: by month, by month with period total, by year, by metric type, by data provider totals.
+
+.. |eusagereportdataprovider| image:: images/erm/eusagereportdataprovider.png
+        :alt: In the Create report form, the Choose data provided field is highlighted. The provider Proquest has already been selected.
+
+.. |eusagereportdates| image:: images/erm/eusagereportdates.png
+        :alt: In the Create report form, the focus is on the date fields: Start year, Start month, End year, End month.
+
+.. |eusagereportkeyword| image:: images/erm/eusagereportkeyword.png
+        :alt: In the Create report form, the term "anim" has been typed in the Keyword field. A dropdown list of results appears underneath, with the options "Animal Conservation", "Animal Genetics" and "Animal Science Journal".
+
+.. |eusagereportsave| image:: images/erm/eusagereportsave.png
+        :alt: In the Create report form, the focus is on the 'Save report' button. In the text box next to it, the words 'Wiley monthly statistics for 2023' have been entered.
+
+.. |eusagereportmetric| image:: images/erm/eusagereportmetric.png
+        :alt: In the Create report form, the Choose metric type field has a dropdown with the options: Total item requests, Unique item requests.
+
+.. |eusagereports| image:: images/erm/eusagereports.png
+        :alt: Usage statistics reports open on the Saved reports tab, with the message: "You have not saved any reports yet, please create a report."
+
+.. |eusagesavedreports| image:: images/erm/eusagesavedreports.png
+        :alt: On the Usage statistics Saved reports tab, the Choose report dropdown list is open. 'Wiley monthly statistics for 2023' is the first option.
+
+.. |eusagereportselectmonths| image:: images/erm/eusagereportselectmonths.png
+        :alt: In the Create report form, the focus is on the Date display method. The option ticked is 'No - table will include one column for each month of data selected'. A section called 'Select months to display' appears underneath, with some months ticked.
+
+.. |eusageviewreport| image:: images/erm/eusageviewreport.png
+        :alt: Report results view. At the top is an option to 'Display by year' set to 2023. The table of results has the following columns: Title, Data provider, DOI, Metric; plus a column for each month from January to December.
+
+.. |licensefullview| image:: images/erm/licensefullview.png
+        :alt: Full view of a license, with all the license's details
+
+.. |licensespage| image:: images/erm/licensespage.png
+        :alt: Licenses page in the E-Resource management module, showing a table of existing licenses
+
+.. |licenseuser| image:: images/erm/licenseuser.png
+        :alt: Form to add a user to the license. The "Role" dropdown is open, showing options ERM librarian, Metadata librarian, Subject specialist.
+
+.. |localpackages| image:: images/erm/localpackages.png
+        :alt: The eHoldings Local Packages page, with a list of packages displayed in a table
+
+.. |localpackageseditpackage| image:: images/erm/localpackageseditpackage.png
+        :alt: Form to edit a package, showing details such as package name, vendor, package type, content type and notes. In the Agreements section at the bottom, the Agreement field dropdown is open, showing a list of existing agreements.
+
+.. |localpackagesshowpackage| image:: images/erm/localpackagesshowpackage.png
+        :alt: Full view of a package, showing details such as package name, vendor, package type, content type and a list of titles.
+
+.. |localtitlesimportfromlist| image:: images/erm/localtitlesimportfromlist.png
+        :alt: In the eHoldings Local Titles section, the focus is on the 'Import from list' button.
+
+.. |localtitleremovepackage| image:: images/erm/localtitleremovepackage.png
+        :alt: In the title edit screen, the focus is on the Packages section and the button 'Package 1 - Remove from this package'
+
+.. |localtitlessearch| image:: images/erm/localtitlessearch.png
+        :alt: In the eHoldings Local Titles section, the term 'uncons' has been typed into the search box in the Title column. Results displayed all have the title 'An unconsidered people'
+
+.. |localtitlesshowtitle| image:: images/erm/localtitlesshowtitle.png
+        :alt: Full view of a title, showing details such as identifiers, publication title, first author and publication type. The focus is on the packages table where one package appears.
+
+.. |localtitlesshowtitle2| image:: images/erm/localtitlesshowtitle2.png
+        :alt: Full view of a title, showing details such as identifiers, publication title, first author, publication type.
+
+.. |newagreementbutton| image:: images/erm/newagreementbutton.png
+        :alt: In the E-Resource management module Agreements section, the focus is on the 'New agreement' button.
+
+.. |newagreementform| image:: images/erm/newagreementform.png
+        :alt: New agreement form
+
+.. |newlicensebutton| image:: images/erm/newlicensebutton.png
+        :alt: In the E-Resource management module Licenses section, the focus is on the 'New license' button.
+
+.. |newlicenseform| image:: images/erm/newlicenseform.png
+        :alt: New license form
+
+.. |newlocaltitleaddtopackage| image:: images/erm/newlocaltitleaddtopackage.png
+        :alt: Form to add a title to a package, showing fields for the package name, vendor, start and end dates.
+
+.. |newlocaltitlebutton| image:: images/erm/newlocaltitlebutton.png
+        :alt: In the eHoldings Local Titles section, the focus is on the 'New title' button.
+
+.. |newlocaltitleform| image:: images/erm/newlocaltitleform.png
+        :alt: New local title form
+
+.. |newpackagebutton| image:: images/erm/newpackagebutton.png
+        :alt: In the eHoldings Local Packages section, the focus is on the 'New package' button.
+
+.. |newpackageform| image:: images/erm/newpackageform.png
+        :alt: New local package form
+
+.. |packageagreementdelete| image:: images/erm/packageagreementdelete.png
+        :alt: Show package view; on the right of the agreement name, the bin icon is highlighted.
+
+.. |packageremove| image:: images/erm/packageremove.png
+        :alt: On the Show package view, the focus is on the 'Remove package from holdings' button.
+
+.. |relatedagreements| image:: images/erm/relatedagreements.png
+        :alt: Form to upload a document to an agreement
+
+.. |showagreementpackages| image:: images/erm/showagreementpackages.png
+        :alt: Full view of an agreement. The section with links to two packages is highlighted.
+
+.. |showlocaltitlebib| image:: images/erm/showlocaltitlebib.png
+        :alt: Full view of a title. The focus is on the link to 'Local bibliographic record'.
+
+.. |showpackage| image:: images/erm/showpackage.png
+        :alt: Full view of a package, showing its name, vendor, package type, content type, which agreement it is part of and a list of titles.
+
+.. |showpackagefilters| image:: images/erm/showpackagefilters.png
+        :alt: Full view of a package. Under the details, there are additional filters for Title, Publication type, Selection status.
+
+.. |showproviderdetail| image:: images/erm/showproviderdetail.png
+        :alt: Full view of a data provider Detail tab, showing the information about the provider and SUSHI credentials.
+
+.. |showproviderimportlogs| image:: images/erm/showproviderimportlogs.png
+        :alt: View of a data provider Import logs tab. The table contains information on the name of the imported file, the import date and how it was imported (e.g., by cronjob).
+
+.. |showprovidermanualupload| image:: images/erm/showprovidermanualupload.png
+        :alt: View of a data provider Manual upload tab. There is a button to select a file to upload.
+
+.. |showprovidertitles| image:: images/erm/showprovidertitles.png
+        :alt: View of a data provider Titles tab. In the table of titles, there is information such as publisher, DOI, print and online ISSN, URI.
+
+.. |showtitle| image:: images/erm/showtitle.png
+        :alt: Full view of a title; showing details such as the publisher name, publication type and a list of packages it is in.
+
+.. |showtitlefilters| image:: images/erm/showtitlefilters.png
+        :alt: Full view of a title. Under Packages, there are additional filters for Package name and Selection status.
+
+
 .. ILL
 
 .. |createILLstaff| image:: images/illrequests/createILLstaff.png

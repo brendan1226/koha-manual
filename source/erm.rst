@@ -14,7 +14,7 @@ The search bar allows you to quickly search agreement records and
 knowledge bases are not searchable from here. Go to the eHoldings link
 to search these.
 
-.. image:: ./images/erm/image10.png
+|ermsearchbar|
 
 .. _erm-homepage-label:
 
@@ -23,7 +23,7 @@ ERM Home Page
 
 Get there: More > E-Resource management
 
-.. image:: ./images/erm/image43.png
+|ermhomepage|
 
 .. _erm-agreements-label:
 
@@ -51,7 +51,7 @@ Get there: More > E-Resource management > Agreements
 
 Use the + New Agreement button at the top of the Agreements table
 
-.. image:: ./images/erm/image34.png
+|newagreementbutton|
 
 You are required to give the Agreement a Name, Description and Status.
 The status determines if this agreement is active or not. All other
@@ -68,7 +68,7 @@ The License info box can be used here if you **don’t** intend to use the
 Licenses part of ERM but still want to record information about a
 license alongside the agreement.
 
-.. image:: ./images/erm/image23.png
+|newagreementform|
 
 -  Periods
    Multiple periods can be attached to an Agreement record.
@@ -81,7 +81,7 @@ license alongside the agreement.
    reporting to alert you to upcoming end dates and therefore alert you to
    initiate the renewal with the provider.
 
-.. image:: ./images/erm/image38.png
+|agreementperiod|
 
 -  Users
    In this context, a user is a staff user who has some
@@ -95,7 +95,7 @@ license alongside the agreement.
    user you also assign them a role from the :ref:`ERM_USER_ROLES authorized
    value <authorized-values-label>`.
 
-.. image:: ./images/erm/image5.png
+|agreementuser|
 
 -  Licenses
    If you want to link an agreement to a license record you
@@ -106,7 +106,7 @@ license alongside the agreement.
    version of the document within your library. You can also specify notes
    and a URI (if the license is actually available online).
 
-.. image:: ./images/erm/image44.png
+|agreementlicenseform|
 
 -  Related Agreements
    A related agreement is any agreement which has
@@ -114,7 +114,7 @@ license alongside the agreement.
    agreement which has superseded an existing agreement. You can link an
    agreement to one or many other agreements.
 
-.. image:: ./images/erm/image3.png
+|relatedagreements|
 
 -  Agreement Documents
    You can attach one or more documents to an
@@ -126,7 +126,7 @@ license alongside the agreement.
    where any paper version of the correspondence is held in the library and
    the URI a link to any online copy.
 
-.. image:: ./images/erm/image52.png
+|ermdocuments|
 
 Search and View an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -136,7 +136,7 @@ menu
 
 Get there: More > E-Resource management > Agreements
 
-.. image:: ./images/erm/image21.png
+|agreementspage|
 
 You will be presented with a list of existing agreements in the system
 ordered by the agreement name. You can use the table or column filters
@@ -146,7 +146,7 @@ agreements with the Status: closed).
 Clicking on the Name of the agreement will take you through to the full
 view.
 
-.. image:: ./images/erm/image4.png
+|agreementfullview|
 
 The full view summarizes all the information you entered when you were
 creating the agreement. The vendor it is attached to (which is a
@@ -174,7 +174,7 @@ publishers for specific titles, this is left to the provider.
    filter expired agreements or agreements which may have an upcoming
    renewal (and therefore might require action).
 
-.. image:: ./images/erm/image25.png
+|agreementfilters|
 
 .. _erm-licenses-label:
 
@@ -198,7 +198,7 @@ Get there: More > E-Resource management > Licenses
 
 Use the + New license button at the top of the Licenses table
 
-.. image:: ./images/erm/image27.png
+|newlicensebutton|
 
 You are required to give the License a Name, Description, Type and
 Status. The status determines if this agreement is active or not. All
@@ -211,7 +211,7 @@ vendor the license is with.
 The license will have both a start date and end date, these may differ
 from the dates in an agreement period.
 
-.. image:: ./images/erm/image41.png
+|newlicenseform|
 
 -  Users
    In this context, a user is a staff user who has some
@@ -223,7 +223,7 @@ from the dates in an agreement period.
    patrons to a small, manageable, size by excluding your library patrons.
    When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
-.. image:: ./images/erm/image35.png
+|licenseuser|
 
 -  License Documents
    You can attach one or more documents to a
@@ -232,7 +232,7 @@ from the dates in an agreement period.
    correspondence is held in the library and the URI provides a link to any
    online copy.
 
-.. image:: ./images/erm/image7.png
+|ermdocuments|
 
 .. Note ::
 
@@ -242,7 +242,7 @@ from the dates in an agreement period.
    file size warning. Speak to your system administrator to increase this
    value.
 
-.. image:: ./images/erm/image47.png
+|ermfilesize|
 
 Search and View a License record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -251,7 +251,7 @@ From the ERM Home page click on the Licenses link in the left hand menu
 
 Get there: More > E-Resource management > Licenses
 
-.. image:: ./images/erm/image14.png
+|licensespage|
 
 You will be presented with a list of existing licenses in the system
 ordered by the license name. You can use the table or column filters to
@@ -261,7 +261,7 @@ with the Status: expired).
 Clicking on the Name of the license will take you through to the full
 view.
 
-.. image:: ./images/erm/image36.png
+|licensefullview|
 
 The full view summarizes all the information you entered when you were
 creating the license. The vendor it is attached to (which is a hypertext
@@ -300,7 +300,7 @@ Get there: More > E-Resource management
 On the left-hand navigation menu you will see links for each provider
 you have configured in the ERMProviders system preference.
 
-.. image:: ./images/erm/image53.png
+|ermmenu|
 
 EBSCO
 ~~~~~
@@ -325,7 +325,7 @@ Get there: More > E-Resource management > EBSCO > Packages
 
 On the Package home screen you will see a search box
 
-.. image:: ./images/erm/image40.png
+|ebscopackages|
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
@@ -338,14 +338,14 @@ your Customer ID in the system preference). There are two filters: -
 Any package which is already selected is indicated by a check mark on
 the right hand side of the title.
 
-.. image:: ./images/erm/image16.png
+|ebscopackagessearch|
 
 In brackets you can see the EBSCO package ID.
 
 When you click on a package link you will be taken to the full view of
 the package.
 
-.. image:: ./images/erm/image51.png
+|showpackage|
 
 Some information displayed here is brought through from the HoldingsIQ
 API, you can see the Vendor (this is NOT the Koha vendor), the Content
@@ -359,7 +359,7 @@ to allow you to search within the package for a particular title or
 group of titles. This can be by Publication type, Selection status
 (titles already selected, or not, in EBSCOadmin) and a title search box.
 
-.. image:: ./images/erm/image2.png
+|showpackagefilters|
 
 **Add package to an Agreement**
 
@@ -371,30 +371,30 @@ Clicking the hypertext link will take you to the agreement record.
 Once you have made this connection you will see the package listed on
 the agreement record.
 
-.. image:: ./images/erm/image48.png
+|showagreementpackages|
 
 To add to a new package, click on the Add new agreement button and you
 will be taken to a dialogue box with a list of agreements that can be
 filtered. Use the Select button to make the connection between the two
 records.
 
-.. image:: ./images/erm/image32.png
+|agreementselect|
 
 Use the Delete icon to remove a package from an agreement.
 
-.. image:: ./images/erm/image20.png
+|packageagreementdelete|
 
 If you try to add a package to the same agreement more than once you
 will receive the following error message: -
 
-.. image:: ./images/erm/image46.png
+|agreementalreadylinked|
 
 **Add/Remove package from holdings**
 
 From the package view you are also able to add or remove a complete
 package from your EBSCO holdings.
 
-.. image:: ./images/erm/image50.png
+|packageremove|
 
 This makes an API call via the HoldingsIQ service to add or remove the
 package from your EBSCO central holdings. Because this is a real-time
@@ -403,7 +403,7 @@ call you should see your holdings updated in EBSCOadmin as well.
 You can also click on a title link here and go into the detail of a
 specific title in a package.
 
-.. image:: ./images/erm/image28.png
+|ermtitleinpackage|
 
 The Resource # you can see at the top of the screen is the EBSCO
 resource ID. The metadata you see is also returned by the HoldingsIQ API
@@ -418,7 +418,7 @@ come from).
 
 You can add or remove a title from a package you are subscribed to
 
-.. image:: ./images/erm/image8.png
+|ermaddtitletoholdings|
 
 Although you may subscribe to a complete package there may be individual
 titles you wish to specifically include/exclude. Use the ‘Add/remove
@@ -431,7 +431,7 @@ Get there: More > E-Resource management > EBSCO > Titles
 
 On the Titles home screen you will see a search box
 
-.. image:: ./images/erm/image26.png
+|ebscotitles|
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
@@ -444,18 +444,18 @@ your Customer ID in the system preference). There are two filters: -
 Any title which is already selected is indicated by a check mark on the
 right hand side of the title.
 
-.. image:: ./images/erm/image19.png
+|ebscotitlessearch|
 
 You will also notice that this search also searches for Local titles in
 addition to EBSCO titles. Any local titles will be indicated above the
 title list and this is a hypertext link to take you through to the Local
 titles table.
 
-.. image:: ./images/erm/image18.png
+|ebscotitleslocal|
 
 By clicking on a title you can go into the full record view of it.
 
-.. image:: ./images/erm/image1.png
+|showtitle|
 
 At the top you see the Title #. This is the EBSCO title reference. The
 rest of the metadata all comes from the HoldingsIQ API and includes
@@ -469,14 +469,14 @@ package but not Scholars Portal.
 If you click on the Package link you will see the view of that resource
 within that package.
 
-.. image:: ./images/erm/image45.png
+|ermtitleinpackage2|
 
 This includes the coverage provided by that provider.
 
 If you want to selectively add or remove that title from your package
 holdings you can do that from this screen.
 
-.. image:: ./images/erm/image11.png
+|ermremovetitlefromholdings|
 
 You can also see the EBSCO resource ID on this screen. Remember that the
 resource ID represents the instance of a title within a package.
@@ -487,7 +487,7 @@ link.
 On the Title page you are also provided with filters to narrow down your
 search. You get to this by clicking on the Show/Hide filters link.
 
-.. image:: ./images/erm/image12.png
+|showtitlefilters|
 
 This is useful if you want to narrow down your query to a specific
 package or to packages that are already selected in your holdings.
@@ -509,21 +509,21 @@ Get there: More > E-Resource management > eHoldings > Local > Titles
 On the Local Titles home screen you will see a list of currently created
 local titles.
 
-.. image:: ./images/erm/image39.png
+|ermlocaltitles|
 
 You can use the table and column filters to narrow down your list to a
 selected title or group of titles.
 
 By clicking on a title you can go to the full view of the record.
 
-.. image:: ./images/erm/image6.png
+|localtitlesshowtitle|
 
 From here you can Edit or Delete the record.
 
 If the record belongs to a locally created package you will see that
 information here.
 
-.. image:: ./images/erm/image31.png
+|localtitlesshowtitle2|
 
 If the title is part of more than one package you can use the table
 filters to restrict your search further. Clicking on the Package link
@@ -539,12 +539,12 @@ Get there: More > E-Resource management > eHoldings > Local > Titles
 
 Use the + New Title button at the top of the Titles table
 
-.. image:: ./images/erm/image17.png
+|newlocaltitlebutton|
 
 You should see a metadata template. This template is based on
 `KBART <https://www.niso.org/standards-committees/kbart>`__ metadata.
 
-.. image:: ./images/erm/image30.png
+|newlocaltitleform|
 
 When you save the title, Koha will also automatically create a
 bibliographic record for you with as much of the metadata as possible.
@@ -577,12 +577,12 @@ We map the KBART metadata to MARC21 in the following way: -
 When you save the record and look at the full view you will see a link
 to the bibliographic record.
 
-.. image:: ./images/erm/image15.png
+|showlocaltitlebib|
 
 At the bottom of the creation/edit template you will see the option to
 add the title to a local package.
 
-.. image:: ./images/erm/image54.png
+|newlocaltitleaddtopackage|
 
 The package record must already exist before you try to link to it from
 the dropdown menu. You can also specify the Vendor, start and end dates
@@ -600,14 +600,14 @@ If you want to quickly add multiple title records to your Local holdings
 then you have the option to import from a Koha
 `List <https://koha-community.org/manual/latest/en/html/lists.html>`__.
 
-.. image:: ./images/erm/image37.png
+|localtitlesimportfromlist|
 
 First of all, create a Koha List (as described elsewhere in this manual)
 and add some bibliographic information to it (either by creating the
 record manually or by importing it via z39.50 or Stage MARC records).
 Once the List has been created you will see it in the table selection.
 
-.. image:: ./images/erm/image33.png
+|ermimportfromlist|
 
 First select the package you want to add the titles to and then select
 the list from the selection in the table. Use the Import button to link
@@ -617,7 +617,7 @@ You will see a message “import in progress” and the job should be
 completed in a few moments. You can click on the Job number if you want
 to view progress.
 
-.. image:: ./images/erm/image55.png
+|ermjobdetails|
 
 At this point you should see the titles in both the title list and also
 attached to your selected package.
@@ -632,11 +632,11 @@ Get there: More > E-Resource management > eHoldings > Local > Packages
 On the Local Package home screen you will see a list of currently
 created local packages.
 
-.. image:: ./images/erm/image9.png
+|localpackages|
 
 Clicking on a package name will take you through to the full view.
 
-.. image:: ./images/erm/image22.png
+|localpackagesshowpackage|
 
 You can use the table filter to narrow down the titles if you need to.
 
@@ -649,7 +649,7 @@ From this screen you can also use the Edit or Delete buttons.
 When you Edit a package you have the option to attach it to an Agreement
 you have already created.
 
-.. image:: ./images/erm/image13.png
+|localpackageseditpackage|
 
 This package will then be viewable on the agreement record.
 
@@ -660,12 +660,12 @@ Get there: More > E-Resource management > eHoldings > Local > Packages
 
 Select the + New package button
 
-.. image:: ./images/erm/image29.png
+|newpackagebutton|
 
 The Package name is a required field. You must have already created your
 agreement prior to attaching it to a package.
 
-.. image:: ./images/erm/image24.png
+|newpackageform|
 
 The Vendor, Type, Content type and Notes fields are optional.
 
@@ -676,13 +676,13 @@ Get there: More > E-Resource management > eHoldings > Local > Titles
 
 Search for the title you want to remove from the Local titles list.
 
-.. image:: ./images/erm/image49.png
+|localtitlessearch|
 
 Click through to the title detail and use the Edit button
 
 At the bottom of the screen use the “Remove from this package” link
 
-.. image:: ./images/erm/image42.png
+|localtitleremovepackage|
 
 .. _erm-dataproviders-label:
 
@@ -719,25 +719,25 @@ Get there: More > E-Resource management > Data providers
 
 Use the "+ New data provider" button at the top of the Data Providers table
 
-.. image:: ./images/erm/image68.png
+|dataprovidersempty|
 
 You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the `Project Counter Registry <https://registry.projectcounter.org/>`_ and add the provider details automatically for you unless you select the "Create manually" button. 
 
 Start typing in the Data provider name box to see a list of providers registered on the `Project Counter Registry <https://registry.projectcounter.org/>`_. 
 
-.. image:: ./images/erm/image69.png
+|adddataprovidername|
 
 By setting the Harvester status to “Active” it will be picked up by the background harvesting cronjob (*erm_run_harvester.pl*).  
 
 Report types is a required field and this defines which report type data is harvested from the provider. If you have created the provider from the Project Counter Registry then the report types supported will be automatically pulled through to the report types list and you can choose to select from that list or Select All. For more information about the report types, see `here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_. If you are unsure which report types your provider supports, and you are creating your provider manually, check the Project Counter Registry and search for the provider. 
 
-.. image:: ./images/erm/image70.png
+|counterregistrywiley|
 
-.. image:: ./images/erm/image71.png
+|adddataproviderreporttype|
 
 If you do not create the provider manually, the SUSHI credentials will be completed with information from the Registry. The "Credentials information" is also pulled through to assist you with the information you need to request from the provider. This may include a Customer Id, Requester Id or API key. You may also be required to provide a requester name and email. 
 
-.. image:: ./images/erm/image72.png
+|adddataprovidersushi|
 
 You can toggle between the "Create manually" and "Create from registry" buttons depending on whether you want to input the information yourself or take it from the registry. You can also take the information from the registry and then toggle to "Create manually" if you want to update things like the name. 
 
@@ -752,29 +752,29 @@ The Data providers home screen provides you with a list of your current data pro
 
 The Test now button will access the SUSHI endpoint you have configured and test your credentials to ensure they are valid. If the Data provider is Inactive you will receive a warning that the test cannot be completed.
 
-.. image:: ./images/erm/image58.png
+|dataprovidertestinactive|
 
 If the Data provider is Active you will receive a success or failure message.
 
-.. image:: ./images/erm/image59.png
+|dataprovidertestsuccess|
 
 **Run now**
 
 This will trigger an immediate harvest of the source. Run now also prompts you to provide a start and end harvest date.
 
-.. image:: ./images/erm/image57.png
+|dataproviderrunnow|
 
 You will also see a link to the background job. There is one background job per report type.
 
-.. image:: ./images/erm/image61.png
+|dataproviderrunjob|
 
 The summary page will give you a list of the report rows processed from the incoming COUNTER file and the number of provider title records imported into Koha. In addition it shows the number of usage statistic counts that have been added to the data provider title tables. Each successfully added new title will have a check mark next to it to indicate it has been newly added.
 
-.. image:: ./images/erm/image63.png
+|eusageharvest1|
 
 If the title already exists in Koha then you will see an alert that it exists but any counts have been updated. 
 
-.. image:: ./images/erm/image64.png
+|eusageharvest2|
 
 **Edit**
 
@@ -790,7 +790,7 @@ Data provider summary
 ~~~~~~~~~~~~~~~~~~~~~
 Next to the New data provider button you will see a link to the Data provider summary. This gives you an, at a glance, view of all your Data providers, and the earliest and most recent data you have for each report type. 
 
-.. image:: ./images/erm/image88.png
+|dataprovidersummary|
 
 .. _erm-dataproviders-search-label:
 
@@ -800,25 +800,27 @@ From the ERM Home page click on the Data providers link in the left hand menu
 
 Get there: More > E-Resource management > Data providers
 
-You will be presented with a list of existing Data providers in the system. You can use the table or column filters to search and filter data you are looking for (for example, all Data providers with the Status: Active).
+You will be presented with a list of existing Data providers in the system. You can use the table or column filters to search and
+filter data you are looking for (for example, all Data providers with the Status: Active).
 
 Clicking on the Name of the Data providers will take you through to the full view.
 
-From here you can see a summary of the report types and SUSHI credentials but also some tabs which contain harvested data for Titles (TR), Platforms (PR), Items (IR) and Database (DR) reports. 
+From here you can see a summary of the report types and SUSHI credentials but also some tabs which contain harvested data for
+Titles (TR), Platforms (PR), Items (IR) and Database (DR) reports. 
 
-.. image:: ./images/erm/image60.png
+|showproviderdetail|
 
 If we look at Titles as an example, you can see a list of all harvested titles from this platform along with identifiers from the COUNTER report. Use the search boxes to narrow down your results. 
 
-.. image:: ./images/erm/image65.png
+|showprovidertitles|
 
 The Import logs tab gives an audit trail of all harvests including the import date and time. You will also see a Download button which allows you to download the original COUNTER 5 file if you want to use it in another application or import it into a spreadsheet. You can also Delete the file from here along with the log entry. 
 
-.. image:: ./images/erm/image66.png
+|showproviderimportlogs|
 
 The Manual upload tab allows you to manually upload a COUNTER 5 file from your desktop. Use this for providers who don’t provide a SUSHI endpoint but can provide you with COUNTER compatible files via email or some other mechanism.
 
-.. image:: ./images/erm/image67.png
+|showprovidermanualupload|
 
 .. _erm-reports-label:
 
@@ -833,7 +835,7 @@ Click the "Create Report" tab to create a new report
 
 On the Reports home page you will see a list of any "Saved reports" and also the ability to "Create report"
 
-.. image:: ./images/erm/image73.png
+|eusagereports|
 
 .. _erm-reports-create-label:
 
@@ -842,7 +844,7 @@ Create Report
 
 Usage statistics reports are located under the ERM module rather than the general Koha reporting module because of the unique nature of the statistical data. 
 
-.. image:: ./images/erm/image74.png
+|eusagecreatereport|
 
 Select report data
 ~~~~~~~~~~~~~~~~~~
@@ -852,13 +854,13 @@ Select report data
    (Required) Depending on the nature of the data you are looking at you have a number of data displays. Both monthly and annual counts, 
    with or without    totals. Counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
 
-.. image:: ./images/erm/image75.png
+|eusagereportdatadisplay|
 
 -  Choose Data Provider
 
    You can specifically look at data for a single Data Provider (platform) by selecting the data provider from the drop-down list. 
 
-.. image:: ./images/erm/image76.png
+|eusagereportdataprovider|
 
 -  Choose report
 
@@ -867,7 +869,7 @@ Select report data
 
    If you select the report type **before** the provider, this will limit the drop-down list of providers to those who support that report type.
 
-.. image:: ./images/erm/image77.png
+|eusagereportchoosereport|
 
 -  Choose metric type
 
@@ -876,7 +878,7 @@ Select report data
 
 If you don't select a metric type, all metric types will be displayed in your report. 
 
-.. image:: ./images/erm/image78.png
+|eusagereportmetric|
 
 -  Choose access type
 
@@ -899,20 +901,20 @@ If you don't select a metric type, all metric types will be displayed in your re
 
    You can (optionally) specify a month if you are trying to look at data for a specific period.
 
-.. image:: ./images/erm/image79.png
+|eusagereportdates|
 
 -  Keyword
 
    Once you have selected a specific data provider you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
 
-.. image:: ./images/erm/image80.png
+|eusagereportkeyword|
 
 Select report columns
 ~~~~~~~~~~~~~~~~~~~~~
 
 By default, the Provider name is output to your report but you can also include additional data which is included in your COUNTER report such as Publisher, DOI etc. 
 
-.. image:: ./images/erm/image81.png
+|eusagereportcolumns|
 
 Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_ for information about all the COUNTER reports.
 
@@ -925,29 +927,27 @@ When set to No, you will have one column for every month selected. Obviously, if
 
 You can Save your report by entering a name and selecting "Save report"
 
-.. image:: ./images/erm/image82.png
+|eusagereportsave|
 
 Once you have done that the report will appear on the "Saved reports" tab for future use.
 
-.. image:: ./images/erm/image83.png
+|eusagesavedreports|
 
 In order to Delete a saved report, use the Delete button on the Saved reports page once you have selected the report you would like to delete. 
 
-.. image:: ./images/erm/image84.png
+|eusagedeletereport|
 
 Once your report is set up select Submit to run the query. A report with data display set to Yes will look like this
 
-.. image:: ./images/erm/image85.png
+|eusageviewreport|
 
 Take note of the "Display by year" toggle at the top. If there is more than one year you can use this to update the table with data from previous years.
 
 When you select No, you will be offered a list of months to select/deselect. 
 
-.. image:: ./images/erm/image86.png
+|eusagereportselectmonths|
 
 Because of the number of months selected the report may scroll off to the right of your page. 
-
-.. image:: ./images/erm/image87.png
 
 .. _erm-harvester-label:
 
