@@ -27,7 +27,7 @@ Bibliographic records
 In Koha, the bibliographic record contains the main information related
 to the material. This includes things like the title, author, ISBN, etc.
 This information is stored in Koha in MARC. By default, the record details page
-displays in the tab 'Normal' and shows the most important details of the record. 
+displays in the 'Normal' tab and shows the most important details of the record. 
 
 |bibliographicrecorddetails|
 
