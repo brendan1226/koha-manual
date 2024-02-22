@@ -1554,6 +1554,10 @@ arrows to the right of the priority pull down.
 Changing the level of a hold
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This feature was added in version 23.11 of Koha.
+
 Sometimes it can be necessary to change a hold that has been made on a specific
 item (known as an item level hold) to a hold that is not specific to an item
 and will be filled as soon as the next item is returned (often referred to as
