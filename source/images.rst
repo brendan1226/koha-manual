@@ -1700,7 +1700,7 @@
 .. |holditem| image:: images/circ/holditem.png
         :alt: Holdings table in a bibliographic record in the staff interface, the item's status indicates that it is Waiting at Centerville since 07/28/2022. Hold for Mary Burton.
 
-..|holdlevel| image:: images/circ/holdlevel.png
+.. |holdlevel| image:: images/circ/holdlevel.png
         :alt: In the table of existing holds on a record, the 'Details' dropdown is open and the option to set the hold level to 'Next available' is selected
 
 .. |holdpriority| image:: images/circ/holdpriority.png
