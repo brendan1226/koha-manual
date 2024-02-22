@@ -1558,7 +1558,7 @@ Sometimes it can be necessary to change a hold that has been made on a specific
 item (known as an item level hold) to a hold that is not specific to an item
 and will be filled as soon as the next item is returned (often referred to as
 a record level hold).
-To change the level of a hold, make a selection from the 'Details' drop-down and
+To change the level of a hold, make a selection from the 'Details' dropdown and
 confirm the change by clicking the 'Update hold(s)' button above.
 
 |holdlevel|
