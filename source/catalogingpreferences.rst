@@ -579,8 +579,8 @@ Asks: Show \_\_\_ as the text of links embedded in MARC records.
 
 Description:
 
--  If the 856 field does not have a subfield 3 or y defined, the OPAC
-   will say 'Click here to access online.^ If you would like the field
+-  If the 856 field does not have a subfield 3, y or z defined, the OPAC
+   will say 'Click here to access online'. If you would like the field
    to say something else enter that in this field.
 
 .. _usecontrolnumber-label:
