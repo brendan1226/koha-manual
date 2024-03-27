@@ -8,6 +8,7 @@ Author: The Koha Community
 .. toctree::
    :maxdepth: 2
 
+   whatsnew
    intro
    installation
    globalpreferences
