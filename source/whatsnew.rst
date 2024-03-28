@@ -2,7 +2,7 @@
 
 .. _whats-new-label:
 
-What's new in Koha
+What's new
 ===============================================================================
 
 This section highlights new features and enhancements in the latest Koha
