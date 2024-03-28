@@ -101,7 +101,7 @@ or holding library. These changes will only apply while the course is
 active. When you deactivate the course, the items will go back to their original
 settings.
 
-|image1357|
+|addreserve|
 
 After you are done scanning the barcodes to add to the course you can
 see them on the course page

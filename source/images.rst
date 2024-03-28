@@ -1933,6 +1933,9 @@
 
 .. COURSE RESERVES
 
+.. |addreserve| image:: images/coursereserves/addreserve.png
+        :alt: Form to add an items to a course reserve, the forms show which item fields can be modified
+
 .. |instructorsearch| image:: images/coursereserves/Instructorsearch29032023.png
         :alt: Instructor search box with autocomplete
 
@@ -4019,7 +4022,6 @@
 .. |image1341| image:: images/opac/emojipicker.png
 .. |image1342| image:: images/tools/notices/preview-data.png
 .. |image1355| image:: images/tools/importpatrons/patronattributes.png
-.. |image1357| image:: images/coursereserves/additem.png
 .. |image1358| image:: images/coursereserves/batchadditems.png
 .. |image1359| image:: images/patrons/patrondetails.png
 .. |image1373| image:: images/opac/MyILLrequests.png
