@@ -11,10 +11,10 @@ they are being used for a specific course.
 
 .. _course-reserves-setup-label:
 
-Course reserves setup
+Setting up course reserves
 -------------------------------------------------------------------------------
 
-Before using course reserves you will need to do some set up.
+Before using course reserves, you will need to do some set up.
 
 First you will need to enable course reserves by setting the
 :ref:`UseCourseReserves <UseCourseReserves-label>` preference to 'Use'.
@@ -30,7 +30,7 @@ You may also want to create new :ref:`item types <adding-item-types-label>`,
 :ref:`shelving locations (LOC) <add-new-authorized-value-label>`
 to make it clear that the items are on reserve to your patrons. You will also
 want to be sure to confirm that your
-:ref:`circulation and fines rules <circulation-and-fines-rules-label>` are right
+:ref:`circulation and fine rules <circulation-and-fines-rules-label>` are right
 for your new item types (whether they be hourly or daily loans).
 
 .. _adding-courses-label:
@@ -38,12 +38,12 @@ for your new item types (whether they be hourly or daily loans).
 Adding courses
 -------------------------------------------------------------------------------
 
-Once you have completed your set up for course reserves you can start
+Once you have completed your set up for course reserves, you can start
 creating courses and adding titles to the reserve list.
 
 |coursesblank|
 
-From the main course reserves page you can add a new course by clicking
+From the main course reserves page, you can add a new course by clicking
 the 'New course' button at the top left.
 
 |newcourse|
@@ -63,7 +63,7 @@ clicking the 'Remove' link to the right of their name.
 
 |instructorremove|
 
-If you would like your course to show publicly you'll want to be sure to
+If you would like your course to show publicly, you'll want to be sure to
 check the 'Enabled?' box before saving your new course.
 
 Once your course is saved it will show on the main course reserves page
@@ -82,7 +82,7 @@ and be searchable by any field in the course.
 Adding reserve materials
 -------------------------------------------------------------------------------
 
-Before adding reserve materials you will need at least one course to add
+Before adding reserve materials, you will need at least one course to add
 them to. To add materials visit the Course Reserves module.
 
 |courses|
@@ -104,8 +104,8 @@ settings.
 
 |addreserve|
 
-After you are done scanning the barcodes to add to the course you can
-see them on the course page
+After you are done scanning the barcodes to add to the course, you can
+see them on the course page.
 
 |coursewithreserves|
 
@@ -128,13 +128,13 @@ item type, collection code, shelving location or holding library, if needed.
 Course reserves in the OPAC
 -------------------------------------------------------------------------------
 
-Once you have enabled course reserves and added courses you will see a
+Once you have enabled course reserves and added courses, you will see a
 link to course reserves below your search box in the OPAC.
 
 |searchboxopac-coursereserves|
 
 Clicking that link will show you your list of enabled courses (if you
-have only one course you will just see the contents of that one course).
+have only one course, you will just see the contents of that one course).
 
 |coursesopac|
 
