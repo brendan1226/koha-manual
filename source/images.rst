@@ -2423,6 +2423,12 @@
 .. |opacadvancedsearch-itypetabs| image:: images/opac/opacadvancedsearch-itypetabs.png
         :alt: Advanced search tabbed limits for item type, shelving location and collection
 
+.. |opacauthoritysearch| image:: images/opac/opacauthoritysearch.png
+        :alt: Authority search form in the OPAC; options are authority type (set to default by default), search options (set to contains by default), terms, where (set to in the complete record by default), and order by (set to heading ascendant by default)
+
+.. |opacauthoritysearchresults| image:: images/opac/opacauthoritysearchresults.png
+        :alt: Authority search results in the OPAC, showing authorized headings, type of heading, and the number of records it is used in
+
 .. |opacclubstab| image:: images/opac/opacclubstab.png
         :alt: A patron's 'Clubs' tab, there are several clubs in which the patron can enroll
 
@@ -2517,7 +2523,7 @@
         :alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, with a drop-down to choose the library
 
 .. |searchboxopac| image:: images/opac/searchboxopac.png
-        :alt: Library catalog search box at the top of the page in the OPAC
+        :alt: Library catalog search box at the top of the page in the OPAC; the links under the search bar are Advanced search, Authority search, Tag cloud, and Libraries. Also visible is the Koha logo at the top right, the cart and lists menus, the language switch, and the login and search history links
 
 .. |searchboxopac-coursereserves| image:: images/opac/searchboxopac-coursereserves.png
         :alt: Library catalog search box at the top of the page in the OPAC; the links under the search bar are Advanced search, Course reserves, Authority search, Tag cloud, and Libraries
@@ -3508,7 +3514,6 @@
 .. |image91| image:: images/admin/globalprefs/opacuserjs-before.png
 .. |image92| image:: images/admin/globalprefs/opacuserjs.png
 .. |image93| image:: images/admin/globalprefs/opacuserjs-after.png
-.. |image94| image:: images/admin/globalprefs/authoritysearch.png
 .. |image95| image:: images/admin/globalprefs/OpacBrowseResults.png
 .. |image96| image:: images/admin/globalprefs/OpacHoldNotes.png
 .. |image97| image:: images/admin/globalprefs/OPACPatronDetails.png

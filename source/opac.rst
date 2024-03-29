@@ -355,6 +355,36 @@ bottom of the staff interface main page.
 
 |pendingrequests|
 
+.. _opac-authority-search-label:
+
+Authority search
+-------------------------------------------------------------------------------
+
+If the :ref:`OpacAuthorities <opacauthorities-label>` system preference is set
+to 'Allow', patrons will be able to search authority records from the OPAC.
+
+The authority search is access by the 'Authority search' link under the search
+bar at the top of the page.
+
+|searchboxopac|
+
+The search form allows patrons to search authorities by type and terms.
+
+|opacauthoritysearch|
+
+The results show the headings, the type of heading, and the number of
+bibliographic records this authority record is used in.
+
+|opacauthoritysearchresults|
+
+If the authority record contains notes, a 'Notes' link will appear under the
+heading.
+
+Clicking on 'Details' will show the complete record.
+
+Clicking on the number of records will do a catalog search for records linked
+to this authority record.
+
 .. _lists-and-cart-opac-label:
 
 Lists and the cart

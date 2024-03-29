@@ -1839,28 +1839,28 @@ Description:
 .. _opacauthorities-label:
 
 OpacAuthorities
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ patrons to search your authority records.
 
-Description:
-
--  This system preference displays the link on the OPAC for the authority
-   search. By setting the preference to "Allow" patrons can use this
-   search link of the OPAC.
+Default: Allow
 
 Values:
 
 -  Allow
 
-   -  A link labeled 'Authority search' will appear at the top of your
-      OPAC under the search box
-
-      |image94|
-
 -  Don't allow
+
+Description:
+
+-  This system preference controls the display of the authority search link on
+   the OPAC.
+
+-  When set to 'Allow', a link labeled 'Authority search' will appear at the
+   top of the OPAC under the search bar, and patrons can access the
+   :ref:`authority search <opac-authority-search-label>`.
+
+   |searchboxopac|
 
 .. _opacbookbag-label:
 
