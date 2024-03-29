@@ -571,6 +571,9 @@
 .. |addframework| image:: images/admin/cataloging/addframework.png
         :alt: New MARC bibliographic framework form
 
+.. |authoritysearch| image:: images/cataloging/authoritysearch.png
+        :alt: Search bar at the top of the main Authoities page
+
 .. |editfield| image:: images/admin/cataloging/editfield.png
         :alt: Form to edit a MARC field
 
@@ -3756,7 +3759,6 @@
 .. |image706| image:: images/cataloging/authzsearch.png
 .. |image707| image:: images/cataloging/authimport.png
 .. |image708| image:: images/cataloging/authorityimported.png
-.. |image709| image:: images/cataloging/authoritysearch.png
 .. |image710| image:: images/cataloging/authorityresults.png
 .. |image711| image:: images/cataloging/authrecord.png
 .. |image712| image:: images/cataloging/authoritiesseealso.png

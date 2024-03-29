@@ -3531,7 +3531,7 @@ Searching authorities
 From the authorities page you can search for existing terms and the
 bibliographic records they are attached to.
 
-|image709|
+|authoritysearch|
 
 From the results you will see the authority record, how many
 bibliographic records it is attached to, an 'Actions' menu that includes
