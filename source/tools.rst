@@ -2004,7 +2004,7 @@ currently available profiles for editing.
 After saving, your profiles will appear on the 'Manage printer profiles'
 page.
 
-|image271|
+|patroncardprinterprofiles|
 
 Once you have saved your new profile, you can return to the list of
 templates and choose to edit the template that this profile is for.
