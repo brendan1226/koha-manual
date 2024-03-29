@@ -1933,8 +1933,32 @@
 
 .. COURSE RESERVES
 
+.. |addbarcode| image:: images/coursereserves/addbarcode.png
+        :alt: Page to add reserves to a course by barcode or biblionumber
+
 .. |addreserve| image:: images/coursereserves/addreserve.png
         :alt: Form to add an items to a course reserve, the forms show which item fields can be modified
+
+.. |batchadditems| image:: images/coursereserves/batchadditems.png
+        :alt: Screen to add several barcodes or biblionumbers to a course reserve
+
+.. |courseadmin| image:: images/coursereserves/courseadmin.png
+        :alt: Course details
+
+.. |courseopac| image:: images/coursereserves/courseopac.png
+        :alt: Course detail page in the OPAC, showing the course details and reserve materials
+
+.. |courses| image:: images/coursereserves/courses.png
+        :alt: Courses pages, with two courses
+
+.. |coursesblank| image:: images/coursereserves/coursesblank.png
+        :alt: Courses page, no courses
+
+.. |coursesopac| image:: images/coursereserves/coursesopac.png
+        :alt: Course reserves page in the OPAC showing the available courses in a table
+
+.. |coursewithreserves| image:: images/coursereserves/coursewithreserves.png
+        :alt: Course details with reserve details
 
 .. |instructorsearch| image:: images/coursereserves/Instructorsearch29032023.png
         :alt: Instructor search box with autocomplete
@@ -2494,6 +2518,9 @@
 
 .. |searchboxopac| image:: images/opac/searchboxopac.png
         :alt: Library catalog search box at the top of the page in the OPAC
+
+.. |searchboxopac-coursereserves| image:: images/opac/searchboxopac-coursereserves.png
+        :alt: Library catalog search box at the top of the page in the OPAC; the links under the search bar are Advanced search, Course reserves, Authority search, Tag cloud, and Libraries
 
 .. |shareconfirmation| image:: images/opac/shareconfirmation.png
         :alt: Share confirmation message: An invitation to share list Shakespeare will be sent shortly to email address of the other patron. You will receive an email notification if someone accepts your share before it expires.
@@ -3740,15 +3767,6 @@
 .. |image723| image:: images/appendix-onorder/add942.png
 .. |image724| image:: images/appendix-onorder/add952.png
 .. |image725| image:: images/appendix-onorder/compile.png
-.. |image726| image:: images/coursereserves/coursesblank.png
-.. |image730| image:: images/coursereserves/courses.png
-.. |image731| image:: images/coursereserves/courses.png
-.. |image732| image:: images/coursereserves/courseadmin.png
-.. |image733| image:: images/coursereserves/addbarcode.png
-.. |image734| image:: images/coursereserves/coursewithreserves.png
-.. |image735| image:: images/coursereserves/courselinkopac.png
-.. |image736| image:: images/coursereserves/coursesopac.png
-.. |image737| image:: images/coursereserves/courseopac.png
 .. |image895| image:: images/reports/duplicatereport.png
 .. |image903| image:: images/reports/acqnumbers.png
 .. |image904| image:: images/reports/acqtotal.png
@@ -4022,7 +4040,6 @@
 .. |image1341| image:: images/opac/emojipicker.png
 .. |image1342| image:: images/tools/notices/preview-data.png
 .. |image1355| image:: images/tools/importpatrons/patronattributes.png
-.. |image1358| image:: images/coursereserves/batchadditems.png
 .. |image1359| image:: images/patrons/patrondetails.png
 .. |image1373| image:: images/opac/MyILLrequests.png
 .. |image1374| image:: images/opac/ILLformpicker.png

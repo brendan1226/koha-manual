@@ -40,7 +40,7 @@ Adding courses
 Once you have completed your set up for course reserves you can start
 creating courses and adding titles to the reserve list.
 
-|image726|
+|coursesblank|
 
 From the main course reserves page you can add a new course by clicking
 the 'New course' button at the top left.
@@ -68,7 +68,7 @@ check the 'Enabled?' box before saving your new course.
 Once your course is saved it will show on the main course reserves page
 and be searchable by any field in the course.
 
-|image730|
+|courses|
 
      **Note**
 
@@ -84,17 +84,17 @@ Adding reserve materials
 Before adding reserve materials you will need at least one course to add
 them to. To add materials visit the Course Reserves module.
 
-|image730|
+|courses|
 
 Click on the title of the course you would like to add materials to.
 
-|image732|
+|courseadmin|
 
 At the top of the course description click the 'Add reserves' button to
 add titles to this reserve list. You will be asked to enter the barcode
 for the reserve item.
 
-|image733|
+|addbarcode|
 
 For each item, you can change the item type, collection code, shelving location
 or holding library. These changes will only apply while the course is
@@ -106,7 +106,7 @@ settings.
 After you are done scanning the barcodes to add to the course you can
 see them on the course page
 
-|image734|
+|coursewithreserves|
 
      **Note**
 
@@ -117,7 +117,7 @@ see them on the course page
 You also have the possibility of adding several items at the same time.
 Click on 'Batch add reserves'.
 
-|image1358|
+|batchadditems|
 
 Scan the barcodes of the items you want to add to the reserve and change the
 item type, collection code, shelving location or holding library, if needed.
@@ -130,12 +130,12 @@ Course reserves in the OPAC
 Once you have enabled course reserves and added courses you will see a
 link to course reserves below your search box in the OPAC.
 
-|image735|
+|searchboxopac-coursereserves|
 
 Clicking that link will show you your list of enabled courses (if you
 have only one course you will just see the contents of that one course).
 
-|image736|
+|coursesopac|
 
      **Note**
 
@@ -147,7 +147,7 @@ You can search course reserves by any field (course number, course name,
 instructor name, department) that is visible in the list of courses.
 Clicking a course name will show you the details and reserve items.
 
-|image737|
+|courseopac|
 
      **Note**
 
