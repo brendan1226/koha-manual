@@ -2468,17 +2468,24 @@ Values:
 .. _allowholditemtypeselection-label:
 
 AllowHoldItemTypeSelection
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ hold fulfillment to be limited by itemtype.
+
+Default: Don't allow
 
 Values:
 
 -  Allow
 
 -  Don't allow
+
+Description:
+
+-  If this system preference is set to 'Allow', staff and patrons will be able
+   to choose a specific item type when
+   :ref:`placing a hold in the staff interface <placing-holds-in-staff-client-label>`
+   or :ref:`placing a hold in the OPAC <placing-holds-label>`.
 
 .. _allowholdpolicyoverride-label:
 

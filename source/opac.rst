@@ -743,8 +743,6 @@ be brought to the same hold screen.
       type attached you will see an option to choose to limit the hold
       to a specific item type
 
-      |image1301|
-
 -  If allowed by your
    :ref:`OPACAllowHoldDateInFuture <OPACAllowHoldDateInFuture-label>`
    preference, the 'Hold starts on date' column will show. This field
