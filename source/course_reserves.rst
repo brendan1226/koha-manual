@@ -26,7 +26,8 @@ Next you will want to add a couple of new :ref:`authorized
 values <add-new-authorized-value-label>` for Departments and Terms.
 
 You may also want to create new :ref:`item types <adding-item-types-label>`,
-`collection codes <#ccode>`__ and/or `shelving locations <#shelvelocvals>`__
+:ref:`collection codes (CCODE) <add-new-authorized-value-label>` or
+:ref:`shelving locations (LOC) <add-new-authorized-value-label>`
 to make it clear that the items are on reserve to your patrons. You will also
 want to be sure to confirm that your
 :ref:`circulation and fines rules <circulation-and-fines-rules-label>` are right
