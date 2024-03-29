@@ -1840,7 +1840,7 @@ at the top of the page there is still the 'New layout' button.
 
 After saving, your layouts will appear on the 'Manage layouts' page.
 
-|image263|
+|patroncardlayouts|
 
 .. _patron-templates-label:
 

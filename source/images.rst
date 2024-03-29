@@ -3441,6 +3441,9 @@
 .. |pages| image:: images/tools/additionalcontent/pages.png
         :alt: Pages tool main page, with table of current pages
 
+.. |patroncardlayouts| image:: images/tools/patroncards/patroncardlayouts.png
+        :alt: Patron card layouts management page
+
 .. |patronlist| image:: images/tools/patronlists/patronlist.png
         :alt: View of all patrons of the list after adding patrons
 
@@ -3578,7 +3581,6 @@
 .. |image257| image:: images/tools/importpatrons/patronmatching.png
 .. |image260| image:: images/tools/triggers.png
 .. |image261| image:: images/tools/patroncards/addlayout.png
-.. |image263| image:: images/tools/patroncards/managelayouts.png
 .. |image265| image:: images/tools/patroncards/edittemplate.png
 .. |image267| image:: images/tools/patroncards/managetemplates.png
 .. |image268| image:: images/tools/patroncards/newprofile.png
