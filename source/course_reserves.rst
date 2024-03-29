@@ -3,7 +3,7 @@
 .. _course-reserves-label:
 
 Course reserves
-===============
+===============================================================================
 
 The course reserves module in Koha allows you to temporarily move items
 to 'reserve' and assign different circulation rules to these items while
@@ -12,7 +12,7 @@ they are being used for a specific course.
 .. _course-reserves-setup-label:
 
 Course reserves setup
-----------------------------------------
+-------------------------------------------------------------------------------
 
 Before using course reserves you will need to do some set up.
 
@@ -35,7 +35,7 @@ for your new item types (whether they be hourly or daily loans).
 .. _adding-courses-label:
 
 Adding courses
------------------------------------
+-------------------------------------------------------------------------------
 
 Once you have completed your set up for course reserves you can start
 creating courses and adding titles to the reserve list.
@@ -70,16 +70,16 @@ and be searchable by any field in the course.
 
 |courses|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: courses page, course_reserves_table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: courses page, course_reserves_table).
 
 .. _adding-reserve-materials-label:
 
 Adding reserve materials
--------------------------------------------
+-------------------------------------------------------------------------------
 
 Before adding reserve materials you will need at least one course to add
 them to. To add materials visit the Course Reserves module.
@@ -108,11 +108,11 @@ see them on the course page
 
 |coursewithreserves|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: reserves page, course_reserves_table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: reserves page, course_reserves_table).
 
 You also have the possibility of adding several items at the same time.
 Click on 'Batch add reserves'.
@@ -125,7 +125,7 @@ item type, collection code, shelving location or holding library, if needed.
 .. _course-reserves-in-the-opac-label:
 
 Course reserves in the OPAC
------------------------------------------------------
+-------------------------------------------------------------------------------
 
 Once you have enabled course reserves and added courses you will see a
 link to course reserves below your search box in the OPAC.
@@ -137,11 +137,11 @@ have only one course you will just see the contents of that one course).
 
 |coursesopac|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: course_reserves_table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: course_reserves_table).
 
 You can search course reserves by any field (course number, course name,
 instructor name, department) that is visible in the list of courses.
@@ -149,8 +149,8 @@ Clicking a course name will show you the details and reserve items.
 
 |courseopac|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: course-items-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: course-items-table).
