@@ -761,9 +761,6 @@
 .. |CircConfirmItemParts-require-checkin| image:: images/admin/globalprefs/CircConfirmItemParts-require-checkin.png
         :alt: Alert modal asking to confirm checkin 'Please confirm checkin Please confirm that the accompanying materials are present: 2 DVD Yes, check in (Y) No, don't check in (N)'
 
-.. |decreaseLoanHighHoldsDuration| image:: images/admin/globalprefs/decreaseLoanHighHoldsDuration.png
-        :alt: Alert message upon checkout that says "Please confirm checkout High demand item Loan period shortened to 7 days (due 08/04/2022). Check out anyway?"
-
 .. |Display856uAsImage-detail| image:: images/admin/globalprefs/Display856uAsImage-detail.png
         :alt: Detailed record page in the staff interface, one of the 856 field is displayed as an image in the record
 
@@ -1681,6 +1678,9 @@
 
 .. |confirmcheckout| image:: images/circ/bundles/confirmcheckout.png
         :alt: Warning message that says 'Please confirm checkout Item is normally not for loan (Added to bundle). Check out anyway?' with two buttons: Yes, checkout (Y) and No, don't check out (N)
+
+.. |decreaseLoanHighHoldsDuration| image:: images/circ/warnings/decreaseLoanHighHoldsDuration.png
+        :alt: Alert message upon checkout that says "Please confirm checkout High demand item Loan period shortened to 7 days (due 08/04/2022). Check out anyway?"
 
 .. |existingrecallsbibliorecord| image:: images/circ/recalls/existingrecallsbibliorecord.png
         :alt: Recalls tab of a bibliographic record show all the existing recalls on this record, the Actions button is clicked and the mouse cursor is on the Cancel option.
@@ -3662,7 +3662,6 @@
 .. |image514| image:: images/circ/lostitemmsg.png
 .. |image515| image:: images/circ/lostitemconfirm.png
 .. |image516| image:: images/circ/warnings/agewarning.png
-.. |image517| image:: images/circ/warnings/decreaseLoanHighHoldsDuration.png
 .. |image535| image:: images/circ/holdfound.png
 .. |image536| image:: images/circ/waitingstatus.png
 .. |image538| image:: images/circ/intransithold.png

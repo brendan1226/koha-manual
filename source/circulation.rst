@@ -560,7 +560,7 @@ acknowledged before you will be able to continue checking items out.
    :ref:`decreaseLoanHighHolds <decreaseloanhighholds-preferences-label>` system preference
    criteria
 
-   |image517|
+   |decreaseLoanHighHoldsDuration|
 
 -  Item has accompanying material (field 952$3, 'Materials specified', is filled)
 
