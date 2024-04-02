@@ -2029,7 +2029,7 @@ top of your page. Choosing the menu item 'Manage batches' on the left a
 list of already defined batches is displayed. In this display you can
 either select a batch for editing or add a new batch.
 
-|image272|
+|newcardbatch|
 
 For a new batch a message pops up and directs you to select patrons to
 be processed in this batch.

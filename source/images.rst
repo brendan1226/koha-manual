@@ -3363,6 +3363,9 @@
 .. |modifyform| image:: images/tools/batchpatron/modifyform.png
         :alt: Batch patron modification form showing three selected patrons to modify and some of the editable fields below
 
+.. |newcardbatch| image:: images/tools/patroncards/newcardbatch.png
+        :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card batch" option
+
 .. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
 
@@ -3590,7 +3593,7 @@
 .. |image265| image:: images/tools/patroncards/edittemplate.png
 .. |image268| image:: images/tools/patroncards/newprofile.png
 .. |image269| image:: images/tools/patroncards/addprofile.png
-.. |image272| image:: images/tools/patroncards/newbatch.png
+.. |image271| image:: images/tools/patroncards/manageprofiles.png
 .. |image273| image:: images/tools/patroncards/cards.png
 .. |image274| image:: images/tools/patroncards/imageupload.png
 .. |image275| image:: images/tools/patroncards/imageuploaded.png
