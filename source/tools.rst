@@ -1953,7 +1953,7 @@ Add a profile
 To add a new profile, you want to click on the 'Profiles' button at the
 top of your page and choose 'New profile'
 
-|image268|
+|newcardprinterprofile|
 
 To add a new profile, you want to click on the 'New profile' button at
 the top of your page. Using the form that appears you can define the

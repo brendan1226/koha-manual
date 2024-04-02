@@ -3369,6 +3369,9 @@
 .. |newcardlayout| image:: images/tools/patroncards/newcardlayout.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Layouts" option
 
+.. |newcardprinterprofile| image:: images/tools/patroncards/newcardprinterprofile.png
+        :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Printer profile" option  
+
 .. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
 
@@ -3594,7 +3597,6 @@
 .. |image260| image:: images/tools/triggers.png
 .. |image261| image:: images/tools/patroncards/addlayout.png
 .. |image265| image:: images/tools/patroncards/edittemplate.png
-.. |image268| image:: images/tools/patroncards/newprofile.png
 .. |image269| image:: images/tools/patroncards/addprofile.png
 .. |image271| image:: images/tools/patroncards/manageprofiles.png
 .. |image273| image:: images/tools/patroncards/cards.png
