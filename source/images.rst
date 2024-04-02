@@ -1940,7 +1940,7 @@
         :alt: Page to add reserves to a course by barcode or biblionumber
 
 .. |addreserve| image:: images/coursereserves/addreserve.png
-        :alt: Form to add an items to a course reserve, the forms show which item fields can be modified
+        :alt: Form to add an item to a course reserve, the form shows item fields that can be modified when the course is active
 
 .. |batchadditems| image:: images/coursereserves/batchadditems.png
         :alt: Screen to add several barcodes or biblionumbers to a course reserve
@@ -2526,7 +2526,7 @@
         :alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, with a drop-down to choose the library
 
 .. |searchboxopac| image:: images/opac/searchboxopac.png
-        :alt: Library catalog search box at the top of the page in the OPAC; the links under the search bar are Advanced search, Authority search, Tag cloud, and Libraries. Also visible is the Koha logo at the top right, the cart and lists menus, the language switch, and the login and search history links
+        :alt: Library catalog search box at the top of the page in the OPAC; the links under the search bar are Advanced search, Authority search, Tag cloud, and Libraries. Also visible is the Koha logo at the top left, the cart and lists menus, the language switch, and the login and search history links
 
 .. |searchboxopac-coursereserves| image:: images/opac/searchboxopac-coursereserves.png
         :alt: Library catalog search box at the top of the page in the OPAC; the links under the search bar are Advanced search, Course reserves, Authority search, Tag cloud, and Libraries

@@ -363,7 +363,7 @@ Authority search
 If the :ref:`OpacAuthorities <opacauthorities-label>` system preference is set
 to 'Allow', patrons will be able to search authority records from the OPAC.
 
-The authority search is access by the 'Authority search' link under the search
+The authority search is accessed by the 'Authority search' link under the search
 bar at the top of the page.
 
 |searchboxopac|
