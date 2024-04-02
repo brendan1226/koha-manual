@@ -1924,7 +1924,7 @@ template' you can define the template for your sheet of labels or cards.
 
 After saving, your templates will appear on the 'Manage templates' page.
 
-|image267|
+|patroncardtemplates|
 
 .. _patron-profiles-label:
 

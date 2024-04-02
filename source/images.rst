@@ -3447,6 +3447,9 @@
 .. |patroncardprinterprofiles| image:: images/tools/patroncards/patroncardprinterprofiles.png
         :alt: Patron card printer profile management page
 
+.. |patroncardtemplates| image:: images/tools/patroncards/patroncardtemplates.png
+        :alt: Patron card templates management page
+
 .. |patronlist| image:: images/tools/patronlists/patronlist.png
         :alt: View of all patrons of the list after adding patrons
 
@@ -3585,7 +3588,6 @@
 .. |image260| image:: images/tools/triggers.png
 .. |image261| image:: images/tools/patroncards/addlayout.png
 .. |image265| image:: images/tools/patroncards/edittemplate.png
-.. |image267| image:: images/tools/patroncards/managetemplates.png
 .. |image268| image:: images/tools/patroncards/newprofile.png
 .. |image269| image:: images/tools/patroncards/addprofile.png
 .. |image272| image:: images/tools/patroncards/newbatch.png
