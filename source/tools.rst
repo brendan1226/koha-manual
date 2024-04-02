@@ -1773,7 +1773,7 @@ Add a layout
 If you have no layouts defined, you will add a new layout by clicking
 the 'New' button and choosing 'Layout'.
 
-|image1224|
+|newcardlayout|
 
 You may also choose to press 'Manage layout' on the left side. Here you
 are offered a list of available layouts you can select for editing. But

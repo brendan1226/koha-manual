@@ -3366,6 +3366,9 @@
 .. |newcardbatch| image:: images/tools/patroncards/newcardbatch.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card batch" option
 
+.. |newcardlayout| image:: images/tools/patroncards/newcardlayout.png
+        :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Layouts" option
+
 .. |newcardtemplate| image:: images/tools/patroncards/newcardtemplate.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
 
@@ -4001,7 +4004,10 @@
 .. |image1215| image:: images/admin/additional/smsproviders.png
 .. |image1216| image:: images/admin/additional/smsadd.png
 .. |image1217| image:: images/admin/additional/smsopacoptions.png
-.. |image1224| image:: images/tools/patroncards/newlayout.png
+.. |image1220| image:: images/tools/notices/newemail.png
+.. |image1221| image:: images/tools/notices/newphone.png
+.. |image1222| image:: images/tools/notices/newprint.png
+.. |image1223| image:: images/tools/notices/newsms.png
 .. |image1225| image:: images/tools/patroncards/noitemsbatch.png
 .. |image1227| image:: images/tools/patroncards/addpatrons.png
 .. |image1228| image:: images/tools/patroncards/batchsummary.png
