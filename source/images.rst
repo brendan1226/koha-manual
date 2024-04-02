@@ -3601,7 +3601,6 @@
 .. |image261| image:: images/tools/patroncards/addlayout.png
 .. |image265| image:: images/tools/patroncards/edittemplate.png
 .. |image269| image:: images/tools/patroncards/addprofile.png
-.. |image271| image:: images/tools/patroncards/manageprofiles.png
 .. |image273| image:: images/tools/patroncards/cards.png
 .. |image274| image:: images/tools/patroncards/imageupload.png
 .. |image275| image:: images/tools/patroncards/imageuploaded.png
