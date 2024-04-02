@@ -3049,6 +3049,9 @@
 .. |savedreports| image:: images/reports/savedreports.png
         :alt: List of saved reports, "All" tab is selected
 
+.. |schedulereport| image:: images/reports/schedulereport.png
+        :alt: "Schedule" option of the report action button
+
 .. |sendresultstobatch| image:: images/reports/sendresultstobatch.png
         :alt: Results of a report called 'Batch edit report', the button 'Batch operations with 20 visible records' is open and the options are: for patron records batch patron modification and patron card creator, for bibliographic records batch record modification, batch record deletion, and add to list, and for item records batch item modification and batch item deletion.
 
@@ -3636,7 +3639,6 @@
         :alt: Issue slip with news at the bottom
 .. |image392| image:: images/tools/tasksched/taskscheduler.png
 .. |image393| image:: images/tools/tasksched/scheduledreports.png
-.. |image394| image:: images/tools/tasksched/savedreports.png
 .. |image420| image:: images/patrons/statspatcat.png
 .. |image429| image:: images/patrons/patroneditsection.png
         :alt: 'Library use' section of the patron's file

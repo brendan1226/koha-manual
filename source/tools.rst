@@ -3561,9 +3561,10 @@ Below the task scheduler form, there is a list of scheduled reports
 |image393|
 
 You can also schedule reports directly from the list of saved reports by
-clicking the 'Schedule' link
+clicking the small arrow next to the 'Run' button and selecting the 'Schedule'
+option.
 
-|image394|
+|schedulereport|
 
 .. _troubleshooting-label:
 
