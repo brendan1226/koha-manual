@@ -3737,7 +3737,7 @@ files will be temporary and will be deleted the next time the server is
 rebooted. Once you have a value in the UPLOAD authorized value category
 you will see a Category pull down below the 'Browse' button.
 
-|image1243|
+|uploadnewfiles|
 
 Browse your computer a file, choose a category and decide if the public
 will be able to download this file via the OPAC. Once your file is
