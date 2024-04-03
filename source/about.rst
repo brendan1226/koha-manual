@@ -52,9 +52,7 @@ This tab will provide you with warnings if you are using system
 preferences that have since been deprecated or system preferences that
 you have set without other required preferences.
 
-|image1067|
+|systeminformation|
 
 If you are using ElasticSearch as a search engine in Koha, this tab will
 also display a warning if there are records that have not been indexed.
-
-|recordsnotindexed|

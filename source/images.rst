@@ -6,8 +6,8 @@
 
 .. ABOUT
 
-.. |recordsnotindexed| image:: images/about/recordsnotindexed.png
-        :alt: Warning message that appears in the system information tab of the page "About Koha" about records not indexed in Elasticsearch: "1 record(s) missing on a total of 435 in index koha_kohadev_biblios."
+.. |systeminformation| image:: images/about/systeminformation.png
+        :alt: The System information tab in the About Koha page. Shows two warnings: "System preference 'RequireChoosingExistingAuthority' is disabled, but needs 'AutoCreateAuthorites' enabled. Otherwise catalogers can add headings that will not be linked to authorities." and "1 record(s) missing on a total of 435 in index koha_kohadev_biblios."
 
 .. ACQUISITIONS
 
@@ -3894,7 +3894,6 @@
 .. |image1061| image:: images/searching/ex13.png
 .. |image1065| image:: images/about/aboutserver.png
 .. |image1066| image:: images/about/aboutperlmodules.png
-.. |image1067| image:: images/about/systeminfo.jpg
 .. |image1068| image:: images/appendix-opac/opacregionsbootstrap.png
         :alt: View of the main page of the OPAC with each customizable section highlighted
 .. |image1069| image:: images/appendix-opac/opacregionsbootstrap-customized.png
