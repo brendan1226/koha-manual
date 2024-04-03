@@ -46,13 +46,14 @@ upgraded.
 .. _system-information-label:
 
 System information
--------------------------------------
+-------------------------------------------------------------------------------
 
-This tab will provide you with warnings if you are using system
-preferences that have since been deprecated or system preferences that
-you have set without other required preferences.
-
-|systeminformation|
+This tab will provide you with warnings, such as deprecated system preferences,
+system preferences that are set without other required preferences, problems
+with the database, problems with patron relationships, problems with log files,
+etc.
 
 If you are using ElasticSearch as a search engine in Koha, this tab will
 also display a warning if there are records that have not been indexed.
+
+|systeminformation|
