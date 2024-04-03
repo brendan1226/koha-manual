@@ -4021,7 +4021,6 @@
 .. |image1230| image:: images/tools/tagging/taggedtitles.png
 .. |image1234| image:: images/cataloging/batchbibmod/marcpreview.png
 .. |image1242| image:: images/tools/upload/uploadtemp.png
-.. |image1243| image:: images/tools/upload/upload.png
 .. |image1244| image:: images/tools/upload/uploadresult.png
 .. |image1245| image:: images/tools/upload/uploadsearch.png
 .. |image1246| image:: images/circ/paypalpaid.png
