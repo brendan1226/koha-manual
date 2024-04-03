@@ -2883,6 +2883,9 @@
 
 .. POINT OF SALE
 
+.. |changeamount| image:: images/pointofsale/changeamount.png
+        :alt: "This sale" section of the point of sale page, the mouse cursor is over the "Cost" field, which is editable.
+
 .. |paymentreceived| image:: images/pointofsale/paymentreceived.png
         :alt: Payment received alert with two buttons Print receipt or Email receipt
 
@@ -4078,7 +4081,6 @@
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
 .. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
-.. |image1459| image:: images/pointofsale/changeamount.gif
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
 .. |image1468| image:: images/patrons/deletepatronfines.png
