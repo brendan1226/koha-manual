@@ -3480,6 +3480,9 @@
 .. |units| image:: images/tools/patroncards/units.png
         :alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
 
+.. |uploadnewfiles| image:: images/tools/upload/uploadnewfiles.png
+        :alt: Upload new files tool with the option to select the file and assign a category
+
 .. |opacuserjsexample| image:: images/tools/additionalcontent/opacuserjsexample.png
         :alt: Example of using javascript in the OPACUserJS system preference to add a link to a custom page under the search bar in the OPAC
 
