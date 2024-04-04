@@ -43,6 +43,13 @@ Before any orders can be placed you must first enter at least one vendor.
 Adding a vendor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`vendors\_manage permission <permission-vendors-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to add vendors.
+
 To add a vendor click the 'New vendor' button on the acquisitions module main 
 page.
 
@@ -244,6 +251,13 @@ From the results, click on the name of the vendor you want to view.
 Editing vendor information 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`vendors\_manage permission <permission-vendors-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to edit existing vendors.
+
 To make changes to a vendor :ref:`search for the vendor<vendor-search-label>` 
 from the acquisitions home page. 
 
@@ -269,6 +283,13 @@ contracts are set up with a minimum and maximum yearly amount.
 
 Adding a contract
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Staff members must have the
+   :ref:`contracts\_manage permission <permission-contracts-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to add contracts to vendors.
 
 You can add a contract to a vendor by 
 :ref:`searching for the vendor<vendor-search-label>`, clicking the 'New' button 
@@ -362,13 +383,19 @@ preference, patrons may also be able to
 
 .. Note::
 
-   You need to be logged in as a staff member with the suggestions\_manage 
-   :ref:`acquisitions permission <patron-permissions-label>` in order to view 
-   and work with purchase suggestions.  
+.. Note::
+
+   Staff members must have the
+   :ref:`suggestions\_manage permission <permission-suggestions-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to view and manage purchase suggestions.
     
-   If you have the suggestions\_manage permission but not Acquisitions permissions
-   you can access the suggestion management tool from Suggestions under the 
-   More menu in the header bar. 
+   If staff members have the
+   :ref:`suggestions\_manage permission <permission-suggestions-manage-label>`
+   but not any of the
+   :ref:`acquisitions permissions <permission-acquisition-label>`, they can
+   access the suggestion management tool from 'Suggestions' under the 'More'
+   menu in the header bar.
 
 When a suggestion is waiting for library review, it will
 appear on the Acquisitions home page next to the vendor search. The suggestions 
@@ -680,6 +707,13 @@ Creating a basket
 
 .. Note::
 
+   Staff members must have the
+   :ref:`order\_manage permission <permission-order-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to create baskets and add orders.
+
+.. Note::
+
    If you're using EDI for ordering you will want to download your
    order record from your vendor before starting the process in Koha.
 
@@ -737,6 +771,13 @@ When finished, click 'Save'.
 
 Adding materials to the basket
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_manage permission <permission-order-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to add orders to baskets.
 
 Once your basket is created, click on 'Add to basket' from the basket page.
 
@@ -930,9 +971,12 @@ orders using the records in that file. Choose the 'From a new file' option.
 
 .. Note::
 
-   Note that you need the 
-   :ref:`stage_marc_import tool permission <patron-permissions-label>` in order 
-   to be able order from a new file.
+   Staff members must have the
+   :ref:`stage\_marc\_import permission <permission-stage-marc-import-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in addition to the
+   :ref:`order\_manage permission <permission-order-manage-label>` in order to
+   be able order from a new file.
 
 -  You will be taken to the
    :ref:`Stage MARC records for import <stage-marc-records-for-import-label>`
@@ -1012,6 +1056,15 @@ Order from titles with highest hold ratios
 
 The final option for ordering is to order from a list of titles with the 
 highest hold ratios.
+
+.. Note::
+
+   Staff members must have the
+   :ref:`circulate\_remaining\_permissions permission <permission-circulate-remaining-permissions-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in addition to the
+   :ref:`order\_manage permission <permission-order-manage-label>` in order to
+   be able order from titles with high hold ratios.
 
 -  This option will take you to the holds ratio report where you can find items 
    with a high hold ratio and order additional copies. Next to each title will 
@@ -1192,6 +1245,13 @@ the OPAC, if the :ref:`OPACAcquisitionDetails <OPACAcquisitionDetails-label>` sy
 Editing the basket
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_manage permission <permission-order-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to edit existing baskets.
+
 After an item is added to the basket you will be presented with a basket
 summary.
 
@@ -1283,6 +1343,13 @@ at the top of the basket header.
 Ordering (closing the basket)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_manage permission <permission-order-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to close existing baskets.
+
 Once you're sure your basket is complete, you can click 'Close this
 basket' button to indicate that this basket is complete and has been
 sent to the vendor.
@@ -1349,6 +1416,13 @@ members create baskets, and, at the end of a period of time, someone groups
 them together to send to the vendor in bulk. Note that it is possible to have 
 one basket in a basket group, or no basket groups at all if that's the workflow 
 used in your library.
+
+.. Note::
+
+   Staff members must have the
+   :ref:`group\_manage permission <permission-group-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to create, edit, close, and delete basket groups.
 
 .. Note::
 
@@ -1437,6 +1511,13 @@ Receiving orders
    You must :ref:`close the basket<ordering-closing-basket-label>` to be able 
    to receive items when they arrive. Only items in closed baskets will show 
    as ready to receive.
+
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_receive permission <permission-order-receive-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to receive orders.
 
 Orders can be received from the vendor information page
 
@@ -1586,6 +1667,13 @@ Received orders will have '(received)' before the title in the basket view.
 Transferring orders
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_manage permission <permission-order-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to transfer orders.
+
 If the item is no longer available from this vendor you can transfer the
 order to another vendor's basket by clicking the 'Transfer' link to the
 right of the title on the :ref:`basket page<edit-basket-label>` or the 
@@ -1630,6 +1718,13 @@ basket.
 Cancelling orders
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_manage permission <permission-order-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to cancel orders.
+
 If the item cannot be found anywhere you can cancel the order by clicking 
 'Cancel order' or 'Cancel order and delete catalog record' to the far right on 
 the :ref:`basket page<edit-basket-label>` or the 
@@ -1672,6 +1767,29 @@ You will also see that the item is cancelled if you view the basket.
 
 Invoices
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Anyone with one of the 
+   :ref:`acquisition permissions <permission-acquisition-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to invoices. However, it is necessary to have specific
+   invoice permissions to execute actions on invoices:
+
+   -  the :ref:`order\_receive permission <permission-order-receive-label>` to
+      create invoices,
+
+   -  the :ref:`edit\_invoices permission <permission-edit-invoices-label>` to
+      edit invoices,
+
+   -  the :ref:`merge\_invoices permission <permission-merge-invoices-label>` to
+      merge invoices,
+
+   -  the :ref:`reopen\_closed\_invoices permission <permission-reopen-closed-invoices-label>`
+      to reopen closed invoices, or
+
+   -  the :ref:`delete\_invoices permission <permission-delete-invoices-label>`
+      to delete invoices.
 
 When :ref:`orders are received<receiving-orders-label>` invoices are generated. 
 Invoices can be searched by clicking on 'Invoices' in the left of the 
@@ -1789,6 +1907,13 @@ already attached.
 Merging invoices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`merge\_invoices permission <permission-merge-invoices-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to merge invoices.
+
 From the invoice search results you can also merge together two invoices or 
 more, should you need to. 
 
@@ -1809,6 +1934,13 @@ one.
 
 Claims and late orders
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Staff members must have the
+   :ref:`order\_receive permission <permission-order-receive-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to manage and claim late orders.
 
 The 'Late orders' link on the acquisitions main page leads to a report where 
 all orders can be filtered to find the late orders.
@@ -2241,3 +2373,10 @@ A log of all messages sent and received via EDIFACT can be found under
 EDIFACT messages.
 
 |edifactmsg|
+
+.. Note::
+
+   Staff members must have the
+   :ref:`edi\_manage permission <permission-edi-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to view sent EDIFACT messages.

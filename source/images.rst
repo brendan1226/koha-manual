@@ -3723,7 +3723,6 @@
 .. |image495| image:: images/admin/globalprefs/DisplayClearScreenButton.png
 .. |image499| image:: images/circ/fineswarning.png
 .. |image500| image:: images/circ/debarwarning.png
-.. |image501| image:: images/circ/overridetemporarily.png
 .. |image504| image:: images/circ/warnings/patrondebt.png
 .. |image505| image:: images/circ/warnings/onhold.png
 .. |image506| image:: images/circ/warnings/holdwaiting.png

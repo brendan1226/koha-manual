@@ -59,12 +59,11 @@ The new list form offers several options for creating your list:
       ability.
 
    -  Permitted staff only: this option will make the list content editable by
-      staff members with the edit\_public\_list\_contents
-      :ref:`permission <patron-permissions-defined-label>`.
+      staff members with the
+      :ref:`edit\_public\_list\_contents permission <permission-edit-public-lists-contents-label>`.
 
    -  Staff only: this option will make the list editable by all staff members
-      (users with the catalogue
-      :ref:`permission <patron-permissions-defined-label>`).
+      (users with the :ref:`catalogue permission <permission-catalogue-label>`).
 
 A list can also be created from the catalog search results
 
@@ -133,14 +132,14 @@ From this page, you can perform some actions on the lists.
    .. Note::
 
       For public lists, this option will only appear to staff members with the
-      edit\_public\_lists :ref:`permission <patron-permissions-defined-label>`.
+      :ref:`edit\_public\_listspermission <permission-edit-public-lists-label>`.
 
 -  Delete: will delete the list
 
    .. Note::
 
       For public lists, this option will only appear to staff members with the
-      delete\_public\_lists :ref:`permission <patron-permissions-defined-label>`.
+      :ref:`delete\_public\_lists permission <permission-delete-public-lists-label>`.
 
 -  Transfer: will allow you to change the owner of the list
 

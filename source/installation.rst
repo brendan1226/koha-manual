@@ -475,6 +475,14 @@ You have now finished using the onboarding tool and can log into the staff inter
 1. **Username:** Enter the username you created for the patron
 2. **Password:** Enter the password you created
 3. **Library:** This is the library staff interface you want to log into. The options are either: *my library* or the library you installed/created. Leaving the default selected option of *my library* is fine to log in with first time.
+
+   .. Note::
+
+      Only staff with the
+      :ref:`loggedinlibrary permission <permission-loggedinlibrary-label>` (or
+      the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+      will be able to log into a library different from their home library.
+
 4. Click the *login* button to access the staff interface
 
 For example:

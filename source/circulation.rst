@@ -32,6 +32,13 @@ box at the top of the screen by using the following hot keys:
 
     Mac users use the OPTION button in place of ALT
 
+.. Note::
+
+   Staff members must have the
+   :ref:`circulate permission <permission-circulate-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to access circulation functions.
+
 .. _check-out-(issuing)-label:
 
 Check out (issuing)
@@ -472,10 +479,12 @@ notifying the librarian of why the patron cannot check items out.
       adding a :ref:`restriction <patron-restrictions-label>` or by the :ref:`Overdue/Notice
       Status Triggers <overdue-notice/status-triggers-label>`
 
-   -  If the staff member has the right permission they can override the
-      restriction temporarily
+   -  Staff with the :ref:`force\_checkout <permission-force-checkout-label>`
+      permission (or :ref:`superlibrarian <permission-superlibrarian-label>`)
+      will be able to temporarily override a restriction in order to check out
+      anyway.
 
-      |image501|
+      |patronrestrictions-checkout|
 
 -  Patron needs to confirm their address
 
@@ -616,6 +625,14 @@ Staff will be alerted of new checkout notes in the section at the bottom of the
 staff interface's home page, with other pending requests.
 
 |pendingrequests|
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_checkout\_notes permission <permission-manage-checkout-notes-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will see the new checkout notes and have access to the checkout notes
+   management page.
 
 An email will also be sent to the email address in
 :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>` to alert the system
@@ -1364,6 +1381,13 @@ able to place items on hold for pickup at the library at a later date and time.
 Placing holds in the staff interface
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`place\_holds permission <permission-place-holds-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to be able to place holds.
+
 There are several ways to place holds from the staff interface. The most
 obvious is using the 'Place hold' button at the top of any bibliographic
 record.
@@ -1535,6 +1559,13 @@ the hold.
 
 Changing the order of the holds
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Staff members must have the
+   :ref:`modify\_holds\_priority permission <permission-modify-holds-priority-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to be able to change holds' priorities.
 
 To rearrange holds, make a selection from the 'Priority' drop-down or click the
 arrows to the right of the priority pull down.
@@ -1764,8 +1795,10 @@ section to learn how to set up curbside pickup.
 
 .. Note::
 
-   Staff needs the manage\_curbside\_pickups permission (under circulate) in
-   order to schedule and manage pickups.
+   Staff members must have the
+   :ref:`manage\_curbside\_pickups permission <permission-manage-curbside-pickups-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to schedule and manage pickups.
 
 .. _curbsidepickup-schedule-label:
 
@@ -1953,6 +1986,13 @@ Managing recalls
 
 The recalls feature is relatively automated. Staff do not have a lot of
 manipulations to do to manage recalls.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_recalls permission <permission-manage-recalls-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to access recall management.
 
 .. _recall-statuses-label:
 
@@ -2420,6 +2460,13 @@ library' on the main circulation page.
 
 |circmenu|
 
+.. Note::
+
+   Only staff with the
+   :ref:`loggedinlibrary permission <permission-loggedinlibrary-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to change the ibrary they are logged in at.
+
 This will bring you to a page where you can choose at which library you are.
 
 |setlibrary|
@@ -2440,12 +2487,18 @@ Once you save your changes, your new library will appear in the top right.
 Fast add cataloging
 -------------------------------------
 
+.. Note::
+
+   Staff members must have the
+   :ref:`fast\_cataloging permission <permission-fast-cataloging-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to use the fast cataloging option.
+
 Sometimes circulation librarians need to quickly add a record to the
 system for an item they are about to check out. This is called 'Fast
-add'. To allow circulation librarians access to the Fast add cataloging
-tool, simply make sure they have the
-`fast\_cataloging <#fastaddpermissions>`__ permissions. There are two
-ways to add titles via fast add. If you know that you're about to check
+add'. 
+
+There are two ways to add titles via fast add. If you know that you're about to check
 out an item that isn't in you catalog you can go to the Circulation
 module and click 'Fast cataloging.'
 
@@ -3000,6 +3053,12 @@ Overdues
 
 This report will list all items that are overdue at your library.
 
+.. Note::
+
+   Only staff with the :ref:`overdues\_report <permission-overdues-report-label>`
+   permission (or :ref:`superlibrarian <permission-superlibrarian-label>`) will
+   be able to run this report.
+
 .. Warning::
 
    For libraries with a large patron base, this report may take a
@@ -3037,6 +3096,12 @@ This report will show you any overdues at your library that have accrued
 fines on them.
 
 |image586|
+
+.. Note::
+
+   Only staff with the :ref:`overdues\_report <permission-overdues-report-label>`
+   permission (or :ref:`superlibrarian <permission-superlibrarian-label>`) will
+   be able to run this report.
 
 If you would like to limit the report you can use the pull down menu at
 the top to limit to a specific shelving location at your branch. To see
@@ -3114,8 +3179,8 @@ Self checkout
 Koha comes with a very basic self checkout module. To enable this module
 you need to set the :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` system
 preference to 'Enable.' To use this module you have to log in as a
-:ref:`staff member <add-a-staff-patron-label>` with :ref:`self\_check
-permissions <patron-permissions-label>`.
+:ref:`staff member <add-a-staff-patron-label>` with the
+:ref:`self\_checkout\module permission <permission-self-checkout-module-label>`.
 
     **Note**
 
@@ -3187,12 +3252,13 @@ for example, by using the SCOMainUserBlock display location in the
 Self check-in
 ------------------------------------------------
 
-In order to use the self check-in module, you must first set the :ref:
-`SelfCheckInModule <selfscheckinmodule-label>` system preference to
+In order to use the self check-in module, you must first set the
+:ref:`SelfCheckInModule <selfscheckinmodule-label>` system preference to
 'Enable'.
 
 Then, you will have to :ref:`create a patron <add-a-staff-patron-label>`
-with the :ref:`self\_checkin\_module permission <patron-permissions-label>`.
+with the
+:ref:`self\_checkin\_module permission <permission-self-checkin-module-label>`.
 
     **Note**
 

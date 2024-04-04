@@ -21,6 +21,13 @@ Patrons and circulation
 Patron lists
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_patron\_lists permission <permission-manage-patron-lists-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Patrons and circulation > Patron lists
 
 Patron lists are a way to store a group of patrons for easy modification
@@ -93,15 +100,20 @@ useful for tracking summer reading programs, book clubs and other such clubs.
 
 .. Important::
 
-   Staff will need the :ref:`clubs permissions <patron-permissions-defined-label>`
-   to edit clubs, templates and enroll patrons. To learn how to set patron
-   permissions, go to the :ref:`patron permissions section <setting-patron-permissions-label>`
-   of this manual.
+   Staff will need the :ref:`clubs permission <permission-clubs-label>` or
+   sub-permissions to edit clubs, templates and enroll patrons.
 
 .. _new-club-template-label:
 
 Creating a new club template
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_templates permission <permission-edit-templates-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to create or edit club templates.
 
 A club template is a template that will be used to create clubs. You can add
 fields that can be filled out at the time a new club is created based on the
@@ -172,6 +184,13 @@ To create a new club template:
 Creating a new club based on a template
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_clubs permission <permission-edit-clubs-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to create or edit clubs.
+
 Once the templates are created, you can create actual clubs.
 
 -  Click on the 'New club' dropdown menu and select the template you want to use.
@@ -206,6 +225,13 @@ Once the templates are created, you can create actual clubs.
 
 Enrolling a patron in a club from the staff interface
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`enroll permission <permission-enroll-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to enroll patrons in clubs.
 
 To enroll a patron in a club from the staff interface:
 
@@ -316,6 +342,13 @@ You can also place a hold for a patron club from the bibliographic record. When
 Comments
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`moderate\_comments permission <permission-moderate-comments-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Patrons and circulation > Comments
 
 All comments added by patrons via the OPAC to bibliographic records
@@ -349,6 +382,13 @@ by choosing the 'Approved comments' tab
 
 Patron import
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`import\_patrons permission <permission-import-patrons-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Patrons and circulation > Import patrons
 
@@ -466,8 +506,15 @@ bring the data into Koha.
 
 .. _notices-and-slips-label:
 
-Notices & slips
+Notices and slips
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_notices permission <permission-edit-notices-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Patrons and circulation > Notices & slips
 
@@ -1675,6 +1722,13 @@ So far, only the overdue fine description is available.
 Overdue notice/status triggers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_notice\_status\_triggers permission <permission-edit-notice-status-triggers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Patrons and circulation > Overdue
    notice/status triggers
 
@@ -1731,6 +1785,13 @@ items
 
 Patron card creator
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`label\_creator permission <permission-label-creator-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Patron card creator
 
@@ -2147,8 +2208,15 @@ right of each image you want to delete and click the 'Delete' button.
 
 .. _patrons-anonymize-bulk-delete-label:
 
-Batch patron deletion/anonymization
+Batch patron deletion and anonymization
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`delete\_anonymize\_patrons permission <permission-delete-anonymize-patrons-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Patrons and circulation > Batch patron
    deletion/anonymization
@@ -2211,6 +2279,13 @@ To either delete or anonymize patrons
 Batch patron modification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_patrons permission <permission-edit-patrons-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Patrons and circulation > Batch patron
    modification
 
@@ -2251,12 +2326,14 @@ Once you have made the changes you want, you can click 'Save' and the job will b
 Batch extend due dates
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
--  *Get there:* More > Tools > Patrons and circulation > Batch extend due dates
-
 .. Note::
 
-   Access to this tool requires the batch\_extend\_due\_dates
-   :ref:`permission <patron-permissions-defined-label>`.
+   Only staff with the
+   :ref:`batch\_extend\_due\_dates permission <permission-batch-extend-due-dates-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
+-  *Get there:* More > Tools > Patrons and circulation > Batch extend due dates
 
 This tool allows you to update due dates in bulk, this can be useful if a
 library needs to close unexpectedly and cannot accept returns.
@@ -2299,6 +2376,13 @@ library needs to close unexpectedly and cannot accept returns.
 
 Tag moderation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`moderate\_tags permission <permission-moderate-tags-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this tool.
 
 -  *Get there:* More > Tools > Patrons and circulation > Tags
 
@@ -2361,6 +2445,18 @@ Finally you can find tags by using the filters on the left.
 Upload patron images
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   This section will only be visible if the
+   :ref:`patronimages <patronimages-label>` system preference is set to 'Allow'.
+
+.. Note::
+
+   Only staff with the
+   :ref:`batch\_upload\_patron\_images permission <ppermission-batch-upload-patron-images-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Patrons and circulation > Upload patron
    images
 
@@ -2402,6 +2498,13 @@ can also be used when creating :ref:`patron cards <patron-card-creator-label>`.
 
 Rotating collections
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`rotating\_collections permission <permission-rotating-collections-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Catalog > Rotating collections
 
@@ -2493,6 +2596,13 @@ Additional tools
 
 Calendar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_calendar permission <permission-edit-calendar-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional tools > Calendar
 
@@ -2628,6 +2738,13 @@ the question mark next to various different options on the form
 
 CSV profiles
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_csv\_profiles permission <permission-manage-csv-profiles-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional tools > CSV profiles
 
@@ -2970,6 +3087,13 @@ depending on their usage.
 Log viewer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`view\_system\_logs permission <permission-view-system-logs-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Additional tools > Log viewer
 
 Actions within the Koha system are tracked in log files. Your :ref:`system
@@ -3001,6 +3125,13 @@ A query for all logs related to the Circulation module produces a result
 
 News
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_additional\_contents permission <permission-edit-additional-contents-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional tools > News
 
@@ -3103,6 +3234,13 @@ person).
 
 HTML customizations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_additional\_contents permission <permission-edit-additional-contents-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional tools > HTML customizations
 
@@ -3415,6 +3553,13 @@ Display locations
 Pages
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_additional\_contents permission <permission-edit-additional-contents-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Tools > Additional tools > Pages
 
 The pages tool is a tool to create custom additional pages in the OPAC and in 
@@ -3572,6 +3717,13 @@ They could even be captured and displayed in carousels!
 Task scheduler
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`schedule\_tasks permission <permission-schedule-tasks-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this tool.
+
 -  *Get there:* More > Tools > Additional tools > Task scheduler
 
 The task scheduler is a way to schedule reports to run whenever you
@@ -3621,6 +3773,13 @@ adding the user to the right place to make the task scheduler work.
 
 Quote editor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_quotes permission <permission-edit-quotes-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional Tools > Quote editor
 
@@ -3745,6 +3904,13 @@ the :ref:`plugin administration page <plugn-administration-label>`.
 
 -  *Get there:* More > Tools > Additional Tools > Tool plugins
 
+.. Note::
+
+   Only staff with the
+   :ref:`tool permission <permission-tool-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to access tool plugins.
+
 From this page, you will see only tool-type plugins.
 
 See the :ref:`managing plugins section <manage-plugins-label>` of this manual
@@ -3754,6 +3920,13 @@ to learn how to manage your tool-type plugins.
 
 Upload
 ~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`upload\_general\_files permission <permission-upload-general-files-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional Tools > Upload
 
@@ -3797,8 +3970,17 @@ You will be presented with the results of your search.
 
 |image1245|
 
+.. _access-files-label:
+
 Access files
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`access\_files permission <permission-access-files-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Tools > Additional Tools > Access files
 
@@ -3875,6 +4057,13 @@ You can then configure cash registers for your library from the
 
 Cashup
 ^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`cashup permission <permission-cashup-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to perform cashups.
 
 The action of 'cashing up' can be recorded against a cash register from both 
 the :ref:`library details <cash-management-library-details-label>` and 

@@ -10,6 +10,13 @@ general. Set these preferences before anything else in Koha.
 
 -  *Get there:* More > Administration > System preferences
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_sysprefs permission <permission-manage-sysprefs-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 System preferences can be searched (using any part of the preference
 name or description) using the search box on the 'Administration' page
 

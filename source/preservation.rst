@@ -23,6 +23,13 @@ throughout your workflow to the NOT_LOAN authorized value category.
 
 - *Get there:* More > Preservation
 
+.. Note::
+
+   Only staff with the
+   :ref:`preservation permission <permission-preservation-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this module.
+
 .. _preservation-settings-label:
 
 Settings

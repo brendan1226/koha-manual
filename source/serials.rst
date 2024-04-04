@@ -22,6 +22,13 @@ serials module.
 Managing serial frequencies
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Only staff with the
+   :ref:`serials permission <permission-serials-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able manage frequencies.
+
 Koha keeps a record of publication frequencies for easy management and
 duplication.
 
@@ -103,6 +110,14 @@ Here are some examples for most common serial publication frequencies.
 
 Manage serial numbering patterns
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`serials permission <permission-serials-label>` or any of the serials
+   sub-permissions (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) will be
+   able to manage numbering patterns.
 
 Every time you create a new numbering pattern in serials you can save it
 for later use. These patterns are accessible via the 'Manage numbering
@@ -376,6 +391,13 @@ expectations, go back and tweak the parameters and test again.
 Adding a subscription
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Only staff with the
+   :ref:`create\_subscription permission <permission-create-subscription-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add serial subscriptions.
+
 Subscriptions can be added by clicking the 'New' button on any bibliographic
 record and choosing 'New subscription'
 
@@ -623,6 +645,13 @@ Click 'Save subscription' to save the information you have entered.
 Editing a subscription
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_subscription permission <permission-edit-subscription-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to edit existing serial subscriptions.
+
 To edit a subscription, click on 'Edit' and 'Edit subscription' from the
 subscription page. This will take you back to the same form as the one
 used when :ref:`creating a new subscription <add-a-subscription-label>`.
@@ -665,6 +694,13 @@ From there, you can change:
 
 Receiving issues
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`receive\_serials permission <permission-receive-serials-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to receive issues of existing serial subscriptions.
 
 Issues can be marked as received from several locations. To find a
 subscription, use the search box at the top of the Serials page to
@@ -745,6 +781,13 @@ edit the numbering, dates, status, and add notes.
 
 Creating a routing list
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`routing permission <permission-routing-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to manage routing lists.
 
 A routing list is a list of people who receive the serial before it goes
 to the shelf. To enable routing lists, set your :ref:`RoutingSerials <RoutingSerials-label>` preference 
@@ -866,6 +909,13 @@ regarding the subscription
 Claiming late issues
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Only staff with the
+   :ref:`claim\_serials permission <permission-claim-serials-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool to claim late serial issues.
+
 Koha can send email messages to your serial vendors if you have late
 issues. To the left of the main serials page there is a link to 'Claims'.
 
@@ -901,6 +951,13 @@ claims'.
 Checking serial expiration
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Only staff with the
+   :ref:`check\_expiration permission <permission-check-expiration-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool to check serial subscription expiration dates.
+
 When adding serials you enter a subscription length, using the check
 expiration tool you can see when your subscriptions are about to expire.
 To use the tool, click the link to 'Check expiration' on the serials
@@ -930,6 +987,13 @@ was for 16 issues, it will be renewed for another 16 issues).
 
 Renewing subscriptions
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`renew\_subscription permission <permission-renew-subscription-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to renew existing serial subscriptions.
 
 If your serial subscription has expired you won't be able to receive
 issues. To renew your subscription you can click the 'Renew' button at

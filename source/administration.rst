@@ -27,6 +27,13 @@ several areas of Koha.
 
 -  *Get there:* More > Administration > Basic parameters > Libraries
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_libraries permission <permission-manage-libraries-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 When visiting this page you are presented with a list of the libraries that
 have already been added to the system.
 
@@ -223,6 +230,13 @@ define holds behavior.
 
 -  *Get there:* More > Administration > Basic parameters > Library groups
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_libraries permission <permission-manage-libraries-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 When visiting this page you are presented with a list of the groups
 that have already been added to the system.
 
@@ -254,8 +268,8 @@ To create a new library group,
         .. Note::
 
            This can be overridden with the
-           :ref:`user permission view\_borrower\_infos\_from\_any\_libraries <patron-permissions-defined-label>`
-           (or the superlibrarian permission).
+           :ref:`view\_borrower\_infos\_from\_any\_libraries permission <permission-view-borrower-infos-from-any-libraries-label>`
+           (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
    -  Limit item editing by group: this will limit staff members from editing
       items from other groups' libraries.
@@ -263,8 +277,8 @@ To create a new library group,
         .. Note::
 
            This can be overridden with the
-           :ref:`user permission edit\_any\_item <patron-permissions-defined-label>`
-           (or the superlibrarian permission).
+           :ref:`edit\_any\_item permission <permission-edit-any-item-label>`
+           (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
    -  Use for OPAC search groups: this will make the group visible in the library
       dropdown menu at the top of the OPAC (when the
@@ -388,6 +402,13 @@ Koha allows you to organize your collection by item types and collection
 codes.
 
 -  *Get there:* More > Administration > Basic parameters > Item types
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_itemtypes permission <permission-manage-itemtypes-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 Item types typically refer to the material type (Book, CD, DVD, etc),
 but can be used in any way that works for your library.
@@ -617,6 +638,13 @@ control the values that can be entered into MARC fields by catalogers.
 -  *Get there:* More > Administration > Basic parameters > Authorized values
 
 |authvalcat|
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_auth\_values permission <permission-manage-auth-values-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 .. _existing-values-label:
 
@@ -1555,6 +1583,13 @@ roles, age groups, and patron types.
    :ref:`'Table settings'<column-settings-label>` section of the 
    Administration module (table id: patron_categories).
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_patron\_categories permission <permission-manage-patron-categories-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 .. _adding-a-patron-category-label:
 
 Adding a patron category
@@ -1835,6 +1870,13 @@ calculated and how holds are handled.
 
 -  *Get there:* More > Administration > Patrons and circulation >
    Circulation and fine rules
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_circ\_rules permission <permission-manage-circ-rules-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 The rules are applied from most specific to less specific, using the
 first found in this order:
@@ -2567,6 +2609,13 @@ Patron attribute types
 -  *Get there:* More > Administration > Patrons and circulation > Patron
    attribute types
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_patron\_attributes permission <permission-manage-patron-attributes-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 Patron attributes can be used to define custom fields to associate with
 your patron records. In order to enable the use of custom fields you
 need to set the :ref:`ExtendedPatronAttributes <ExtendedPatronAttributes-label>`
@@ -2713,6 +2762,13 @@ involved.
 -  *Get there:* More > Administration > Patrons and circulation > Library
    transfer limits
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_transfers permission <permission-manage-transfers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 These rules only go into effect if the preference
 :ref:`UseBranchTransferLimits <usebranchtransferlimits-and-branchtransferlimitstype-label>` is set to 'enforce'.
 
@@ -2744,8 +2800,16 @@ Transport cost matrix
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The transport cost matrix lets a library system define relative costs to
-transport books to one another. In order for the system to use this
-matrix you must first set the
+transport books to one another.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_transfers permission <permission-manage-transfers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
+In order for the system to use this matrix you must first set the
 :ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to
 'Use'.
 
@@ -2791,6 +2855,13 @@ of circulation events (check ins and check outs).
 -  *Get there:* More > Administration > Patrons and circulation > Item
    circulation alerts
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_item\_circ\_alerts permission <permission-manage-item-circ-alerts-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 These preferences are set based on patron types and item types.
 
     **Important**
@@ -2828,6 +2899,13 @@ select the town from a list instead of having to type the town and zip
 
 -  *Get there:* More > Administration > Patrons and circulation > Cities
    and towns
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_cities permission <permission-manage-cities-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 .. _adding-a-city-label:
 
@@ -2875,6 +2953,13 @@ to pick up their holds. This section is used to configure the pickup windows
 
    In order to use this module, you must enable it with the
    :ref:`CurbsidePickup <curbsidepickup-label>` system preference.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_curbside\_pickups permission <permission-manage-curbside-pickups-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 .. _curbside-pickup-setup-label:
 
@@ -2941,6 +3026,13 @@ Patron restriction types are enabled by the
 
 |patronrestrictiontypes|
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_patron\_restrictions permission <permission-manage-patron-restrictions-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 .. _adding-a-patron-restriction-type-label:
 
 Adding a restriction type
@@ -2992,6 +3084,13 @@ Debit types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Administration > Accounting > Debit types
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_accounts permission <permission-manage-accounts-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this section.
 
 This is where you define the manual fees you can charge patrons.
 
@@ -3192,6 +3291,13 @@ Credit types
 
 -  *Get there:* More > Administration > Accounting > Credit types
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_accounts permission <permission-manage-accounts-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this section.
+
 This is where you define the manual credits you can give patrons.
 
 When you first get to the page, you will only see the credits that 
@@ -3338,6 +3444,13 @@ Cash registers
 
 This feature is enabled through the :ref:`UseCashRegisters <UseCashRegisters-label>` system preference.
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_cash\_registers permission <permission-manage-cash-registers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 If you have no cash registers already defined, you will be invited to create 
 one.
 
@@ -3397,6 +3510,13 @@ Managing plugins
 
 This section is used to view, manage and configure all types of plugins.
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage permission <permission-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to install and uninstall plugins.
+
 The page will show all currently installed plugins.
 
 |plugins|
@@ -3450,6 +3570,13 @@ are simply run.
 
 -  Follow the instructions issued by the plugin's creator.
 
+.. Note::
+
+   Only staff with the
+   :ref:`configure permission <permission-configure-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to access plugin configuration.
+
 .. _disable-plugin-label:
 
 Disabling a plugin
@@ -3489,9 +3616,10 @@ in the system to be treated when the server has the resources to do it, such as
 
 .. Note::
 
-   This section will only be available to staff members with the
-   manage\_background\_jobs (or superlibrarian)
-   :ref:`permission <patron-permissions-label>`.
+   Only staff with the
+   :ref:`manage\_background\_jobs permission <permission-manage-background-jobs-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 .. _manage-jobs-label:
 
@@ -3622,6 +3750,13 @@ specific to their libraries.
    frameworks
 
 |frameworks|
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_marc\_frameworks permission <permission-manage-marc-frameworks-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
     **Important**
 
@@ -4076,8 +4211,10 @@ and can be used at any time.
 
 .. Note::
 
-   This section will only be available to staff members with the
-   manage\_marc\_frameworks (or superlibrarian) :ref:`permission <patron-permissions-label>`.
+   Only staff with the
+   :ref:`manage\_marc\_frameworks permission <permission-manage-marc-frameworks-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 The table shows all the database fields that can be mapped to MARC fields.
 
@@ -4120,8 +4257,10 @@ The tool checks the MARC structure of bibliographic frameworks.
 
 .. Note::
 
-   This section will only be available to staff members with the
-   manage\_marc\_frameworks (or superlibrarian) :ref:`permission <patron-permissions-label>`.
+   Only staff with the
+   :ref:`manage\_marc\_frameworks permission <permission-manage-marc-frameworks-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 If you change your :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`,
 it's recommended that you run this tool to test for errors in your definition.
@@ -4142,6 +4281,13 @@ the :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>` s
 
 -  *Get there:* More > Administration > Catalog > Authority types
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_marc\_frameworks permission <permission-manage-marc-frameworks-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 .. _classification-sources-label:
 
 Classification sources
@@ -4155,6 +4301,13 @@ database.
 -  *Get there:* More > Administration > Catalog > Classification sources
 
 |image207|
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_classifications permission <permission-manage-classification-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 Commonly used classification sources are:
 
@@ -4391,6 +4544,13 @@ Record matching rules are used when importing MARC records into Koha.
 
 -  *Get there:* More > Administration > Catalog > Record matching rules
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_matching\_rules permission <permission-manage-matching-rules-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 The rules that you set up here will be referenced with you :ref:`Stage MARC
 records for import <stage-marc-records-for-import-label>`.
 
@@ -4597,6 +4757,13 @@ Record overlay rules
 Record overlay rules allow for defining rules for how incoming and original
 MARC records should be merged on a field tag and context basis when a MARC 
 record is updated.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_marc\_overlay\_rules permission <permission-manage-marc-overlay-rules-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 Contexts
 ^^^^^^^^
@@ -5029,6 +5196,13 @@ OAI sets configuration
 
 On this page you can create, modify and delete OAI-PMH sets
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_oai\_sets permission <permission-manage-oai-sets-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 .. _create-a-set-label:
 
 Create a set
@@ -5108,6 +5282,13 @@ search <item-searching-label>` option in the staff client.
 
     |image1205|
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_item\_search\_fields permission <permission-manage-item-search-fields-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 To add a new search term simply click the 'New search field' button
 
     |image1206|
@@ -5143,8 +5324,14 @@ This functionality is enabled on using the
 
    This section will only be visible if the
    :ref:`SavedSearchFilters <savedsearchfilters-label>` system preference is
-   enabled and you have the manage\_search\_filters (or superlibrarian)
-   :ref:`permission <patron-permissions-defined-label>`.
+   enabled.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_search\_filters permission <permission-manage-search-filters-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 Search filters are added by
 :ref:`searching the catalog through the staff interface <adding-search-filters-label>`.
@@ -5195,6 +5382,13 @@ you’ll see a new link for Search engine configuration in the Catalog section o
 Administration. Here you will manage indexes, facets, and their mappings to MARC
 fields and subfields.
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_search\_engine\_config permission <permission-manage-search-engine-config-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 .. _acquisitions-module-label:
 
 Acquisitions
@@ -5216,6 +5410,13 @@ Currencies and exchange rates
 If you place orders from more than one country you will want to input
 currency exchange rates so that your acquisitions module will properly
 calculate totals.
+
+.. Note::
+
+   Only staff with the
+   :ref:`currencies\_manage permission <permission-currencies-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 -  *Get there:* More > Administration > Acquisitions > Currencies and
    exchange rates
@@ -5368,6 +5569,24 @@ library (ex. Books, Audio, etc).
 
 -  *Get there:* More > Administration > Acquisitions > Budgets
 
+.. Note::
+
+   Staff members must have the
+   :ref:`period\_manage permission <permission-period-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to access the budgets administration page.
+
+   It is recommended to minimally give the following permissions to staff
+   members who need to manage budgets, since these are interdependent:
+
+   -  :ref:`budget\_add\_del <permission-budget-add-del-label>`
+
+   -  :ref:`budget\_manage <permission-budget-manage-label>`
+
+   -  :ref:`budget\_modify <permission-budget-modify-label>`
+
+   -  :ref:`period\_manage <permission-period-manage-label>`
+
 When visiting the main budget administration you will see two tabs, one
 for active and one for inactive budgets.
 
@@ -5380,6 +5599,13 @@ Adding budgets
 
 Budgets can either be created :ref:`from scratch <add-a-new-budget-label>` or by
 :ref:`duplicating the previous year's budget <duplicate-a-budget-label>`.
+
+.. Note::
+
+   Staff members must have the
+   :ref:`period\_manage permission <permission-period-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to create new budgets or duplicate existing budgets.
 
 .. _add-a-new-budget-label:
 
@@ -5502,6 +5728,13 @@ orders, and, if desired, unspent funds to the new budget.
 Editing a budget
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Note::
+
+   Staff members must have the
+   :ref:`period\_manage permission <permission-period-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to edit existing budgets.
+
 You can edit existing budgets to make them inactive or lock them to prevent
 fund changes, for example.
 
@@ -5542,6 +5775,13 @@ unspent funds from a previous budget to a new budget. Before closing
 your budget you might want to :ref:`duplicate the previous year's
 budget <duplicate-a-budget-label>` so that you have somewhere for the
 unreceived orders to roll to.
+
+.. Note::
+
+   Staff members must have the
+   :ref:`period\_manage permission <permission-period-manage-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to close existing budgets.
 
 To close a budget,
 
@@ -5920,6 +6160,15 @@ To delete a fund,
 Budget planning
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Note::
+
+   Staff members must have the
+   :ref:`planning\_manage permission <permission-planning-manage-label>`, the
+   :ref:`budget\_manage permission <permission-budget-manage-label>`, and the
+   :ref:`period\_manage permission <permission-period-manage-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to access budget planning.
+
 When viewing the list of funds click the 'Planning' button and choose
 how you would like to plan to spend your budget.
 
@@ -5974,10 +6223,17 @@ EDI accounts
 From here you can set up the information needed to connect to your
 acquisitions vendors.
 
-    **Note**
+.. Note::
 
-    Before you begin you will need at least one :ref:`Vendor set up in
-    Acquisitions <add-a-vendor-label>`.
+   Only staff with the
+   :ref:`edi\_manage permission <permission-edi-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
+.. Note::
+
+   Before you begin you will need at least one :ref:`vendor set up in
+   acquisitions <add-a-vendor-label>`.
 
 To add account information click the 'New account' button.
 
@@ -5999,6 +6255,13 @@ Library EANs
 A library EAN is the identifier the vendor gives the library to send
 back to them so they know which account to use when billing. One EDI
 account can have multiple EANs.
+
+.. Note::
+
+   Only staff with the
+   :ref:`edi\_manage permission <permission-edi-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 To add an EAN click the 'New EAN' button.
 
@@ -6026,6 +6289,13 @@ management system, active directory, or other similar databases.
 
 -  *Get there:* More > Administration > Additional parameters > Identity
    providers
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_identity\_providers permission <permission-manage-identity-providers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 .. _add-identity-provider-label:
 
@@ -6267,6 +6537,13 @@ bibliographic or authority records from that source.
 
 -  *Get there:* More > Administration > Additional parameters >
    Z39.50/SRU servers
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_search\_targets permission <permission-manage-search-targets-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 Koha comes with a default list of Z39.50/SRU targets set up that you can
 add to, edit or delete.
@@ -6537,8 +6814,10 @@ This section is used to configure SMTP servers to send emails through Koha.
 
 .. Note::
 
-   This section is only available to staff members with the manage\_smtp\_servers
-   (or superlibrarian) :ref:`permission <patron-permissions-defined-label>`.
+   Only staff with the
+   :ref:`manage\_smtp\_servers permission <permission-manage-smtp-servers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 The default STMP configuration is set in the koha-conf.xml file. But this
 section allows you to add additional servers.
@@ -6592,6 +6871,13 @@ Did you mean?
 *Get there:* More > Administration > Additional parameters > Did you
 mean?
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_didyoumean permission <permission-manage-didyoumean-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 Koha can offer 'Did you mean?' options on searches based on values in
 your :ref:`authorities <authorities-label>`.
 
@@ -6643,6 +6929,13 @@ tables throughout the staff interface and OPAC.
 -  *Get there:* Administration > Additional parameters > Table settings
 
 |tablesettings|
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_column\_config permission <permission-manage-column-config-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 Clicking on the module you'd like to edit tables for will show you the
 options available to you.
@@ -6802,6 +7095,13 @@ uses from this area.
 -  *Get there:* More > Administration > Additional parameters > Audio
    alerts
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_audio\_alerts permission <permission-manage-audio-alerts-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 Each dialog box in Koha has a CSS class assigned to it that can be used
 as a selector for a sound.
 
@@ -6836,6 +7136,13 @@ SMS cellular providers
 
    This option will only appear if the
     :ref:`smssenddriver-label` preference is set to 'Email'.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_sms\_providers permission <permission-manage-sms-providers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 .. Note::
    Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway.
@@ -6894,6 +7201,13 @@ You can share your Koha usage statistics with the Hea community. Sharing your
 usage statistics helps with the development of Koha as the community regularly 
 checks these statistics to make decisions.
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_usage\_stats permission <permission_manage-usage-stats-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 Note that statistics are anonymized and no patron information is shared.
 
 Worldwide statistics can be viewed at https://hea.koha-community.org/
@@ -6946,6 +7260,13 @@ content with Mana KB
 
 |image1426|
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_mana permission <permission-manage-mana-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
 In the form, choose whether you want to use Mana KB to share content or not.
 The default is "No, let me think about it". If you do want to use Mana KB,
 change the option to "Yes". If you do not want to share with Mana KB, choose
@@ -6981,6 +7302,13 @@ Additional fields
 
 This section is used to add custom fields to order baskets, invoice, serial
 subscriptions, and accountlines.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_additional\_fields permission <permission-manage-additional-fields-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
 
 To add a new field, first choose which table you want to add it to.
 
@@ -7138,3 +7466,5 @@ Because we made the field searchable, it will also be in the invoice search.
 |invoicesearch|
 
 .. TO DO: add an example for order basket additional field
+
+.. TO DO: add keyboard shortcuts section

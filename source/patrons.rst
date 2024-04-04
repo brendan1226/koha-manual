@@ -17,6 +17,13 @@ Patrons are added by going to the 'Patrons' module.
 
 -  *Get there:* Patrons
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add patrons.
+
 Once there you can add a new patron.
 
 -  Click 'New patron'
@@ -424,6 +431,13 @@ Editing patrons
 
 Patrons in Koha can be edited using one of many edit buttons.
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to edit patron files.
+
 -  To edit the entire patron record simply click the 'Edit' button at
    the top of the patron record.
 
@@ -671,6 +685,13 @@ From the 'More' drop-down, the patron account can be deleted.
 
 |image1469|
 
+.. Note::
+
+   Only staff with the
+   :ref:`delete\_borrowers permission <permission-delete-borrowers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to delete patrons.
+
 There will be an alert if the patron has checkouts, holds, fines or credits. 
 
 -  If a patron has current checkouts, the deletion will not be possible. 
@@ -775,974 +796,2063 @@ the other one will be deleted.
 .. _patron-permissions-label:
 
 Patron permissions
--------------------------------------------
+-------------------------------------------------------------------------------
 
 Patron permissions are used to allow staff members access to the staff
-client.
+interface.
 
 .. Important::
 
    In order for a staff member to log into the staff interface they
-   must have (at the very least) 'catalogue' permissions which allow
-   them to view the staff interface.
+   must have (at the very least) the
+   :ref:`catalogue permission <permission-catalogue-label>` which allows them
+   to view the staff interface.
 
 .. _setting-patron-permissions-label:
 
 Setting patron permissions
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
--  On the patron record click 'More' and choose 'Set permissions' to alter
-   patron permissions
+.. Note::
+
+   Only staff with the
+   :ref:`permissions permission <permission-permissions-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to set permissions for other staff members.
+
+   In addition to the
+   :ref:`permissions permission <permission-permissions-label>`, only staff
+   with the :ref:`staffaccess permission <permission-staffaccess-label>` will
+   be able to set permission for other staff members whose
+   :ref:`category <patron-categories-label>` is of the 'staff' type.
+
+-  On the patron record, click 'More' and choose 'Set permissions' to alter
+   the patron's permissions.
 
    |editpatronpermissions|
 
 -  You will be presented with a list of preferences, some of which can
-   be expanded by clicking the 'Show details' link on the right
-   title.
+   be expanded by clicking the 'Show details' link on the right title.
 
    |patronpermissions|
 
 -  In all cases, if the parent permission is checked, the user has all the
    child permissions. If you want to set permissions on a more granular level,
-   expand the section and only check the permissions you want that user to
-   have.
-
+   expand the section and only check the permissions you want that staff members
+   to have.
 
 .. _patron-permissions-defined-label:
 
 Patron permissions defined
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
--  Access to all librarian functions (superlibrarian)
+This section describes the different permissions.
 
-      **Note**
+.. _permission-superlibrarian-label:
 
-      With this selected there is no need to choose any other
-      permissions
+Access to all librarian functions (superlibrarian)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  Check out and check in items (circulate)
+This permission grants access to everything in the Koha staff interface.
 
-   -  Remaining circulation permissions (circulate\_remaining\_permissions)
+The superlibrarian permission also gives access to things that might otherwise
+be restricted by system preferences for example.
 
-      -  This permission grants all circulation rights except those covered by
-         permissions listed below
+.. Note::
 
-   -  Force checkout if a limitation exists (force\_checkout)
+   With this permission selected, there is no need to choose any other
+   permission.
 
-      -  With this permission a staff member will be allowed to override a
-         check out restriction in the following cases:
+.. _permission-circulate-label:
 
-         -  age restriction
+Check out and check in items (circulate)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-         -  the item is issued to another patron
+The following permissions are used to give access to functions from the
+:ref:`circulation <circulation-label>` module. Checking the circulate
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
 
-         -  the item is not for loan
+.. _permission-circulate-remaining-permissions-label:
 
-         -  the patron has overdue items
+Remaining circulation permissions (circulate\_remaining\_permissions)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-         -  the item is lost
+This permission grants all circulation rights except those covered by
+permissions listed below.
 
-         -  the item is a high demand item
+.. _permission-force-checkout-label:
 
-         -  the item is on hold
+Force checkout if a limitation exists (force\_checkout)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Mark checkout notes as seen\/not seen (manage\_checkout\_notes)
+With this permission, a staff member will be allowed to override a check out
+restriction in the following cases:
 
-      -  The permission to manage the checkout notes written by users
-          through the OPAC
+-  age restriction
 
-   -  Manage curbside pickups (manage\_curbside\_pickups)
+-  the item is issued to another patron
 
-      -  The permission to manage patron curbside pickup appointments
+-  the item is not for loan
 
-   -  Manage restrictions for accounts (manage\_restrictions)
+-  the patron has overdue items
 
-      -  Grants permission to the staff member to lift a restriction that
-         might be on the patron's record
+-  the patron is restricted
 
-   -  Execute overdue items report (overdues\_report)
+-  the item is lost
 
-      -  The permission to run the overdues reports found under Circulation
+-  the item is a high demand item
 
-   -  Override blocked renewals (override\_renewals)
+-  the item is on hold
 
-      -  With this permission, a staff member can override renewals if there
-         is a restriction
+.. _permission-manage-checkout-notes-label:
 
-      -  Requires that the staff member also has
-         circulate\_remaining\_permissions
+Mark checkout notes as seen\/not seen (manage\_checkout\_notes)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Staff access, allows viewing the catalogue in staff interface (catalogue)
-   **Required for staff login.**
+This permission allows staff to :ref:`manage the checkout notes <checkoutnotes-label>`
+written by users through the OPAC.
 
-   .. Important::
+.. _permission-manage-curbside-pickups-circ-label:
 
-      This permission must be given to all staff members to allow them to log
-      into the staff interface
+Manage curbside pickups (manage\_curbside\_pickups)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  This will allow access to the staff interface, with the possibility of
+This permission allows staff to manage
+:ref:`patron curbside pickup appointments <curbside-pickups-label>`.
 
-      -  searching the catalogue (:ref:`simple search <basic-searching-label>`,
-         :ref:`advanced search <advanced-searching-label>` and
-         :ref:`item search <item-searching-label>`)
+.. _permission-manage-restrictions-label:
 
-      -  searching the authorities
+Manage restrictions for accounts (manage\_restrictions)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  viewing the checkout history of a title (no patron information is shown)
+This permission allows staff to lift a restriction that might be on the patron's
+record, or :ref:`add a manual restriction <patron-restrictions-label>`.
 
-      -  :ref:`creating private or public lists <create-a-list-label>`,
-         :ref:`adding items to private lists and public lists <add-to-a-list-label>`,
-         if the public list permission allows it, editing and deleting private
-         lists
+.. Note::
 
-      -  using the :ref:`cart <cart-label>`
+   Note that a staff member without manage\_restrictions but who has
+   :ref:`force\_checkout <permission-force-checkout-label>` will be able to
+   temporarily override a patron's restriction in order to check out an item to
+   them.
 
-      -  viewing :ref:`course reserves <course-reserves-label>`
+.. _permission-overdues-report-label:
 
--  Manage Koha system settings (Administration panel) (parameters)
+Execute overdue items report (overdues\_report)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage account debit and credit types (manage\_accounts)
+This permission allows staff to run the overdues reports found under Circulation
+(:ref:`Overdues <overdues-report-label>` and
+:ref:`Overdues with fines <overdues-with-fines-label>`).
 
-      -  This gives access to the :ref:`debit types section <debit-types-label>`
+.. _permission-override-renewals-label:
 
-   -  Manage additional fields for baskets or subscriptions (manage\_additional
-      \_fields)
+Override blocked renewals (override\_renewals)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  This gives access to the 
-         :ref:`additional fields section <additional-fields-label>`
+This permission allows staff to override renewals restrictions.
 
-      -  **Important**
+Requires that the staff member also have
+:ref:`circulate\_remaining\_permissions <permission-circulate-remaining-permissions-label>`.
 
-         This permission requires that the staff member also have the 'Edit
-         an existing subscription' permission from the 'Manage serial
-         subscriptions' section and the 'Manage basket and order lines'
-         permission from the 'Acquisition and\/or suggestion management' section
+.. _permission-catalogue-label:
 
-   -  Manage audio alerts (manage\_audio\_alerts)
+Staff access, allows viewing the catalogue in staff interface (catalogue)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-      - The ability to access the :ref:`audio alerts <audio-alerts-label>`
-        configuration in the administration module.
+.. Important::
 
-   -  Manage authorized value categories and authorized values (manage\_auth\_
-      values)
+   This permission must be given to all staff members to allow them to log
+   into the staff interface
 
-      - The ability to access the :ref:`auhorized values <authorized-values-label>`
-        configuration in the administration module.
+This permission allows access to the staff interface, with the possibility of
 
-   -  Manage background jobs (manage\_background\_jobs)
+-  searching the catalogue (:ref:`simple search <basic-searching-label>`,
+   :ref:`advanced search <advanced-searching-label>` and
+   :ref:`item search <item-searching-label>`)
 
-      -  The ability to access the :ref:`jobs <jobs-administration-label>`
-         management section of the administration module.
+-  searching the authorities
 
-   -  Manage circulation rules (manage\_circ\_rules)
+-  viewing the checkout history of a title (no patron information is shown)
 
-      -  The ability to access the :ref:`circulation and fines rules
-         <circulation-and-fines-rules-label>` configuration in the
-         administration module.
+-  :ref:`creating private or public lists <create-a-list-label>`,
+   :ref:`adding items to private lists and public lists <add-to-a-list-label>`,
+   if the public list permission allows it, editing and deleting private
+   lists
 
-   -  Manage circulation rules form any library (manage\_circ\_rules\_from\_
-      any\_libraries)
+-  using the :ref:`cart <cart-label>`
 
-      -  If not set the logged in user can only edit circulation rules from
-         their own library
+-  viewing :ref:`course reserves <course-reserves-label>`
 
-      -  The staff member still has to have the 'Manage circulation rules'
-         permission above.
+.. _permission-parameters-label:
 
-   -  Manage cities and towns (manage\_cities)
+Manage Koha system settings (Administration panel) (parameters)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-      -  The ability to access the :ref:`cities and towns <cities-and-towns-label>`
-         configuration in the administration module.
+The following permissions are used to give access to various pages from the
+:ref:`administration module <administration-label>`. Checking the parameters
+permission will give access to all pages. Click 'Show details' to give access
+to specific pages only.
 
-   -  Manage classification sources and filing rules (manage\_classifications)
+.. _permission-manage-accounts-label:
 
-      -  The ability to access the :ref:`classification sources
-         <classification-sources-label>` configuration in the administration
-         module.
+Manage account debit and credit types (manage\_accounts)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage column configuration (manage\_column\_config)
+This permission gives access to the :ref:`debit types <debit-types-label>` and
+:ref:`credit types <credit-types-label>` management sections.
 
-      -  The ability the access the :ref:`configure columns <column-settings-label>`
-         page in the administration module.
+.. _permission-manage-additional-fields-label:
 
-   -  Manage curbside pickups (manage\_curbside\_pickups)
+Manage additional fields for baskets or subscriptions (manage\_additional\_fields)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The permission to
-         :ref:`manage curbside pickup slots and parameters<curbside-pickup-configuration-label>`
-         in the administration module.
+This permission gives access to the
+:ref:`additional fields <additional-fields-label>` management sections.
 
-   -  Manage Did you mean? configuration (manage\_didyoumean)
+.. Important::
 
-      -  The ability to access the :ref:`Did you mean? <did-you-mean?-label>`
-         configuration in the administration module.
+   This permission requires that the staff member also have the corresponding
+   permission for the particular additional fields.
 
-   -  Manage authentication providers (manage\_identity\_providers)
+   +----------------------------------------------+---------------------------------------------------------------------------+
+   | Additional fields                            | Corresponding permission                                                  |
+   +==============================================+===========================================================================+
+   | Order baskets (aqbasket)                     | Manage basket and order lines (order_manage)                              |
+   +----------------------------------------------+---------------------------------------------------------------------------+
+   | Order lines (aqorders)                       | Manage basket and order lines (order_manage)                              |
+   +----------------------------------------------+---------------------------------------------------------------------------+
+   | Invoices (aqinvoices)                        | Edit invoices (edit_invoices)                                             |
+   +----------------------------------------------+---------------------------------------------------------------------------+
+   | Subscriptions (subscription)                 | Edit an existing subscription (edit_subscription)                         |
+   +----------------------------------------------+---------------------------------------------------------------------------+
+   | Account lines (credit) (accountlines:credit) | Remaining permissions for managing fines and fees (remaining_permissions) |
+   +----------------------------------------------+---------------------------------------------------------------------------+
+   | Account lines (debit) (accountlines:debit)   | Remaining permissions for managing fines and fees (remaining_permissions) |
+   +----------------------------------------------+---------------------------------------------------------------------------+
 
-      -  Grants access to the :ref:`Identity providers <identity-providers-label>`
-         configuration in the administration module.
+.. _permission-manage-audio-alerts-label:
 
-   -  Manage item circulation alerts (manage\_item\_circ\_alerts)
+Manage audio alerts (manage\_audio\_alerts)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the :ref:`item circulation alerts <item-circulation-alerts-label>`
-         configuration in the administration module.
+This permission gives access to the :ref:`audio alerts <audio-alerts-label>`
+management section.
 
-   -  Manage item search fields (manage\_item\_search\_fields)
+.. _permission-manage-auth-values-label:
 
-      -  The ability to access the :ref:`item search fields <item-search-fields-label>`
-         configuration in the administration module.
+Manage authorized value categories and authorized values (manage\_auth\_values)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage item types (manage\_itemtypes)
+This permission gives access to the :ref:`auhorized values <authorized-values-label>`
+management section.
 
-      -  The ability to access the :ref:`item types <item-types-label>`
-         configuration in the administration module.
+.. _permission-manage-background-jobs-label:
 
-   -  Manage keyboard shortcuts for the advanced cataloging editor (manage\_
-      keyboard\_shortcuts)
+Manage background jobs (manage\_background\_jobs)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the keyboard shortcuts configuration in the
-         administration module
+This permission gives access to the :ref:`jobs management <jobs-administration-label>`
+section.
 
-   -  Manage libraries and library groups (manage\_libraries)
+.. _permission-manage-cash-registers-label:
 
-      -  The ability to access the :ref:`libraries <libraries-label>` and
-         :ref:`library groups <library-groups-label>` configuration pages
-         in the administration module.
+Add, edit and archive cash registers (manage\_cash\_registers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage Mana KB content sharing (manage\_mana)
+This permission gives access to the :ref:`cash registers <cashregisters-label>`
+management section.
 
-      -  The ability to access the :ref:`share content with Mana KB
-         <share-with-mana-kb-label>` in the administration module
+.. _permission-manage-circ-rules-label:
 
-   -  Manage MARC bibliographic and authority frameworks and test them
-      (manage\_marc\_frameworks)
+Manage circulation rules (manage\_circ\_rules)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  The ability to access the
-      :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`,
-      :ref:`authority types <authority-types-label>`,
-      :ref:`Koha to MARC mapping <koha-to-marc-mapping-label>`, and
-      :ref:`MARC Bibliographic framework test <marc-bibliographic-framework-test-label>`
-      configuration areas in the administration module.
+This permission gives access to the
+:ref:`circulation and fine rules <circulation-and-fines-rules-label>` management
+section.
 
-   -  Manage record matching rules (manage\_matching\_rules)
+.. _permission-manage-circ-rules-from-any-libraries-label:
 
-      -  The ability to access the :ref:`record matching rules <record-matching-rules-label>`
-         configuration in the administration module.
+Manage circulation rules from any library (manage\_circ\_rules\_from\_any\_libraries)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage OAI sets (manage\_oai\_sets)
+This permission grants the right to manage circulation rules from any library.
 
-      -  The ability to access the :ref:`OAI sets <oai-sets-configuration-label>`
-         configuration in the administration module.
+If a staff member does not have this permission, but has the
+:ref:`manage\_circ\_rules <permission-manage-circ-rules-label>`
+permission, they can only edit circulation rules from their own library.
 
-   -  Manage extended patron attributes (manage\_patron\_attributes)
+.. _permission-manage-cities-label:
 
-      -  The ability to access the :ref:`patron attribute types <patron-attribute-types-label>`
-         configuration in the administration module.
+Manage cities and towns (manage\_cities)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage patron categories (manage\_patron\_categories)
+This permission gives access to the :ref:`cities and towns <cities-and-towns-label>`
+management section.
 
-      -  The ability to access the :ref:`Patron categories <patron-categories-label>`
-         configuration in the administration module.
+.. _permission-manage-classification-label:
 
-   -  Manage search engine configuration (manage\_search\_engine\_config)
+Manage classification sources and filing rules (manage\_classifications)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the Search engine configuration in the
-         administration module. Note: This area will only be visible when
-         the :ref:`SearchEngine <SearchEngine-label>` system preference is set to 'Elasticsearch'.
+This permission gives access to the
+:ref:`classification sources <classification-sources-label>` management section.
 
-   -  Manage saved search filters (manage\_search\_filters)
+.. _permission-manage-column-config-label:
 
-      -  The ability to access the
-         :ref:`search filters administration page <search-filter-administration-label>`
-         in the administration module.
+Manage column configuration (manage\_column\_config)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage Z39.50 and SRU server configuration (manage\_search\_targets)
+This permission gives access to the :ref:`table settings <column-settings-label>`
+section.
 
-      -  The ability to access the :ref:`Z39.50/SRU servers <z39.50/sru-servers-label>`
-         configuration in the administration module.
+.. _permission-manage-curbside-pickups-label:
 
-   -  Manage SMS cellular providers (manage\_sms_providers)
+Manage curbside pickups (manage\_curbside\_pickups)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the :ref:`SMS cellular providers
-         <sms-cellular-providers-label>` configuration in the administration
-         module. Note: This area will only be visible when the
-         :ref:`SMSSendDriver <SMSSendDriver-label>` system preference is set to 'Email'.
+This permission gives access to the
+:ref:`curbside pickup <curbside-pickup-configuration-label>` management section.
 
-   -  Manage SMTP servers (manage\_smtp\_servers)
+This section is used to manage the pickup slots and other curbside pickup
+parameters. Circulation staff who manage the actual pickups need the
+:ref:`manage\_curbside\_pickups permission <permission-manage-curbside-pickups-circ-label>`
+under :ref:`circulate <permission-circulate-label>`.
 
-     -  The ability to access the :ref:`SMTP servers <smtp-servers-label>`
-        section of the administration to add new SMTP servers.
+.. _permission-manage-didyoumean-label:
 
-   -  Manage system preferences (manage\_sysprefs)
+Manage Did you mean? configuration (manage\_didyoumean)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the :ref:`system preferences
-         <administration-system-preferences-label>` in the administration module.
+This permission gives access to the :ref:`Did you mean? <did-you-mean?-label>`
+management section.
 
-   -  Manage library transfer limits and transport cost matrix (manage\_transfers)
+.. _permission-manage-identity-providers-label:
 
-      -  The ability to access the :ref:`library transfer limits <library-transfer-limits-label>`
-         and :ref:`transport cost matrix <transport-cost-matrix-label>`
-         configuration pages in the administration module.
+Manage authentication providers (manage\_identity\_providers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage usage statistics settings (manage\_usage\_stats)
+This permission gives access to the :ref:`identity providers <identity-providers-label>`
+management section.
 
-      -  The ability to access the :ref:`share your usage statistics <share-anonymous-usage-statistics-label>`
-         configuration in the administration module.
+.. _permission-manage-item-circ-alerts-label:
 
-   -  Remaining system parameters permissions (parameters\_remaining\_permissions)
+Manage item circulation alerts (manage\_item\_circ\_alerts)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access all remaining areas in the administration module.
+This permission gives access to the
+:ref:`item circulation alerts <item-circulation-alerts-label>` management
+section.
 
--  Add, modify and view patron information (borrowers)
+.. _permission-manage-item-search-fields-label:
 
-   -  Add, modify and view patron information (edit\_borrowers)
+Manage item search fields (manage\_item\_search\_fields)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the Patrons module to view patron files,
-         as well as adding new patrons and editing patron files
+This permission gives access to the
+:ref:`item search fields <item-search-fields-label>` management section.
 
-   -  View patron information from any libraries (view\_borrower\_infos\_from\_any\_libraries)
+.. _permission-manage-itemtypes-label:
 
-   -  If not set the logged in user will only be able to access patron
-      information from their own library or group of libraries.
+Manage item types (manage\_itemtypes)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Set user permissions (permissions)
+This permission gives access to the :ref:`item types <item-types-label>`
+management section.
 
-   -  The ability to set permissions for other staff members
+.. _permission-manage-keyboard-shortcuts-label:
 
--  Place and modify holds for patrons (reserveforothers)
+Manage keyboard shortcuts for the advanced cataloging editor (manage\_keyboard\_shortcuts)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Modify holds priority (modify\_holds\_priority)
+This permission gives access to the keyboard shortcuts management section.
 
-      -  Allows staff members to alter the holds priority (moving patrons up
-         and down the queue)
+.. _permission-manage-libraries-label:
 
-   -  Place holds for patrons (place\_holds)
+Manage libraries and library groups (manage\_libraries)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Allows staff members to place holds in the staff interface
+This permission gives access to the :ref:`libraries <libraries-label>` and
+:ref:`library groups <library-groups-label>` management sections.
 
--  Edit catalog (Modify bibliographic/holdings data) (editcatalogue)
+.. _permission-manage-mana-label:
 
-   -  Use the advanced cataloging editor (advanced\_editor)
+Manage Mana KB content sharing (manage\_mana)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grants the ability to use the advanced cataloging editor in the
-         cataloging module
+This permission gives access to the
+:ref:`share content with Mana KB <share-with-mana-kb-label>` section.
 
-      -  **Note**
+.. _permission-manage-marc-frameworks-label:
 
-         Staff members with this permission need to also have the 'Edit catalog
-         (Modify bibliographic/holdings data)' permission
+Manage MARC bibliographic and authority frameworks and test them (manage\_marc\_frameworks)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Delete all items at once (delete\_all\_items)
+This permission gives access to the following sections:
 
-      -  Ability to use the 'Delete all items' option found under the
-         'Edit' menu in cataloging
+-  :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`
 
-   -  Edit any item including items that would otherwise be restricted
-      (edit\_any\_item)
+-  :ref:`Authority types <authority-types-label>`
 
-      -  Ability to edit items belonging to libraries from other
-         :ref:`library groups <library-groups-label>`.
+-  :ref:`Koha to MARC mapping <koha-to-marc-mapping-label>`
 
-   -  Edit catalog (Modify bibliographic/holdings data) (edit\_catalogue)
+-  :ref:`MARC Bibliographic framework test <marc-bibliographic-framework-test-label>`
 
-      -  Ability to access all cataloging functions via the
-         `Cataloging <#cataloging>`__ page
+.. _permission-manage-marc-overlay-rules-label:
 
-   -  Edit items (edit\_items)
+Manage MARC overlay rules configuration (manage\_marc\_overlay\_rules)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Ability to make :ref:`edits to item/holdings
-         records <editing-items-label>`, but not bibliographic records
+This permission gives access to the
+:ref:`record overlay rules <record-overlay-rules-label>` management section.
 
-   -  Limit item modification to subfields defined in the
-      :ref:`SubfieldsToAllowForRestrictedEditing <SubfieldsToAllowForRestrictedEditing-label>` system preference
-      (edit\_items\_restricted)
+.. _permission-manage-matching-rules-label:
 
-      -  If checked, the staff member will only be able to modify some
-         item subfields
+Manage record matching rules (manage\_matching\_rules)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  **Note**
+This permission gives access to the
+:ref:`record matching rules <record-matching-rules-label>` management section.
 
-         Please note that the 'Edit items' permission is still required
+.. _permission-manage-oai-sets-label:
 
-   -  Fast cataloging (fast\_cataloging)
+Manage OAI sets (manage\_oai\_sets)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to catalog using only the :ref:`Fast add
-         framework <fast-add-cataloging-label>` found on the
-         `Circulation <#circulation>`__ page
-         
-   -  Create, update and delete item editor templates owned by others 
-      (manage\_item\_editor\_templates)
-      
-      -  The ability to manage :ref:`item templates <item-templates-label>` 
-         created by other users
+This permission gives access to the
+:ref:`OAI sets configuration <oai-sets-configuration-label>` section.
 
-   -  Create, update and delete item groups, add or remove items from an item 
-      group (manage\_item\_groups)
+.. _permission-manage-patron-attributes-label:
 
-      -  The ability to manage :ref:`item groups <item-groups-label>`
+Manage extended patron attributes (manage\_patron\_attributes)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Manage patrons fines and fees (updatecharges)
+This permission gives access to the
+:ref:`patron attribute types <patron-attribute-types-label>` management section.
 
-   -  Discount debits for patrons (discount)
+.. _permission-manage-patron-categories-label:
 
-      -  Grant the ability to apply discounts to charges
+Manage patron categories (manage\_patron\_categories)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Add manual credits to a patron account (manual\_credit)
+This permission gives access to the :ref:`patron categories <patron-categories-label>`
+management section.
 
-      -  The ability to :ref:`add manual credits to a patron's account <creating-manual-credits-label>`
+.. _permission-manage-patron-restrictions-label:
 
-   -  Add manual invoices to a patron account (manual\_invoice)
+Manage patron restrictions (manage\_patron\_restrictions)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to :ref:`create manual invoices in a patron's account <creating-manual-invoices-label>`
+This permission gives access to the
+:ref:`patron restriction types <patron-restriction-types-label>` management
+section.
 
-   -  Payout credits to patrons (payout)
+.. _permission-manage-search-engine-config-label:
 
-      -  Grant the ability to reimburse credits to patrons
+Manage search engine configuration (manage\_search\_engine\_config)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Refund payments to patrons (refund)
+This permission gives access to the
+:ref:`search engine configuration <search-engine-configuration>` section.
 
-      -  Grant the ability to refund payments that patrons have already made to 
-         the library
+.. Note::
 
-   -  Remaining permissions for managing fines and fees (remaining\_permissions)
+   This section is only visible when the
+   :ref:`SearchEngine <SearchEngine-label>` system preference is set to
+   'Elasticsearch'.
 
-      -  Grant the ability to manage fines and fees other than the actions
-         described in the other sub-permissions (discounts, payouts, refunds and
-         writeoffs)
+.. _permission-manage-search-filters-label:
 
-   -  Write off fines and fees (writeoff)
+Manage saved search filters (manage\_search\_filters)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grants the ability to write off patron fees
+This permission gives access to the
+:ref:`search filters <search-filter-administration-label>` management section.
 
+.. _permission-manage-search-targets-label:
 
--  Acquisition management (acquisition)
+Manage Z39.50 and SRU server configuration (manage\_search\_targets)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   .. Warning::
+This permission gives access to the
+:ref:`Z39.50/SRU servers <z39.50/sru-servers-label>` management section.
 
-      All the acquisitions sub-permissions give access to the acquisitions home
-      page. That means that staff who have one or more of the following permissions
-      will be able to view the budgets, search and view vendor information, and
-      view invoices.
+.. _permission-manage-sms-providers-label:
 
-   -  Add and delete funds (but can't modify funds) (budget\_add\_del)
+Manage SMS cellular providers (manage\_sms\_providers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grants the ability to :ref:`add funds<add-a-fund-label>` and delete 
-         funds within a budget
+This permission gives access to the
+:ref:`SMS cellular providers <sms-cellular-providers-label>` management section.
 
-      -  Note that the budget\_manage and budget\_modify permissions are
-         required for this one to work correctly
+.. Note::
 
-   -  Manage funds (budget\_manage)
+   This section will only be visible when the
+   :ref:`SMSSendDriver <SMSSendDriver-label>` system preference is set to
+   'Email'.
 
-      -  Grants the ability to access the :ref:`fund administration page <funds-label>`
+.. _permission-manage-smtp-servers-label:
 
-      -  Note that this only gives viewing access to the page, you will need
-         to give your staff budget\_add\_del and budget\_modify if you want
-         them to be able to make changes to the funds
+Manage SMTP servers (manage\_smtp\_servers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage all funds (budget\_manage\_all)
+This permission gives access to the :ref:`SMTP servers <smtp-servers-label>`
+management section.
 
-      -  Grants viewing access to all funds regardless of restrictions on
-         them (owner, user or library restrictions)
+.. _permission-manage-sysprefs-label:
 
-      -  Note that the budget\_manage permission is required
+Manage system preferences (manage\_sysprefs)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Modify funds (can't create lines, but can modify existing ones) (budget\_modify)
+This permission gives access to the
+:ref:`system preferences <global-system-preferences-label>`.
 
-      -  Grants the ability to edit fund information and amounts
+.. _permission-manage-transfers-label:
 
-      -  Note that the budget\_add\_del and budget\_manage permissions are
-         required for this one to work correctly
+Manage library transfer limits and transport cost matrix (manage\_transfers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage contracts (contracts\_manage)
+This permission gives access to the
+:ref:`library transfer limits <library-transfer-limits-label>` and the
+:ref:`transport cost matrix <transport-cost-matrix-label>` management sections.
 
-      -  Grants the ability to add, edit and delete 
-         :ref:`contracts with vendors<vendor-contracts-label>`
+.. _permission_manage-usage-stats-label:
 
-   -  Manage currencies and exchange rates (currencies\_manage)
+Manage usage statistics settings (manage\_usage\_stats)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to access the :ref:`Currencies and exchange rates
-         <currencies-and-exchange-rates-label>` configuration page.
+This permission gives access to the
+:ref:`share your usage statistics <share-your-usage-statistics-label>`
+section.
 
-   -  Delete baskets (delete\_baskets)
+.. _permission-parameters-remaining-permissions-label:
 
-      -  Grants the ability to delete baskets
+Remaining system parameters permissions (parameters\_remaining\_permissions)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The staff member must also have the order\_manage permission to be 
-         able to view the baskets in order to delete them.
+This permission gives access to any remaining sections of the administration
+module not mentioned above.
 
-   -  Delete invoices (delete\_invoices)
+.. _permission-borrowers-label:
 
-      -  Grants the ability to delete invoices
+Add, modify and view patron information (borrowers)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-   -  Manage EDIFACT transmissions (edi\_manage)
+The following permissions are used to give access to functions from the
+:ref:`patrons <patrons-label>` module. Checking the borrowers
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
 
-      -  Grants the ability to access the :ref:`EDI account <edi-accounts-label>`
-         administration page, the :ref:`library EANs <library-eans-label>`
-         administration page and access sent :ref:`EDI messages <edifact-messages-label>`
+.. _permission-delete-borrowers-label:
+
+Delete patrons (delete\_borrowers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`delete patrons <delete-patron-account-label>`.
+
+.. _permission-edit-borrowers-label:
+
+Add, modify and view patron information (edit\_borrowers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives access to the :ref:`patrons <patrons-label>` module to
+search for and view patron files, as well as adding new patrons and editing
+existing patron.
+
+.. _permission-list-borrowers-label:
+
+Search, list and view patrons (list\_borrowers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives access to the :ref:`patrons <patrons-label>` module to
+search for and view patron files.
+
+.. Warning::
+
+   Staff members with this permissions, but without the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` will be
+   able to view patrons, but not add new patrons or edit existing patrons.
+
+.. _permission-view-borrower-infos-from-any-libraries-label:
+
+View patron information from any libraries (view\_borrower\_infos\_from\_any\_libraries)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the right to access patron files from any library.
+
+If a staff member does not have this permission, but has the
+:ref:`edit\_borrowers <permission-edit-borrowers-label>`
+permission, they can only view patrons from their own library or library group.
+
+.. _permission-permissions-label:
+
+Set user permissions (permissions)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This permission grants the ability to
+:ref:`set permissions <setting-patron-permissions-label>` for other staff
+members.
+
+.. Important::
+
+   Staff members with this permission will not be able to set permissions for
+   patrons whose :ref:`category <patron-categories-label>` is of the 'staff'
+   type unless they also have the
+   :ref:`staffaccess permission <permission-staffaccess-label>`.
+
+.. _permission-reserveforothers-label:
+
+Place and modify holds for patrons (reserveforothers)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to
+:ref:`holds <holds-circulation-label>` options. Checking the reserveforothers
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
+
+.. _permission-modify-holds-priority-label:
+
+Modify holds priority (modify\_holds\_priority)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission allows staff members to
+:ref:`alter the holds priority <changing-holds-order-label>` (moving patrons up
+and down the queue).
+
+.. _permission-place-holds-label:
+
+Place holds for patrons (place\_holds)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission allows staff members to
+:ref:`place holds in the staff interface <placing-holds-in-staff-client-label>`.
+
+.. _permission-editcatalogue-label:
+
+Edit catalog (Modify bibliographic/holdings data) (editcatalogue)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to functions from the
+:ref:`cataloging <cataloging-label>` module. Checking the editcatalogue
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
+
+.. _permission-advanced-editor-label:
+
+Use the advanced cataloging editor (advanced\_editor)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to use the
+:ref:`advanced cataloging editor <advanced-editor-cataloging-label>` in the
+:ref:`cataloging <cataloging-label>` module.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>`.
+
+.. _permission-create-shared-macros-label:
+
+Create shared macros (create\_shared\_macros)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`create macros <macros-in-advanced-cataloging-label>` to be used in the
+:ref:`advanced cataloging editor <advanced-editor-cataloging-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`advanced\_editor permission <permission-advanced-editor-label>`.
+
+.. _permission-delete-all-items-label:
+
+Delete all items at once (delete\_all\_items)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to use the 'Delete all items' option found
+under the 'Edit' menu in cataloging, to
+:ref:`delete all of a record's items <deleting-items-label>`.
+
+.. _permission-delete-shared-macros-label:
+
+Delete shared macros (delete\_shared\_macros)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`delete macros <macros-in-advanced-cataloging-label>` from the
+:ref:`advanced cataloging editor <advanced-editor-cataloging-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`advanced\_editor permission <permission-advanced-editor-label>`.
+
+.. _permission-edit-any-item-label:
+
+Edit any item including items that would otherwise be restricted (edit\_any\_item)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to edit items belonging to libraries from
+other :ref:`library groups <library-groups-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`edit\_items permission <permission-edit-items-label>`.
+
+.. _permission-edit-catalogue-label:
+
+Edit catalog (Modify bibliographic/holdings data) (edit\_catalogue)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`add bibliographic records <adding-records-label>` (including importing
+records through z39.50/SRU, and
+:ref:`duplicating records <duplicating-records-label>`),
+:ref:`edit existing bibliographic records <editing-records-label>`,
+:ref:`merge existing bibliographic records <merging-records-label>`, and
+:ref:`delete bibliographic records <deleting-records-label>`.
+
+.. _permission-edit-items-label:
+
+Edit items (edit\_items)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to :ref:`add new items <adding-items-label>`,
+:ref:`edit items <editing-items-label>`, and
+:ref:`delete items <deleting-items-label>`, but not bibliographic records.
+
+This permission also lets the staff member create and use
+:ref:`item templates <item-templates-label>`, but the
+:ref:`manage\_item\_editor\_templates permission <permission-manage-item-editor-templates-label>`
+is required to manage item templates created by other staff members.
+
+.. _permission-edit-items-restricted-label:
+
+Limit item modification to subfields defined in the :ref:`SubfieldsToAllowForRestrictedEditing <SubfieldsToAllowForRestrictedEditing-label>` system preference (edit\_items\_restricted)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission limits the ability to :ref:`edit items <editing-items-label>`
+to subfields specified in the
+:ref:`SubfieldsToAllowForRestrictedEditing <SubfieldsToAllowForRestrictedEditing-label>`
+system preference.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`edit\_items permission <permission-edit-items-label>`.
+
+.. _permission-edit-locked-records-label:
+
+.. Edit locked records (edit\_locked\_records)
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. To fill when documenting bug 31791
+
+.. _permission-fast-cataloging-label:
+
+Fast cataloging (fast\_cataloging)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to catalog new records using the
+:ref:`fast cataloging <fast-add-cataloging-label>` option found on the main
+circulation page and on the main cataloging page.
+
+.. _permission-manage-item-editor-templates-label:
+
+Create, update and delete item editor templates owned by others (manage\_item\_editor\_templates)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to manage
+:ref:`item templates <item-templates-label>` created by other users.
+
+.. Note::
+   
+   Anyone who has the :ref:`edit\_items permission <permission-edit-items-label>` 
+   can create and share item templates, and delete their own templates.
+
+.. _permission-manage-item-groups-label:
+
+Create, update and delete item groups, add or remove items from an item group (manage\_item\_groups)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to create, edit, and delete
+:ref:`item groups <item-groups-label>`.
+
+.. _permission-set-record-source-label:
+
+.. Set record source (set\_record\_source)
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. To fill when documenting bug 31791
+
+.. _permission-updatecharges-label:
+
+Manage patrons fines and fees (updatecharges)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to functions from the
+:ref:`accounting tab <fines-label>` in the patron records. Checking the
+updatecharges permission will give access to all functionalities. Click 'Show
+details' to give specific permissions.
+
+.. _permission-discount-label:
+
+Discount debits for patrons (discount)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to apply discounts to charges.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`.
+
+.. _permission-manual-credit-label:
+
+Add manual credits to a patron account (manual\_credit)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`add manual credits to a patron's account <creating-manual-credits-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`.
+
+.. _permission-manual-invoice-label:
+
+Add manual invoices to a patron account (manual\_invoice)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`create manual invoices in a patron's account <creating-manual-invoices-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`.
+
+.. _permission-payout-label:
+
+Payout credits to patrons (payout)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to reimburse credits to patrons.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`.
+
+.. _permission-refund-label:
+
+Refund payments to patrons (refund)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to refund payments that patrons have already
+made to the library.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`.
+
+.. _permission-remaining-permissions-label:
+
+Remaining permissions for managing fines and fees (remaining\_permissions)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to manage fines and fees other than the
+actions described in the other sub-permissions (discounts, payouts, refunds,
+and writeoffs).
+
+This includes, but is not limited to:
+
+-  the ability to access to the patrons' :ref:`accounting tab <fines-label>`;
+
+-  the ability to :ref:`pay existing charges <pay-and-writeoff-fines-label>`;
+
+-  the ability to :ref:`cancel charges <cancel-charges-label>`;
+
+-  the ability to :ref:`void payments <void-payments-label>`; and
+
+-  the ability to see the patron's transaction history.
+
+.. _permission-writeoff-label:
+
+Write off fines and fees (writeoff)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`write off patron fees <pay-and-writeoff-fines-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`.
+
+.. _permission-acquisition-label:
+
+Acquisition management (acquisition)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to functions from the
+:ref:`acquisitions <acquisitions-label>` module. Checking the acquisition
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
+
+.. Warning::
+
+   All the acquisitions sub-permissions give access to the acquisitions home
+   page. That means that staff who have one or more of the following permissions
+   will be able to view the budgets, search and view vendor information, and
+   view invoices.
+
+.. _permission-budget-add-del-label:
+
+Add and delete funds (but can't modify funds) (budget\_add\_del)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to :ref:`add funds <add-a-fund-label>` and
+delete funds within a budget.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`budget\_manage permission <permission-budget-manage-label>` and
+   the :ref:`budget\_modify permission <permission-budget-modify-label>`.
+
+.. Warning::
+
+   Without the :ref:`period\_manage permission <permission-period-manage-label>`,
+   staff members will only be able to add sub-funds, as they will not be able
+   to access the budgets administration page to add first-level funds.
+
+.. _permission-budget-manage-label:
+
+Manage funds (budget\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to access the
+:ref:`fund administration page <funds-label>`.
+
+Note that this only gives viewing access to the page, you will need
+to give your staff the
+:ref:`budget\_add\_del permission <permission-budget-add-del-label>` and the
+:ref:`budget\_modify permission <permission-budget-modify-label>` if you want
+them to be able to make changes to the funds.
+
+.. _permission-budget-manage-all-label:
+
+Manage all funds (budget\_manage\_all)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants viewing access to all funds regardless of restrictions on
+them (owner, user or library restrictions).
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`budget\_manage permission <permission-budget-manage-label>`.
+
+.. _permission-budget-modify-label:
+
+Modify funds (can't create lines, but can modify existing ones) (budget\_modify)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to edit fund information and amounts.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`budget\_manage permission <permission-budget-manage-label>` and
+   the :ref:`budget\_add\_del permission <permission-budget-add-del-label>`.
+
+.. _permission-contracts-manage-label:
+
+Manage contracts (contracts\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to add, edit and delete 
+:ref:`contracts with vendors<vendor-contracts-label>`.
+
+.. _permission-currencies-manage-label:
+
+Manage currencies and exchange rates (currencies\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to access the
+:ref:`Currencies and exchange rates <currencies-and-exchange-rates-label>`
+configuration page.
+
+.. _permission-delete-baskets-label:
+
+Delete baskets (delete\_baskets)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to delete
+:ref:`baskets <placing-orders-label>`.
+
+.. Important::
+
+   Staff members with this permission also need to have the
+   :ref:`order\_manage permission <permission-order-manage-label>` to be able
+   to view the baskets in order to delete them.
+
+.. _permission-delete-invoices-label:
+
+Delete invoices (delete\_invoices)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to delete :ref:`invoices <invoices-label>`.
+
+.. _permission-edi-manage-label:
+
+Manage EDIFACT transmissions (edi\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to access the
+:ref:`EDI account <edi-accounts-label>` administration page, the
+:ref:`library EANs <library-eans-label>` administration page and access sent
+:ref:`EDI messages <edifact-messages-label>`.
 
     ..
        This sentence was left unfinished, but I'm not sure what other permission
        is needed (CCLR 2022-06-20)
        In order to be able to send orders via EDI, your staff member also needs the 
 
-   -  Edit invoices (edit\_invoices)
+.. _permission-edit-invoices-label:
 
-      -  Grants the ability to edit invoices (modify invoice information such 
-         as the invoice number, billing or shipping date, add adjustments, etc.)
+Edit invoices (edit\_invoices)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The staff member will not be able to receive orders against an invoice 
-         unless they have the order\_receive permission as well
+This permission grants the ability to edit invoices (modify invoice information
+such as the invoice number, billing or shipping date, add adjustments, etc.).
 
-   -  Manage basket groups (group\_manage)
+.. Important::
 
-      -  Grants the ability to :ref:`create, edit, close and delete basket
-         groups <create-a-basket-group-label>`
+   Staff members with this permission will not be able to receive orders
+   against an invoice unless they have the
+   :ref:`order\_receive permission <permission-order-receive-label>` as well.
 
-   -  Merge invoices (merge\_invoices)
+.. _permission-group-manage-label:
 
-      -  Grants the ability to :ref:`merge invoices <merging-invoices-label>`
+Manage basket groups (group\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage baskets and order lines (order\_manage)
+This permission grants the ability to
+:ref:`create, edit, close and delete basket groups <create-a-basket-group-label>`.
 
-      -  Grants the ability to :ref:`place orders <placing-orders-label>`,
-         including creating baskets, adding order lines, closing baskets, etc.
+.. _permission-merge-invoices-label:
 
-   -  Manage all baskets and order lines, regardless of restrictions on them
-      (order\_manage\_all)
+Merge invoices (merge\_invoices)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grants the ability to manage all baskets and orders even if they are
-         restricted to the owner, users or library
+This permission grants the ability to
+:ref:`merge invoices <merging-invoices-label>`.
 
-      -  Note that the order\_manage permission is required
+.. _permission-order-manage-label:
 
-   -  Receive orders and manage shipments (order\_receive)
+Manage baskets and order lines (order\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grants the ability to create invoices, receive items and claim late
-         orders
+This permission grants the ability to :ref:`place orders <placing-orders-label>`,
+including :ref:`creating baskets <create-a-basket-label>`,
+:ref:`adding order lines <add-to-basket-label>`,
+:ref:`edit existing baskets <edit-basket-label>`,
+:ref:`closing baskets <ordering-closing-basket-label>`, etc.
 
-   -  Manage budgets (period\_manage)
+.. Important::
 
-      -  Grants access to the :ref:`budget administration page <budgets-label>`
-         and the ability to create, edit and delete budgets
+   Staff members with this permission will not be able to
+   :ref:`order from a new file <order-from-a-new-file-label>` unless they also
+   have the
+   :ref:`stage\_marc\_import permission <permission-stage-marc-import-label>`.
 
-      -  This permission does not give the ability to edit budget funds.
+   Likewise, staff members will not be able to
+   :ref:`order from titles with highest hold ratios <order-from-titles-with-highest-holds-ratio-label>`
+   unless they also have the
+   :ref:`circulate\_remaining\_permissions permission <permission-circulate-remaining-permissions-label>`.
 
-   -  Manage budget plannings (planning\_manage)
+.. _permission-order-manage-all-label:
 
-      -  Grants the ability to view :ref:`budget planning <budget-planning-label>`
+Manage all baskets and order lines, regardless of restrictions on them (order\_manage\_all)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Note that the budget\_manage and the period\_manage permissions are
-         required for this one to work
+This permission grants the ability to manage all baskets and orders even if
+they are restricted to the owner, users or library.
 
-   -  Reopen closed invoices (reopen\_closed\_invoices)
+.. Important::
 
-      -  Grants the ability to reopen closed invoices
+   Staff members with this permission also need to have the
+   :ref:`order\_manage permission <permission-order-manage-label>`.
 
-   -  Manage vendors (vendors\_manage)
+.. _permission-order-receive-label:
 
-      -  Grants the ability to :ref:`add, edit and delete vendors <vendors-label>`
+Receive orders and manage shipments (order\_receive)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Note that vendors are used in the acquisition and the serials module.
+This permission grants the ability to create :ref:`invoices <invoices-label>`,
+:ref:`receive orders <receiving-orders-label>`, and
+:ref:`claim late orders <claims-and-late-orders-label>`.
 
--  Suggestions management
+.. _permission-period-manage-label:
 
-   -  Manage purchase suggestions (suggestions\_manage)
+Manage budgets (period\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grants the ability to 
-         :ref:`create and manage purchase suggestions  <managing-purchase-suggestions-label>`, 
-         including creating new suggestions and changing the suggestions' 
-         statuses
+This permission grants access to the
+:ref:`budget administration page <budgets-label>` and the ability to create,
+duplicate, edit, and delete budgets.
 
--  Use all tools (tools)
+.. Warning::
 
-   -  Access to the files stored on the server (access\_files)
+   Without the
+   :ref:`budget\_manage permission <permission-budget-manage-label>`,
+   :ref:`budget\_add\_del permission <permission-budget-add-del-label>`, and
+   the :ref:`budget\_modify permission <permission-budget-modify-label>`, staff
+   will not be able to add or edit budget funds.
 
-      -  Access to the :ref:`Upload tool <upload-label>`
+.. _permission-planning-manage-label:
 
-   -  Perform batch extend due dates (batch\_extend\_due\_dates)
+Manage budget plannings (planning\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`Batch extend due dates tool <batch-extend-due-dates-label>`
+This permission grants the ability to access the 
+:ref:`budget planning <budget-planning-label>` page.
 
-   -  Upload patron images in batch or one at a time (batch\_upload\_patron\_images)
+.. Important::
 
-      -  Access to the :ref:`Image upload tool <upload-patron-images-label>`
+   Staff members with this permission also need to have the
+   :ref:`budget\_manage permission <permission-budget-manage-label>`, and the
+   :ref:`period\_manage permission <permission-period-manage-label>`.
 
-   -  Delete old borrowers and anonymize circulation/reading history
-      (deletes borrower reading history) (delete\_anonymize\_patrons)
+.. _permission-reopen-closed-invoices-label:
 
-      -  Access to the :ref:`Anonymize patron tool <patrons-anonymize-bulk-delete-label>`
+Reopen closed invoices (reopen\_closed\_invoices)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Define days when the library is closed (edit\_calendar)
+This permission grants the ability to reopen closed
+:ref:`invoices <invoices-label>`.
 
-      -  Access to the :ref:`Calendar/holidays tool <calendar-label>`
+.. _permission-vendors-manage-label:
 
-   -  Write news for the OPAC and staff interfaces (edit\_news)
+Manage vendors (vendors\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`News tool <news-label>`
+This permission grants the ability to
+:ref:`add, edit, and delete vendors <vendors-label>`.
 
-   -  Set notice/status triggers for overdue items (edit\_notice\_status\_triggers)
+Note that vendors are used in the
+:ref:`acquisition module <acquisitions-label>`, the
+:ref:`serials module <serials-label>`, and the
+:ref:`e-resource management module <erm-label>`.
 
-      -  Access to the :ref:`Overdue notice status/triggers
-         tool <overdue-notice/status-triggers-label>`
+.. _permission-suggestions-label:
 
-   -  Define notices (edit\_notices)
+Suggestions management (suggestions)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-      -  Access to the :ref:`Notices and slips tool <notices-and-slips-label>`
+The following permissions are used to give access to
+:ref:`purchase suggestion management <managing-purchase-suggestions-label>`
+functions of the :ref:`acquisitions <acquisitions-label>` module. There is
+currently only one sub-permission. Checking either suggestions or
+:ref:`suggestion\_manage <permission-suggestions-manage-label>` will have the
+same effect.
 
-   -  Perform batch modification of patrons (edit\_patrons)
+.. _permission-suggestions-manage-label:
 
-      -  Access to the :ref:`Batch patron modification tool <batch-patron-modification-label>`
+Manage purchase suggestions (suggestions\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Edit quotes for the quote-of-the-day feature (edit\_quotes)
+This permission grants the ability to
+:ref:`create and manage purchase suggestions <managing-purchase-suggestions-label>`, 
+including creating new suggestions and changing the suggestions' statuses.
 
-      -  Access to the :ref:`Quote of the Day (QOTD) Editor <quote-of-the-day-(qotd)-editor-label>`
+.. _permission-tools-label:
 
-   -  Export bibliographic and holdings data (export\_catalog)
+Use all tools (tools)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-      -  Access to the :ref:`Export data tool <export-data-(marc-and-authorities)-label>`
+The following permissions are used to give access to functions from the
+:ref:`tools <tools-label>` module, including some
+:ref:`cataloguing tools <cataloging-label>`. Checking the tools permission will
+give access to all tools. Click 'Show details' to give access to specific tools.
 
-   -  Import patron data (import\_patrons)
+.. _permission-access-files-label:
 
-      -  Access to the :ref:`Import patrons tool <patron-import-label>`
+Access to the files stored on the server (access\_files)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Perform inventory of your catalog (inventory)
+This permission gives access to the :ref:`access files tool <access-files-label>`
+to access files stored on the server.
 
-      -  Access to the :ref:`Inventory tool <inventory-tool-label>`
+.. _permission-batch-extend-due-dates-label:
 
-   -  Perform batch deletion of items (items\_batchdel)
+Perform batch extend due dates (batch\_extend\_due\_dates)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`Batch item deletion tool <batch-item-deletion-label>`
+This permission gives access to the
+:ref:`batch extend due dates tool <batch-extend-due-dates-label>`.
 
-   -  Perform batch modification of items (items\_batchmod)
+.. _permission-batch-upload-patron-images-label:
 
-      -  Access to the :ref:`Batch item modification tool <batch-item-modification-label>`
+Upload patron images in batch or one at a time (batch\_upload\_patron\_images)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Limit batch item modification to subfields defined in the
-      SubfieldsToAllowForRestrictedBatchmod preference (items\_batchmod\_restricted)
+This permission gives access to the
+:ref:`patron image upload tool <upload-patron-images-label>`.
 
-      -  Restricts the :ref:`batch item modification <batch-item-modification-label>` tool
-         to modify only the subfields defined in the
-         :ref:`SubfieldsToAllowForRestrictedBatchmod <SubfieldsToAllowForRestrictedBatchmod-label>` preference
+.. _permission-delete-anonymize-patrons-label:
 
-      -  Please note that items\_batchmod permission is still required
+Delete old borrowers and anonymize circulation history (deletes borrower checkout history) (delete\_anonymize\_patrons)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Create printable labels and barcodes from catalog and patron data
-      (label\_creator)
+This permission gives access to the
+:ref:`batch patron deletion and anonymization tool <patrons-anonymize-bulk-delete-label>`.
 
-      -  Access to the :ref:`Patron card creator <patron-card-creator-label>`,
-         the :ref:`Label creator <label-creator-label>` and the
-         :ref:`Quick label creator <quick-spine-label-creator-label>` tools
+.. _permission-edit-additional-contents-label:
 
-   -  Manage CSV export profiles (manage\_csv\_profiles)
+Write additional contents for the OPAC and staff interfaces (news and HTML customizations) (edit\_additional\_contents)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`CSV profiles tool <csv-profiles-label>`
+This permission gives access to the :ref:`news tool <news-label>`, the
+:ref:`HTML customizations tool <html-customizations-label>`, and the
+:ref:`pages tool <additional-content-pages-label>`.
 
-   -  Add, edit and delete patron lists and their contents (manage\_patron\_lists)
+.. _permission-edit-calendar-label:
 
-      -  Access to the :ref:`Patron lists tool <patron-lists-label>`
+Define days when the library is closed (edit\_calendar)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage staged MARC records, including completing and reversing imports
-      (manage\_staged\_marc)
+This permission gives access to the :ref:`calendar tool <calendar-label>`.
 
-      -  Access to the :ref:`Manage staged MARC records tool <staged-marc-record-management-label>`
+.. _permission-edit-notice-status-triggers-label:
 
-   -  Manage MARC modification templates (marc\_modification\_templates)
+Set notice/status triggers for overdue items (edit\_notice\_status\_triggers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`MARC modification templates tool <marc-modification-templates-label>`
+This permission gives access to the
+:ref:`overdue notice/status triggers tool <overdue-notice/status-triggers-label>`.
 
-   -  Moderate patron comments (moderate\_comments)
+.. _permission-edit-notices-label:
 
-      -  Access to the :ref:`Comments tool <comments-label>`
+Define notices (edit\_notices)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Moderate patron tags (moderate\_tags)
+This permission gives access to the
+:ref:`notices and slips tool <notices-and-slips-label>`.
 
-      -  Access to the :ref:`Tags tool <tag-moderation-label>`
+.. _permission-edit-patrons-label:
 
-   -  Perform batch deletion of records (bibliographic or authority)
-      (records\_batchdel)
+Perform batch modification of patrons (edit\_patrons)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`Batch record deletion tool <batch-record-deletion-label>`
+This permission gives access to the
+:ref:`batch patron modification tool <batch-patron-modification-label>`.
 
-   -  Perform batch modification of records (bibliographic or authorities)
-      (records\_batchmod)
+.. _permission-edit-quotes-label:
 
-      -  Access to the :ref:`Batch record modification tool <batch-record-modification-label>`
+Edit quotes for the quote-of-the-day feature (edit\_quotes)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage rotating collections (rotating\_collections)
+This permission gives access to the
+:ref:`quote editor <quote-of-the-day-(qotd)-editor-label>` for the 'Quote of
+the day' feature.
 
-      -  Access to the :ref:`Rotating collections tool <rotating-collections-label>`
+.. _permission-export-catalog-label:
 
-   -  Schedule tasks to run (schedule\_tasks)
+Export bibliographic and holdings data (export\_catalog)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`Task scheduler tool <task-scheduler-label>`
+This permission gives access to the
+:ref:`export catalog data tool <export-data-(marc-and-authorities)-label>` from
+the :ref:`cataloging module <cataloging-label>`
 
-   -  Stage MARC records into the reservoir (stage\_marc\_import)
+.. Important::
 
-      -  Access to the :ref:`Stage MARC records tool <stage-marc-records-for-import-label>`
+   Staff members with this permission also need to have at least one of the
+   :ref:`editcatalogue sub-permissions <permission-editcatalogue-label>`.
 
-   -  Upload any file (upload\_general\_files)
+.. _permission-import-patrons-label:
 
-      -  Access to upload files via the :ref:`Upload tool <upload-label>`
+Import patron data (import\_patrons)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Upload local cover images (upload\_local\_cover\_images)
+This permission gives access to the
+:ref:`import patrons tool <patron-import-label>`.
 
-      -  Access to the :ref:`Upload local cover image
-         tool <adding-cover-images-label>` as well as permission to add and
-         delete local cover images from the record detail page
+.. _permission-inventory-label:
 
-   -  Manage uploaded files (upload\_manage)
+Perform inventory of your catalog (inventory)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to uploaded files via the :ref:`Upload tool <upload-label>`
+This permission gives access to the :ref:`inventory tool <inventory-tool-label>`
+from the :ref:`cataloging module <cataloging-label>`.
 
-      -  Note that the upload\_general\_files permission is required for this
-         permission to work
+.. _permission-items-batchdel-label:
 
-   -  Browse the system logs (view\_system\_logs)
+Perform batch deletion of items (items\_batchdel)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Access to the :ref:`Log viewer tool <log-viewer-label>`
+This permission gives access to the
+:ref:`batch item deletion tool <batch-item-deletion-label>` from the
+:ref:`cataloging module <cataloging-label>`.
 
--  Edit authorities (editauthorities)
+.. _permission-items-batchmod-label:
 
-   -  Grants the ability to create, edit and delete authority records
+Perform batch modification of items (items\_batchmod)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Note that it is possible to search authority records with only the
-      catalogue permission
+This permission gives access to the
+:ref:`batch item modification tool <batch-item-modification-label>` and the
+:ref:`item modifications by age tool <automatic-item-modifications-by-age-label>`
+from the :ref:`cataloging module <cataloging-label>`.
 
--  Manage serial subscriptions (serials)
+.. _permission-items-batchmod-restricted-label:
 
-   -  Check the expiration of a serial (check\_expiration)
+Limit batch item modification to subfields defined in the :ref:`SubfieldsToAllowForRestrictedBatchmod <SubfieldsToAllowForRestrictedBatchmod-label>` preference (items\_batchmod\_restricted)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Gives ability to check the :ref:`expiration date of serials
-      <check-serial-expiration-label>`
+This permission restricts the
+:ref:`batch item modification <batch-item-modification-label>` tool to modify
+only the subfields defined in the
+:ref:`SubfieldsToAllowForRestrictedBatchmod <SubfieldsToAllowForRestrictedBatchmod-label>`
+system preference.
 
-   -  Claim missing serials (claim\_serials)
+.. Important::
 
-      -  Gives the ability to :ref:`claim missing issues <claim-late-serials-label>`
+   Staff members with this permission also need to have the
+   :ref:`items\_batchmod permission <permission-items-batchmod-label>`.
 
-   -  Create a new subscription (create\_subscription)
+.. _permission-label-creator-label:
 
-      -  Gives the ability to :ref:`add new subscriptions <add-a-subscription-label>`
+Create printable labels and barcodes from catalog and patron data (label\_creator)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Delete an existing subscription (delete\_subscription)
+This permission gives access to the
+:ref:`patron card creator tool <patron-card-creator-label>`, as well as the
+:ref:`label creator <label-creator-label>`, the
+:ref:`barcode image generator tool <barcode-generator-label>`, and the
+:ref:`quick spine label creator tool <quick-spine-label-creator-label>` from
+the :ref:`cataloging module <cataloging-label>`.
 
-      -  Gives the ability to delete serial subscriptions
+.. _permission-manage-csv-profiles-label:
 
-   -  Edit an existing subscription (edit\_subscription)
+Manage CSV export profiles (manage\_csv\_profiles)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Gives the ability to :ref:`edit existing serial subscriptions
-         <edit-subscription-label>`
+This permission gives access to the
+:ref:`CSV profiles tool <csv-profiles-label>`.
 
-      -  This permission does not include the ability to delete or create a
-         subscription
+.. _permission-manage-patron-lists-label:
 
-   -  Serials receiving (receive\_serials)
+Add, edit and delete patron lists and their contents (manage\_patron\_lists)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Gives the ability to :ref:`receive issues <receive-issues-label>` of
-         existing subscriptions
+This permission gives access to the
+:ref:`patron lists tool <patron-lists-label>`.
 
-   -  Renew a subscription (renew\_subscription)
+.. Important::
 
-      -  Gives the ability to :ref:`renew serial subscriptions <renewing-serials-label>`
+   Staff members with this permission also need to have the
+   :ref:`list\_borrowers permission <permission-list-borrowers-label>` (and
+   optionally the
+   :ref:`view\_borrower\_infos\_from\_any\_libraries permission <permission-view-borrower-infos-from-any-libraries-label>`),
+   otherwise, they will only be able to create lists and view existing lists,
+   but not add patrons to the lists.
 
-   -  Routing (routing)
+.. _permission-manage-staged-marc-label:
 
-      -  Gives the ability to manage :ref:`routing lists <create-a-routing-list-label>`
+Manage staged MARC records, including completing and reversing imports (manage\_staged\_marc)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Manage subscriptions from any branch (superserials)
+This permission gives access to the
+:ref:`manage staged MARC records tool <staged-marc-record-management-label>`
+from the :ref:`cataloging module <cataloging-label>`.
 
-      -  This permission is only useful if the :ref:`IndependentBranches <IndependentBranches-label>`
-         system preference is used
+.. Important::
 
--  Allow access to the reports module (reports)
+   Unless staff members with this permission also have the
+   :ref:`stage\_marc\_import permission <permission-stage-marc-import-label>`,
+   they will only be able to manage records that have already been staged by
+   someone else. This depends on your workflows.
 
-   -  Reports found on the :ref:`Circulation page <circulation-reports-label>`
-      are not controlled by this permission; this only controls access to the
-      :ref:`Reports module <reports-label>`
+.. _permission-marc-modification-templates-label:
 
-   -  Reports in the :ref:`Statistics wizard <statistics-reports-label>` section
-      and the other reports on the main reports page can be run with any one
-      of the following permissions. They only affect the SQL reports.
+Manage MARC modification templates (marc\_modification\_templates)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Create SQL reports (create\_reports)
+This permission gives access to the
+:ref:`MARC modification templates tool <marc-modification-templates-label>`
+from the :ref:`cataloging module <cataloging-label>`.
 
-      -  The ability to create :ref:`guided reports <guided-report-wizard-label>`
-         or :ref:`SQL reports <report-from-sql-label>`, but not run saved ones
+.. _permission-moderate-comments-label:
 
-   -  Delete SQL reports (delete\_reports)
+Moderate patron comments (moderate\_comments)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to delete saved :ref:`SQL reports <report-from-sql-label>`
+This permission gives access to the :ref:`comments tool <comments-label>`.
 
-      -  Note that you need execute\_reports in order to be able to delete them
+.. _permission-moderate-tags-label:
 
-   -  Execute SQL reports (execute\_reports)
+Moderate patron tags (moderate\_tags)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to :ref:`run custom SQL reports <running-custom-reports-label>`,
-         but not create or edit them
+This permission gives access to the :ref:`tags tool <tag-moderation-label>`.
 
--  Allow staff members to modify permissions for other staff members (staffaccess)
+.. _permission-records-batchdel-label:
 
-   -  This permission requires the borrowers permission above
+Perform batch deletion of records (bibliographic or authority) (records\_batchdel)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Course reserves (coursereserves)
+This permission gives access to the
+:ref:`batch record deletion tool <batch-record-deletion-label>` from the
+:ref:`cataloging module <cataloging-label>`.
 
-   -  Allow access to the :ref:`course reserves module <course-reserves-label>`
+.. _permission-records-batchmod-label:
 
-   -  Note that if the :ref:`UseCourseReserves <UseCourseReserves-label>` system preference is not enabled,
-      these permissions will not have any effect
+Perform batch modification of records (bibliographic or authorities) (records\_batchmod)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Add course reserves (add\_reserves)
+This permission gives access to the
+:ref:`batch record modification tool <batch-record-modification-label>` from
+the :ref:`cataloging module <cataloging-label>`.
 
-      -  Grants the ability to :ref:`add items to existing courses
-         <adding-reserve-materials-label>`
+.. _permission-rotating-collections-label:
 
-   -  Remove course reserves (delete\_reserves)
+Manage rotating collections (rotating\_collections)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Grant the ability to remove items from existing courses
+This permission gives access to the
+:ref:`rotating collections tool <rotating-collections-label>`.
 
-   -  Add, edit and delete courses (manage\_courses)
+.. _permission-schedule-tasks-label:
 
-      -  Grants the ability to :ref:`create, edit and delete courses
-         <adding-courses-label>`, but not manage the items
+Schedule tasks to run (schedule\_tasks)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Koha plugins (plugins)
+This permission gives access to the
+:ref:`task scheduler tool <task-scheduler-label>`.
 
-   -  Configure plugins (configure)
+.. _permission-stage-marc-import-label:
 
-      -  Gives the ability to run the 'configure' section of a plugin if it has
-         one
+Stage MARC records into the reservoir (stage\_marc\_import)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Note that the staff member needs either the report permission or the
-         tool permission (below) in order to be able to access the plugins
+This permission gives access to the
+:ref:`stage MARC records tool <stage-marc-records-for-import-label>` from the
+:ref:`cataloging module <cataloging-label>`.
 
-   -  Manage plugins (manage)
+.. Important::
 
-      -  The ability to install or uninstall plugins
+   Unless staff members with this permission also have the
+   :ref:`manage\_staged\_marc permission <permission-manage-staged-marc-label>`,
+   they will only be able to stage records but not import them into the catalog.
+   This depends on your workflows.
 
-      -  Note that the staff member needs either the report permission or the
-         tool permission (below) in order to be able to access the plugins
+.. _permission-upload-general-files-label:
 
-   -  Use report plugins (report)
+Upload any file (upload\_general\_files)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  The ability to use report plugins
+This permission gives access to the :ref:`upload tool <upload-label>` to upload
+files.
 
-   -  Use tool plugins (tool)
+.. _permission-upload-local-cover-images-label:
 
-      -  The ability to use tool plugins
+Upload local cover images (upload\_local\_cover\_images)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Lists (lists)
+This permission gives access to the
+:ref:`upload local cover image tool <adding-batch-cover-images-label>` from the
+:ref:`cataloging module <cataloging-label>` to upload a batch of cover images,
+as well as the ability to
+:ref:`add local cover images from the record detail page <adding-single-cover-images-label>`
+and :ref:`delete local cover images <delete-local-cover-image-label>`.
 
-   .. Important::
+.. Note::
 
-      All staff members have permission to create, modify and delete their own
-      lists. These permissions are only necessary if you'd like to give
-      a staff member permission to edit or delete public lists that they
-      have not created.
+   In order to :ref:`add cover images to items <adding-cover-images-for-items-label>`,
+   staff members will also need the
+   :ref:`edit\_items permission <permission-edit-items-label>`.
 
-   -  Delete public lists (delete\_public\_lists)
+.. _permission-upload-manage-label:
 
-      -  The ability to delete public lists created by someone else
+Manage uploaded files (upload\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Edit public lists contents (edit\_public\_list\_contents)
+This permission gives access to files uploaded via the
+:ref:`upload tool <upload-label>`.
 
-      -  The ability to change the contents of public lists that have the
-         "Permitted staff only" permission.
+.. Important::
 
-   -  Edit public lists (edit\_public\_lists)
+   Staff members with this permission also need to have the
+   :ref:`upload\_general\_files <permission-upload-general-files-label>` to
+   access the :ref:`upload tool <upload-label>`.
 
-      -  The ability to edit the name, settings, and permissions of a public
-         list owned by someone else.
+.. _permission-view-system-logs-label:
 
-      -  This does not give the staff member permission to change the contents
-         of the list, unless the list permissions allow them to.
+Browse the system logs (view\_system\_logs)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Patron clubs (clubs)
+This permission gives access to the :ref:`log viewer tool <log-viewer-label>`,
+as well as the 'Modification log' tabs (in the
+:ref:`patron's account <modification-log-label>`, for example, or in the record
+details page).
 
-   -  Create and edit clubs (edit\_clubs)
+.. _permission-editauthorities-label:
 
-      -  Create and edit patron clubs using the :ref:`Patron clubs tool <patron-clubs-label>`
+Edit authorities (editauthorities)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-   -  Create and edit club templates (edit\_templates)
+This permission grants the ability to create, edit, merge, and delete
+:ref:`authority records <authorities-label>`.
 
-      -  Create and edit club templates using the :ref:`Patron clubs tool <patron-clubs-label>`
+.. Note::
 
-   -  Enroll patrons in clubs (enroll)
+   Staff with the :ref:`catalogue permission <permission-catalogue-label>` will
+   be able to :ref:`search authorities <earching-authorities-label>`.
 
-      -  Enroll patrons from the patron file
 
-      -  The borrowers permissions is required in order to enroll patrons in
-         clubs
+.. _permission-serials-label:
 
--  Create and modify interlibrary loan requests (ill)
+Manage serial subscriptions (serials)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-   -  Gives access to the :ref:`Interlibrary loan (ILL) module <ill-requests-label>`
+The following permissions are used to give access to functions from the
+:ref:`serials <serials-label>` module. Checking the serials
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
 
--  Self check modules (self\_check)
+.. Note::
 
-   -  Log into the self check-in module (self\_checkin\_module)
+   Staff who have one or more of the following sub-permissions
+   will be able to search for and view serial subscriptions, and
+   :ref:`manage serial numbering patterns <manage-serial-numbering-patterns-label>`.
 
-      **Note**
+.. Important::
 
-      This permission prevents the patron from using any other OPAC
-      functionality
+   The serials permission is required to
+   :ref:`manage serial frequencies <manage-serial-frequencies-label>`.
 
--  Perform self checkout at the OPAC (self\_checkout\_module)
+.. Note::
 
-      **Note**
+   Some staff may also need acquisitions permissions, such as the
+   :ref:`vendors\_manage permission <permission-vendors-manage-label>` since
+   vendors for serials are managed in the acquisitions module.
 
-      This permission should be used for the patron matching the
-      :ref:`AutoSelfCheckID <autoselfcheck-preferences-label>`
-      system preference
+.. _permission-check-expiration-label:
 
--  Manage :ref:`stockrotation <stock-rotation-label>` operations (stockrotation)
+Check the expiration of a serial (check\_expiration)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Add and remove items from rotas (manage_rota_items)
+This permission gives the ability to
+:ref:`check the expiration date of serials <check-serial-expiration-label>`.
 
-      -  Staff with only this permission will be able to manage the items in the
-         rotas, but not the rotas themselves
+.. _permission-claim-serials-label:
 
-   -  Create, edit and delete rotas (manage_rotas)
+Claim missing serials (claim\_serials)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Staff with only this permission will be able to manage the rotas, but not
-         the actual items
+This permission gives the ability to
+:ref:`claim missing issues <claim-late-serials-label>`.
 
--  Cash management (cash_management)
+.. _permission-create-subscription-label:
 
-   -  Add, edit and archive cash registers (manage_cash_registers)
+Create a new subscription (create\_subscription)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Staff with this permissions will be able to manage the :ref:`cash
-         registers in the administration module <cashregisters-label>`
+This permission gives the ability to
+:ref:`add new subscriptions <add-a-subscription-label>`.
 
-   -  Access the point of sale page and take payments (takepayment)
+.. _permission-delete-subscription-label:
 
-      -  Grants access to the point of sale module
+Delete an existing subscription (delete\_subscription)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Recalls (recalls)
+This permission gives the ability to delete serial subscriptions.
 
-   -  Manage recalls for patrons (manage_recalls)
+.. _permission-edit-subscription-label:
 
-      -  Grants access to the recall management page
+Edit an existing subscription (edit\_subscription)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Manage the electronic resources module (erm)
+This permission gives the ability to
+:ref:`edit existing serial subscriptions <edit-subscription-label>`.
 
-   -  This permission serves two purposes
+.. _permission-receive-serials-label:
 
-      -  Gives library staff access to ERM records (Agreements, Licenses, eHoldings etc.)
+Serials receiving (receive\_serials)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Library staff MUST have this permission in order to be attached as Agreement and 
-         License Users on Agreement and License records
+This permission gives the ability to :ref:`receive issues <receive-issues-label>`
+of existing subscriptions.
 
--  Allow staff to change logged in library (loggedinlibrary)
+.. _permission-renew-subscription-label:
 
-   -  The ability to change the library when
-      :ref:`logging into the staff interface <login-staff-label>`.
+Renew a subscription (renew\_subscription)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  The ability to :ref:`set the library <set-library-label>` in the staff
-      interface.
+This permission gives the ability to
+:ref:`renew serial subscriptions <renewing-serials-label>`.
 
-   .. Note::
+.. _permission-routing-label:
 
-      Staff members who do not have this permission will only be able to log
-      into their home library.
+Routing (routing)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to manage
+:ref:`routing lists <create-a-routing-list-label>`.
+
+.. _permission-superserials-label:
+
+Manage subscriptions from any branch (superserials)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission is only useful if the :ref:`IndependentBranches <IndependentBranches-label>`
+system preference is used.
+
+.. _permission-reports-label:
+
+Allow access to the reports module (reports)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to functions from the
+:ref:`reports <reports-label>` module. Checking the reports
+permission will give access to all functionalities. Click 'Show details' to give
+specific permissions.
+
+.. Note::
+
+   Staff who have one or more of the following sub-permissions
+   will be able to run reports in the
+   :ref:`statistics wizard <statistics-reports-label>` section, as well as the
+   other reports on the main reports page.
+
+.. Important::
+
+   Reports found on the :ref:`Circulation page <circulation-reports-label>`
+   are not controlled by this permission.
+
+.. _permission-create-reports-label:
+
+Create SQL reports (create\_reports)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to create
+:ref:`guided reports <guided-report-wizard-label>` or
+:ref:`SQL reports <report-from-sql-label>`.
+
+.. Important::
+
+   Staff who need to run reports already created need the
+   :ref:`execute\_reports permission <permission-execute-reports-label>`.
+
+.. _permission-delete-reports-label:
+
+Delete SQL reports (delete\_reports)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to delete saved
+:ref:`SQL reports <report-from-sql-label>`.
+
+.. Important::
+
+   Staff with this permission also need the
+   :ref:`execute\_reports permission <permission-execute-reports-label>`.
+
+.. _permission-execute-reports-label:
+
+Execute SQL reports (execute\_reports)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`run custom SQL reports <running-custom-reports-label>`, but not create or
+edit them.
+
+.. _permission-staffaccess-label:
+
+Allow staff members to modify permissions, usernames, and passwords for other staff members (staffaccess)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This permission gives the ability to modify
+:ref:`permissions <setting-patron-permissions-label>`,
+:ref:`passwords, and usernames <patron-password-label>` of patrons who are
+staff members (patrons whose :ref:`category <patron-categories-label>` is of
+the 'staff' type).
+
+.. Important::
+
+   Staff with this permission also need the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` and the
+   :ref:`permissions permission <permission-permissions-label>`.
+
+.. _permission-coursereserves-label:
+
+Course reserves (coursereserves)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to functions from the
+:ref:`course reserves module <course-reserves-label>`. Checking the
+coursereserves permission will give access to all functionalities. Click 'Show
+details' to give specific permissions.
+
+.. Note::
+
+   If the :ref:`UseCourseReserves <usecoursereserves-label>` system preference
+   is not enabled, these permissions will not have any effect.
+
+.. _permission-add-reserves-label:
+
+Add course reserves (add\_reserves)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`add items to existing courses <adding-reserve-materials-label>`.
+
+.. _permission-delete-reserves-label:
+
+Remove course reserves (delete\_reserves)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to remove items from existing courses.
+
+.. _permission-manage-courses-label:
+
+Add, edit and delete courses (manage\_courses)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`create, edit and delete courses <adding-courses-label>`.
+
+.. _permission-plugins-label:
+
+Koha plugins (plugins)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to
+:ref:`plugins <plugin-administration-label>`. Checking the plugins permission
+will give access to all functionalities. Click 'Show details' to give specific
+permissions.
+
+.. _permission-admin-label:
+
+.. Use administrative plugins (admin)
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. To fill when documenting bug 36206
+
+.. _permission-configure-label:
+
+Configure plugins (configure)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to run the 'configure' section of a plugin,
+if it has one.
+
+.. Note::
+
+   Staff with this permission also need either the
+   :ref:`report permission <permission-report-label>` or the
+   :ref:`tool permission <permission-tool-label>` in order to be able to access
+   the plugins.
+
+.. _permission-manage-label:
+
+Manage plugins (manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`install or uninstall plugins <manage-plugins-label>`.
+
+.. Note::
+
+   Staff with this permission also need either the
+   :ref:`report permission <permission-report-label>` or the
+   :ref:`tool permission <permission-tool-label>` in order to be able to access
+   the plugins.
+
+.. _permission-report-label:
+
+Use report plugins (report)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to use
+:ref:`report plugins <report-plugins-label>`.
+
+.. _permission-tool-label:
+
+Use tool plugins (tool)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to use
+:ref:`tool plugins <tool-plugins-label>`.
+
+.. _permission-lists-label:
+
+Lists (lists)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to public
+:ref:`list <lists-label>` management. Checking the lists permission
+will give access to all functionalities. Click 'Show details' to give specific
+permissions.
+
+.. Important::
+
+   All staff members have permission to create, modify and delete their own
+   lists. These permissions are only necessary if you'd like to give
+   a staff member permission to edit or delete public lists that they
+   have not created.
+
+.. _permission-delete-public-lists-label:
+
+Delete public lists (delete\_public\_lists)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to delete public lists created by someone
+else.
+
+.. _permission-edit-public-lists-contents-label:
+
+Edit public lists contents (edit\_public\_list\_contents)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to change the contents of public lists that
+have the "Permitted staff only" permission.
+
+.. _permission-edit-public-lists-label:
+
+Edit public lists (edit\_public\_lists)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to edit the name, settings, and permissions
+of a public list owned by someone else.
+
+.. Note::
+
+   This does not give the staff member permission to change the contents
+   of the list, unless the list permissions allow them to.
+
+.. _permission-clubs-label:
+
+Patron clubs (clubs)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to the
+:ref:`patron clubs <patron-clubs-label>` functionalities. Checking the clubs
+permission will give access to all functionalities. Click 'Show details' to
+give specific permissions.
+
+.. _permission-edit-clubs-label:
+
+Create and edit clubs (edit\_clubs)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`create and edit patron clubs <new-club-label>` based on existing club
+templates using the :ref:`patron clubs tool <patron-clubs-label>`.
+
+.. _permission-edit-templates-label:
+
+Create and edit club templates (edit\_templates)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`create and edit club templates <new-club-template-label>` using the
+:ref:`patron clubs tool <patron-clubs-label>`.
+
+.. _permission-enroll-label:
+
+Enroll patrons in clubs (enroll)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`enroll patrons <enroll-club-staff-label>` from the patron record in the
+staff interface.
+
+.. Note::
+
+   Staff with this permission also need either the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` or the
+   larger :ref:`borrowers permission <permission-borrowers-label>` in order to
+   be able to access the patron records to enroll them in clubs.
+
+.. _permission-ill-label:
+
+Create and modify interlibrary loan requests (ill)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This permission gives access to the
+:ref:`interlibrary loan (ILL) module <ill-requests-label>`.
+
+.. _permission-self-check-label:
+
+Self check modules (self\_check)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to enable the
+:ref:`self checkout <self-checkout-label>` and the
+:ref:`self checkin <self-checkin-label>` modules. Checking the self\_check
+permission will give access to all functionalities. Click 'Show details' to
+give specific permissions.
+
+.. Important::
+
+   These permissions should be given to a dedicated self check patron, not a
+   regular staff patron.
+
+.. _permission-self-checkin-module-label:
+
+Log into the self check-in module (self\_checkin\_module)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission is used to enable the :ref:`self checkin <self-checkin-label>`
+module. Give it only to a dedicated self check patron created for this purpose.
+
+.. Important::
+
+   This permission prevents the patron from using any other OPAC functionality.
+
+.. _permission-self-checkout-module-label:
+
+Perform self checkout at the OPAC (self\_checkout\_module)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission is used to enable the :ref:`self checkout <self-checkout-label>`
+module. Give it only to a dedicated self check patron created for this purpose.
+
+.. Note::
+
+   This permission should be used for the patron matching the
+   :ref:`AutoSelfCheckID <autoselfcheck-preferences-label>` system preference.
+
+.. _permission-stockrotation-label:
+
+Manage stockrotation operations (stockrotation)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to
+:ref:`stockrotation <stock-rotation-label>` management. Checking the
+stockrotation permission will give access to all functionalities. Click 'Show
+details' to give specific permissions.
+
+.. _permission-manage-rota-items-label:
+
+Add and remove items from rotas (manage\_rota\_items)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`manage the items in the rotas <stock-rotation-add-items-label>`.
+
+.. _permission-manage-rotas-label:
+
+Create, edit and delete rotas (manage\_rotas)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`manage rotas <stock-rotation-new-rota-label>`.
+
+.. _permission-cash-management-label:
+
+Cash management (cash\_management)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to the
+:ref:`point of sale <point-of-sale-label>` module and the
+:ref:`cash registers functionalities <cash-management-registers-label>`.
+Checking the cash\_management permission will give access to all
+functionalities. Click 'Show details' to give specific permissions.
+
+.. _permission-anonymous-refund-label:
+
+Perform anonymous refund actions (anonymous\_refund)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to refund payments done through the point of
+sale from the
+:ref:`cash register transaction history <cash-management-register-details-label>`.
+
+.. _permission-cashup-label:
+
+Perform cash register cashup action (cashup)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to record
+:ref:`cash register cashups <cash-management-register-cashup-label>`.
+
+.. _permission-takepayment-label:
+
+Access the point of sale page and take payments (takepayment)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives access to the :ref:`point of sale <point-of-sale-label>`
+module.
+
+.. _permission-recalls-label:
+
+Recalls (recalls)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The following permissions are used to give access to the
+:ref:`recalls <recalls-label>` functionalities. Checking the recalls permission
+will give access to all functionalities. Click 'Show details' to give specific
+permissions.
+
+.. _permission-manage-recalls-label:
+
+Manage recalls for patrons (manage\_recalls)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives access to the
+:ref:`recall management page <recalls-manage-label>`.
+
+.. _permission-erm-label:
+
+Manage the electronic resources module (erm)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This permission gives access to the
+:ref:`e-resource management module <erm-label>`.
+
+.. Important::
+
+   Staff members must have this permission in order to be attached as agreement
+   and license users in agreement and license records.
+
+.. _permission-loggedinlibrary-label:
+
+Allow staff to change logged in library (loggedinlibrary)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This permission gives the ability to change the library when
+:ref:`logging into the staff interface <login-staff-label>`.
+
+This permission also gives the ability to
+:ref:`set the library <set-library-label>` in the staff interface.
+
+.. Note::
+
+   Staff members who do not have this permission will only be able to log
+   into their home library.
+
+.. _permission-preservation-label:
+
+Manage the preservation module (preservation)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This permission gives access to the
+:ref:`preservation module <preservation-label>`.
+
+.. Admonition:: Version
+
+   This permission was introduced in version 23.11 of Koha.
 
 .. _patron-information-label:
 
@@ -1972,6 +3082,12 @@ Using the 'Add manual restriction' link you can add a restriction to
 the patron record from here. This can be used for any type of restriction
 you need to put manually on a patron record.
 
+.. Note::
+
+   Only staff with the :ref:`manage\_restrictions <permission-manage-restrictions-label>`
+   permission (or :ref:`superlibrarian <permission-superlibrarian-label>`) will
+   be able to add manual restrictions or remove existing restrictions.
+
 |addrestriction|
 
 -  Type: if the :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>`
@@ -2026,6 +3142,12 @@ a message will appear in red when going to the checkout page.
 
 |patronrestrictions-checkout|
 
+.. Note::
+
+   Only staff with the :ref:`force\_checkout <permission-force-checkout-label>`
+   permission (or :ref:`superlibrarian <permission-superlibrarian-label>`) will
+   be able to temporarily override a restriction in order to check out anyway.
+
 Restrictions may also prevent renewing items if the :ref:`RestrictionBlockRenewing <RestrictionBlockRenewing-label>`
 system preference is set to 'block'.
 
@@ -2076,6 +3198,16 @@ and the second number is the number of clubs the patron is not enrolled in.
 
 Accounting
 ~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Staff members must have the
+   :ref:`updatecharges permission <permission-updatecharges-label>` or at least
+   have the :ref:`remaining\_permissions permission <>`
+   under :ref:`updatecharges <permission-updatecharges-label>` 
+   (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to have access to this tab.
 
 The patron's complete accounting history will appear on the Accounting tab.
 The Accounting tab will show all types of charges and credits: overdue fines, 
@@ -2203,14 +3335,14 @@ the user's permissions and the account type and status.
 -  A button to issue a payout of credit
 
    -  This button will appear against any credit line that has an amount
-      outstanding and you have the :ref:`payout permission <patron-permissions-defined-label>`.
+      outstanding and you have the :ref:`payout permission <permission-payout-label>`.
       It allows the librarian to return outstanding credit to the patron and
       record the action with a `PAYOUT` line.
 
 -  A button to issue a refund against a charge/debit
 
    -  This button will appear against any charge/debit line that has been paid or
-      partially paid and you have the :ref:`refund permission <patron-permissions-defined-label>`.
+      partially paid and you have the :ref:`refund permission <permission-refund-label>`.
       The subsequent modal dialogue will allow you to partially or fully refund
       the offset debt, either in `CASH` or by means of a credit added to the
       account.
@@ -2219,7 +3351,7 @@ the user's permissions and the account type and status.
 
    -  This button will appear against any charge/debit which has not already been
       offset by a credit/payment and you have the
-      :ref:`discount permission <patron-permissions-defined-label>`.
+      :ref:`discount permission <permission-discount-label>`.
       The subsequent modal dialogue will allow you to add a discount upon the
       charge.
 
@@ -2263,9 +3395,10 @@ For fees that are not automatically charged, staff can create a manual invoice.
 
 .. Note::
 
-   Staff need the manual\_invoice (or superlibrarian)
-   :ref:`permission <patron-permissions-label>` in order to add manual credits
-   to a patron's account.
+   Staff members must have the
+   :ref:`manual\_invoice permission <permission-manual-invoice-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to add manual invoices in a patron's account.
 
 -  Click on the 'Create manual invoice' tab
 
@@ -2699,6 +3832,13 @@ transactions.
 Writing off all charges
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+.. Note::
+
+   Staff members must have the
+   :ref:`writeoff permission <permission-writeoff-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to write off charges.
+
 To write off all charges in a patron's account:
 
 -  Click the 'Write off all' button
@@ -2714,6 +3854,13 @@ and a writeoff line will be added in the patron's transactions.
 
 Writing off an individual charge
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Note::
+
+   Staff members must have the
+   :ref:`writeoff permission <permission-writeoff-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to write off charges.
 
 To write off a single charge:
 
@@ -2768,6 +3915,13 @@ and a writeoff line will be added in the patron's transactions.
 Partially writing off an individual charge
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+.. Note::
+
+   Staff members must have the
+   :ref:`writeoff permission <permission-writeoff-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to write off charges.
+
 To partially write off a single charge:
 
 -  If you need to add a note about the writeoff, click 'Add note' and type in
@@ -2820,6 +3974,13 @@ outstanding, and a writeoff line will be added in the patron's transactions.
 
 Writing off selected charges
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Note::
+
+   Staff members must have the
+   :ref:`writeoff permission <permission-writeoff-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to write off charges.
 
 To write off only some charges:
 
@@ -2918,9 +4079,10 @@ fine amount.
 
 .. Note::
 
-   Staff need the manual\_credit (or superlibrarian)
-   :ref:`permission <patron-permissions-label>` in order to add manual credits
-   to a patron's account.
+   Staff members must have the
+   :ref:`manual\_credit permission <permission-manual-credit-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to add manual credits to a patron's account.
 
 -  Click 'Create manual credit'.
 
@@ -3071,6 +4233,13 @@ The holds history tab shows all the holds the patron has made, with their status
 Modification log
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`view\_system\_logs permission <permission-view-system-logs-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 If you have set your :ref:`BorrowersLog <BorrowersLog-label>` to track changes
 to patron records, then this tab will appear. The Modification log will
 show when changes were made to the patron record. If you also have
@@ -3151,6 +4320,14 @@ If the patron has made any purchase suggestions you will see a purchase
 suggestions tab on the patron record.
 
 |purchasesuggestions|
+
+.. Note::
+
+   Staff members must have the
+   :ref:`suggestions\_manage permission <permission-suggestions-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to create purchase suggestions for patrons and view existing
+   purchase suggestions.
 
 From here you can see all suggestions made by the patron and their
 status, you can also create a purchase suggestion on the patron's behalf

@@ -51,13 +51,13 @@ e.g.
 
 The account(s) you define in the SIPconfig.xml file are simply account(s) permitted to use the SIP2 service i.e. you're defining who can send and receive SIP2 commands.
 
-	.. warning:: Account information that you write here must also exist in the Koha database i.e. you need to create a patron in the Koha staff interface with the same username, password (making sure to assign them circulate permissions) as the user account you write into the SIPconfig.xml file.
+	.. warning:: Account information that you write here must also exist in the Koha database i.e. you need to create a patron in the Koha staff interface with the same username, password (making sure to assign them the :ref:`circulate permission <permission-circulate-label>`) as the user account you write into the SIPconfig.xml file.
 
-	.. note:: It is highly recommended that you only write in Koha user accounts with circulate permissions.
+	.. note:: It is highly recommended that you only write in Koha user accounts with the :ref:`circulate permission <permission-circulate-label>`.
 
-				The reason we want SIP2 users to only have circulate permissions rather than superlibrarian permissions is to reduce the access SIP2 users have to confidential patron data in case the system was compromised.
+				The reason we want SIP2 users to only have the :ref:`circulate permission <permission-circulate-label>` rather than the :ref:`superlibrarian permission <permission-superlibrarian-label>` is to reduce the access SIP2 users have to confidential patron data in case the system was compromised.
 
-	  			If the ACS or the SC were compromised then having all SIP2 users only having circulation permissions means that an intruder would only be able to access patron data via the terminal rather than the web interface as well (which would be available with superlibrarian permissions). So it is simply a matter of protecting your users.
+	  			If the ACS or the SC were compromised then having all SIP2 users only having the :ref:`circulate permission <permission-circulate-label>` means that an intruder would only be able to access patron data via the terminal rather than the web interface as well (which would be available with the :ref:`superlibrarian permission <permission-superlibrarian-label>`). So it is simply a matter of protecting your users.
 
 |image1119|
 
@@ -438,7 +438,7 @@ Can’t connect to remote host when writing in the command telnet localhost <por
 
 	2. Check if any userid is written more than once in the SIPconfig.xml file. The userid (which is simply the username of the Koha user) needs to be unique within the SIPconfig.xml file. If you have the same userid multiple times in your SIPconfig.xml file this will cause the connection to SIP2 to fail before you get a chance to authenticate.
 
-	3. Check the account defined in the SIPconfig.xml file also exists in the Koha database with the same username, password and has circulate permissions. If you have dropped and recreated the Koha database after creating the patron account in the Koha staff interface and the SIPconfig.xml file then that patron account will not exist in the Koha database and so you will need to recreate them in the Koha staff interface.
+	3. Check the account defined in the SIPconfig.xml file also exists in the Koha database with the same username, password and has the :ref:`circulate permission <permission-circulate-label>`. If you have dropped and recreated the Koha database after creating the patron account in the Koha staff interface and the SIPconfig.xml file then that patron account will not exist in the Koha database and so you will need to recreate them in the Koha staff interface.
 
 To access the SIP2 logs in your Koha home directory navigate to the following directory:
 /var/log/koha/<instancename>

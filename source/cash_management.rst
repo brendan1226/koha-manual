@@ -39,6 +39,13 @@ Finally, you must add items that you will be selling in the :ref:`debit types
 Making a sale
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`takepayment permission <permission-takepayment-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this module.
+
 When you first go in the point of sale module, the left side will show all the 
 items for sale. These are :ref:`debit types <debit-types-label>` that were
 marked as 'Can be sold'.

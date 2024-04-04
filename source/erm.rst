@@ -14,6 +14,13 @@ datasets and computer software.
 To use the E-resource management (ERM) module, you must enable the
 :ref:`ERMModule <erm-ermmodule-label>` system preference.
 
+.. Note::
+
+   Only staff with the
+   :ref:`erm permission <permission-erm-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this module.
+
 .. _erm-homepage-label:
 
 ERM home page
@@ -48,8 +55,8 @@ resources.
 .. Note::
 
    Before you start to create new Agreement records, ensure your staff
-   users have either the superlibrarian or the erm
-   :ref:`patron permission <patron-permissions-label>` and that you have
+   users have either the :ref:`superlibrarian <permission-superlibrarian-label>`
+   or the :ref:`erm permission <permission-erm-label>` and that you have
    reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit
    your needs. Also, ensure you have reviewed the
    :ref:`ERM system preferences <erm-system-preferences-label>`.
@@ -111,9 +118,9 @@ license alongside the agreement.
    
    -  You can attach multiple users to an agreement.
    
-   -  In order to be attached to an agreement a staff user must have either the
-      superlibrarian or
-      the erm :ref:`patron permission <patron-permissions-label>`, otherwise
+   -  In order to be attached to an agreement a staff user must have the
+      :ref:`erm permission <permission-erm-label>` (or the
+      :ref:`superlibrarian permission <permission-superlibrarian-label>`), otherwise
       they will not appear in the list when you try and select a user. This
       also keeps the list of patrons to a small, manageable, size by excluding
       your library patrons.
@@ -276,11 +283,11 @@ from the dates in an agreement period.
    -  You can attach multiple users to a license.
    
    -  In order to be attached to a license a
-      staff user must have either the superlibrarian or the erm
-      :ref:`patron permission <patron-permissions-label>`, otherwise they will
-      not appear in the list when you try and select a user. This also keeps the
-      list of patrons to a small, manageable, size by excluding your library
-      patrons.
+      staff user must have the :ref:`erm permission <permission-erm-label>` (or
+      the :ref:`superlibrarian permission <permission-superlibrarian-label>`),
+      otherwise they will not appear in the list when you try and select a user.
+      This also keeps the list of patrons to a small, manageable, size by
+      excluding your library patrons.
    
    -  When you attach a user, you also assign them a role from the
       :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
@@ -855,10 +862,10 @@ Definitions:
 .. Note::
 
    Before you start to create new Data provider records, ensure your staff users
-   have either the superlibrarian or the erm
-   :ref:`patron permission <patron-permissions-label>` and that you have
-   reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit
-   your needs. Also, ensure you have reviewed the
+   have the :ref:`erm permission <permission-erm-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) and that
+   you have reviewed the :ref:`ERM authorized values <authorized-values-label>`
+   to suit your needs. Also, ensure you have reviewed the
    :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 .. _erm-dataproviders-create-label:

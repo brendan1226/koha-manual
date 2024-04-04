@@ -55,6 +55,13 @@ Records can be added to Koha via original or copy cataloging. You can
 also choose to use the basic or advanced cataloging interface for all of
 your work.
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to add bibliographic records.
+
 To catalog a record using a blank template in the basic editor:
 
 -  Click 'New record'
@@ -293,6 +300,15 @@ In order to use the Advanced cataloging editor you need to enable the
 :ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>`
 preference.
 
+.. Note::
+
+   Staff members must have the
+   :ref:`advanced\_editor permission <permission-advanced-editor-label>` as
+   well as the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to use the advanced editor.
+
     **Note**
 
     This feature does not currently include any support for
@@ -411,6 +427,18 @@ keyboard layout for different languages.
 Macros in advanced cataloging
 '''''''''''''''''''''''''''''''''''''''''''''''''''''
 
+.. Note::
+
+   Staff members must have the
+   :ref:`create\_shared\_macros permission <permission-create-shared-macros-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to be able to create macros for the advanced editor.
+
+   Staff members must have the
+   :ref:`delete\_shared\_macros permission <permission-delete-shared-macros-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to be able to delete existing macros from the advanced editor.
+
 To record a new macro:
 
 -  Select the "Macros..." button
@@ -500,6 +528,13 @@ Importing records into Koha includes two steps.
 
 Staging records for import
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`stage\_marc\_import permission <permission-stage-marc-import-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Import > Stage records for import
 
@@ -653,6 +688,13 @@ Staging records for import
 
 Managing staged records
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_staged\_marc permission <permission-manage-staged-marc-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Import > Manage staged records
 
@@ -914,6 +956,13 @@ you will see two options.
 Editing records
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to edit bibliographic records.
+
 To edit a record you can click the 'Actions' button and choose 'Edit biblio'
 from the search results on the cataloging search page
 
@@ -944,6 +993,13 @@ at the top left of the editor.
 
 Batch record modification
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`records\_batchmod permission <permission-records-batchmod-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this tool.
 
 -  *Get there:* More > Cataloging > Batch editing > Batch record modification
 
@@ -994,6 +1050,13 @@ Once you're sure everything is the way you want you can click the
 
 MARC modification templates
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`marc\_modification\_templates permission <permission-marc-modification-templates-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Batch editing > MARC modification templates
 
@@ -1196,6 +1259,13 @@ edit the necessary pieces to create a new record. To duplicate an
 existing record click 'Edit as new (duplicate)' from the 'Edit' menu on
 the bibliographic record.
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to duplicate bibliographic records.
+
 |createduplicate|
 
 This will open a new MARC record with the fields filled in with the
@@ -1297,8 +1367,12 @@ Before adding local cover images, make sure either the
 the :ref:`LocalCoverImages <LocalCoverImages-label>` system preference is set
 to 'Show'.
 
-To upload local cover images staff need the
-:ref:`upload\_local\_cover\_images permission <patron-permissions-defined-label>`.
+.. Note::
+
+   Only staff with the
+   :ref:`upload\_local\_cover\_images permission <permission-upload-local-cover-images-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to manage local cover images.
 
 -  In a bibliographic record, choose 'Upload image' from the edit menu to
    add your cover image.
@@ -1360,6 +1434,13 @@ biblionumber of the record for which you are uploading the image.
 
 Adding a batch of cover images
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`upload\_local\_cover\_images permission <permission-upload-local-cover-images-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to upload batches of local cover images.
 
 The tool to upload cover images also allows batches of images to be uploaded in
 a ZIP file.
@@ -1429,7 +1510,12 @@ holdings table at the bottom.
 Deleting a local cover image
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To remove a cover image, you need the :ref:`upload\_local\_cover\_images permission <patron-permissions-defined-label>`.
+.. Note::
+
+   Only staff with the
+   :ref:`upload\_local\_cover\_images permission <permission-upload-local-cover-images-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to delete local cover images.
 
 -  Click 'Delete image' below the image in the 'Images' tab in the staff
    interface.
@@ -1440,6 +1526,13 @@ To remove a cover image, you need the :ref:`upload\_local\_cover\_images permiss
 
 Merging records
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to merge bibliographic records.
 
 To merge bibliographic records together,
 
@@ -1550,6 +1643,13 @@ same as :ref:`merging via cataloging <merging-records-label>`.
 Deleting records
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to delete bibliographic records.
+
 To delete a bibliographic record, click the 'Edit' button and choose 'Delete
 record'.
 
@@ -1567,6 +1667,13 @@ how to delete items.)
 
 Batch deleting records
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`records\_batchdel permission <permission-records-batchdel-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this tool.
 
 -  *Get there:* More > Cataloging > Batch editing > Batch record deletion
 
@@ -1759,6 +1866,13 @@ information to the physical copy the library has.
 Adding items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_items permission <permission-edit-items-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to add items.
+
 After saving a new bibliographic record, you will be redirected to a
 blank item record so that you can attach an item to the bibliographic
 record. You can also click 'Add/Edit items' from the cataloging search
@@ -1899,12 +2013,13 @@ the new item form.
 
 .. Note::
    
-   Anyone who has the edit\_items :ref:`permission <patron-permissions-defined-label>` 
+   Anyone who has the :ref:`edit\_items permission <permission-edit-items-label>` 
    can create and share item templates, and delete their own templates.
    
-   However, the manage\_item\_editor\_templates (or superlibrarian) 
-   :ref:`permission <patron-permissions-defined-label>` is needed to manage 
-   item templates created by others.
+   However, staff members must have the
+   :ref:`manage\_item\_editor\_templates permission <permission-manage-item-editor-templates-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to manage item templates created by others.
 
 .. _item-templates-create-label:
 
@@ -1998,6 +2113,13 @@ To delete a template,
 Editing items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_items permission <permission-edit-items-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to edit items.
+
 Items can be edited in several ways.
 
 -  Clicking 'Edit' and 'Edit items' from the bibliographic record
@@ -2083,6 +2205,13 @@ the form with the values from the item you chose.
 
 Batch editing items
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`items\_batchmod permission <permission-items-batchmod-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Batch editing > Batch item modification
 
@@ -2175,8 +2304,10 @@ available item of "Vol. 4".
 
 .. Note::
 
-   Staff users need the
-   :ref:`manage\_item\_groups permission <patron-permissions-defined-label>`
+   Staff members must have the
+   :ref:`manage\_item\_groups permission <permission-manage-item-groups-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to create, edit, and delete item groups.
 
 You need to first enable the item groups feature with the
 :ref:`EnableItemGroups<enableitemgroups-label>` system preference.
@@ -2281,6 +2412,14 @@ and public and non-public notes.
 Adding cover images for items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`upload\_local\_cover\_images) permission <permission-upload-local-cover-images-label>`
+   as well as the :ref:`edit\_items permission <permission-edit-items-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add cover images to items.
+
 If you have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` or :ref:`LocalCoverImages <LocalCoverImages-label>` set
 to 'Show', you can upload cover images for individual item records from the
 'Upload image' option from the Edit button on the right of the Holdings table.
@@ -2306,6 +2445,13 @@ image with the option to delete.
 
 Moving items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_items permission <permission-edit-items-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to move items.
 
 Items can be moved from one bibliographic record to another using the
 'Attach item' option.
@@ -2334,6 +2480,13 @@ tool <merging-bibliographic-records-via-lists-label>` instead.
 Deleting items
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Staff members must have the
+   :ref:`edit\_items permission <permission-edit-items-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
+   to be able to delete items.
+
 There are many ways to delete item records. If you only need to delete
 one item you can do this by opening up the detail page for the bib
 record and clicking the 'Edit' button at the top. From there you can
@@ -2351,6 +2504,13 @@ If you know that all of the items attached to your record are not
 currently checked out you can use the 'Delete all items' option under
 the 'Edit menu' and it will remove all items from the record.
 
+.. Note::
+
+   Staff members must have the
+   :ref:`delete\_all\_items permission <permission-delete-all-items-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to be able to delete all of a record's items.
+
 You can also enable :ref:`StaffDetailItemSelection <StaffDetailItemSelection-label>` to have
 checkboxes appear to the left of each item on the detail display. You
 can then check off the items you would like to delete and click 'Delete
@@ -2365,6 +2525,13 @@ delete a batch of items.
 
 Batch deleting items
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`items\_batchdel permission <permission-items-batchdel-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Batch editing > Batch item deletion
 
@@ -2481,7 +2648,10 @@ certain age.
 
 .. Note::
 
-   Staff need the items\_batchmod permission to access this tool.
+   Only staff with the
+   :ref:`items\_batchmod permission <permission-items-batchmod-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 .. Note::
 
@@ -2575,13 +2745,11 @@ Stock rotation
 
 .. Note::
 
-   To access this automation tool, staff need the following
-   :ref:`permissions <patron-permissions-defined-label>`:
-
-   -  manage_rotas: this grants the ability to create, update and delete rotas;
-
-   -  manage_rota_items: this grants the ability to add, remove and progress
-      items on a rota.
+   Only staff with the
+   :ref:`stockrotation permission <permission-stockrotation-label>` or
+   subpermissions (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this tool.
 
 Stock rotation helps to spread resources more fairly among library branches
 and allows patrons to see a wider range of titles.
@@ -2628,6 +2796,13 @@ activate or deactivate, delete.
 Creating a new rota
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_rotas permission <permission-manage-rotas-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to create new rotas.
+
 To create a new rota (rotation plan), click the 'New rota' button on the main
 stock rotation page.
 
@@ -2658,6 +2833,13 @@ begin cycling the items through the rotation: on the stock rotation summary, cli
 Adding stages to a rota
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_rotas permission <permission-manage-rotas-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add stages to rotas.
+
 Once the rota is created, you can add stages to it. Stages are a length of
 time that an item will stay at a particular library before moving on.
 
@@ -2686,6 +2868,13 @@ on the left to change the order.
 
 Adding items to a rota
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_rota\_items permission <permission-manage-rota-items-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add items to existing rotas.
 
 Once a rota has stages, items can be added to it.
 
@@ -2741,6 +2930,13 @@ Individual items can also be managed from the staff interface catalog, in the
 
 Creating labels
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`label\_creator permission <permission-label-creator-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Tools > Label creator
 
@@ -3351,6 +3547,13 @@ Save the file and print it on a blank sheet of labels.
 Barcode generator
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`label\_creator permission <permission-label-creator-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Cataloging > Tools > Barcode generator
 
 Koha offers a barcode generator tool that can be used to create images of 
@@ -3417,6 +3620,13 @@ information, such as a URL or even a short text.
 Quick spine label creator
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`label\_creator permission <permission-label-creator-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
 -  *Get there:* More > Cataloging > Tools > Quick spine label creator
 
 .. Note::
@@ -3473,6 +3683,13 @@ headings, personal names and places.
 
 Adding authorities
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`editauthorities permission <permission-editauthorities-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to create authority records.
 
 To add a new authority record you can either choose the authority type
 from the 'New authority' button or search another library by clicking
@@ -3558,6 +3775,13 @@ that heading instead.
 Editing authorities
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`editauthorities permission <permission-editauthorities-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to edit or delete existing authority records.
+
 Authorities can be edited by clicking on the authority summary from the
 search results and then clicking the 'Edit' button above the record. Or
 by clicking on the 'Edit' link to the left of the authority on the
@@ -3586,6 +3810,13 @@ summary of the authority record.
 
 Merging authorities
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Only staff with the
+   :ref:`editauthorities permission <permission-editauthorities-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to merge authority records.
 
 If you have duplicate authority records you can merge them together by
 clicking the 'Merge' link, found in the Actions menu, next to two
@@ -3667,6 +3898,15 @@ The MARC tag of the linked headings will have been updated accordingly.
 
 Exporting data
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`export\_catalog permission <permission-export-catalog-label>` as well
+   as at least one of the
+   :ref:`editcatalogue sub-permissions <permission-editcatalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Export > Export catalog data
 
@@ -3786,6 +4026,13 @@ you're exporting authority records, click the 'Export authority records' tab.
 
 Inventory
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`inventory permission <permission-inventory-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
 
 -  *Get there:* More > Cataloging > Reports > Inventory
 

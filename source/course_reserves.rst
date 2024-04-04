@@ -38,6 +38,13 @@ for your new item types (whether they be hourly or daily loans).
 Adding courses
 -------------------------------------------------------------------------------
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_courses permission <permission-manage-courses-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add courses.
+
 Once you have completed your set up for course reserves, you can start
 creating courses and adding titles to the reserve list.
 
@@ -81,6 +88,13 @@ and be searchable by any field in the course.
 
 Adding reserve materials
 -------------------------------------------------------------------------------
+
+.. Note::
+
+   Only staff with the
+   :ref:`add\_reserves permission <permission-add-reserves-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add reserves to existing courses.
 
 Before adding reserve materials, you will need at least one course to add
 them to. To add materials visit the Course Reserves module.

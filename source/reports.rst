@@ -26,6 +26,15 @@ can generate nearly any report they would like by either using the
 Add custom report
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`create\_reports permission <permission-create-reports-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to create custom reports, either with the
+   :ref:`guided report wizard <guided-report-wizard-label>` or
+   :ref:`directly with SQL <report-from-sql-label>`.
+
 .. _guided-report-wizard-label:
 
 Guided report wizard
@@ -628,6 +637,13 @@ The form to edit the report will appear. Use the "update button" to save your mo
 Running custom reports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`execute\_reports permission <permission-execute-reports-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to run existing reports.
+
 Once custom reports are saved to Koha, you can run them by going to the
 Saved Reports page and clicking the 'Run' button to the right of the
 report.
@@ -754,6 +770,13 @@ data, use the :ref:`guided report wizard <guided-report-wizard-label>`. These
 reports are limited in what data they can look at, so it's often
 recommended to use :ref:`custom reports <custom-reports-label>` for official end
 of the year statistics.
+
+.. Note::
+
+   Only staff with at least one of the
+   :ref:`reports permissions <permission-reports-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to use the statistics wizards.
 
 .. _acquisitions-statistics-label:
 
@@ -1146,6 +1169,13 @@ Report plugins
 Some plugins that are available can be used to make or enhance reports.
 
 -  *Get there:* More > Reports > Report plugins > Report plugins
+
+.. Note::
+
+   Only staff with the
+   :ref:`report permission <permission-report-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to access report plugins.
 
 From this page, you will see only report-type plugins.
 
