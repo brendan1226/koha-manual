@@ -20,13 +20,15 @@ Interface
 ERMModule
 ^^^^^^^^^
 
-Default: Disable
+Asks: \_\_\_ the e-resource management module
 
 Values:
 
 -  Disable
 
 -  Enable
+
+Default: Disable
 
 Description:
 
@@ -39,52 +41,61 @@ Description:
 ERMProviderEbscoApiKey
 ^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: for the HoldingsIQ API key from EBSCO. If left empty, you will be
-unable to connect the EBSCO knowledge base.
+Asks: API key for EBSCO HoldingsIQ \_\_\_
 
 Description:
 
-This preference allows libraries to integrate with the EBSCO global
+-  This preference allows libraries to integrate with the EBSCO global
 knowledge base using their
 `HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
-tool. To integrate this tool the library will need to ask EBSCO for both
-an API key and a Customer ID (see below). Once correctly configured the
-EBSCO knowledge base will be accessible via the eHoldings menu option in
+tool. The library will need to ask EBSCO for both
+an API key and a Customer ID (see :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` below).
+Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>`` menu option in
 E-Resource management.
+
+-  If this preference is left empty, you will be unable to connect the EBSCO knowledge base.
 
 .. _erm-ermproviderebscocustomerid-label:
 
 ERMProviderEbscoCustomerID
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: for the HoldingsIQ Customer ID from EBSCO. If left empty, you will
-be unable to connect the EBSCO knowledge base.
+Asks: Customer ID for EBSCO HoldingsIQ \_\_\_
 
 Description:
 
-This preference allows libraries to integrate with the EBSCO global
-knowledge base using their HoldingsIQ tool. To integrate this tool the
-library will need to ask EBSCO for both a Customer ID and an API key
-(see above). Once correctly configured the EBSCO knowledge base will be
-accessible via the eHoldings menu option in E-Resource management.
+-  This preference allows libraries to integrate with the EBSCO global
+knowledge base using their
+`HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
+tool. The library will need to ask EBSCO for both
+an API key and a Customer ID (see :ref:`ERMProviderEbscoApiKey <erm-ermproviderebscoapikey-label>` above).
+Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>` menu option in
+E-Resource management.
+
+-  If this preference is left empty, you will be unable to connect the EBSCO knowledge base.
 
 .. _erm-ermproviders-label:
 
 ERMProviders
 ^^^^^^^^^^^^
 
-Default: Local
+Asks: Providers for the e-resource management module \_\_\_
 
 Values:
+
+-  Select all
 
 -  EBSCO
 
 -  Local
 
+Default: Local
+
 Description:
 
-This preference controls whether to show one or more sources of
-eHoldings in the eHoldings menu option. Currently this allows
-integration with the EBSCO global knowledge base and also the ability to
-manually create eHoldings records for local sources. In the future other
-knowledge bases may be added.
+-  This preference controls whether to show one or more sources of
+eHoldings in the :ref:`eHoldings <erm-eholdings-label>` menu option.
+
+-  Selecting "EBSCO" allows integration with the EBSCO global knowledge base.
+
+-  Selecting "Local" provides the ability to manually create eHoldings records for local sources.
