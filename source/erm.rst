@@ -4,6 +4,9 @@
 
 E-Resource management
 =====================
+
+To use the E-Resource management (ERM) module, you must enable the :ref:`ERMModule <erm-ermmodule-label>` system preference.
+
 .. _erm-searchbar-label:
 
 Search Bar
@@ -34,10 +37,10 @@ In ERM terms, Agreements describe what electronic subscriptions you can
 access whereas Licenses are used to describe what you can do with those
 resources.
 
-.. Note ::
+.. Note::
 
    Before you start to create new Agreement records, ensure your staff
-   users have the :ref:`user permission <patron-permissions-label>` to work with ERM records and that you
+   users have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>` and that you
    have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also,
    ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
@@ -88,8 +91,8 @@ license alongside the agreement.
    involvement with the Agreement. They could be staff involved in
    procuring the e-resource, sorting out the licensing, the subject
    specialist etc. This means we can attach multiple users to an agreement.
-   In order to be attached to an agreement a staff user **must** have 
-   the :ref:`ERM user permission <patron-permissions-label>`, otherwise they will **not** appear in the list when you
+   In order to be attached to an agreement a staff user must have either the superlibrarian or
+   the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear in the list when you
    try and select a user. This also keeps the list of patrons to a small,
    manageable, size by excluding your library patrons. When you attach a
    user you also assign them a role from the :ref:`ERM_USER_ROLES authorized
@@ -218,7 +221,7 @@ from the dates in an agreement period.
    involvement with the License. They could be staff involved in
    negotiating or signing the license for example. This means we can attach
    multiple users to a license. In order to be attached to a license a
-   staff user must have the :ref:`ERM user permission <patron-permissions-label>`, otherwise they will not appear
+   staff user must have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear
    in the list when you try and select a user. This also keeps the list of
    patrons to a small, manageable, size by excluding your library patrons.
    When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
@@ -298,7 +301,7 @@ Definition of terms:
 Get there: More > E-Resource management
 
 On the left-hand navigation menu you will see links for each provider
-you have configured in the ERMProviders system preference.
+you have configured in the :ref:`ERMProviders <erm-ermproviders-label>` system preference.
 
 |ermmenu|
 
@@ -329,7 +332,7 @@ On the Package home screen you will see a search box
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
-your Customer ID in the system preference). There are two filters: -
+your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters: -
 
 -  Content type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular content type (as defined by EBSCO).
 
@@ -435,7 +438,7 @@ On the Titles home screen you will see a search box
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real-time against the EBSCO knowledgebase (using
-your Customer ID in the system preference). There are two filters: -
+your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters: -
 
 -  Publication type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular publication type (as defined by EBSCO).
 
@@ -704,8 +707,9 @@ Data Providers (or Data Platforms) are the organizations who provide usage stati
 
 .. Note::
 
-   Before you start to create new Data provider records, ensure your staff users have the :ref:`user permission <patron-permissions-label>` to work 
-   with ERM records and that you have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also, ensure you have 
+   Before you start to create new Data provider records, ensure your staff users have either
+   the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>` and that
+   you have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also, ensure you have 
    reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 .. _erm-dataproviders-create-label:

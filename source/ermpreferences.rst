@@ -6,7 +6,7 @@ E-Resource management
 ---------------------
 
 The E-Resource management tab in Koha will give you settings to enable
-and configure the module for the first time.
+and configure the :ref:`E-Resource management (ERM) module <erm-label>`.
 
 -  Get there: More > Administration > System Preferences > E-Resource management
 
@@ -32,9 +32,13 @@ Default: Disable
 
 Description:
 
--  This preference controls whether or not staff can use the E-Resource management module.
+-  This preference controls whether or not staff can use the :ref:`E-Resource management (ERM) module <erm-label>`.
 
 -  This is the main switch for the E-Resource management functionality.
+
+.. Note::
+
+    To use the module, staff also need to have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>`.
 
 .. _erm-ermproviderebscoapikey-label:
 
