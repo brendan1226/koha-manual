@@ -137,6 +137,40 @@ Description:
 
 -  Additional fields added to this preference will be added as search options in the dropdown menu on the patron search page.
 
+.. _defaultpatronsearchmethod-label:
+
+DefaultPatronSearchMethod
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 23.11.
+
+Asks: \_\_\_ Enable this search method to determine whether to use
+'starts with' or 'contains' for all patron searches, including auto-complete.
+
+Default: Starts with
+
+Values:
+
+-  Contains
+
+-  Starts with
+
+Description:
+
+-  This system preference can be used to change the search method when
+   :ref:`searching for patrons <patron-search-label>`.
+
+-  When set to 'Starts with', you will only find patrons whose value starts
+   with the search term. For example, if a patron has the first name 'Carla
+   María' and the surname 'Ramírez Hernández', a 'Starts with' search will find
+   this patron if the search term is 'Carla' or 'Ramírez', but *not* if the
+   search term is 'María' or 'Hernández'.
+
+-  When set to 'Contains', you will find patrons wherever the search term is in
+   the field.
+
 .. _enableborrowerfiles-label:
 
 EnableBorrowerFiles

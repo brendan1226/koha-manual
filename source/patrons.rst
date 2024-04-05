@@ -3494,9 +3494,18 @@ Patron search
 
 Clicking on the link to the Patron module will bring you to a
 search/browse screen for patrons. From here you can search for a patron
-by any part of their name or their card number.
+by their name or their card number.
 
 |patronsearch|
+
+.. Note::
+
+   By default, the search is a 'Starts with' search, meaning that you have to
+   search by the beginning of the patron's name or the beginning of the
+   patron's card number. You can use the
+   :ref:`DefaultPatronSearchMethod <defaultpatronsearchmethod-label>` system
+   preference to change the patron search method to a 'Contains' search to be
+   able to search for any part of the patron's name or cardnumber.
 
 Clicking the 'More options' symbol to the right of the search box will
 open up an advanced patron search with more filters including the
