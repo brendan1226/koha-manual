@@ -1324,6 +1324,29 @@ Description:
     If using automatic renewal notices your notice text should be updated to
     account for the new reason that renewals may be denied "item_denied_renewal".
 
+.. _loadcheckoutstabledelay-label:
+
+LoadCheckoutsTableDelay
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 23.11.
+
+Asks: Delay the automatic loading of the checkouts table on the checkouts page
+by \_\_\_ seconds when "Always show checkouts automatically" is enabled.
+
+Default: 0
+
+Description:
+
+-  This system preference is used to delay the loading of the checkouts table
+   in a patron's account to prevent too many service queries when
+   :ref:`checking out <checking-items-out-label>` a number of items in a row.
+
+-  Enter a positive integer, such as 5, to delay the loading of the table
+   and prevent it from reloading after each check out.
+
 .. _marklostitemsasreturned-label:
 
 MarkLostItemsAsReturned

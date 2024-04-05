@@ -85,7 +85,7 @@ checkout screen.
 
 |checkoutpatrondetail|
 
-If 'Always show checkouts immediately' is checked, you will see the list of
+If 'Always show checkouts automatically' is checked, you will see the list of
 current checkouts below the check out box.
 
 |checkoutpatron-alwaysshow|
@@ -101,6 +101,13 @@ current checkouts below the check out box.
    You can customize the columns of this table in the
    :ref:`'Table settings'<column-settings-label>` section of the
    Administration module, under the circulation tab (table id: issues-table).
+
+.. Note::
+
+   To prevent too many service queries when checking out a number of items in a
+   row, you can use the :ref:`LoadCheckoutsTableDelay <loadcheckoutstabledelay-label>`
+   system preference to delay the loading of the table and lighten the load on
+   resources.
 
 At the top of the check out screen is a field to type or scan the item's
 barcode into.

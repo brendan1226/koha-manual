@@ -190,6 +190,13 @@ record.
 The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` can be used
 to require staff to choose a library when logging into the staff interface.
 
+**LoadCheckoutsTableDelay**
+
+The new :ref:`LoadCheckoutsTableDelay <loadcheckoutstabledelay-label>` system
+preference can be used to delay the loading of the checkouts table in a
+patron's account to prevent too many service queries when checking out a number
+of items in a row.
+
 **OverdueNoticeFrom**
 
 The :ref:`OverdueNoticeFrom <overduenoticefrom-label>` system preference
