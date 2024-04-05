@@ -1451,7 +1451,7 @@ Frequency: nightly
 
    ::
 
-    membership\_expiry.pl -c
+    membership_expiry.pl -c
 
    Will generate MEMBERSHIP\_EXPIRY notices for patrons whose membership expires
    in the number of days set in
@@ -2213,7 +2213,54 @@ Script path: misc/cronjobs/remove\_temporary\_edifiles.pl
 
 Does: removes temporary EDI files that are older than 5 days
 
-.. _cron-deprecated-scripts-label:
+.. _cron-ermscripts-label:
+
+E-resource management (ERM)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _cron-ermrunharvester-label:
+
+Harvesting cron job
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: /misc/cronjobs/erm\_run\_harvester.pl
+
+Does: this script will run the SUSHI harvesting for any Active usage data providers set up
+in the :ref:`E-resource management module <erm-label>`.
+
+Frequency: it is recommended you set it up to run at a regular interval (e.g., every month since providers usually produce statistics data monthly).
+
+   **PARAMETERS**
+
+      -  :code:`--help or -h`
+      
+         -  Prints a help message
+         
+      -  :code:`--begin-date`
+      
+         -  Set the start date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
+         
+      -  :code:`--end-date`
+      
+         -  Set the end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
+         
+      -  :code:`--dry-run`
+      
+         -  Produces a run report, without actually doing anything permanent
+         
+      -  :code:`--debug`
+      
+         -  Prints additional debugging information during the run
+
+   **USAGE EXAMPLE**
+
+   ::
+
+    erm_run_harvester.pl --begin-date 2023-06-21 --debug
+
+   Will run the SUSHI harvest for Active usage data providers for the period starting 21 June 2023 to the
+   present date (or to the date for which data is available). Additional debugging information about the way
+   the harvest has run will be displayed.
 
 .. _cron-reports-label:
 

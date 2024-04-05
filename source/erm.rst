@@ -766,6 +766,12 @@ If the Data provider is Active you will receive a success or failure message.
 
 This will trigger an immediate harvest of the source. Run now also prompts you to provide a start and end harvest date.
 
+.. Tip::
+
+   Instead of manually clicking "Run now" for every provider when you need to check new usage statistics,
+   you can set up the :ref:`harvesting cron job <cron-ermrunharvester-label>` on your server. The erm\_run\_harvester.pl
+   script will harvest the SUSHI data for all active usage data providers at regular intervals.
+
 |dataproviderrunnow|
 
 You will also see a link to the background job. There is one background job per report type.
@@ -953,24 +959,8 @@ When you select No, you will be offered a list of months to select/deselect.
 
 Because of the number of months selected the report may scroll off to the right of your page. 
 
-.. _erm-harvester-label:
+.. Tip::
 
-Harvesting Cron Job
-~~~~~~~~~~~~~~~~~~~
-This script will run the SUSHI harvesting for any Active usage data providers. Ask your system administrator to set up the job in the crontab at a regular interval (monthly would be usual as providers produce statistics data monthly).
-
-Parameters:
-
-:code:`--help or -h` (get help)
-
-:code:`--begin-date` (begin date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21'))
-
-:code:`--end-date` (end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21'))
-
-:code:`--dry-run` (only produce a run report, without actually doing anything permanent)
-
-:code:`--debug` (print additional debugging info during run)
-
-Usage example:
-
-:code:`./misc/cronjobs/erm_run_harvester.pl --begin-date 2023-06-21 --debug`
+   Make sure you have harvested the latest data from your provider before you run the report. You can either do this
+   manually by clicking "Run now" in the :ref:`data provider home screen <erm-dataproviders-home-label>`, or you can
+   use the :ref:`harvesting cron job <cron-ermrunharvester-label>` to automatically harvest data at regular intervals.
