@@ -544,6 +544,39 @@ pattern information.
 
       |advancedpattern|
 
+-  Publication date template: this is the template that will be used for the
+   'Published on (text)' field. You can use Template Toolkit to create your
+   template. For example, :code:`[% serialseq %] [% publisheddate %]` will fill
+   the 'Published on (text)' field with the serial number and date.
+
+   .. Note::
+
+      You can use the following subscription fields in the template:
+
+      -  serialseq
+
+      -  serialseq_x
+
+      -  serialseq_y
+
+      -  serialseq_z
+
+      -  subscriptionid
+
+      -  biblionumber
+
+      -  status
+
+      -  planneddate
+
+      -  publisheddate
+
+      -  publisheddateext
+
+      -  notes
+
+      -  routingnotes
+
 -  Locale: if using names of days, months or season, you can choose the
    language in which these names will be displayed.
 
