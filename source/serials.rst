@@ -577,6 +577,10 @@ pattern information.
 
       -  routingnotes
 
+   .. Admonition:: Version
+
+      This field was added in Koha version 23.11.
+
 -  Locale: if using names of days, months or season, you can choose the
    language in which these names will be displayed.
 

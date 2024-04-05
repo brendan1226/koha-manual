@@ -107,6 +107,16 @@ been deprecated. Only the :ref:`Firefox plugin <firefox-plugin-label>` and
 Accordingly, the :ref:`AllowOfflineCirculation <allowofflinecirculation-label>`
 system preference was removed.
 
+.. _whats-new-23-11-serial-publication-text-template-label:
+
+Template for serial publication date
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to create a template to automatically fill the 'Published on
+(text)' field when receiving a new serial. This is set at the
+:ref:`subscription-level <add-a-subscription-label>`, therefore, you can have
+different templates for different subscriptions.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
