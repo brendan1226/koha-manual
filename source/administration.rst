@@ -341,7 +341,7 @@ desk, or if you have a different desk for each floor or each department.
 Make sure to enable the :ref:`UseCirculationDesks <UseCirculationDesks-label>` system preference to use this 
 functionality.
 
--  *Get there:* More > Administration > Basic parameters > Desks
+-  *Get there:* More > Administration > Patrons and circulation > Circulation desks
 
 .. _adding-circulation-desks:
 
