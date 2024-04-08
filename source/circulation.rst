@@ -2713,7 +2713,7 @@ stock rotation tool.
 .. Note::
 
    This report will only be shown and filled if you are using the
-    :ref:`stock rotation automation tool <stock-rotation-label>`.
+   :ref:`stock rotation automation tool <stock-rotation-label>`.
 
 .. _article-requests-circulation-label:
 
