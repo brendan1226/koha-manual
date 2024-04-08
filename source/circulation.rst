@@ -2392,6 +2392,11 @@ resides at this time.
 Staff can check the status of items in transit in the
 :ref:`Transfers to receive <transfers-to-receive-label>` report.
 
+If you are using the :ref:`stock rotation automation tool <stock-rotation-label>`,
+you can check which items from your library are requested by the stock rotation
+tool for transfer to another library using the 
+:ref:`Transfers to send <transfers-to-send-label>` report.
+
 .. _set-library-label:
 
 Set library
@@ -2694,6 +2699,21 @@ your items are.
    A transfer is considered late based on the number of days entered in the
    :ref:`TransfersMaxDaysWarning <TransfersMaxDaysWarning-label>` system
    preference.
+
+.. _transfers-to-send-label:
+
+Transfers to send
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This report lists all the items that are requested from your library by the
+stock rotation tool.
+
+|transferstosend|
+
+.. Note::
+
+   This report will only be shown and filled if you are using the
+    :ref:`stock rotation automation tool <stock-rotation-label>`.
 
 .. _article-requests-circulation-label:
 
