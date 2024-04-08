@@ -571,7 +571,7 @@ pattern information.
 
       -  publisheddate
 
-      -  publisheddateext
+      -  publisheddatetext
 
       -  notes
 
