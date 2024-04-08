@@ -1895,6 +1895,9 @@
 .. |transferrecall| image:: images/circ/recalls/transferrecall.png
         :alt: Pop up indicating the checked in item has been recalled and needs to be transferred to a different library
 
+.. |transferstosend| image:: images/circ/transferstosend.png
+        :alt: Results of report 'Transfers to send' showing a request of a book to be sent to a different library due to stock rotation advance
+
 .. |unseenrenewalcheckbox| image:: images/circ/unseenrenewalcheckbox.png
         :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.
 
