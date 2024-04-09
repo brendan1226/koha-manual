@@ -84,59 +84,58 @@ license alongside the agreement.
    -  Multiple periods can be attached to an Agreement record.
    
    -  The period describes the duration of the relationship you have with the
-   provider. Every time you renew an agreement you can record a new
-   agreement period so that you have a historical record of how many times
-   it has been renewed. You can also create agreement periods for future
-   dates. So, for example, you may have a current period, some historical
-   periods and an upcoming period.
+      provider. Every time you renew an agreement you can record a new
+      agreement period so that you have a historical record of how many times
+      it has been renewed. You can also create agreement periods for future
+      dates. So, for example, you may have a current period, some historical
+      periods and an upcoming period.
    
    -  The cancellation deadline can be used in
-   reporting to alert you to upcoming end dates and therefore alert you to
-   initiate the renewal with the provider.
+      reporting to alert you to upcoming end dates and therefore alert you to
+      initiate the renewal with the provider.
 
 |agreementperiod|
 
 -  Users
    
    -  In this context, a user is a staff user who has some
-   involvement with the Agreement. They could be staff involved in
-   procuring the e-resource, sorting out the licensing, the subject
-   specialist etc.
+      involvement with the Agreement. They could be staff involved in
+      procuring the e-resource, sorting out the licensing, the subject
+      specialist etc.
    
    -  You can attach multiple users to an agreement.
    
    -  In order to be attached to an agreement a staff user must have either the superlibrarian or
-   the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear in the list when you
-   try and select a user. This also keeps the list of patrons to a small,
-   manageable, size by excluding your library patrons.
+      the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear in the list when you
+      try and select a user. This also keeps the list of patrons to a small,
+      manageable, size by excluding your library patrons.
    
-   -  When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized
-   value <authorized-values-label>`.
+   -  When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
 |agreementuser|
 
 -  Licenses
    
    -  If you want to link an agreement to a license record you
-   created under licenses use the “Add new license” button. An agreement
-   can be attached to one or more license records.
+      created under licenses use the “Add new license” button. An agreement
+      can be attached to one or more license records.
    
    -  Select the license name from the drop-down list of licenses you have previously
-   created and give it a status.
+      created and give it a status.
 
    -  The Physical location is where you may have stored a paper
-   version of the document within your library.
+      version of the document within your library.
    
    -  You can also specify notes
-   and a URI (if the license is actually available online).
+      and a URI (if the license is actually available online).
 
 |agreementlicenseform|
 
 -  Related agreements
    
    -  A related agreement is any agreement which has
-   some relevance to an agreement already in the system. For example, an
-   agreement which has superseded an existing agreement.
+      some relevance to an agreement already in the system. For example, an
+      agreement which has superseded an existing agreement.
    
    -  You can link an agreement to one or many other agreements.
 
@@ -144,16 +143,15 @@ license alongside the agreement.
 
 -  Agreement documents
    
-   -  You can attach one or more documents to an
-   agreement record.
+   -  You can attach one or more documents to an agreement record.
    
    -  This is not meant to be for license documents (which
-   are attached to license records) but other correspondence with a
-   provider, information about the resources etc. If you decide to only record agreement information and not licenses then you can, of course,
-   also attach the license documents themselves.
+      are attached to license records) but other correspondence with a
+      provider, information about the resources etc. If you decide to only record agreement information and not licenses then you can, of course,
+      also attach the license documents themselves.
    
    -  The physical location is where any paper version of the correspondence is held in the library and
-   the URI a link to any online copy.
+      the URI a link to any online copy.
 
 |ermdocuments|
 
@@ -249,15 +247,15 @@ from the dates in an agreement period.
 -  Users
    
    -  In this context, a user is a staff user who has some
-   involvement with the License. They could be staff involved in
-   negotiating or signing the license for example.
+      involvement with the License. They could be staff involved in
+      negotiating or signing the license for example.
    
    -  You can attach multiple users to a license.
    
    -  In order to be attached to a license a
-   staff user must have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear
-   in the list when you try and select a user. This also keeps the list of
-   patrons to a small, manageable, size by excluding your library patrons.
+      staff user must have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear
+      in the list when you try and select a user. This also keeps the list of
+      patrons to a small, manageable, size by excluding your library patrons.
    
    -  When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
@@ -266,12 +264,12 @@ from the dates in an agreement period.
 -  License Documents
    
    -  You can attach one or more documents to a
-   license record. From here you can attach PDF copies of license or terms
-   of use.
+      license record. From here you can attach PDF copies of license or terms
+      of use.
    
    -  The physical location is where any paper version of the
-   correspondence is held in the library and the URI provides a link to any
-   online copy.
+      correspondence is held in the library and the URI provides a link to any
+      online copy.
 
 |ermdocuments|
 
@@ -771,12 +769,12 @@ Data Providers (or Data Platforms) are the organizations who provide usage stati
 Definitions:
 
 -  `SUSHI <https://www.niso.org/standards-committees/sushi>`_ (Standardized Usage Statistics Harvesting Initiative)
-is an ANSI/NISO standard that defines the model for harvesting e-resource usage data. It is designed to work with COUNTER. 
+   is an ANSI/NISO standard that defines the model for harvesting e-resource usage data. It is designed to work with COUNTER. 
 
 -  COUNTER provides the standard that enables the knowledge community to count the use of electronic resources.
-Known as the `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_, the standard
-ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data.
-Koha currently only supports version 5 of the COUNTER standard. 
+   Known as the `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_, the standard
+   ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data.
+   Koha currently only supports version 5 of the COUNTER standard. 
 
 
 .. Note::
@@ -940,7 +938,7 @@ Select report data
 -  Data display (Required)
 
    -  Depending on the nature of the data you are looking at you have a number of data displays: both monthly and annual counts, 
-   with or without totals; counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
+      with or without totals; counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
 
 |eusagereportdatadisplay|
 
@@ -953,7 +951,7 @@ Select report data
 -  Choose report (Required)
 
    -  Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the 
-   data provider supports TR_J1 and TR_J2 for example, these are the only report types you will see listed. 
+      data provider supports TR_J1 and TR_J2 for example, these are the only report types you will see listed. 
 
    -  If you select the report type before the provider, this will limit the drop-down list of providers to those who support that report type.
 
@@ -962,7 +960,7 @@ Select report data
 -  Choose metric type
 
    -  The metric types which display depend on the report type you have selected. Some metric types only apply to certain report types.
-   For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
+      For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
 
    -  If you don't select a metric type, all metric types will be displayed in your report. 
 
@@ -971,7 +969,7 @@ Select report data
 -  Choose access type
 
    -  For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these 
-   reports you will see that the access type field becomes active and offers an option of Controlled and OA_Gold.  
+      reports you will see that the access type field becomes active and offers an option of Controlled and OA_Gold.  
 
 -  Start year (Required)
 

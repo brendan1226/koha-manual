@@ -50,12 +50,11 @@ Asks: API key for EBSCO HoldingsIQ \_\_\_
 Description:
 
 -  This preference allows libraries to integrate with the EBSCO global
-knowledge base using their
-`HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
-tool. The library will need to ask EBSCO for both
-an API key and a Customer ID (see :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` below).
-Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>`` menu option in
-E-Resource management.
+    knowledge base using their `HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
+    tool. The library will need to ask EBSCO for both
+    an API key and a Customer ID (see :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` below).
+    Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>` menu option in
+    E-Resource management.
 
 -  If this preference is left empty, you will be unable to connect the EBSCO knowledge base.
 
@@ -69,12 +68,11 @@ Asks: Customer ID for EBSCO HoldingsIQ \_\_\_
 Description:
 
 -  This preference allows libraries to integrate with the EBSCO global
-knowledge base using their
-`HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
-tool. The library will need to ask EBSCO for both
-an API key and a Customer ID (see :ref:`ERMProviderEbscoApiKey <erm-ermproviderebscoapikey-label>` above).
-Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>` menu option in
-E-Resource management.
+    knowledge base using their `HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
+    tool. The library will need to ask EBSCO for both
+    an API key and a Customer ID (see :ref:`ERMProviderEbscoApiKey <erm-ermproviderebscoapikey-label>` above).
+    Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>` menu option in
+    E-Resource management.
 
 -  If this preference is left empty, you will be unable to connect the EBSCO knowledge base.
 
@@ -98,7 +96,7 @@ Default: Local
 Description:
 
 -  This preference controls whether to show one or more sources of
-eHoldings in the :ref:`eHoldings <erm-eholdings-label>` menu option.
+    eHoldings in the :ref:`eHoldings <erm-eholdings-label>` menu option.
 
 -  Selecting "EBSCO" allows integration with the EBSCO global knowledge base.
 
