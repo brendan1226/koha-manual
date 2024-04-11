@@ -1395,6 +1395,97 @@ Description:
 Privacy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _cookieconsent-syspref:
+
+CookieConsent
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+	This system preference was added in version 23.11 of Koha.
+
+Asks: \_\_\_ cookie consent to be displayed in the OPAC and staff interface.
+
+Values:
+
+-  Don't require
+
+-  Require
+
+Default: Don't require
+
+Description:
+
+-  When set to 'Require', a banner is displayed at the bottom of the screen with options to accept cookies and
+   view more information.
+
+.. Note::
+
+	The same cookie banner and information will be displayed in both the Opac and the staff interface.
+
+-  The cookie banner text is controlled via the CookieConsentBar :ref:`HTML customization <html-customizations-label>`.
+
+-  Code for optional cookies can be added using the :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
+
+-  The text displayed when a user clicks 'More information' is controlled via the CookieConsentPopup :ref:`HTML customization <html-customizations-label>`.
+
+.. Tip::
+
+   Before you switch the CookieConsent system preference to 'Require', add entries (if none exist) or customize your
+   existing CookieConsentBar and CookieConsentPopup :ref:`HTML customizations <html-customizations-label>`.
+
+.. _cookieconsentedjs-syspref:
+
+CookieConsentedJS
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+	This system preference was added in version 23.11 of Koha.
+
+Asks: Run the following JavaScript if cookie consent is provided (e.g. tracking code). \_\_\_
+
+Description:
+
+-  This preference is used to add code for non-essential cookies, e.g. tracking code for third-party analytics.
+   It works in conjunction with the :ref:`CookieConsent system preference <cookieconsent-syspref>`.
+
+-  When non-essential cookies are set up in CookieConsentedJS, they appear as options in the Cookies policy. The
+   Cookies policy is displayed when library users click the 'More information' button on the cookie banner.
+
+.. Note::
+
+   You may have previously added tracking code to the :ref:`OpacUserJS system preference <opacuserjs-label>`.
+   Make sure you remove those pieces of code from OpacUserJS and add them to CookieConsentedJS instead.
+
+-  To add tracking code for a non-essential cookie in CookieConsentedJS:
+
+   -  Click in the system preference's editable field.
+
+   -  In the CookieConsentedJS pop-up, click 'Add new code'.
+
+|CookieConsentedJSpopup|
+
+   -  Enter the name and a description for your cookie. Both will be displayed on the Cookies policy. Use the
+      description to explain clearly what the cookie is used for.
+   
+   -  Tick 'Requires consent in OPAC' and/or 'Requires consent in staff interface' depending on where the cookie applies.
+
+   -  Fill in the 'String used to identify cookie name', 'Cookie domain' and 'Cookie path' fields.
+
+   .. Tip::
+
+      If the string used to identify the cookie name, the cookie domain and the cookie path are not clear from the
+      information you were originally supplied alongside the tracking code, you can find them using your browser's
+      inspector tool. In Firefox, go to Inspect > Storage > Cookies. In Google Chrome, go to Inspect > Application >
+      Storage > Cookies.
+
+   -  Click 'Expand' and paste the tracking code.
+
+   -  Click 'Save' to close the pop-up and retain your changes.
+
+-  For each non-essential cookie, add a new code as described above.
+
 .. _privacypolicyconsent-label:
 
 PrivacyPolicyConsent

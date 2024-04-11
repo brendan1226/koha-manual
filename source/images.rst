@@ -761,6 +761,9 @@
 .. |CircConfirmItemParts-require-checkin| image:: images/admin/globalprefs/CircConfirmItemParts-require-checkin.png
         :alt: Alert modal asking to confirm checkin 'Please confirm checkin Please confirm that the accompanying materials are present: 2 DVD Yes, check in (Y) No, don't check in (N)'
 
+.. |CookieConsentedJSpopup| image:: images/admin/globalprefs/CookieConsentedJSpopup.png
+        :alt: CookieConsentedJS pop-up. The fields for Name and Description are highlighted in red with the mention 'Required'. There are tickboxes for 'Requires consent in OPAC' and 'Requires consent in staff interface'. The fields 'String used to identify cookie name' and 'Cookie domain' are also marked as required. There are additional links to Expand, Delete and Add new code.
+
 .. |Display856uAsImage-detail| image:: images/admin/globalprefs/Display856uAsImage-detail.png
         :alt: Detailed record page in the staff interface, one of the 856 field is displayed as an image in the record
 
