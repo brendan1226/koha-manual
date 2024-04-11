@@ -2,21 +2,21 @@
 
 .. _erm-label:
 
-E-Resource management
+E-resource management
 ===============================================================
 
-The E-Resource management (ERM) module is used to track the selection, acquisition, licensing, access, maintenance, usage,
+The E-resource management (ERM) module is used to track the selection, acquisition, licensing, access, maintenance, usage,
 evaluation, retention, and de-selection of a library’s electronic information resources. These resources can include
 electronic journals, electronic books, streaming media, databases, datasets and computer software.
 
-To use the E-Resource management (ERM) module, you must enable the :ref:`ERMModule <erm-ermmodule-label>` system preference.
+To use the E-resource management (ERM) module, you must enable the :ref:`ERMModule <erm-ermmodule-label>` system preference.
 
 .. _erm-homepage-label:
 
 ERM home page
 ---------------------------------------------------------------
 
-Get there: More > E-Resource management
+Get there: More > E-resource management
 
 |ermhomepage|
 
@@ -53,7 +53,7 @@ resources.
 Create an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Agreements link in the left hand
+From the ERM Home page click on the Agreements link in the left-hand
 menu
 
 Get there: More > E-Resource management > Agreements
@@ -84,7 +84,7 @@ license alongside the agreement.
    -  Multiple periods can be attached to an Agreement record.
    
    -  The period describes the duration of the relationship you have with the
-      provider. Every time you renew an agreement you can record a new
+      provider. Every time you renew an agreement, you can record a new
       agreement period so that you have a historical record of how many times
       it has been renewed. You can also create agreement periods for future
       dates. So, for example, you may have a current period, some historical
@@ -101,7 +101,7 @@ license alongside the agreement.
    -  In this context, a user is a staff user who has some
       involvement with the Agreement. They could be staff involved in
       procuring the e-resource, sorting out the licensing, the subject
-      specialist etc.
+      specialist, etc.
    
    -  You can attach multiple users to an agreement.
    
@@ -110,14 +110,14 @@ license alongside the agreement.
       try and select a user. This also keeps the list of patrons to a small,
       manageable, size by excluding your library patrons.
    
-   -  When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
+   -  When you attach a user, you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
 |agreementuser|
 
 -  Licenses
    
    -  If you want to link an agreement to a license record you
-      created under licenses use the “Add new license” button. An agreement
+      created under licenses, use the “Add new license” button. An agreement
       can be attached to one or more license records.
    
    -  Select the license name from the drop-down list of licenses you have previously
@@ -147,7 +147,7 @@ license alongside the agreement.
    
    -  This is not meant to be for license documents (which
       are attached to license records) but other correspondence with a
-      provider, information about the resources etc. If you decide to only record agreement information and not licenses then you can, of course,
+      provider, information about the resources, etc. If you decide to only record agreement information and not licenses then you can, of course,
       also attach the license documents themselves.
    
    -  The physical location is where any paper version of the correspondence is held in the library and
@@ -160,10 +160,10 @@ license alongside the agreement.
 Search and view an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Agreements link in the left hand
-menu
+From the ERM home page, click on the Agreements link in the left-hand
+menu.
 
-Get there: More > E-Resource management > Agreements
+Get there: More > E-resource management > Agreements
 
 |agreementspage|
 
@@ -172,26 +172,26 @@ ordered by the agreement name. You can use the table or column filters
 to search and filter data you are looking for (for example, all
 agreements with the Status: closed).
 
-Clicking on the Name of the agreement will take you through to the full
+Clicking on the name of the agreement will take you through to the full
 view.
 
 |agreementfullview|
 
 The full view summarizes all the information you entered when you were
 creating the agreement. The vendor it is attached to (which is a
-hypertext link to the vendor record), the Status, any agreement periods,
+hypertext link to the vendor record), the status, any agreement periods,
 any users associated with the agreement, any related agreements and,
 importantly, what the agreement covers; that is, which vendor packages
-are included as part of the agreement. You will notice that the Related
-agreements field is also a hypertext link to the other agreement and
-this is bi-directional. The link to the Packages is also a hypertext
-link and takes you to the eHoldings module.
+are included as part of the agreement. You will notice that the 'Related
+agreements' field is also a hypertext link to the other agreement and
+this is bidirectional. The link to the packages is also a hypertext
+link and takes you to the eHoldings section.
 
 A package is a collection of e-resource titles which have been bundled
 together for distribution by a provider/vendor. Rather than selling you
 a license to use a single title, a vendor will typically sell you a
 selection of e-resources bundled together in a named package (e.g.
-Journal Archives). This can often contain 10s or even 100s of titles.
+Journal Archives). This can often contain tens or even hundreds of titles.
 Custom packages are often negotiated locally in various parts of the
 world with providers. The benefit of buying in packages means that the
 library does not have to undertake individual negotiation with
@@ -213,7 +213,7 @@ Licenses
 A license explains what you can do with the content you have subscribed
 to. It is, in effect, the contract or Terms of Use.
 
-Get there: More > E-Resource management > Licenses
+Get there: More > E-resource management > Licenses
 
 Licenses work alongside Agreements or, if you’d prefer to simply record
 a list of licenses you have, it can work on its own.
@@ -223,11 +223,11 @@ a list of licenses you have, it can work on its own.
 Create a license record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Licenses link in the left hand menu
+From the ERM Home page click on the Licenses link in the left-hand menu.
 
-Get there: More > E-Resource management > Licenses
+Get there: More > E-resource management > Licenses
 
-Use the + New license button at the top of the Licenses table
+Use the 'New license' button at the top of the Licenses table.
 
 |newlicensebutton|
 
@@ -257,11 +257,11 @@ from the dates in an agreement period.
       in the list when you try and select a user. This also keeps the list of
       patrons to a small, manageable, size by excluding your library patrons.
    
-   -  When you attach a user you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
+   -  When you attach a user, you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
 |licenseuser|
 
--  License Documents
+-  License documents
    
    -  You can attach one or more documents to a
       license record. From here you can attach PDF copies of license or terms
@@ -277,7 +277,7 @@ from the dates in an agreement period.
 
    The file size of any uploaded documents for both licenses and
    agreements is limited to the value of the max_allowed_packet size in
-   your MariaDB configuration file. If you exceed this size you will get a
+   your MariaDB configuration file. If you exceed this size, you will get a
    file size warning. Speak to your system administrator to increase this
    value.
 
@@ -288,9 +288,9 @@ from the dates in an agreement period.
 Search and view a license record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Licenses link in the left hand menu
+From the ERM Home page click on the Licenses link in the left-hand menu.
 
-Get there: More > E-Resource management > Licenses
+Get there: More > E-resource management > Licenses
 
 |licensespage|
 
@@ -299,7 +299,7 @@ ordered by the license name. You can use the table or column filters to
 search and filter data you are looking for (for example, all licenses
 with the Status: expired).
 
-Clicking on the Name of the license will take you through to the full
+Clicking on the name of the license will take you through to the full
 view.
 
 |licensefullview|
@@ -331,7 +331,7 @@ Definition of terms:
 
 -  **Knowledge base (KB)**
 
-   -  A knowledge base is an extensive database maintained by a knowledge base supplier (for example, EBSCO) that contains information about electronic resources such as title lists and coverage dates etc. Knowledge bases typically organize the resources provided by a content provider into collections or databases that reflect specific content provider offerings, for example packages of e-journals, e-books, or other materials.
+   -  A knowledge base is an extensive database maintained by a knowledge base supplier (for example, EBSCO) that contains information about electronic resources such as title lists and coverage dates, etc. Knowledge bases typically organize the resources provided by a content provider into collections or databases that reflect specific content provider offerings, for example packages of e-journals, e-books, or other materials.
 
 -  **Providers**
 
@@ -345,9 +345,9 @@ Definition of terms:
 
    -  The individual e-resources, for example a journal or e-book, usually contained within a package.
 
-Get there: More > E-Resource management
+Get there: More > E-resource management
 
-On the left-hand navigation menu you will see links for each provider
+On the left-hand navigation menu, you will see links for each provider
 you have configured in the :ref:`ERMProviders <erm-ermproviders-label>` system preference.
 
 |ermmenu|
@@ -360,10 +360,10 @@ EBSCO
 The integration with the EBSCO global knowledge base is facilitated via
 their
 `HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq/reference>`__
-tool. This is a bi-directional API that allows you to update or read
+tool. This is a bidirectional API that allows you to update or read
 from EBSCO’s knowledge base of millions of titles. Your instance of the
 EBSCO knowledge base becomes searchable and manageable via Koha using
-your Customer ID in the configuration. Remember, the knowledgebase
+your Customer ID in the configuration. Remember, the knowledge base
 always sits at EBSCO, you are just manipulating it through Koha in the
 same way you would if you were using EBSCOadmin. No content data is held
 locally in your Koha system.
@@ -373,14 +373,14 @@ locally in your Koha system.
 Packages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Get there: More > E-Resource management > EBSCO > Packages
+Get there: More > E-resource management > EBSCO > Packages
 
 On the Package home screen you will see a search box
 
 |ebscopackages|
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
-you do here is done in real-time against the EBSCO knowledgebase (using
+you do here is done in real time against the EBSCO knowledge base (using
 your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters: -
 
 -  Content type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular content type (as defined by EBSCO).
@@ -388,13 +388,13 @@ your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocu
 -  Select status - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to material that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for packages that you have already subscribed to.
 
 Any package which is already selected is indicated by a check mark on
-the right hand side of the title.
+the right-hand side of the title.
 
 |ebscopackagessearch|
 
 In brackets you can see the EBSCO package ID.
 
-When you click on a package link you will be taken to the full view of
+When you click on a package link, you will be taken to the full view of
 the package.
 
 |showpackage|
@@ -423,24 +423,24 @@ added to the existing Agreement record in Koha (called Journal
 Archives). A package can be added to multiple Agreement records.
 Clicking the hypertext link will take you to the agreement record.
 
-Once you have made this connection you will see the package listed on
+Once you have made this connection, you will see the package listed on
 the agreement record.
 
 |showagreementpackages|
 
-To add to a new package, click on the Add new agreement button and you
+To add to a new package, click on the 'Add new agreement' button and you
 will be taken to a dialogue box with a list of agreements that can be
 filtered. Use the Select button to make the connection between the two
 records.
 
 |agreementselect|
 
-Use the Delete icon to remove a package from an agreement.
+Use the 'Delete' icon to remove a package from an agreement.
 
 |packageagreementdelete|
 
-If you try to add a package to the same agreement more than once you
-will receive the following error message: -
+If you try to add a package to the same agreement more than once, you
+will receive the following error message:
 
 |agreementalreadylinked|
 
@@ -449,7 +449,7 @@ will receive the following error message: -
 Add/remove package from holdings
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-From the package view you are also able to add or remove a complete
+From the package view, you are also able to add or remove a complete
 package from your EBSCO holdings.
 
 |packageremove|
@@ -477,11 +477,11 @@ come from).
 Add/remove title from package
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-You can add or remove a title from a package you are subscribed to
+You can add or remove a title from a package you are subscribed to.
 
 |ermaddtitletoholdings|
 
-Although you may subscribe to a complete package there may be individual
+Although you may subscribe to a complete package, there may be individual
 titles you wish to specifically include/exclude. Use the ‘Add/remove
 title to holdings’ button to do this.
 
@@ -490,22 +490,22 @@ title to holdings’ button to do this.
 Titles
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Get there: More > E-Resource management > EBSCO > Titles
+Get there: More > E-resource management > EBSCO > Titles
 
-On the Titles home screen you will see a search box
+On the Titles home screen, you will see a search box.
 
 |ebscotitles|
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
-you do here is done in real-time against the EBSCO knowledgebase (using
-your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters: -
+you do here is done in real time against the EBSCO knowledge base (using
+your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters:
 
 -  Publication type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular publication type (as defined by EBSCO).
 
 -  Select status - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to titles that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for titles that you have already subscribed to.
 
 Any title which is already selected is indicated by a check mark on the
-right hand side of the title.
+right-hand side of the title.
 
 |ebscotitlessearch|
 
@@ -516,7 +516,7 @@ titles table.
 
 |ebscotitleslocal|
 
-By clicking on a title you can go into the full record view of it.
+By clicking on a title, you can go into the full record view of it.
 
 |showtitle|
 
@@ -529,7 +529,7 @@ check mark indicates that you are already subscribed to this package.
 So, in the example above, we have this title via the ScienceDirect
 package but not Scholars Portal.
 
-If you click on the Package link you will see the view of that resource
+If you click on the Package link, you will see the view of that resource
 within that package.
 
 |ermtitleinpackage2|
@@ -544,10 +544,10 @@ holdings you can do that from this screen.
 You can also see the EBSCO resource ID on this screen. Remember that the
 resource ID represents the instance of a title within a package.
 
-If you want to go back to the title record you can click on the Title
+If you want to go back to the title record, you can click on the Title
 link.
 
-On the Title page you are also provided with filters to narrow down your
+On the Title page, you are also provided with filters to narrow down your
 search. You get to this by clicking on the Show/Hide filters link.
 
 |showtitlefilters|
@@ -569,9 +569,9 @@ the local Koha database tables (erm_eholdings_titles).
 Titles
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Get there: More > E-Resource management > eHoldings > Local > Titles
+Get there: More > E-resource management > eHoldings > Local > Titles
 
-On the Local Titles home screen you will see a list of currently created
+On the Local Titles home screen, you will see a list of currently created
 local titles.
 
 |ermlocaltitles|
@@ -579,18 +579,18 @@ local titles.
 You can use the table and column filters to narrow down your list to a
 selected title or group of titles.
 
-By clicking on a title you can go to the full view of the record.
+By clicking on a title, you can go to the full view of the record.
 
 |localtitlesshowtitle|
 
 From here you can Edit or Delete the record.
 
-If the record belongs to a locally created package you will see that
+If the record belongs to a locally created package, you will see that
 information here.
 
 |localtitlesshowtitle2|
 
-If the title is part of more than one package you can use the table
+If the title is part of more than one package, you can use the table
 filters to restrict your search further. Clicking on the Package link
 will take you through to the package itself.
 
@@ -599,12 +599,12 @@ will take you through to the package itself.
 Create a new local title record
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-From the ERM Home page click on the Titles link in the left hand menu
+From the ERM Home page click on the Titles link in the left-hand menu
 under Local.
 
-Get there: More > E-Resource management > eHoldings > Local > Titles
+Get there: More > E-resource management > eHoldings > Local > Titles
 
-Use the + New Title button at the top of the Titles table
+Use the 'New Title' button at the top of the Titles table.
 
 |newlocaltitlebutton|
 
@@ -641,12 +641,12 @@ We map the KBART metadata to MARC21 in the following way:
 
 -  publisher_name = 260$b
 
-When you save the record and look at the full view you will see a link
+When you save the record and look at the full view, you will see a link
 to the bibliographic record.
 
 |showlocaltitlebib|
 
-At the bottom of the creation/edit template you will see the option to
+At the bottom of the creation/edit template, you will see the option to
 add the title to a local package.
 
 |newlocaltitleaddtopackage|
@@ -663,7 +663,7 @@ A title can belong to multiple packages.
 Import a new local title record from a List
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If you want to quickly add multiple title records to your Local holdings
+If you want to quickly add multiple title records to your Local holdings,
 then you have the option to import from a Koha
 `List <https://koha-community.org/manual/latest/en/html/lists.html>`__.
 
@@ -672,7 +672,7 @@ then you have the option to import from a Koha
 First of all, create a Koha List (as described elsewhere in this manual)
 and add some bibliographic information to it (either by creating the
 record manually or by importing it via z39.50 or Stage MARC records).
-Once the List has been created you will see it in the table selection.
+Once the list has been created, you will see it in the table selection.
 
 |ermimportfromlist|
 
@@ -694,9 +694,9 @@ attached to your selected package.
 Packages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Get there: More > E-Resource management > eHoldings > Local > Packages
+Get there: More > E-resource management > eHoldings > Local > Packages
 
-On the Local Package home screen you will see a list of currently
+On the Local Package home screen, you will see a list of currently
 created local packages.
 
 |localpackages|
@@ -713,7 +713,7 @@ acquisitions.
 
 From this screen you can also use the Edit or Delete buttons.
 
-When you Edit a package you have the option to attach it to an Agreement
+When you edit a package, you have the option to attach it to an agreement
 you have already created.
 
 |localpackageseditpackage|
@@ -725,9 +725,9 @@ This package will then be viewable on the agreement record.
 Create a new local package record
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-Get there: More > E-Resource management > eHoldings > Local > Packages
+Get there: More > E-resource management > eHoldings > Local > Packages
 
-Select the + New package button
+Select the 'New package' button.
 
 |newpackagebutton|
 
@@ -743,15 +743,15 @@ The Vendor, Type, Content type and Notes fields are optional.
 Remove a local title from a package record
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-Get there: More > E-Resource management > eHoldings > Local > Titles
+Get there: More > E-resource management > eHoldings > Local > Titles
 
 Search for the title you want to remove from the Local titles list.
 
 |localtitlessearch|
 
-Click through to the title detail and use the Edit button
+Click through to the title detail and use the 'Edit' button.
 
-At the bottom of the screen use the “Remove from this package” link
+At the bottom of the screen use the “Remove from this package” link.
 
 |localtitleremovepackage|
 
@@ -789,11 +789,11 @@ Definitions:
 Create a Data Provider record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Data providers link in the left hand menu
+From the ERM Home page click on the Data providers link in the left-hand menu.
 
-Get there: More > E-Resource management > Data providers
+Get there: More > E-resource management > Data providers
 
-Use the "+ New data provider" button at the top of the Data Providers table
+Use the "New data provider" button at the top of the Data Providers table.
 
 |dataprovidersempty|
 
@@ -826,11 +826,11 @@ The Data providers home screen provides you with a list of your current data pro
 
 -  Test
 
-   -  The Test now button will access the SUSHI endpoint you have configured and test your credentials to ensure they are valid. If the Data provider is Inactive you will receive a warning that the test cannot be completed.
+   -  The 'Test now' button will access the SUSHI endpoint you have configured and test your credentials to ensure they are valid. If the Data provider is inactive, you will receive a warning that the test cannot be completed.
 
 |dataprovidertestinactive|
 
-   -  If the Data provider is Active you will receive a success or failure message.
+   -  If the Data provider is active, you will receive a success or failure message.
 
 |dataprovidertestsuccess|
 
@@ -850,7 +850,7 @@ You will also see a link to the background job. There is one background job per 
 
 |dataproviderrunjob|
 
-The summary page will give you a list of the report rows processed from the incoming COUNTER file and the number of provider title records imported into Koha. In addition it shows the number of usage statistic counts that have been added to the data provider title tables. Each successfully added new title will have a check mark next to it to indicate it has been newly added.
+The summary page will give you a list of the report rows processed from the incoming COUNTER file and the number of provider title records imported into Koha. In addition it shows the amount of usage statistic counts that have been added to the data provider title tables. Each successfully added new title will have a check mark next to it to indicate it has been newly added.
 
 |eusageharvest1|
 
@@ -871,7 +871,7 @@ If the title already exists in Koha then you will see an alert that it exists bu
 Data provider summary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Next to the New data provider button you will see a link to the Data provider summary. This gives you an at-a-glance view of all your Data providers, and the earliest and most recent data you have for each report type. 
+Next to the 'New data provider' button, you will see a link to the Data provider summary. This gives you an at-a-glance view of all your Data providers, and the earliest and most recent data you have for each report type. 
 
 |dataprovidersummary|
 
@@ -880,9 +880,9 @@ Next to the New data provider button you will see a link to the Data provider su
 Search and view a Data Provider record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Data providers link in the left hand menu.
+From the ERM Home page click on the Data providers link in the left-hand menu.
 
-Get there: More > E-Resource management > Data providers
+Get there: More > E-resource management > Data providers
 
 You will be presented with a list of existing Data providers in the system. You can use the table or column filters to search and
 filter data you are looking for (for example, all Data providers with the Status: Active).
@@ -894,11 +894,11 @@ Titles (TR), Platforms (PR), Items (IR) and Database (DR) reports.
 
 |showproviderdetail|
 
-If we look at Titles as an example, you can see a list of all harvested titles from this platform along with identifiers from the COUNTER report. Use the search boxes to narrow down your results. 
+If we look at Titles, as an example, you can see a list of all harvested titles from this platform along with identifiers from the COUNTER report. Use the search boxes to narrow down your results. 
 
 |showprovidertitles|
 
-The Import logs tab gives an audit trail of all harvests including the import date and time. You will also see a Download button which allows you to download the original COUNTER 5 file if you want to use it in another application or import it into a spreadsheet. You can also Delete the file from here along with the log entry. 
+The Import logs tab gives an audit trail of all harvests including the import date and time. You will also see a 'Download' button which allows you to download the original COUNTER 5 file if you want to use it in another application or import it into a spreadsheet. You can also Delete the file from here along with the log entry. 
 
 |showproviderimportlogs|
 
@@ -911,13 +911,13 @@ The Manual upload tab allows you to manually upload a COUNTER 5 file from your d
 Reports
 -----------------------------------------------------------------------------
 
-From the ERM Home page click on the Reports link in the left hand menu.
+From the ERM Home page click on the Reports link in the left-hand menu.
 
-Get there: More > E-Resource management > Reports
+Get there: More > E-resource management > Reports
 
 Click the "Create Report" tab to create a new report.
 
-On the Reports home page you will see a list of any "Saved reports" and also the ability to "Create report".
+On the Reports home page, you will see a list of any "Saved reports" and also the ability to "Create report".
 
 |eusagereports|
 
@@ -937,7 +937,7 @@ Select report data
 
 -  Data display (Required)
 
-   -  Depending on the nature of the data you are looking at you have a number of data displays: both monthly and annual counts, 
+   -  Depending on the nature of the data you are looking at, you have a number of data displays: both monthly and annual counts, 
       with or without totals; counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
 
 |eusagereportdatadisplay|
@@ -969,7 +969,7 @@ Select report data
 -  Choose access type
 
    -  For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these 
-      reports you will see that the access type field becomes active and offers an option of Controlled and OA_Gold.  
+      reports, you will see that the access type field becomes active and offers an option of Controlled and OA_Gold.  
 
 -  Start year (Required)
 
@@ -991,7 +991,7 @@ Select report data
 
 -  Keyword
 
-   -  Once you have selected a specific data provider you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
+   -  Once you have selected a specific data provider, you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
 
 |eusagereportkeyword|
 
@@ -1011,7 +1011,7 @@ Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-repo
 Select date display method
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-When set to Yes, the data will always be listed by a 12 month period from January to December. This is to make the report readable on the screen. On the report output you will have the option to toggle by year if you have selected data for more than one year. 
+When set to Yes, the data will always be listed by a 12-month period from January to December. This is to make the report readable on the screen. On the report output, you will have the option to toggle by year if you have selected data for more than one year. 
 
 When set to No, you will have one column for every month selected. Obviously, if you have many months selected you may be required to use your scrollbar to navigate the results on the page. 
 
@@ -1036,7 +1036,7 @@ Once your report is set up select Submit to run the query. A report with data di
 
 |eusageviewreport|
 
-Take note of the "Display by year" toggle at the top. If there is more than one year you can use this to update the table with data from previous years.
+Take note of the "Display by year" toggle at the top. If there is more than one year, you can use this to update the table with data from previous years.
 
 When you select No, you will be offered a list of months to select/deselect. 
 
