@@ -167,6 +167,8 @@ Description:
    up relevant records. For example when you search for cookery (the old
    term) you get titles with the heading of cooking (the new term).
 
+|seefrominadvancedsearch|
+
 .. Warning::
 
     You will need to reindex your bibliographic database when changing
