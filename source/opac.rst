@@ -1014,6 +1014,36 @@ the template to produce the output file.
 
     To use custom RSS feeds you need to turn on the :ref:`RSS cron job <cron-rss-feeds-label>`.
 
+.. _opac-cookies-label:
+
+Cookies information
+--------------------------------------------------------------------------------------------
+
+You can add information about cookies to your OPAC, with a banner and policy.
+
+|opaccookiebanner|
+
+From the cookie banner, users have the option to accept essential cookies or to view more information.
+When they click 'More information', the Cookies policy pops up.
+
+The cookie banner will be displayed on all pages until the user accepts cookies.
+
+To set up cookie information:
+
+-  Check whether you use non-essential cookies on your site.
+
+   -  Check for analytics tracking code in the :ref:`OpacUserJS system preference <opacuserjs-label>`.
+
+-  Move any tracking code you have to the :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
+
+-  Decide what text you want displayed on the cookie banner: add it to
+   the CookieConsentBar :ref:`HTML customization <html-customizations-label>`.
+
+-  Decide what content you want for the Cookies policy pop-up: add it to
+   the CookieConsentPopup :ref:`HTML customization <html-customizations-label>`.
+
+-  Switch the :ref:`CookieConsent system preference <cookieconsent-syspref>` to 'Require' and check the result.
+
 .. _opac-self-registration-label:
 
 OPAC self registration

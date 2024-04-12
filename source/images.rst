@@ -2444,6 +2444,9 @@
 .. |opacclubstab| image:: images/opac/opacclubstab.png
         :alt: A patron's 'Clubs' tab, there are several clubs in which the patron can enroll
 
+.. |opaccookiebanner| image:: images/opac/opaccookiebanner.png
+        :alt: OPAC cookie banner with the text 'The online catalog uses functional cookies: these are essential to make the site work.' and two buttons: 'Accept essential cookies' and 'More information'.
+
 .. |opacdetails| image:: images/opac/opacdetails.png
         :alt: Detailed record in the OPAC
 
