@@ -117,6 +117,23 @@ It is now possible to create a template to automatically fill the 'Published on
 :ref:`subscription-level <add-a-subscription-label>`, therefore, you can have
 different templates for different subscriptions.
 
+.. _whats-new-23-11-cookies-label:
+
+Cookies information
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New system preferences and HTML customizations allow for cookies information to be
+:ref:`added to the OPAC <opac-cookies-label>` and staff interface.
+
+-  Add your cookie banner text to the CookieConsentBar :ref:`HTML customization <html-customizations-label>`.
+
+-  Add your cookies policy to the CookieConsentPopup :ref:`HTML customization <html-customizations-label>`.
+
+-  Configure your non-essential cookies in the :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
+
+-  Switch on the :ref:`CookieConsent system preference <cookieconsent-syspref>`.
+
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
