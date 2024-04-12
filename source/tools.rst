@@ -3253,7 +3253,7 @@ Display locations
       
       .. Note::
 
-         The CookieConsentBar content will appear on the cookie banner in both the Opac
+         The CookieConsentBar content will appear on the cookie banner in both the OPAC
          and the staff interface.
 
    -  CookieConsentPopup: content will be used as the main body for the Cookies policy
@@ -3268,7 +3268,7 @@ Display locations
       
       .. Note::
 
-         The CookieConsentPopup content is used in both the Opac and the staff interface.
+         The CookieConsentPopup content is used in both the OPAC and the staff interface.
    
    -  opaccredits: content will appear at the bottom of the page
 

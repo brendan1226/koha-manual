@@ -1421,7 +1421,7 @@ Description:
 
 .. Note::
 
-	The same cookie banner and information will be displayed in both the Opac and the staff interface.
+	The same cookie banner and information will be displayed in both the OPAC and the staff interface.
 
 -  The cookie banner text is controlled via the CookieConsentBar :ref:`HTML customization <html-customizations-label>`.
 
@@ -1451,7 +1451,7 @@ Description:
    It works in conjunction with the :ref:`CookieConsent system preference <cookieconsent-syspref>`.
 
 -  When non-essential cookies are set up in CookieConsentedJS, they appear as options in the Cookies policy. The
-   Cookies policy is displayed when library users click the 'More information' button on the cookie banner.
+   Cookies policy is displayed when users click the 'More information' button on the cookie banner.
 
 .. Note::
 
