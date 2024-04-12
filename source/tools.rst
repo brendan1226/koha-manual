@@ -3244,6 +3244,32 @@ Display locations
          Make sure to use the text editor, not the WYSIWYG editor, in order
          to have line breaks in your text.
 
+   -  CookieConsentBar: content will appear on the banner displayed when
+      the :ref:`CookieConsent system preference <cookieconsent-syspref>` is enabled. 
+
+      .. Admonition:: Version
+
+         The CookieConsentBar display location was added in version 23.11 of Koha.
+      
+      .. Note::
+
+         The CookieConsentBar content will appear on the cookie banner in both the Opac
+         and the staff interface.
+
+   -  CookieConsentPopup: content will be used as the main body for the Cookies policy
+      that pops up when clicking 'More information' on the cookie banner.
+      
+      -  Choices for non-essential cookies are added to the Cookies policy via the
+      :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
+
+      .. Admonition:: Version
+
+         The CookieConsentPopup display location was added in version 23.11 of Koha.
+      
+      .. Note::
+
+         The CookieConsentPopup content is used in both the Opac and the staff interface.
+   
    -  opaccredits: content will appear at the bottom of the page
 
    -  OpacCustomSearch: content will replace the simple search bar at the
