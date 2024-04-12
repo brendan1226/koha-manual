@@ -1458,6 +1458,9 @@
 .. |ShowComponentRecordsStaffInterface| image:: images/cataloging/ShowComponentRecordsStaffInterface.png
         :alt: Record with component records shown in the 'Component' tab, in the staff interface
 
+.. |showtags| image:: images/cataloging/showtags.png
+        :alt: The basic cataloging editor, the Settings button is open and the mouse cursor is on the Show tags option. Other options are Switch to advanced editor, Show MARC tag documentation links, and Change framework with the list of existing frameworks.
+
 .. |sr_catalog_add| image:: images/cataloging/stockrotation/sr_catalog_add.png
         :alt: The 'Rota' tab in a detailed record in the staff interface catalog, the options are to add the item to a rota
 
@@ -3850,7 +3853,6 @@
 .. |image624| image:: images/circ/offlinesummary.png
 .. |image625| image:: images/circ/offlinecirclog.png
 .. |image626| image:: images/circ/offlinecircsuccess.png
-.. |image632| image:: images/cataloging/showtags.png
 .. |image634| image:: images/cataloging/catauthoritysearch.png
 .. |image635| image:: images/cataloging/catauthoritysearchresults.png
 .. |image636| image:: images/cataloging/dupfield.png

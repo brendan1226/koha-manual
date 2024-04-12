@@ -179,7 +179,7 @@ cataloging
    value in your :ref:`hide\_marc <hide-marc-label>` system preference or each
    user can check the box next to 'Show tags' found under 'Settings'.
 
-   |image632|
+   |showtags|
 
 -  To expand a collapsed tag click on the tag description
 
