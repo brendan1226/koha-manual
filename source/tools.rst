@@ -3110,7 +3110,12 @@ Koha's HTML customizations tool allows staff to post content to the OPAC.
 
 |additionalcontent|
 
-To add content to the OPAC:
+.. _addhtmlcustomization-label:
+
+Add a new HTML customization
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To add content:
 
 -  Click 'New entry'
 
@@ -3118,205 +3123,12 @@ To add content to the OPAC:
 
    -  Code: enter a unique code for this additional content item
 
-   -  Display location: choose where to put the content
+   -  Display location: choose where to put the content.
+   
+      -  See the list of all :ref:`display locations <htmlcustomizations-displaylocations>`
+         below for details about each one.
 
       |additionalcontentdisplaylocations|
-
-      -  OPAC locations
-
-         The following image shows where each block is displayed on the OPAC's
-         main page, for the blocks that are displayed on the main page.
-
-         |image1068|
-
-         .. Note::
-
-            The :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>`
-            feature is found in the tools module, and the news are managed in the
-            :ref:`news tool <news-label>`. The rest of the customizable
-            blocks are managed in the HTML customizations tool.
-
-         -  ArticleRequestsDisclaimerText: content will appear and patron will have
-            to accept before they can continue to the article request form; use
-            for any copyright/disclaimer patrons need to be aware of regarding
-            photocopies or scans of articles or chapters
-
-         -  CatalogConcernHelp: content will appear at the bottom of catalog
-            concern form when
-            :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
-            :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
-            The default text is "Please describe your concern clearly and the
-            library will try to deal with it as quickly as possible".
-
-         -  CatalogConcernTemplate: content will appear in the main text area of
-            the catalog concern form when
-            :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
-            :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
-            The default text is
-
-            ::
-
-             **Describe the concern**
-
-             A clear and concise description of what the concern is.
-
-             **To Reproduce**
-
-             Steps to reproduce the behavior:
-             1. Go to '...'
-             2. Click on '....'
-             3. Scroll down to '....'
-             4. See error
-
-             **Expected behavior**
-
-             A clear and concise description of what you expected to happen.
-
-            .. Tip::
-
-               Since this will be in a text field, there is no way to add formatting.
-               Make sure to use the text editor, not the WYSIWYG editor, in order
-               to have line breaks in your text.
-
-         -  opaccredits: content will appear at the bottom of the page
-
-         -  OpacCustomSearch: content will replace the simple search bar at the
-            top of the page
-
-         -  opacheader: content will appear at the top of the OPAC page
-
-         -  OpacLibraryInfo: content will appear in the
-            :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`, as well
-            as in the holdings table in the OPAC
-
-         -  OpacLoginInstructions: content will appear under the login box on
-            the OPAC's main page
-
-         -  OpacMaintenanceNotice: content will replace the default maintenance
-            message when the :ref:`OpacMaintenance <opacmaintenance-label>`
-            system preference is set to 'Show'.
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`OpacMaintenanceNotice <opacmaintenancenotice-label>` for
-               more information.
-
-         -  OpacMainUserBlock: content will appear in the middle of the OPAC's
-            main page
-
-         -  OpacMoreSearches: content will appear under the search box at the
-            top of the OPAC. By default (and depending on system preferences)
-            there is a link for Advanced Search, Course reserves, Authority search,
-            and Tag cloud. Any new searches will be added to the right of the already
-            present links.
-
-         -  OpacMySummaryNote: content will appear above the patron's summary and
-            below the welcome message when the patron logs in to the OPAC and
-            views their :ref:`'your summary' tab <your-summary-label>`.
-
-            |OpacMySummaryNote|
-
-         -  OpacNav: content will appear on the left hand column of the main page
-            and patron account on the OPAC. When on the patron account page, the
-            content in OpacNav will appear before the account tabs (summary,
-            charges, personal details, etc.)
-
-         -  OpacNavBottom: content will appear on the left hand column of the main
-            page and patron account on the OPAC. When on the patron account page,
-            the content in OpacNavBottom will appear after the account tabs (summary,
-            charges, personal details, etc.). On the main page, the content in
-            OpacNavBottom appears right below the content in OpacNav.
-
-         -  OpacNavRight: content will appear on the right side of the OPAC page
-
-         -  OPACResultsSidebar: content will appear on the
-            :ref:`search results <search-results-opac-label>` page below the
-            :ref:`list of facets <filters-label>` on the left side of the screen.
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`OPACResultsSidebar <opacresultssidebar-label>` for more
-               information.
-
-         -  OpacSuggestionInstructions: content will replace the text at the top
-            of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
-
-         -  OpacSuppressionMessage: content will appear on the OPAC when a
-            record is blocked. (See the :ref:`OpacSuppression <opacsuppression-label>`
-            system preference for more information.)
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`OpacSuppressionMessage <opacsuppressionmessage-label>`
-               for more information.
-
-         -  PatronSelfRegistrationAdditionalInstructions: content will be
-            displayed after the patron successfully
-            :ref:`creates a library account via the OPAC <opac-self-registration-label>`.
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`PatronSelfRegistrationAdditionalInstructions <patronselfregistrationadditionalinstructions-label>`
-               for more information.
-
-            .. Note::
-
-               Note that this only appears **after** the patron has registered.
-
-         -  SCOMainUserBlock: content will appear in the center of the
-            main page of the :ref:`self check-out <self-checkout-label>` screen.
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`SCOMainUserBlock <scomainuserblock-label>` for more
-               information.
-
-         -  SelfCheckHelpMessage: content will appear above the existing help
-            message when clicking the 'Help' link in the top right of the self
-            check-out interface.
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`SelfCheckHelpMessage <selfcheckhelpmessage-label>`
-               for more information.
-
-         -  SelfCheckInMainUserBlock: content will appear in the center of the
-            main page of the :ref:`self check-in <self-checkin-label>` screen.
-
-            .. Admonition:: Version
-
-               Prior to Koha version 23.11, this was a system preference. See
-               :ref:`SelfCheckInMainUserBlock <selfcheckinmainuserblock-label>`
-               for more information.
-
-      -  Staff interface locations
-
-         -  StaffAcquisitionsHome: content will appear at the bottom of the
-            :ref:`Acquisitions module <acquisitions-label>` main page.
-
-         -  StaffAuthoritiesHome: content will appear at the bottom of the
-            :ref:`Authorities <authorities-label>` main page.
-
-         -  StaffCataloguingHome: content will appear at the bottom of the
-            :ref:`Cataloguing module <cataloging-label>` main page.
-
-         -  StaffListsHome: content will appear at the bottom of the
-            :ref:`Lists <lists-label>` main page.
-
-         -  StaffPatronsHome: content will appear at the bottom of the
-            :ref:`Patrons module <patrons-label>` main page.
-
-         -  StaffPOSHome: content will appear at the bottom of the
-            :ref:`Point of sale <point-of-sale-label>` main page.
-
-         -  StaffSerialsHome: content will appear at the bottom of the
-            :ref:`Serials module <serials-label>` main page.
 
    -  Library: choose the library for which this content will be shown
 
@@ -3370,6 +3182,207 @@ To add content to the OPAC:
    -  Alternatively, click the arrow next to the 'Save' button and choose
       'Save and continue editing' if you need to stay on this page to continue
       editing the news item.
+
+.. _htmlcustomizations-displaylocations:
+
+Display locations
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  OPAC locations
+
+   The following image shows where each block is displayed on the OPAC's
+   main page, for the blocks that are displayed on the main page.
+
+   |image1068|
+
+   .. Note::
+
+      The :ref:`Quote of the day <quote-of-the-day-(qotd)-editor-label>`
+      feature is found in the tools module, and the news are managed in the
+      :ref:`news tool <news-label>`. The rest of the customizable
+      blocks are managed in the HTML customizations tool.
+
+   -  ArticleRequestsDisclaimerText: content will appear and patron will have
+      to accept before they can continue to the article request form; use
+      for any copyright/disclaimer patrons need to be aware of regarding
+      photocopies or scans of articles or chapters
+
+   -  CatalogConcernHelp: content will appear at the bottom of catalog
+      concern form when
+      :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+      :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+      The default text is "Please describe your concern clearly and the
+      library will try to deal with it as quickly as possible".
+
+   -  CatalogConcernTemplate: content will appear in the main text area of
+      the catalog concern form when
+      :ref:`reporting a concern in the OPAC <report-concern-opac-label>`, or
+      :ref:`reporting a concern in the staff interface <report-concern-staff-label>`.
+      The default text is
+
+      ::
+
+       **Describe the concern**
+
+       A clear and concise description of what the concern is.
+
+       **To Reproduce**
+
+       Steps to reproduce the behavior:
+       1. Go to '...'
+       2. Click on '....'
+       3. Scroll down to '....'
+       4. See error
+
+       **Expected behavior**
+
+       A clear and concise description of what you expected to happen.
+
+      .. Tip::
+
+         Since this will be in a text field, there is no way to add formatting.
+         Make sure to use the text editor, not the WYSIWYG editor, in order
+         to have line breaks in your text.
+
+   -  opaccredits: content will appear at the bottom of the page
+
+   -  OpacCustomSearch: content will replace the simple search bar at the
+      top of the page
+
+   -  opacheader: content will appear at the top of the OPAC page
+
+   -  OpacLibraryInfo: content will appear in the
+      :ref:`'Libraries' page in the OPAC <opaclibrariespage-label>`, as well
+      as in the holdings table in the OPAC
+
+   -  OpacLoginInstructions: content will appear under the login box on
+      the OPAC's main page
+
+   -  OpacMaintenanceNotice: content will replace the default maintenance
+      message when the :ref:`OpacMaintenance <opacmaintenance-label>`
+      system preference is set to 'Show'.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`OpacMaintenanceNotice <opacmaintenancenotice-label>` for
+         more information.
+
+   -  OpacMainUserBlock: content will appear in the middle of the OPAC's
+      main page
+
+   -  OpacMoreSearches: content will appear under the search box at the
+      top of the OPAC. By default (and depending on system preferences)
+      there is a link for Advanced Search, Course reserves, Authority search,
+      and Tag cloud. Any new searches will be added to the right of the already
+      present links.
+
+   -  OpacMySummaryNote: content will appear above the patron's summary and
+      below the welcome message when the patron logs in to the OPAC and
+      views their :ref:`'your summary' tab <your-summary-label>`.
+
+      |OpacMySummaryNote|
+
+   -  OpacNav: content will appear on the left hand column of the main page
+      and patron account on the OPAC. When on the patron account page, the
+      content in OpacNav will appear before the account tabs (summary,
+      charges, personal details, etc.)
+
+   -  OpacNavBottom: content will appear on the left hand column of the main
+      page and patron account on the OPAC. When on the patron account page,
+      the content in OpacNavBottom will appear after the account tabs (summary,
+      charges, personal details, etc.). On the main page, the content in
+      OpacNavBottom appears right below the content in OpacNav.
+
+   -  OpacNavRight: content will appear on the right side of the OPAC page
+
+   -  OPACResultsSidebar: content will appear on the
+      :ref:`search results <search-results-opac-label>` page below the
+      :ref:`list of facets <filters-label>` on the left side of the screen.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`OPACResultsSidebar <opacresultssidebar-label>` for more
+         information.
+
+   -  OpacSuggestionInstructions: content will replace the text at the top
+      of the :ref:`purchase suggestion form on the OPAC <purchase-suggestions-opac-label>`
+
+   -  OpacSuppressionMessage: content will appear on the OPAC when a
+      record is blocked. (See the :ref:`OpacSuppression <opacsuppression-label>`
+      system preference for more information.)
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`OpacSuppressionMessage <opacsuppressionmessage-label>`
+         for more information.
+
+   -  PatronSelfRegistrationAdditionalInstructions: content will be
+      displayed after the patron successfully
+      :ref:`creates a library account via the OPAC <opac-self-registration-label>`.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`PatronSelfRegistrationAdditionalInstructions <patronselfregistrationadditionalinstructions-label>`
+         for more information.
+
+      .. Note::
+
+         Note that this only appears **after** the patron has registered.
+
+   -  SCOMainUserBlock: content will appear in the center of the
+      main page of the :ref:`self check-out <self-checkout-label>` screen.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`SCOMainUserBlock <scomainuserblock-label>` for more
+         information.
+
+   -  SelfCheckHelpMessage: content will appear above the existing help
+      message when clicking the 'Help' link in the top right of the self
+      check-out interface.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`SelfCheckHelpMessage <selfcheckhelpmessage-label>`
+         for more information.
+
+   -  SelfCheckInMainUserBlock: content will appear in the center of the
+      main page of the :ref:`self check-in <self-checkin-label>` screen.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 23.11, this was a system preference. See
+         :ref:`SelfCheckInMainUserBlock <selfcheckinmainuserblock-label>`
+         for more information.
+
+-  Staff interface locations
+
+   -  StaffAcquisitionsHome: content will appear at the bottom of the
+      :ref:`Acquisitions module <acquisitions-label>` main page.
+
+   -  StaffAuthoritiesHome: content will appear at the bottom of the
+      :ref:`Authorities <authorities-label>` main page.
+
+   -  StaffCataloguingHome: content will appear at the bottom of the
+      :ref:`Cataloguing module <cataloging-label>` main page.
+
+   -  StaffListsHome: content will appear at the bottom of the
+      :ref:`Lists <lists-label>` main page.
+
+   -  StaffPatronsHome: content will appear at the bottom of the
+      :ref:`Patrons module <patrons-label>` main page.
+
+   -  StaffPOSHome: content will appear at the bottom of the
+      :ref:`Point of sale <point-of-sale-label>` main page.
+
+   -  StaffSerialsHome: content will appear at the bottom of the
+      :ref:`Serials module <serials-label>` main page.
 
 .. _additional-content-pages-label:
 
