@@ -1001,21 +1001,26 @@ Description:
 .. _enableadvancedcatalogingeditor-label:
 
 EnableAdvancedCatalogingEditor
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Asks: \_\_\_ the advanced cataloging editor.
 
 Default: Don't enable
 
-Asks: \_\_\_ the advanced cataloging editor.
+Values:
+
+-  Don't enable
+
+-  Enable
 
 Description:
 
 -  This system preference will allow you to choose between a basic editor and a
    advanced editor for cataloging.
 
-    **Note**
+.. Note::
 
-    This feature does not currently include any support for
-    UNIMARC or NORMARC fixed fields.
+   This feature does not currently include any support for UNIMARC fixed fields.
 
 .. _record-structure-label:
 
