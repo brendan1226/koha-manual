@@ -860,6 +860,9 @@
 .. |saveconfirmation| image:: images/admin/globalprefs/saveconfirmation.png
         :alt: Screenshot of the Features system preferences for the Accounting section. There is an overlaid message reading 'Saved preference AutoCreditNumber'.
 
+.. |seefrominadvancedsearch| image:: images/admin/globalprefs/seefrominadvancedsearch.png
+        :alt: Screenshot of Advanced search form with tooltip message showing that 'See from' headings are included
+
 .. |ShowReviewerPhoto| image:: images/admin/globalprefs/ShowReviewerPhoto.png
         :alt: A comment in the 'Recent comments' section, showing the title and bibliographic information, the comment, the date of the comment, the reviewer's name and their picture
 
