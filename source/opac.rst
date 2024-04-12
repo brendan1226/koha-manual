@@ -404,10 +404,13 @@ chapter of this manual, which deal with these features in the staff interface.
 Lists
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Patrons can manage their own private lists by visiting the 'Lists' section of
-their account.
+Patrons can manage their own private lists and find all public lists by visiting
+the 'Lists' section of their account.
 
 |yourlists|
+
+The 'Modification date' column shows when the list was last modified and is
+helpful for quickly finding out how up to date the list is.
 
 .. _creating-lists-label:
 
