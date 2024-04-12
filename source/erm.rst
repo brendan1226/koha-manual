@@ -3,18 +3,21 @@
 .. _erm-label:
 
 E-resource management
-===============================================================
+===============================================================================
 
-The E-resource management (ERM) module is used to track the selection, acquisition, licensing, access, maintenance, usage,
-evaluation, retention, and de-selection of a library’s electronic information resources. These resources can include
-electronic journals, electronic books, streaming media, databases, datasets and computer software.
+The E-resource management (ERM) module is used to track the selection,
+acquisition, licensing, access, maintenance, usage, evaluation, retention, and
+de-selection of a library’s electronic information resources. These resources
+can include electronic journals, electronic books, streaming media, databases,
+datasets and computer software.
 
-To use the E-resource management (ERM) module, you must enable the :ref:`ERMModule <erm-ermmodule-label>` system preference.
+To use the E-resource management (ERM) module, you must enable the
+:ref:`ERMModule <erm-ermmodule-label>` system preference.
 
 .. _erm-homepage-label:
 
 ERM home page
----------------------------------------------------------------
+-------------------------------------------------------------------------------
 
 Get there: More > E-resource management
 
@@ -28,14 +31,15 @@ Search bar
 The search bar allows you to quickly search agreement records and
 (Local) packages or titles.
 
-Packages or titles from third-party knowledge bases are not searchable from here; go to the :ref:`eHoldings <erm-eholdings-label>` instead.
+Packages or titles from third-party knowledge bases are not searchable from
+here; go to the :ref:`eHoldings <erm-eholdings-label>` instead.
 
 |ermsearchbar|
 
 .. _erm-agreements-label:
 
 Agreements
-----------------------------------------------------------------------
+-------------------------------------------------------------------------------
 
 In ERM terms, Agreements describe what electronic subscriptions you can
 access whereas Licenses are used to describe what you can do with those
@@ -44,31 +48,33 @@ resources.
 .. Note::
 
    Before you start to create new Agreement records, ensure your staff
-   users have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>` and that you
-   have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also,
-   ensure you have reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
+   users have either the superlibrarian or the erm
+   :ref:`patron permission <patron-permissions-label>` and that you have
+   reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit
+   your needs. Also, ensure you have reviewed the
+   :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 .. _create-agreement-label:
 
 Create an Agreement record
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM Home page click on the Agreements link in the left-hand
-menu
+From the ERM Home page click on the Agreements link in the left-hand menu.
 
 Get there: More > E-Resource management > Agreements
 
-Use the + New Agreement button at the top of the Agreements table
+Use the + New Agreement button at the top of the Agreements table.
 
 |newagreementbutton|
 
 You are required to give the Agreement a Name, Description and Status.
-The status determines if this agreement is active or not. All other
-fields are optional.
+The status determines if this agreement is active or not. All other fields are
+optional.
 
-The agreement can, optionally, be attached to an existing :ref:`Vendor record <vendors-label>` 
-in the acquisitions module. This allows you to keep a record of who
-supplied the e-resources and also to create purchase orders against it.
+The agreement can, optionally, be attached to an existing
+:ref:`Vendor record <vendors-label>` in the acquisitions module. This allows
+you to keep a record of who supplied the e-resources and also to create purchase
+orders against it.
 
 The Closure reason field will stay grayed out until you give the
 agreement the status of “closed” at which point it will become active.
@@ -105,12 +111,15 @@ license alongside the agreement.
    
    -  You can attach multiple users to an agreement.
    
-   -  In order to be attached to an agreement a staff user must have either the superlibrarian or
-      the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear in the list when you
-      try and select a user. This also keeps the list of patrons to a small,
-      manageable, size by excluding your library patrons.
+   -  In order to be attached to an agreement a staff user must have either the
+      superlibrarian or
+      the erm :ref:`patron permission <patron-permissions-label>`, otherwise
+      they will not appear in the list when you try and select a user. This
+      also keeps the list of patrons to a small, manageable, size by excluding
+      your library patrons.
    
-   -  When you attach a user, you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
+   -  When you attach a user, you also assign them a role from the
+      :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
 |agreementuser|
 
@@ -120,8 +129,8 @@ license alongside the agreement.
       created under licenses, use the “Add new license” button. An agreement
       can be attached to one or more license records.
    
-   -  Select the license name from the drop-down list of licenses you have previously
-      created and give it a status.
+   -  Select the license name from the drop-down list of licenses you have
+      previously created and give it a status.
 
    -  The Physical location is where you may have stored a paper
       version of the document within your library.
@@ -147,21 +156,21 @@ license alongside the agreement.
    
    -  This is not meant to be for license documents (which
       are attached to license records) but other correspondence with a
-      provider, information about the resources, etc. If you decide to only record agreement information and not licenses then you can, of course,
+      provider, information about the resources, etc. If you decide to only
+      record agreement information and not licenses then you can, of course,
       also attach the license documents themselves.
    
-   -  The physical location is where any paper version of the correspondence is held in the library and
-      the URI a link to any online copy.
+   -  The physical location is where any paper version of the correspondence is
+      held in the library and the URI a link to any online copy.
 
 |ermdocuments|
 
 .. _search-view-agreement-record:
 
 Search and view an Agreement record
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the ERM home page, click on the Agreements link in the left-hand
-menu.
+From the ERM home page, click on the Agreements link in the left-hand menu.
 
 Get there: More > E-resource management > Agreements
 
@@ -208,7 +217,7 @@ publishers for specific titles, this is left to the provider.
 .. _erm-licenses-label:
 
 Licenses
-------------------------------------------------
+-------------------------------------------------------------------------------
 
 A license explains what you can do with the content you have subscribed
 to. It is, in effect, the contract or Terms of Use.
@@ -221,7 +230,7 @@ a list of licenses you have, it can work on its own.
 .. _erm-create-license-record-label:
 
 Create a license record
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From the ERM Home page click on the Licenses link in the left-hand menu.
 
@@ -235,9 +244,9 @@ You are required to give the License a Name, Description, Type and
 Status. The status determines if this agreement is active or not. All
 other fields are optional.
 
-The license can, optionally, be attached to an existing :ref:`Vendor record <vendors-label>` in
-the acquisitions module. This allows you to keep a record of which
-vendor the license is with.
+The license can, optionally, be attached to an existing
+:ref:`Vendor record <vendors-label>` in the acquisitions module. This allows
+you to keep a record of which vendor the license is with.
 
 The license will have both a start date and end date, these may differ
 from the dates in an agreement period.
@@ -253,11 +262,14 @@ from the dates in an agreement period.
    -  You can attach multiple users to a license.
    
    -  In order to be attached to a license a
-      staff user must have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>`, otherwise they will not appear
-      in the list when you try and select a user. This also keeps the list of
-      patrons to a small, manageable, size by excluding your library patrons.
+      staff user must have either the superlibrarian or the erm
+      :ref:`patron permission <patron-permissions-label>`, otherwise they will
+      not appear in the list when you try and select a user. This also keeps the
+      list of patrons to a small, manageable, size by excluding your library
+      patrons.
    
-   -  When you attach a user, you also assign them a role from the :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
+   -  When you attach a user, you also assign them a role from the
+      :ref:`ERM_USER_ROLES authorized value <authorized-values-label>`.
 
 |licenseuser|
 
@@ -286,7 +298,7 @@ from the dates in an agreement period.
 .. _erm-search-view-license-record:
 
 Search and view a license record
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From the ERM Home page click on the Licenses link in the left-hand menu.
 
@@ -313,13 +325,14 @@ license document(s).
 .. _erm-eholdings-label:
 
 eHoldings
----------------------------------------------------------------
+-------------------------------------------------------------------------------
 
 Definition of terms:
 
 -  **Resource**
 
-   -  A resource is an instance of a title. Consequently a resource would have a separate resource ID for each occurrence of the title in a package.
+   -  A resource is an instance of a title. Consequently a resource would have
+      a separate resource ID for each occurrence of the title in a package.
    
    -  For example: Teise / Law belongs in
 
@@ -331,31 +344,40 @@ Definition of terms:
 
 -  **Knowledge base (KB)**
 
-   -  A knowledge base is an extensive database maintained by a knowledge base supplier (for example, EBSCO) that contains information about electronic resources such as title lists and coverage dates, etc. Knowledge bases typically organize the resources provided by a content provider into collections or databases that reflect specific content provider offerings, for example packages of e-journals, e-books, or other materials.
+   -  A knowledge base is an extensive database maintained by a knowledge base
+      supplier (for example, EBSCO) that contains information about electronic
+      resources such as title lists and coverage dates, etc. Knowledge bases
+      typically organize the resources provided by a content provider into
+      collections or databases that reflect specific content provider offerings,
+      for example packages of e-journals, e-books, or other materials.
 
 -  **Providers**
 
-   -  The provider of the e-resource, for example, the vendor, consortia or publisher.
+   -  The provider of the e-resource, for example, the vendor, consortia or
+      publisher.
 
 -  **Packages**
 
-   -   A collection of e-resource titles bundled together and distributed by a provider.
+   -  A collection of e-resource titles bundled together and distributed by a
+      provider.
 
 -  **Titles**
 
-   -  The individual e-resources, for example a journal or e-book, usually contained within a package.
+   -  The individual e-resources, for example a journal or e-book, usually
+      contained within a package.
 
 Get there: More > E-resource management
 
 On the left-hand navigation menu, you will see links for each provider
-you have configured in the :ref:`ERMProviders <erm-ermproviders-label>` system preference.
+you have configured in the :ref:`ERMProviders <erm-ermproviders-label>` system
+preference.
 
 |ermmenu|
 
 .. _erm-eholdings-ebsco-label:
 
 EBSCO
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The integration with the EBSCO global knowledge base is facilitated via
 their
@@ -371,7 +393,7 @@ locally in your Koha system.
 .. _packages-label:
 
 Packages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Get there: More > E-resource management > EBSCO > Packages
 
@@ -381,11 +403,18 @@ On the Package home screen you will see a search box
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real time against the EBSCO knowledge base (using
-your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters: -
+your Customer ID in the
+:ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>`
+system preference). There are two filters:
 
--  Content type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular content type (as defined by EBSCO).
+-  Content type: This filter is provided by EBSCO as part of their HoldingsIQ
+   API and allows you to narrow down your search to a particular content type
+   (as defined by EBSCO).
 
--  Select status - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to material that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for packages that you have already subscribed to.
+-  Select status: This filter is provided by EBSCO as part of their HoldingsIQ
+   API and allows you to narrow down your search to material that you may
+   already have added to your holdings through EBSCOadmin. So, for example, you
+   can search for packages that you have already subscribed to.
 
 Any package which is already selected is indicated by a check mark on
 the right-hand side of the title.
@@ -416,7 +445,7 @@ group of titles. This can be by Publication type, Selection status
 .. _erm-ebsco-addpackage-label:
 
 Add package to an Agreement
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 In the example above, you can see that this package has already been
 added to the existing Agreement record in Koha (called Journal
@@ -447,7 +476,7 @@ will receive the following error message:
 .. _erm-ebsco-remove-package-holdings:
 
 Add/remove package from holdings
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 From the package view, you are also able to add or remove a complete
 package from your EBSCO holdings.
@@ -475,7 +504,7 @@ come from).
 .. _erm-ebsco-remove-title-package:
 
 Add/remove title from package
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 You can add or remove a title from a package you are subscribed to.
 
@@ -488,7 +517,7 @@ title to holdings’ button to do this.
 .. _erm-ebsco-titles-label:
 
 Titles
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Get there: More > E-resource management > EBSCO > Titles
 
@@ -498,11 +527,18 @@ On the Titles home screen, you will see a search box.
 
 Koha acts as a “proxy” for the EBSCO HoldingsIQ service so any search
 you do here is done in real time against the EBSCO knowledge base (using
-your Customer ID in the :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system preference). There are two filters:
+your Customer ID in the
+:ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` system
+preference). There are two filters:
 
--  Publication type - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to a particular publication type (as defined by EBSCO).
+-  Publication type: This filter is provided by EBSCO as part of their
+   HoldingsIQ API and allows you to narrow down your search to a particular
+   publication type (as defined by EBSCO).
 
--  Select status - This filter is provided by EBSCO as part of their HoldingsIQ API and allows you to narrow down your search to titles that you may already have added to your holdings through EBSCOadmin. So, for example, you can search for titles that you have already subscribed to.
+-  Select status: This filter is provided by EBSCO as part of their HoldingsIQ
+   API and allows you to narrow down your search to titles that you may already
+   have added to your holdings through EBSCOadmin. So, for example, you can
+   search for titles that you have already subscribed to.
 
 Any title which is already selected is indicated by a check mark on the
 right-hand side of the title.
@@ -558,7 +594,7 @@ package or to packages that are already selected in your holdings.
 .. _erm-eholdings-local-label:
 
 Local
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Local holdings are electronic holdings which are not contained in a
 global knowledge base but, instead (unlike EBSCO holdings) are stored in
@@ -567,7 +603,7 @@ the local Koha database tables (erm_eholdings_titles).
 .. _titles-1:
 
 Titles
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Get there: More > E-resource management > eHoldings > Local > Titles
 
@@ -597,7 +633,7 @@ will take you through to the package itself.
 .. _eholdings-local-create-title-label:
 
 Create a new local title record
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 From the ERM Home page click on the Titles link in the left-hand menu
 under Local.
@@ -661,7 +697,7 @@ A title can belong to multiple packages.
 .. _import-from-list-label:
 
 Import a new local title record from a List
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you want to quickly add multiple title records to your Local holdings,
 then you have the option to import from a Koha
@@ -692,7 +728,7 @@ attached to your selected package.
 .. _packages-1:
 
 Packages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Get there: More > E-resource management > eHoldings > Local > Packages
 
@@ -723,7 +759,7 @@ This package will then be viewable on the agreement record.
 .. _eholdings-local-create-package-label:
 
 Create a new local package record
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 Get there: More > E-resource management > eHoldings > Local > Packages
 
@@ -741,7 +777,7 @@ The Vendor, Type, Content type and Notes fields are optional.
 .. _eholdings-local-remove-title-package:
 
 Remove a local title from a package record
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 Get there: More > E-resource management > eHoldings > Local > Titles
 
@@ -751,110 +787,155 @@ Search for the title you want to remove from the Local titles list.
 
 Click through to the title detail and use the 'Edit' button.
 
-At the bottom of the screen use the “Remove from this package” link.
+At the bottom of the screen use the 'Remove from this package' link.
 
 |localtitleremovepackage|
 
 .. _erm-dataproviders-label:
 
 Data Providers
-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
 
 .. Admonition:: Version
 
    This component of ERM was introduced in version 23.11 of Koha.
 
-Data Providers (or Data Platforms) are the organizations who provide usage statistics for your electronic resources. This could be a vendor or a platform provider. The data provider record contains information about SUSHI credentials and any COUNTER data which has been harvested from the provider.
+Data Providers (or Data Platforms) are the organizations who provide usage
+statistics for your electronic resources. This could be a vendor or a platform
+provider. The data provider record contains information about SUSHI credentials
+and any COUNTER data which has been harvested from the provider.
 
 Definitions:
 
--  `SUSHI <https://www.niso.org/standards-committees/sushi>`_ (Standardized Usage Statistics Harvesting Initiative)
-   is an ANSI/NISO standard that defines the model for harvesting e-resource usage data. It is designed to work with COUNTER. 
+-  `SUSHI <https://www.niso.org/standards-committees/sushi>`_ (Standardized
+   Usage Statistics Harvesting Initiative) is an ANSI/NISO standard that defines
+   the model for harvesting e-resource usage data. It is designed to work with
+   COUNTER.
 
--  COUNTER provides the standard that enables the knowledge community to count the use of electronic resources.
-   Known as the `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_, the standard
-   ensures vendors and publishers can provide their library customers with consistent, credible and comparable usage data.
+-  COUNTER provides the standard that enables the knowledge community to count
+   the use of electronic resources. Known as the
+   `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_,
+   the standard ensures vendors and publishers can provide their library
+   customers with consistent, credible and comparable usage data.
    Koha currently only supports version 5 of the COUNTER standard. 
 
 
 .. Note::
 
-   Before you start to create new Data provider records, ensure your staff users have either
-   the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>` and that
-   you have reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit your needs. Also, ensure you have 
-   reviewed the :ref:`ERM system preferences <erm-system-preferences-label>`.
+   Before you start to create new Data provider records, ensure your staff users
+   have either the superlibrarian or the erm
+   :ref:`patron permission <patron-permissions-label>` and that you have
+   reviewed the :ref:`ERM authorized values <authorized-values-label>` to suit
+   your needs. Also, ensure you have reviewed the
+   :ref:`ERM system preferences <erm-system-preferences-label>`.
 
 .. _erm-dataproviders-create-label:
 
 Create a Data Provider record
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From the ERM Home page click on the Data providers link in the left-hand menu.
 
 Get there: More > E-resource management > Data providers
 
-Use the "New data provider" button at the top of the Data Providers table.
+Use the 'New data provider' button at the top of the Data Providers table.
 
 |dataprovidersempty|
 
-You are required to give the Data provider a name and list of report type(s). Koha, by default, will search the `Project Counter Registry <https://registry.projectcounter.org/>`_ and add the provider details automatically for you unless you select the "Create manually" button. 
+You are required to give the Data provider a name and list of report type(s).
+Koha, by default, will search the
+`Project Counter Registry <https://registry.projectcounter.org/>`_ and add the
+provider details automatically for you unless you select the 'Create manually'
+button.
 
-Start typing in the Data provider name box to see a list of providers registered on the `Project Counter Registry <https://registry.projectcounter.org/>`_. 
+Start typing in the Data provider name box to see a list of providers registered
+on the `Project Counter Registry <https://registry.projectcounter.org/>`_.
 
 |adddataprovidername|
 
-By setting the Harvester status to “Active” it will be picked up by the background harvesting cronjob (*erm_run_harvester.pl*).  
+By setting the Harvester status to 'Active' it will be picked up by the
+background harvesting cronjob (*erm_run_harvester.pl*).
 
-Report types is a required field and this defines which report type data is harvested from the provider. If you have created the provider from the Project Counter Registry then the report types supported will be automatically pulled through to the report types list and you can choose to select from that list or Select All. For more information about the report types, see `here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_. If you are unsure which report types your provider supports, and you are creating your provider manually, check the Project Counter Registry and search for the provider. 
+Report types is a required field and this defines which report type data is
+harvested from the provider. If you have created the provider from the Project
+Counter Registry then the report types supported will be automatically pulled
+through to the report types list and you can choose to select from that list or
+Select All. For more information about the report types, see
+`here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_. If you
+are unsure which report types your provider supports, and you are creating your
+provider manually, check the Project Counter Registry and search for the
+provider.
 
 |counterregistrywiley|
 
 |adddataproviderreporttype|
 
-If you do not create the provider manually, the SUSHI credentials will be completed with information from the Registry. The "Credentials information" is also pulled through to assist you with the information you need to request from the provider. This may include a Customer Id, Requester Id or API key. You may also be required to provide a requester name and email. 
+If you do not create the provider manually, the SUSHI credentials will be
+completed with information from the Registry. The 'Credentials information' is
+also pulled through to assist you with the information you need to request from
+the provider. This may include a Customer Id, Requester Id or API key. You may
+also be required to provide a requester name and email.
 
 |adddataprovidersushi|
 
-You can toggle between the "Create manually" and "Create from registry" buttons depending on whether you want to input the information yourself or take it from the registry. You can also take the information from the registry and then toggle to "Create manually" if you want to update things like the name. 
+You can toggle between the 'Create manually' and 'Create from registry' buttons
+depending on whether you want to input the information yourself or take it from
+the registry. You can also take the information from the registry and then
+toggle to 'Create manually' if you want to update things like the name.
 
 .. _erm-dataproviders-home-label:
 
 Data providers home screen
-~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The Data providers home screen provides you with a list of your current data providers. You can see at a glance whether they are active or inactive and when the last harvest of that platform took place. Use the table filters to search for a specific Data provider. The four action buttons work as follows:
+The Data providers home screen provides you with a list of your current data
+providers. You can see at a glance whether they are active or inactive and when
+the last harvest of that platform took place. Use the table filters to search
+for a specific Data provider. The four action buttons work as follows:
 
 -  Test
 
-   -  The 'Test now' button will access the SUSHI endpoint you have configured and test your credentials to ensure they are valid. If the Data provider is inactive, you will receive a warning that the test cannot be completed.
+   -  The 'Test now' button will access the SUSHI endpoint you have configured
+      and test your credentials to ensure they are valid. If the Data provider
+      is inactive, you will receive a warning that the test cannot be completed.
 
 |dataprovidertestinactive|
 
-   -  If the Data provider is active, you will receive a success or failure message.
+   -  If the Data provider is active, you will receive a success or failure
+      message.
 
 |dataprovidertestsuccess|
 
 -  Run now
 
-   -  This will trigger an immediate harvest of the source. Run now also prompts you to provide a start and end harvest date.
+   -  This will trigger an immediate harvest of the source. Run now also
+      prompts you to provide a start and end harvest date.
 
 .. Tip::
 
-   Instead of manually clicking "Run now" for every provider when you need to check new usage statistics,
-   you can set up the :ref:`harvesting cron job <cron-ermrunharvester-label>` on your server. The erm\_run\_harvester.pl
-   script will harvest the SUSHI data for all active usage data providers at regular intervals.
+   Instead of manually clicking 'Run now' for every provider when you need to
+   check new usage statistics,
+   you can set up the :ref:`harvesting cron job <cron-ermrunharvester-label>`
+   on your server. The erm\_run\_harvester.pl script will harvest the SUSHI
+   data for all active usage data providers at regular intervals.
 
 |dataproviderrunnow|
 
-You will also see a link to the background job. There is one background job per report type.
+You will also see a link to the background job. There is one background job per
+report type.
 
 |dataproviderrunjob|
 
-The summary page will give you a list of the report rows processed from the incoming COUNTER file and the number of provider title records imported into Koha. In addition it shows the amount of usage statistic counts that have been added to the data provider title tables. Each successfully added new title will have a check mark next to it to indicate it has been newly added.
+The summary page will give you a list of the report rows processed from the
+incoming COUNTER file and the number of provider title records imported into
+Koha. In addition it shows the amount of usage statistic counts that have been
+added to the data provider title tables. Each successfully added new title will
+have a check mark next to it to indicate it has been newly added.
 
 |eusageharvest1|
 
-If the title already exists in Koha then you will see an alert that it exists but any counts have been updated. 
+If the title already exists in Koha then you will see an alert that it exists
+but any counts have been updated.
 
 |eusageharvest2|
 
@@ -869,183 +950,228 @@ If the title already exists in Koha then you will see an alert that it exists bu
 .. _erm-dataproviders-summary-label:
 
 Data provider summary
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Next to the 'New data provider' button, you will see a link to the Data provider summary. This gives you an at-a-glance view of all your Data providers, and the earliest and most recent data you have for each report type. 
+Next to the 'New data provider' button, you will see a link to the Data provider
+summary. This gives you an at-a-glance view of all your Data providers, and the
+earliest and most recent data you have for each report type.
 
 |dataprovidersummary|
 
 .. _erm-dataproviders-search-label:
 
 Search and view a Data Provider record
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 From the ERM Home page click on the Data providers link in the left-hand menu.
 
 Get there: More > E-resource management > Data providers
 
-You will be presented with a list of existing Data providers in the system. You can use the table or column filters to search and
-filter data you are looking for (for example, all Data providers with the Status: Active).
+You will be presented with a list of existing Data providers in the system. You
+can use the table or column filters to search and filter data you are looking
+for (for example, all Data providers with the Status: Active).
 
 Clicking on the Name of the Data providers will take you through to the full view.
 
-From here you can see a summary of the report types and SUSHI credentials but also some tabs which contain harvested data for
-Titles (TR), Platforms (PR), Items (IR) and Database (DR) reports. 
+From here you can see a summary of the report types and SUSHI credentials but
+also some tabs which contain harvested data for Titles (TR), Platforms (PR),
+Items (IR) and Database (DR) reports.
 
 |showproviderdetail|
 
-If we look at Titles, as an example, you can see a list of all harvested titles from this platform along with identifiers from the COUNTER report. Use the search boxes to narrow down your results. 
+If we look at Titles, as an example, you can see a list of all harvested titles
+from this platform along with identifiers from the COUNTER report. Use the
+search boxes to narrow down your results.
 
 |showprovidertitles|
 
-The Import logs tab gives an audit trail of all harvests including the import date and time. You will also see a 'Download' button which allows you to download the original COUNTER 5 file if you want to use it in another application or import it into a spreadsheet. You can also Delete the file from here along with the log entry. 
+The Import logs tab gives an audit trail of all harvests including the import
+date and time. You will also see a 'Download' button which allows you to
+download the original COUNTER 5 file if you want to use it in another application
+or import it into a spreadsheet. You can also Delete the file from here along
+with the log entry.
 
 |showproviderimportlogs|
 
-The Manual upload tab allows you to manually upload a COUNTER 5 file from your desktop. Use this for providers who don’t provide a SUSHI endpoint but can provide you with COUNTER compatible files via email or some other mechanism.
+The Manual upload tab allows you to manually upload a COUNTER 5 file from your
+desktop. Use this for providers who don’t provide a SUSHI endpoint but can
+provide you with COUNTER compatible files via email or some other mechanism.
 
 |showprovidermanualupload|
 
 .. _erm-reports-label:
 
 Reports
------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
 
 From the ERM Home page click on the Reports link in the left-hand menu.
 
 Get there: More > E-resource management > Reports
 
-Click the "Create Report" tab to create a new report.
+Click the 'Create Report' tab to create a new report.
 
-On the Reports home page, you will see a list of any "Saved reports" and also the ability to "Create report".
+On the Reports home page, you will see a list of any 'Saved reports' and also
+the ability to 'Create report'.
 
 |eusagereports|
 
 .. _erm-reports-create-label:
 
 Create report
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Usage statistics reports are located under the ERM module rather than the general Koha reporting module because of the unique nature of the statistical data. 
+Usage statistics reports are located under the ERM module rather than the
+general Koha reporting module because of the unique nature of the statistical
+data.
 
 |eusagecreatereport|
 
 .. _erm-select-report-data-label:
 
 Select report data
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 -  Data display (Required)
 
-   -  Depending on the nature of the data you are looking at, you have a number of data displays: both monthly and annual counts, 
-      with or without totals; counts by metric type, Total or Unique item requests. You can also use data provider totals to get a single overall count. 
+   -  Depending on the nature of the data you are looking at, you have a number
+      of data displays: both monthly and annual counts, with or without totals;
+      counts by metric type, Total or Unique item requests. You can also use
+      data provider totals to get a single overall count.
 
 |eusagereportdatadisplay|
 
 -  Choose data provider
 
-   -  You can specifically look at data for a single Data Provider (platform) by selecting the data provider from the drop-down list. 
+   -  You can specifically look at data for a single Data Provider (platform)
+      by selecting the data provider from the dropdown list.
 
 |eusagereportdataprovider|
 
 -  Choose report (Required)
 
-   -  Once you have selected a data provider, you can only select a report type that is in use in the data provider record. So, if the 
-      data provider supports TR_J1 and TR_J2 for example, these are the only report types you will see listed. 
+   -  Once you have selected a data provider, you can only select a report type
+      that is in use in the data provider record. So, if the data provider
+      supports TR_J1 and TR_J2 for example, these are the only report types you
+      will see listed.
 
-   -  If you select the report type before the provider, this will limit the drop-down list of providers to those who support that report type.
+   -  If you select the report type before the provider, this will limit the
+      drop-down list of providers to those who support that report type.
 
 |eusagereportchoosereport|
 
 -  Choose metric type
 
-   -  The metric types which display depend on the report type you have selected. Some metric types only apply to certain report types.
-      For example, TR_J1 supports Total Item Requests and Unique Item Requests whereas PR_P1 will give you Searches platform. 
+   -  The metric types which display depend on the report type you have
+      selected. Some metric types only apply to certain report types.
+      For example, TR_J1 supports Total Item Requests and Unique Item Requests
+      whereas PR_P1 will give you Searches platform.
 
-   -  If you don't select a metric type, all metric types will be displayed in your report. 
+   -  If you don't select a metric type, all metric types will be displayed in
+      your report.
 
 |eusagereportmetric|
 
 -  Choose access type
 
-   -  For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken down further into access types. When you select one of these 
-      reports, you will see that the access type field becomes active and offers an option of Controlled and OA_Gold.  
+   -  For some very specific reports (e.g. TR_J3 and TR_B3) the data is broken
+      down further into access types. When you select one of these reports, you
+      will see that the access type field becomes active and offers an option
+      of Controlled and OA_Gold.
 
 -  Start year (Required)
 
-   -  You must provide a start year for your report data. 
+   -  You must provide a start year for your report data.
 
 -  Start month
 
-   -  You can (optionally) specify a month if you are trying to look at data for a specific period. 
+   -  You can (optionally) specify a month if you are trying to look at data
+      for a specific period.
 
 -  End year (Required)
 
-   -  You must provide an end year for your report data. 
+   -  You must provide an end year for your report data.
 
 -  End month
 
-   -  You can (optionally) specify a month if you are trying to look at data for a specific period.
+   -  You can (optionally) specify a month if you are trying to look at data
+      for a specific period.
 
 |eusagereportdates|
 
 -  Keyword
 
-   -  Once you have selected a specific data provider, you can use the Keyword option to search for a specific title. This allows you to see statistics for a particular publication. 
+   -  Once you have selected a specific data provider, you can use the Keyword
+      option to search for a specific title. This allows you to see statistics
+      for a particular publication.
 
 |eusagereportkeyword|
 
 .. _erm-select-report-columns-label:
 
 Select report columns
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-By default, the Provider name is output to your report but you can also include additional data which is included in your COUNTER report such as Publisher, DOI etc. 
+By default, the Provider name is output to your report but you can also include
+additional data which is included in your COUNTER report such as Publisher, DOI,
+etc.
 
 |eusagereportcolumns|
 
-Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_ for information about all the COUNTER reports.
+Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_
+for information about all the COUNTER reports.
 
 .. _erm-select-date-display-method-label:
 
 Select date display method
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-When set to Yes, the data will always be listed by a 12-month period from January to December. This is to make the report readable on the screen. On the report output, you will have the option to toggle by year if you have selected data for more than one year. 
+When set to Yes, the data will always be listed by a 12-month period from
+January to December. This is to make the report readable on the screen. On the
+report output, you will have the option to toggle by year if you have selected
+data for more than one year.
 
-When set to No, you will have one column for every month selected. Obviously, if you have many months selected you may be required to use your scrollbar to navigate the results on the page. 
+When set to No, you will have one column for every month selected. Obviously,
+if you have many months selected you may be required to use your scrollbar to
+navigate the results on the page.
 
-You can save your report by entering a name and selecting "Save report".
+You can save your report by entering a name and selecting 'Save report'.
 
 |eusagereportsave|
 
 .. _erm-saved-reports-label:
 
 Saved reports
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Once you have :ref:`created a report <erm-select-report-data-label>`, it will appear on the "Saved reports" tab for future use.
+Once you have :ref:`created a report <erm-select-report-data-label>`, it will
+appear on the 'Saved reports' tab for future use.
 
 |eusagesavedreports|
 
-In order to Delete a saved report, use the Delete button on the Saved reports page once you have selected the report you would like to delete. 
+In order to Delete a saved report, use the Delete button on the Saved reports
+page once you have selected the report you would like to delete.
 
 |eusagedeletereport|
 
-Once your report is set up select Submit to run the query. A report with data display set to Yes will look like this
+Once your report is set up select Submit to run the query. A report with data
+display set to Yes will look like this
 
 |eusageviewreport|
 
-Take note of the "Display by year" toggle at the top. If there is more than one year, you can use this to update the table with data from previous years.
+Take note of the 'Display by year' toggle at the top. If there is more than one
+year, you can use this to update the table with data from previous years.
 
-When you select No, you will be offered a list of months to select/deselect. 
+When you select No, you will be offered a list of months to select/deselect.
 
 |eusagereportselectmonths|
 
-Because of the number of months selected the report may scroll off to the right of your page. 
+Because of the number of months selected the report may scroll off to the right
+of your page.
 
 .. Tip::
 
-   Make sure you have harvested the latest data from your provider before you run the report. You can either do this
-   manually by clicking "Run now" in the :ref:`data provider home screen <erm-dataproviders-home-label>`, or you can
-   use the :ref:`harvesting cron job <cron-ermrunharvester-label>` to automatically harvest data at regular intervals.
+   Make sure you have harvested the latest data from your provider before you
+   run the report. You can either do this manually by clicking 'Run now' in the
+   :ref:`data provider home screen <erm-dataproviders-home-label>`, or you can
+   use the :ref:`harvesting cron job <cron-ermrunharvester-label>` to
+   automatically harvest data at regular intervals.
