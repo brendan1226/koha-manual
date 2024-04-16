@@ -153,6 +153,21 @@ New system preferences and HTML customizations allow for cookies information to 
 
 -  Switch on the :ref:`CookieConsent system preference <cookieconsent-syspref>`.
 
+.. _whats-new-23-11-opac-self-checkout-label:
+
+OPAC self checkout
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The new :ref:`OPAC self checkout <opac-self-checkout-label>` feature allows
+patrons to check out items to themselves via the OPAC.
+
+This is different from the :ref:`self checkout module <self-checkout-label>`,
+which is a module onto itself, meant to be used on dedicated computers. The
+OPAC self checkout can be used on any computer or device that has access to the
+OPAC.
+
+It is enabled with the :ref:`OpacTrustedCheckout <opactrustedcheckout-label>`
+system preference.
 
 .. _whats-new-23-11-html-customization-new-locations-label:
 
@@ -243,6 +258,15 @@ The new :ref:`LoadCheckoutsTableDelay <loadcheckoutstabledelay-label>` system
 preference can be used to delay the loading of the checkouts table in a
 patron's account to prevent too many service queries when checking out a number
 of items in a row.
+
+**OpacTrustedCheckout**
+
+The new :ref:`OpacTrustedCheckout <opactrustedcheckout-label>` system preference
+enables libraries with trusted communities to allow patrons to
+:ref:`check out to themselves via the OPAC <opac-self-checkout-label>`. This is
+different from the :ref:`self checkout module <self-checkout-label>`, which is
+a module onto itself, meant to be used on dedicated computers. The OPAC self
+checkout can be used on any computer or device that has access to the OPAC.
 
 **OverdueNoticeFrom**
 

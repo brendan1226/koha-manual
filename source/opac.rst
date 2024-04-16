@@ -1972,3 +1972,61 @@ choice to either send the problem report to the library or to the administrator.
    The notice sent by email is customizable in the
    :ref:`Notices and slips tool <notices-and-slips-label>`. The letter code is
    PROBLEM\_REPORT.
+
+.. _opac-self-checkout-label:
+
+OPAC self checkout
+-------------------------------------------------------------------------------
+
+.. Admonition:: Version
+
+   This feature was added in Koha version 23.11.
+
+In addition to the :ref:`self checkout module <self-checkout-label>`, there is
+a lighter weight option for libraries with smaller, trusted communities. With
+this option, patrons are allowed to check out items to themselves through their
+OPAC account with no oversight from library staff. This self checkout feature
+can be used on any computer or device with access to the OPAC, as opposed to the
+:ref:`self checkout module <self-checkout-label>` which is meant to be used on
+dedicated computers.
+
+Once the :ref:`OpacTrustedCheckout <opactrustedcheckout-label>` system
+preference is enabled, logged in patrons will see a 'Self checkout' option
+at the top of the page in the OPAC.
+
+|OpacTrustedCheckout|
+
+Clicking on the 'Self checkout' link will open a pop-up where the patron can
+enter the item's barcode and click 'Submit' or press the enter key.
+
+|opacselfcheckoutbarcode|
+
+Once the item's barcode has been entered, a confirmation message appears at the
+top of the pop-up and the item's barcode, title, call number and due date are
+listed at the bottom. The patron has the option to scan or enter another
+barcode.
+
+|opacselfcheckoutconfirmation|
+
+To renew the checkout, the patron only has to check out again (or renew from
+their :ref:`summary <your-summary-label>`).
+
+|opacselfcheckoutrenew|
+
+If an item is already checked out to another patron, a message will say so.
+
+|opacselfcheckoutalreadycheckedout|
+
+Checkout will also be blocked if:
+
+-  the barcode is not found;
+
+-  the item is on hold for another patron;
+
+-  the patron's outstanding charges are over the limit;
+
+-  the patron already has the maximum amount of checkouts;
+
+-  the patron does not have the required age to checkout the item;
+
+-  the item cannot be checked out because of a not for loan or withdrawn status.

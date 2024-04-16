@@ -2897,6 +2897,30 @@ Description:
    renewals, this preference defines which library is entered in to the
    table when a patron renews an item for themselves via the OPAC.
 
+.. _opactrustedcheckout-label:
+
+OpacTrustedCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was introduced in Koha version 23.11.
+
+Asks: \_\_\_ OPAC users to checkout to themselves.
+
+Default: Don't allow
+
+Values:
+
+-  Don't allow
+
+-  Allow
+
+Description:
+
+-  This system preference enables
+   :ref:`checkouts via the OPAC <opac-self-checkout-label>`.
+
 .. _searchmylibraryfirst-label:
 
 SearchMyLibraryFirst
