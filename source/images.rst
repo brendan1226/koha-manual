@@ -1808,6 +1808,9 @@
 .. |overriderenew| image:: images/circ/overriderenew.png
         :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
 
+.. |patronhaswaitingholdspopup| image:: /images/circ/patronhaswaitingholdspopup.png
+        :alt: Pop up with the text This patron has waiting holds This patron has waiting holds that are available for checkout. There is an 'OK' button.
+
 .. |patronnotecheckin| image:: images/circ/patronnotecheckin.png
         :alt: Patron note message on checkin, containing the date of the note, the title and author, and the patron's note
 

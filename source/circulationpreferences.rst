@@ -4249,6 +4249,39 @@ Description:
    time a hold is found for the patron who had the book out last a
    message will appear on your check in screen.
 
+.. _waitingnotifyatcheckout-label:
+
+WaitingNotifyAtCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was introduced in Koha version 24.05.
+
+Asks: \_\_\_ librarians of waiting holds for the patron whose items they are
+checking out.
+
+Default: Don't notify
+
+Values:
+
+-  Don't notify
+
+-  Notify
+
+Description:
+
+-  This system preference is used to enable a pop-up in the circulation module
+   alerting staff that the patron they are checking out items to also has holds
+   waiting for them.
+
+   |patronhaswaitingholdspopup|
+
+.. Note::
+
+   The pop-up currently appears after each checkout, even checkouts to the
+   same patron.
+
 .. _itembundles-preferences-label:
 
 Item bundles

@@ -12,6 +12,26 @@ This section is updated as the manual is updated. Therefore, it may not contain
 all the new features and enhancements in the release. Please consult the release
 notes to find an exhaustive list of all changes in Koha for each version.
 
+.. _whats-new-24-05-label:
+
+24.05
+-------------------------------------------------------------------------------
+
+.. Tip::
+
+   Koha version 24.05 will be released in May 2024.
+
+.. _whats-new-24-05-sysprefs-label:
+
+New system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**WaitingNotifyAtCheckout**
+
+The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`
+generates a pop-up in the circulation module alerting staff that the patron
+they are checking out items to also has holds waiting for them.
+
 .. _whats-new-23-11-label:
 
 23.11

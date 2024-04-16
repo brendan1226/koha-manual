@@ -215,6 +215,11 @@ If the patron has a hold waiting at the library, that too will appear to
 the right of the check out box making it easy for the circulation
 staff to see that there is another item to give to the patron.
 
+If you would like a more assertive hold warning, you can enable the
+:ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>` system
+preference, which will generate a pop-up after each checkout to the patron who
+has waiting holds.
+
 The details of the checkouts will appear on the record detail page in the
 staff interface as well.
 
