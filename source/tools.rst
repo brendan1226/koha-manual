@@ -3260,7 +3260,7 @@ Display locations
       that pops up when clicking 'More information' on the cookie banner.
       
       -  Choices for non-essential cookies are added to the Cookies policy via the
-      :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
+         :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
 
       .. Admonition:: Version
 
