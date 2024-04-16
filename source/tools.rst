@@ -3299,7 +3299,7 @@ Display locations
 
    -  OpacMoreSearches: content will appear under the search box at the
       top of the OPAC. By default (and depending on system preferences)
-      there is a link for Advanced Search, Course reserves, Authority search,
+      there is a link for Advanced search, Course reserves, Authority search,
       and Tag cloud. Any new searches will be added to the right of the already
       present links.
 
