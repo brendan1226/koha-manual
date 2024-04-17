@@ -2484,16 +2484,16 @@
         :alt: Search results list in the OPAC, facets are on the left
 
 .. |opacselfcheckoutalreadycheckedout| image:: images/opac/opacselfcheckoutalreadycheckedout.png
-        :alt: Self checkout pop-up, saying This item appears to be checked out to another patron, please return it to the desk.
+        :alt: Self checkout pop-up, saying 'This item appears to be checked out to another patron, please return it to the desk'.
 
 .. |opacselfcheckoutbarcode| image:: images/opac/opacselfcheckoutbarcode.png
-        :alt: Self checkout pop-up, with the prompt Enter item barcode and a text input field. Buttons are Submit and Close.
+        :alt: Self checkout pop-up, with the prompt 'Enter item barcode' and a text input field. Buttons are 'Submit' and 'Close'.
 
 .. |opacselfcheckoutconfirmation| image:: images/opac/opacselfcheckoutconfirmation.png
-        :alt: Self checkout pop-up, saying Item was checked out with the item's barcode, the Enter item barcode input field is still available, and underneath is a table with the checked out item's barcode, title, call number and due date. Under the table, it says '1 items checked out'. Buttons are Submit and Close.
+        :alt: Self checkout pop-up, saying "Item was checked out with the item's barcode", the 'Enter item barcode' input field is still available, and underneath is a table with the checked out item's barcode, title, call number and due date. Under the table, it says '1 items checked out'. Buttons are 'Submit' and 'Close'.
 
 .. |opacselfcheckoutrenew| image:: images/opac/opacselfcheckoutrenew.png
-        :alt: Self checkout pop-up, saying Item will be renewed. Buttons are Confirm and Close.
+        :alt: Self checkout pop-up, saying 'Item will be renewed'. Buttons are 'Confirm' and 'Close'.
 
 .. |OPACShowSavings-checkouthistory| image:: images/opac/OPACShowSavings-checkouthistory.png
         :alt: A message at the top of the 'Checkout history' page in the patron's account on the OPAC that reads "Congratulations, you have saved a total of $ 76.65 by using the library."
@@ -2505,7 +2505,7 @@
         :alt: A message at the top of the 'Your summary' page in the patron's account on the OPAC that reads "Congratulations, you have saved a total of $ 76.65 by using the library."
 
 .. |OpacTrustedCheckout| image:: images/opac/OpacTrustedCheckout.png
-        :alt: The top of the page in the OPAC, once the patron is logged in. Next to the Koha logo, there are the Cart and Lists options, followed by Self checkout.
+        :alt: The top of the page in the OPAC, once the patron is logged in. Next to the Koha logo, there are the 'Cart' and 'Lists' options, followed by 'Self checkout'.
 
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
         :alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
