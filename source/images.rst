@@ -978,11 +978,26 @@
 .. |authexport| image:: images/cataloging/exportmarc/authexport.png
         :alt: Form to export authority records
 
+.. |authimport| image:: images/cataloging/authimport.png
+        :alt: Results list of a Z39.50/SRU search for an authority record showing a result from the list marked to be imported
+
 .. |authority024| image:: images/cataloging/authority024.png
         :alt: 024 field in an authority record, first indicator contains 7, second indicator is empty, subfield 2 contains 'scopus' and subfield a contains a number
 
+.. |authorityimported| image:: images/cataloging/authorityimported.png
+        :alt: Authority record cataloging form showing data imported from a Z39.50/SRU search
+
+.. |authoritysettings| image:: images/cataloging/authoritysettings.png
+        :alt: 'Settings' dropdown menu for setting the authority record type during creation of an authority record 
+
+.. |authrelationships| image:: images/cataloging/authrelationships.png
+        :alt: Dropdown menu for relationship information between authority records showing different relationship types
+
 .. |authvalcataloging| image:: images/cataloging/authvalcataloging.png
         :alt: Field 041 in the basic editor, the 041$a subfield had a drop-down menu of languages.
+
+.. |authzsearch| image:: images/cataloging/authzsearch.png
+        :alt: Z39.50/SRU search form for authority records
 
 .. |barcodegenerated| image:: images/cataloging/labelcreator/barcodegenerated.png
         :alt: Barcode generator tool, on the right there is a barcode image and an HTML img tag
@@ -1091,6 +1106,9 @@
 
 .. |createduplicate| image:: images/cataloging/createduplicate.png
         :alt: Edit menu of a bibliographic record is open, the mouse cursor is on the 'Edit as new (duplicate)' option
+
+.. |createnewauthfromlink| image:: images/cataloging/createnewauthfromlink.png
+        :alt: Screenshot of an authority record showing the MARC21 field 551 after opening the authority search by clicking on the tag editor
 
 .. |deleteitemsinbatch| image:: images/cataloging/deleteitemsinbatch.png
         :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
@@ -1313,6 +1331,12 @@
 
 .. |missingmandatoryimportantfields| image:: images/cataloging/missingmandatoryimportantfields.png
         :alt: Warnings about mandatory or important fields or subfields that aren't filled
+
+.. |newauthrec| image:: images/cataloging/newauthrec.png
+        :alt: Empty authority cataloging form for adding a chronological authority record showing MARC21 fields 000$ to 008$
+
+.. |newauthtypes| image:: images/cataloging/newauthtypes.png
+        :alt: Dropdown menu for new authority record creation showing different authority types 
 
 .. |newbarcoderange| image:: images/cataloging/labelcreator/newbarcoderange.png
         :alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Barcode range' option
@@ -3802,13 +3826,6 @@
 .. |image698| image:: images/cataloging/deleteitemlink.png
 .. |image699| image:: images/cataloging/editwithitemchecks.png
 .. |image701| image:: images/cataloging/itemspecifichistory.png
-.. |image702| image:: images/cataloging/newauthtypes.png
-.. |image703| image:: images/cataloging/newauthrec.png
-.. |image704| image:: images/cataloging/creatnewauthfromlink.png
-.. |image705| image:: images/cataloging/authrelationships.png
-.. |image706| image:: images/cataloging/authzsearch.png
-.. |image707| image:: images/cataloging/authimport.png
-.. |image708| image:: images/cataloging/authorityimported.png
 .. |image710| image:: images/cataloging/authorityresults.png
 .. |image711| image:: images/cataloging/authrecord.png
 .. |image712| image:: images/cataloging/authoritiesseealso.png
