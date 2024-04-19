@@ -3483,13 +3483,18 @@ To add a new authority record you can either choose the authority type
 from the 'New authority' button or search another library by clicking
 the 'New from Z39.50' button.
 
-|image702|
+|newauthtypes|
 
 If you choose to enter a new authority from scratch, the form that
 appears will allow you to enter all of the necessary details regarding
 your authority record.
 
-|image703|
+|newauthrec|
+
+You can also change the authority type of the record in the 'Settings' 
+menu above the cataloging form.
+
+|authoritysettings|
 
 To expand collapsed values simply click on the title and the subfields
 will appear. To duplicate a field or subfield just click the plus sign
@@ -3497,31 +3502,32 @@ will appear. To duplicate a field or subfield just click the plus sign
 the ellipsis (...) to the right of the field.
 
 When linking authorities to other headings, you can use the authority
-finder plugin by clicking the ellipsis (...) to the right of the field.
+finder plugin by clicking the 'Tag editor' button to the right of the field.
 
-|image704|
+|createnewauthfromlink|
 
 From there you can search your authority file for the authority to link.
 If you can't find the authority to link, you can click the 'Create new'
 button and add the necessary authority for the link. This plugin also
 allows for you to choose the link relationship between the authorities.
 
-|image705|
+|authrelationships|
 
-If you choose to search another library for the authority record you
-will be presented with a search box
+You can also import an authority record by clicking on 'Z39.50/SRU search'
+above the cataloging form. The Z39.50/SRU search form will open in a new
+window.
 
-|image706|
+|authzsearch|
 
-From the results you can choose the 'Import' link to the right of the
-record you would like to add to Koha
+From the results you can use the 'Actions' menu to the right of the record
+you would like to add to Koha and select 'Import' to import it.
 
-|image707|
+|authimport|
 
 You will then be presented with the form to edit the authority before
-saving it to your system
+saving it to your system.
 
-|image708|
+|authorityimported|
 
 .. _searching-authorities-label:
 
