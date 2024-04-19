@@ -181,6 +181,12 @@ ordered by the agreement name. You can use the table or column filters
 to search and filter data you are looking for (for example, all
 agreements with the Status: closed).
 
+.. Note::
+
+   You can customize the columns of this table by clicking the 'Configure' button.
+   It will take you to the Administration module and specifically to the 'table id: agreements'
+   section of the :ref:`Table settings <column-settings-label>`.
+
 Clicking on the name of the agreement will take you through to the full
 view.
 
@@ -310,6 +316,12 @@ You will be presented with a list of existing licenses in the system
 ordered by the license name. You can use the table or column filters to
 search and filter data you are looking for (for example, all licenses
 with the Status: expired).
+
+.. Note::
+
+   You can customize the columns of this table by clicking the 'Configure' button.
+   It will take you to the Administration module and specifically to the 'table id: licenses'
+   section of the :ref:`Table settings <column-settings-label>`.
 
 Clicking on the name of the license will take you through to the full
 view.
@@ -615,6 +627,12 @@ local titles.
 You can use the table and column filters to narrow down your list to a
 selected title or group of titles.
 
+.. Note::
+
+   You can customize the columns of this table by clicking the 'Configure' button.
+   It will take you to the Administration module and specifically to the 'table id: titles'
+   section of the :ref:`Table settings <column-settings-label>`.
+
 By clicking on a title, you can go to the full view of the record.
 
 |localtitlesshowtitle|
@@ -736,6 +754,12 @@ On the Local Package home screen, you will see a list of currently
 created local packages.
 
 |localpackages|
+
+.. Note::
+
+   You can customize the columns of this table by clicking the 'Configure' button.
+   It will take you to the Administration module and specifically to the 'table id: packages'
+   section of the :ref:`Table settings<column-settings-label>`.
 
 Clicking on a package name will take you through to the full view.
 
