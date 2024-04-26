@@ -180,7 +180,7 @@ You will be presented with a list of existing agreements in the system
 ordered by the agreement name.
 
 -  To only view expired agreements, tick 'Filter by expired on' above the table. Enter a
-date and clock 'Filter.
+date and click 'Filter'.
 
 -  To only see agreements linked to the account you are logged in as, tick 'Show mine only' and
 click 'Filter'.
