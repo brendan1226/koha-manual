@@ -28,3 +28,22 @@ color:rgba(255,255,255,1.0)
 .rst-content .admonition-version .admonition-title {
   background: #4a9b32;
   }
+
+/*Contrast improvement for accessibility*/
+
+.rst-content a {
+  text-decoration: underline;
+  color: #2573A7;
+}
+
+body, .rst-content .admonition-title, .wy-alert-title {
+  color: #212121;
+}
+
+.rst-content .attention, .rst-content .warning, .rst-content .caution {
+  background: #FFF0CC;
+}
+
+.wy-side-nav-search a.icon {
+  font-size: 24px;
+}
