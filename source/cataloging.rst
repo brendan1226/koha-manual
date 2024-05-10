@@ -2575,10 +2575,10 @@ Stock rotation
 
 .. Note::
 
-   To access this automation tool, staff needs the following
+   To access this automation tool, staff need the following
    :ref:`permissions <patron-permissions-defined-label>`:
 
-   -  manage_rotas: this grants the ability to create, update and delete rotas
+   -  manage_rotas: this grants the ability to create, update and delete rotas;
 
    -  manage_rota_items: this grants the ability to add, remove and progress
       items on a rota.
@@ -2589,22 +2589,21 @@ and allows patrons to see a wider range of titles.
 Items are popular whilst they are new at a particular branch. However, their
 use often tails off over time. This tool empowers librarians to automate the
 movement of items on to another branch before usage declines and thereby
-extends the items useful life.
+extend the items' useful life.
 
 Library staff :ref:`create rotation plans (rotas)<stock-rotation-new-rota-label>`
-and then :ref:`assign them to items<stock-rotation-add-items-label>`. A
+and then :ref:`assign items to them<stock-rotation-add-items-label>`. A
 :ref:`cronjob<cron-stockrotation-label>` is then used to cycle these items
 round the specified libraries on the rotation plan, moving them to the next
 stage after the prescribed period of time has passed at the current stage.
 
 .. Note::
 
-  This tool requires the :ref:`stockrotation.pl cron job<cron-stockrotation-label>`
-  that must be configured to run on a daily basis.
+  For this tool to work as intended, the :ref:`stockrotation.pl cron job<cron-stockrotation-label>`
+  needs to be configured to run on a daily basis.
 
-Email notices may be used to provide the library branches with a list of
-items to be put in transit to the next branch and if an item is found to be
-on loan at the time that it should be transferred, an alert will be
+Email notices may be used to provide the libraries with a list of items on the shelf to be put in transit
+to the next library. If an item is on loan at the time it should be transferred, an alert will be
 displayed when it is next returned.
 
 .. Note::
@@ -2649,10 +2648,8 @@ stock rotation page.
    in summary views
 
 Once the rota is complete with :ref:`stages<stock-rotation-add-stage-label>`
-and :ref:`items<stock-rotation-add-items-label>`, you can activate the rota to
-begin cycling the items through the rotation.
-
-From the stock rotation tool main page, click on 'Activate' next to the rota.
+and :ref:`items<stock-rotation-add-items-label>`, activate it to
+begin cycling the items through the rotation: on the stock rotation summary, click the 'Activate' button next to the rota.
 
 |sr_summary|
 
@@ -2712,10 +2709,10 @@ Items can also be added to a rota through the staff interface catalog, in the
 Choose the rota to add the item to and click 'Add to rota'.
 
 Items can also be automatically added to rotas at acquisition time by using the
-LRP (Library Rotation Plan) field in EDI.
+LRP (Library Rotation Plan) field in :ref:`EDI <edi-process-label>`.
 
 On the Manage > Items page, there will be a summary of all items on the rota
-with their current location. You have the options to immediately progress items,
+with their current location. You have options to immediately progress items,
 mark items as 'in demand' and remove an item from rotation.
 
 |sr_manage_items|
