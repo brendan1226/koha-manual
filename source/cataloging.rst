@@ -2305,10 +2305,9 @@ displayed when it is next returned.
    The notice used is SR\_SLIP. It can be customized with the
    :ref:`Notices and slips tool <notices-and-slips-label>`.
 
-From the stock rotation tool page you can :ref:`add new rotation plans (rotas)<stock-rotation-new-rota-label>` and see a
-summary of your currently configured rotation plans. You can then edit plan
-details, activate and deactivate plans and manage stages and items on a given
-rotation plan.
+From the stock rotation page you can :ref:`add new rotation plans (rotas)<stock-rotation-new-rota-label>` and see a
+summary of your currently configured rotas. For each existing rota, there are buttons to: edit, manage stages and items,
+activate or deactivate, delete.
 
 |sr_summary|
 
