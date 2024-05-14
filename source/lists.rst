@@ -238,4 +238,4 @@ Select the records in the cart you wish to modify and click 'Batch modify'.
 
 You will be taken to the 'Batch record modification tool' and from there the
 process to modify the bibliographic records is the same as if you had chosen to
-:ref:`modify via Tools <batch-record-modification-label>`.
+:ref:`modify via Cataloging <batch-record-modification-label>`.

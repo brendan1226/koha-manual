@@ -1557,7 +1557,7 @@ Patron permissions defined
 
    -  Reports found on the :ref:`Circulation page <circulation-reports-label>`
       are not controlled by this permission; this only controls access to the
-      :ref:Reports module <reports-label>`
+      :ref:`Reports module <reports-label>`
 
    -  Reports in the :ref:`Statistics wizard <statistics-reports-label>` section
       and the other reports on the main reports page can be run with any one
