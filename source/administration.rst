@@ -3486,7 +3486,7 @@ Adding a new cash register
 
 -  Click 'Add'
 
-.. _plugn-administration-label:
+.. _plugin-administration-label:
 
 Plugins
 -------------------------------------------------------------------------------

@@ -3900,7 +3900,7 @@ Tool plugins
 This tool is used to view, manage and configure plugins used as tools.
 
 This section will only be visible once you have uploaded tool-type plugins in
-the :ref:`plugin administration page <plugn-administration-label>`.
+the :ref:`plugin administration page <plugin-administration-label>`.
 
 -  *Get there:* More > Tools > Additional Tools > Tool plugins
 

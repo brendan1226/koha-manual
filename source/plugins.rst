@@ -88,5 +88,5 @@ uncomment one or all.
 Installing and using plugins
 -------------------------------------------------------------------------------
 
-See the :ref:`plugins section in the administration chapter <plugn-administration-label>`
+See the :ref:`plugins section in the administration chapter <plugin-administration-label>`
 of this manual to learn how to install and use plugins in Koha.
