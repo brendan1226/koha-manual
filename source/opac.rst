@@ -1537,7 +1537,7 @@ out, but will clear the patron's past reading history.
     you must have the :ref:`AnonymousPatron <AnonymousPatron-label>` preference
     set.
 
-If you're allowing guarantees to grand permission to their guarantors to
+If you're allowing guarantees to grant permission to their guarantors to
 view their current checkouts with the
 :ref:`AllowPatronToSetCheckoutsVisibilityForGuarantor <AllowPatronToSetCheckoutsVisibilityForGuarantor-label>`
 preference they will see that option on this
