@@ -25,7 +25,9 @@ The ILL requests module can be configured for different types of requests and wo
 
 Next, set your :ref:`system preferences for interlibrary loans <ill-system-preferences-label>`.
 
-Library staff responsible for ILL requests need the following permission set on their account: *ill: Create and modify Interlibrary loan requests*.
+Library staff responsible for ILL requests need the
+:ref:`ill permission <permission-ill-label>` (or the
+:ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
 The ILL requests module uses system defined statuses. You can add custom statuses to match your ILL workflow as ILLSTATUS :ref:`authorized values <authorized-values-label>`.
 

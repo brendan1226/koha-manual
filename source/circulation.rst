@@ -479,10 +479,10 @@ notifying the librarian of why the patron cannot check items out.
       adding a :ref:`restriction <patron-restrictions-label>` or by the :ref:`Overdue/Notice
       Status Triggers <overdue-notice/status-triggers-label>`
 
-   -  Staff with the :ref:`force\_checkout <permission-force-checkout-label>`
-      permission (or :ref:`superlibrarian <permission-superlibrarian-label>`)
-      will be able to temporarily override a restriction in order to check out
-      anyway.
+   -  Staff with the
+      :ref:`force\_checkout permission <permission-force-checkout-label>`
+      (or :ref:`superlibrarian <permission-superlibrarian-label>`) will be able
+      to temporarily override a restriction in order to check out anyway.
 
       |patronrestrictions-checkout|
 
@@ -1970,9 +1970,9 @@ To use this feature:
 
    -  Recall pickup period
 
--  Make sure all the staff member who will be managing recalls have the
-   superlibrarian or manage\_recalls
-   :ref:`permission<patron-permissions-defined-label>`
+-  Make sure all the staff members who will be managing recalls have the
+   :ref:`manage\_recalls permission <permission-manage-recalls-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
 -  Schedule the :ref:`recalls cronjobs<cron-recalls-label>`
 
@@ -2475,9 +2475,10 @@ Once you save your changes, your new library will appear in the top right.
 
 .. Note::
 
-   Only staff with the loggedinlibrary (or superlibrarian)
-   :ref:`permission <patron-permissions-defined-label>` will be able to change
-   the library where they are logged in.
+   Only staff with the
+   :ref:`loggedinlibrary permission <permission-loggedinlibrary-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to log into a library different from their home library.
 
    Staff members who do not have this permission will only be able to log
    into their home library.
@@ -3055,8 +3056,9 @@ This report will list all items that are overdue at your library.
 
 .. Note::
 
-   Only staff with the :ref:`overdues\_report <permission-overdues-report-label>`
-   permission (or :ref:`superlibrarian <permission-superlibrarian-label>`) will
+   Only staff with the
+   :ref:`overdues\_report permission <permission-overdues-report-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
    be able to run this report.
 
 .. Warning::
@@ -3099,8 +3101,9 @@ fines on them.
 
 .. Note::
 
-   Only staff with the :ref:`overdues\_report <permission-overdues-report-label>`
-   permission (or :ref:`superlibrarian <permission-superlibrarian-label>`) will
+   Only staff with the
+   :ref:`overdues\_report permission <permission-overdues-report-label>` (or
+   the :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
    be able to run this report.
 
 If you would like to limit the report you can use the pull down menu at

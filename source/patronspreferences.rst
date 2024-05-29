@@ -410,7 +410,7 @@ ProtectSuperLibrarianPrivileges
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ to access/change superlibrarian privileges. Note: A permitted user
-      needs to have the 'permissions' flag (if no superlibrarian)
+      needs to have the ':ref:`permissions <permission-permissions-label>`' flag (if no superlibrarian)
 
 Default: Allow only superlibrarians
 

@@ -1227,7 +1227,8 @@ Description:
       'Prevent' then the value of this preference is used in figuring
       out if the item can be checked out. If the item's home library
       does not match the logged in library, the item cannot be checked
-      out unless you are a :ref:`superlibrarian <patron-permissions-defined-label>`.
+      out unless you have the
+      :ref:`superlibrarian permission <permission-superlibrarian-label>`.
 
     **Important**
 
@@ -5034,13 +5035,13 @@ AutoSelfCheckAllowed values:
 
 AutoSelfCheckID value:
 
--  The username of a staff patron with the 'self\_checkout\_module'
-   :ref:`permission <patron-permissions-defined-label>`.
+-  The username of a staff patron with the
+   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
 
 AutoSelfCheckPass value:
 
--  The password of a staff patron with the 'self\_checkout\_module'
-   :ref:`permission <patron-permissions-defined-label>`.
+-  The password of a staff patron with the
+   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
 
 .. _selfcheckreceiptprompt-label:
 

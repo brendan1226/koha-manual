@@ -132,7 +132,7 @@ From this page, you can perform some actions on the lists.
    .. Note::
 
       For public lists, this option will only appear to staff members with the
-      :ref:`edit\_public\_listspermission <permission-edit-public-lists-label>`.
+      :ref:`edit\_public\_lists permission <permission-edit-public-lists-label>`.
 
 -  Delete: will delete the list
 
@@ -148,7 +148,7 @@ From this page, you can perform some actions on the lists.
       This option is only possible on public lists.
 
       This option will only appear to staff members with the
-      edit\_public\_lists :ref:`permission <patron-permissions-defined-label>`.
+      :ref:`edit\_public\_lists permission <permission-edit-public-lists-label>`.
 
 Clicking on the 'List name' will show the contents of the list
 

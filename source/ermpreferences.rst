@@ -38,7 +38,9 @@ Description:
 
 .. Note::
 
-    To use the module, staff also need to have either the superlibrarian or the erm :ref:`patron permission <patron-permissions-label>`.
+   To use the module, staff also need to have the
+   :ref:`erm permission <permission-erm-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
 .. _erm-ermproviderebscoapikey-label:
 

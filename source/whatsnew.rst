@@ -317,6 +317,15 @@ The new :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
 system preference allows you to automatically change an item's location when it
 is checked out.
 
+.. _whats-new-23-11-patron-permissions-label:
+
+New patron permissions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The :ref:`preservation permission <permission-preservation-label>` has been
+added to allow staff members to access the new
+:ref:`preservation module <preservation-label>`.
+
 .. _whats-new-23-11-command-line-tools-label:
 
 New options for command line tools

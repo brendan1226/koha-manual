@@ -1817,8 +1817,10 @@ will be accessible through the catalog concerns report.
 
 .. Note::
 
-   To access this page, staff members need the
-   :ref:`edit\_catalogue permission <patron-permissions-defined-label>`.
+   Only staff with the
+   :ref:`edit\_catalogue permission <permission-edit-catalogue-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) will
+   have access to this page.
 
 |catalogconcerns|
 
@@ -1952,8 +1954,12 @@ to authorized value categories such as Shelving location (subfield$c) or Collect
 
 -  You can add authorized values in the same way from bibliographic and authority records.
 
-.. Note::
-   You must have the manage_auth_values administration permission to add authorized values from cataloguing.
+   .. Note::
+
+      Only staff with the
+      :ref:`manage\_auth\_values permission <permission-manage-auth-values-label>`
+      (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+      will be able to add authorized values from cataloguing.
 
 Below the add form there are 3 buttons for adding the item.
 

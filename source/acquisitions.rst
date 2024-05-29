@@ -572,8 +572,10 @@ receive the :ref:`NOTIFY\_MANAGER notice<existing-notices-and-slips-label>`.
 
 .. Note::
   
-   Only users who have the 'superlibrarian' or the 'suggestions\_manage' 
-   permission will show in the results. 
+   Only users who have the
+   :ref:`suggestions\_manage permission <permission-suggestions-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will show in the results.
 
 It is also possible to edit suggestions one by one by clicking on the 'Edit' 
 button to the right of the suggestion or by clicking on the title of the 

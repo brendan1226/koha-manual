@@ -1914,8 +1914,8 @@ figuring out which circulation rule to follow.
 -  If :ref:`IndependentBranches <IndependentBranches-label>` is set to 'Prevent'
    then the value of :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` is used in figuring out if the
    item can be checked out. If the item's home library does not match
-   the logged in library, the item cannot be checked out unless you are
-   a :ref:`superlibrarian <patron-permissions-defined-label>`.
+   the logged in library, the item cannot be checked out unless you have the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`.
 
     **Important**
 
@@ -3016,11 +3016,6 @@ types available from here.
 Patron restriction types are enabled by the
 :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>` system preference.
 
-.. Note::
-
-   The manage\_restrictions (or superlibrarian) permission is required to access
-   this page.
-
 -  *Get there:* More > Administration > Patrons and circulation > Patron
    restriction types
 
@@ -3765,11 +3760,6 @@ specific to their libraries.
     based on the Default framework, or alter the other frameworks.
 
 .. Is the above still true? CCLR 2023-04-28
-
-.. Note::
-
-   This section will only be available to staff members with the
-   manage\_marc\_frameworks (or superlibrarian) :ref:`permission <patron-permissions-label>`.
 
 .. _add-new-framework-label:
 
@@ -5938,9 +5928,11 @@ Alternatively,
 
          .. Note::
 
-            Only staff with superlibrarian or acquisitions permissions (or
-            budget_modify permission if granular permissions are enabled) are
-            returned in the search results.
+            Only staff with the
+            :ref:`budget\_modify permission <permission-budget-modify-label>`
+            (or the
+            :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+            are returned in the search results.
 
       -  Click 'Select' to the right of the staff member's result.
 
@@ -5957,9 +5949,11 @@ Alternatively,
 
       .. Note::
 
-         Staff members with the order\_manage\_all
-         :ref:`permission <patron-permissions-defined-label>` will be able to
-         use funds regardless of restrictions.
+         Staff members with the
+         :ref:`order\_manage\_all permission <permission-order-manage-all-label>`
+         (or the
+         :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+         will be able to use funds regardless of restrictions.
 
          Make sure your staff doesn't have that permission if you want to
          restrict access to funds. 
@@ -5975,9 +5969,11 @@ Alternatively,
 
       .. Note::
 
-         Staff members with the order\_manage\_all
-         :ref:`permission <patron-permissions-defined-label>` will be able to
-         use funds regardless of restrictions.
+         Staff members with the
+         :ref:`order\_manage\_all permission <permission-order-manage-all-label>`
+         (or the
+         :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+         will be able to use funds regardless of restrictions.
 
          Make sure your staff doesn't have that permission if you want to
          restrict access to funds.
@@ -5988,9 +5984,11 @@ Alternatively,
 
          .. Note::
 
-            Only staff with superlibrarian or acquisitions permissions (or
-            budget_modify permission if granular permissions are enabled) are
-            returned in the search results.
+            Only staff with the
+            :ref:`budget\_modify permission <permission-budget-modify-label>`
+            (or the
+            :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+            are returned in the search results.
 
       -  Click 'Add' to the right of the staff member's result.
 
@@ -6010,9 +6008,11 @@ Alternatively,
 
       .. Note::
 
-         Staff members with the order\_manage\_all
-         :ref:`permission <patron-permissions-defined-label>` will be able to
-         use funds regardless of restrictions.
+         Staff members with the
+         :ref:`order\_manage\_all permission <permission-order-manage-all-label>`
+         (or the
+         :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+         will be able to use funds regardless of restrictions.
 
          Make sure your staff doesn't have that permission if you want to
          restrict access to funds.
@@ -6028,9 +6028,11 @@ Alternatively,
 
       .. Note::
 
-         Staff members with the order\_manage\_all
-         :ref:`permission <patron-permissions-defined-label>` will be able to
-         use funds regardless of restrictions.
+         Staff members with the
+         :ref:`order\_manage\_all permission <permission-order-manage-all-label>`
+         (or the
+         :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+         will be able to use funds regardless of restrictions.
 
          Make sure your staff doesn't have that permission if you want to
          restrict access to funds.

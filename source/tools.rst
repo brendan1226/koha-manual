@@ -43,7 +43,7 @@ To create a new list of patrons click the 'New patron list' button
 Enter a list name.
 
 Checking the 'Shared' box will make this list visible to all users with
-the :ref:`manage_patron_lists permission <patron-permissions-defined-label>`.
+the :ref:`manage\_patron\_lists permission <permission-manage-patron-lists-label>`.
 
 Save the list.
 
@@ -3986,8 +3986,7 @@ Access files
 
 This option allows access to files stored on the server from the staff interface.
 The directories where the files are stored need to be defined in the koha-conf.xml
-file. In order to be able to access the tool, a staff patron requires the superlibrarian
-or access_files patron permission
+file.
 
 |image1340|
 

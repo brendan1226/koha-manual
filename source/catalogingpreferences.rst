@@ -1443,7 +1443,7 @@ SubfieldsToAllowForRestrictedBatchmod
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Define a list of subfields for which editing is authorized when
-`items\_batchmod\_restricted <#items_batchmod_restricted>`__ permission
+:ref:`items\_batchmod\_restricted permission <permission-items-batchmod-restricted-label>`
 is enabled, separated by spaces. \_\_\_
 
 Examples:
@@ -1456,7 +1456,8 @@ Description:
 
 -  This system preference lets you define what fields can be edited via the
    :ref:`batch item modification tool <batch-item-modification-label>` if the
-   items\_batchmod\_restricted permission is enabled.
+   :ref:`items\_batchmod\_restricted permission <permission-items-batchmod-restricted-label>`
+   is enabled.
 
        **Note**
 
@@ -1469,8 +1470,8 @@ SubfieldsToAllowForRestrictedEditing
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Define a list of subfields for which editing is authorized when
-edit\_items\_restricted permission is enabled, separated by spaces.
-\_\_\_
+:ref:`edit\_items\_restricted permission <permission-edit-items-restricted-label>`
+is enabled, separated by spaces. \_\_\_
 
 Examples:
 
@@ -1482,8 +1483,8 @@ Description:
 
 -  This system preference lets you define what fields can be edited via
    cataloging if the
-   `edit\_items\_restricted <#edit_items_restricted>`__ permission is
-   enabled
+   :ref:`edit\_items\_restricted permission <permission-edit-items-restricted-label>`
+   is enabled.
 
        **Note**
 

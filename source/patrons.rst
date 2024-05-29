@@ -225,7 +225,7 @@ Once there you can add a new patron.
 
    -  Staff will only be able to use this login information to log in to
       the staff interface if they have at least the 
-      :ref:`catalogue permission <patron-permissions-label>`.
+      :ref:`catalogue permission <permission-catalogue-label>`.
 
 -  If you have enabled the housebound module (with the :ref:`HouseboundModule <HouseboundModule-label>` 
    system preference), you will be able to choose a 
@@ -320,7 +320,7 @@ Add a staff patron
 All staff members must be entered into Koha as patrons of the 'Staff'
 type. Follow the steps in :ref:`Add a Patron <add-a-new-patron-label>` to add a
 staff member. To give the staff member permissions to access the staff
-client, follow the steps in :ref:`patron permissions <patron-permissions-label>`
+interface, follow the steps in :ref:`patron permissions <patron-permissions-label>`.
 
     **Important**
 
@@ -513,10 +513,11 @@ than 2 days when it is sent this way.
    :ref:`Notices and slips tool <notices-and-slips-label>`. The code of the
    letter is STAFF\_PASSWORD\_RESET.
 
-Only staff members with 'superlibrarian' permissions can see and change the
-password expiry date manually. This date can be changed by clicking the 'Edit'
-button at the top of the patron's record, or the 'Edit' button next to the
-'Library use' section.
+Only staff members with the
+:ref:`superlibrarian permission <permission-superlibrarian-label>` can see and
+change the password expiry date manually. This date can be changed by clicking
+the 'Edit' button at the top of the patron's record, or the 'Edit' button next
+to the 'Library use' section.
 
 .. _add-patron-flags-label:
 

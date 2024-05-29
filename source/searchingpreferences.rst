@@ -351,6 +351,11 @@ Description:
 -  When enabled, this system preference will add the possibility to
    :ref:`save searches as search filters <search-filters-label>`.
 
+-  Staff members need the
+   :ref:`manage\_search\_filters permission <permission-manage-search-filters-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   to be able to create and edit saved search filters.
+
 .. _tracecompletesubfields-label:
 
 TraceCompleteSubfields
