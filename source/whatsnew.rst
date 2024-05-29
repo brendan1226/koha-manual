@@ -224,13 +224,13 @@ New system preferences
 **AcquisitionsDefaultEMailAddress**
 
 The new :ref:`AcquisitionsDefaultEMailAddress <acquisitionsdefaultemailaddress-label>`
-allows you to set a specific email address that will be used to send orders and
+system preference allows you to set a specific email address that will be used to send orders and
 late order claims from the acquisitions module.
 
 **AcquisitionsDefaultReplyTo**
 
 The new :ref:`AcquisitionsDefaultReplyTo <acquisitionsdefaultreplyto-label>`
-allows you to set a specific reply-to email address that will receive replies to
+system preference allows you to set a specific reply-to email address that will receive replies to
 orders and late order claims sent from the acquisitions module.
 
 **CancelOrdersInClosedBaskets**
@@ -249,7 +249,7 @@ record.
 
 **ForceLibrarySelection**
 
-The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` can be used
+The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` system preference can be used
 to require staff to choose a library when logging into the staff interface.
 
 **LoadCheckoutsTableDelay**
@@ -278,13 +278,13 @@ source of information for overdue notices.
 **SerialsDefaultEMailAddress**
 
 The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`
-allows you to set a specific email address that will be used to send late serial
+system preference allows you to set a specific email address that will be used to send late serial
 issues claims from the serials module.
 
 **SerialsDefaultReplyTo**
 
 The new :ref:`SerialsDefaultReplyTo <serialsdefaultreplyto-label>`
-allows you to set a specific reply-to email address that will receive replies to
+system preference allows you to set a specific reply-to email address that will receive replies to
 late serial issues claims sent from the serials module.
 
 **SerialsSearchResultsLimit**

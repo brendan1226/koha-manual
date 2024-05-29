@@ -1949,7 +1949,7 @@ EDI process
 Previous sections explain all ordering options, this section pulls out
 the parts related to EDI or EDIFACT ordering to help those who are using EDI for some or all of the ordering process.
 
-EDI allows order files to be sent between vendors and Koha.  When the files are processed the order information is loaded directly into Koha.
+EDI allows order files to be sent between vendors and Koha. When the files are processed the order information is loaded directly into Koha.
 
 The full workflow is outlined below.
 
@@ -1957,10 +1957,10 @@ The full workflow is outlined below.
 
 .. Note::
   
-   Libraries do not have to automate the full process and not all vendors support all functions.  For example 
-   a library might use QUOTE and ORDER files but carry out manual invoicing/receipting.  Or a library may 
+   Libraries do not have to automate the full process and not all vendors support all functions. For example 
+   a library might use QUOTE and ORDER files but carry out manual invoicing/receipting. Or a library may 
    create the basket on Koha either manually or from a file of MARC records but send the order back 
-   to the vendor via an ORDER file.  Speak to your vendors to establish which functions they support.
+   to the vendor via an ORDER file. Speak to your vendors to establish which functions they support.
 
 .. Warning::
 
@@ -2134,7 +2134,7 @@ MARC order fields or grid ordering
 
 .. Note ::
   
-  This is only necessary if your vendor will be sending you files of MARC records for you to import via the :ref:`Stage MARC records for import <stage-marc-records-for-import-label>` tool. If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
+  This is only necessary if your vendor will be sending you files of MARC records for you to import via :ref:`Stage MARC records for import <stage-marc-records-for-import-label>` in the Cataloging module. If your vendor will be sending automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.  
 
 These values will fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference.
 
@@ -2158,7 +2158,7 @@ Ordering via EDI
 
 The first step in ordering using EDI happens on the book vendor's
 website. Each seller will use different language, but you will need to
-place your order on their site.  Some language that you might see included "basket", "order", "cart",
+place your order on their site. Some language that you might see included "basket", "order", "cart",
 and/or "MARC order". The vendor will then either send you a file of MARC records to import into Koha OR
 the vendor will send a QUOTE file if you have this enabled in your :ref:`EDI accounts<edi-accounts-label>` settings.
 
