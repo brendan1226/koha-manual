@@ -383,8 +383,6 @@ preference, patrons may also be able to
 
 .. Note::
 
-.. Note::
-
    Staff members must have the
    :ref:`suggestions\_manage permission <permission-suggestions-manage-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)

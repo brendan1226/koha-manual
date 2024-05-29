@@ -1015,21 +1015,21 @@ This permission gives access to the
    This permission requires that the staff member also have the corresponding
    permission for the particular additional fields.
 
-   +----------------------------------------------+---------------------------------------------------------------------------+
-   | Additional fields                            | Corresponding permission                                                  |
-   +==============================================+===========================================================================+
-   | Order baskets (aqbasket)                     | Manage basket and order lines (order_manage)                              |
-   +----------------------------------------------+---------------------------------------------------------------------------+
-   | Order lines (aqorders)                       | Manage basket and order lines (order_manage)                              |
-   +----------------------------------------------+---------------------------------------------------------------------------+
-   | Invoices (aqinvoices)                        | Edit invoices (edit_invoices)                                             |
-   +----------------------------------------------+---------------------------------------------------------------------------+
-   | Subscriptions (subscription)                 | Edit an existing subscription (edit_subscription)                         |
-   +----------------------------------------------+---------------------------------------------------------------------------+
-   | Account lines (credit) (accountlines:credit) | Remaining permissions for managing fines and fees (remaining_permissions) |
-   +----------------------------------------------+---------------------------------------------------------------------------+
-   | Account lines (debit) (accountlines:debit)   | Remaining permissions for managing fines and fees (remaining_permissions) |
-   +----------------------------------------------+---------------------------------------------------------------------------+
+   +----------------------------------------------+----------------------------------------------------------------------------+
+   | Additional fields                            | Corresponding permission                                                   |
+   +==============================================+============================================================================+
+   | Order baskets (aqbasket)                     | Manage basket and order lines (order\_manage)                              |
+   +----------------------------------------------+----------------------------------------------------------------------------+
+   | Order lines (aqorders)                       | Manage basket and order lines (order\_manage)                              |
+   +----------------------------------------------+----------------------------------------------------------------------------+
+   | Invoices (aqinvoices)                        | Edit invoices (edit\_invoices)                                             |
+   +----------------------------------------------+----------------------------------------------------------------------------+
+   | Subscriptions (subscription)                 | Edit an existing subscription (edit\_subscription)                         |
+   +----------------------------------------------+----------------------------------------------------------------------------+
+   | Account lines (credit) (accountlines:credit) | Remaining permissions for managing fines and fees (remaining\_permissions) |
+   +----------------------------------------------+----------------------------------------------------------------------------+
+   | Account lines (debit) (accountlines:debit)   | Remaining permissions for managing fines and fees (remaining\_permissions) |
+   +----------------------------------------------+----------------------------------------------------------------------------+
 
 .. _permission-manage-audio-alerts-label:
 
@@ -2317,7 +2317,7 @@ This permission grants the ability to create, edit, merge, and delete
 .. Note::
 
    Staff with the :ref:`catalogue permission <permission-catalogue-label>` will
-   be able to :ref:`search authorities <earching-authorities-label>`.
+   be able to :ref:`search authorities <searching-authorities-label>`.
 
 
 .. _permission-serials-label:
@@ -3203,7 +3203,8 @@ Accounting
 
    Staff members must have the
    :ref:`updatecharges permission <permission-updatecharges-label>` or at least
-   have the :ref:`remaining\_permissions permission <>`
+   have the 
+   :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`
    under :ref:`updatecharges <permission-updatecharges-label>` 
    (or the
    :ref:`superlibrarian permission <permission-superlibrarian-label>`)

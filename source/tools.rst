@@ -2453,7 +2453,7 @@ Upload patron images
 .. Note::
 
    Only staff with the
-   :ref:`batch\_upload\_patron\_images permission <ppermission-batch-upload-patron-images-label>`
+   :ref:`batch\_upload\_patron\_images permission <permission-batch-upload-patron-images-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will have access to this tool.
 
