@@ -199,7 +199,9 @@ OCLC Connexion Gateway
 --------------------------------------------
 
 Koha can be set to work with the OCLC Connexion Gateway. This allows
-libraries to use OCLC Connexion as their cataloging tool and simply send
+libraries which subscribe to the paid OCLC cataloging services 
+to use OCLC Connexion Client desktop software as their 
+cataloging tool and simply send
 those records to Koha with a single click. The following instructions
 will help you set up the OCLC Connexion Gateway, if you have a system
 administrator you will want to consult with them on this process.
@@ -269,8 +271,8 @@ To start the service, run the script:
 
 .. _setting-up-your-oclc-desktop-client-label:
 
-Setting up your OCLC desktop client
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Setting up your OCLC Connexion Client desktop software
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
     **Note**
 
@@ -314,7 +316,7 @@ Tools > Options, then choose the Export tab.
    bibliographic records are using MARC21, UTF-8 Unicode, and click OK
    to save.
 
-   Record Characteristics
+   Record Characteristics configured
 
 You should be ready to go!  To export a record from OCLC Connexion
 Client to Koha, just press F5 while the record is on-screen.  The export
@@ -388,8 +390,12 @@ Items in OCLC
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If you'd like to create your item records in OCLC you can do so by
-adding a 952 for each item to the bib record you're cataloging. The
-:ref:`location and item information <952-location-item-information-label>` cataloging guide will break down what
+adding a 952 for each item to the bib record you're cataloging. 
+The order of subfields in the 952 field doesn't matter; you may 
+wish to set up a text string or macro in the OCLC Connexion Client 
+desktop software for frequently used subfield strings. 
+:ref:`location and item information <952-location-item-information-label>` cataloging 
+guide will break down what 
 subfields you can use in the 952, but at the minimum you want to have
 subfield 2, a, b, and y on your items.
 
@@ -418,6 +424,17 @@ subfield 2, a, b, and y on your items.
 In addition to these required fields you can enter any other subfield
 you'd like. Most libraries will enter a call number in subfield o and a
 barcode in subfield p as well. Review the :ref:`Location and item information <952-location-item-information-label>` cataloging guide for a full list of subfields and values.
+
+Overlaying a bib record from OCLC
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To overlay a bib record from OCLC, include a 999__$c in 
+the record with the Koha record number of the  Koha 
+bib record to be overlaid in the $c subfield. The 
+999__$c is in the Koha MARC21 record and also at the 
+end of the record's URL. Please note that only bibs 
+can be overlaid and item records can not be overlaid, 
+so the item records will be unaffected.
 
 .. _talking-tech-label:
 
