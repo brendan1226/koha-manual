@@ -733,9 +733,9 @@ Managing patron self edits
 
 If you are allowing patrons to edit their accounts via the OPAC with the
 :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference then you will need
-to approve all changes via the staff client before they're applied. If
+to approve all changes via the staff interface before they're applied. If
 there are patron edits awaiting action they will appear on the staff
-client dashboard below the modules list (along with other items awaiting
+interface dashboard below the modules list (along with other items awaiting
 action).
 
 |image438|

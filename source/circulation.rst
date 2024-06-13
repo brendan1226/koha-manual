@@ -3183,7 +3183,7 @@ Koha comes with a very basic self checkout module. To enable this module
 you need to set the :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` system
 preference to 'Enable.' To use this module you have to log in as a
 :ref:`staff member <add-a-staff-patron-label>` with the
-:ref:`self\_checkout\module permission <permission-self-checkout-module-label>`.
+:ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
 
     **Note**
 
