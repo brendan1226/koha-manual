@@ -513,14 +513,11 @@ change the default way that Koha handles searching, view the
    -  :ref:`AdvancedSearchLanguages <AdvancedSearchLanguages-label>` : Decide which languages you want people 
       to be able to limit to via the search engine
 
-   -  :ref:`UseAuthoritiesForTracings <UseAuthoritiesForTracings-label>` : Decide how you want Koha to handle 
-      subject searches in the OPAC
+   -  :ref:`UseAuthoritiesForTracings <UseAuthoritiesForTracings-label>` : Decide how you want Koha to handle subject searches in the OPAC
 
-      -  :ref:`TraceCompleteSubfields <TraceCompleteSubfields-label>` : Decide how you want Koha to handle 
-         subject searches in the OPAC
+      -  :ref:`TraceCompleteSubfields <TraceCompleteSubfields-label>` : Decide how you want Koha to handle subject searches in the OPAC
 
-      -  :ref:`TraceSubjectSubdivisions <TraceSubjectSubdivisions-label>` : Decide how you want Koha to handle 
-          subject searches in the OPAC
+      -  :ref:`TraceSubjectSubdivisions <TraceSubjectSubdivisions-label>` : Decide how you want Koha to handle subject searches in the OPAC
 
    -  :ref:`displayFacetCount <displayFacetCount-label>` : Decide whether to show facet counts on search 
       results
