@@ -758,6 +758,43 @@ to view progress.
 At this point you should see the titles in both the title list and also
 attached to your selected package.
 
+.. _import-from-kbart-label:
+
+Import a new local title record from a KBART file
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+.. Admonition:: Version
+
+   This component of ERM was introduced in version 24.05 of Koha.
+
+If you want to quickly add multiple title records to your Local holdings,
+and your vendor can provide KBART records, then this is a quick way to get eholdings records into Koha.
+
+First of all, create a Local package to attach the title records to.
+
+Get there: More > E-resource management > eHoldings > Local > Packages
+
+Once you have done that, go to your Local titles and use the button marked 'Import from KBART file'.
+
+|localtitleskbartbutton|
+
+From here, use the File button to select a file of KBART files from your local device. Select the Package that you want
+to attach the titles to and, finally, select whether you want Koha to try and create basic bibliographic
+records from the data in the KBART file (this is optional).
+
+Once the file is imported it will be sent to the background jobs for processing. You can check Background Jobs for
+progress but, once completed, the titles will appear in your Local title list. 
+
+|localtitlesimportkbart|
+
+Some useful resources:
+
+`KBART Standard <https://www.niso.org/standards-committees/kbart>`__
+`NISO KBART Registry (good source for KBART files) <https://sites.google.com/niso.org/kbart-registry>`__ 
+`Useful information on KBART format etc. <https://www.uksg.org/kbart/s5/guidelines>`__
+
+.. Note::
+   The imported KBART file should be in TSV or CSV format
+
 .. _packages-1:
 
 Packages
