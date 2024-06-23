@@ -5,8 +5,9 @@
 Lists and cart
 ===============================================================================
 
-Lists are a way to save a collection of content on a specific topic or
-for a specific purpose. The cart is a session specific storage space.
+Lists are a way to save a collection of bibliographic records on a specific
+topic or for a specific purpose. The cart is a session specific storage space
+for bibliographic records.
 
 -  *Get there:* More > Lists
 
