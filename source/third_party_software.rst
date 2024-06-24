@@ -429,7 +429,7 @@ Overlaying a bib record from OCLC
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To overlay a bib record from OCLC, include a 999__$c in 
-the record with the Koha record number of the  Koha 
+the record with the Koha record number of the Koha 
 bib record to be overlaid in the $c subfield. The 
 999__$c is in the Koha MARC21 record and also at the 
 end of the record's URL. Please note that only bibs 
