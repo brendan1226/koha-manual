@@ -381,6 +381,24 @@ The syntax inserted into the report is :code:`<<Label\|authorized\_value>>`.
 
    You can have more than one runtime parameter in a given SQL query.
 
+.. Note::
+
+   When using runtime parameters that create drop down menus you can optionally specify whether to include an option for 'All' or to allow multiple selections.
+
+   - To include an option for all the syntax is :code:`LIKE <<Label\|branches:all>>`.
+
+   - To allow multiple selections the syntax is :code:`IN <<Label\|itemtypes:in>>`.
+
+   .. code-block:: sql
+
+      SELECT * 
+      FROM 
+      items i
+      WHERE
+      i.homebranch LIKE <<Library|branches:all>> 
+      AND
+      i.itype IN <<Item type|itemtypes:in>>
+
 Example 1
 
 .. code-block:: sql
