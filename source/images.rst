@@ -2184,8 +2184,14 @@
 .. |localtitlesimportfromlist| image:: images/erm/localtitlesimportfromlist.png
         :alt: In the eHoldings Local Titles section, the focus is on the 'Import from list' button.
 
+.. |localtitlesimportkbart| image:: images/erm/localtitlesimportkbart.png
+        :alt: In the eHoldings Local Titles section, showing the screen to select a KBART file and add to package.
+
 .. |localtitleremovepackage| image:: images/erm/localtitleremovepackage.png
         :alt: In the title edit screen, the focus is on the Packages section and the button 'Package 1 - Remove from this package'
+
+.. |localtitleskbartbutton| image:: images/erm/localtitleskbartbutton.png
+        :alt: In the eHoldings Local Titles section, the focus is on the 'Import from KBART file' button.
 
 .. |localtitlessearch| image:: images/erm/localtitlessearch.png
         :alt: In the eHoldings Local Titles section, the term 'uncons' has been typed into the search box in the Title column. Results displayed all have the title 'An unconsidered people'
