@@ -19,7 +19,15 @@ notes to find an exhaustive list of all changes in Koha for each version.
 
 .. Tip::
 
-   Koha version 24.05 will be released in May 2024.
+   `Read the full release notes for Koha 24.05.00 <https://koha-community.org/koha-24-05-00-released/>`_.
+
+.. _whats-new-24-05-erm-label:
+
+E-resource management
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+You can now :ref:`import local title records into Koha from a KBART file <import-from-kbart-label>`, making it easier
+to get your eholdings records into Koha.
 
 .. _whats-new-24-05-sysprefs-label:
 
