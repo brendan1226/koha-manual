@@ -2897,6 +2897,10 @@ Description:
    renewals, this preference defines which library is entered in to the
    table when a patron renews an item for themselves via the OPAC.
 
+See also:
+
+-  :ref:`RESTAPIRenewalBranch <restapirenewalbranch-label>`
+
 .. _opactrustedcheckout-label:
 
 OpacTrustedCheckout

@@ -34,6 +34,13 @@ to get your eholdings records into Koha.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**RESTAPIRenewalBranch**
+
+The new :ref:`RESTAPIRenewalBranch <restapirenewalbranch-label>` system
+preference allows libraries to choose which branchcode is stored in the
+statistics table when a renewal is done through the REST API. This helps for
+reports. The default is the API user library, which is the historical behavior.
+
 **WaitingNotifyAtCheckout**
 
 The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`

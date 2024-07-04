@@ -319,6 +319,42 @@ Description:
 REST API
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _restapirenewalbranch-label:
+
+RESTAPIRenewalBranch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Use \_\_\_ as branchcode to store in the statistics table.
+
+Default: the library of the API user
+
+Values:
+
+-  'APIRenew'
+
+-  the library of the API user
+
+-  the library the item was checked out from
+
+-  the item's home library
+
+-  NULL
+
+-  the patron's home library
+
+Description:
+
+-  This system preference is used to determine which library code is entered in
+   the statistics table when a renewal is done through the REST API.
+
+See also:
+
+-  :ref:`OpacRenewalBranch <opacrenewalbranch-label>`
+
 .. _restbasicauth-label:
 
 RESTBasicAuth
