@@ -4739,6 +4739,72 @@ Sample bibliographic record matching rule: Control number
 
 -  Required match checks: none (click 'Remove this match check')
    
+.. _record-sources-label:
+
+Record sources
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This section was added to Koha in version 24.05.
+
+Record sources are used to indicate where records come from and optionally
+prevent records from specific sources to be edited in Koha.
+
+This is particularly useful in instances where records are catalogued in another
+system and pushed to Koha. Sometimes, in those cases, it's best to edit the
+records in the source system rather than in Koha.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_record\_sources permission <permission-manage-record-sources-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
+|recordsources|
+
+.. _add-record-source-label:
+
+Adding a record source
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To add a record source,
+
+-  Click 'New record source'
+
+|addrecordsource|
+
+-  Fill out the form
+
+   -  Name: enter the name of the source
+
+   -  Can be edited: if this box is checked, records from this source will
+      be editable in Koha. If it is not checked, only staff members with the
+      :ref:`edit\_locked\_records permission <permission-edit-locked-records-label>`
+      will be able to edit the records.
+
+-  Click 'Submit'
+
+.. _edit-record-source-label:
+
+Editing a record source
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To edit a record source, click the 'Edit' button next to the source.
+
+|recordsources|
+
+.. _delete-record-source-label:
+
+Deleting a record source
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To delete a record source, click the 'Delete' button next to the source and
+confirm.
+
+|recordsources|
+
 .. _record-overlay-rules-label:
 
 Record overlay rules

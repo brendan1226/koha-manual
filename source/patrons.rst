@@ -1249,6 +1249,19 @@ This permission gives access to the
 :ref:`patron restriction types <patron-restriction-types-label>` management
 section.
 
+.. _permission-manage-record-sources-label:
+
+Manage record sources (manage\_record\_sources)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives access to the :ref:`record sources <record-sources-label>`
+management section.
+
+.. Admonition:: Version
+
+   This permission, and the corresponding feature, were added in Koha in
+   version 24.05.
+
 .. _permission-manage-search-engine-config-label:
 
 Manage search engine configuration (manage\_search\_engine\_config)
@@ -1548,10 +1561,16 @@ system preference.
 
 .. _permission-edit-locked-records-label:
 
-.. Edit locked records (edit\_locked\_records)
-.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+Edit locked records (edit\_locked\_records)
+''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-.. To fill when documenting bug 31791
+This permission grants the ability to edit records that come from locked
+:ref:`sources <record-sources-label>`.
+
+.. Admonition:: Version
+
+   This permission, and the corresponding feature, were added in Koha in
+   version 24.05.
 
 .. _permission-fast-cataloging-label:
 

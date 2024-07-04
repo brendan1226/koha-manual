@@ -571,6 +571,9 @@
 .. |addframework| image:: images/admin/cataloging/addframework.png
         :alt: New MARC bibliographic framework form
 
+.. |addrecordsource| image:: images/admin/cataloging/addrecordsource.png
+        :alt: Form to add a record source
+
 .. |authoritysearch| image:: images/cataloging/authoritysearch.png
         :alt: Search bar at the top of the main Authoities page
 
@@ -630,6 +633,9 @@
 
 .. |otheroptions-authval-lang| image:: images/admin/cataloging/otheroptions-authval-lang.png
         :alt: Other options section of the subfield modification form in the MARC bibliographic framework; authorized value has the value LANG
+
+.. |recordsources| image:: images/admin/cataloging/recordsources.png
+        :alt: List of record sources, the table shows the ID, the name, and whether or not the records can be edited. Also in the table are the Edit and Delete button for each source.
 
 .. |samplematchrule| image:: images/admin/cataloging/samplematchrule.png
         :alt: Add record matching rule form filled with the example data

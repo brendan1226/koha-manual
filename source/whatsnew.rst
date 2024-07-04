@@ -29,6 +29,33 @@ E-resource management
 You can now :ref:`import local title records into Koha from a KBART file <import-from-kbart-label>`, making it easier
 to get your eholdings records into Koha.
 
+.. _whats-new-24-05-record-sources-label:
+
+Record sources and locked records
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This new feature allows libraries to define
+:ref:`record sources <record-sources-label>`, with the option to 'lock' the
+records from specific sources to prevent them from being edited in Koha.
+
+This is particularly useful in instances where records are catalogued in another
+system and pushed to Koha. Sometimes, in those cases, it's best to edit the
+records in the source system rather than in Koha.
+
+In version 24.05, the records' sources can only be set when adding records using
+the API. Eventually, it will be possible to manually set the record's source,
+but it is not currently the case.
+
+This new feature comes with new permissions as well:
+
+-  :ref:`manage\_record\_sources <permission-manage-record-sources-label>`:
+   staff with this permission will be able to create, edit, and delete record
+   sources.
+
+-  :ref:`edit\_locked\_records <permission-edit-locked-records-label>`: staff
+   with this permission will be able to edit records whose source should
+   protect them from modification.
+
 .. _whats-new-24-05-sysprefs-label:
 
 New system preferences
