@@ -508,9 +508,15 @@ Description:
 
    -  price, 
 
-   -  replacementprice, and 
+   -  replacementprice,
 
-   -  itemcallnumber.
+   -  itemcallnumber,
+
+   -  coded_location_qualifier,
+
+   -  barcode, and
+
+   -  enumchron.
    
 -  You can also use the following special fields: 
 
@@ -527,7 +533,7 @@ For example:
        public_note: 975$z
        loc: 975$c
 
-.. Warning ::
+.. Warning::
 
    Requires YAML syntax to work
 
@@ -538,6 +544,11 @@ For example:
    -  Make sure there IS a space between the colon and the value
 
    -  Make sure each pair is on its own line
+
+.. Admonition:: Version
+
+   The support for the coded_location_qualifier, barcode, and enumchron fields
+   was added to Koha in version 24.05.
 
 .. _orderpricerounding-label:
 
