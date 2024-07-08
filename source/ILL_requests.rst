@@ -29,7 +29,7 @@ Library staff responsible for ILL requests need the
 :ref:`ill permission <permission-ill-label>` (or the
 :ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
-The ILL requests module uses system defined statuses. You can add custom statuses to match your ILL workflow as ILLSTATUS :ref:`authorized values <authorized-values-label>`.
+The ILL requests module uses system defined statuses. You can add custom statuses to match your ILL workflow as ILL\_STATUS\_ALIAS :ref:`authorized values <authorized-values-label>`.
 
 .. _ILL-email-notification-label:
 
