@@ -167,6 +167,7 @@ The full list of installed ILL statuses are (with status codes):
 -  Cancellation requested – a patron has requested cancellation from the OPAC. (CANCREQ)
 -  Completed (COMP)
 -  Checked out (CHK)
+-  Returned to library (RET)
 
 
 .. _place-request-with-partners-label:
