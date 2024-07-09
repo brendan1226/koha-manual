@@ -20,17 +20,21 @@ rules <patrons-and-circulation-label>`.
 While in Circulation you can jump between the tabs on the quick search
 box at the top of the screen by using the following hot keys:
 
--  jump to the catalog search with Alt+Q
+-  Alt+Q: Search catalog
 
--  jump to the checkout with Alt+U
+-  Alt+U: Check out
 
-   -  this will not work for Mac users
+   .. Warning::
 
--  jump to the checkin with Alt+R
+      This will not work for Mac users.
 
-    **Note**
+-  Alt+R: Check in
 
-    Mac users use the OPTION button in place of ALT
+-  Alt+W: Renew
+
+.. Note::
+
+   Mac users need to use the OPTION button in place of ALT.
 
 .. Note::
 
