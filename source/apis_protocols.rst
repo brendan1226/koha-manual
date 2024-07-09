@@ -26,6 +26,11 @@ The self checkout machines are ‘dumb’ and so they send requests to the Koha 
 Setting up SIP2
 ~~~~~~~~~~~~~~~
 
+.. Tip::
+   Helpful hints can be found on the Koha wiki
+   https://wiki.koha-community.org/wiki/Koha_SIP2_server_setup and
+   https://wiki.koha-community.org/wiki/SIP2_configuration
+
 If you installed Koha using Debian packages then SIP2 setup is easy, simply follow these steps:
 
 1. In your terminal (in the root Koha directory) write in:
