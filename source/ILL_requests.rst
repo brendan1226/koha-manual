@@ -158,16 +158,15 @@ status of the request you may see some or all of the following options:
 Request statuses
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The full list of installed ILL statuses are:
+The full list of installed ILL statuses are (with status codes):
 
--  New request
--  Requested
--  Requested from partners
--  Request reverted
--  Cancellation requested – a patron has requested cancellation from the OPAC.
--  Completed
--  Checked out
--  Returned to library
+-  New request (NEW)
+-  Requested (REQ)
+-  Requested from partners (GENREQ)
+-  Request reverted (REQREV)
+-  Cancellation requested – a patron has requested cancellation from the OPAC. (CANCREQ)
+-  Completed (COMP)
+-  Checked out (CHK)
 
 
 .. _place-request-with-partners-label:
