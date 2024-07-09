@@ -4919,7 +4919,7 @@ Advance notices and hold notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you have enabled the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system preference, 
-you cat set advance notices as well as hold notices when 
+you can set advance notices as well as hold notices when 
 :ref:`adding a new patron <add-a-new-patron-label>` or 
 :ref:`editing a patron <editing-patrons-label>`.
 
