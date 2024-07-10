@@ -27,9 +27,11 @@ Setting up SIP2
 ~~~~~~~~~~~~~~~
 
 .. Tip::
-   Helpful hints can be found on the Koha wiki
-   https://wiki.koha-community.org/wiki/Koha_SIP2_server_setup and
-   https://wiki.koha-community.org/wiki/SIP2_configuration
+
+   Helpful hints can be found on the Koha wiki:
+
+   `Koha SIP2 server set up <https://wiki.koha-community.org/wiki/Koha_SIP2_server_setup>`_
+   and `SIP2 configuration <https://wiki.koha-community.org/wiki/SIP2_configuration>`_.
 
 If you installed Koha using Debian packages then SIP2 setup is easy, simply follow these steps:
 
