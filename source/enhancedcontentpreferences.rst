@@ -1091,9 +1091,9 @@ Values:
 Overdrive
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-OverDrive is an pay service. You must first contact OverDrive directly
+OverDrive is a pay service. You must first contact OverDrive directly
 for pricing and subscription information. Enabling this service will
-integrate Overdrive results in to your OPAC searches. You will have to
+integrate Overdrive results in your OPAC searches. You will have to
 apply for these 3 pieces of information through an application as an API
 developer. Overdrive API applications are evaluated once a week so you
 may not be able to use this feature immediately after signing up. To
@@ -1111,8 +1111,11 @@ individual branch authname not set in the OverDrive library authnames table).
 
 Description:
 
--  If your library has multiple branches, the link in this system
-preference will target where AuthNames can be set up differently per branch.
+-  If the library has only one OverDrive Authname, it should be entered in this system preference.
+
+-  If the library has multiple branches with specific Authnames (e.g., in a
+   consortium situation), they will need to use the click through to the OverDrive
+   library authnames table to allocate the correct authname to each of them.
 
 .. _overdrivecirculation-and-overdriveusername-and-overdrivepasswordrequired-label:
 
@@ -1145,9 +1148,9 @@ Values for OverDrivePasswordRequired:
 
 Description:
 
--  These system preferences tell Koha if your users will have access to their
-Overdrive Circulation history and to circulate items (OverDriveCirculation) and how
-they will log into OverDrive (OverDriveUsername and OverDrivePasswordRequired).
+-  The OverDriveCirculation system preference tells Koha whether your users will
+have access to their Overdrive Circulation history and be able to circulate items.
+OverDriveUsername and OverDrivePasswordRequired control how users will log into OverDrive.
 
 .. _overdriveclientkey-and-overdriveclientsecret-label:
 
@@ -1193,6 +1196,7 @@ Asks: Authenticate using OverDrive website id # \_\_\_.
 Description:
 
 -  This will indicate to Koha on which website ID to authenticate.
+This information is provided by OverDrive.
 
 .. _syndetics-label:
 
