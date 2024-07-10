@@ -1101,22 +1101,53 @@ learn more please contact your OverDrive representative.
 
 |image57|
 
-.. _overdrivecirculation-label:
+.. _overdriveauthname-label:
 
-OverDriveCirculation
+OverDriveAuthname
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't enable
+Asks: Authenticate using OverDrive Authname \_\_\_ (will be used as fallback if
+individual branch authname not set in the OverDrive library authnames table).
 
-Asks: \_\_\_ users to access their OverDrive circulation history, and circulate
-items. If you enable access, you must register auth return url of
-http(s)://my.opac.hostname/cgi-bin/koha/external/overdrive/auth.pl with OverDrive.
+Description:
 
-Values:
+-  If your library has multiple branches, the link in this system
+preference will target where AuthNames can be set up differently per branch.
 
--  Don't enable
+.. _overdrivecirculation-and-overdriveusername-and-overdrivepasswordrequired-label:
+
+OverDriveCirculation and OverDriveUsername and OverDrivePasswordRequired
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ users to access their OverDrive circulation history, and circulate items.
+Overdrive uses the patron's \_\_\_ for user access to OverDrive.
+A password is \_\_\_ for user access to OverDrive.
+If you enable access you must have a SIP connection registered with OverDrive for patron
+authentication against Koha.
+
+Values for OverDriveCirculation:
+
+-  Don’t enable
 
 -  Enable
+
+Values for OverDriveUsername:
+
+-  cardnumber
+
+-  user name
+
+Values for OverDrivePasswordRequired:
+
+-  Not required
+
+-  Required
+
+Description:
+
+-  These system preferences tell Koha if your users will have access to their
+Overdrive Circulation history and to circulate items (OverDriveCirculation) and how
+they will log into OverDrive (OverDriveUsername and OverDrivePasswordRequired).
 
 .. _overdriveclientkey-and-overdriveclientsecret-label:
 
@@ -1151,6 +1182,17 @@ Description:
    Once this data and the :ref:`OverDriveClientKey and
    OverDriveClientSecret <overdriveclientkey-and-overdriveclientsecret-label>` are populated you will
    see OverDrive results on your OPAC searches.
+
+.. _overdrivewebsiteid-label:
+
+OverDriveWebsiteID
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Authenticate using OverDrive website id # \_\_\_.
+
+Description:
+
+-  This will indicate to Koha on which website ID to authenticate.
 
 .. _syndetics-label:
 
