@@ -394,7 +394,8 @@ Frequency suggestion: nightly
 
     Staff can control some of the parameters for the longoverdue cron
     job with the
-    :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>` and
+    :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`,
+    :ref:`DefaultLongOverdueSkipLostStatuses <defaultlongoverdueskiploststatuses-label>` and
     :ref:`DefaultLongOverdueChargeValue <DefaultLongOverdueChargeValue-label>`
     preferences.
 

@@ -1214,15 +1214,21 @@ Default: none
 
 Description:
 
--  When lost items are not marked as returned, they are still subject to the long
-overdue cron, so an item that has already been marked Lost may automatically roll
-to Long Overdue. A library may not want that lost value to change. This becomes
-especially important with the introduction of Claims Returned, which uses a variety
-of lost.
+-  This system preference works in conjunction with the
+   :ref:`DefaultLongOverdueLostValue and DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
+   system preferences.
+
+-  When lost items are not marked as returned and if the library is using
+   DefaultLongOverdueLostValue / DefaultLongOverdueDays and/or the
+   :ref:`long overdue cron <cron-long-overdues-label>`, they are still subject
+   to the long overdue cron. So an item that has already been marked Lost may
+   automatically roll to Long Overdue. A library may not want that lost value
+   to change. This becomes especially important with the introduction of
+   Claims Returned, which uses a variety of lost.
 
 - Leave this field empty if you don't want to skip any lost statuses.
 
-- Set to a list of comma separated values, e.g. 5,6,7. 
+- Set to a list of comma separated values, e.g. 5,6,7.
 
 .. _homeorholdingbranch-label:
 
@@ -1519,7 +1525,7 @@ notice sent out to patrons.
     If you'd like more than one person to receive the blind copy you can
     simply enter in multiple email addresses separated by commas.
 
- .. _onsitecheckoutautocheck-label:
+.. _onsitecheckoutautocheck-label:
 
 OnSiteCheckoutAutoCheck
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
