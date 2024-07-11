@@ -1101,16 +1101,16 @@ in the staff client to find them.
 
 -  *Get there:* Search > Item search
 
-|image1447|
+|itemsearchinmenu|
 
 You can also access the item search from the link 'Go to item search' at the
 top of the advanced search page in the staff client.
 
-|image1313|
+|advancedsearchform|
 
 Either of those links will open up a item specific search engine.
 
-|image1314|
+|itemsearch|
 
 Using the search form that is presented you can find a list of specific
 items that can be output to the screen, to a CSV file or to a barcode file.
@@ -1121,7 +1121,7 @@ fields <item-search-fields-label>` section in the Administration module.
 If your results are printed to the screen you will have the option to narrow
 your search further using filters at the top.
 
-|image1315|
+|itemsearchresults|
 
 .. _common-command-language-searching-label:
 

@@ -3162,6 +3162,15 @@
 .. |advancedsearch-subtypes| image:: images/searching/advancedsearch-subtypes.png
         :alt: Subtypes limits section of the advanced search form in the staff interface
 
+.. |itemsearch| image:: images/searching/itemsearch.png
+        :alt: Item search form
+
+.. |itemsearchinmenu| image:: images/searching/itemsearchinmenu.png
+        :alt: Menu bar at the top of the staff interface, the Search sub-menu is open and the mouse cursor is on the Item search option
+
+.. |itemsearchresults| image:: images/searching/itemsearchresults.png
+        :alt: Table with the item search results
+
 .. |noresults| image:: images/searching/noresults.png
         :alt: No results match your search for 'king arthur camelot merlin'.
 
@@ -4100,9 +4109,6 @@
 .. |image1309| image:: images/opac/AllowPatronToSetCheckoutsVisibilityForGuarantor.png
 .. |image1311| image:: images/opac/opacphonemsg.png
 .. |image1312| image:: images/opac/dischargetab.png
-.. |image1313| image:: images/searching/itemsearchlink.png
-.. |image1314| image:: images/searching/itemsearch.png
-.. |image1315| image:: images/searching/itemsearchresults.png
 .. |image1316| image:: images/appendix-coverflow/coverflow_2-300x170.png
 .. |image1317| image:: images/appendix-oclc/oclcexporttab.png
 .. |image1318| image:: images/appendix-oclc/oclcoptions.png
@@ -4137,7 +4143,6 @@
 .. |image1430| image:: images/reports/manasearchresults.png
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
-.. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
