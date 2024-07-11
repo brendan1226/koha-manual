@@ -2662,6 +2662,17 @@ type' button at the top of the page
 
       This setting cannot be changed after an attribute is defined
 
+-  Is a date: check this box if the attribute value should be a date. A date
+   picker will be available.
+
+   .. Important::
+
+      Date attribute types cannot be linked to authorized value categories.
+
+   .. Admonition:: Version
+
+      The date option was added to Koha in version 24.05.
+
 -  Display in OPAC: check this box to display this attribute on a patron's
    details page in the OPAC.
 

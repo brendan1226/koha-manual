@@ -56,6 +56,17 @@ This new feature comes with new permissions as well:
    with this permission will be able to edit records whose source should
    protect them from modification.
 
+.. _whats-new-24-05-date-patron-attributes-label:
+
+Date patron attribute types
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+:ref:`Patron attribute types <patron-attribute-types-label>` can now be defined
+as dates. When :ref:`adding a new patron attribute type <adding-patron-attributes-label>`,
+check the 'Is a date' checkbox. This will add a date picker to the field when
+filling out the patron form. You will also be able to do date calculations
+based on this attribute in reports.
+
 .. _whats-new-24-05-sysprefs-label:
 
 New system preferences
