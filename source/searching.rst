@@ -533,6 +533,38 @@ the information on total issues found in the items table).
 See more about indexes and which MARC fields are indexed in each in the
 :ref:`Koha search indexes<koha-search-indexes-label>` section below.
 
+.. _item-searching-label:
+
+Item search
+-------------------------------------------------------------------------------
+
+If you are looking for specific items you can use the item search engine
+in the staff client to find them.
+
+-  *Get there:* Search > Item search
+
+|itemsearchinmenu|
+
+You can also access the item search from the link 'Go to item search' at the
+top of the advanced search page in the staff client.
+
+|advancedsearchform|
+
+Either of those links will open up a item specific search engine.
+
+|itemsearch|
+
+Using the search form that is presented you can find a list of specific
+items that can be output to the screen, to a CSV file or to a barcode file.
+
+You can add more search fields to this form by going to the :ref:`item search
+fields <item-search-fields-label>` section in the Administration module.
+
+If your results are printed to the screen you will have the option to narrow
+your search further using filters at the top.
+
+|itemsearchresults|
+
 .. _browse-search-label:
 
 Opac browse search
@@ -1090,38 +1122,6 @@ Examples of fixed field elements indexing can be seen on the chart
 between Attribute 8822 and Attribute 8703. These attributes are most
 commonly used for limiting. The fixed field attributes currently
 represent the BK codes. Other format codes, if needed, could be defined.
-
-.. _item-searching-label:
-
-Item search
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-If you are looking for specific items you can use the item search engine
-in the staff client to find them.
-
--  *Get there:* Search > Item search
-
-|itemsearchinmenu|
-
-You can also access the item search from the link 'Go to item search' at the
-top of the advanced search page in the staff client.
-
-|advancedsearchform|
-
-Either of those links will open up a item specific search engine.
-
-|itemsearch|
-
-Using the search form that is presented you can find a list of specific
-items that can be output to the screen, to a CSV file or to a barcode file.
-
-You can add more search fields to this form by going to the :ref:`item search
-fields <item-search-fields-label>` section in the Administration module.
-
-If your results are printed to the screen you will have the option to narrow
-your search further using filters at the top.
-
-|itemsearchresults|
 
 .. _common-command-language-searching-label:
 
