@@ -2640,10 +2640,6 @@ type' button at the top of the page
 
    .. Warning::
 
-      This field is limited to 10 characters (numbers and letters only)
-
-   .. Warning::
-
       This setting cannot be changed after an attribute is defined
 
 -  Description: enter a longer (plain text) explanation of what this field will
