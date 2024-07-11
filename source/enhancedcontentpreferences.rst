@@ -1442,12 +1442,12 @@ Description:
 .. _syndeticsseries-label:
 
 SyndeticsSeries
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ information on other titles in a series from Syndetics on the
+record detail pages on the OPAC.
 
 Default: Don't show
-
-Asks: \_\_\_ information on other books in a title's series from
-Syndetics on item detail pages on the OPAC.
 
 Values:
 

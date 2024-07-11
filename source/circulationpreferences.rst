@@ -3697,13 +3697,12 @@ Description:
 .. _autoswitchpatron-label:
 
 AutoSwitchPatron
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't enable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the automatic redirection to another patron when a patron
-barcode is scanned instead of a book. This should not be enabled if you
-have overlapping patron and book barcodes.
+cardnumber is scanned instead of an item barcode.
+
+Default: Don't enable
 
 Values:
 
@@ -3715,6 +3714,11 @@ Description:
 
 -  Enabling this system preference allows staff to scan a patron barcode instead
    of an item barcode in the checkout box to switch patron records.
+
+.. Warning::
+
+   This should not be enabled if you have overlapping patron cardnumbers
+   and item barcodes.
 
 .. _circautoprintquickslip-label:
 

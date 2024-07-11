@@ -515,24 +515,25 @@ Description:
 .. _virtualshelves-label:
 
 virtualshelves
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Allow
+Asks: Allow staff and patrons to create and view saved lists of bibliographic
+records: \_\_\_
 
-Asks: \_\_\_ staff and patrons to create and view saved lists of books.
+Default: Yes
 
 Values:
 
--  Allow
+-  Yes
 
--  Don't Allow
+-  No
 
 Description:
 
--  This system preference controls whether the lists functionality will be
-   available in the staff interface and OPAC. If this is set to "Don't
-   allow" then no one will be able to save items to public or private
-   lists.
+-  This system preference controls whether the
+   :ref:`lists functionality <lists-label>` will be available in the staff
+   interface and OPAC. If this is set to "Don't allow", no one will be able to
+   create public or private lists.
 
 .. _login-options-label:
 

@@ -2738,21 +2738,28 @@ Description:
 .. _opacfinenorenewals-label:
 
 OPACFineNoRenewals
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: 99999
+Asks: Only allow patrons to renew their own checkouts on the OPAC if they have
+less than \_\_\_ [currency] in charges.
 
-Asks: Only allow patrons to renew their own books on the OPAC if they
-have less than \_\_\_ USD in fines
+Default: 100
 
-    **Note**
+Description:
 
-    Leave this field blank to disable
+-  This system preference can be used to limit the patrons' ability to renew
+   their checkouts from the OPAC if they have unpaid charges in their account.
 
-    **Important**
+-  Leave this field blank to disable and allow renewals regardless of owed
+   charges.
 
-    To allow renewals in the OPAC, :ref:`opacuserlogin <opacuserlogin-label>`
-    needs to be set to 'allow'
+.. Important::
+
+   To allow renewals in the OPAC, the
+   :ref:`OpacRenewalAllowed <opacrenewalallowed-label>` and
+   :ref:`opacuserlogin <opacuserlogin-label>` system preferences need to be
+   enabled, and the :ref:`circulation rules <circulation-and-fines-rules-label>`
+   must allow renewals.
 
 .. _opacfinenorenewalsincludecredits-label:
 
@@ -2845,29 +2852,32 @@ Description:
 .. _opacrenewalallowed-label:
 
 OpacRenewalAllowed
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to renew their own checkouts on the OPAC.
 
 Default: Allow
-
-Asks: \_\_\_ patrons to renew their own books on the OPAC.
 
 Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
-
 -  Don't allow
-
-   -  Staff will still be able to renew items for patrons via the staff
-      interface
 
 Description:
 
 -  This system preference allows the administration to choose if patrons can
-   renew their checked out materials via their checked out history in
-   the OPAC. It allows patrons to renew their materials without having
+   renew their checked out materials via their :ref:`summary <your-summary-label>`
+   in the OPAC. It allows patrons to renew their checkouts without having
    to contact the library or having to return to the library.
+
+-  Regardless of the value of the system preference, staff will still be able
+   to :ref:`renew items for patrons <renewing-label>` via the staff interface,
+   according to the :ref:`circulation rules <circulation-and-fines-rules-label>`.
+
+.. Note::
+
+   Requires :ref:`opacuserlogin <opacuserlogin-label>` be set to 'Allow'.
 
 .. _opacrenewalbranch-label:
 
@@ -3079,23 +3089,33 @@ Description:
 .. _opacreadinghistory-label:
 
 opacreadinghistory
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to see what items they have checked out in the past.
 
 Default: Allow
 
-Asks: \_\_\_ patrons to see what books they have checked out in the
-past.
+Values:
 
-    **Important**
+-  Don't allow
 
-    Enabling this will make it so that patrons can view their
-    circulation history in the OPAC unless you have
-    :ref:`OPACPrivacy <OPACPrivacy-label>` set to 'Allow'.
+-  Allow
 
-    **Important**
+Description:
 
-    This data is stored in the system regardless of your choice, unless
-    your patrons have chosen to never have their reading history kept.
+-  This system preference determines whether or not patrons have access to
+   their :ref:`circulation history <your-checkout-history-label>` from their
+   account in the OPAC.
+
+- This data is stored in the system regardless of your choice, unless the
+  patron has
+  :ref:`chosen to never have their reading history kept <your-privacy-label>`
+  or if you
+  :ref:`anonymize circulation histories <patrons-anonymize-bulk-delete-label>`.
+
+See also:
+
+-  :ref:`OPACPrivacy <OPACPrivacy-label>`
 
 .. _trackclicks-label:
 
