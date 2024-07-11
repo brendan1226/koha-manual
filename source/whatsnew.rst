@@ -72,6 +72,14 @@ based on this attribute in reports.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**RedirectToSoleResult**
+
+The new :ref:`RedirectToSoleResult <redirecttosoleresult-label>` system
+preference allows libraries to determine the behavior when a search returns
+only one result, whether or not the user is redirected to the detailed record.
+The default is to redirect to the detailed record, which is the historical
+behavior.
+
 **RESTAPIRenewalBranch**
 
 The new :ref:`RESTAPIRenewalBranch <restapirenewalbranch-label>` system
