@@ -1460,7 +1460,12 @@ From there, you can export your order as a PDF file to send to your vendor.
 .. Note::
    
    The content of the PDF file is not editable, but it is possible to change its 
-   language and formatting with the :ref:`OrderPdfFormat <OrderPdfFormat-label>` system preference.
+   language and formatting with the :ref:`OrderPdfFormat <OrderPdfFormat-label>`
+   system preference.
+
+   If using the 'English 1-Page' option, it is possible to
+   customize the text written above the order table with the
+   :ref:`1PageOrderPDFText <1pageorderpdftext-label>` system preference.
 
 .. _searching-orders-label:
 

@@ -733,6 +733,35 @@ Description:
 Printing
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _1pageorderpdftext-label:
+
+1PageOrderPDFText
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Text to be used above the order table in the English 1-page order PDF
+file.
+
+Default::
+
+ Order number must appear on all related correspondence, shipping papers
+ and invoices. Notify us immediately if
+ you are unable to supply item(s).
+
+Description:
+
+-  This system preference is used to customize the text printed above the order
+   table when using the 'English 1-Page' option in the
+   :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
+
+.. Note::
+
+   Press enter to add line breaks to your sentence.
+
+.. Important::
+
+   To prevent the bottom of your text from being cut off by the order table
+   please do not save more than 3 lines of text in this system preference.
+
 .. _orderpdfformat-label:
 
 OrderPdfFormat
@@ -744,15 +773,15 @@ Default: English 3-page
 
 Values:
 
-.. Note::
+-  English 1-page
 
-   Values will depend on the installed languages in your Koha installation.
+-  English 2-page
 
--  1-page
+-  English 3-page
 
--  2-page
+-  German 2-page
 
--  3-page
+-  French 3-page
 
 Description:
 
@@ -760,7 +789,8 @@ Description:
    are printed when exported as PDFs.
 
 -  A 1-page layout will have vendor information and ordered titles on the same
-   page
+   page. The text above the orders table can be customized with the
+   :ref:`1PageOrderPDFText <1pageorderpdftext-label>` system preference.
 
 -  A 2-page layout will have vendor information on the first page and ordered 
    titles on the second page
