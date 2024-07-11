@@ -546,7 +546,7 @@ in the staff interface to find them.
 |itemsearchinmenu|
 
 You can also access the item search from the link 'Go to item search' at the
-top of the advanced search page in the staff client.
+top of the advanced search page in the staff interface.
 
 |advancedsearchform|
 
