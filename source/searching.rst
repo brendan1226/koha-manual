@@ -539,7 +539,7 @@ Item search
 -------------------------------------------------------------------------------
 
 If you are looking for specific items you can use the item search engine
-in the staff client to find them.
+in the staff interface to find them.
 
 -  *Get there:* Search > Item search
 
