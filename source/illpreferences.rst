@@ -144,6 +144,27 @@ Description:
 
    Not all ILL backends can support this feature.
 
+.. _illpartnercode-label:
+
+ILLPartnerCode
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11. In previous
+   versions, the partner code was defined in the koha-conf.xml file.
+
+Asks: Use patrons from category \_\_\_ as partners to place ILL requests with.
+
+Values: list of existing :ref:`patron categories <patron-categories-label>`
+
+Description:
+
+-  When using interlibrary loans, you can
+   :ref:`send requests to partners <place-request-with-partners-label>`, which
+   should be 'patrons' in your system. This system preference is used to
+   determine which patron category these partners are assigned.
+
 .. _ill-notifications-label:
 
 Notifications

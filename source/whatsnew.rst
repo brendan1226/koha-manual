@@ -325,6 +325,13 @@ record.
 The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` system preference can be used
 to require staff to choose a library when logging into the staff interface.
 
+**ILLPartnerCode**
+
+The new :ref:`ILLPartnerCode <illpartnercode-label>` system preference replaces
+an :ref:`interlibrary loan <ill-requests-label>` setting that was only found in
+the koha-conf.xml file. It is now possible for libraries to choose the partner
+category without having to change the configuration file.
+
 **LoadCheckoutsTableDelay**
 
 The new :ref:`LoadCheckoutsTableDelay <loadcheckoutstabledelay-label>` system
