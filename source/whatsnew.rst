@@ -168,6 +168,10 @@ in the acquisitions module. It is a way to keep track of the various issues that
 might arise in the course of a contract, and it might be helpful when the time
 comes to renegotiate.
 
+A new patron permission :ref:`issue\_manage <permission-issue-manage-label>`
+was also added to allow libraries to choose who among the staff can manage
+vendor issues.
+
 .. _whats-new-23-11-brach-level-userjs-usercss-label:
 
 Library-level OPAC CSS and JS
@@ -394,6 +398,10 @@ New patron permissions
 The :ref:`preservation permission <permission-preservation-label>` has been
 added to allow staff members to access the new
 :ref:`preservation module <preservation-label>`.
+
+The :ref:`issue\_manage permission <permission-issue-manage-label>`
+has also been added to allow libraries to choose who among the staff can manage
+vendor issues.
 
 .. _whats-new-23-11-command-line-tools-label:
 

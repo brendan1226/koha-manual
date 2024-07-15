@@ -1868,6 +1868,18 @@ Manage basket groups (group\_manage)
 This permission grants the ability to
 :ref:`create, edit, close and delete basket groups <create-a-basket-group-label>`.
 
+.. _permission-issue-manage-label:
+
+Manage vendor issues (issue\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`create, edit, and delete vendor issues <vendor-issues-label>`.
+
+.. Admonition:: Version
+
+   This permission was introduced in version 23.11 of Koha.
+
 .. _permission-merge-invoices-label:
 
 Merge invoices (merge\_invoices)

@@ -330,6 +330,13 @@ Recording issues with vendors
 
    This feature was introduced in version 23.11 of Koha.
 
+.. Note::
+
+   Staff members must have the
+   :ref:`issue\_manage permission <permission-issue-manage-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to view and manage vendor issues.
+
 Vendor issues are a way to keep track of problems that might arise with vendors.
 This helps when comes the time to renegotiate contracts.
 
