@@ -2603,6 +2603,9 @@
 .. |sharelist| image:: images/opac/sharelist.png
         :alt: Share a list with another patron form
 
+.. |socialnetworksshare| image:: images/opac/socialnetworksshare.png
+        :alt: Right-side menu in a record details page on the OPAC, options are Place hold, Print, Add to your cart, Unhighlight, Save record, More searches and Share, which is followed by a letter icon, a Facebook icon and a LinkedIn icon.
+
 .. |sortingresults| image:: images/opac/sortingresults.png
         :alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
 
@@ -3625,7 +3628,6 @@
 .. |image98| image:: images/admin/globalprefs/OPACPatronDetails-approve.png
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
 .. |image100| image:: images/admin/globalprefs/topissues.png
-.. |image102| image:: images/admin/globalprefs/SocialNetworks.png
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png

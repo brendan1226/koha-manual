@@ -2514,11 +2514,11 @@ Description:
 .. _socialnetworks-label:
 
 SocialNetworks
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Disable
+Asks: Show \_\_\_ social network links on the OPAC detail pages.
 
-Asks: Show \_\_\_ social network links in opac detail pages
+Default: none
 
 Options:
 
@@ -2528,20 +2528,19 @@ Options:
 
 -  LinkedIn
 
--  Twitter
-
-   |image102|
-
 Description:
 
 -  This system preference will enable a line of social network share buttons
    below the right hand column on the detail pages of records in the
    OPAC.
 
-    **Important**
+   |socialnetworksshare|
 
-    In order for these share buttons to work when clicked you must have
-    filled in your :ref:`OPACBaseURL <OPACBaseURL-label>` preference.
+.. Important::
+
+   In order for these share buttons to work when clicked the
+   :ref:`OPACBaseURL <OPACBaseURL-label>` system preference must be filled
+   correctly.
 
 .. _payments-label:
 
