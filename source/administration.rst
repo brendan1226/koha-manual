@@ -298,6 +298,13 @@ To create a new library group,
       :ref:`hold policies in the circulation rules <item-hold-policies-label>`
       to limit patrons to placing holds on items within the group only.
 
+   -  Is local float group: this will make this group a local float group,
+      which can be used in a
+      :ref:`return policy <default-checkouts-and-hold-policy-label>` or in a
+      :ref:`hold policy <item-hold-policies-label>` in circulation rules to
+      determine if an item 'floats' (stays at the check-in library) or is
+      transferred back to its home library.
+
 -  Click 'Save' to create the group.
 
 .. _adding-a-library-to-a-group-label:
@@ -2367,6 +2374,12 @@ patrons in the library if no other option is set in the forms below.
       -  When an item floats it stays where it was checked in and does
          not ever return 'home'
 
+   -  Item floats by library group: The item will not be transferred and will
+      stay at the library it was checked in at, if the check-in library is
+      within the same 'float group' in :ref:`library groups <library-groups-label>`
+      as the item's home library. If the library is not in the same float group,
+      the item will be transferred back to its home library.
+
 -  Once your policy is set, you can unset it by clicking the 'Unset'
    link to the right of the rule
 
@@ -2586,6 +2599,12 @@ The various return policies have the following effects:
 -  Item floats: The item will not be transferred from the branch it was
    checked in at, instead it will remain there until transferred
    manually or checked in at another branch
+
+-  Item floats by library group: The item will not be transferred and will
+   stay at the library it was checked in at, if the check-in library is
+   within the same 'float group' in :ref:`library groups <library-groups-label>`
+   as the item's home library. If the library is not in the same float group,
+   the item will be transferred back to its home library.
 
 For example you might allow holds at your libraries but not what New
 items or DVDs to be placed on hold by other branches so you can set the

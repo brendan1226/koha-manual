@@ -242,6 +242,18 @@ OPAC.
 It is enabled with the :ref:`OpacTrustedCheckout <opactrustedcheckout-label>`
 system preference.
 
+.. _whats-new-23-11-local-float-groups-label:
+
+Local float groups
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A new option in :ref:`library groups <library-groups-label>` can be used to
+create 'local float groups' which can then be set in
+:ref:`return policies <default-checkouts-and-hold-policy-label>` or in
+:ref:`hold policies <item-hold-policies-label>` in circulation rules to
+determine if an item 'floats' (stays at the check-in library) or is transferred
+back to its home library when checked in.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
