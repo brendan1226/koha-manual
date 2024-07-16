@@ -738,6 +738,10 @@ Printing
 1PageOrderPDFText
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
 Asks: Text to be used above the order table in the English 1-page order PDF
 file.
 
