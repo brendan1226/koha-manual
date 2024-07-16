@@ -344,6 +344,13 @@ record.
 The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` system preference can be used
 to require staff to choose a library when logging into the staff interface.
 
+**ILLModuleDisclaimerByType**
+
+The new :ref:`ILLModuleDisclaimerByType <illmoduledisclaimerbytype-label>`
+system preference allows libraries to have different disclaimer texts for
+different interlibrary loan request types. This depends on the backend used for
+ILL requests.
+
 **ILLPartnerCode**
 
 The new :ref:`ILLPartnerCode <illpartnercode-label>` system preference replaces
