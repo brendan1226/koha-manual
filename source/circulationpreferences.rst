@@ -4394,18 +4394,26 @@ Patron restrictions
 .. _autoremoveoverduesrestrictions-label:
 
 AutoRemoveOverduesRestrictions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not
+Asks: When returning items \_\_\_ remove OVERDUES restriction triggered by sent
+notices.
 
-Asks: \_\_\_ allow OVERDUES restrictions triggered by sent notices to be
-cleared automatically when all overdue items are returned by a patron.
+Default: don't
 
 Values:
 
--  Do
+.. Admonition:: Version
 
--  Do not
+   Prior to version 23.11 of Koha, the options for this system preference were
+   'do' or 'do not'. As of version 23.11, options were expanded to check for
+   other checkouts in the patron's account before lifting the restriction.
+
+-  don't
+
+-  if patron has no remaining overdue items
+
+-  if patron has no remaining items that is cause for debarment
 
 Description:
 
@@ -4414,6 +4422,11 @@ Description:
    preference lets you define whether Koha will automatically remove
    that restriction once the overdue items in question are returned or
    not.
+
+-  The difference between removing restriction when no remaining overdue items
+   exists and doing so only when any of the items would result in debarment is
+   that the latter option will respect possible grace periods of overdue rules
+   also on returns and not only when generating overdue notices.
 
 .. _cumulativerestrictionperiods-label:
 

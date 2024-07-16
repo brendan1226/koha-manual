@@ -306,6 +306,13 @@ The new :ref:`AcquisitionsDefaultReplyTo <acquisitionsdefaultreplyto-label>`
 system preference allows you to set a specific reply-to email address that will receive replies to
 orders and late order claims sent from the acquisitions module.
 
+**AutoRemoveOverduesRestrictions**
+
+While not a new system preference, the options for
+:ref:`AutoRemoveOverduesRestrictions <autoremoveoverduesrestrictions-label>`
+were expanded to check for other checkouts in the patron's account before
+lifting the restriction.
+
 **CancelOrdersInClosedBaskets**
 
 The new :ref:`CancelOrdersInClosedBaskets <cancelordersinclosedbaskets-label>`
