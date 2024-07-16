@@ -3323,6 +3323,12 @@ Description:
 
 -  To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
 
+.. Note::
+
+   This system preference requires that
+   :ref:`PatronSelfRegistrationDefaultCategory <patronselfregistrationdefaultcategory-label>`
+   be set to a valid :ref:`patron category <patron-categories-label>`.
+
 .. Important::
 
     Patrons registering via the OPAC will not need to be approved by a
