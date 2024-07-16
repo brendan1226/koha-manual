@@ -1390,6 +1390,31 @@ Description:
 -  This system preference is used to copy information from a guarantor account 
    to a guarantee account when using the 'Add guarantee' button
 
+.. _redirectguaranteeemail-label:
+
+RedirectGuaranteeEmail
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ sending emails to both guarantees and their guarantor.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference is used to send copies of email notices to the patron
+   and the patron's guarantor, if any.
+
+-  If the guarantee does not have an email address, the email notice will be
+   sent directly to the guarantor.
+
+-  This does not affect patrons without guarantors.
+
 .. _patronsprivacy-label:
 
 Privacy

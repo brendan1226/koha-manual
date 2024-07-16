@@ -374,6 +374,12 @@ already existed, but a new option was added to it in version 23.11. The new
 option 'patron home library', allows libraries to choose that library as the
 source of information for overdue notices.
 
+**RedirectGuaranteeEmail**
+
+The new :ref:`RedirectGuaranteeEmail <redirectguaranteeemail-label>` system
+preference allows libraries to send copies of email notices to the patron and
+the patron's guarantor, if any.
+
 **SerialsDefaultEMailAddress**
 
 The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`
