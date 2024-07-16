@@ -104,6 +104,11 @@ Description:
 ILLModuleCopyrightClearance
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference is deprecated as of version 24.05 of Koha. It is now
+   an :ref:`HTML customization location <html-customizations-label>`.
+
 Asks: Adding text will enable the copyright clearance stage in request creation.
 The text you enter will be the text displayed.
 

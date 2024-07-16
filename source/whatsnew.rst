@@ -67,6 +67,19 @@ check the 'Is a date' checkbox. This will add a date picker to the field when
 filling out the patron form. You will also be able to do date calculations
 based on this attribute in reports.
 
+.. _whats-new-24-05-html-customization-new-locations-label:
+
+New display locations for HTML customizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are new display locations for the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+-  ILLModuleCopyrightClearance: content will appear when
+   :ref:`creating an interlibrary loan request on the OPAC <your-interlibrary-loan-requests-label>`.
+   This display location replaces the deprecated ILLModuleCopyrightClearance
+   system preference.
+
 .. _whats-new-24-05-sysprefs-label:
 
 New system preferences
@@ -100,6 +113,17 @@ reports. The default is the API user library, which is the historical behavior.
 The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`
 generates a pop-up in the circulation module alerting staff that the patron
 they are checking out items to also has holds waiting for them.
+
+.. _whats-new-24-05-deprecated-sysprefs-label:
+
+Deprecated system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**ILLModuleCopyrightClearance**
+
+The ILLModuleCopyrightClearance system preference was moved to an
+:ref:`HTML customization location <html-customizations-label>`. This allows to
+have texts in different languages in a multilingual OPAC.
 
 .. _whats-new-23-11-label:
 
@@ -421,6 +445,8 @@ list.
 The new :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
 system preference allows you to automatically change an item's location when it
 is checked out.
+
+
 
 .. _whats-new-23-11-patron-permissions-label:
 

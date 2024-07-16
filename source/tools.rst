@@ -3408,6 +3408,16 @@ Display locations
 
          The CookieConsentPopup content is used in both the OPAC and the staff interface.
    
+   -  ILLModuleCopyrightClearance: content will appear when
+      :ref:`creating an interlibrary loan request on the OPAC <your-interlibrary-loan-requests-label>`.
+
+      .. Admonition:: Version
+
+         The ILLModuleCopyrightClearance display location was added to Koha in
+         version 24.05. In prior versions, it was a system preference by the
+         same name:
+         :ref:`ILLModuleCopyrightClearance <illmodulecopyrightclearance-label>`.
+
    -  opaccredits: content will appear at the bottom of the page
 
    -  OpacCustomSearch: content will replace the simple search bar at the
