@@ -1395,6 +1395,10 @@ Description:
 RedirectGuaranteeEmail
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
 Asks: \_\_\_ sending emails to both guarantees and their guarantor.
 
 Default: Disable
