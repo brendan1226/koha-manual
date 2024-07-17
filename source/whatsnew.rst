@@ -487,3 +487,8 @@ script has four new parameters:
 
 -  :code:`-letter_renew` adds the option to use a different notice than the
    default one, MEMBERSHIP\_RENEWED.
+
+A new command line tool,
+:ref:`debar_patrons_with_fines.pl <cron-debar-patrons-with-fines-label>`, was
+added. This tool adds manual restrictions to patron accounts who owe more than
+a specified amount in charges.
