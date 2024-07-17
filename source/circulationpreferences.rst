@@ -634,6 +634,12 @@ Description:
 UpdateNotForLoanStatusOnCheckin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   The system preference was expanded in version 23.11 of Koha to include item
+   types.
+   In previous versions, only use not for loan value pairs.
+
 Asks: This is a list of item types and value pairs. When an item is checked in,
 if it's item type matches, and if the value on the left matches the item's not
 for loan value it will be updated to the value on the right.
