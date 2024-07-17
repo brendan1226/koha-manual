@@ -24,17 +24,9 @@ box at the top of the screen by using the following hot keys:
 
 -  Alt+U: Check out
 
-   .. Warning::
-
-      This will not work for Mac users.
-
 -  Alt+R: Check in
 
 -  Alt+W: Renew
-
-.. Note::
-
-   Mac users need to use the OPTION button in place of ALT.
 
 .. Note::
 
