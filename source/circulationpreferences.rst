@@ -4670,6 +4670,33 @@ Description:
 SIP2
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _sip2addopacmessagestoscreenmessage-label:
+
+SIP2AddOpacMessagesToScreenMessage
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ OPAC patron messages in the SIP2 screen message field.
+
+Default: Send
+
+Values:
+
+-  Don't send
+
+-  Send
+
+Description:
+
+-  This system preference determines whether or not the
+   :ref:`OPAC messages <opac-messages-label>` are displayed on the screen when
+   using SIP2.
+
+-  OPAC messages will be preceded by "Messages for you: ".
+
 .. _sip2sortbinmapping-label:
 
 SIP2SortBinMapping

@@ -435,6 +435,13 @@ The new :ref:`showLastPatronCount <showlastpatroncount-label>` system preference
 allows you to choose how many patrons are shown by the link created by
 :ref:`showLastPatron <showLastPatron-label>`.
 
+**SIP2AddOpacMessagesToScreenMessage**
+
+The new :ref:`SIP2AddOpacMessagesToScreenMessage <sip2addopacmessagestoscreenmessage-label>`
+system preference determines whether or not the
+:ref:`OPAC messages <opac-messages-label>` are displayed on the screen when
+using SIP2.
+
 **TrackLastPatronActivityTriggers**
 
 The new :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
