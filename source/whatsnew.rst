@@ -422,6 +422,12 @@ The new :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
 system preference allows you to automatically change an item's location when it
 is checked out.
 
+**UpdateNotForLoanStatusOnCheckin**
+
+While not a new system preference,
+:ref:`UpdateNotForLoanStatusOnCheckin <updatenotforloanstatusoncheckin-label>`
+was expanded to add the ability to define item type-specific rules.
+
 .. _whats-new-23-11-patron-permissions-label:
 
 New patron permissions
