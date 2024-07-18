@@ -248,7 +248,7 @@ Values:
 intranetreadinghistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ staff to access a patron's checkout and hold history.
+Asks: \_\_\_ staff to access a patron's checkout history.
 
 Default: Allow
 
