@@ -2068,6 +2068,11 @@ Description:
 
    |OpacHoldNotes|
 
+-  To show this note in the staff interface, go to
+   :ref:`Table setting <column-settings-label>` and uncheck the 'Is hidden by
+   default' checkbox next to the 'notes' column in the table 'holds-table'
+   (under 'Circulation' and/or 'Patrons').
+
 .. _opacisbd-label:
 
 OPACISBD
