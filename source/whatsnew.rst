@@ -211,6 +211,14 @@ OPAC.
 It is enabled with the :ref:`OpacTrustedCheckout <opactrustedcheckout-label>`
 system preference.
 
+.. _whats-new-23-11-barcode-width-height-label:
+
+Barcode width and height customizable on labels
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In :ref:`label layouts <label-layouts-label>`, it is now possible to customize
+the width and height of the barcodes.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
