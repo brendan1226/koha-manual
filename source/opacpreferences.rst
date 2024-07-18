@@ -2048,19 +2048,25 @@ Values:
 .. _opacholdnotes-label:
 
 OpacHoldNotes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not allow
+Asks: \_\_\_ patrons to add a note when placing a hold.
 
-Asks: \_\_\_ users to add a note when placing a hold.
+Default: Don't allow
 
 Values:
 
 -  Allow
 
-   |image96|
+-  Don't allow
 
--  Do not allow
+Description:
+
+-  This system preference determines whether or not patrons have the option to
+   enter a note when confirming their hold in the OPAC. Patrons must click on
+   the 'Show more options' link to see the note field.
+
+   |OpacHoldNotes|
 
 .. _opacisbd-label:
 

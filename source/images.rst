@@ -2492,6 +2492,9 @@
 .. |OPACFineNoRenewals| image:: images/opac/OPACFineNoRenewals.png
         :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
 
+.. |OpacHoldNotes| image:: images/opac/OpacHoldNotes.png
+        :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labelled 'Hold notes'
+
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
         :alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
@@ -3623,7 +3626,6 @@
 .. |image92| image:: images/admin/globalprefs/opacuserjs.png
 .. |image93| image:: images/admin/globalprefs/opacuserjs-after.png
 .. |image95| image:: images/admin/globalprefs/OpacBrowseResults.png
-.. |image96| image:: images/admin/globalprefs/OpacHoldNotes.png
 .. |image97| image:: images/admin/globalprefs/OPACPatronDetails.png
 .. |image98| image:: images/admin/globalprefs/OPACPatronDetails-approve.png
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
