@@ -248,6 +248,18 @@ Values:
 intranetreadinghistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was modified in version 23.11. In previous versions,
+   it controls the display of both the
+   :ref:`Circulation history tab <circulation-history-label>` and the
+   :ref:`Holds history tab <holds-history-label>` in patron records. As of
+   23.11, this system preference only controls the display of the
+   :ref:`Circulation history tab <circulation-history-label>` and a new
+   system preference,
+   :ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>`,
+   controls the :ref:`Holds history tab <holds-history-label>`.
+
 Asks: \_\_\_ staff to access a patron's checkout history.
 
 Default: Allow
@@ -271,8 +283,44 @@ Description:
    their :ref:`privacy page <your-privacy-label>`.
 
    If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
-   'Allow' and the patron has decided not to have their history kept, staff
+   'Allow' and the patron has decided to never keep their history, staff
    will only see currently checked out items.
+
+
+.. _intranetreadinghistoryholds-label:
+
+IntranetReadingHistoryHolds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ staff to access a patron's hold history.
+
+Default: Allow
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Description:
+
+-  This system preference determines whether or not there is a
+   :ref:`Holds history <holds-history-label>` tab in the patron's
+   record in the staff interface.
+
+.. Important::
+
+   Hold history is still stored, regardless of staff being allowed access
+   or not unless the patron has chosen to have their history anonymized via
+   their :ref:`privacy page <your-privacy-label>`.
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided to never keep their history, staff
+   will only see current holds.
 
 .. _listownershipuponpatrondeletion-label:
 

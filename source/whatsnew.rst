@@ -382,6 +382,22 @@ an :ref:`interlibrary loan <ill-requests-label>` setting that was only found in
 the koha-conf.xml file. It is now possible for libraries to choose the partner
 category without having to change the configuration file.
 
+**IntranetReadingHistoryHolds**
+
+The new :ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>`
+system preference is an offshoot of the existing
+:ref:`intranetreadinghistory <intranetreadinghistory-label>` system preference.
+It used to be that the :ref:`intranetreadinghistory <intranetreadinghistory-label>`
+system preference controlled the display of both the
+:ref:`Circulation history <circulation-history-label>` and the
+:ref:`Holds history tab <holds-history-label>` tabs in a patron's account in
+the staff interface. Now the
+:ref:`intranetreadinghistory <intranetreadinghistory-label>` system preference
+controls the display of the :ref:`Circulation history tab <circulation-history-label>`
+and the new :ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>`
+system preference controls the display of the
+:ref:`Holds history tab <holds-history-label>`.
+
 **LoadCheckoutsTableDelay**
 
 The new :ref:`LoadCheckoutsTableDelay <loadcheckoutstabledelay-label>` system

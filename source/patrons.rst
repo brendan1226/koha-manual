@@ -4249,17 +4249,26 @@ This will generate a text file with one barcode per line.
 .. _holds-history-label:
 
 Holds history
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The holds history tab shows all the holds the patron has made, with their status.
+The holds history tab will appear if the
+:ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>` system
+preference is set to 'Allow'. It shows all the holds the patron has made, with
+their status.
 
-|image1496|
+|holdshistory|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holdshistory-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the Administration
+   module (table id: holdshistory-table).
+
+.. Note::
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided to never keep their history, this tab
+   will only show current holds.
 
 .. _modification-log-label:
 

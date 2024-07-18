@@ -511,6 +511,9 @@
 .. |editpatronpermissions| image:: images/patrons/editpatronpermissions.png
         :alt: On the patron's account the "More" button is clicked and a dropdown menu is shown with "Set permissions" highlighted
 
+.. |holdshistory| image:: images/patrons/holdshistory.png
+        :alt: The holds history table in a patron's account
+
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
         :alt: Default holds policy by item type section of the circulation rules
 
@@ -4158,7 +4161,6 @@
 .. |image1477| image:: images/admin/basicparams/newdesk.png
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
-.. |image1496| image:: images/patrons/holdshistory.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
