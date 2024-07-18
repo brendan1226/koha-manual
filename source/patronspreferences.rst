@@ -252,23 +252,27 @@ Asks: \_\_\_ staff to access a patron's checkout and hold history.
 
 Default: Allow
 
-    **Important**
-
-    If you have the :ref:`OPACPrivacy <OPACPrivacy-label>` preference set to
-    'Allow' and the patron has decided to not have their history kept,
-    staff will only see currently checked out items.
-
 Values:
 
 -  Allow
 
 -  Don't allow
 
-    **Important**
+Description:
 
-    Reading history is still stored, regardless of staff being allowed
-    access or not unless the patron has chosen to have their history
-    anonymized via their :ref:`privacy page <your-privacy-label>`.
+-  This system preference determines whether or not there is a
+   :ref:`Circulation history <circulation-history-label>` tab in the patron's
+   record in the staff interface.
+
+.. Important::
+
+   Checkout history is still stored, regardless of staff being allowed access
+   or not unless the patron has chosen to have their history anonymized via
+   their :ref:`privacy page <your-privacy-label>`.
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided not to have their history kept, staff
+   will only see currently checked out items.
 
 .. _listownershipuponpatrondeletion-label:
 
