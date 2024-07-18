@@ -3036,8 +3036,6 @@ Using the form that appears, decide what appears on your labels.
    on the label and in which order. Alternatively, you can click on 'List
    fields' and enter your own data.
 
-   .. Retake image when bug 32513 is fixed -- CCLR 2022-12-21
-
    |listlabelfields|
 
    .. Note::
