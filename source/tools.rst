@@ -1138,6 +1138,33 @@ Here are some of what those notices do:
    -  The :ref:`holds\_reminder.pl <cron-holdsreminder-label>` cron job is
       required to generate this notice.
 
+-  HOLDDGST
+
+   .. Admonition:: Version
+
+      This notice was added to Koha in version 23.11.
+
+   -  This notice is sent as the
+      :ref:`'Hold filled' notice <advance-notices-and-hold-notices-label>` for
+      holds waiting for pickup (digest option).
+
+   -  This notice is used if two criteria are met:
+
+      #. The
+         :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
+         system preference is set to 'Allow'.
+
+      #. The patron has requested to receive this notice as a digest.
+
+         -  If the
+            :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+            system preference is set to 'Show', patrons will be able to choose
+            their messaging preferences in their online account in the
+            :ref:`Messaging tab <your-messaging-label>`.
+
+         -  Staff can select this notice for a patron in their
+            :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
+
 -  HOLDPLACED
 
    -  This notice is sent to the library staff when a hold has been placed.

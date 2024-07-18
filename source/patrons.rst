@@ -4943,8 +4943,8 @@ online account.
 -  Hold filled: A notice when you have confirmed the hold is waiting for the 
    patron, and when a curbside pickup is scheduled.
 
-   -  Customize the hold filled notice by editing the HOLD template in the
-      :ref:`Notices and slips tool <notices-and-slips-label>`.
+   -  Customize the hold filled notice by editing the HOLD or HOLDDGST templates
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
    -  Customize the curbside pickup scheduled notice by editing the
       NEW\_CURBSIDE\_PICKUP template in the
