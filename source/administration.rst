@@ -2130,6 +2130,9 @@ item types to apply the rules to
    -  To control this value on a more granular level please set the
       :ref:`NoRenewalBeforePrecision <NoRenewalBeforePrecision-label>` preference.
 
+-  If you enable automatic renewals (see below), enter how much time before
+   the due date the automatic renewal takes place.
+
 -  You can enable automatic renewals for certain items/patrons if you'd
    like. This will renew automatically following your circulation rules
    unless there is a hold on the item.
@@ -2140,9 +2143,9 @@ item types to apply the rules to
    :ref:`automatic renewal cron job <cron-automatic-renewal-label>` for this to 
    work.
 
-   **Important**
+.. Important::
 
-   This feature needs to have the "no renewal before" column
+   This feature needs to have the "no automatic renewal before" column
    filled in or it will auto renew every day after the due date.
 
 -  If you are using automatic renewals, you can use the 'No automatic renewals 
