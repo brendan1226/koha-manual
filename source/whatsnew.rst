@@ -368,6 +368,21 @@ The :ref:`preservation permission <permission-preservation-label>` has been
 added to allow staff members to access the new
 :ref:`preservation module <preservation-label>`.
 
+.. _whats-new-23-11-messaging-preferences-label:
+
+Parton messaging preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+For libraries that use
+:ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`, the
+'Hold filled' message is now available as a digest. The notice template used is
+HOLDDGST and can be customized in the
+:ref:`notices and slips tool <notices-and-slips-label>`. Staff can choose the
+'Digests only' option in patron files. If the
+:ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`
+system preference is set to 'show', patrons will be able to modify their
+messaging preferences in their online account.
+
 .. _whats-new-23-11-command-line-tools-label:
 
 New options for command line tools
