@@ -550,7 +550,7 @@ top of the advanced search page in the staff interface.
 
 |advancedsearchform|
 
-Either of those links will open up a item specific search engine.
+Either of those links will lead to the item search.
 
 |itemsearch|
 
