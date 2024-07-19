@@ -2877,7 +2877,8 @@ Description:
 
 .. Note::
 
-   Requires :ref:`opacuserlogin <opacuserlogin-label>` be set to 'Allow'.
+   Requires that the :ref:`opacuserlogin <opacuserlogin-label>` system
+   preference be set to 'Allow'.
 
 .. _opacrenewalbranch-label:
 
