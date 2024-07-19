@@ -564,6 +564,10 @@ Search results
 After performing a search the number of results found for your search will
 appear above the results.
 
+When the search returns only one result, the detailed record will be displayed
+instead of the results list. This behavior can be changed with the
+:ref:`RedirectToSoleResult <redirecttosoleresult-label>` system preference.
+
 There will also be a link to return to the advanced search screen to edit the
 search.
 
