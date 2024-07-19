@@ -75,10 +75,10 @@ New system preferences
 **1PageOrderPDFText**
 
 The new :ref:`1PageOrderPDFText <1pageorderpdftext-label>` system preference
-allows libraries to customize the text written above the order table when
-printing a :ref:`basket group <create-a-basket-group-label>` PDF, when using
-the 'English 1-Page' option in the :ref:`OrderPdfFormat <orderpdfformat-label>`
-system preference.
+allows libraries to customize the text above the order table in a
+:ref:`basket group <create-a-basket-group-label>` PDF. This feature is
+available when using the 'English 1-Page' option in the
+:ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
 **RedirectToSoleResult**
 
