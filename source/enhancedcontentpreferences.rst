@@ -1091,7 +1091,7 @@ Values:
 Overdrive
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-OverDrive is a pay service. You must first contact OverDrive directly
+OverDrive is a paid-for service. You must first contact OverDrive directly
 for pricing and subscription information. Enabling this service will
 integrate Overdrive results in your OPAC searches. You will have to
 apply for these 3 pieces of information through an application as an API
