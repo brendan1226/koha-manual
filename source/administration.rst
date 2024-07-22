@@ -2213,6 +2213,21 @@ item types to apply the rules to
 
    -  Force: Will only allow patrons to choose a specific item.
 
+-  You can set the number of days patrons have to come pick up their holds in
+   the 'Holds pickup period (day)' column. This value will set the hold's
+   'expiration date'.After that period, holds will be marked as problematic and
+   will appear in the 'Holds waiting past their expiration date' tab in the
+   :ref:`Holds awaiting pickup <holds-awaiting-pickup-label>` report.
+
+   -  The default period is set in the
+      :ref:`ReservesMaxPickUpDelay <reservesmaxpickupdelay-label>` system
+      preference, but this column allows to have more granular rules for various
+      library, patron category, and item type combinations.
+
+   .. Admonition:: Version
+
+      This circulation rule option was added to Koha in version 23.11.
+
 -  If you want to allow patrons of this category to be able to place article 
    requests on items of this type, choose an option in the 'Article requests' 
    column

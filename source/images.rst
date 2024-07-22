@@ -1761,7 +1761,7 @@
         :alt: Holds awaiting pickup report
 
 .. |holdspickupover| image:: images/circ/holdspickupover.png
-        :alt: Holds awaiting pickup report, the Holds waiting over 7 days tab is selected
+        :alt: Holds awaiting pickup report, the Holds waiting past their expiration date tab is selected
 
 .. |holdsqueue| image:: images/circ/holdsqueue.png
         :alt: Holds queue for Centerville library

@@ -286,6 +286,17 @@ create 'local float groups' which can then be set in
 determine if an item 'floats' (stays at the check-in library) or is transferred
 back to its home library when checked in.
 
+New circulation rule for holds pickup delays
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A new column in the
+:ref:`circulation and fine rules <defining-circulation-rules-label>` table has
+been added to control the hold pickup delays on a more granular level than with
+the :ref:`ReservesMaxPickUpDelay <reservesmaxpickupdelay-label>` system
+preference. By having it in the circulation rules matrix, it is possible to set
+different rules for different combinations of library, patron category, and
+item type.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations

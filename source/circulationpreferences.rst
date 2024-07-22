@@ -3437,6 +3437,11 @@ Description:
    'Holds Over' tab on the :ref:`Holds Awaiting Pickup <holds-awaiting-pickup-label>`
    report.
 
+.. Note::
+
+   This can be set at a more granular level in the
+   :ref:`circulation and fine rules <defining-circulation-rules-label>`.
+
 .. _reservesneedreturns-label:
 
 ReservesNeedReturns
