@@ -485,6 +485,13 @@ Does: automatically checks in items after the loan period. This is set at the
 
 Frequency suggestion: nightly
 
+.. Note::
+
+   Optionally, holds can be filled automatically when items are checked in with
+   this script. This option is enabled with the
+   :ref:`AutomaticCheckinAutoFill <automaticcheckinautofill-label>` system
+   preference.
+
 .. _cron-recalls-label:
 
 Recalls

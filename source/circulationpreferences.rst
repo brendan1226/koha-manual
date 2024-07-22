@@ -2641,6 +2641,37 @@ Values:
 
 -  Don't allow
 
+.. _automaticcheckinautofill-label:
+
+AutomaticCheckinAutoFill
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ holds to be automatically filled after being automatically checked
+in.
+
+Default: Don't allow
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Description:
+
+-  This system preference is used when
+   :ref:`automatic check-in <cron-automatic-checkin-label>` is enabled.
+
+-  Upon check-in, the next hold will be automatically filled and a notification
+   will be sent to the patron to let them know that their hold is waiting.
+
+-  This system preference requires the
+   :ref:`automatic_checkin.pl cronjob <cron-automatic-checkin-label>`.
+
 .. _autoresumesuspendedholds-label:
 
 AutoResumeSuspendedHolds

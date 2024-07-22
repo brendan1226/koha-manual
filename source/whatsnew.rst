@@ -294,6 +294,13 @@ The new :ref:`AcquisitionsDefaultReplyTo <acquisitionsdefaultreplyto-label>`
 system preference allows you to set a specific reply-to email address that will receive replies to
 orders and late order claims sent from the acquisitions module.
 
+**AutomaticCheckinAutoFill**
+
+The new :ref:`AutomaticCheckinAutoFill <automaticcheckinautofill-label>`
+system preference further automates the
+:ref:`automatic check-in feature <cron-automatic-checkin-label>` so that the next
+hold is automatically filled when an item is checked in.
+
 **CancelOrdersInClosedBaskets**
 
 The new :ref:`CancelOrdersInClosedBaskets <cancelordersinclosedbaskets-label>`
