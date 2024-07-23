@@ -1723,6 +1723,31 @@ Description:
 
 -  Values must be separated by a pipe (|).
 
+.. _opacauthentication-pref-label:
+
+Authentication
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _opacshibonly-label:
+
+OPACShibOnly
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to login by means other than Shibboleth.
+
+Default: Allow
+
+Values:
+
+-  Allow
+
+-  Don’t allow
+
+Description:
+
+- This system preference is used to limit logging into the OPAC to through
+  Shibboleth only.
+
 .. _opacfeatures-label:
 
 Features
