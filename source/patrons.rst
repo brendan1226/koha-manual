@@ -4256,6 +4256,12 @@ the page.
 
 This will generate a text file with one barcode per line.
 
+.. Note::
+
+   If the :ref:`RecordStaffUserOnCheckout <recordstaffuseroncheckout-label>`
+   system preference is enabled, the account of the staff member who checked
+   out the item to the patron will also be displayed here.
+
 .. _holds-history-label:
 
 Holds history

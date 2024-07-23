@@ -1779,6 +1779,30 @@ Asks: Include up to \_\_\_ item lines in a printed overdue notice.
     This preference only refers to the print notices, not those sent via
     email.
 
+.. _recordstaffuseroncheckout-label:
+
+RecordStaffUserOnCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When checking out an item, \_\_\_ the user who checked out the item.
+
+Default: don't record
+
+Values:
+
+-  don't record
+
+-  record
+
+Description:
+
+-  This system preference determines whether the staff account who checks out
+   an item to a patron is recorded along with the checkout.
+
+-  When set to 'record' the staff account will be displayed in the staff
+   interface in the patron's :ref:`circulation history <circulation-history-label>`
+   as well as the record's checkout history.
+
 .. _renewaccruingiteminopac-label:
 
 RenewAccruingItemInOpac
