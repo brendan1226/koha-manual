@@ -1411,6 +1411,31 @@ Description:
 
     Input multiple choices separated by \|
 
+.. _childneedsguarantor-label:
+
+ChildNeedsGuarantor
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: A child patron \_\_\_ a guarantor when adding the patron.
+
+Default: doesn't need
+
+Values:
+
+-  doesn't need
+
+-  must have
+
+Description:
+
+-  This system preference determines whether the guarantor is mandatory when
+   adding a patron whose :ref:`patron category <patron-categories-label>`
+   states that they 'can be guarantee'.
+
 .. _prefillguaranteefield-label:
 
 PrefillGuaranteeField

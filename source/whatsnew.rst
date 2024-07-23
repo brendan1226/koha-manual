@@ -414,6 +414,14 @@ system preference can be set to allow
 that are closed. This is useful if something cannot be delivered and you don't
 want to reopen the basket or go through the receive shipment process.
 
+**ChildNeedsGuarantor**
+
+The new :ref:`ChildNeedsGuarantor <childneedsguarantor-label>` system preference
+can be used to make the guarantor field mandatory. Contrary to its name and
+description, it is not limited to children, but to patrons whose
+:ref:`patron category <patron-categories-label>` states that they 'can be
+guarantee'.
+
 **DefaultAuthorityTab**
 
 The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference
