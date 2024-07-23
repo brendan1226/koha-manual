@@ -5042,6 +5042,38 @@ Description:
    items through your self check machines. By default, Koha's self check-out
    interface is simply for checking items out.
 
+.. _scoloadcheckoutsbydefault-label:
+
+SCOLoadCheckoutsByDefault
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ the patron's list of current checkouts by default when they log in
+to the self checkout module.
+
+Default: Show
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Description:
+
+-  This system preference determines whether the patron's current checkouts are
+   displayed by default when they log into the self checkout module.
+
+-  In libraries where the self checkout machine is in a highly visible location,
+   having the current checkouts hidden by default will protect the patron's
+   privacy.
+
+-  Patrons will have the option to see their current checkouts with the 'Load
+   your checkouts' button.
+
 .. _scomainuserblock-label:
 
 SCOMainUserBlock

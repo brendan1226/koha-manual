@@ -474,6 +474,13 @@ The new :ref:`RedirectGuaranteeEmail <redirectguaranteeemail-label>` system
 preference allows libraries to send copies of email notices to the patron and
 the patron's guarantor, if any.
 
+**SCOLoadCheckoutsByDefault**
+
+The new :ref:`SCOLoadCheckoutsByDefault <scoloadcheckoutsbydefault-label>`
+system preference allows libraries to choose if the patron's current checkouts
+are displayed automatically or if the patron must click a button to see their
+checkouts when using the self checkout module.
+
 **SerialsDefaultEMailAddress**
 
 The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`
