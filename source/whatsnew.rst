@@ -93,6 +93,12 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**PurgeListShareInvitesOlderThan**
+
+The :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
+system preference is used to define a number of days after which private list
+shares that have not been accepted are deleted.
+
 **RedirectToSoleResult**
 
 The new :ref:`RedirectToSoleResult <redirecttosoleresult-label>` system
