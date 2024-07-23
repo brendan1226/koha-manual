@@ -2955,6 +2955,33 @@ Description:
     cron job <cron-message-queue-label>` is being run periodically to send the
     messages.
 
+.. _emailpatronwhenholdisplaced-label:
+
+EmailPatronWhenHoldIsPlaced
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ a patron when they have placed a hold.
+
+Default: Don't email
+
+Values:
+
+-  Don't email
+
+-  Email
+
+Description:
+
+-  This system preference determines whether an email is sent to the patron
+   after they place a hold.
+
+-  The notice sent is based on the HOLDPLACED\_PATRON template, which can be
+   customized in the :ref:`notices and slips tool <notices-and-slips-label>`.
+
 .. _enableitemgroupholds-label:
 
 EnableItemGroupHolds

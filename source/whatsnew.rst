@@ -410,6 +410,13 @@ The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference
 allows libraries to choose which tab is selected first when viewing an authority
 record.
 
+**EmailPatronWhenHoldIsPlaced**
+
+The new :ref:`EmailPatronWhenHoldIsPlaced <emailpatronwhenholdisplaced-label>`
+system preference can be used to send emails to patrons who place holds. The
+notice sent is based on the HOLDPLACED\_PATRON template, which can be
+customized in the :ref:`notices and slips tool <notices-and-slips-label>`.
+
 **ForceLibrarySelection**
 
 The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` system preference can be used
