@@ -2729,6 +2729,11 @@ you should buy more. By default it will be set to the library needing 3
 items per hold that has been placed. The report will tell you how many
 additional items need to be purchased to meet this quota.
 
+.. Note::
+
+   You can change the default ratio with the
+   :ref:`HoldRatioDefault <holdratiodefault-label>` system preference.
+
 |holdratio|
 
 .. Note::

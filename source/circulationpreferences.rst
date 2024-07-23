@@ -3221,6 +3221,24 @@ Values:
 
 -  Don't allow
 
+.. _holdratiodefault-label:
+
+HoldRatioDefault
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Default the holds ratio report to \_\_\_.
+
+Default: 3
+
+Description:
+
+-  This system preference determines the default value for the
+   :ref:`hold ratios report <hold-ratios-label>`.
+
 .. _holdssplitqueue-label:
 
 HoldsSplitQueue

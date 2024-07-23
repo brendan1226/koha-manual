@@ -93,6 +93,12 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**HoldRatioDefault**
+
+The new :ref:`HoldRatioDefault <holdratiodefault-label>` system preference
+enables libraries to choose the default value for the
+:ref:`hold ratios report <hold-ratios-label>`.
+
 **PurgeListShareInvitesOlderThan**
 
 The :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
