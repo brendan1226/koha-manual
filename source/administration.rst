@@ -1813,6 +1813,15 @@ To add a new patron category click 'New category' at the top of the page
       :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference
       will be followed.
 
+-  Can place ILL in OPAC: if the :ref:`ILLModule <illmodule-label>` system
+   preference is enabled, this setting determines if patrons of this category
+   can place ILL requests from the OPAC.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11. In previous versions, all
+      patrons can place ILL requests from the OPAC.
+
 -  Default privacy: choose the default privacy settings for patrons of this
    category. 
 

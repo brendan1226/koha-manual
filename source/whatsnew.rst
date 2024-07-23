@@ -309,6 +309,15 @@ has been separated into 'No renewal before' and 'No automatic renewal before'.
 This way, libraries that use the automatic renewal can control this value
 independently of manual renewals.
 
+.. _what-new-23-11-ill-label:
+
+ILL features
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A new option 'Can place ILL in OPAC' in the
+:ref:`patron categories <patron-categories-label>` allows libraries to choose
+which patron categories are allowed to place ILL requests from the OPAC.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
