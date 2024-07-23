@@ -1418,6 +1418,9 @@ anything else awaiting library attention.
 
 |pendingrequests|
 
+If the :ref:`AutoApprovePatronProfileSettings <autoapprovepatronprofilesettings-label>`
+system preference is enabled, staff will not need to approve changes.
+
 If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set to
 'Don't allow' then patrons will simply see their details and a message
 stating that they should contact the library for changes.
