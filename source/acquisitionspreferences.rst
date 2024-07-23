@@ -745,11 +745,13 @@ Printing
 Asks: Text to be used above the order table in the English 1-page order PDF
 file.
 
-Default::
+Default:
 
- Order number must appear on all related correspondence, shipping papers
- and invoices. Notify us immediately if
- you are unable to supply item(s).
+.. code-block:: text
+
+   Order number must appear on all related correspondence, shipping papers
+   and invoices. Notify us immediately if
+   you are unable to supply item(s).
 
 Description:
 
