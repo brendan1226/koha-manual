@@ -2682,6 +2682,17 @@ type' button at the top of the page
 -  Searchable: check this box to make this attribute searchable in the staff
    interface's patron search.
 
+-  Search by default: check this box to make this attribute searchable in the
+   staff interface's 'standard' patron search, i.e., not a search on a
+   particular field.
+
+   -  This option requires that the attribute type be searchable (see previous
+      option).
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11.
+
 -  Mandatory: check this box if the attribute must be filled for every patron
 
 -  Display in patron's brief information: check this box to make this attribute

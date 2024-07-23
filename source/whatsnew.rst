@@ -242,6 +242,16 @@ OPAC.
 It is enabled with the :ref:`OpacTrustedCheckout <opactrustedcheckout-label>`
 system preference.
 
+.. _whats-new-23-11-patron-attributes-label:
+
+Search patron attributes in 'standard' patron search
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+You may now define some of your
+:ref:`patron attribute types <patron-attribute-types-label>` as searchable by
+default, meaning that a standard patron search, without any specified search
+field, will also search in the values of this attribute.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
