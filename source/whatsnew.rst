@@ -139,6 +139,16 @@ preference allows libraries to choose which branchcode is stored in the
 statistics table when a renewal is done through the REST API. This helps for
 reports. The default is the API user library, which is the historical behavior.
 
+**SMSSendAdditionalOptions**
+
+The new :ref:`SMSSendAdditionalOptions <smssendadditionaloptions-label>`
+system preference can be used to specify additional parameters needed by some
+SMS::Send drivers (such as Twilio). Previously, it was necessary to have any
+additional parameters in a YAML file named after the SMS::Send driver, and the
+path to that file needed to be specified in the koha-conf.xml file. With the
+system preference, the options can be updated without the need for a system
+administrator to change the file.
+
 **WaitingNotifyAtCheckout**
 
 The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`
