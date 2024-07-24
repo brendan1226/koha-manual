@@ -144,6 +144,34 @@ Description:
 
 |searchhistory|
 
+.. _espreventautotruncate-label:
+
+ESPreventAutoTruncate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: List of search fields (separated by \| or ,) that should not be
+autotruncated by Elasticsearch even if
+:ref:`QueryAutoTruncate <queryautotruncate-label>` is set to 'Yes': \_\_\_
+
+Default: barcode\|control-number\|control-number-identifier
+\|date-of-acquisition\|date-of-publication\|date-time-last-modified
+\|identifier-standard\|isbn\|issn\|itype\|lc-card-number
+\|number-local-acquisition\|other-control-number\|record-control-number
+
+Values: any :ref:`Elasticsearch index name <elasticsearch-indexes-label>`
+
+Description:
+
+-  This system preference is used to determine which Elasticsearch indexes are
+   not to be autotruncated. In most cases, those are identifiers such as barcode
+   and control-number. Truncating identifiers in the search can return too many
+   results that are not relevant.
+
+-  This system preference is only useful if the
+   :ref:`SearchEngine <searchengine-label>` system preference is set to
+   'Elasticsearch' and the :ref:`QueryAutoTruncate <queryautotruncate-label>`
+   system preference is set to 'automatically'.
+
 .. _includeseefrominsearches-label:
 
 IncludeSeeFromInSearches
@@ -207,6 +235,30 @@ Description:
 
 -  Auto truncation bypasses the necessity to type long search strings in their
    entirety, but can return a lot of undesired results.
+
+.. Note::
+
+   Zebra prevents the autotruncation for some indexes, such as
+
+   -  yr (date of publication)
+
+   -  acqdate (date of acquisition)
+
+   -  nb (ISBN)
+
+   -  ns (ISSN)
+
+   -  hi (host itemnumber)
+
+   Elasticsearch prevents the autotruncation for the indexes listed in the
+   :ref:`ESPreventAutoTruncate <espreventautotruncate-label>` system preference.
+
+   The prevention of truncation is there so that searches (mostly for
+   identifiers) do not return irrelevant results.
+
+See also:
+
+-  :ref:`ESPreventAutoTruncate <espreventautotruncate-label>`
 
 .. _queryfuzzy-label:
 

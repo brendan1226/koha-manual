@@ -80,6 +80,13 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**ESPreventAutoTruncate**
+
+The new :ref:`ESPreventAutoTruncate <espreventautotruncate-label>` system
+preference determines which Elasticsearch indexes are not autotruncated. This
+is useful for indexes for identifiers such as barcode and control-number, as
+truncating an identifier can return many irrelevant results.
+
 **RedirectToSoleResult**
 
 The new :ref:`RedirectToSoleResult <redirecttosoleresult-label>` system
