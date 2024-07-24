@@ -181,7 +181,7 @@ Description:
 
 .. _acquisitionsdefaultemailaddress-label:
 
-AcquisitionsDefaultEMailAddress
+AcquisitionsDefaultEmailAddress
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. Admonition:: Version

@@ -338,9 +338,9 @@ version 23.11.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**AcquisitionsDefaultEMailAddress**
+**AcquisitionsDefaultEmailAddress**
 
-The new :ref:`AcquisitionsDefaultEMailAddress <acquisitionsdefaultemailaddress-label>`
+The new :ref:`AcquisitionsDefaultEmailAddress <acquisitionsdefaultemailaddress-label>`
 system preference allows you to set a specific email address that will be used to send orders and
 late order claims from the acquisitions module.
 
@@ -442,11 +442,11 @@ The new :ref:`RedirectGuaranteeEmail <redirectguaranteeemail-label>` system
 preference allows libraries to send copies of email notices to the patron and
 the patron's guarantor, if any.
 
-**SerialsDefaultEMailAddress**
+**SerialsDefaultEmailAddress**
 
-The new :ref:`SerialsDefaultEMailAddress <serialsdefaultemailaddress-label>`
-system preference allows you to set a specific email address that will be used to send late serial
-issues claims from the serials module.
+The new :ref:`SerialsDefaultEmailAddress <serialsdefaultemailaddress-label>`
+system preference allows you to set a specific email address that will be used
+to send late serial issues claims from the serials module.
 
 **SerialsDefaultReplyTo**
 
