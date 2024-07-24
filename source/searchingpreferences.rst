@@ -256,7 +256,7 @@ Description:
 
    As well as any :ref:`CCL search <common-command-language-searching-label>`
    with the index specified before the search term (for example, :code:`sn:1234`
-   or :code:`an:4321`), or with a specified search type after the search term
+   or :code:`an:4321`), or with a specified search type after the index
    (for example, :code:`ti,phr:kittens`).
 
    Elasticsearch prevents the autotruncation for the indexes listed in the
