@@ -149,6 +149,10 @@ Description:
 ESPreventAutoTruncate
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
 Asks: List of search fields (separated by \| or ,) that should not be
 autotruncated by Elasticsearch even if
 :ref:`QueryAutoTruncate <queryautotruncate-label>` is set to 'Yes': \_\_\_
