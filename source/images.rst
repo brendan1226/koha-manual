@@ -544,13 +544,13 @@
 .. PLUGINS
 
 .. |pluginclasses| image:: images/admin/plugins/pluginclasses.png
-        :alt: The 'View plugins by class' button is pressed, the options are: view all plugins, view report plugins, view tool plugins, view MARC conversion plugins, view online payment plugins, view bibliographic record enhancement plugins for the staff interface, view ILL availability plugins
+        :alt: The 'View plugins by class' button is pressed, the options are: view all plugins, view report plugins, view tool plugins, view MARC conversion plugins, view online payment plugins, view bibliographic record enhancement plugins for the staff interface, view ILL availability plugins, and view ILL backend plugins
 
 .. |plugins| image:: images/admin/plugins/plugins.png
         :alt: Plugins administration page showing a table of all currently installed plugins
 
 .. |pluginsactions| image:: images/admin/plugins/pluginsactions.png
-        :alt: Plugins administration page, the Actions button is pressed, the options are: run tool, configure, uninstall, enable
+        :alt: Plugins administration page, the Actions button is pressed, the options are: run report, run tool, run admin tool, configure, uninstall, enable
 
 .. |pluginsearch| image:: images/admin/plugins/pluginsearch.png
         :alt: Search results of plugins in external repositories
