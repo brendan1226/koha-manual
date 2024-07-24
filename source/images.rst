@@ -451,9 +451,6 @@
 .. |grouplists| image:: images/admin/basicparams/grouplists.png
         :alt: Library groups page, with groups containing libraries
 
-.. |librarycontact| image:: images/admin/basicparams/librarycontact.png
-        :alt: Second section of the new library form
-
 .. |librarydetails| image:: images/admin/basicparams/librarydetails.png
         :alt: Library details page
 
@@ -464,7 +461,7 @@
         :alt: Table of existing libraries
 
 .. |newlibrary| image:: images/admin/basicparams/newlibrary.png
-        :alt: First section of the new library form
+        :alt: New library form
 
 .. |report_subgroup| image:: images/admin/basicparams/report_subgroup.png
         :alt: Authorized values for the REPORT\_SUBGROUP categories, this screen capture shows that the code for the report group is saved in the Description (OPAC) field of the subgroup authorized value. At the top of the page, two buttons 'New category' and 'New authorized value for REPORT\_SUBGROUP'

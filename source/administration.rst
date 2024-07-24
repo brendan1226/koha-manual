@@ -59,7 +59,7 @@ To add a new library:
 
 -  Click 'New library'
 
--  The top of the form asks for some basics about the library
+-  Fill out the form
 
    |newlibrary|
 
@@ -70,10 +70,6 @@ To add a new library:
    -  Name (required): the name will be displayed on the OPAC and staff interface wherever
       the library name displays, and should be a name that makes sense to
       your patrons and staff.
-
--  Next you can enter basic contact info about the branch
-
-   |librarycontact|
 
    -  Address, city, state, zip/postal code, country, phone, fax: the address
       and contact fields can be used to make
@@ -172,6 +168,15 @@ To add a new library:
    -  Public: choose whether this library will appear in the
       :ref:`'Libraries' page on the OPAC <opaclibrariespage-label>`, as well as
       as a limit option in the OPAC advanced search.
+
+   -  Opening hours: if you do hourly loans, fill out the library's opening
+      hours for each day of the week. You can then set the
+      :ref:`ConsiderLibraryHoursInCirculation <considerlibraryhoursincirculation-label>`
+      system preference according to your policies.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 24.05.
 
    -  UserJS: use this field to add custom JavaScript to the OPAC of this
       library (when patrons are logged in, or if there is a
@@ -2034,6 +2039,12 @@ item types to apply the rules to
 
 -  Choose which unit of time, days or hours, that the loan period and
    fines will be calculated in in the 'Unit' column
+
+   .. Note::
+
+      If using 'hours', you can set library opening hours for each
+      :ref:`library <libraries-label>` and determine how the due time is
+      calculated should it fall outside of opening hours.
 
 -  You can also define a hard due date for a specific patron category
    and item type. The hard due date offers three options:

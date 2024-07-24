@@ -67,6 +67,17 @@ check the 'Is a date' checkbox. This will add a date picker to the field when
 filling out the patron form. You will also be able to do date calculations
 based on this attribute in reports.
 
+.. _whats-new-24-05-library-hours-label:
+
+Library opening hours
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Opening hours can be defined in :ref:`Libraries <libraries-label>`. These are
+used for hourly loans. The new
+:ref:`ConsiderLibraryHoursInCirculation <considerlibraryhoursincirculation-label>`
+system preference determines how the due time should be calculated if it falls
+after the library's opening hours.
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations

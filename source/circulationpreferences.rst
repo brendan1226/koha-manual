@@ -1144,6 +1144,42 @@ Description:
    item returns to issuing library, or item floats) is used when checking in
    items.
 
+.. _considerlibraryhoursincirculation-label:
+
+ConsiderLibraryHoursInCirculation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: When checking out an hourly loan that will be due after the library
+closes, \_\_\_
+
+Default: shorten the loan period and set the checkout to be due at the
+library's close time.
+
+.. I'm not sure what the actual default value is. It is different in updated
+   systems (ignore) and newly installed systems (close). CCLR 2024-07-24
+
+Values:
+
+-  shorten the loan period and set the checkout to be due at the library's
+   close time.
+
+-  do not consider the library's opening hours.
+
+-  extend the loan period and set the checkout to be due at the library's
+   open time.
+
+Description:
+
+-  This system preference determines the fate of an hourly checkout which would
+   be due after the library's opening hours.
+
+-  Set the library's opening hours in Administration >
+   :ref:`Libraries <libraries-label>`.
+
 .. _consideronsitecheckoutsasnormalcheckouts-label:
 
 ConsiderOnSiteCheckoutsAsNormalCheckouts
