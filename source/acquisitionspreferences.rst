@@ -601,59 +601,6 @@ Description:
    :ref:`purge_suggestions.pl <cron-clean-up-old-suggestions-label>` to be
    active and called without a specific number of days ('--days' parameter).
 
-.. _serialsdefaultemailaddress-label:
-
-SerialsDefaultEMailAddress
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. Admonition:: Version
-
-   This system preference was added in version 23.11 of Koha.
-
-Asks: Use the from email address \_\_\_ when sending serial claim notices.
-
-Description:
-
--  This system preference allows you to set a different email address for
-   :ref:`sending late serial issues claims <claim-late-serials-label>` from the
-   :ref:`serials module <serials-label>`.
-
--  If left empty, it will use instead the first email address available in this
-   order:
-
-   -  the :ref:`library <libraries-label>`'s email
-
-   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
-
-.. _serialsdefaultreplyto-label:
-
-SerialsDefaultReplyTo
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. Admonition:: Version
-
-   This system preference was added in version 23.11 of Koha.
-
-Asks: Use the reply-to email address \_\_\_ when sending serial claim notices.
-
-Description:
-
--  This system preference allows you to set a different reply-to email address
-   for :ref:`sending late serial issues claims <claim-late-serials-label>` from
-   the :ref:`serials module <serials-label>`.
-
--  If left empty, it will use instead the first email address available in this
-   order:
-
-   -  the :ref:`library <libraries-label>`'s reply-to email
-
-   -  the :ref:`library <libraries-label>`'s email
-
-   -  :ref:`ReplytoDefault <replytodefault-label>`
-
-   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
-
-
 .. _taxrates-label:
 
 TaxRates
