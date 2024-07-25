@@ -242,6 +242,9 @@ Description:
 
 .. Note::
 
+   Regardless of this system preference, search engines prevent autotruncation
+   for some search fields.
+
    Zebra prevents the autotruncation for some indexes, such as
 
    -  yr (date of publication)
@@ -260,8 +263,22 @@ Description:
    index: :code:`st-*`, :code:`phr`, or :code:`ext` (for example,
    :code:`ti,phr:kittens`).
 
-   Elasticsearch prevents the autotruncation for the indexes listed in the
-   :ref:`ESPreventAutoTruncate <espreventautotruncate-label>` system preference.
+   Elasticsearch prevents the autotruncation for:
+
+   -  biblioitemnumber
+
+   -  host-item-number
+
+   -  itemnumber
+
+   -  koha-auth-number
+
+   -  local-number
+
+   As well as any search field defined as boolean, sum, or year in the
+   :ref:`mappings <elasticsearch-indexes-label>` and any other index listed in
+   the :ref:`ESPreventAutoTruncate <espreventautotruncate-label>` system
+   preference.
 
    The prevention of truncation is there so that searches (mostly for
    identifiers) do not return irrelevant results.
