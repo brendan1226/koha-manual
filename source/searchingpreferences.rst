@@ -245,7 +245,7 @@ Description:
    Regardless of this system preference, search engines prevent autotruncation
    for some search fields.
 
-   Zebra prevents the autotruncation for some indexes, such as
+   Zebra prevents the autotruncation for:
 
    -  yr (date of publication)
 
