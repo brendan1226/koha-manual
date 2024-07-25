@@ -3477,6 +3477,9 @@
 .. |newemail| image:: images/tools/notices/newemail.png
         :alt: Form to create a new notice, the Email section is expanded
 
+.. |newformat| image:: images/tools/notices/newformat.png
+        :alt: Form to create a new notice, the Format section is expanded
+
 .. |newnotice| image:: images/tools/notices/newnotice.png
         :alt: New notice button is pressed and the list of notice types is displayed
 
@@ -3511,7 +3514,7 @@
         :alt: List of comments moderation when no comments
 
 .. |notice_translation| image:: images/tools/notices/notice_translation.png
-        :alt: Form to create a new notice, the email, print and sms sections are inside a tab called "Default", other tabs available are Français (fr-CA) and English (en)
+        :alt: Form to create a new notice, the email, phone, print, sms, and format sections are inside a tab called "Default", other tabs available are Français (fr-CA) and English (en)
 
 .. |notices| image:: images/tools/notices/notices.png
         :alt: List of notices

@@ -518,6 +518,11 @@ Description:
 
 -  This should be a complete URL, starting with http://
 
+.. Note::
+
+   Slips can also be formatted with the 'Format' tab in the
+   :ref:`notices and slips tool <notices-and-slips-label>`.
+
 See also:
 
 -  :ref:`IntranetSlipPrinterJS <IntranetSlipPrinterJS-label>`
