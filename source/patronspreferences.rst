@@ -802,6 +802,8 @@ Values:
 
 -  secondary email
 
+-  selected addresses
+
 -  first valid email address
 
 Description:
@@ -815,6 +817,46 @@ Description:
    :ref:`welcome messages <autoemailnewuser-label>`),
    :ref:`overdue notices <overdue-notice/status-triggers-label>`, and
    :ref:`advance notices <enhancedmessagingpreferences-label>`, among others.
+
+.. Warning::
+
+   The option 'selected addresses' requires that at least one option be
+   selected in the :ref:`EmailFieldSelection <emailfieldselection-label>`.
+
+.. _emailfieldselection-label:
+
+EmailFieldSelection
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: When EmailFieldPrimary is set to 'selected addresses', send email to all
+valid email addresses in the selected fields:
+
+Default: (none)
+
+Values (multi-select):
+
+-  [Select all]
+
+-  alternate email
+
+-  primary email
+
+-  secondary email
+
+Description:
+
+-  This system preference allows to send notices to multiple email addresses at
+   once, rather than having to choose one field.
+
+.. Important::
+
+   This system preference is only used if the
+   :ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference is set
+   to 'selected addresses'.
 
 .. _enhancedmessagingpreferences-label:
 

@@ -115,6 +115,14 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**EmailFieldSelection**
+
+The new :ref:`EmailFieldSelection <emailfieldselection-label>` system
+preference, in conjunction with a new 'selected addresses' option in the
+:ref:`EmailFieldPrimary <emailfieldprimary-label>`, can be used to send email
+notices to multiple email addresses. For example, a library could choose to
+send notices to a patron's home and work email addresses.
+
 **ESPreventAutoTruncate**
 
 The new :ref:`ESPreventAutoTruncate <espreventautotruncate-label>` system
@@ -133,7 +141,6 @@ enables libraries to choose the default value for the
 The :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
 system preference is used to define a number of days after which private list
 shares that have not been accepted are deleted.
->>>>>>> source/whatsnew.rst
 
 **RedirectToSoleResult**
 
