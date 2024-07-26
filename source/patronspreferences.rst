@@ -849,7 +849,7 @@ Values (multi-select):
 
 Description:
 
--  This system preference allows to send notices to multiple email addresses at
+-  This system preference allows sending notices to multiple email addresses at
    once, rather than having to choose one field.
 
 .. Important::
