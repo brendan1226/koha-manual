@@ -2215,7 +2215,7 @@ item types to apply the rules to
 
 -  You can set the number of days patrons have to come pick up their holds in
    the 'Holds pickup period (day)' column. This value will set the hold's
-   'expiration date'.After that period, holds will be marked as problematic and
+   'expiration date'. After that period, holds will be marked as problematic and
    will appear in the 'Holds waiting past their expiration date' tab in the
    :ref:`Holds awaiting pickup <holds-awaiting-pickup-label>` report.
 
