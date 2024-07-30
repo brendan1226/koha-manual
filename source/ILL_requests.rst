@@ -177,7 +177,17 @@ Place request with partners
 
 If you have a network of partner libraries which permit ILL requests you can manage this through Koha. First, you need to create your partner library accounts:
 
--  Check you have a :ref:`patron category <patron-categories-label>` with the code IL. If you don't, simply :ref:`create one <adding-a-patron-category-label>` with this code. You may want to give it the description "Inter-Library Loan" and a category type of Organization.
+-  :ref:`Create a patron category <adding-a-patron-category-label>` to be
+   assigned to partner libraries. You may want to give it the description
+   'Interlibrary loan' or 'Library' and a category type of 'Organization'.
+   Then, enter this category in the :ref:`ILLPartnerCode <illpartnercode-label>`
+   system preference.
+
+   .. Admonition:: Version
+
+      The :ref:`ILLPartnerCode <illpartnercode-label>` system preference was
+      added to Koha in version 23.11. In previous versions, the partner code
+      was defined in the koha-conf.xml file. The default code was 'IL'.
 
 -  You will need to create a patron account with this patron category for each partner library.
 

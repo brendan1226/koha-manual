@@ -1091,9 +1091,9 @@ Values:
 Overdrive
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-OverDrive is an pay service. You must first contact OverDrive directly
+OverDrive is a paid-for service. You must first contact OverDrive directly
 for pricing and subscription information. Enabling this service will
-integrate Overdrive results in to your OPAC searches. You will have to
+integrate Overdrive results in your OPAC searches. You will have to
 apply for these 3 pieces of information through an application as an API
 developer. Overdrive API applications are evaluated once a week so you
 may not be able to use this feature immediately after signing up. To
@@ -1101,22 +1101,56 @@ learn more please contact your OverDrive representative.
 
 |image57|
 
-.. _overdrivecirculation-label:
+.. _overdriveauthname-label:
 
-OverDriveCirculation
+OverDriveAuthname
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't enable
+Asks: Authenticate using OverDrive Authname \_\_\_ (will be used as fallback if
+individual branch authname not set in the OverDrive library authnames table).
 
-Asks: \_\_\_ users to access their OverDrive circulation history, and circulate
-items. If you enable access, you must register auth return url of
-http(s)://my.opac.hostname/cgi-bin/koha/external/overdrive/auth.pl with OverDrive.
+Description:
 
-Values:
+-  If the library has only one OverDrive Authname, it should be entered in this system preference.
 
--  Don't enable
+-  If the library has multiple branches with specific Authnames (e.g., in a
+   consortium situation), they will need to use the click through to the OverDrive
+   library authnames table to allocate the correct authname to each of them.
+
+.. _overdrivecirculation-and-overdriveusername-and-overdrivepasswordrequired-label:
+
+OverDriveCirculation and OverDriveUsername and OverDrivePasswordRequired
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ users to access their OverDrive circulation history, and circulate items.
+Overdrive uses the patron's \_\_\_ for user access to OverDrive.
+A password is \_\_\_ for user access to OverDrive.
+If you enable access you must have a SIP connection registered with OverDrive for patron
+authentication against Koha.
+
+Values for OverDriveCirculation:
+
+-  Don’t enable
 
 -  Enable
+
+Values for OverDriveUsername:
+
+-  cardnumber
+
+-  user name
+
+Values for OverDrivePasswordRequired:
+
+-  Not required
+
+-  Required
+
+Description:
+
+-  The OverDriveCirculation system preference tells Koha whether your users will
+have access to their Overdrive Circulation history and be able to circulate items.
+OverDriveUsername and OverDrivePasswordRequired control how users will log into OverDrive.
 
 .. _overdriveclientkey-and-overdriveclientsecret-label:
 
@@ -1151,6 +1185,18 @@ Description:
    Once this data and the :ref:`OverDriveClientKey and
    OverDriveClientSecret <overdriveclientkey-and-overdriveclientsecret-label>` are populated you will
    see OverDrive results on your OPAC searches.
+
+.. _overdrivewebsiteid-label:
+
+OverDriveWebsiteID
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Authenticate using OverDrive website id # \_\_\_.
+
+Description:
+
+-  This will indicate to Koha on which website ID to authenticate.
+This information is provided by OverDrive.
 
 .. _syndetics-label:
 
@@ -1396,12 +1442,12 @@ Description:
 .. _syndeticsseries-label:
 
 SyndeticsSeries
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ information on other titles in a series from Syndetics on the
+record detail pages on the OPAC.
 
 Default: Don't show
-
-Asks: \_\_\_ information on other books in a title's series from
-Syndetics on item detail pages on the OPAC.
 
 Values:
 

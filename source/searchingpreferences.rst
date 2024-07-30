@@ -924,6 +924,27 @@ Description:
 -  If this system preference is disabled, records are displayed faster when
    using the default XSLT stylesheets.
 
+.. _redirecttosoleresult-label:
+
+RedirectToSoleResult
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ to the result if a catalog search via the OPAC or staff interface
+returns only one record.
+
+Default: Redirect
+
+Values:
+
+-  Don't redirect
+
+-  Redirect
+
+Description:
+
+-  This system preference determines whether or not the user is redirected to
+   the detailed record when there is only one search result.
+
 .. _retaincatalogsearchterms-label:
 
 RetainCatalogSearchTerms

@@ -73,6 +73,23 @@ Sample OAI conf file
        schema: http://www.openarchives.org/OAI/2.0/oai_dc.xsd
        xsl_file: /usr/local/koha/koha-tmpl/intranet-tmpl/xslt/UNIMARCslim2OAIDC.xsl
 
+The options are:
+
+-  xsl\_file: Path to an XSLT file that will be used for transforming the Koha
+   MARCXML data into the needed structure/format. It can be useful, for example,
+   if you need some specific Dublin Core fields to be generated instead of just
+   the default ones.
+
+-  include\_items: If set to 1, item information will be included in the
+   response according to the MARC framework's mapping.
+
+-  expanded\_avs: If set to 1, all coded values will the expanded with
+   descriptions. This includes library names, item type descriptions,
+   authorized value descriptions and classification source descriptions.
+
+All these options can be used with different metadataPrefix entries, allowing
+the consumers to request one or the other.
+
 .. _sru-server-label:
 
 SRU server
