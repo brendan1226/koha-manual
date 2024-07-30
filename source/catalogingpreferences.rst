@@ -734,31 +734,32 @@ Importing
 .. _additionalFieldsInZ3950ResultSearch-label:
 
 AdditionalFieldsInZ3950ResultSearch
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Display the MARC field/subfields \_\_\_ in the 'Additional fields' column of Z39.50 search results (use comma as delimiter e.g.: "001, 082$ab, 090$ab").
+Asks: Display the MARC field/subfields \_\_\_ in the 'Additional fields' column 
+of Z39.50 search results (use comma as delimiter e.g.: "001, 082$ab, 090$ab").
 
 Description:
 
--  This system preference lets you define additional fields and subfields to display on the Z39.50 result list.
+-  This system preference lets you define additional fields and subfields to 
+   display on the Z39.50 result list.
 
 .. _aggressivematchonisbn-label:
 
 AggressiveMatchOnISBN
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When matching on ISBN with the record import tool, \_\_\_ attempt
+to match aggressively by trying all variations of the ISBNs in the imported 
+record as a phrase in the ISBN fields of already cataloged records.
 
 Default: don't
 
-Asks: When matching on ISBN with the record import tool, \_\_\_ attempt
-to match aggressively by trying all variations of the ISBNs in the
-imported record as a phrase in the ISBN fields of already cataloged
-records.
-
 Values:
 
--  do
-
 -  don't
+
+-  do
 
 Description:
 
@@ -771,13 +772,52 @@ Description:
 .. _aggressivematchonissn-label:
 
 AggressiveMatchOnISSN
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: don't
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When matching on ISSN with the record import tool, \_\_\_ attempt
 to match aggressively by trying all variations of the ISSNs in the imported
 record as a phrase in the ISSN fields of already cataloged records.
+
+Default: don't
+
+Values:
+
+-  don't
+
+-  do
+
+Description:
+
+-  This system preference allows you to choose to alter the ISSN matching rule
+   used when staging records for import to be more aggressive. This
+   means that all text will be stripped from the ISSN field so that a
+   pure number match is possible. If this preference is set to "Don't"
+   then Koha will find a match only if the ISSN fields are identical.
+
+.. _marcoverlayrules-label:
+
+MARCOverlayRules
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ MARC overlay rules for incoming records, to decide which action to 
+take for each field.
+
+Default: Don't use
+
+Values:
+
+-  Don't use
+
+-  Use
+
+Description:
+
+-  This system preference determines whether or not staff can use the 
+   :ref:`record overlay rules <record-overlay-rules-label>`.
+
+-  Record overlay rules define the MARC fields that are protected (remain 
+   unchanged), overwritten, or added to when importing and editing records
+   using the staff interface.
 
 .. _interface-label:
 
