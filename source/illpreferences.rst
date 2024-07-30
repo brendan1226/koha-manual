@@ -104,7 +104,7 @@ Description:
 ILLModuleCopyrightClearance
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. Admonition:: Version
+.. Attention::
 
    This system preference is deprecated as of version 24.05 of Koha. It is now
    an :ref:`HTML customization location <html-customizations-label>`.
