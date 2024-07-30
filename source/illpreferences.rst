@@ -251,7 +251,7 @@ specific disclaimer as defined (staff interface and OPAC).
 
 Description:
 
--  This system preference is used to provide different disclaimer for different
+-  This system preference is used to provide different disclaimers for different
    request types.
 
 -  For each request type, there are 3 configuration options:
