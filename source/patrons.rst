@@ -1382,8 +1382,14 @@ Add, modify and view patron information (edit\_borrowers)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This permission gives access to the :ref:`patrons <patrons-label>` module to
-search for and view patron files, as well as adding new patrons and editing
-existing patron.
+view patron files, as well as adding new patrons and editing existing patrons.
+
+.. Warning::
+
+   Staff members with this permission, but without the
+   :ref:`list\_borrowers permission <permission-list-borrowers-label>` will be
+   able to access patron files directly (from a direct link, for example), but
+   not search for patrons.
 
 .. _permission-list-borrowers-label:
 
@@ -1395,7 +1401,7 @@ search for and view patron files.
 
 .. Warning::
 
-   Staff members with this permissions, but without the
+   Staff members with this permission, but without the
    :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` will be
    able to view patrons, but not add new patrons or edit existing patrons.
 
