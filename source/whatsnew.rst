@@ -368,6 +368,13 @@ record.
 The new :ref:`ForceLibrarySelection <forcelibraryselection-label>` system preference can be used
 to require staff to choose a library when logging into the staff interface.
 
+**ILLModuleDisclaimerByType**
+
+The new :ref:`ILLModuleDisclaimerByType <illmoduledisclaimerbytype-label>`
+system preference allows libraries to have different disclaimer texts for
+different interlibrary loan request types. This depends on the backend used for
+ILL requests.
+
 **ILLPartnerCode**
 
 The new :ref:`ILLPartnerCode <illpartnercode-label>` system preference replaces
@@ -446,7 +453,11 @@ The new :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
 system preference allows you to automatically change an item's location when it
 is checked out.
 
+**UpdateNotForLoanStatusOnCheckin**
 
+While not a new system preference,
+:ref:`UpdateNotForLoanStatusOnCheckin <updatenotforloanstatusoncheckin-label>`
+was expanded to add the ability to define item type-specific rules.
 
 .. _whats-new-23-11-patron-permissions-label:
 
@@ -507,3 +518,8 @@ script has four new parameters:
 
 -  :code:`-letter_renew` adds the option to use a different notice than the
    default one, MEMBERSHIP\_RENEWED.
+
+A new command line tool,
+:ref:`debar_patrons_with_fines.pl <cron-debar-patrons-with-fines-label>`, was
+added. This tool adds manual restrictions to patron accounts who owe more than
+a specified amount in charges.

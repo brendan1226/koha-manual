@@ -376,6 +376,72 @@ Does: writes off outstanding charges in patron accounts.
 
      Will write off charges older than 3 months for patrons in the 'K' category.
 
+.. _cron-debar-patrons-with-fines-label:
+
+Restrict patrons with fines
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This script was added to Koha in version 23.11.
+
+Script path: misc/cronjobs/debar_patrons_with_fines.pl
+
+Does: Adds a manual restriction to patrons with more than X amount in unpaid
+charges.
+
+Frequency suggestion: nightly or depending on needs
+
+**PARAMETERS**
+
+-  :code:`-h | --help`
+
+   -  Displays the help message.
+
+-  :code:`-a | --amount`
+
+   - Minimum amount the patron owes in order to be restricted.
+
+   -  Defaults to 0, meaning anyone who owes anything will be restricted.
+
+-  :code:`-m | --message`
+
+   -  Message to be added as the restriction comment.
+
+-  :code:`-f | --messagefile`
+
+   -  File that contains the message to be added as the restriction comment.
+
+-  :code:`-e | --expiration`
+
+   -  Expiration date for the restriction.
+
+-  :code:`-c | --confirm`
+
+   -  Use this parameter to confirm the changes.
+
+   -  Without this parameter, no patrons will be restricted.
+
+-  :code:`-v | --verbose`
+
+   - Shows which patrons are affected.
+
+**USAGE EXAMPLES**
+
+::
+
+ debar_patrons_with_fines.pl -a 5 -m "Fines" -v
+
+Will show which patrons have more than 5 in unpaid fees, but will not actually
+restrict them (missing :code:`--confirm` parameter).
+
+::
+
+ debar_patrons_with_fines.pl -a 5 -m "Fines" -e '2024-12-31' -v -c
+
+Will restrict patrons who owe more than 5, the restriction will have the
+comment "Fines" and will expire on 2024-12-31. The script output will also show
+which patrons were restricted.
 
 .. _cron-long-overdues-label:
 
