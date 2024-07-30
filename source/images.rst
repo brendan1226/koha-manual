@@ -511,6 +511,9 @@
 .. |editpatronpermissions| image:: images/patrons/editpatronpermissions.png
         :alt: On the patron's account the "More" button is clicked and a dropdown menu is shown with "Set permissions" highlighted
 
+.. |holdshistory| image:: images/patrons/holdshistory.png
+        :alt: The holds history table in a patron's account
+
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
         :alt: Default holds policy by item type section of the circulation rules
 
@@ -2492,6 +2495,9 @@
 .. |OPACFineNoRenewals| image:: images/opac/OPACFineNoRenewals.png
         :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
 
+.. |OpacHoldNotes| image:: images/opac/OpacHoldNotes.png
+        :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labelled 'Hold notes'
+
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
         :alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
@@ -2602,6 +2608,9 @@
 
 .. |sharelist| image:: images/opac/sharelist.png
         :alt: Share a list with another patron form
+
+.. |socialnetworksshare| image:: images/opac/socialnetworksshare.png
+        :alt: Right-side menu in a record details page on the OPAC, options are Place hold, Print, Add to your cart, Unhighlight, Save record, More searches and Share, which is followed by a letter icon, a Facebook icon and a LinkedIn icon.
 
 .. |sortingresults| image:: images/opac/sortingresults.png
         :alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
@@ -3162,6 +3171,15 @@
 .. |advancedsearch-subtypes| image:: images/searching/advancedsearch-subtypes.png
         :alt: Subtypes limits section of the advanced search form in the staff interface
 
+.. |itemsearch| image:: images/searching/itemsearch.png
+        :alt: Item search form
+
+.. |itemsearchinmenu| image:: images/searching/itemsearchinmenu.png
+        :alt: Menu bar at the top of the staff interface, the Search sub-menu is open and the mouse cursor is on the Item search option
+
+.. |itemsearchresults| image:: images/searching/itemsearchresults.png
+        :alt: Table with the item search results
+
 .. |noresults| image:: images/searching/noresults.png
         :alt: No results match your search for 'king arthur camelot merlin'.
 
@@ -3611,12 +3629,10 @@
 .. |image92| image:: images/admin/globalprefs/opacuserjs.png
 .. |image93| image:: images/admin/globalprefs/opacuserjs-after.png
 .. |image95| image:: images/admin/globalprefs/OpacBrowseResults.png
-.. |image96| image:: images/admin/globalprefs/OpacHoldNotes.png
 .. |image97| image:: images/admin/globalprefs/OPACPatronDetails.png
 .. |image98| image:: images/admin/globalprefs/OPACPatronDetails-approve.png
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
 .. |image100| image:: images/admin/globalprefs/topissues.png
-.. |image102| image:: images/admin/globalprefs/SocialNetworks.png
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
@@ -4100,9 +4116,6 @@
 .. |image1309| image:: images/opac/AllowPatronToSetCheckoutsVisibilityForGuarantor.png
 .. |image1311| image:: images/opac/opacphonemsg.png
 .. |image1312| image:: images/opac/dischargetab.png
-.. |image1313| image:: images/searching/itemsearchlink.png
-.. |image1314| image:: images/searching/itemsearch.png
-.. |image1315| image:: images/searching/itemsearchresults.png
 .. |image1316| image:: images/appendix-coverflow/coverflow_2-300x170.png
 .. |image1317| image:: images/appendix-oclc/oclcexporttab.png
 .. |image1318| image:: images/appendix-oclc/oclcoptions.png
@@ -4137,7 +4150,6 @@
 .. |image1430| image:: images/reports/manasearchresults.png
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
-.. |image1447| image:: images/searching/itemsearchinmenu.png
 .. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
@@ -4149,7 +4161,6 @@
 .. |image1477| image:: images/admin/basicparams/newdesk.png
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
-.. |image1496| image:: images/patrons/holdshistory.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png

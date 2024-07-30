@@ -2048,19 +2048,30 @@ Values:
 .. _opacholdnotes-label:
 
 OpacHoldNotes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not allow
+Asks: \_\_\_ patrons to add a note when placing a hold.
 
-Asks: \_\_\_ users to add a note when placing a hold.
+Default: Don't allow
 
 Values:
 
 -  Allow
 
-   |image96|
+-  Don't allow
 
--  Do not allow
+Description:
+
+-  This system preference determines whether or not patrons have the option to
+   enter a note when confirming their hold in the OPAC. Patrons must click on
+   the 'Show more options' link to see the note field.
+
+   |OpacHoldNotes|
+
+-  To show this note in the staff interface, go to
+   :ref:`Table setting <column-settings-label>` and uncheck the 'Is hidden by
+   default' checkbox next to the 'notes' column in the table 'holds-table'
+   (under 'Circulation' and/or 'Patrons').
 
 .. _opacisbd-label:
 
@@ -2514,11 +2525,11 @@ Description:
 .. _socialnetworks-label:
 
 SocialNetworks
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Disable
+Asks: Show \_\_\_ social network links on the OPAC detail pages.
 
-Asks: Show \_\_\_ social network links in opac detail pages
+Default: none
 
 Options:
 
@@ -2528,20 +2539,19 @@ Options:
 
 -  LinkedIn
 
--  Twitter
-
-   |image102|
-
 Description:
 
 -  This system preference will enable a line of social network share buttons
    below the right hand column on the detail pages of records in the
    OPAC.
 
-    **Important**
+   |socialnetworksshare|
 
-    In order for these share buttons to work when clicked you must have
-    filled in your :ref:`OPACBaseURL <OPACBaseURL-label>` preference.
+.. Important::
+
+   In order for these share buttons to work when clicked the
+   :ref:`OPACBaseURL <OPACBaseURL-label>` system preference must be filled
+   correctly.
 
 .. _payments-label:
 
@@ -2738,21 +2748,28 @@ Description:
 .. _opacfinenorenewals-label:
 
 OPACFineNoRenewals
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: 99999
+Asks: Only allow patrons to renew their own checkouts on the OPAC if they have
+less than \_\_\_ [currency] in charges.
 
-Asks: Only allow patrons to renew their own books on the OPAC if they
-have less than \_\_\_ USD in fines
+Default: 100
 
-    **Note**
+Description:
 
-    Leave this field blank to disable
+-  This system preference can be used to limit the patrons' ability to renew
+   their checkouts from the OPAC if they have unpaid charges in their account.
 
-    **Important**
+-  Leave this field blank to disable and allow renewals regardless of owed
+   charges.
 
-    To allow renewals in the OPAC, :ref:`opacuserlogin <opacuserlogin-label>`
-    needs to be set to 'allow'
+.. Important::
+
+   To allow renewals in the OPAC, the
+   :ref:`OpacRenewalAllowed <opacrenewalallowed-label>` and
+   :ref:`opacuserlogin <opacuserlogin-label>` system preferences need to be
+   enabled, and the :ref:`circulation rules <circulation-and-fines-rules-label>`
+   must allow renewals.
 
 .. _opacfinenorenewalsincludecredits-label:
 
@@ -2845,29 +2862,33 @@ Description:
 .. _opacrenewalallowed-label:
 
 OpacRenewalAllowed
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to renew their own checkouts on the OPAC.
 
 Default: Allow
-
-Asks: \_\_\_ patrons to renew their own books on the OPAC.
 
 Values:
 
 -  Allow
 
-   -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
-
 -  Don't allow
-
-   -  Staff will still be able to renew items for patrons via the staff
-      interface
 
 Description:
 
 -  This system preference allows the administration to choose if patrons can
-   renew their checked out materials via their checked out history in
-   the OPAC. It allows patrons to renew their materials without having
+   renew their checked out materials via their :ref:`summary <your-summary-label>`
+   in the OPAC. It allows patrons to renew their checkouts without having
    to contact the library or having to return to the library.
+
+-  Regardless of the value of the system preference, staff will still be able
+   to :ref:`renew items for patrons <renewing-label>` via the staff interface,
+   according to the :ref:`circulation rules <circulation-and-fines-rules-label>`.
+
+.. Note::
+
+   Requires that the :ref:`opacuserlogin <opacuserlogin-label>` system
+   preference be set to 'Allow'.
 
 .. _opacrenewalbranch-label:
 
@@ -3079,23 +3100,33 @@ Description:
 .. _opacreadinghistory-label:
 
 opacreadinghistory
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to see what items they have checked out in the past.
 
 Default: Allow
 
-Asks: \_\_\_ patrons to see what books they have checked out in the
-past.
+Values:
 
-    **Important**
+-  Don't allow
 
-    Enabling this will make it so that patrons can view their
-    circulation history in the OPAC unless you have
-    :ref:`OPACPrivacy <OPACPrivacy-label>` set to 'Allow'.
+-  Allow
 
-    **Important**
+Description:
 
-    This data is stored in the system regardless of your choice, unless
-    your patrons have chosen to never have their reading history kept.
+-  This system preference determines whether or not patrons have access to
+   their :ref:`circulation history <your-checkout-history-label>` from their
+   account in the OPAC.
+
+- This data is stored in the system regardless of your choice, unless the
+  patron has
+  :ref:`chosen to never have their reading history kept <your-privacy-label>`
+  or if you
+  :ref:`anonymize circulation histories <patrons-anonymize-bulk-delete-label>`.
+
+See also:
+
+-  :ref:`OPACPrivacy <OPACPrivacy-label>`
 
 .. _trackclicks-label:
 
@@ -3302,6 +3333,12 @@ Description:
    |opachomeloginform|
 
 -  To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
+
+.. Note::
+
+   This system preference requires that
+   :ref:`PatronSelfRegistrationDefaultCategory <patronselfregistrationdefaultcategory-label>`
+   be set to a valid :ref:`patron category <patron-categories-label>`.
 
 .. Important::
 
