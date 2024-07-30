@@ -78,6 +78,18 @@ used for hourly loans. The new
 system preference determines how the due time should be calculated if it falls
 after the library's opening hours.
 
+.. _whats-new-24-05-patron-email-messages-label:
+
+Sending custom emails to a patron
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The new :ref:`custom email message feature <patron-emails-label>` adds the
+ability for staff with the necessary permission to send custom emails to a
+specific patron. Notices can be defined in advance through the
+:ref:`notices and slips tool <notices-and-slips-label>` (see the 'Patrons
+(custom message)' module when adding a new notice), or an email can be written
+in an ad hoc manner.
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations

@@ -2866,6 +2866,9 @@
 .. |patronedit| image:: images/patrons/patronedit.png
         :alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
 
+.. |patronemailmessage| image:: images/patrons/patronemailmessage.png
+        :alt: Pop-up modal for 'Add message' with the option 'Add a message for Email - email addresses of patron' chosen
+
 .. |patronfieldsearch| image:: images/patrons/patronfieldsearch.png
         :alt: Dropdown menu of possible search fields shown in the more options menu of a patron search with the value "Standard" selected
 

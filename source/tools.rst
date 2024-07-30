@@ -590,6 +590,13 @@ To add a new notice or slip
 
          This type of notice was added in Koha version 23.11.
 
+   -  Patrons (custom message): notice to be used when
+      :ref:`sending a custom email <patron-emails-label>` to a patron.
+
+      .. Admonition:: Version
+
+         This type of notice was added to Koha in version 24.05.
+
    -  Preservation: notice or slip to be used in the
       :ref:`preservation process <preservation-label>`
 
