@@ -248,7 +248,7 @@ Values:
 intranetreadinghistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. Admonition:: Version
+.. Attention::
 
    This system preference was modified in version 23.11. In previous versions,
    it controls the display of both the

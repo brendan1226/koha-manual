@@ -390,7 +390,7 @@ system preference is an offshoot of the existing
 It used to be that the :ref:`intranetreadinghistory <intranetreadinghistory-label>`
 system preference controlled the display of both the
 :ref:`Circulation history <circulation-history-label>` and the
-:ref:`Holds history tab <holds-history-label>` tabs in a patron's account in
+:ref:`Holds history <holds-history-label>` tabs in a patron's account in
 the staff interface. Now the
 :ref:`intranetreadinghistory <intranetreadinghistory-label>` system preference
 controls the display of the :ref:`Circulation history tab <circulation-history-label>`
