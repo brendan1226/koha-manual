@@ -2048,19 +2048,30 @@ Values:
 .. _opacholdnotes-label:
 
 OpacHoldNotes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not allow
+Asks: \_\_\_ patrons to add a note when placing a hold.
 
-Asks: \_\_\_ users to add a note when placing a hold.
+Default: Don't allow
 
 Values:
 
 -  Allow
 
-   |image96|
+-  Don't allow
 
--  Do not allow
+Description:
+
+-  This system preference determines whether or not patrons have the option to
+   enter a note when confirming their hold in the OPAC. Patrons must click on
+   the 'Show more options' link to see the note field.
+
+   |OpacHoldNotes|
+
+-  To show this note in the staff interface, go to
+   :ref:`Table setting <column-settings-label>` and uncheck the 'Is hidden by
+   default' checkbox next to the 'notes' column in the table 'holds-table'
+   (under 'Circulation' and/or 'Patrons').
 
 .. _opacisbd-label:
 
@@ -2514,11 +2525,11 @@ Description:
 .. _socialnetworks-label:
 
 SocialNetworks
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Disable
+Asks: Show \_\_\_ social network links on the OPAC detail pages.
 
-Asks: Show \_\_\_ social network links in opac detail pages
+Default: none
 
 Options:
 
@@ -2528,20 +2539,19 @@ Options:
 
 -  LinkedIn
 
--  Twitter
-
-   |image102|
-
 Description:
 
 -  This system preference will enable a line of social network share buttons
    below the right hand column on the detail pages of records in the
    OPAC.
 
-    **Important**
+   |socialnetworksshare|
 
-    In order for these share buttons to work when clicked you must have
-    filled in your :ref:`OPACBaseURL <OPACBaseURL-label>` preference.
+.. Important::
+
+   In order for these share buttons to work when clicked the
+   :ref:`OPACBaseURL <OPACBaseURL-label>` system preference must be filled
+   correctly.
 
 .. _payments-label:
 
@@ -3323,6 +3333,12 @@ Description:
    |opachomeloginform|
 
 -  To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
+
+.. Note::
+
+   This system preference requires that
+   :ref:`PatronSelfRegistrationDefaultCategory <patronselfregistrationdefaultcategory-label>`
+   be set to a valid :ref:`patron category <patron-categories-label>`.
 
 .. Important::
 

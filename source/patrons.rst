@@ -1868,6 +1868,18 @@ Manage basket groups (group\_manage)
 This permission grants the ability to
 :ref:`create, edit, close and delete basket groups <create-a-basket-group-label>`.
 
+.. _permission-issue-manage-label:
+
+Manage vendor issues (issue\_manage)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`create, edit, and delete vendor issues <vendor-issues-label>`.
+
+.. Admonition:: Version
+
+   This permission was introduced in version 23.11 of Koha.
+
 .. _permission-merge-invoices-label:
 
 Merge invoices (merge\_invoices)
@@ -4237,17 +4249,26 @@ This will generate a text file with one barcode per line.
 .. _holds-history-label:
 
 Holds history
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The holds history tab shows all the holds the patron has made, with their status.
+The holds history tab will appear if the
+:ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>` system
+preference is set to 'Allow'. It shows all the holds the patron has made, with
+their status.
 
-|image1496|
+|holdshistory|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holdshistory-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the Administration
+   module (table id: holdshistory-table).
+
+.. Note::
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided to never keep their history, this tab
+   will only show current holds.
 
 .. _modification-log-label:
 
@@ -4943,8 +4964,8 @@ online account.
 -  Hold filled: A notice when you have confirmed the hold is waiting for the 
    patron, and when a curbside pickup is scheduled.
 
-   -  Customize the hold filled notice by editing the HOLD template in the
-      :ref:`Notices and slips tool <notices-and-slips-label>`.
+   -  Customize the hold filled notice by editing the HOLD or HOLDDGST templates
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
    -  Customize the curbside pickup scheduled notice by editing the
       NEW\_CURBSIDE\_PICKUP template in the

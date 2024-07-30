@@ -634,14 +634,22 @@ Description:
 UpdateNotForLoanStatusOnCheckin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: This is a list of value pairs. When an item is checked in, if the
-not for loan value on the left matches the items not for loan value it
-will be updated to the right-hand value.
+.. Admonition:: Version
+
+   The system preference was expanded in version 23.11 of Koha to include item
+   types.
+   In previous versions, only use not for loan value pairs.
+
+Asks: This is a list of item types and value pairs. When an item is checked in,
+if it's item type matches, and if the value on the left matches the item's not
+for loan value it will be updated to the value on the right.
 
 Description:
 
 -  This system preference affects the item's 'not for loan' status
    when the item is checked in (whether it was checked out or not).
+
+-  For each item type, there can be multiple not for loan status pairs.
 
 -  If the status value on the left of the colon (:) matches
    the item's current status, it will be updated to match the status value
@@ -649,22 +657,46 @@ Description:
 
 -  The values are the NOT\_LOAN :ref:`authorised values <existing-values-label>`.
 
+-  The item type codes are from the :ref:`item types <item-types-label>`.
+
 -  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be 
    available for loan
 
+-  The :code:`_ALL_` code can be used in place of an item type code to apply to
+   all item types. This will not override other rules, if any are defined for
+   specific item types.
+
 -  This system preference can also be used to only display the not for loan
    status. To do so, enter :code:`ONLYMESSAGE` on the right of the colon.
-   For example ::
 
-   -1: ONLYMESSAGE
+Example::
 
-   This will simply show the label for -1 without changing the status.
+ _ALL_:
+  -1: 0
+
+ CR:
+  1: 0
+
+ BK:
+  -1: ONLYMESSAGE
+
+-  For all item types, except BK, a value of -1 will be changed to 0.
+
+-  For CR item type, a value of 1 will be changed to 0.
+
+-  For BK item type, a value of -1 will show the description of the -1 not for
+   loan status, without changing it.
 
 .. Warning::
 
    Requires YAML syntax to work
 
    This means
+
+   -  The item type code should be followed by a colon
+
+   -  Make sure all not for loan value pairs for an item type are preceded by a
+      space
 
    -  Make sure there is NO space between the first value and the colon
 
@@ -4425,18 +4457,26 @@ Patron restrictions
 .. _autoremoveoverduesrestrictions-label:
 
 AutoRemoveOverduesRestrictions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not
+Asks: When returning items \_\_\_ remove OVERDUES restriction triggered by sent
+notices.
 
-Asks: \_\_\_ allow OVERDUES restrictions triggered by sent notices to be
-cleared automatically when all overdue items are returned by a patron.
+Default: don't
 
 Values:
 
--  Do
+.. Admonition:: Version
 
--  Do not
+   Prior to version 23.11 of Koha, the options for this system preference were
+   'do' or 'do not'. As of version 23.11, options were expanded to check for
+   other checkouts in the patron's account before lifting the restriction.
+
+-  don't
+
+-  if patron has no remaining overdue items
+
+-  if patron has no remaining items that is cause for debarment
 
 Description:
 
@@ -4445,6 +4485,11 @@ Description:
    preference lets you define whether Koha will automatically remove
    that restriction once the overdue items in question are returned or
    not.
+
+-  The difference between removing restriction when no remaining overdue items
+   exists and doing so only when any of the items would result in debarment is
+   that the latter option will respect possible grace periods of overdue rules
+   also on returns and not only when generating overdue notices.
 
 .. _cumulativerestrictionperiods-label:
 
@@ -4655,6 +4700,33 @@ Description:
 
 SIP2
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _sip2addopacmessagestoscreenmessage-label:
+
+SIP2AddOpacMessagesToScreenMessage
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ OPAC patron messages in the SIP2 screen message field.
+
+Default: Send
+
+Values:
+
+-  Don't send
+
+-  Send
+
+Description:
+
+-  This system preference determines whether or not the
+   :ref:`OPAC messages <opac-messages-label>` are displayed on the screen when
+   using SIP2.
+
+-  OPAC messages will be preceded by "Messages for you: ".
 
 .. _sip2sortbinmapping-label:
 

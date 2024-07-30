@@ -511,6 +511,9 @@
 .. |editpatronpermissions| image:: images/patrons/editpatronpermissions.png
         :alt: On the patron's account the "More" button is clicked and a dropdown menu is shown with "Set permissions" highlighted
 
+.. |holdshistory| image:: images/patrons/holdshistory.png
+        :alt: The holds history table in a patron's account
+
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
         :alt: Default holds policy by item type section of the circulation rules
 
@@ -2492,6 +2495,9 @@
 .. |OPACFineNoRenewals| image:: images/opac/OPACFineNoRenewals.png
         :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
 
+.. |OpacHoldNotes| image:: images/opac/OpacHoldNotes.png
+        :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labelled 'Hold notes'
+
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
         :alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
@@ -2602,6 +2608,9 @@
 
 .. |sharelist| image:: images/opac/sharelist.png
         :alt: Share a list with another patron form
+
+.. |socialnetworksshare| image:: images/opac/socialnetworksshare.png
+        :alt: Right-side menu in a record details page on the OPAC, options are Place hold, Print, Add to your cart, Unhighlight, Save record, More searches and Share, which is followed by a letter icon, a Facebook icon and a LinkedIn icon.
 
 .. |sortingresults| image:: images/opac/sortingresults.png
         :alt: The sorting drop-down menu offers various options to sort the search results, such as relevance, popularity, author, call number, publication or copyright date, acquisition date, and title
@@ -3620,12 +3629,10 @@
 .. |image92| image:: images/admin/globalprefs/opacuserjs.png
 .. |image93| image:: images/admin/globalprefs/opacuserjs-after.png
 .. |image95| image:: images/admin/globalprefs/OpacBrowseResults.png
-.. |image96| image:: images/admin/globalprefs/OpacHoldNotes.png
 .. |image97| image:: images/admin/globalprefs/OPACPatronDetails.png
 .. |image98| image:: images/admin/globalprefs/OPACPatronDetails-approve.png
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
 .. |image100| image:: images/admin/globalprefs/topissues.png
-.. |image102| image:: images/admin/globalprefs/SocialNetworks.png
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
 .. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
@@ -4154,7 +4161,6 @@
 .. |image1477| image:: images/admin/basicparams/newdesk.png
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
-.. |image1496| image:: images/patrons/holdshistory.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
