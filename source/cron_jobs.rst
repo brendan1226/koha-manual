@@ -1617,21 +1617,6 @@ Batches can also be processed through the UI.
 
     This script is used for OCLC Connexion
 
-.. _cron-connexion-import-daemon-label:
-
-Connexion import daemon
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Script path: misc/bin/connexion\_import\_daemon.pl
-
-Does: listens for OCLC Connexion requests and is compliant with
-OCLC Gateway specification. It takes requests with MARC XML and import batch
-parameters from a configuration file and forwards it to svc/import_bib
-
-    **Note**
-
-    This script is used for OCLC Connexion
-
 .. _cron-delete-items-label:
 
 Batch item deletion
@@ -2557,6 +2542,10 @@ Daemons
 
 Daemons are continuously running tasks that help support Koha
 operation.  Your database and web-server are run as daemons.
+
+Automatically started daemons
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 Newer versions of Koha start two different daemons for most koha instances:
 
   - zebra - this is the index server
@@ -2569,7 +2558,7 @@ These daemons are started by the script /etc/init.d/koha-common.
 .. _cron-koha-indexer-label:
 
 Zebra indexer daemon
-~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^
 
 Script path: /usr/sbin/koha-indexer (invoked from /etc/init.d/koha-common)
 
@@ -2580,6 +2569,24 @@ are then sent to Zebra for indexing, which only takes a second or so.
 The advantage of this approach is a search system which is much more
 responsive to changes, compared to the
 :ref:`cron job approach <cron-rebuild-index-label>`.
+
+Other daemons
+~~~~~~~~~~~~~
+
+These are not started automatically by Koha.
+You could run them manually, or create your own systemd unit to keep them running.
+
+.. _cron-connexion-import-daemon-label:
+
+OCLC Connexion import daemon
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: ``misc/bin/connexion_import_daemon.pl``
+
+Does: Listens for requests from OCLC Connexion clients and is compliant with the
+OCLC Gateway specification.
+
+See :ref:`Setting up the OCLC Connexion Daemon <setting-up-oclc-service-on-koha-label>` for more details.
 
 Deprecated scripts
 --------------------

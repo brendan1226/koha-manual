@@ -3575,6 +3575,25 @@
 
 .. APPENDICES
 
+.. third_party_software
+
+.. third_party_software/oclc
+
+.. |worldshare_user_preferences.png| image:: images/third_party_software/oclc/worldshare_user_preferences.png
+        :alt: Screenshot of "User Preferences" on the WorldShare web interface.
+
+.. |worldshare_user_preferences_export_biblio_format_utf8.png| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_format_utf8.png
+        :alt: Screenshot of setting the "Format" to "UTF-8" under the "General" export preferences.
+
+.. |worldshare_user_preferences_export_biblio_tcp_ip.png| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_tcp_ip.png
+        :alt: Screenshot of setting the "TCP/IP" export preferences.
+
+.. |worldshare_search.png| image:: images/third_party_software/oclc/worldshare_search.png
+        :alt: Screenshot of search results in the WorldShare web interface.
+
+.. |worldshare_export_list.png| image:: images/third_party_software/oclc/worldshare_export_list.png
+        :alt: Screenshot of the "Export lists" page in the WorldShare web interface.
+
 .. MISC
 
 .. |image5| image:: images/admin/globalprefs/Google/2newproject.png
@@ -4180,4 +4199,3 @@
         :alt: Activating call numbers browser in subfield o of field 952
 .. |addauthvalue| image:: images/cataloging/addauthvalue.png
         :alt: Adding a new authorized value from cataloguing
-
