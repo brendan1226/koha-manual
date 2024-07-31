@@ -2130,20 +2130,30 @@ item types to apply the rules to
    -  To control this value on a more granular level please set the
       :ref:`NoRenewalBeforePrecision <NoRenewalBeforePrecision-label>` preference.
 
+-  If you enable automatic renewals (see below), enter how much time before
+   the due date the automatic renewal takes place.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11.
+
+      In previous versions, automatic renewals use the 'no renewals before'
+      value, which applies to both regular and automatic renewals.
+
 -  You can enable automatic renewals for certain items/patrons if you'd
    like. This will renew automatically following your circulation rules
    unless there is a hold on the item.
 
-   **Important**
+   .. Important::
 
-   You will need to enable the 
-   :ref:`automatic renewal cron job <cron-automatic-renewal-label>` for this to 
-   work.
+      You will need to enable the
+      :ref:`automatic renewal cron job <cron-automatic-renewal-label>` for this
+      to work.
 
-   **Important**
+   .. Important::
 
-   This feature needs to have the "no renewal before" column
-   filled in or it will auto renew every day after the due date.
+      This feature needs to have the "no automatic renewal before" column
+      filled in or it will auto renew every day after the due date.
 
 -  If you are using automatic renewals, you can use the 'No automatic renewals 
    after' to limit the time a patron can have the item. For example: don't 

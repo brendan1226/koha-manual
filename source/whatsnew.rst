@@ -286,6 +286,8 @@ create 'local float groups' which can then be set in
 determine if an item 'floats' (stays at the check-in library) or is transferred
 back to its home library when checked in.
 
+.. _whats-new-23-11-hold-pickup-delay-label:
+
 New circulation rule for holds pickup delays
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -296,6 +298,16 @@ the :ref:`ReservesMaxPickUpDelay <reservesmaxpickupdelay-label>` system
 preference. By having it in the circulation rules matrix, it is possible to set
 different rules for different combinations of library, patron category, and
 item type.
+
+.. _whats-new-23-11-no-automatic-renewal-before-label:
+
+New 'No automatic renewal before' circulation rule
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The 'No renewal before' :ref:`circulation rule <defining-circulation-rules-label>`
+has been separated into 'No renewal before' and 'No automatic renewal before'.
+This way, libraries that use the automatic renewal can control this value
+independently of manual renewals.
 
 .. _whats-new-23-11-html-customization-new-locations-label:
 
