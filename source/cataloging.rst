@@ -1850,6 +1850,16 @@ To simply add the comment as an update, click the 'Comment' button.
 
 If this concern is resolved, click the 'Resolve' button.
 
+.. Note::
+
+   If there are authorized values in the TICKET\_RESOLUTION
+   :ref:`authorized value category <existing-values-label>`, the 'Resolve'
+   button will offer resolution options with your custom resolution statuses.
+
+   .. Admonition:: Version
+
+      This feature was added to Koha in version 24.05.
+
 If 'Notify' is checked, the reporter will receive an email indicating that the
 concern was updated. The email sent for an update is the TICKET\_UPDATE notice,
 and the email sent when the concern is resolved is the TICKET\_RESOLVE notice,

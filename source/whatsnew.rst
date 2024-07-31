@@ -78,6 +78,19 @@ used for hourly loans. The new
 system preference determines how the due time should be calculated if it falls
 after the library's opening hours.
 
+.. _whats-new-24-05-catalog-concerns-label:
+
+New functionalities in catalog concerns feature
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The :ref:`catalog concerns feature <catalog-concerns-label>` has been developed
+further in this cycle.
+
+You can now define custom resolutions in the new TICKET\_RESOLUTION
+:ref:`authorized value category <existing-values-label>` and these will appear
+when marking :ref:`catalog concerns <manage-catalog-concerns-label>` as
+'Resolved'.
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations

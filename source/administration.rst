@@ -1407,6 +1407,15 @@ is likely to use or that are used by the system.
       Enter terms that will show in the drop down menu when setting up a Course
       reserve. (For example: Spring, Summer, Winter, Fall).
 
+-  TICKET\_RESOLUTION
+
+   -  Types of resolutions to be used when marking
+      :ref:`catalog concerns <manage-catalog-concerns-label>` as 'Resolved'.
+
+      .. Admonition:: Version
+
+         This category was added to Koha in version 24.05.
+
 -  UPLOAD
 
    -  Categories to be assigned to :ref:`file uploads <upload-label>`. Without 
