@@ -1447,15 +1447,19 @@ Frequency: nightly
           .. Is the "me."" really necessary? In the script, the example is
              --where 'lastseen IS NOT NULL' CCLR 2023-12-20
 
+          -  Spaces, if necessary, must be escaped by a backslash. 
+
+          -  Qoutes or double qoutes must be escaped by a backslash.
+
           -  For example:
 
-             -  :code:`--where="me.categorycode !='YA'"` will notify patrons
+             -  :code:`--where="me.categorycode!=\'YA\'"` will notify patrons
                 from categories other than 'YA'
 
-             -  :code:`--where="me.categorycode = 'S'"` will notify patrons from
+             -  :code:`--where="me.categorycode=\'S\'"` will notify patrons from
                 the category 'S' only
 
-             -  :code:`--where 'me.lastseen IS NOT NULL'` will only notify
+             -  :code:`--where 'me.lastseen\ IS\ NOT\ NULL'` will only notify
                 patrons who have been seen.
 
        -  :code:`-letter`
