@@ -1,3 +1,7 @@
 # See BUILDDIR in Makefile.
 build/
 locales/
+
+# IDEs
+.idea
+.vscode
