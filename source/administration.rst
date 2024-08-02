@@ -1416,6 +1416,15 @@ is likely to use or that are used by the system.
 
          This category was added to Koha in version 24.05.
 
+-  TICKET\_STATUS
+
+   -  Statuses to be used when updating
+      :ref:`catalog concerns <manage-catalog-concerns-label>`.
+
+      .. Admonition:: Version
+
+         This category was added to Koha in version 24.05.
+
 -  UPLOAD
 
    -  Categories to be assigned to :ref:`file uploads <upload-label>`. Without 

@@ -1846,6 +1846,16 @@ or click the 'Details' button in the 'Actions' column.
 
 From this view, you can enter a comment in the 'Update' field.
 
+.. Note::
+
+   If there are authorized values in the TICKET\_STATUS
+   :ref:`authorized value category <existing-values-label>`, the 'Update'
+   button will offer status options with your custom statuses.
+
+   .. Admonition:: Version
+
+      This feature was added to Koha in version 24.05.
+
 To simply add the comment as an update, click the 'Comment' button.
 
 If this concern is resolved, click the 'Resolve' button.
