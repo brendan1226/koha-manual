@@ -1779,6 +1779,30 @@ Asks: Include up to \_\_\_ item lines in a printed overdue notice.
     This preference only refers to the print notices, not those sent via
     email.
 
+.. _recordstaffuseroncheckout-label:
+
+RecordStaffUserOnCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When checking out an item, \_\_\_ the user who checked out the item.
+
+Default: don't record
+
+Values:
+
+-  don't record
+
+-  record
+
+Description:
+
+-  This system preference determines whether the staff account who checks out
+   an item to a patron is recorded along with the checkout.
+
+-  When set to 'record' the staff account will be displayed in the staff
+   interface in the patron's :ref:`circulation history <circulation-history-label>`
+   as well as the record's checkout history.
+
 .. _renewaccruingiteminopac-label:
 
 RenewAccruingItemInOpac
@@ -2955,6 +2979,33 @@ Description:
     cron job <cron-message-queue-label>` is being run periodically to send the
     messages.
 
+.. _emailpatronwhenholdisplaced-label:
+
+EmailPatronWhenHoldIsPlaced
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ a patron when they have placed a hold.
+
+Default: Don't email
+
+Values:
+
+-  Don't email
+
+-  Email
+
+Description:
+
+-  This system preference determines whether an email is sent to the patron
+   after they place a hold.
+
+-  The notice sent is based on the HOLDPLACED\_PATRON template, which can be
+   customized in the :ref:`notices and slips tool <notices-and-slips-label>`.
+
 .. _enableitemgroupholds-label:
 
 EnableItemGroupHolds
@@ -3169,6 +3220,24 @@ Values:
 -  Allow
 
 -  Don't allow
+
+.. _holdratiodefault-label:
+
+HoldRatioDefault
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Default the holds ratio report to \_\_\_.
+
+Default: 3
+
+Description:
+
+-  This system preference determines the default value for the
+   :ref:`hold ratios report <hold-ratios-label>`.
 
 .. _holdssplitqueue-label:
 
@@ -3436,6 +3505,11 @@ Description:
    list. Items that are 'expired' by this preference are moved to the
    'Holds Over' tab on the :ref:`Holds Awaiting Pickup <holds-awaiting-pickup-label>`
    report.
+
+.. Note::
+
+   This can be set at a more granular level in the
+   :ref:`circulation and fine rules <defining-circulation-rules-label>`.
 
 .. _reservesneedreturns-label:
 
@@ -4978,18 +5052,96 @@ Description:
 Self check-out module (sco-main.pl)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. _scouserjs-label:
+.. _autoselfcheck-preferences-label:
 
-SCOUserJS
+AutoSelfCheckAllowed, AutoSelfCheckID and AutoSelfCheckPass
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Include the following JavaScript on all pages in the web-based self 
-checkout:
+.. Important::
+
+   Most libraries will want to leave this set to 'Don't allow'. This
+   preference turns off the requirement to log into the self checkout
+   machine with a staff username and password by storing the username
+   and password for automatic login.
+
+Asks: \_\_\_ the web-based self checkout system to automatically login
+with this staff login \_\_\_ and this password \_\_\_.
+
+AutoSelfCheckAllowed default: Don't allow
+
+AutoSelfCheckAllowed values:
+
+-  Allow
+
+-  Don't allow
+
+AutoSelfCheckID value:
+
+-  The username of a staff patron with the
+   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
+
+AutoSelfCheckPass value:
+
+-  The password of a staff patron with the
+   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
+
+.. Warning::
+
+   The patron whose credentials are entered here must be a patron created
+   specifically for this purpose. They will be unable to log into the OPAC.
+
+.. _scoallowcheckin-label:
+
+SCOAllowCheckin
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to return items through web-based self checkout system.
+
+Default: Don't allow
+
+Values:
+
+-  Allow
+
+-  Don't allow
 
 Description:
 
--  The JavaScript entered in this preference will affect all of your
-   Koha self check-out screens.
+-  This preference is used to determine if you want to allow patrons to return
+   items through your self check machines. By default, Koha's self check-out
+   interface is simply for checking items out.
+
+.. _scoloadcheckoutsbydefault-label:
+
+SCOLoadCheckoutsByDefault
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ the patron's list of current checkouts by default when they log in
+to the self checkout module.
+
+Default: Show
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Description:
+
+-  This system preference determines whether the patron's current checkouts are
+   displayed by default when they log into the self checkout module.
+
+-  In libraries where the self checkout machine is in a highly visible location,
+   having the current checkouts hidden by default will protect the patron's
+   privacy.
+
+-  Patrons will have the option to see their current checkouts with the 'Load
+   your checkouts' button.
 
 .. _scomainuserblock-label:
 
@@ -5005,7 +5157,7 @@ Asks: Include the following HTML on the web-based self checkout screen:
 
 Description:
 
--  The HTML entered in this preference will be used on the main self check-out 
+-  The HTML entered in this preference will be used on the main self check-out
    screen.
 
 .. _scousercss-label:
@@ -5017,117 +5169,39 @@ Asks: Include the following CSS on all pages in the web-based self checkout:
 
 Description:
 
--  The CSS entered in this preference will be used on all of your Koha self 
+-  The CSS entered in this preference will be used on all of your Koha self
    check-out screens.
 
-.. _showpatronimageinwebbasedselfcheck-label:
+.. _scouserjs-label:
 
-ShowPatronImageInWebBasedSelfCheck
+SCOUserJS
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the patron's picture (if one has been added) when they use the 
-web-based self check-out.
-
-Default: Don't show
-
-Values:
-
--  Don't show
-
--  Show
+Asks: Include the following JavaScript on all pages in the web-based self
+checkout:
 
 Description:
 
--  If this system preference is set to 'Show', the patron will see their own 
-   picture when logging into the web-based self check-out module.
+-  The JavaScript entered in this preference will affect all of your
+   Koha self check-out screens.
 
-.. _webbasedselfcheck-label:
+.. _selfcheckallowbyipranges-label:
 
-WebBasedSelfCheck
+SelfCheckAllowByIPRanges
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the web-based self checkout system.
-
-Default: Don't enable
-
-Values:
-
--  Don't enable
-
--  Enable
+Asks: Allow access to the self check from the following IP addresses: \_\_\_
 
 Description:
 
--  Enabling this preference will allow access to the :ref:`self check-out 
-   <self-checkout-label>` module in Koha.
+-  This system preference is used to limit access to the self check-out module
+   by IP ranges.
 
--  Your self check-out module is available at: https://YOUR.OPAC.URL/cgi-bin/koha/
-   sco/sco-main.pl
+-  Use ranges or simple IP addresses separated by spaces, like
+   '192.168.1.1 192.168.0.0/24'.
 
-.. _selfcheckoutbylogin-label:
-
-SelfCheckoutByLogin
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Have patrons login into the web-based self checkout system with
-their \_\_\_
-
-Default: Cardnumber
-
-Values:
-
--  Cardnumber
-
-   |image44|
-
--  Username and password
-
-   |image45|
-
-Description:
-
--  This preference lets you decide how your patrons will log in to the
-   self checkout machine. Either the patron's card number (barcode) or their
-   username and password set using the opac/staff username and
-   password fields on the :ref:`patron record <add-a-new-patron-label>`.
-
-.. _selfchecktimeout-label:
-
-SelfCheckTimeout
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Time out the current patron's web-based self checkout system login
-after \_\_\_ seconds.
-
-Default: 120
-
-Description:
-
--  After the machine is idle for the time entered in this preference the
-   self check out system will log out the current patron and return to
-   the starting screen.
-
-.. _scoallowcheckin-label:
-
-SCOAllowCheckin
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: \_\_\_ patrons to return items through web-based self checkout
-system.
-
-Default: Don't allow
-
-Values:
-
--  Allow
-
--  Don't allow
-
-Description:
-
--  This preference is used to determine if you want patrons to be
-   allowed to return items through your self check machines. By default
-   Koha's self check-out interface is simply for checking items out.
+-  If you do not want to limit access by IP range, leave this system preference
+   blank.
 
 .. _selfcheckhelpmessage-label:
 
@@ -5149,38 +5223,32 @@ Description:
    module. Adding HTML to this system preference will show that
    additional help text above what's already included.
 
-.. _autoselfcheck-preferences-label:
+.. _selfcheckoutbylogin-label:
 
-AutoSelfCheckAllowed, AutoSelfCheckID and AutoSelfCheckPass
+SelfCheckoutByLogin
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-    **Important**
+Asks: Have patrons login into the web-based self checkout system with
+their \_\_\_.
 
-    Most libraries will want to leave this set to 'Don't allow'. This
-    preference turns off the requirement to log into the self checkout
-    machine with a staff username and password by storing the username
-    and password for automatic login.
+Default: Cardnumber
 
-Asks: \_\_\_ the web-based self checkout system to automatically login
-with this staff login \_\_\_ and this password \_\_\_ .
+Values:
 
-AutoSelfCheckAllowed default: Don't allow
+-  Cardnumber
 
-AutoSelfCheckAllowed values:
+   |image44|
 
--  Allow
+-  Username and password
 
--  Don't allow
+   |image45|
 
-AutoSelfCheckID value:
+Description:
 
--  The username of a staff patron with the
-   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
-
-AutoSelfCheckPass value:
-
--  The password of a staff patron with the
-   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
+-  This preference lets you decide how your patrons will log in to the
+   self checkout machine. Either the patron's card number (barcode) or their
+   username and password set using the opac/staff username and
+   password fields on the :ref:`patron record <add-a-new-patron-label>`.
 
 .. _selfcheckreceiptprompt-label:
 
@@ -5202,23 +5270,65 @@ Description:
 -  This preference controls whether a prompt shows up on the web based
    self check-out when the patron clicks the 'Finish' button.
 
-.. _selfcheckallowbyipranges-label:
+.. _selfchecktimeout-label:
 
-SelfCheckAllowByIPRanges
+SelfCheckTimeout
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_
+Asks: Time out the current patron's web-based self checkout system login
+after \_\_\_ seconds.
+
+Default: 120
 
 Description:
 
--  This system preference is used to limit access to the self check-out module 
-   by IP ranges.
+-  After the machine is idle for the time entered in this preference the
+   self check out system will log out the current patron and return to
+   the starting screen.
 
--  Use ranges or simple IP addresses separated by spaces, like 
-   '192.168.1.1 192.168.0.0/24'.
+.. _showpatronimageinwebbasedselfcheck-label:
 
--  If you do not want to limit access by IP range, leave this system preference 
-   blank.
+ShowPatronImageInWebBasedSelfCheck
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the patron's picture (if one has been added) when they use the
+web-based self check-out.
+
+Default: Don't show
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Description:
+
+-  If this system preference is set to 'Show', the patron will see their own
+   picture when logging into the web-based self check-out module.
+
+.. _webbasedselfcheck-label:
+
+WebBasedSelfCheck
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ the web-based self checkout system.
+
+Default: Don't enable
+
+Values:
+
+-  Don't enable
+
+-  Enable
+
+Description:
+
+-  Enabling this preference will allow access to the
+   :ref:`self check-out <self-checkout-label>` module in Koha.
+
+-  Your self check-out module is available at:
+   https://YOUR.OPAC.URL/cgi-bin/koha/sco/sco-main.pl
 
 .. _stock-rotation-system-preferences-label:
 

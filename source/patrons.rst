@@ -89,6 +89,11 @@ Once there you can add a new patron.
       Guarantors can only be attached to patrons whose :ref:`category <patron-categories-label>`
       has 'Can be guarantee' set to 'Yes'.
 
+   .. Note::
+
+      This field can be made mandatory with the
+      :ref:`ChildNeedsGuarantor <childneedsguarantor-label>` system preference.
+
    -  If the guarantor is a patron of the library, click 'Add guarantor' to 
       search your system for an existing patron
 
@@ -107,6 +112,11 @@ Once there you can add a new patron.
 
          It is possible to add more than one guarantor to a patron account
          (both parents for example).
+
+      .. Warning::
+
+         A patron who is a guarantee cannot be a guarantor to someone else and
+         vice versa.
 
    -  If the guarantor is not a patron, you can still add their information in 
       the 'Non-patron guarantor' section.
@@ -4245,6 +4255,12 @@ the page.
 |image465|
 
 This will generate a text file with one barcode per line.
+
+.. Note::
+
+   If the :ref:`RecordStaffUserOnCheckout <recordstaffuseroncheckout-label>`
+   system preference is enabled, the account of the staff member who checked
+   out the item to the patron will also be displayed here.
 
 .. _holds-history-label:
 

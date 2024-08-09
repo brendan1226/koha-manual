@@ -35,6 +35,33 @@ Description:
 
 -  In all cases, staff is able to change this in the :ref:`patron's account <add-a-new-patron-label>`.
 
+.. _autoapprovepatronprofilesettings-label:
+
+AutoApprovePatronProfileSettings
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ automatic approval of patron detail changes from the OPAC.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference determines whether staff need to manually approve
+   changes patrons make to :ref:`their information <your-details-label>`
+   through the OPAC.
+
+.. Note::
+
+   This system preference requires that the
+   :ref:`OPACPatronDetails <opacpatrondetails-label>` system preference be
+   activated.
+
 .. _checkprevcheckout-label:
 
 CheckPrevCheckout
@@ -1410,6 +1437,31 @@ Description:
     **Important**
 
     Input multiple choices separated by \|
+
+.. _childneedsguarantor-label:
+
+ChildNeedsGuarantor
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: A child patron \_\_\_ a guarantor when adding the patron.
+
+Default: doesn't need
+
+Values:
+
+-  doesn't need
+
+-  must have
+
+Description:
+
+-  This system preference determines whether the guarantor is mandatory when
+   adding a patron whose :ref:`patron category <patron-categories-label>`
+   states that they 'can be guarantee'.
 
 .. _prefillguaranteefield-label:
 

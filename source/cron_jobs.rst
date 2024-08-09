@@ -2040,7 +2040,13 @@ See http://schema.koha-community.org/ for the Koha database schema.
        -  Purge (unaccepted) list share invites from the virtualshelfshares table 
           older than DAYS days
        
-       -  Defaults to 14 days if no days specified.
+       -  If this parameter is passed without a value, the value in the
+          :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
+          system preference is used.
+
+       -  Defaults to 14 days if no days specified and
+          :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
+          is empty.
 
     -  --logs DAYS
        

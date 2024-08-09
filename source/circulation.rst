@@ -2683,7 +2683,9 @@ the top of the list.
 
 Items that have been on the hold shelf longer than you normally allow
 (based on the :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`
-system preference value) will appear on the 'Holds waiting over X days' tab.
+system preference value or the 'Holds pickup delay' rule in the
+:ref:`circulation and fine rules <defining-circulation-rules-label>`) will
+appear on the 'Holds waiting past their expiration date' tab.
 
 |holdspickupover|
 
@@ -2726,6 +2728,11 @@ be able to see how many of your patrons have holds on items and whether
 you should buy more. By default it will be set to the library needing 3
 items per hold that has been placed. The report will tell you how many
 additional items need to be purchased to meet this quota.
+
+.. Note::
+
+   You can change the default ratio with the
+   :ref:`HoldRatioDefault <holdratiodefault-label>` system preference.
 
 |holdratio|
 

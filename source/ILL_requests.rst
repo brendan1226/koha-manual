@@ -31,6 +31,16 @@ Library staff responsible for ILL requests need the
 
 The ILL requests module uses system defined statuses. You can add custom statuses to match your ILL workflow as ILL\_STATUS\_ALIAS :ref:`authorized values <authorized-values-label>`.
 
+In :ref:`patron categories <patron-categories-label>`, choose which patron
+categories are allowed to request interlibrary loans from the OPAC.
+
+.. Admonition:: Version
+
+   Prior to version 23.11, this is not necessary. All patron categories are
+   allowed to place ILL requests from the OPAC.
+
+   As of version 23.11, you must define the option for each patron category.
+
 .. _ILL-email-notification-label:
 
 ILL email notifications

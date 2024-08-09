@@ -1176,6 +1176,19 @@ Here are some of what those notices do:
    -  When this notice references the branches table it is referring to
       the pickup library information.
 
+-  HOLDPLACED\_PATRON
+
+   -  This notice is sent to the patron who placed a hold.
+
+   -  This notice requires that the
+      :ref:`EmailPatronWhenHoldIsPlaced <emailpatronwhenholdisplaced-label>`
+      system preference be set to 'Email'.
+
+   .. Admonition:: Version
+
+      This notice was added to Koha in version 23.11, along with the
+      corresponding system preference.
+
 -  ILL\_PARTNER\_REQ
 
    -  This notice is used by the :ref:`ILL module <ill-requests-label>` to send

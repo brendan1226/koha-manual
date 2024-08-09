@@ -1813,6 +1813,15 @@ To add a new patron category click 'New category' at the top of the page
       :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference
       will be followed.
 
+-  Can place ILL in OPAC: if the :ref:`ILLModule <illmodule-label>` system
+   preference is enabled, this setting determines if patrons of this category
+   can place ILL requests from the OPAC.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11. In previous versions, all
+      patrons can place ILL requests from the OPAC.
+
 -  Default privacy: choose the default privacy settings for patrons of this
    category. 
 
@@ -2130,20 +2139,30 @@ item types to apply the rules to
    -  To control this value on a more granular level please set the
       :ref:`NoRenewalBeforePrecision <NoRenewalBeforePrecision-label>` preference.
 
+-  If you enable automatic renewals (see below), enter how much time before
+   the due date the automatic renewal takes place.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11.
+
+      In previous versions, automatic renewals use the 'no renewals before'
+      value, which applies to both regular and automatic renewals.
+
 -  You can enable automatic renewals for certain items/patrons if you'd
    like. This will renew automatically following your circulation rules
    unless there is a hold on the item.
 
-   **Important**
+   .. Important::
 
-   You will need to enable the 
-   :ref:`automatic renewal cron job <cron-automatic-renewal-label>` for this to 
-   work.
+      You will need to enable the
+      :ref:`automatic renewal cron job <cron-automatic-renewal-label>` for this
+      to work.
 
-   **Important**
+   .. Important::
 
-   This feature needs to have the "no renewal before" column
-   filled in or it will auto renew every day after the due date.
+      This feature needs to have the "no automatic renewal before" column
+      filled in or it will auto renew every day after the due date.
 
 -  If you are using automatic renewals, you can use the 'No automatic renewals 
    after' to limit the time a patron can have the item. For example: don't 
@@ -2212,6 +2231,21 @@ item types to apply the rules to
    -  Don't allow: Will only allow patrons to choose next available item.
 
    -  Force: Will only allow patrons to choose a specific item.
+
+-  You can set the number of days patrons have to come pick up their holds in
+   the 'Holds pickup period (day)' column. This value will set the hold's
+   'expiration date'. After that period, holds will be marked as problematic and
+   will appear in the 'Holds waiting past their expiration date' tab in the
+   :ref:`Holds awaiting pickup <holds-awaiting-pickup-label>` report.
+
+   -  The default period is set in the
+      :ref:`ReservesMaxPickUpDelay <reservesmaxpickupdelay-label>` system
+      preference, but this column allows to have more granular rules for various
+      library, patron category, and item type combinations.
+
+   .. Admonition:: Version
+
+      This circulation rule option was added to Koha in version 23.11.
 
 -  If you want to allow patrons of this category to be able to place article 
    requests on items of this type, choose an option in the 'Article requests' 
@@ -2700,6 +2734,17 @@ type' button at the top of the page
 
 -  Searchable: check this box to make this attribute searchable in the staff
    interface's patron search.
+
+-  Search by default: check this box to make this attribute searchable in the
+   staff interface's 'standard' patron search, i.e., not a search on a
+   particular field.
+
+   -  This option requires that the attribute type be searchable (see previous
+      option).
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11.
 
 -  Mandatory: check this box if the attribute must be filled for every patron
 

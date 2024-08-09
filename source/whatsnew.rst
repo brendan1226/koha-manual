@@ -93,6 +93,18 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**HoldRatioDefault**
+
+The new :ref:`HoldRatioDefault <holdratiodefault-label>` system preference
+enables libraries to choose the default value for the
+:ref:`hold ratios report <hold-ratios-label>`.
+
+**PurgeListShareInvitesOlderThan**
+
+The :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
+system preference is used to define a number of days after which private list
+shares that have not been accepted are deleted.
+
 **RedirectToSoleResult**
 
 The new :ref:`RedirectToSoleResult <redirecttosoleresult-label>` system
@@ -286,6 +298,48 @@ create 'local float groups' which can then be set in
 determine if an item 'floats' (stays at the check-in library) or is transferred
 back to its home library when checked in.
 
+.. _whats-new-23-11-hold-pickup-delay-label:
+
+New circulation rule for holds pickup delays
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A new column in the
+:ref:`circulation and fine rules <defining-circulation-rules-label>` table has
+been added to control the hold pickup delays on a more granular level than with
+the :ref:`ReservesMaxPickUpDelay <reservesmaxpickupdelay-label>` system
+preference. By having it in the circulation rules matrix, it is possible to set
+different rules for different combinations of library, patron category, and
+item type.
+
+.. _whats-new-23-11-no-automatic-renewal-before-label:
+
+New 'No automatic renewal before' circulation rule
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The 'No renewal before' :ref:`circulation rule <defining-circulation-rules-label>`
+has been separated into 'No renewal before' and 'No automatic renewal before'.
+This way, libraries that use the automatic renewal can control this value
+independently of manual renewals.
+
+.. _what-new-23-11-ill-label:
+
+ILL features
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A new option 'Can place ILL in OPAC' in the
+:ref:`patron categories <patron-categories-label>` allows libraries to choose
+which patron categories are allowed to place ILL requests from the OPAC.
+
+.. _whats-new-23-11-patron-attributes-label:
+
+Search patron attributes in 'standard' patron search
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+You may now define some of your
+:ref:`patron attribute types <patron-attribute-types-label>` as searchable by
+default, meaning that a standard patron search, without any specified search
+field, will also search in the values of this attribute.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
@@ -372,11 +426,26 @@ system preference can be set to allow
 that are closed. This is useful if something cannot be delivered and you don't
 want to reopen the basket or go through the receive shipment process.
 
+**ChildNeedsGuarantor**
+
+The new :ref:`ChildNeedsGuarantor <childneedsguarantor-label>` system preference
+can be used to make the guarantor field mandatory. Contrary to its name and
+description, it is not limited to children, but to patrons whose
+:ref:`patron category <patron-categories-label>` states that they 'can be
+guarantee'.
+
 **DefaultAuthorityTab**
 
 The new :ref:`DefaultAuthorityTab <defaultauthoritytab-label>` system preference
 allows libraries to choose which tab is selected first when viewing an authority
 record.
+
+**EmailPatronWhenHoldIsPlaced**
+
+The new :ref:`EmailPatronWhenHoldIsPlaced <emailpatronwhenholdisplaced-label>`
+system preference can be used to send emails to patrons who place holds. The
+notice sent is based on the HOLDPLACED\_PATRON template, which can be
+customized in the :ref:`notices and slips tool <notices-and-slips-label>`.
 
 **ForceLibrarySelection**
 
@@ -441,6 +510,13 @@ source of information for overdue notices.
 The new :ref:`RedirectGuaranteeEmail <redirectguaranteeemail-label>` system
 preference allows libraries to send copies of email notices to the patron and
 the patron's guarantor, if any.
+
+**SCOLoadCheckoutsByDefault**
+
+The new :ref:`SCOLoadCheckoutsByDefault <scoloadcheckoutsbydefault-label>`
+system preference allows libraries to choose if the patron's current checkouts
+are displayed automatically or if the patron must click a button to see their
+checkouts when using the self checkout module.
 
 **SerialsDefaultEmailAddress**
 
