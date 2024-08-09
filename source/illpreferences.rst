@@ -34,35 +34,6 @@ Description:
    items directly from an ILL request. More details can be found in the
    :ref:`Circulating ILL materials <circulating-ILL-material-label>` section.
 
-.. _illcheckavailability-label:
-
-ILLCheckAvailability
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: \_\_\_ external sources for availability during the request process.
-
-Default: Don't check
-
-Values:
-
--  Don't check
-
--  Check
-
-Description:
-
--  This preference controls whether specific external resources will be searched
-   prior to a request being placed. The resources available are installed using
-   :ref:`plugins <plugin-system-label>`. These can be located on the Koha
-   plugins wiki page at https://wiki.koha-community.org/wiki/Koha_plugins.
-   Currently there are plugins for EDS (EBSCO Discovery Service), Z39.50
-   and Unpaywall. When a patron
-   :ref:`submits an ILL request <your-interlibrary-loan-requests-label>`, the
-   item metadata in the form is used to search the external resource. The patron
-   can then click on the title links in the displayed results. If they find the
-   item they were requesting the request can be abandoned. If not, the patron
-   can continue with the request in the normal way.
-
 .. _illhiddenrequeststatuses-label:
 
 ILLHiddenRequestStatuses
@@ -103,6 +74,11 @@ Description:
 
 ILLModuleCopyrightClearance
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference is deprecated as of version 24.05 of Koha. It is now
+   an :ref:`HTML customization location <html-customizations-label>`.
 
 Asks: Adding text will enable the copyright clearance stage in request creation.
 The text you enter will be the text displayed.
@@ -230,3 +206,99 @@ Description:
 
 -  If this system preference is left empty, all installed backends will be<
    enabled for :ref:`OPAC requests <your-interlibrary-loan-requests-label>`.
+
+.. _ill-workflow-label:
+
+Workflow
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _illcheckavailability-label:
+
+ILLCheckAvailability
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ external sources for availability during the request process.
+
+Default: Don't check
+
+Values:
+
+-  Don't check
+
+-  Check
+
+Description:
+
+-  This preference controls whether specific external resources will be searched
+   prior to a request being placed. The resources available are installed using
+   :ref:`plugins <plugin-system-label>`. These can be located on the Koha
+   plugins wiki page at https://wiki.koha-community.org/wiki/Koha_plugins.
+   Currently there are plugins for EDS (EBSCO Discovery Service), Z39.50
+   and Unpaywall. When a patron
+   :ref:`submits an ILL request <your-interlibrary-loan-requests-label>`, the
+   item metadata in the form is used to search the external resource. The patron
+   can then click on the title links in the displayed results. If they find the
+   item they were requesting the request can be abandoned. If not, the patron
+   can continue with the request in the normal way.
+
+.. _illmoduledisclaimerbytype-label:
+
+ILLModuleDisclaimerByType
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: If the ILL backend supports it, adding YAML will enable the request type
+disclaimer stage in request creation, prompting the user with a request type
+specific disclaimer as defined (staff interface and OPAC).
+
+Description:
+
+-  This system preference is used to provide different disclaimers for different
+   request types.
+
+-  For each request type, there are 3 configuration options:
+
+   -  :code:`text`: the HTML that will be visible for the specified request
+      type.
+
+   -  :code:`av_category_code`: the authorized value category that will be
+      used for the options being presented at the disclaimer stage.
+
+   -  :code:`bypass`: allows for a specific request type to skip the disclaimer
+      stage.
+
+   Example::
+
+    all:
+     text: |
+      <h2>HTML title</h2>
+      <p>This is an HTML paragraph</p>
+      <p>This is another HTML paragraph</p>
+     av_category_code: YES_NO
+    article:
+     text: copyright text for all article type requests
+     av_category_code: YES_NO
+     bypass: 1
+
+   The example will show the first text ("HTML title, etc.") with a yes/no
+   choice for all requests except for article requests, which will skip the
+   disclaimer step.
+
+.. Note::
+
+   This is not available to all backends.
+
+.. Warning::
+
+   This system preference requires YAML syntax to work properly.
+
+   This means
+
+   -  Make sure there is NO space between the configuration name and the colon
+
+   -  Make sure there IS a space between the colon and the value
+
+   -  Make sure each configuration is on its own line

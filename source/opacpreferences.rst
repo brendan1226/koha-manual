@@ -1723,6 +1723,31 @@ Description:
 
 -  Values must be separated by a pipe (|).
 
+.. _opacauthentication-pref-label:
+
+Authentication
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _opacshibonly-label:
+
+OPACShibOnly
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ patrons to login by means other than Shibboleth.
+
+Default: Allow
+
+Values:
+
+-  Allow
+
+-  Don’t allow
+
+Description:
+
+- This system preference is used to limit logging into the OPAC to through
+  Shibboleth only.
+
 .. _opacfeatures-label:
 
 Features
@@ -2048,19 +2073,30 @@ Values:
 .. _opacholdnotes-label:
 
 OpacHoldNotes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not allow
+Asks: \_\_\_ patrons to add a note when placing a hold.
 
-Asks: \_\_\_ users to add a note when placing a hold.
+Default: Don't allow
 
 Values:
 
 -  Allow
 
-   |image96|
+-  Don't allow
 
--  Do not allow
+Description:
+
+-  This system preference determines whether or not patrons have the option to
+   enter a note when confirming their hold in the OPAC. Patrons must click on
+   the 'Show more options' link to see the note field.
+
+   |OpacHoldNotes|
+
+-  To show this note in the staff interface, go to
+   :ref:`Table setting <column-settings-label>` and uncheck the 'Is hidden by
+   default' checkbox next to the 'notes' column in the table 'holds-table'
+   (under 'Circulation' and/or 'Patrons').
 
 .. _opacisbd-label:
 
@@ -2934,6 +2970,50 @@ Description:
 
 -  This system preference enables
    :ref:`checkouts via the OPAC <opac-self-checkout-label>`.
+
+.. _purgelistshareinvitesolderthan-label:
+
+PurgeListShareInvitesOlderThan
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: The cleanup_database.pl cronjob automatically deletes unaccepted private
+list share invites after \_\_\_ days.
+
+Default: 14
+
+Description:
+
+-  This system preference is used to set the number of days after which the
+   :ref:`cleanup\_database.pl cronjob <cron-clean-up-database-label>` deletes
+   :ref:`private list share invites <managing-lists-label>` that have still not
+   been accepted by their recipient.
+
+-  The :code:`--list-invites` parameter of the
+   :ref:`cleanup\_database.pl cronjob <cron-clean-up-database-label>` takes
+   priority when it defines a number of days.
+
+-  If the :code:`--list-invites` parameter doesn't define a number of days,
+   this system preference is used.
+
+-  Then, if the :code:`--list-invites` parameter doesn't define a number of
+   days and the system preference is also empty, unaccepted list share invites
+   will be deleted after 14 days.
+
+.. Important::
+
+   This system preference requires the
+   :ref:`misc/cronjobs/cleanup\_database.pl cronjob <cron-clean-up-database-label>`
+   cronjob.
+
+.. Warning::
+
+   In order for this system preference to take effect,
+   the :ref:`cleanup\_database.pl cronjob <cron-clean-up-database-label>` must
+   be run with the :code:`--list-invites` parameter, but no days value.
 
 .. _searchmylibraryfirst-label:
 

@@ -1149,8 +1149,8 @@ Values for OverDrivePasswordRequired:
 Description:
 
 -  The OverDriveCirculation system preference tells Koha whether your users will
-have access to their Overdrive Circulation history and be able to circulate items.
-OverDriveUsername and OverDrivePasswordRequired control how users will log into OverDrive.
+   have access to their Overdrive Circulation history and be able to circulate items.
+   OverDriveUsername and OverDrivePasswordRequired control how users will log into OverDrive.
 
 .. _overdriveclientkey-and-overdriveclientsecret-label:
 
@@ -1196,7 +1196,7 @@ Asks: Authenticate using OverDrive website id # \_\_\_.
 Description:
 
 -  This will indicate to Koha on which website ID to authenticate.
-This information is provided by OverDrive.
+   This information is provided by OverDrive.
 
 .. _syndetics-label:
 

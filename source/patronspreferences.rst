@@ -35,6 +35,33 @@ Description:
 
 -  In all cases, staff is able to change this in the :ref:`patron's account <add-a-new-patron-label>`.
 
+.. _autoapprovepatronprofilesettings-label:
+
+AutoApprovePatronProfileSettings
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ automatic approval of patron detail changes from the OPAC.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference determines whether staff need to manually approve
+   changes patrons make to :ref:`their information <your-details-label>`
+   through the OPAC.
+
+.. Note::
+
+   This system preference requires that the
+   :ref:`OPACPatronDetails <opacpatrondetails-label>` system preference be
+   activated.
+
 .. _checkprevcheckout-label:
 
 CheckPrevCheckout
@@ -248,15 +275,21 @@ Values:
 intranetreadinghistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ staff to access a patron's checkout and hold history.
+.. Attention::
+
+   This system preference was modified in version 23.11. In previous versions,
+   it controls the display of both the
+   :ref:`Circulation history tab <circulation-history-label>` and the
+   :ref:`Holds history tab <holds-history-label>` in patron records. As of
+   23.11, this system preference only controls the display of the
+   :ref:`Circulation history tab <circulation-history-label>` and a new
+   system preference,
+   :ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>`,
+   controls the :ref:`Holds history tab <holds-history-label>`.
+
+Asks: \_\_\_ staff to access a patron's checkout history.
 
 Default: Allow
-
-    **Important**
-
-    If you have the :ref:`OPACPrivacy <OPACPrivacy-label>` preference set to
-    'Allow' and the patron has decided to not have their history kept,
-    staff will only see currently checked out items.
 
 Values:
 
@@ -264,11 +297,57 @@ Values:
 
 -  Don't allow
 
-    **Important**
+Description:
 
-    Reading history is still stored, regardless of staff being allowed
-    access or not unless the patron has chosen to have their history
-    anonymized via their :ref:`privacy page <your-privacy-label>`.
+-  This system preference determines whether or not there is a
+   :ref:`Circulation history <circulation-history-label>` tab in the patron's
+   record in the staff interface.
+
+.. Important::
+
+   Checkout history is still stored, regardless of staff being allowed access
+   or not unless the patron has chosen to have their history anonymized via
+   their :ref:`privacy page <your-privacy-label>`.
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided to never keep their history, staff
+   will only see currently checked out items.
+
+
+.. _intranetreadinghistoryholds-label:
+
+IntranetReadingHistoryHolds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ staff to access a patron's hold history.
+
+Default: Allow
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Description:
+
+-  This system preference determines whether or not there is a
+   :ref:`Holds history <holds-history-label>` tab in the patron's
+   record in the staff interface.
+
+.. Important::
+
+   Hold history is still stored, regardless of staff being allowed access
+   or not unless the patron has chosen to have their history anonymized via
+   their :ref:`privacy page <your-privacy-label>`.
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided to never keep their history, staff
+   will only see current holds.
 
 .. _listownershipuponpatrondeletion-label:
 
@@ -1359,6 +1438,31 @@ Description:
 
     Input multiple choices separated by \|
 
+.. _childneedsguarantor-label:
+
+ChildNeedsGuarantor
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: A child patron \_\_\_ a guarantor when adding the patron.
+
+Default: doesn't need
+
+Values:
+
+-  doesn't need
+
+-  must have
+
+Description:
+
+-  This system preference determines whether the guarantor is mandatory when
+   adding a patron whose :ref:`patron category <patron-categories-label>`
+   states that they 'can be guarantee'.
+
 .. _prefillguaranteefield-label:
 
 PrefillGuaranteeField
@@ -1389,6 +1493,35 @@ Description:
 
 -  This system preference is used to copy information from a guarantor account 
    to a guarantee account when using the 'Add guarantee' button
+
+.. _redirectguaranteeemail-label:
+
+RedirectGuaranteeEmail
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 23.11.
+
+Asks: \_\_\_ sending emails to both guarantees and their guarantor.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference is used to send copies of email notices to the patron
+   and the patron's guarantor, if any.
+
+-  If the guarantee does not have an email address, the email notice will be
+   sent directly to the guarantor.
+
+-  This does not affect patrons without guarantors.
 
 .. _patronsprivacy-label:
 

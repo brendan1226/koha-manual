@@ -511,6 +511,9 @@
 .. |editpatronpermissions| image:: images/patrons/editpatronpermissions.png
         :alt: On the patron's account the "More" button is clicked and a dropdown menu is shown with "Set permissions" highlighted
 
+.. |holdshistory| image:: images/patrons/holdshistory.png
+        :alt: The holds history table in a patron's account
+
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
         :alt: Default holds policy by item type section of the circulation rules
 
@@ -1758,7 +1761,7 @@
         :alt: Holds awaiting pickup report
 
 .. |holdspickupover| image:: images/circ/holdspickupover.png
-        :alt: Holds awaiting pickup report, the Holds waiting over 7 days tab is selected
+        :alt: Holds awaiting pickup report, the Holds waiting past their expiration date tab is selected
 
 .. |holdsqueue| image:: images/circ/holdsqueue.png
         :alt: Holds queue for Centerville library
@@ -2491,6 +2494,9 @@
 
 .. |OPACFineNoRenewals| image:: images/opac/OPACFineNoRenewals.png
         :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
+
+.. |OpacHoldNotes| image:: images/opac/OpacHoldNotes.png
+        :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labelled 'Hold notes'
 
 .. |opacholdshistory| image:: images/opac/opacholdshistory.png
         :alt: Screenshot of the holds history table in the patron's account on the OPAC.
@@ -3623,7 +3629,6 @@
 .. |image92| image:: images/admin/globalprefs/opacuserjs.png
 .. |image93| image:: images/admin/globalprefs/opacuserjs-after.png
 .. |image95| image:: images/admin/globalprefs/OpacBrowseResults.png
-.. |image96| image:: images/admin/globalprefs/OpacHoldNotes.png
 .. |image97| image:: images/admin/globalprefs/OPACPatronDetails.png
 .. |image98| image:: images/admin/globalprefs/OPACPatronDetails-approve.png
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
@@ -4156,7 +4161,6 @@
 .. |image1477| image:: images/admin/basicparams/newdesk.png
 .. |image1478| image:: images/admin/basicparams/desks.png
 .. |image1479| image:: images/admin/additional/usagestatistics.png
-.. |image1496| image:: images/patrons/holdshistory.png
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png

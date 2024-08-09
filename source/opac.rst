@@ -1418,6 +1418,9 @@ anything else awaiting library attention.
 
 |pendingrequests|
 
+If the :ref:`AutoApprovePatronProfileSettings <autoapprovepatronprofilesettings-label>`
+system preference is enabled, staff will not need to approve changes.
+
 If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set to
 'Don't allow' then patrons will simply see their details and a message
 stating that they should contact the library for changes.
@@ -1738,11 +1741,12 @@ choose a request form.
     ILL backends wiki page at https://wiki.koha-community.org/wiki/ILL_backends
     further explanation.
 
-    **Note**
+.. Note::
 
-    If you have entered copyright text in the :ref:`ILLModuleCopyrightClearance <ILLModuleCopyrightClearance-label>`
-    preference the text displays here and you need to click ‘Yes’ to accept
-    before continuing.
+   If there is a copyright clearance text in a 'ILLModuleCopyrightClearance'
+   :ref:`HTML customization display location <htmlcustomizations-displaylocations>`,
+   the text displays here and patrons need to click 'Yes' to accept before
+   continuing.
 
 Complete the publication details as fully as possible. Depending on the
 form in use you may see the option to add Custom fields for additional

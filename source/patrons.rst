@@ -89,6 +89,11 @@ Once there you can add a new patron.
       Guarantors can only be attached to patrons whose :ref:`category <patron-categories-label>`
       has 'Can be guarantee' set to 'Yes'.
 
+   .. Note::
+
+      This field can be made mandatory with the
+      :ref:`ChildNeedsGuarantor <childneedsguarantor-label>` system preference.
+
    -  If the guarantor is a patron of the library, click 'Add guarantor' to 
       search your system for an existing patron
 
@@ -107,6 +112,11 @@ Once there you can add a new patron.
 
          It is possible to add more than one guarantor to a patron account
          (both parents for example).
+
+      .. Warning::
+
+         A patron who is a guarantee cannot be a guarantor to someone else and
+         vice versa.
 
    -  If the guarantor is not a patron, you can still add their information in 
       the 'Non-patron guarantor' section.
@@ -4246,20 +4256,35 @@ the page.
 
 This will generate a text file with one barcode per line.
 
+.. Note::
+
+   If the :ref:`RecordStaffUserOnCheckout <recordstaffuseroncheckout-label>`
+   system preference is enabled, the account of the staff member who checked
+   out the item to the patron will also be displayed here.
+
 .. _holds-history-label:
 
 Holds history
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The holds history tab shows all the holds the patron has made, with their status.
+The holds history tab will appear if the
+:ref:`IntranetReadingHistoryHolds <intranetreadinghistoryholds-label>` system
+preference is set to 'Allow'. It shows all the holds the patron has made, with
+their status.
 
-|image1496|
+|holdshistory|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: holdshistory-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the Administration
+   module (table id: holdshistory-table).
+
+.. Note::
+
+   If the :ref:`OPACPrivacy <OPACPrivacy-label>` system preference is set to
+   'Allow' and the patron has decided to never keep their history, this tab
+   will only show current holds.
 
 .. _modification-log-label:
 
@@ -4955,8 +4980,8 @@ online account.
 -  Hold filled: A notice when you have confirmed the hold is waiting for the 
    patron, and when a curbside pickup is scheduled.
 
-   -  Customize the hold filled notice by editing the HOLD template in the
-      :ref:`Notices and slips tool <notices-and-slips-label>`.
+   -  Customize the hold filled notice by editing the HOLD or HOLDDGST templates
+      in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
    -  Customize the curbside pickup scheduled notice by editing the
       NEW\_CURBSIDE\_PICKUP template in the

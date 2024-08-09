@@ -7,10 +7,15 @@ Serials
 
 *Get there:* More > Administration > System preferences > Serials
 
+.. _serials-features-system-preferences-label:
+
+Features
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 .. _makepreviousserialavailable-label:
 
 makePreviousSerialAvailable
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ previous serial automatically available when receiving a new 
 serial issue. The previous issue can also be set to another item type when 
@@ -41,7 +46,7 @@ Description:
 .. _opacserialdefaulttab-label:
 
 opacSerialDefaultTab
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show \_\_\_ as default tab for serials in OPAC.
 
@@ -78,7 +83,7 @@ Description:
 .. _opacserialissuedisplaycount-label:
 
 OPACSerialIssueDisplayCount
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show the \_\_\_ previous issues of a serial on the OPAC.
 
@@ -106,7 +111,7 @@ Description:
 .. _preserveserialnotes-label:
 
 PreserveSerialNotes
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ prefill the notes from the last 'Arrived' serial when generating 
 the next 'Expected' issue. 
@@ -128,7 +133,7 @@ Description
 .. _renewserialaddssuggestion-label:
 
 RenewSerialAddsSuggestion
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ a suggestion for a biblio when its attached serial is renewed.
 
@@ -151,7 +156,7 @@ Description:
 .. _routinglistaddreserves-label:
 
 RoutingListAddReserves
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ received serials on hold if they are on a routing list.
 
@@ -171,7 +176,7 @@ Description:
 .. _routinglistnote-label:
 
 RoutingListNote
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Include following note on all routing lists
 
@@ -183,7 +188,7 @@ Description:
 .. _routingserials-label:
 
 RoutingSerials
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the routing list feature in the serials module.
 
@@ -209,7 +214,7 @@ Description:
 .. _serialssearchresultslimit-label:
 
 SerialsSearchResultsLimit
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. Admonition:: Version
 
@@ -233,7 +238,7 @@ Description:
 .. _staffserialissuedisplaycount-label:
 
 StaffSerialIssueDisplayCount
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Show the \_\_\_ previous issues of a serial on the staff interface.
 
@@ -260,7 +265,7 @@ Description:
 .. _subscriptionduplicatedroppedinput-label:
 
 SubscriptionDuplicateDroppedInput
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: List of fields which must not be rewritten when a subscription is
 duplicated (Separated by pipe \|) \_\_\_
@@ -278,7 +283,7 @@ Description:
 .. _subscriptionhistory-label:
 
 SubscriptionHistory
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When showing the subscription information for a bibliographic
 record, preselect \_\_\_ view of serial issues.
@@ -304,4 +309,59 @@ Description:
    detailed breakdown of issues per year, including information such as
    the issue date and the status of each issue.
 
+.. _serials-notifications-system-preferences-label:
 
+Notifications
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _serialsdefaultemailaddress-label:
+
+SerialsDefaultEmailAddress
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: Use the from email address \_\_\_ when sending serial claim notices.
+
+Description:
+
+-  This system preference allows you to set a different email address for
+   :ref:`sending late serial issues claims <claim-late-serials-label>` from the
+   :ref:`serials module <serials-label>`.
+
+-  If left empty, it will use instead the first email address available in this
+   order:
+
+   -  the :ref:`library <libraries-label>`'s email
+
+   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`
+
+.. _serialsdefaultreplyto-label:
+
+SerialsDefaultReplyTo
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: Use the reply-to email address \_\_\_ when sending serial claim notices.
+
+Description:
+
+-  This system preference allows you to set a different reply-to email address
+   for :ref:`sending late serial issues claims <claim-late-serials-label>` from
+   the :ref:`serials module <serials-label>`.
+
+-  If left empty, it will use instead the first email address available in this
+   order:
+
+   -  the :ref:`library <libraries-label>`'s reply-to email
+
+   -  the :ref:`library <libraries-label>`'s email
+
+   -  :ref:`ReplytoDefault <replytodefault-label>`
+
+   -  :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`

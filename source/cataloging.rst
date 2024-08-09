@@ -3036,8 +3036,6 @@ Using the form that appears, decide what appears on your labels.
    on the label and in which order. Alternatively, you can click on 'List
    fields' and enter your own data.
 
-   .. Retake image when bug 32513 is fixed -- CCLR 2022-12-21
-
    |listlabelfields|
 
    .. Note::
@@ -3091,6 +3089,13 @@ Using the form that appears, decide what appears on your labels.
          (bold-italic)): a sans-serif font type
 
 -  'Font size': enter the font size in points
+
+-  'Barcode width': when printing barcodes, enter the width of the barcode as a
+   fraction of the label width itself. For example, 0.8 means the barcode will
+   take up 80% of the label length-wise.
+
+-  'Barcode height': when printing barcodes, enter the height of the barcode as
+    a fraction of the label height.
 
 -  'Oblique title': choose if the title should be italicized
 
