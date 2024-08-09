@@ -2683,7 +2683,9 @@ the top of the list.
 
 Items that have been on the hold shelf longer than you normally allow
 (based on the :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`
-system preference value) will appear on the 'Holds waiting over X days' tab.
+system preference value or the 'Holds pickup delay' rule in the
+:ref:`circulation and fine rules <defining-circulation-rules-label>`) will
+appear on the 'Holds waiting past their expiration date' tab.
 
 |holdspickupover|
 
