@@ -700,8 +700,9 @@ To add a new notice or slip
 
       .. Warning::
 
-         The formatting in the :ref:`SlipCSS <slipcss-label>` system
-         preference takes priority over the formatting entered here.
+         The formatting in the :ref:`SlipCSS <slipcss-label>` or the
+         :ref:`NoticeCSS <noticecss-label>` system preferences takes priority
+         over the formatting entered here.
 
 -  Each notice offers the same options
 
