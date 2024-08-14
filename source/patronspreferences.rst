@@ -1069,7 +1069,7 @@ SMSSendUsername, SMSSendPassword, EmailSMSSendDriverFromAddress, and SMSSendAddi
 
 Asks: Define a username/login \_\_\_ and a password \_\_\_. Override
 from address with \_\_\_ for emails sent using "Email" send driver. If the
-SMS::Send driver requires more options that just username/login and password,
+SMS::Send driver requires more options than just username/login and password,
 enter them here as YAML key/value pairs: \_\_\_
 
 Description:
