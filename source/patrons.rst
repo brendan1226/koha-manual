@@ -1412,7 +1412,7 @@ Send messages to patrons (send\_messages\_to\_patrons)
 
 .. Admonition:: Version
 
-   This permission, and it's accompanying feature, was added to Koha in version
+   This permission, and its accompanying feature, was added to Koha in version
    24.05.
 
 This permission grants the right to
