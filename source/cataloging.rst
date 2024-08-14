@@ -16,9 +16,10 @@ able to add or remove fields and subfields, so your frameworks must be
 ready before you start cataloging.
 
 You can also use OCLC cataloging services like
-`WorldShare Record Manager <https://www.oclc.org/en/worldshare-record-manager.html>`_ and
-`Connexion <https://www.oclc.org/en/connexion.html>`_ to send records directly in to Koha.
-For more information, see :ref:`OCLC Cataloging Services <oclc-cataloging-services-label>`.
+`WorldShare Record Manager <https://www.oclc.org/en/worldshare-record-manager.html>`_
+and `Connexion <https://www.oclc.org/en/connexion.html>`_ to send records
+directly in to Koha. For more information, see
+:ref:`OCLC Cataloging Services <oclc-cataloging-services-label>`.
 
 .. _bibliographic-records-label:
 

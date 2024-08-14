@@ -203,16 +203,19 @@ Koha can be set to work with the OCLC cataloging services such as
 - `WorldShare Record Manager <https://www.oclc.org/en/worldshare-record-manager.html>`_
 - `Connexion <https://www.oclc.org/en/connexion.html>`_
 
-This allows librarians to use the WorldShare Record Manager web interface or the OCLC Connexion Client desktop software
-as their cataloging tool and send those records to Koha with a single click.
+This allows librarians to use the WorldShare Record Manager web interface or the
+OCLC Connexion Client desktop software as their cataloging tool and send those
+records to Koha with a single click.
 
 .. _setting-up-oclc-service-on-koha-label:
 
 Setting up the OCLC Connexion Daemon
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-First, you will need to set up the :ref:`OCLC Connexion Daemon <cron-connexion-import-daemon-label>` on your server.
-If you have a system administrator you will want to consult with them on this process.
+First, you will need to set up the
+:ref:`OCLC Connexion Daemon <cron-connexion-import-daemon-label>` on your
+server. If you have a system administrator you will want to consult with them on
+this process.
 
 1. Find the script on your server and view its documentation.
 
@@ -220,9 +223,11 @@ If you have a system administrator you will want to consult with them on this pr
    
         /usr/share/koha/bin/connexion_import_daemon.pl --help
 
-2. Create a configuration file. You could put this anywhere that is visible to the account that will be running the
-   service, e.g., ``/etc/koha/sites/my_instance/oclc_connexion.conf``. The output of the help command provides the
-   details about what this file should contain. Here is an example:
+2. Create a configuration file. You could put this anywhere that is readable by
+   the user that will be running the service, e.g.,
+   ``/etc/koha/sites/my_instance/oclc_connexion.conf``. The output of the help
+   command provides the details about what this file should contain. Here is an
+   example:
    
    ::
    
@@ -236,8 +241,8 @@ If you have a system administrator you will want to consult with them on this pr
        connexion_password: oclc_connexion_user_password
        import_mode: direct
 
-3. Since the configuration file contains passwords, make sure that it's only readable by the user running the script,
-   and nobody else.
+3. Since the configuration file contains passwords, make sure that it's only
+   readable by the user running the script, and nobody else.
    
    .. code-block:: shell
    
@@ -251,7 +256,8 @@ If you have a system administrator you will want to consult with them on this pr
      
          /usr/share/koha/bin/connexion_import_daemon.pl --config /etc/koha/sites/my_instance/oclc_connexion.conf
 
-   - Or you can set up a ``systemd`` unit to keep the script running even when it crashes or the server reboots:
+   - Or you can set up a ``systemd`` unit to keep the script running even when
+     it crashes or the server reboots:
 
      1. Create a file at ``/etc/systemd/system/koha-oclc-connexion.service``:
      
@@ -297,30 +303,36 @@ Setting up WorldShare Record Manager
 
    .. Note::
       
-      Since these are *User* Preferences, they must be configured for each user who will be using the service.
+      Since these are *User* Preferences, they must be configured for each user
+      who will be using the service.
    
    |worldshare_user_preferences.png|
    
 5. Go to "Exporting – Bibliographic Records".
    
-   The official documentation from OCLC for all settings under this heading is found at
+   The official documentation from OCLC for all settings under this heading is
+   found at
    https://help.oclc.org/Metadata_Services/WorldShare_Record_Manager/Record_Manager_user_preferences/Exporting_Bibliographic_records#Set_preferences_for_TCP.2FIP_export .
    
 6. Go to the "General" tab.
    
    |worldshare_user_preferences_export_biblio_format_utf8.png|
    
-   1. Set the "Format" to "MARC 21 with UTF-8 Unicode", since Koha always uses UTF-8.
+   1. Set the "Format" to "MARC 21 with UTF-8 Unicode", since Koha always uses
+      UTF-8.
    2. Click "Save".
 7. Go to the "TCP/IP" tab.
    
    |worldshare_user_preferences_export_biblio_tcp_ip.png|
    
-   1. Enter the host name or IP address at which the OCLC connexion daemon service
-      (configured :ref:`above <setting-up-oclc-service-on-koha-label>`) can be reached.
-   2. Set the Authentication to "Login ID" and enter the ``connexion_user`` and ``connexion_password`` from the
-      configuration file (created :ref:`above <setting-up-oclc-service-on-koha-label>`).
-   3. Optionally set the connection delay, connection attempts, and other settings.
+   1. Enter the host name or IP address at which the OCLC connexion daemon
+      service (configured :ref:`above <setting-up-oclc-service-on-koha-label>`)
+      can be reached.
+   2. Set the Authentication to "Login ID" and enter the ``connexion_user`` and
+      ``connexion_password`` from the configuration file (created
+      :ref:`above <setting-up-oclc-service-on-koha-label>`).
+   3. Optionally set the connection delay, connection attempts, and other
+      settings.
    4. Click "Save".
 
 Using WorldShare Record Manager
@@ -339,15 +351,18 @@ Sending a single record from the WorldShare Record Manager to Koha
    |worldshare_search.png|
    
 5. Click on the title of a record to open it.
-6. Click on the "Record" dropdown menu, then "Send to", then "Local System (via TCP/IP)"
+6. Click on the "Record" dropdown menu, then "Send to", then "Local System (via
+   TCP/IP)"
    
    |worldshare_record_menu_export.png|
    
-7. After a while, depending on your "connection delay" settings, you should see the record in Koha.
+7. After a while, depending on your "connection delay" settings, you should see
+   the record in Koha.
    
-   - If you used ``import_mode: direct`` in your configuration file, the record will be available in the catalog.
-   - If you used ``import_mode: staged`` in your configuration file, the record will be
-     :ref:`staged for import <stage-marc-records-for-import-label>`.
+   - If you used ``import_mode: direct`` in your configuration file, the record
+     will be available in the catalog.
+   - If you used ``import_mode: staged`` in your configuration file, the record
+     will be :ref:`staged for import <stage-marc-records-for-import-label>`.
 
 Sending multiple records from the WorldShare Record Manager to Koha
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -365,15 +380,18 @@ Sending multiple records from the WorldShare Record Manager to Koha
 7. Repeat from step 4 as needed.
 8. Click on "Export Lists" in the sidebar.
 9. Click on the name of a list to open it.
-10. Click on the "Export" dropdown menu, then "Send to local system (via TCP/OP)".
+10. Click on the "Export" dropdown menu, then "Send to local system (via
+    TCP/IP)".
    
    |worldshare_export_list.png|
    
-11. After a while, depending on your "connection delay" settings, you should see the record in Koha.
+11. After a while, depending on your "connection delay" settings, you should see
+    the record in Koha.
    
-   - If you used ``import_mode: direct`` in your configuration file, the record will be available in the catalog.
-   - If you used ``import_mode: staged`` in your configuration file, the record will be
-     :ref:`staged for import <stage-marc-records-for-import-label>`.
+   - If you used ``import_mode: direct`` in your configuration file, the record
+     will be available in the catalog.
+   - If you used ``import_mode: staged`` in your configuration file, the record
+     will be :ref:`staged for import <stage-marc-records-for-import-label>`.
 
 OCLC Connexion Client desktop software
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

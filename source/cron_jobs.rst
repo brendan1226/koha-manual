@@ -2573,8 +2573,8 @@ responsive to changes, compared to the
 Other daemons
 ~~~~~~~~~~~~~
 
-These are not started automatically by Koha.
-You could run them manually, or create your own systemd unit to keep them running.
+These are not started automatically by Koha. You could run them manually, or
+create your own systemd unit to keep them running.
 
 .. _cron-connexion-import-daemon-label:
 
@@ -2586,7 +2586,9 @@ Script path: ``misc/bin/connexion_import_daemon.pl``
 Does: Listens for requests from OCLC Connexion clients and is compliant with the
 OCLC Gateway specification.
 
-See :ref:`Setting up the OCLC Connexion Daemon <setting-up-oclc-service-on-koha-label>` for more details.
+See
+:ref:`Setting up the OCLC Connexion Daemon <setting-up-oclc-service-on-koha-label>`
+for more details.
 
 Deprecated scripts
 --------------------
