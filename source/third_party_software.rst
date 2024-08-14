@@ -287,17 +287,17 @@ WorldShare Record Manager
 
 .. _setting-up-worldshare-record-manager-label:
 
-Setting up
-^^^^^^^^^^
+Setting up WorldShare Record Manager
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 1. Log in to your WorldShare account.
 2. Go to the "Metadata" tab.
 3. Select "Record Manager" in the sidebar.
 4. Select "User Preferences" in the sidebar.
 
-       **Note**
-       
-       Since these are *User* Preferences, they must be configured for each user who will be using the service.
+   .. Note::
+      
+      Since these are *User* Preferences, they must be configured for each user who will be using the service.
    
    |worldshare_user_preferences.png|
    
@@ -323,8 +323,8 @@ Setting up
    3. Optionally set the connection delay, connection attempts, and other settings.
    4. Click "Save".
 
-Using
-^^^^^
+Using WorldShare Record Manager
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. _sending-record-from-worldshare-to-koha-label:
 
@@ -380,8 +380,8 @@ OCLC Connexion Client desktop software
 
 .. _setting-up-the-oclc-desktop-client-label:
 
-Setting up
-^^^^^^^^^^
+Setting up the OCLC Connexion Client desktop software
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
     **Note**
 
@@ -436,8 +436,8 @@ browser to jump straight to the record.
 
 .. _using-the-oclc-connexion-desktop-software-label:
 
-Using
-^^^^^
+Using the OCLC Connexion Client desktop software
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Records can be exported from Connexion either in a batch or one by one.
 

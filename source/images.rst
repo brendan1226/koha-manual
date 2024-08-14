@@ -3575,24 +3575,22 @@
 
 .. APPENDICES
 
-.. third_party_software
-
-.. third_party_software/oclc
+.. THIRD PARTY SOFTWARE
 
 .. |worldshare_user_preferences.png| image:: images/third_party_software/oclc/worldshare_user_preferences.png
-        :alt: Screenshot of "User Preferences" on the WorldShare web interface.
+        :alt: Screenshot of 'User Preferences' in the WorldShare web interface.
 
 .. |worldshare_user_preferences_export_biblio_format_utf8.png| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_format_utf8.png
-        :alt: Screenshot of setting the "Format" to "UTF-8" under the "General" export preferences.
+        :alt: Screenshot of setting the 'Format' to 'UTF-8' under the 'General' export preferences in the WorldShare web interface.
 
 .. |worldshare_user_preferences_export_biblio_tcp_ip.png| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_tcp_ip.png
-        :alt: Screenshot of setting the "TCP/IP" export preferences.
+        :alt: Screenshot of setting the 'TCP/IP' export preferences in the WorldShare web interface.
 
 .. |worldshare_search.png| image:: images/third_party_software/oclc/worldshare_search.png
         :alt: Screenshot of search results in the WorldShare web interface.
 
 .. |worldshare_export_list.png| image:: images/third_party_software/oclc/worldshare_export_list.png
-        :alt: Screenshot of the "Export lists" page in the WorldShare web interface.
+        :alt: Screenshot of the 'Export lists' page in the WorldShare web interface.
 
 .. MISC
 
