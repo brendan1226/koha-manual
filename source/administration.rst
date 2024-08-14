@@ -3589,7 +3589,7 @@ See also the :ref:`tool plugins <tool-plugins-label>` and
 
 -  *Get there:* More > Administration > Plugins
 
-If there are any administrative-type plugins installed, they will appear under
+If there are any administrative plugins installed, they will appear under
 this section.
 
 .. Note::
