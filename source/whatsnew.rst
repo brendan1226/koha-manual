@@ -119,9 +119,9 @@ available when using the 'English 1-Page' option in the
 
 The new :ref:`EmailFieldSelection <emailfieldselection-label>` system
 preference, in conjunction with a new 'selected addresses' option in the
-:ref:`EmailFieldPrimary <emailfieldprimary-label>`, can be used to send email
-notices to multiple email addresses. For example, a library could choose to
-send notices to a patron's home and work email addresses.
+:ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference, can be
+used to send email notices to multiple email addresses. For example, a library
+could choose to send notices to a patron's home and work email addresses.
 
 **ESPreventAutoTruncate**
 
