@@ -3275,6 +3275,35 @@ Description:
 -  This system preference determines the default value for the
    :ref:`hold ratios report <hold-ratios-label>`.
 
+.. _holdsqueueprioritizebranch-label:
+
+HoldsQueuePrioritizeBranch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: The holds queue should prioritize filling a hold by matching the patron's
+home library with an item having a matching \_\_\_.
+
+Values:
+
+-  holding library (holdingbranch)
+
+-  home library (homebranch)
+
+Default: home library (homebranch)
+
+Description:
+
+-  For an item currently away at a library that matches the pickup location of
+   holds placed on the 'next available item', this system preference determines
+   whether priority within the holds queue should be given to patrons from the
+   item's holding library or to patrons from the item's home library.
+
+-  This preference may be of special interest to library services that float
+   items (who have set the Return policy in the :ref:`Default holds policy by item type <item-hold-policies-label>`
+   to either 'Item floats' or 'Item floats by library group'). These services
+   will likely have many items whose holding library does not match the home
+   library.
+
 .. _holdssplitqueue-label:
 
 HoldsSplitQueue
