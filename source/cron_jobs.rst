@@ -1968,199 +1968,323 @@ Clean up database
 
 Script path: misc/cronjobs/cleanup\_database.pl
 
-Does: truncates the sessions table, cleans out old zebraqueue entries,
-action logs and staged MARC files.
+Does: truncates Koha database tables, cleaning out old entries and files. See the
+`Koha database schema <https://schema.koha-community.org/>`_ for details of each
+of the tables mentioned in the script parameters.
 
-See http://schema.koha-community.org/ for the Koha database schema.
+Frequency suggestion: nightly
 
-    **PARAMETERS**
-    -  --del-exp-selfreg
+   **PARAMETERS**
 
-       -  Delete expired self registration accounts (accounts that haven't been 
-          upgraded from the 'temporary' category) from the borrowers table.
+      -  :code:`-h` or :code:`--help`
+
+         -  Prints a brief help message and exits, ignoring all other options.
+      
+      -  :code:`-v` or :code:`--verbose`
        
-       -  The number of days for expiry is set in the 
-          :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system 
-          preference.
+         -  Verbose mode.
+      
+      -  :code:`--confirm`
 
-       -  The temporary patron category is set in the 
-          :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` system preference.
+         -  Confirm flag: add this option after your other parameters. The script will only
+         print a usage statement otherwise.
+      
+      -  :code:`--cards`
 
-    -  --del-unv-selfreg DAYS 
+         -  Followed by a number of days.
 
-       -  Delete all unverified self registrations in borrower_modifications 
-          older than DAYS.
-
-    -  --deleted-catalog DAYS
+         -  To purge from the creator_batches table any patron card creator batches added before
+         the number of days specified.
+      
+      -  :code:`--del-exp-selfreg`
+         
+         -  To delete expired self registration accounts (accounts that haven't been 
+         upgraded from the 'temporary' category) from the borrowers table.
        
-       -  Purge bibliographic records deleted more than DAYS days ago from tables 
-          deletedbiblio, deletedbiblio_metadata, deletedbiblioitems and deleteditems.
+         -  The number of days for expiry is set in the 
+         :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system 
+         preference.
 
-    -  --deleted-patrons DAYS
+         -  The temporary patron category is set in the 
+         :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` system preference.
+
+      -  :code:`--del-unv-selfreg` 
+
+         -  Followed by a number of days.
+         
+         -  To delete all unverified self registrations in borrower_modifications 
+         older than the number of days specified.
+
+      -  :code:`--deleted-catalog`
        
-       -  Purge patrons deleted more than DAYS days ago from the deletedborrowers 
-          table.
+         -  Followed by a number of days.
 
-    -  --fees DAYS
+         -  To purge from tables deletedbiblio, deletedbiblio_metadata, deletedbiblioitems and
+         deleteditems any bibliographic records deleted before the number of days specified.
+
+      -  :code:`--deleted-patrons`
        
-       -  Purge entries in the accountlines table older than DAYS days, where the 
-          amountoutstanding is 0 or NULL.
+         -  Followed by a number of days.
+         
+         -  To purge from the deletedborrowers table any patrons deleted before the number of
+         days specified.
 
-       -  In the case of --fees, DAYS must be greater than or equal to 1.
+      -  :code:`--edifact-messages`
 
-    -  -h|--help
+         -  Followed by a number of days.
+         
+         -  To purge from the edifact_messages table any EDIFACT messages older than the number of
+         days specified. Messages with the status 'new' are exempt and will not be deleted.
 
-       -  Get help message
+         -  Defaults to 365 days if no number specified.
 
-    -  --import DAYS
+      -  :code:`--fees`
        
-       -  Purge entries from import tables older than DAYS days.
+         -  Followed by a number of days.
+         
+         -  To purge entries in the accountlines table older than the number of days specified,
+         where the amountoutstanding is 0 or NULL.
+
+         -  For this parameter, the number of days specified must be greater than or equal to 1.
+
+      -  :code:`import`
        
-       -  This includes import_batches, import_biblios, import_items, 
-          import_record_matches and import_records. 
+         -  Followed by a number of days.
+         
+         -  To purge from the import_batches, import_biblios, import_items, import_record_matches
+         and import_records tables any entries older than the number of days specified.
        
-       -  In import_batches, the batches that are the result of Z39.50 searches 
-          are removed with the --z3950 parameter.
+         -  In import_batches, the batches that are the result of Z39.50 searches 
+         are removed with the :code:`--z3950` parameter (see further down).
        
-       -  Defaults to 60 days if no days specified.
+         -  Defaults to 60 days if no number specified.
 
-    -  --list-invites  DAYS
+      -  :code:`--jobs-days`
        
-       -  Purge (unaccepted) list share invites from the virtualshelfshares table 
-          older than DAYS days
+         -  Followed by a number of days.
+
+         -  To purge all completed background jobs older than the number of days specified.
+         
+         -  Defaults to 1 day if no number specified.
+
+      -  :code:`--jobs-type`
+
+         -  Followed by a job type.
+
+         -  To specify what type(s) of background jobs will be purged according to
+         :code:`--jobs-days`.
+         
+         -  Using :code:`--jobs-type all` will purge all types.
+
+         -  This parameter is repeatable.
+
+         -  Defaults to the update_elastic_index type if omitted.
+      
+      -  :code:`--labels`
+
+         -  Followed by a number of days.
+
+         -  To purge from the creator_batches table any item label batches added before
+         the number of days specified.
+      
+      -  :code:`--list-invites`
        
-       -  If this parameter is passed without a value, the value in the
-          :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
-          system preference is used.
-
-       -  Defaults to 14 days if no days specified and
-          :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
-          is empty.
-
-    -  --logs DAYS
+         -  Followed by a number of days.
+         
+         -  To purge (unaccepted) list share invites from the virtualshelfshares table 
+         older than the number of days specified.
        
-       -  Purge entries from the action\_logs table older than DAYS days.
+         -  Defaults to 14 days if no number specified.
 
-       -  Defaults to 180 days if no number of days specified.
-
-    -  --log-modules
-
-       -  Specify which action\_log modules to purge.
-
-       -  This option is repeatable.
-
-       -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
-          for the module names
-
-    -  --preserve-logs
-
-       -  Specify which action\_log modules to exclude.
-
-       -  This option is repeatable.
-
-       -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
-          for the module names
-
-    -  -m|--mail DAYS
+      -  :code:`--logs`
        
-       -  Purge entries from the message_queue table that are older than DAYS days.
-       
-       -  Defaults to 30 days if no days specified.
+         -  Followed by a number of days.
+         
+         -  To purge entries from the action\_logs table older than the number of days specified.
 
-    -  --merged
-       
-       -  Purge completed entries from the need_merge_authorities table.
+         -  Defaults to 180 days if no number specified.
 
-    -  --oauth-tokens
-       
-       -  Delete expired OAuth2 tokens
+      -  :code:`--log-module`
 
-    -  --old-issues DAYS
-       
-       -  Purge checkouts returned more than DAYS days ago from the old_issues 
-          table.
+         -  Specify which action\_log modules to purge.
 
-    -  --old-reserves DAYS
-       
-       -  Purge holds more than DAYS old from the old_reserves table.
+         -  This option is repeatable.
 
-    -  --restrictions DAYS
-       
-       -  Purge :ref:`patrons restrictions <patron-restrictions-label>` from the
-          borrower_debarments table expired since more than DAYS days.
-       
-       -  Defaults to 30 days if no days specified.
+         -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
+         for the module names.
 
-    -  --return-claims
+      -  :code:`--preserve-log`
 
-       -  Purge all :ref:`resolved return claims <resolve-return-claim-label>`
-          older than the number of days specified in the system preference
-          :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>`.
+         -  Specify which action\_log modules to exclude.
 
-    -  --all-restrictions
-       
-       -  Purge all expired patrons restrictions from the borrower_debarments table.
+         -  This option is repeatable.
 
-    -  --searchhistory DAYS
-       
-       -  Purge entries from the search_history table older than DAYS days.
-       
-       -  Defaults to 30 days if no days specified
+         -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
+         for the module names.
 
-    -  --sessions
+      -  :code:`-m` or :code:`--mail`
        
-       -  Purge the sessions table.
+         -  Followed by a number of days.
+         
+         -  To purge entries from the message_queue table that are older than the number of days
+         specified.
        
-       -  If you use this while users are logged into Koha, they will have to 
-          reconnect.
+         -  Defaults to 30 days if no number specified.
 
-    -  --sessdays DAYS
+      -  :code:`--merged`
        
-       -  Purge only sessions older than DAYS days.
+         -  To purge completed entries from the need_merge_authorities table.
 
-    -  --statistics DAYS
-       
-       -  Purge entries from the statistics tables that are more than DAYS days 
-          old.
+      -  :code:`--messages`
 
-    -  --temp-uploads
+         -  Followed by a number of days.
+         
+         -  To purge from the messages table any entries older than the number of days
+         specified.
        
-       -  Delete temporary uploads from the uploaded_files table older than the 
-          number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
-          system preference.
+         -  Defaults to 365 days if no number specified.
 
-    -  --temp-uploads-days DAYS
+      -  :code:`--oauth-tokens`
        
-       -  Override the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` system preference value.
+         -  To delete expired OAuth2 tokens.
 
-    -  --transfers DAYS
+      -  :code:`--old-issues`
        
-       -  Purge transfers completed more than DAYS days ago from the 
-          branchtransfers table.
+         -  Followed by a number of days.
+         
+         -  To purge from the old_issues table any checkouts of items returned before the number
+         of days specified.
 
-    -  --unique-holidays DAYS
+      -  :code:`--old-reserves`
        
-       -  Delete all unique holidays from the special_holidays table older than DAYS
+         -  Followed by a number of days.
+         
+         -  To purge from the old_reserves table any holds older than the specified number of days.
 
-    -  --uploads-missing FLAG 
-       
-       -  Delete upload records for missing files when FLAG is true, count them otherwise
+      -  :code:`--pseudo-transactions`
 
-    -  -v|--verbose
-       
-       -  verbose mode
+         -  To purge entries from the pseudonymized_transactions and pseudonymized_borrower_attributes
+         tables.
 
-    -  --zebraqueue DAYS
-       
-       -  Purge completed zebraqueue entries older than DAYS days.
-       
-       -  Defaults to 30 days if no days specified.
+         - This parameter can be used in several ways:
 
-    -  --z3950
+            -  with a number of days. E.g., using :code:`--pseudo-transactions 750` will remove
+            entries older than 750 days.
+
+            - with the :code:`--pseudo-transactions-from` and / or the :code:`--pseudo-transactions-to`
+            parameter followed by a date in the YYYY-MM-DD format. E.g. using
+            :code:`--pseudo-transactions-from 2023-01-01 --pseudo-transactions-to 2023-12-31`
+            will remove entries dated from 1 January 2023 to 31 December 2023.
+
+      -  :code:`--reports`
+
+         -  Followed by a number of days.
+         
+         -  To purge from the saved_reports table any data saved before the number of days specified.
+         It concerns the data created by running :ref:`runreport.pl <cron-runreport-label>` with the
+         :code:`--store-results` option.
+      
+      -  :code:`--restrictions`
        
-       -  Purge records from import tables that are the result of Z39.50 searches.
+         -  Followed by a number of days.
+         
+         -  To purge from the borrower_debarments table any
+         :ref:`patrons restrictions <patron-restrictions-label>` expired for longer than the
+         specified number of days.
        
-       -  To purge all other import information, see the --import parameter above.
+         -  Defaults to 30 days if no days specified.
+
+      -  :code:`--all-restrictions`
+      
+         -  To purge all expired patrons restrictions from the borrower_debarments table.
+
+      -  :code:`--return-claims`
+
+         -  To purge all :ref:`resolved return claims <resolve-return-claim-label>`
+         older than the number of days specified in the system preference
+         :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>`.
+
+      -  :code:`--searchhistory`
+       
+         -  Followed by a number of days.
+         
+         -  To purge entries from the search_history table older than the number of days specified.
+      
+         -  Defaults to 30 days if no number specified.
+
+      -  :code:`--sessions`
+       
+         -  To purge the sessions table.
+       
+         -  If you use this while users are logged into Koha, they will have to 
+         login again.
+
+      -  :code:`--sessdays`
+       
+         -  Followed by a number of days.
+         
+         -  To purge only sessions older than the specified number of days.
+
+      -  :code:`--statistics`
+       
+         -  Followed by a number of days.
+         
+         -  To purge entries from the statistics tables that are older than the specified number of
+         days.
+
+         .. Note::
+
+            The statistics table is often used in reports. Make sure you are aware of the
+            consequences before using this parameter.
+
+      -  :code:`--temp-uploads`
+       
+         -  To delete temporary uploads from the uploaded_files table older than the 
+         number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
+         system preference.
+
+      -  :code:`--temp-uploads-days`
+       
+         -  Followed by a number of days.
+         
+         -  To override the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>`
+         system preference value.
+
+      -  :code:`--transfers`
+       
+         -  Followed by a number of days.
+
+         -  To purge from the branchtransfers table any transfers completed before the number
+         of days specified .
+
+      -  :code:`--unique-holidays`
+       
+         -  Followed by a number of days.
+         
+         -  To delete from the special_holidays table any unique holidays older than the number of
+         days specified.
+
+      -  :code:`--uploads-missing` 
+       
+         -  Followed by a flag.
+         
+         -  To delete upload records for missing files when the specified flag is true;
+         and count them otherwise.
+
+      -  :code:`--zebraqueue`
+       
+         -  Followed by a number of days.
+         
+         -  To purge completed zebraqueue entries older than the number of days specified.
+       
+         -  Defaults to 30 days if no number specified.
+
+      -  :code:`--z3950`
+       
+         -  To purge records from import tables that are the result of Z39.50 searches.
+       
+         -  If you are looking to purge all other import information, see the :code:`--import`
+         parameter above.
 
 .. _cron-share-usage-stats-label:
 
