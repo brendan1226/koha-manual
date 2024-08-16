@@ -2286,6 +2286,47 @@ Frequency suggestion: nightly
          -  If you are looking to purge all other import information, see the :code:`--import`
          parameter above.
 
+   **USAGE EXAMPLE**
+
+   .. code-block::
+
+      cleanup_database.pl --sessdays 7 --zebraqueue --list-invites --temp-uploads --mail 375
+      --import 375 --logs 200 --searchhistory 60 --del-exp-selfreg --statistics 731
+      --pseudo-transactions 1827 --deleted-patrons 1 --restrictions 90 --unique-holidays 180 --confirm
+
+   This script will:
+
+      -  delete OPAC sessions for users who last accessed the site over 7 days ago;
+
+      -  keep the record of zebra reindexes to 30 days;
+   
+      -  expire invitations to view a list shared over 14 days ago;
+
+      -  clear the temporary uploads according to the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
+   system preference;
+   
+      -  remove the record of notices sent to patrons when those notices were sent over 375 days ago;
+
+      -  delete files uploaded for batch import after 375 days (though the bibliographic and item records
+         imported as part of the process will remain);
+
+      -  clear the logs from any actions performed over 200 days ago;
+
+      -  remove both patron and staff search history older than 60 days;
+
+      -  delete patron self-registration requests according to the :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>`
+         system preference.
+
+      -  delete transactions stored in the statistics table when they are over 731 days old;
+
+      -  clear the pseudonymized transactions data that's older than 5 years;
+
+      -  fully delete patrons the day following their manual deletion in the Koha staff interface;
+
+      -  clear the record of patrons' expired restrictions when that restriction has been lifted for over 90 days;
+
+      -  remove closed days older than 180 days from the calendar.
+
 .. _cron-share-usage-stats-label:
 
 Share usage stats
