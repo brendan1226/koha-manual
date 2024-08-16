@@ -1486,7 +1486,7 @@
         :alt: New stage form
 
 .. |sr_summary| image:: images/cataloging/stockrotation/sr_summary.png
-        :alt: The rota table
+        :alt: Stock rotation page. Below the 'New rota' button, a table shows existing rotas. For each rota is displayed the rota name, whether it is cyclical, whether it is active, a description, the number of items in it. There are also action buttons to edit, manage, activate / deactivate or delete each rota. 
 
 .. |stagediff| image:: images/cataloging/marcimport/stagediff.png
         :alt: A comparison of matching records
