@@ -2384,11 +2384,16 @@ EDIFACT messages
 A log of all messages sent and received via EDIFACT can be found under
 EDIFACT messages.
 
-|edifactmsg|
-
 .. Note::
 
    Staff members must have the
    :ref:`edi\_manage permission <permission-edi-manage-label>` (or the
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to view sent EDIFACT messages.
+
+|edifactmsg|
+
+.. Note::
+
+   Old EDIFACT messages can be deleted with the :ref:`clean up database script <cron-clean-up-database-label>`
+   using the :code:`--edifact-messages` parameter.
