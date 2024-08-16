@@ -2782,7 +2782,7 @@ Stock rotation
 Stock rotation helps to spread resources more fairly among library branches
 and allows patrons to see a wider range of titles.
 
-Items are popular whilst they are new at a particular branch. However, their
+Items are popular while they are new at a particular branch. However, their
 use often tails off over time. This tool empowers librarians to automate the
 movement of items on to another branch before usage declines and thereby
 extend the items' useful life.
