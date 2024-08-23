@@ -3298,11 +3298,20 @@ Description:
    whether priority within the holds queue should be given to patrons from the
    item's holding library or to patrons from the item's home library.
 
+-  Setting this preference to 'holding library (holdingbranch)' will help minimize
+   the number of items transferred between libraries.
+
 -  This preference may be of special interest to library services that float
    items (who have set the Return policy in the :ref:`Default holds policy by item type <item-hold-policies-label>`
    to either 'Item floats' or 'Item floats by library group'). These services
    will likely have many items whose holding library does not match the home
    library.
+
+-  This preference can be used either on its own or in conjunction with the
+   :ref:`LocalHoldsPriority, LocalHoldsPriorityPatronControl and LocalHoldsPriorityItemControl <localholdspriority-preferences-label>`
+   preferences. After checking LocalHoldsPriority, Koha will look at
+   HoldsQueuePrioritizeBranch to decide how to fill the waiting holds. Using
+   HoldsQueuePrioritizeBranch means Koha will not skip any waiting patrons. 
 
 .. _holdssplitqueue-label:
 
@@ -3386,6 +3395,13 @@ Description:
 -  This feature will allow libraries to specify that, when an item is
    returned, a local hold may be given priority for fulfillment even
    though it is of lower priority in the list of unfilled holds.
+
+-  It means that when LocalHoldsPriority is set to 'Give', matching patrons will
+   potentially jump the queue and be given priority for the item over other
+   patrons whose holds were placed earlier.
+
+-  Prioritization in the holds queue can also be refined using the :ref:`HoldsQueuePrioritizeBranch <holdsqueueprioritizebranch-label>`
+   system preference.
 
 .. _maxreserves-label:
 
