@@ -681,6 +681,36 @@ To add a new notice or slip
          messages short and avoid adding variables that could be very long
          (such as the list of items due, for example).
 
+   -  The 'Format' tab is used to add formatting to the print notice.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 24.05.
+
+      -  Click the links under 'Insert selectors to apply styles to' to
+         automatically insert all the relevant selectors for either the
+         headings, the tables, or all the text.
+
+         .. Tip::
+
+            Use the links to insert the selectors and then remove the
+            unnecessary ones if needed. For example, if you want to apply
+            styling to the first level headings, click 'Headings' and then
+            remove everything except :code:`#slip h1` and :code:`#receipt h1`.
+
+      -  Remove the text :code:`// insert CSS here` in the 'Style (CSS)' field
+         and replace it with the formatting required.
+
+      -  If this formatting is applicable to all print notices, check the
+         'Apply format settings to all notices' box. This will overwrite the
+         styling in other notices, if any.
+
+      .. Warning::
+
+         The formatting in the :ref:`SlipCSS <slipcss-label>` or the
+         :ref:`NoticeCSS <noticecss-label>` system preferences takes priority
+         over the formatting entered here.
+
 -  Each notice offers the same options
 
    -  HTML message: if you plan on writing the notice or slip in HTML check the

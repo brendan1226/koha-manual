@@ -3575,10 +3575,29 @@ This section is used to manage all types of plugins.
    Before using plugins, make sure that
    :ref:`they are enabled in the configuration file <setup-plugin-system-label>`.
 
+.. Note::
+
+   Only staff with the
+   :ref:`manage permission <permission-manage-label>`, the
+   :ref:`configure permission <permission-configure-label>`, or the
+   :ref:`admin permission <permission-admin-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will see this section.
+
 See also the :ref:`tool plugins <tool-plugins-label>` and
 :ref:`report plugins <report-plugins-label>` sections.
 
 -  *Get there:* More > Administration > Plugins
+
+If there are any administrative plugins installed, they will appear under
+this section.
+
+.. Note::
+
+   Only staff with the
+   :ref:`admin permission <permission-admin-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to use administrative plugins.
 
 .. _manage-plugins-label:
 

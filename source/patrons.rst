@@ -2612,10 +2612,11 @@ permissions.
 
 .. _permission-admin-label:
 
-.. Use administrative plugins (admin)
-.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+Use administrative plugins (admin)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-.. To fill when documenting bug 36206
+This permission gives the ability to use
+:ref:`administrative plugins <plugin-administration-label>`.
 
 .. _permission-configure-label:
 
