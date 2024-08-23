@@ -802,6 +802,8 @@ Values:
 
 -  secondary email
 
+-  selected addresses
+
 -  first valid email address
 
 Description:
@@ -815,6 +817,46 @@ Description:
    :ref:`welcome messages <autoemailnewuser-label>`),
    :ref:`overdue notices <overdue-notice/status-triggers-label>`, and
    :ref:`advance notices <enhancedmessagingpreferences-label>`, among others.
+
+.. Warning::
+
+   The option 'selected addresses' requires that at least one option be
+   selected in the :ref:`EmailFieldSelection <emailfieldselection-label>`.
+
+.. _emailfieldselection-label:
+
+EmailFieldSelection
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: When EmailFieldPrimary is set to 'selected addresses', send email to all
+valid email addresses in the selected fields:
+
+Default: (none)
+
+Values (multi-select):
+
+-  [Select all]
+
+-  alternate email
+
+-  primary email
+
+-  secondary email
+
+Description:
+
+-  This system preference allows sending notices to multiple email addresses at
+   once, rather than having to choose one field.
+
+.. Important::
+
+   This system preference is only used if the
+   :ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference is set
+   to 'selected addresses'.
 
 .. _enhancedmessagingpreferences-label:
 
@@ -1055,11 +1097,22 @@ Description:
 
 .. _smssenduserdetails-label:
 
-SMSSendUsername, SMSSendPassword, and EmailSMSSendDriverFromAddress
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SMSSendUsername, SMSSendPassword, EmailSMSSendDriverFromAddress, and SMSSendAdditionalOptions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   The SMSSendAdditionalOptions system preference was added to Koha in version
+   24.05.
+
+   In prior versions, it is necessary to have any additional parameters in a
+   YAML file named after the SMS::Send driver, and the path to that file
+   must be specified in the koha-conf.xml file.
 
 Asks: Define a username/login \_\_\_ and a password \_\_\_. Override
-from address with \_\_\_ for emails sent using "Email" send driver.
+from address with \_\_\_ for emails sent using "Email" send driver. If the
+SMS::Send driver requires more options than just username/login and password,
+enter them here as YAML key/value pairs: \_\_\_
 
 Description:
 
@@ -1067,6 +1120,9 @@ Description:
    and these can be entered here. Additionally, one specific email address
    may be required as sender (from address) for all emails sent by the
    Email SMS send driver.
+
+-  If an SMS::Send driver requires additional parameters, those parameters can
+   be specified in the SMSSendAdditionalOptions in YAML format.
 
 .. _talkingtechitivaphonenotification-label:
 

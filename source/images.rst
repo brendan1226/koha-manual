@@ -544,13 +544,13 @@
 .. PLUGINS
 
 .. |pluginclasses| image:: images/admin/plugins/pluginclasses.png
-        :alt: The 'View plugins by class' button is pressed, the options are: view all plugins, view report plugins, view tool plugins, view MARC conversion plugins, view online payment plugins, view bibliographic record enhancement plugins for the staff interface, view ILL availability plugins
+        :alt: The 'View plugins by class' button is pressed, the options are: view all plugins, view report plugins, view tool plugins, view MARC conversion plugins, view online payment plugins, view bibliographic record enhancement plugins for the staff interface, view ILL availability plugins, and view ILL backend plugins
 
 .. |plugins| image:: images/admin/plugins/plugins.png
         :alt: Plugins administration page showing a table of all currently installed plugins
 
 .. |pluginsactions| image:: images/admin/plugins/pluginsactions.png
-        :alt: Plugins administration page, the Actions button is pressed, the options are: run tool, configure, uninstall, enable
+        :alt: Plugins administration page, the Actions button is pressed, the options are: run report, run tool, run admin tool, configure, uninstall, enable
 
 .. |pluginsearch| image:: images/admin/plugins/pluginsearch.png
         :alt: Search results of plugins in external repositories
@@ -2866,6 +2866,9 @@
 .. |patronedit| image:: images/patrons/patronedit.png
         :alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
 
+.. |patronemailmessage| image:: images/patrons/patronemailmessage.png
+        :alt: Pop-up modal for 'Add message' with the option 'Add a message for Email - email addresses of patron' chosen
+
 .. |patronfieldsearch| image:: images/patrons/patronfieldsearch.png
         :alt: Dropdown menu of possible search fields shown in the more options menu of a patron search with the value "Standard" selected
 
@@ -3477,6 +3480,9 @@
 .. |newemail| image:: images/tools/notices/newemail.png
         :alt: Form to create a new notice, the Email section is expanded
 
+.. |newformat| image:: images/tools/notices/newformat.png
+        :alt: Form to create a new notice, the Format section is expanded
+
 .. |newnotice| image:: images/tools/notices/newnotice.png
         :alt: New notice button is pressed and the list of notice types is displayed
 
@@ -3511,7 +3517,7 @@
         :alt: List of comments moderation when no comments
 
 .. |notice_translation| image:: images/tools/notices/notice_translation.png
-        :alt: Form to create a new notice, the email, print and sms sections are inside a tab called "Default", other tabs available are Français (fr-CA) and English (en)
+        :alt: Form to create a new notice, the email, phone, print, sms, and format sections are inside a tab called "Default", other tabs available are Français (fr-CA) and English (en)
 
 .. |notices| image:: images/tools/notices/notices.png
         :alt: List of notices

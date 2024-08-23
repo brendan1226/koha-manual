@@ -1382,8 +1382,14 @@ Add, modify and view patron information (edit\_borrowers)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This permission gives access to the :ref:`patrons <patrons-label>` module to
-search for and view patron files, as well as adding new patrons and editing
-existing patron.
+view patron files, as well as adding new patrons and editing existing patrons.
+
+.. Warning::
+
+   Staff members with this permission, but without the
+   :ref:`list\_borrowers permission <permission-list-borrowers-label>` will be
+   able to access patron files directly (from a direct link, for example), but
+   not search for patrons.
 
 .. _permission-list-borrowers-label:
 
@@ -1395,9 +1401,30 @@ search for and view patron files.
 
 .. Warning::
 
-   Staff members with this permissions, but without the
+   Staff members with this permission, but without the
    :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` will be
    able to view patrons, but not add new patrons or edit existing patrons.
+
+.. _permission-send-messages-to-borrowers-label:
+
+Send messages to patrons (send\_messages\_to\_patrons)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Admonition:: Version
+
+   This permission, and its accompanying feature, was added to Koha in version
+   24.05.
+
+This permission grants the right to
+:ref:`send custom emails to patrons <patron-emails-label>`.
+
+.. Note::
+
+   Without this permission, but with the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>`, staff
+   will still be able to add and manage
+   :ref:`internal notes <circulation-messages-label>` and
+   :ref:`OPAC messages <opac-messages-label>`.
 
 .. _permission-view-borrower-infos-from-any-libraries-label:
 
@@ -2585,10 +2612,11 @@ permissions.
 
 .. _permission-admin-label:
 
-.. Use administrative plugins (admin)
-.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+Use administrative plugins (admin)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-.. To fill when documenting bug 36206
+This permission gives the ability to use
+:ref:`administrative plugins <plugin-administration-label>`.
 
 .. _permission-configure-label:
 
@@ -5090,9 +5118,43 @@ To generate the overdue notices , you need to run the
 the notices or the :ref:`gather\_print\_notices.pl cronjob <cron-print-hold-notices-label>` 
 will gather them in a nice file you can print out and send out via regular mail.
 
-..
- .. _patron-emailer-label:
+.. _patron-emails-label:
 
- Custom emails
- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Custom emails
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` and the
+   :ref:`send\_messages\_to\_patrons permission <permission-send-messages-to-borrowers-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to send custom emails to patrons.
+
+Custom emails can be sent to an individual patron.
+
+.. Admonition:: Version
+
+   This feature was added to Koha in version 24.05.
+
+To send a custom email to a patron, click the 'Add message' button.
+
+|patronedit|
+
+Choose 'Email - email addresses of patron' in the 'Add a message for' field.
+If needed, choose a predefined notice in 'Patron notice'.
+
+.. Note::
+
+   Custom patron notices can be created in the
+   :ref:`notices and slips tool <notices-and-slips-label>` with the module
+   'Patrons (custom message)'.
+
+Otherwise, manually enter the email's subject in the 'Subject' field and the
+message in the 'Body' field.
+
+|patronemailmessage|
+
+When you click 'Save', the message will be queued to be sent by the
+:ref:`process\_message\_queue.pl cronjob <cron-message-queue-label>`. It will
+also be visible in the :ref:`Notices tab <notices-label>` of the patron's file.
