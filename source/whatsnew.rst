@@ -83,8 +83,8 @@ after the library's opening hours.
 Formatting printed notices and slips
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In addition to the :ref:`SlipCSS <slipcss-label>` and the
-:ref:`NoticeCSS <noticecss-label>` system preferences, which requires a path to
+In addition to the existing :ref:`SlipCSS <slipcss-label>` and
+:ref:`NoticeCSS <noticecss-label>` system preferences, which require a path to
 a CSS file, printed notices and slips can now be styled individually with CSS
 using the 'Format' tab in the
 :ref:`notices and slips tool <notices-and-slips-label>`.
