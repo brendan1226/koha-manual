@@ -117,8 +117,6 @@ In addition to the existing :ref:`SlipCSS <slipcss-label>` and
 a CSS file, printed notices and slips can now be styled individually with CSS
 using the 'Format' tab in the
 :ref:`notices and slips tool <notices-and-slips-label>`.
->>>>>>> source/whatsnew.rst
->>>>>>> source/whatsnew.rst
 
 .. _whats-new-24-05-html-customization-new-locations-label:
 
@@ -495,6 +493,15 @@ While not a new system preference, the options for
 :ref:`AutoRemoveOverduesRestrictions <autoremoveoverduesrestrictions-label>`
 were expanded to check for other checkouts in the patron's account before
 lifting the restriction.
+
+**CalculateFundValuesIncludingTax**
+
+The new :ref:`CalculateFundValuesIncludingTax <calculatefundvaluesincludingtax-label>`
+system preference will help libraries that claim back tax on purchases.
+By setting the preference to 'Exclude', these libraries can directly input in
+Koha order prices with tax included (as printed by the vendor on their invoice);
+and the library funds will show the amounts excluding tax, which is an accurate
+reflection of the amounts actually available.
 
 **CancelOrdersInClosedBaskets**
 
