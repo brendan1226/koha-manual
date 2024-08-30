@@ -2062,22 +2062,22 @@ system preference.
    
 -  Use the 'Expand all' link to see all your funds and sub-funds.
 
--  'Collapse all' link will show only first level funds.
+-  'Collapse all' will show only first level funds.
 
 -  'Hide inactive budgets' will hide budgets that are not currently active 
-(such as previous years' budgets).
+   (such as previous years' budgets).
 
 -  'Show inactive budgets' will show budgets that are not currently active 
-(such as previous years' budgets).
+   (such as previous years' budgets).
 
 -  'Filter by library': if you have several libraries in your system and have
-funds assigned to  different ones, use this dropdown menu to filter the table to
-show only the funds for the selected library.
+   funds assigned to  different ones, use this dropdown menu to filter the table
+   to show only the funds for the selected library.
 
 .. Tip::
 
    If the 'Total' line at the bottom of the table is confusing for the funds you
-   have set up you can hide it by adding this code to the :ref:`IntranetUserCSS <IntranetUserCSS-label>` preference.
+   have set up, you can hide it by adding this code to the :ref:`IntranetUserCSS <IntranetUserCSS-label>` preference.
 
     ::
 
