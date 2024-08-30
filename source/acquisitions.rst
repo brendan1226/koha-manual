@@ -2044,9 +2044,9 @@ There are several options for claiming late orders.
 Budget/fund tracking
 --------------------------------------------------------------------------------
 
-On the main acquisitions page there will be a table showing you all of
-your active funds and a breakdown of what has been ordered or spent
-against them.
+On the Acquisitions homepage you will see a table of your
+:ref:`active funds <funds-label>` showing a breakdown of what has been ordered
+or spent against them.
 
 |acqfunds|
 
@@ -2055,33 +2055,33 @@ against them.
    You can customize the columns of this table in the 
    :ref:`'Table settings'<column-settings-label>` section of the 
    Administration module (table id: accounts).
+   
+-  Use the 'Expand all' link to see all your funds and sub-funds.
 
-.. Note::
+-  'Collapse all' link will show only first level funds.
 
-   If the total line is confusing for the funds you have set up you can
-   hide it by adding this code to the :ref:`IntranetUserCSS <IntranetUserCSS-label>` preference.
+-  'Hide inactive budgets' will hide budgets that are not currently active 
+(such as previous years' budgets).
+
+-  'Show inactive budgets' will show budgets that are not currently active 
+(such as previous years' budgets).
+
+-  'Filter by library': if you have several libraries in your system and have
+funds assigned to  different ones, use this dropdown menu to filter the table to
+show only the funds for the selected library.
+
+.. Tip::
+
+   If the 'Total' line at the bottom of the table is confusing for the funds you
+   have set up you can hide it by adding this code to the :ref:`IntranetUserCSS <IntranetUserCSS-label>` preference.
 
     ::
 
         #funds_total {display:none;}
 
-   
-The 'Expand all' link will show all funds and sub-funds.
 
-The 'Collapse all' link will show only first level funds.
-
-The 'Hide inactive budgets' will hide budgets that are not currently active 
-(such as previous years' budgets).
-
-The 'Show inactive budgets' will show budgets that are not currently active 
-(such as previous years' budgets).
-
-If you have several libraries in your system and have funds assigned to 
-different libraries, you can filter the table to show only the funds for a 
-specific library.
-
-To see a history of all orders in a fund you can click on the linked
-amount and it will run a search for you.
+To see a history of all orders in a fund, click on the corresponding hyperlinked
+amount.
 
 |fundbreakdown|
 
