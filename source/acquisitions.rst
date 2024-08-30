@@ -2048,6 +2048,10 @@ On the Acquisitions homepage you will see a table of your
 :ref:`active funds <funds-label>` showing a breakdown of what has been ordered
 or spent against them.
 
+Whether the amounts include tax or not is controlled by
+the :ref:`CalculateFundValuesIncludingTax <calculatefundvaluesincludingtax-label>`
+system preference.
+
 |acqfunds|
 
 .. Note::
