@@ -313,6 +313,39 @@ Descriptions:
    reopening a basket. If you skip the confirmation, you do not create a
    new basket group.
 
+.. _calculatefundvaluesincludingtax-label:
+
+CalculateFundValuesIncludingTax
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in version 23.11 of Koha.
+
+Asks: \_\_\_  tax in the calculated fund values (spent, ordered).
+
+Values:
+
+-  Exclude
+
+-  Include
+
+Default: Include
+
+Description:
+
+-  This system preference specifies whether the :ref:`library funds <budget-fund-tracking-label>`
+   values include the tax amount or not.
+
+-  This preference applies to all vendors regardless of their configuration.
+
+-  When this preference is set to 'Exclude', librarians creating and receiving
+   orders will enter prices as they appear on the invoice - e.g., the costs
+   including tax. The value deducted from the library funds will, however,
+   correspond to the prices excluding tax. This is useful for libraries that can
+   claim back tax: their funds totals will still be accurate, reflecting the
+   amounts actually used.
+
 .. _cancelordersinclosedbaskets-label:
 
 CancelOrdersInClosedBaskets
