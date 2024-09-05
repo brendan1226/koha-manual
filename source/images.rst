@@ -3174,6 +3174,9 @@
 .. |itemsearch| image:: images/searching/itemsearch.png
         :alt: Item search form
 
+.. |itemsearchbatchactions| image:: images/searching/itemsearchbatchactions.png
+        :alt: Top of the item search results page, the mouse cursor is on the 'Batch operations' button, the options are 'Batch item modification' and 'Batch item deletion'
+
 .. |itemsearchinmenu| image:: images/searching/itemsearchinmenu.png
         :alt: Menu bar at the top of the staff interface, the Search sub-menu is open and the mouse cursor is on the Item search option
 

@@ -565,6 +565,13 @@ your search further using filters at the top.
 
 |itemsearchresults|
 
+From the item search, you can select items to:
+
+-  export item information in CSV format or a simple barcode file;
+-  send items to the
+   :ref:`batch item modification tool <batch-item-modification-label>` or to the
+   :ref:`batch item deletion tool <batch-item-deletion-label>`
+
 .. _browse-search-label:
 
 Opac browse search

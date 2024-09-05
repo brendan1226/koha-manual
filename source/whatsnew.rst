@@ -416,6 +416,16 @@ You may now define some of your
 default, meaning that a standard patron search, without any specified search
 field, will also search in the values of this attribute.
 
+.. _whats-new-23-11-batch-operations-from-item-search-label:
+
+Batch operations from item search
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When using the :ref:`item search <item-searching-label>`, you can now select
+items and send them directly to the
+:ref:`batch item modification tool <batch-item-modification-label>` or to the
+:ref:`batch item deletion tool <batch-item-deletion-label>`.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations

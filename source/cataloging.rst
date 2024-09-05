@@ -2319,6 +2319,23 @@ modification will only be done on 20 results. If you have more results that you
 want to edit in a batch, make sure to change the number of results per page 
 before choosing the batch operation.
 
+.. _batch-edit-items-from-item-search-label:
+
+Batch editing items from the item search
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Admonition:: Version
+
+   This option was added to Koha in version 23.11.
+
+The :ref:`batch item modification tool <batch-item-modification-label>` is also
+available from the :ref:`item search <item-searching-label>` results.
+
+Simply select items to be edited from the results list, click 'Batch
+operations', and choose 'Batch item modification'.
+
+|itemsearchbatchactions|
+
 .. _item-groups-label:
 
 Grouping items
@@ -2645,6 +2662,23 @@ By default, only 20 results are shown when running reports, therefore, the batch
 deletion will only be done on 20 results. If you have more results that you want 
 to delete in a batch, make sure to change the number of results per page before 
 choosing the batch operation.
+
+.. _batch-delete-items-from-item-search-label:
+
+Batch deleting items from the item search
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Admonition:: Version
+
+   This option was added to Koha in version 23.11.
+
+The :ref:`batch item deletion tool <batch-item-deletion-label>` is also
+available from the :ref:`item search <item-searching-label>` results.
+
+Simply select items to be deleted from the results list, click 'Batch
+operations', and choose 'Batch item deletion'.
+
+|itemsearchbatchactions|
 
 .. _item-specific-circulation-history-label:
 
