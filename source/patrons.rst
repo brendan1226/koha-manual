@@ -1278,7 +1278,7 @@ Manage search engine configuration (manage\_search\_engine\_config)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This permission gives access to the
-:ref:`search engine configuration <search-engine-configuration>` section.
+:ref:`search engine configuration <search-engine-configuration-label>` section.
 
 .. Note::
 

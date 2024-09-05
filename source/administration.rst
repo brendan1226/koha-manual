@@ -5548,7 +5548,7 @@ the right.
 
    Use this URL anywhere to link directly to the search.
 
-.. _search-engine-configuration:
+.. _search-engine-configuration-label:
 
 Search engine configuration
 ----------------------------
