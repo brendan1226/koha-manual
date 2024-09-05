@@ -270,6 +270,8 @@ It is now possible to create templates in the
 :ref:`reports module <reports-label>` when
 :ref:`running SQL reports <running-custom-reports-label>`.
 
+It is also possible to download the report recults as the rendered template.
+
 .. _whats-new-23-11-vendor-issues-label:
 
 Vendor issues

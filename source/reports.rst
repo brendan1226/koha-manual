@@ -706,6 +706,10 @@ the page.
    the :ref:`notices and slips tool <notices-and-slips-label>` that are for
    reports.
 
+   .. Admonition:: Version
+
+      This option was added to Koha in version 23.11.
+
    .. Tip::
 
       To view the results in a format other than the traditional table, you can
@@ -758,6 +762,15 @@ the page.
 
    -  Open Document Spreadsheet: ODS is an open-source spreadsheet file that can
       be opened in most spreadsheet applications
+
+   -  Rendered template: this option only appears if there are notice templates
+      in the :ref:`notices and slips tool <notices-and-slips-label>` that are
+      for reports, and the report was "run with template" (see above). It
+      allows you to download the report results with the template applied.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 23.11.
 
 -  Show SQL code: show the SQL query used to get those results
 
