@@ -700,6 +700,12 @@ Description:
    interface and the OPAC. The value selected here will determine
    which libraries show in the facets when a search is run.
 
+.. Warning::
+
+   As of Koha version 24.05, this system preference is only used by Zebra.
+   Facets in Elasticsearch are configurable in
+   :ref:`Search engine configuration <search-engine-configuration-label>`.
+
 .. _facetlabeltruncationlength-label:
 
 FacetLabelTruncationLength
