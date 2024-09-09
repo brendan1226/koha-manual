@@ -5656,7 +5656,7 @@ Deleting search fields
 
 .. Admonition:: Version
 
-   The possibility of deleted added search fields was added to Koha in version
+   The possibility of deleting added search fields was added to Koha in version
    24.05.
 
 It is possible to delete search fields that were added manually. The default
@@ -5835,6 +5835,10 @@ To add a new facet,
 
 -  finally, add the facet in the facet order table, using the last row to enter
    the values, and click the 'Add' button at the end of the row.
+
+.. Admonition:: Version
+
+   The option to add facets was added to Koha in version 24.05.
 
 .. _search-engine-configuration-authorities-label:
 
