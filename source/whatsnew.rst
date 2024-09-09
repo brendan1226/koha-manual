@@ -123,6 +123,14 @@ a CSS file, printed notices and slips can now be styled individually with CSS
 using the 'Format' tab in the
 :ref:`notices and slips tool <notices-and-slips-label>`.
 
+.. _whats-new-24-05-elasticsearch-configuration-label:
+
+Elasticsearch  configuration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In the :ref:`search engine configuration <search-engine-configuration-label>`
+it is now possible to add new search fields from the staff interface.
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations
