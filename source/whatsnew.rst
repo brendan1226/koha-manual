@@ -433,6 +433,18 @@ items and send them directly to the
 :ref:`batch item modification tool <batch-item-modification-label>` or to the
 :ref:`batch item deletion tool <batch-item-deletion-label>`.
 
+.. _whats-new-23-11-elasticsearch-configuration-label:
+
+Elasticsearch configuration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In the :ref:`search engine configuration <search-engine-configuration-label>`
+it is now possible to add a filter on specific mappings to index those fields
+without punctuation. This will enable searching without punctuation. For
+example, if there is a punctuation filter on the title, and the title is
+"1,000 Japanese Words", a search for "1000 japanese words" will return the
+title.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
