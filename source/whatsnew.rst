@@ -131,6 +131,9 @@ Elasticsearch  configuration
 In the :ref:`search engine configuration <search-engine-configuration-label>`
 it is now possible to add new search fields from the staff interface.
 
+The customization of facets was also extended. It is now possible to
+:ref:`add new facets <search-engine-configuration-facets-label>`.
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations
