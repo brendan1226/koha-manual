@@ -306,7 +306,7 @@ Setting up WorldShare Record Manager
       Since these are *User* Preferences, they must be configured for each user
       who will be using the service.
    
-   |worldshare_user_preferences.png|
+   |worldshare_user_preferences|
    
 5. Go to "Exporting – Bibliographic Records".
    
@@ -316,14 +316,14 @@ Setting up WorldShare Record Manager
    
 6. Go to the "General" tab.
    
-   |worldshare_user_preferences_export_biblio_format_utf8.png|
+   |worldshare_user_preferences_export_biblio_format_utf8|
    
    1. Set the "Format" to "MARC 21 with UTF-8 Unicode", since Koha always uses
       UTF-8.
    2. Click "Save".
 7. Go to the "TCP/IP" tab.
    
-   |worldshare_user_preferences_export_biblio_tcp_ip.png|
+   |worldshare_user_preferences_export_biblio_tcp_ip|
    
    1. Enter the host name or IP address at which the OCLC connexion daemon
       service (configured :ref:`above <setting-up-oclc-service-on-koha-label>`)
@@ -348,13 +348,13 @@ Sending a single record from the WorldShare Record Manager to Koha
 3. Select "Record Manager" in the sidebar.
 4. Search for a record.
    
-   |worldshare_search.png|
+   |worldshare_search|
    
 5. Click on the title of a record to open it.
 6. Click on the "Record" dropdown menu, then "Send to", then "Local System (via
    TCP/IP)"
    
-   |worldshare_record_menu_export.png|
+   |worldshare_record_menu_export|
    
 7. After a while, depending on your "connection delay" settings, you should see
    the record in Koha.
@@ -372,7 +372,7 @@ Sending multiple records from the WorldShare Record Manager to Koha
 3. Select "Record Manager" in the sidebar.
 4. Search for a record.
    
-   |worldshare_search.png|
+   |worldshare_search|
    
 5. Click on the title of a record to open it.
 6. Click on the "Record" dropdown menu, then "Send to", then "Export List ...".
@@ -383,7 +383,7 @@ Sending multiple records from the WorldShare Record Manager to Koha
 10. Click on the "Export" dropdown menu, then "Send to local system (via
     TCP/IP)".
    
-   |worldshare_export_list.png|
+   |worldshare_export_list|
    
 11. After a while, depending on your "connection delay" settings, you should see
     the record in Koha.

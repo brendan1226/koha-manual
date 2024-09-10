@@ -188,7 +188,7 @@ reports. The default is the API user library, which is the historical behavior.
 
 **SMSSendAdditionalOptions**
 
-The new :ref:`SMSSendAdditionalOptions <smssendadditionaloptions-label>`
+The new :ref:`SMSSendAdditionalOptions <smssenduserdetails-label>`
 system preference can be used to specify additional parameters needed by some
 SMS::Send drivers (such as Twilio). Previously, it was necessary to have any
 additional parameters in a YAML file named after the SMS::Send driver, and the

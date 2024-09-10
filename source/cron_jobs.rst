@@ -1987,54 +1987,54 @@ Frequency suggestion: nightly
       -  :code:`--confirm`
 
          -  Confirm flag: add this option after your other parameters. The script will only
-         print a usage statement otherwise.
+            print a usage statement otherwise.
       
       -  :code:`--cards`
 
          -  Followed by a number of days.
 
          -  To purge from the creator_batches table any patron card creator batches added before
-         the number of days specified.
+            the number of days specified.
       
       -  :code:`--del-exp-selfreg`
          
          -  To delete expired self registration accounts (accounts that haven't been 
-         upgraded from the 'temporary' category) from the borrowers table.
+            upgraded from the 'temporary' category) from the borrowers table.
        
          -  The number of days for expiry is set in the 
-         :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system 
-         preference.
+            :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system 
+            preference.
 
          -  The temporary patron category is set in the 
-         :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` system preference.
+            :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` system preference.
 
       -  :code:`--del-unv-selfreg` 
 
          -  Followed by a number of days.
          
          -  To delete all unverified self registrations in borrower_modifications 
-         older than the number of days specified.
+            older than the number of days specified.
 
       -  :code:`--deleted-catalog`
        
          -  Followed by a number of days.
 
          -  To purge from tables deletedbiblio, deletedbiblio_metadata, deletedbiblioitems and
-         deleteditems any bibliographic records deleted before the number of days specified.
+            deleteditems any bibliographic records deleted before the number of days specified.
 
       -  :code:`--deleted-patrons`
        
          -  Followed by a number of days.
          
          -  To purge from the deletedborrowers table any patrons deleted before the number of
-         days specified.
+            days specified.
 
       -  :code:`--edifact-messages`
 
          -  Followed by a number of days.
          
          -  To purge from the edifact_messages table any EDIFACT messages older than the number of
-         days specified. Messages with the status 'new' are exempt and will not be deleted.
+            days specified. Messages with the status 'new' are exempt and will not be deleted.
 
          -  Defaults to 365 days if no number specified.
 
@@ -2043,7 +2043,7 @@ Frequency suggestion: nightly
          -  Followed by a number of days.
          
          -  To purge entries in the accountlines table older than the number of days specified,
-         where the amountoutstanding is 0 or NULL.
+            where the amountoutstanding is 0 or NULL.
 
          -  For this parameter, the number of days specified must be greater than or equal to 1.
 
@@ -2052,10 +2052,10 @@ Frequency suggestion: nightly
          -  Followed by a number of days.
          
          -  To purge from the import_batches, import_biblios, import_items, import_record_matches
-         and import_records tables any entries older than the number of days specified.
+            and import_records tables any entries older than the number of days specified.
        
          -  In import_batches, the batches that are the result of Z39.50 searches 
-         are removed with the :code:`--z3950` parameter (see further down).
+            are removed with the :code:`--z3950` parameter (see further down).
        
          -  Defaults to 60 days if no number specified.
 
@@ -2072,7 +2072,7 @@ Frequency suggestion: nightly
          -  Followed by a job type.
 
          -  To specify what type(s) of background jobs will be purged according to
-         :code:`--jobs-days`.
+            :code:`--jobs-days`.
          
          -  Using :code:`--jobs-type all` will purge all types.
 
@@ -2085,14 +2085,14 @@ Frequency suggestion: nightly
          -  Followed by a number of days.
 
          -  To purge from the creator_batches table any item label batches added before
-         the number of days specified.
+            the number of days specified.
       
       -  :code:`--list-invites`
        
          -  Followed by a number of days.
          
          -  To purge (unaccepted) list share invites from the virtualshelfshares table 
-         older than the number of days specified.
+            older than the number of days specified.
        
          -  Defaults to 14 days if no number specified.
 
@@ -2111,7 +2111,7 @@ Frequency suggestion: nightly
          -  This option is repeatable.
 
          -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
-         for the module names.
+            for the module names.
 
       -  :code:`--preserve-log`
 
@@ -2120,14 +2120,14 @@ Frequency suggestion: nightly
          -  This option is repeatable.
 
          -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
-         for the module names.
+            for the module names.
 
       -  :code:`-m` or :code:`--mail`
        
          -  Followed by a number of days.
          
          -  To purge entries from the message_queue table that are older than the number of days
-         specified.
+            specified.
        
          -  Defaults to 30 days if no number specified.
 
@@ -2140,7 +2140,7 @@ Frequency suggestion: nightly
          -  Followed by a number of days.
          
          -  To purge from the messages table any entries older than the number of days
-         specified.
+            specified.
        
          -  Defaults to 365 days if no number specified.
 
@@ -2153,7 +2153,7 @@ Frequency suggestion: nightly
          -  Followed by a number of days.
          
          -  To purge from the old_issues table any checkouts of items returned before the number
-         of days specified.
+            of days specified.
 
       -  :code:`--old-reserves`
        
@@ -2164,33 +2164,33 @@ Frequency suggestion: nightly
       -  :code:`--pseudo-transactions`
 
          -  To purge entries from the pseudonymized_transactions and pseudonymized_borrower_attributes
-         tables.
+            tables.
 
          - This parameter can be used in several ways:
 
             -  with a number of days. E.g., using :code:`--pseudo-transactions 750` will remove
-            entries older than 750 days.
+               entries older than 750 days.
 
             - with the :code:`--pseudo-transactions-from` and / or the :code:`--pseudo-transactions-to`
-            parameter followed by a date in the YYYY-MM-DD format. E.g. using
-            :code:`--pseudo-transactions-from 2023-01-01 --pseudo-transactions-to 2023-12-31`
-            will remove entries dated from 1 January 2023 to 31 December 2023.
+               parameter followed by a date in the YYYY-MM-DD format. E.g. using
+               :code:`--pseudo-transactions-from 2023-01-01 --pseudo-transactions-to 2023-12-31`
+               will remove entries dated from 1 January 2023 to 31 December 2023.
 
       -  :code:`--reports`
 
          -  Followed by a number of days.
          
          -  To purge from the saved_reports table any data saved before the number of days specified.
-         It concerns the data created by running :ref:`runreport.pl <cron-runreport-label>` with the
-         :code:`--store-results` option.
+            It concerns the data created by running :ref:`runreport.pl <cron-runreport-label>` with the
+            :code:`--store-results` option.
       
       -  :code:`--restrictions`
        
          -  Followed by a number of days.
          
          -  To purge from the borrower_debarments table any
-         :ref:`patrons restrictions <patron-restrictions-label>` expired for longer than the
-         specified number of days.
+            :ref:`patrons restrictions <patron-restrictions-label>` expired for longer than the
+            specified number of days.
        
          -  Defaults to 30 days if no days specified.
 
@@ -2201,8 +2201,8 @@ Frequency suggestion: nightly
       -  :code:`--return-claims`
 
          -  To purge all :ref:`resolved return claims <resolve-return-claim-label>`
-         older than the number of days specified in the system preference
-         :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>`.
+            older than the number of days specified in the system preference
+            :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>`.
 
       -  :code:`--searchhistory`
        
@@ -2217,7 +2217,7 @@ Frequency suggestion: nightly
          -  To purge the sessions table.
        
          -  If you use this while users are logged into Koha, they will have to 
-         login again.
+            login again.
 
       -  :code:`--sessdays`
        
@@ -2230,7 +2230,7 @@ Frequency suggestion: nightly
          -  Followed by a number of days.
          
          -  To purge entries from the statistics tables that are older than the specified number of
-         days.
+            days.
 
          .. Note::
 
@@ -2240,36 +2240,36 @@ Frequency suggestion: nightly
       -  :code:`--temp-uploads`
        
          -  To delete temporary uploads from the uploaded_files table older than the 
-         number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
-         system preference.
+            number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
+            system preference.
 
       -  :code:`--temp-uploads-days`
        
          -  Followed by a number of days.
          
          -  To override the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>`
-         system preference value.
+            system preference value.
 
       -  :code:`--transfers`
        
          -  Followed by a number of days.
 
          -  To purge from the branchtransfers table any transfers completed before the number
-         of days specified .
+            of days specified .
 
       -  :code:`--unique-holidays`
        
          -  Followed by a number of days.
          
          -  To delete from the special_holidays table any unique holidays older than the number of
-         days specified.
+            days specified.
 
       -  :code:`--uploads-missing` 
        
          -  Followed by a flag.
          
          -  To delete upload records for missing files when the specified flag is true;
-         and count them otherwise.
+            and count them otherwise.
 
       -  :code:`--zebraqueue`
        
@@ -2284,7 +2284,7 @@ Frequency suggestion: nightly
          -  To purge records from import tables that are the result of Z39.50 searches.
        
          -  If you are looking to purge all other import information, see the :code:`--import`
-         parameter above.
+            parameter above.
 
    **USAGE EXAMPLE**
 
@@ -2303,7 +2303,7 @@ Frequency suggestion: nightly
       -  expire invitations to view a list shared over 14 days ago;
 
       -  clear the temporary uploads according to the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
-   system preference;
+         system preference;
    
       -  remove the record of notices sent to patrons when those notices were sent over 375 days ago;
 

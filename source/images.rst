@@ -3586,20 +3586,23 @@
 
 .. THIRD PARTY SOFTWARE
 
-.. |worldshare_user_preferences.png| image:: images/third_party_software/oclc/worldshare_user_preferences.png
-        :alt: Screenshot of 'User Preferences' in the WorldShare web interface.
+.. |worldshare_export_list| image:: images/third_party_software/oclc/worldshare_export_list.png
+        :alt: Screenshot of the 'Export lists' page in the WorldShare web interface.
 
-.. |worldshare_user_preferences_export_biblio_format_utf8.png| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_format_utf8.png
-        :alt: Screenshot of setting the 'Format' to 'UTF-8' under the 'General' export preferences in the WorldShare web interface.
+.. |worldshare_record_menu_export| image:: images/third_party_software/oclc/worldshare_record_menu_export.png
+        :alt: Screenshot of the record screen in the WorldShare web interface, the Record menu is open, the Send to submenu is open and the Local System (via TCP/IP) option is selected
 
-.. |worldshare_user_preferences_export_biblio_tcp_ip.png| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_tcp_ip.png
-        :alt: Screenshot of setting the 'TCP/IP' export preferences in the WorldShare web interface.
-
-.. |worldshare_search.png| image:: images/third_party_software/oclc/worldshare_search.png
+.. |worldshare_search| image:: images/third_party_software/oclc/worldshare_search.png
         :alt: Screenshot of search results in the WorldShare web interface.
 
-.. |worldshare_export_list.png| image:: images/third_party_software/oclc/worldshare_export_list.png
-        :alt: Screenshot of the 'Export lists' page in the WorldShare web interface.
+.. |worldshare_user_preferences| image:: images/third_party_software/oclc/worldshare_user_preferences.png
+        :alt: Screenshot of 'User Preferences' in the WorldShare web interface.
+
+.. |worldshare_user_preferences_export_biblio_format_utf8| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_format_utf8.png
+        :alt: Screenshot of setting the 'Format' to 'UTF-8' under the 'General' export preferences in the WorldShare web interface.
+
+.. |worldshare_user_preferences_export_biblio_tcp_ip| image:: images/third_party_software/oclc/worldshare_user_preferences_export_biblio_tcp_ip.png
+        :alt: Screenshot of setting the 'TCP/IP' export preferences in the WorldShare web interface.
 
 .. MISC
 
