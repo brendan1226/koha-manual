@@ -1833,11 +1833,14 @@ member who managed it.
 
 .. Note::
 
-   By default, all concerns are shown. If needed, you can click on 'Hide
-   resolved' at the top of the page to hide concerns that have already been
-   resolved.
+   In version 24.05 and newer, only current concerns are shown by default. If
+   needed, click on the 'Include resolved' button at the top of the page to
+   show concerns that have already been resolved. Click 'Filter resolved' to
+   hide the resolved concerns once again.
 
-   Click 'Show all' to return to the full table.
+   In version 23.11 and older, all concerns are shown by default. If needed,
+   you can click on 'Hide resolved' at the top of the page to hide concerns
+   that have already been resolved. Click 'Show all' to return to the full table.
 
 To see the details of a concern, either click the text in the 'Details' column,
 or click the 'Details' button in the 'Actions' column.
