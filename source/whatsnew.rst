@@ -95,6 +95,11 @@ You can now define custom resolutions in the new TICKET\_RESOLUTION
 when marking :ref:`catalog concerns <manage-catalog-concerns-label>` as
 'Resolved'.
 
+It is now possible to assign catalog concerns to staff members when
+:ref:`managing catalog concerns <manage-catalog-concerns-label>`. They will
+receive an email based on the TICKET\_ASSIGNED template, which is customizable
+in the :ref:`notices and slips tool <notices-and-slips-label>`.
+
 .. _whats-new-24-05-patron-email-messages-label:
 
 Sending custom emails to a patron

@@ -1102,7 +1102,7 @@
         :alt: Call number browser pop-up window, the search was for 822.33 HEN in the Dewey Decimal Classification scheme. The results show some titles callnumbers that come before 822.33 HEN, and all the results with the callnumber 822.33 HEN are in red.
 
 .. |concerndetails| image:: images/cataloging/concerndetails.png
-        :alt: Details of a catalog concern, the text the reporter submitted is visible, there is a field to enter an update, a 'Notify' check box, and buttons are 'Resolve' and 'Comment'
+        :alt: Details of a catalog concern, the text the reporter submitted is visible, there is a field to enter an update, a 'Notify reporter' check box, a field to choose an assignee, and buttons are 'Resolve', 'Update', and 'Close'
 
 .. |concernstab| image:: images/cataloging/concernstab.png
 				:alt: The Concerns tab of a bibliographic record in the staff interface, it contains a table with the concerns reported for this record

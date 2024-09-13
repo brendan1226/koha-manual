@@ -1828,7 +1828,7 @@ will be accessible through the catalog concerns report.
 
 From this report, you can see all concerns, ordered by date, with the name of
 the reporter, the details of the concern, the title of the bibliographic record,
-the status (open or resolved), and if resolved, the date and name of the staff
+the status, the assignee, if any, and if resolved, the date and name of the staff
 member who managed it.
 
 .. Note::
@@ -1849,6 +1849,8 @@ or click the 'Details' button in the 'Actions' column.
 
 From this view, you can enter a comment in the 'Update' field.
 
+To simply add the comment as an update, click the 'Update' button.
+
 .. Note::
 
    If there are authorized values in the TICKET\_STATUS
@@ -1859,7 +1861,14 @@ From this view, you can enter a comment in the 'Update' field.
 
       This feature was added to Koha in version 24.05.
 
-To simply add the comment as an update, click the 'Comment' button.
+.. Attention::
+
+   In Koha version 23.11 and older, the 'Update' button is labeled 'Comment'.
+
+To assign this concern to a staff member, search for the user's name in the
+'Change assignee' field, then click 'Update'. They will receive an email based
+on the TICKET\_ASSIGNED notice, which can be customized in the
+:ref:`Notices and slips tool <notices-and-slips-label>`.
 
 If this concern is resolved, click the 'Resolve' button.
 

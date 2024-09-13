@@ -1609,6 +1609,17 @@ Here are some of what those notices do:
       the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
       system preference.
 
+-  TICKET\_ASSIGNED
+
+   -  This notice is sent to the assignee of a
+      :ref:`catalog concern <manage-catalog-concerns-label>`, when a ticket is
+      assigned to them.
+
+   -  The concern report feature is enabled in the staff interface by the
+      :ref:`CatalogConcerns <catalogconcerns-label>` system preference and in
+      the OPAC by the :ref:`OpacCatalogConcerns <opaccatalogconcerns-label>`
+      system preference.
+
 -  TICKET\_NOTIFY
 
    -  This notice is sent to the cataloging team, to the email address in the
