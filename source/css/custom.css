@@ -71,7 +71,7 @@ form#rtd-search-form button {
   font-weight: 400;
   cursor: pointer;
   font-family: Lato,proxima-nova,Helvetica Neue,Arial,sans-serif;
-  border-color: black;
+  border-color: transparent;
   font-size: small;
   margin: 0;
 }
