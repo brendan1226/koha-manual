@@ -47,3 +47,44 @@ body, .rst-content .admonition-title, .wy-alert-title {
 .wy-side-nav-search a.icon {
   font-size: 24px;
 }
+
+/* End Contrast improvement */
+
+/* Styling for custom search button */
+
+/* Style the search */
+.wy-side-nav-search input[type="text"]{
+	float:left;
+	width:80%	
+}
+/* Style the button */
+form#rtd-search-form button {
+  float: right;
+  width: 20%;
+  padding: 5px;
+  background: #4e4a4a;
+  color: #fcfcfc;
+  border-left: none;
+  border-left-color: currentcolor;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: Lato,proxima-nova,Helvetica Neue,Arial,sans-serif;
+  border-color: black;
+  font-size: small;
+  margin: 0;
+}
+
+form#rtd-search-form button:hover {
+  background: #9b9b9b;
+}
+
+/* Clear floats */
+form#rtd-search-form::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+/* End search button styling */
