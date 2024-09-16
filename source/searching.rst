@@ -572,6 +572,12 @@ From the item search, you can select items to:
    :ref:`batch item modification tool <batch-item-modification-label>` or to the
    :ref:`batch item deletion tool <batch-item-deletion-label>`
 
+.. Note::
+
+   Selected items will be saved in your browser's cache and kept selected for
+   your session until you either log off, clear the selection, or clear your
+   cache.
+
 .. _browse-search-label:
 
 Opac browse search
