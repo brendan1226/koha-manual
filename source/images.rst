@@ -3546,6 +3546,15 @@
 .. |pages| image:: images/tools/additionalcontent/pages.png
         :alt: Pages tool main page, with table of current pages
 
+.. |patronanoncomplete| image:: images/tools/anonymize/patronanoncomplete.png
+        :alt: Confirmation message saying No patron records have been removed All checkouts (5) older than 09/17/2024 have been anonymized
+
+.. |patronanonconfirm| image:: images/tools/anonymize/patronanonconfirm.png
+        :alt: Confirmation screen for the batch checkout history anonymization tool; a warning message at the top of the page indicates that 5 patrons' checkout histories will be anonymized, with a Finish button at the bottom of the page
+
+.. |patronbulkdelete| image:: images/tools/anonymize/patronbulkdelete.png
+        :alt: Batch patron deletion and anonymization tool main screen
+
 .. |patroncardlayouts| image:: images/tools/patroncards/patroncardlayouts.png
         :alt: Patron card layouts management page
 
@@ -3554,6 +3563,9 @@
 
 .. |patroncardtemplates| image:: images/tools/patroncards/patroncardtemplates.png
         :alt: Patron card templates management page
+
+.. |patrondeleteconfirm| image:: images/tools/anonymize/patrondeleteconfirm.png
+        :alt: Confirmation screen for the batch patron deletion tool; a warning message at the top of the page indicates that 3 patrons will be deleted with options to permanently delete them, move them to the trash, or simply do a test run, with a Finish button at the bottom of the page
 
 .. |patronlist| image:: images/tools/patronlists/patronlist.png
         :alt: View of all patrons of the list after adding patrons
@@ -3719,9 +3731,6 @@
 .. |image274| image:: images/tools/patroncards/imageupload.png
 .. |image275| image:: images/tools/patroncards/imageuploaded.png
 .. |image276| image:: images/tools/patroncards/imagedelete.png
-.. |image277| image:: images/tools/anonymize/patronbulkdelete.png
-.. |image278| image:: images/tools/anonymize/patronanonconfirm.png
-.. |image279| image:: images/tools/anonymize/patronanoncomplete.png
 .. |image283| image:: images/tools/tagging/pendingtags.png
 .. |image284| image:: images/tools/tagging/tagpending.png
 .. |image285| image:: images/tools/tagging/tagsummary.png

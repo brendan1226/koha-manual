@@ -2297,7 +2297,7 @@ right of each image you want to delete and click the 'Delete' button.
 .. _patrons-anonymize-bulk-delete-label:
 
 Batch patron deletion and anonymization
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
@@ -2314,34 +2314,40 @@ that you keep records of how many times items were checked out - but not
 the patrons who checked the items out) or bulk delete patrons (remove
 them from the system completely).
 
-    **Important**
+.. Important::
 
-    Patrons with outstanding fines or items checked out are not saved.
-    They are not completely removed from the system (they are only moved
-    to the delete\_borrowers table), but this tool does not provide as
-    many checks as one may desire.
+   It is recommended that you backup your database before using this tool.
+   Changes made here are **permanent**.
 
-    **Important**
+|patronbulkdelete|
 
-    Before using this tool it is recommended that you backup your
-    database. Changes made here are permanent.
+.. _batch-delete-patrons-label:
 
-    **Important**
+Batch deleting patrons
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-    The anonymization will fail quietly if
-    :ref:`AnonymousPatron <anonymouspatron-label>` preference does not contain a
-    valid value.
+.. Important::
 
-|image277|
+   Patrons who meet one or more of these conditions will **not** be deleted:
 
-To either delete or anonymize patrons
+   -  They have items currently checked out.
 
--  Check the 'Verify' box on the task you would like to complete (delete
-   or anonymize)
+   -  They have a non-zero account balance.
 
--  Enter a date before which you want to alter the data
+   -  They are the guarantor to another patron.
 
--  If deleting patrons you can also choose to find patrons who
+   -  They are in a patron category of type staff.
+
+   -  They have permissions assigned to them.
+
+To delete patrons,
+
+-  If necessary, choose the library at the top of the page to limit the batch
+   action to patrons from that library.
+
+-  Check the 'Verify you want to delete patrons' box
+
+-  Choose the criteria to select the patrons to delete
 
    -  have not borrowed since a specific date
 
@@ -2353,14 +2359,60 @@ To either delete or anonymize patrons
 
 -  Click 'Next'
 
--  A confirmation will appear asking if you're sure this is what you
-   want to happen
+A confirmation will appear showing the number of patrons to be deleted and a
+choice of deletion.
 
-   |image278|
+|patrondeleteconfirm|
 
--  Clicking 'Finish' will delete or anonymize your data
+-  Choose the type of deletion:
 
-   |image279|
+   -  Permanently delete these patrons: this will delete patrons directly from
+      the database. Patron data **will not be recoverable**.
+
+   -  Move these patrons to the trash: this will move patrons to the
+      deletedborrowers table. They can be deleted permanently with the
+      :ref:`cleanup\_database.pl script <cron-clean-up-database-label>` (with
+      the :code:`--deleted-patrons` parameter).
+
+   -  Test run: Do not remove any patrons: this will not delete any patrons.
+
+-  Click 'Finish'
+
+.. _batch-anonymize-patrons-label:
+
+Batch anonymizing patrons' checkout histories
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Anonymizing checkout history will replace the patron's borrowernumber from the
+checkout history. It will still be possible to see how many times a particular
+item was checked out, but not by whom.
+
+.. Important::
+
+   Make sure to set the :ref:`AnonymousPatron <anonymouspatron-label>` system
+   preference before anonymizing checkout histories. An invalid or empty value
+   will cause an error.
+
+To anonymize checkout histories,
+
+-  If necessary, choose the library at the top of the page to limit the batch
+   action to patrons from that library.
+
+-  Check the 'Verify you want to anonymize patron checkout history' box
+
+-  Enter a date before which you want to alter the data
+
+A confirmation will appear with the number of checkout histories that will
+be anonymized.
+
+|patronanonconfirm|
+
+-  Click 'Finish'
+
+A confirmation message will be displayed showing the number of histories that
+were actually anonymized.
+
+|patronanoncomplete|
 
 .. _batch-patron-modification-label:
 
