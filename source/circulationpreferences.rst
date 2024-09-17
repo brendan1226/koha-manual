@@ -2901,6 +2901,40 @@ Description:
 
    This system preference only applies to item-level holds.
 
+.. _displaymultiitemholds-label:
+
+DisplayMultiItemHolds
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: \_\_\_ the ability to place holds on different items at the same time in
+staff interface and OPAC.
+
+Values:
+
+-  Don't enable
+
+-  Enable
+
+Default: Don't enable
+
+Description:
+
+-  This system preference is used to enable the possibility of
+   :ref:`placing multiple item-level holds on one record <placing-holds-in-staff-client-label>`.
+
+-  If enabled, staff and patrons will be able to select multiple items in the
+   'Hold a specific item' section.
+
+-  This system preference applies to both the staff interface and the OPAC.
+
+-  For this feature to work,
+   :ref:`circulation rules <circulation-and-fines-rules-label>` must allow
+   multiple holds per record.
+
 .. _displaymultiplacehold-label:
 
 DisplayMultiPlaceHold

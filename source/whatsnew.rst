@@ -214,6 +214,13 @@ preference determines which Elasticsearch indexes are not autotruncated. This
 is useful for indexes for identifiers such as barcode and control-number, as
 truncating an identifier can return many irrelevant results.
 
+**DisplayMultiItemHolds**
+
+The new :ref:`DisplayMultiItemHolds <displaymultiitemholds-label>` system
+preference can be used by libraries to allow to place multiple item-level holds
+on a single record at the same time for the same patron. This applies to both
+the staff interface and the OPAC.
+
 **HoldRatioDefault**
 
 The new :ref:`HoldRatioDefault <holdratiodefault-label>` system preference

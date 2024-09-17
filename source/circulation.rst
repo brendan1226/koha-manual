@@ -1389,6 +1389,9 @@ rules <circulation-and-fines-rules-label>` and
 :ref:`hold system preference <holds-policy-label>` settings, patrons will be
 able to place items on hold for pickup at the library at a later date and time.
 
+See the section :ref:`placing holds <placing-holds-label>` in the
+:ref:`OPAC chapter <opac-label>` to learn how to place holds from the OPAC.
+
 .. _placing-holds-in-staff-client-label:
 
 Placing holds in the staff interface
@@ -1417,6 +1420,11 @@ To place holds on multiple titles at the same time, check the boxes next to the
 titles in the search results, and click the 'Place hold' button at the top of
 the search results.
 
+.. Note::
+
+   This feature can be disabled with the
+   :ref:`DisplayMultiPlaceHold <displaymultiplacehold-label>` system preference.
+
 You will be asked to search for a patron by barcode or any part of their
 name to start the hold process.
 
@@ -1428,9 +1436,10 @@ button at the top of the patron record.
 
 |patronedit|
 
-After clicking the button you will be brought to the catalog search page
+After clicking the button, you will be brought to the catalog search page
 where you can find the title or titles you need to place a hold on. Under each
-title on the results you'll see an option to 'Place hold for (patron name).'
+title in the result list, there will be an option to 'Place hold for (patron
+name).'
 
 |placeholdfor|
 
@@ -1446,9 +1455,9 @@ button and choose 'Place hold for (patron name)'.
    the patron's name by clicking the arrow to the right of the 'Place hold'
    button on the search results and choosing the 'Forget (patron name)' option.
 
-Depending on how many items you choose to place a hold on at once you
+Depending on how many items you choose to place a hold on at once, you
 will see a different place hold form. If you are placing a hold on one
-bibliographic record you will see a list of all of the items you can
+bibliographic record, you will see a list of all of the items you can
 place a hold on.
 
 |placeholdsingle|
@@ -1458,9 +1467,7 @@ place a hold on.
 -  Estimated priority: this takes into account holds that are already placed on
    this title
 
--  Note: enter any notes that might apply to this hold
-
--  Pickup at: choose the library where the patron will pick up the item
+-  Notes: enter any notes that might apply to this hold
 
 -  Request specific item type: if the
    :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-label>`
@@ -1478,18 +1485,38 @@ place a hold on.
 
    .. Note::
 
-      To cancel expired holds automatically you need to have the
-      :ref:`expired holds <cron-expired-holds-label>` cron job set to run on a
-      regular basis.
+      To cancel expired holds automatically, your system administrator needs to
+      set the :ref:`cancel\_expired\_holds.pl cronjob <cron-expired-holds-label>`
+      to run on a regular basis.
 
--  Hold next available item: check if the hold should be on the next available
-   item, if not, choose an item group in the 'Hold next available item from an
-   item group' section or a specific item in the 'Place hold on a specific item'
-   section below
+-  Non-priority hold: if you are placing a hold for internal purposes, such as
+   checking for missing pages or needing to add a label, check the 'Non-priority
+   hold' box. This type of hold will not prevent the patron who currently has
+   the item to renew their checkout.
 
--  Holds to place (count): If 'Hold next available item' is checked and multiple
-   holds per record are allowed, you can enter a number in the 'Holds to place
-   (count)' text box to place that number of holds for the selected patron.
+To place a hold on the next available item (default setting), fill the next
+part of the form. If not, choose an item group in the 'Hold next available item
+from an item group' section or a specific item in the 'Hold a specific
+item' section below.
+
+|placeholdnextavailableitem|
+
+-  Pickup at: choose the library where the patron will pick up the item
+
+   .. Note::
+
+      The default pickup library is determined by the
+      :ref:`DefaultHoldPickupLocation <defaultholdpickuplocation-label>`
+      system preference.
+
+-  Request specific item type: if the
+   :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-label>`
+   system preference is set to 'Allow' there will be an option to choose to
+   limit the hold to a specific item type
+
+-  Holds to place (count): if multiple holds per record are allowed, you can
+   enter a number in the 'Holds to place (count)' text box to place that number
+   of holds for the selected patron.
 
    .. Note::
 
@@ -1498,38 +1525,64 @@ place a hold on.
       set to allow a 'Holds per record' limit that is greater than 1, but not
       Unlimited, for this combination of item type and patron category.
 
--  Non-priority hold: if you are placing a hold for internal purposes, such as
-   checking for missing pages or needing to add a label, check the 'Non-priority
-   hold' box. This type of hold will not prevent the patron who currently has
-   the item to renew their checkout.
+To place a hold on the next available item from an item group, rather than the
+next available item on the whole record or a specific item, select this section
+and fill it out.
 
--  Hold next available item from an item group: if the
+|placeholdnextavailablefromitemgroup|
+
+.. Note:: 
+
+   This section will only appear if the
    :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system preference
    is set to 'Enable' and the record has :ref:`item groups <item-groups-label>`,
-   you can choose to place a hold on the next available item of a group, rather
-   than the next available item on the whole record or a specific item.
+   you can choose to place a hold on the next available item of a group, 
 
--  Place hold on a specific item: if the hold should be on a specific item
-   rather than the next available item of the record or the group, select the
-   item that should be placed on hold
+-  Pickup at: choose the library where the patron will pick up the item
 
    .. Note::
 
-      The default pickup library for item-level holds is determined by the
+      The default pickup library is determined by the
       :ref:`DefaultHoldPickupLocation <defaultholdpickuplocation-label>`
       system preference.
 
-If you're placing holds on multiple records you will be presented with
+-  Select an item group on which to place the hold.
+
+To place a hold on a specific item, rather than the next available item on the
+whole record or the next available item in an item group, select this section
+and fill it out.
+
+|placeholdspecificitem|
+
+-  Select the item to place on hold.
+
+   .. Note::
+
+      Enabling the :ref:`DisplayMultiItemHolds <displaymultiitemholds-label>`
+      system preference will allow to select multiple individual items in this
+      section to place multiple item-level holds at the same time for the same
+      patron. If the system preference is enabled, the system will allow you to
+      select more than one item.
+
+-  If necessary, change the pickup location.
+
+   .. Note::
+
+      The default pickup library is determined by the
+      :ref:`DefaultHoldPickupLocation <defaultholdpickuplocation-label>`
+      system preference.
+
+If you're placing holds on multiple records, you will be presented with
 the next available option for all titles. If no items are available for
 hold it will say so on the confirmation screen.
 
 |placeholdmultiple|
 
 If your library uses the :ref:`patron clubs feature <patron-clubs-label>`, use
-the clubs tab to place a hold for a club.
+the 'Clubs' tab to place a hold for a club.
 
-To place a hold for a club, click the clubs tab, search for and select the club
-name, and click the 'Place hold' button.
+To place a hold for a club, click the 'Clubs' tab, search for and select the
+club name, and click the 'Place hold' button.
 
 |placeclubhold|
 

@@ -725,93 +725,95 @@ Select one or more titles from the cart and choose one of the options:
 .. _placing-holds-label:
 
 Placing holds
-----------------------------------
+-------------------------------------------------------------------------------
 
 Patrons can place holds on items via the OPAC if they're logged in and
-you have the :ref:`OPACHoldRequests <OPACHoldRequests-label>` preference set to
-'Allow'. If the item can be placed on hold the option to place it on
+the :ref:`OPACHoldRequests <OPACHoldRequests-label>` system preference is set to
+'Allow'. If the item can be placed on hold, the option to place it on
 hold will appear in several different places.
 
--  When viewing a list or search results page you'll see the option to
-   place hold on multiple items by checking the boxes to the left of the
-   results and clicking 'Place hold' at the top
+-  If the :ref:`DisplayMultiPlaceHold <displaymultiplacehold-label>` system
+   preference is enabled, when viewing a list or search results page there will
+   be the option to place hold on multiple items by checking the boxes to
+   the left of the results and clicking 'Place hold' at the top.
 
-   |image982|
+   |opacsearchresults|
 
 -  When viewing a list or search results page you'll see the option to
-   place the item on hold below the basic information about the title
+   place the item on hold below the basic information about the title.
 
    |opacsearchresultsingle|
 
 -  When viewing an individual title you'll see the option to place a
    hold in the box on the right side of the screen
 
-   |image984|
+   |biboptions|
 
-No matter which of the above links you click to place your hold you'll
-be brought to the same hold screen.
+All of the above links will show the same hold screen.
 
-|image985|
+|opacplacehold|
 
--  Check the box to the left of the items you'd like to place on hold
+-  The box to the left of the items to place on hold should be checked.
 
--  The title includes a link back to the detail page for the record
+-  The title includes a link back to the detail page for the record.
 
--  The priority shows where in the holds queue this hold will fall
+-  Your priority: if the
+   :ref:`OPACShowHoldQueueDetails <opacshowholdqueuedetails-label>` system
+   preference is set to show the priority level, the priority, where in the
+   holds queue this hold will fall, will be displayed.
 
--  If allowed by your
-   :ref:`OPACAllowUserToChooseBranch <OPACAllowUserToChooseBranch-label>`
-   preference the patron can choose where they'd like to pick up their
-   hold. The list of available pickup locations will include all libraries that
-   have 'Pickup location' set to 'Yes' on the library configuration page.
+-  Pickup location: if the
+   :ref:`OPACAllowUserToChooseBranch <opacallowusertochoosebranch-label>`
+   system preference is enabled, the patron can choose where they'd like to
+   pick up their hold. The list of available pickup locations will include all
+   libraries that have 'Pickup location' set to 'Yes' on the
+   :ref:`library configuration <libraries-label>` page.
 
--  If you would like to see more options you can click 'Show more
-   options'
+Click 'Show more options' to show additional settings for this hold.
 
-   Place hold form with more options
+|opacplaceholdmore|
 
-   -  If you have the
-      :ref:`AllowHoldItemTypeSelection <AllowHoldItemTypeSelection-label>`
-      preference set to 'Allow' and the record had more than one item
-      type attached you will see an option to choose to limit the hold
-      to a specific item type
+-  Hold starts on date: if the
+   :ref:`OPACAllowHoldDateInFuture <opacallowholddateinfuture-label>` system
+   preference is enabled, this field will be displayed and it allows the patron
+   to have their hold start on a future date.
 
--  If allowed by your
-   :ref:`OPACAllowHoldDateInFuture <OPACAllowHoldDateInFuture-label>`
-   preference, the 'Hold starts on date' column will show. This field
-   allows the patron to have their hold start on a future date.
+-  Hold not needed after: by default, holds placed in the system remain until
+   canceled, but if the patron fills in this field, the hold will have an
+   expiration date.
 
--  By default holds placed in the system remain until canceled, but if
-   the patron fills in a 'Hold not needed after' date then the hold has
-   an expiration date.
+   .. Important::
 
-   -  **Important**
+      Expired holds are removed by the
+      :ref:`cancel\_expired\_holds.pl cronjob <cron-expired-holds-label>`. This
+      is not an automatic process and must be set up by the system
+      administrator.
 
-          Expired holds are removed by the :ref:`expired holds cron
-          job <cron-expired-holds-label>`, this is not an automatic process
-          and must be set up by your system administrator
+-  Request specific item type: if the
+   :ref:`AllowHoldItemTypeSelection <allowholditemtypeselection-label>` system
+   preference is set to 'Allow', this option will be displayed for the patron
+   to choose to limit the hold to a specific item type.
 
--  If allowed by the :ref:`OpacHoldNotes <OpacHoldNotes-label>` preference then
-   patrons can leave notes about their holds for the library by clicking
-   the 'Edit notes' button
+-  Request specific item group: if the
+   :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system preference
+   is set to 'Enable' and the record has :ref:`item groups <item-groups-label>`,
+   the patron can choose to place a hold on the next available item of a group,
+   rather than the next available item on the whole record or a specific item.
 
-   |image986|
+-  Hold notes: if the :ref:`OpacHoldNotes <opacholdnotes-label>` system
+   preference is enabled, patrons will be able to leave notes about their holds
+   for the library.
 
--  If the :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system
-   preference is set to 'Enable' and the record has
-   :ref:`item groups <item-groups-label>`, the patron can choose to place a hold
-   on the next available item of a group, rather than the next available item on
-   the whole record or a specific item.
+-  Depending on the
+   :ref:`circulation rules <circulation-and-fines-rules-label>` regarding
+   item-specific holds, the patron will be allowed to choose whether to place
+   the hold on the next available item or a specific item.
 
--  Depending on the rules you set regarding item specific holds in your
-   :ref:`circulation and fines rules <circulation-and-fines-rules-label>` the patron will be
-   allowed to choose whether to place the hold on the next available
-   copy and/or a specific copy.
+   |opacplaceholdspecific|
 
-   |image987|
-
-After clicking the 'Place hold' button the patron will be brought to their
-account page where they'll see all of the items they have on hold.
+After clicking the 'Confirm hold' button, the patron will be brought to their
+:ref:`account page <your-summary-label>` where they'll see all of the items
+they have on hold.
 
 .. _request-recalls-opac-label:
 

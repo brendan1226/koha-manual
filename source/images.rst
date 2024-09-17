@@ -1899,7 +1899,13 @@
         :alt: Single search result in the staff interface, among the options at the bottom, there is Holds and Place hold for March 2024 Book Club
 
 .. |placeholdmultiple| image:: images/circ/placeholdmultiple.png
-        :alt: Form for placing holds on multiple bibliographic records
+        :alt: Form for placing holds on multiple bibliographic records. There is a warning message at the top of the page stating 'Cannot place hold on some items No items available: One or more records have no items that can be held'. The hold form contains the fields Patron, Notes, Pickup at, and Hold expires on date. They are followed by a table of the titles to place on hold with the columns Selection, Pickup location, Title, Priority, and Information. One line in the table is highlighted and the information column states 'No items are available to be placed on hold'. The other lines are selected. There is a 'Place holds' button at the bottom of the page.
+
+.. |placeholdnextavailablefromitemgroup| image:: images/circ/placeholdnextavailablefromitemgroup.png
+        :alt: Section of the hold form to place a hold on the next available item from an item group. The section is selected and is highlighted in green with a green checkmark in the top left corner. The is a Pickup at field, followed by an item group table where the first column contains the selection radio button, the second column contains the item group name, and the third column contains barcodes for the holdable items in that group. The table is followed by a yellow Place hold button
+
+.. |placeholdnextavailableitem| image:: images/circ/placeholdnextavailableitem.png
+        :alt: Section of the hold form to place a hold on the next available item. The section is selected and is highlighted in green with a green checkmark in the top left corner. Fields are Pickup at, and Holds to place (count), followed by a yellow Place hold button
 
 .. |placeholdoptions| image:: images/circ/placeholdoptions.png
         :alt: The arrow button next to the 'Place hold' at the top of the search results in the staff interface is pressed and the options are: Place hold, Place hold for Eva Dillon, and Forget Eva Dillon
@@ -1909,6 +1915,9 @@
 
 .. |placeholdsingle| image:: images/circ/placeholdsingle.png
         :alt: Form for placing a hold on a single bibliographic record
+
+.. |placeholdspecificitem| image:: images/circ/placeholdspecificitem.png
+        :alt: Section of the hold form to place a hold on a specific item. The section is selected and is highlighted in green with a green checkmark in the top left corner. The section is a table with the following columns: Hold (radio button to select the item), Allowed pickup locations, Item type, Barcode, Item group, Home library, Last location, Call number, Copy number, Vol no. and Information. The table is followed by a yellow Place hold button
 
 .. |prevcheckout| image:: images/circ/warnings/prevcheckout.png
         :alt: Checkout warning message: Please confirm checkout Patron has previously checked out this title ... Check out anyway? Yes, check out (Y), No, don't check out (N)
@@ -2558,6 +2567,15 @@
 .. |OpacMySummaryNote| image:: images/opac/OpacMySummaryNote.png
         :alt: Top of the your summary page, under the title of the page, it is written Welcome Mary Burton, Click here if you're not Mary Burton and below that is a text that says This is OpacMySummaryNote.
 
+.. |opacplacehold| image:: images/opac/opacplacehold.png
+        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and cardnumber, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to show more options and a button 'Confirm hold'
+
+.. |opacplaceholdmore| image:: images/opac/opacplaceholdmore.png
+        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and cardnumber, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to hide options, a date field 'Hold not needed after', an option to place the hold on the next available item or a specific item and a button 'Confirm hold'
+
+.. |opacplaceholdspecific| image:: images/opac/opacplaceholdspecific.png
+        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and cardnumber, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to hide options, a date field 'Hold not needed after', an option to place the hold on the next available item or a specific item, the specific item option is selected, and it is followed by a table of the record's items with the following columns: Copy number which contains the copy number as well as the selection box, Item type, Barcode, Home library, Last location, Collection, Call number, Notes and Information. At the botton of the page is a 'Confirm hold' button.
+
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
         :alt: Bibliographic record details page in the OPAC
 
@@ -2565,7 +2583,7 @@
         :alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
 
 .. |opacsearchresults| image:: images/opac/opacsearchresults.png
-        :alt: Search results list in the OPAC, facets are on the left
+        :alt: Search results list in the OPAC, facets are on the left. At the top of the page it says 'Your search returned 7 results.' followed by an RSS icon. At the top of the results list, there are buttons: Highlight, Select all, Clear all, Select title to Add to cart or Add to list, Place hold, and Tag
 
 .. |opacselfcheckoutalreadycheckedout| image:: images/opac/opacselfcheckoutalreadycheckedout.png
         :alt: Self checkout pop-up, saying 'This item appears to be checked out to another patron, please return it to the desk'.
@@ -3986,11 +4004,6 @@
 .. |image979| image:: images/opac/cartcontents.png
 .. |image980| image:: images/opac/emailcart.png
 .. |image981| image:: images/opac/downloadcart.png
-.. |image982| image:: images/opac/opacplaceholdresults.png
-.. |image984| image:: images/opac/opacplaceholdsdetail.png
-.. |image985| image:: images/opac/opacplacehold.png
-.. |image986| image:: images/opac/holdnote.png
-.. |image987| image:: images/opac/opacplaceholdspecific.png
 .. |image989| image:: images/opac/tagsadded-results.png
 .. |image990| image:: images/opac/tagaddmultiple-results.png
 .. |image991| image:: images/opac/commentstab.png
