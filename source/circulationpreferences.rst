@@ -1206,98 +1206,6 @@ Description:
    :ref:`circulation and fines rules <circulation-and-fines-rules-label>` to 
    allow only a certain number of normal and on-site checkouts.
 
-.. _defaultlongoverduechargevalue-label:
-
-DefaultLongOverdueChargeValue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: Charge a lost item to the borrower's account when the
-:ref:`LOST authorized value<existing-values-label>` of the item changes to \_\_\_
-
-Values:
-
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
-
-Default: none
-
-Description:
-
--  Leave this field empty if you don't want to charge the user for lost
-   items. If you want the user to be charged, enter the
-   :ref:`LOST authorized value<existing-values-label>` you are using in the
-   :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
-   preference.
-
--  This preference is used when the :ref:`longoverdue cron
-   job <cron-long-overdues-label>` is called without the --charge parameter.
-
-.. Attention::
-
-   Prior to Koha version 23.11, you have to enter a numerical value in this
-   system preference, representing a lost
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
-
-.. _defaultlongoverduelostvalue-and-defaultlongoverduedays-label:
-
-DefaultLongOverdueLostValue and DefaultLongOverdueDays
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: By default, set the :ref:`LOST authorized value<existing-values-label>`
-of an item to \_\_\_ when the item has been overdue for more than \_\_\_ days.
-
-Values for DefaultLongOverdueLostValue:
-
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
-
-Default: none
-
-Description:
-
--  These preferences are used when the :ref:`longoverdue cron
-   job <cron-long-overdues-label>` is called without the --lost parameter. It
-   allows users to set the values of the :ref:`longoverdue
-   cron <cron-long-overdues-label>` without having to edit the crontab.
-   Setting the values to 'Lost' and 30 for example will mark the item with
-   the 'Lost' status after the item is 30 days overdue.
-
-.. Attention::
-
-   Prior to Koha version 23.11, you have to enter a numerical value in
-   DefaultLongOverdueLostValue, representing a lost
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
-
-.. _defaultlongoverdueskiploststatuses-label:
-
-DefaultLongOverdueSkipLostStatuses
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: When using the automatic item loss process, skip items with lost values
-matching any of \_\_\_ .
-
-Values for DefaultLongOverdueSkipLostStatuses:
-
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
-
-Default: none
-
-Description:
-
--  This system preference works in conjunction with the
-   :ref:`DefaultLongOverdueLostValue and DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
-   system preferences.
-
--  When lost items are not marked as returned and if the library is using
-   DefaultLongOverdueLostValue / DefaultLongOverdueDays and/or the
-   :ref:`long overdue cron <cron-long-overdues-label>`, they are still subject
-   to the long overdue cron. So an item that has already been marked Lost may
-   automatically roll to Long Overdue. A library may not want that lost value
-   to change. This becomes especially important with the introduction of
-   Claims Returned, which uses a variety of lost.
-
-- Leave this field empty if you don't want to skip any lost statuses.
-
-- Set to a list of comma separated values, e.g. 5,6,7.
-
 .. _homeorholdingbranch-label:
 
 HomeOrHoldingBranch
@@ -1335,38 +1243,6 @@ Description:
     It is not recommend that this setting be changed after initial setup
     of Koha because it will change the behavior of items already checked
     out.
-
-.. _issuelostitem-label:
-
-IssueLostItem
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: display a message
-
-Asks: When issuing an item that has been marked as lost, \_\_\_.
-
-Values:
-
--  display a message
-
-   |image29|
-
--  do nothing
-
-   -  This option will just check the item out without notifying you
-      that the item was marked lost.
-
--  require confirmation
-
-   |image30|
-
-Description:
-
--  This preference lets you define how library staff are notified that
-   an item with a lost status is being checked out. This will help staff
-   mark items as 'available' if you choose to 'display a message' or
-   'require confirmation.^ If you choose to 'do nothing,^ there will be
-   no notification that the item being checked out is marked as 'lost.^
 
 .. _issuinginprocess-label:
 
@@ -1447,38 +1323,6 @@ Description:
 
 -  Enter a positive integer, such as 5, to delay the loading of the table
    and prevent it from reloading after each check out.
-
-.. _marklostitemsasreturned-label:
-
-MarkLostItemsAsReturned
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Asks: \_\_\_ items as returned when flagged as lost.
-
-Default: Disable
-
-Values:
-
--  [Select All]
-
--  From the :ref:`'holds to pull' <holds-to-pull-label>` list
-
--  From the :ref:`batch item modification tool <batch-item-modification-label>`
-
--  From the items tab of the catalog module
-
--  From the :ref:`longoverdue cronjob <cron-long-overdues-label>`
-
--  When cataloging an item
-
--  When marking an item as a return claim
-
--  When receiving a payment for the items
-
-Description:
-
--  The library can choose which of these actions or all of these actions, does an
-   item gets automatically returned from the patron's account or not.
 
 .. _maxoutstanding-label:
 
@@ -4610,6 +4454,201 @@ Description:
    Prior to Koha version 23.11, you have to enter a numerical value in this
    system preference, representing a not for loan
    status in the :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
+
+.. _lostitempolicy-preferences-label:
+
+Lost item policy
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _defaultlongoverduechargevalue-label:
+
+DefaultLongOverdueChargeValue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Charge a lost item to the patron's account when the
+:ref:`LOST value<existing-values-label>` of the item changes to: \_\_\_
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  Leave this field empty if you don't want to charge the user for lost
+   items. If you want the user to be charged, enter the
+   :ref:`LOST authorized value<existing-values-label>` you are using in the
+   :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
+   preference.
+
+-  This preference is used when the
+   :ref:`longoverdue cron job <cron-long-overdues-label>` is called without the
+   :code:`--charge` parameter.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in this
+   system preference, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
+
+.. _defaultlongoverduelostvalue-and-defaultlongoverduedays-label:
+
+DefaultLongOverdueLostValue and DefaultLongOverdueDays
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: By default, set the :ref:`LOST value <existing-values-label>`
+of an item to \_\_\_ when the item has been overdue for more than \_\_\_ days.
+
+Values for DefaultLongOverdueLostValue:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  These system preferences are used to enable the automatic overdue item loss
+   process. Leave these fields empty if you don't want to activate this feature.
+
+-  Setting the values to 'Lost' and 30 for example will mark the item with the
+   'Lost' status after the item is 30 days overdue.
+
+-  These system preferences are used when the
+   :ref:`longoverdue cron job <cron-long-overdues-label>` is called without the
+   :code:`--lost` parameter.
+
+-  These system preferences allow users to set the values of the
+   :ref:`longoverdue cron <cron-long-overdues-label>` without having to edit
+   the crontab.
+
+.. Attention::
+
+   Prior to Koha version 23.11, you have to enter a numerical value in
+   DefaultLongOverdueLostValue, representing a lost
+   status in the :ref:`LOST authorized values list<existing-values-label>`.
+
+.. _defaultlongoverdueskiploststatuses-label:
+
+DefaultLongOverdueSkipLostStatuses
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When using the automatic item loss process, skip items with
+:ref:`LOST values <existing-values-label>` matching any of \_\_\_ .
+
+Values for DefaultLongOverdueSkipLostStatuses:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  This system preference works in conjunction with the
+   :ref:`DefaultLongOverdueLostValue and DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
+   system preferences.
+
+-  When lost items are not marked as returned and if the library is using
+   :ref:`DefaultLongOverdueLostValue/DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
+   or the :ref:`long overdue cron job <cron-long-overdues-label>`, they are
+   still subject to the long overdue cron job. So an item that has already been
+   marked as lost may automatically roll to 'Long Overdue'. A library may not
+   want that lost value to change. This becomes especially important with the
+   introduction of :ref:`claims returned <return-claim-label>`, which uses a
+   variety of lost statuses.
+
+- Leave this field empty if you don't want to skip any lost statuses.
+
+- Set to a list of comma separated values from the
+  :ref:`LOST authorized value category <existing-values-label>`, e.g. 5,6,7.
+
+.. _issuelostitem-label:
+
+IssueLostItem
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When issuing an item that has been marked as lost, \_\_\_.
+
+Values:
+
+-  display a message
+
+-  require confirmation
+
+-  do nothing
+
+Default: display a message
+
+Description:
+
+-  This system preference is used to define if and how staff members are
+   notified that an item with a lost status is being checked out. If they are
+   notified, they can change the status if necessary.
+
+-  If the system preference is set to 'display a message', the item will be
+   checked out, but there will be a message displayed reading 'This item has
+   been lost with a status of "X".'
+
+   |lostitemmsg|
+
+-  If the system preference is set to 'require confirmation', the item will not
+   be checked out and the staff member will have to click either 'Yes, check
+   out', or "No, don't check out" to confirm.
+
+   |lostitemconfirm|
+
+-  If the system preference is set to 'do nothing', the item will be checked
+   out as normal without any notification to the status.
+
+.. _marklostitemsasreturned-label:
+
+MarkLostItemsAsReturned
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Mark items as returned when flagged as lost \_\_\_
+
+Values:
+
+-  [Select All]
+
+-  from the :ref:`'Holds to pull' <holds-to-pull-label>` list
+
+-  from the :ref:`batch item modification tool <batch-item-modification-label>`
+
+-  from the :ref:`items tab <item-information-label>` of the catalog module
+
+-  from the :ref:`longoverdue cronjob <cron-long-overdues-label>`
+
+-  when :ref:`cataloging an item <adding-items-label>`
+
+-  when marking an item as a :ref:`return claim <return-claim-label>`
+
+-  when :ref:`receiving a payment <pay-and-writeoff-fines-label>` for the item
+
+Default:
+
+By default, the following options are selected
+
+-  from the :ref:`'Holds to pull' <holds-to-pull-label>` list
+
+-  from the :ref:`batch item modification tool <batch-item-modification-label>`
+
+-  from the :ref:`items tab <item-information-label>` of the catalog module
+
+-  from the :ref:`longoverdue cronjob <cron-long-overdues-label>`
+
+-  when :ref:`cataloging an item <adding-items-label>`
+
+-  when :ref:`receiving a payment <pay-and-writeoff-fines-label>` for the item
+
+Description:
+
+-  This system preference allows the library to choose which of these actions
+   trigger the return of an item from the patron's account when the item is
+   marked as lost.
+
+-  If no option is selected, the lost item will stay checked out in the
+   patron's account.
 
 .. _patron-restrictions-preferences-label:
 

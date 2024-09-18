@@ -1796,6 +1796,12 @@
 .. |holdwaitingwarn| image:: images/circ/holdwaitingwarn.png
         :alt: Warning message when attempting to checkout an item that is currently on hold and awaiting pickup to another patron. There are two options: Cancel hold and Revert waiting status. And three buttons: Yes, checkout, Don't checkout and print slip, or No, don't checkout.
 
+.. |lostitemmsg| image:: images/circ/warnings/lostitemmsg.png
+        :alt: Checkout message reading 'This item has been lost with a status of "Lost".'
+
+.. |lostitemconfirm| image:: images/circ/warnings/lostitemconfirm.png
+        :alt: Checkout warning message reading 'Please confirm checkout This item has been lost with a status of "Lost". Check out anyway?' Followed by two buttons Yes, check out (Y) and No, don't check out (N).
+
 .. |itemonhold| image:: images/circ/bundles/itemonhold.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Warning: Item xxxxx is on hold' and a button to 'Ignore holds and add to bundle'
 
@@ -3653,8 +3659,6 @@
 .. |image26| image:: images/admin/globalprefs/AgeRestrictionMarker.png
 .. |image27| image:: images/admin/globalprefs/AllowTooManyOverride-yes.png
 .. |image28| image:: images/admin/globalprefs/AllowTooManyOverride-no.png
-.. |image29| image:: images/admin/globalprefs/IssueLostItem-msg.png
-.. |image30| image:: images/admin/globalprefs/IssueLostItem-confirm.png
 .. |image31| image:: images/admin/globalprefs/OnSiteCheckoutsForce.png
 .. |image33| image:: images/admin/globalprefs/CircAutocompl.png
 .. |image34| image:: images/admin/globalprefs/FilterBeforeOverdueReport.png
@@ -3814,8 +3818,6 @@
 .. |image511| image:: images/circ/warnings/toomanycheckouts-no.png
 .. |image512| image:: images/circ/warnings/norenewals.png
 .. |image513| image:: images/circ/barcodefastadd.png
-.. |image514| image:: images/circ/lostitemmsg.png
-.. |image515| image:: images/circ/lostitemconfirm.png
 .. |image516| image:: images/circ/warnings/agewarning.png
 .. |image535| image:: images/circ/holdfound.png
 .. |image536| image:: images/circ/waitingstatus.png

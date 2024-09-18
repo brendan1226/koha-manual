@@ -496,6 +496,16 @@ notifying the librarian of why the patron cannot check items out.
    -  This can be set by the staff editing a patron record and
       :ref:`adding a flag <add-patron-flags-label>`.
 
+-  'This item has been lost with a status of "X".'
+
+   |lostitemmsg|
+
+   -  This message appears if the :ref:`IssueLostItem <issuelostitem-label>` is
+      set to 'display a message' and the item being checked out has a
+      :ref:`lost status <9521-lost-status-label>`.
+
+   -  The item is checked out.
+
 .. _check-out-warnings-label:
 
 Check out warnings
@@ -558,16 +568,16 @@ acknowledged before you will be able to continue checking items out.
    -  Learn more about :ref:`fast cataloging <fast-add-cataloging-label>` later in this
       manual.
 
--  Item being checked out is marked as 'lost'
+-  'This item has been lost with a status of "X". Check out anyway?'
 
-   -  Depending on the value in your :ref:`IssueLostItem <IssueLostItem-label>`
-      preference, you may just see a warning
+   |lostitemconfirm|
 
-      |image514|
+   -  This warning message appears if the
+      :ref:`IssueLostItem <issuelostitem-label>` system preference is set to
+      'require confirmation' and the item being checked out has a
+      :ref:`lost status <9521-lost-status-label>`.
 
-      or a confirmation box
-
-      |image515|
+   -  Staff must click 'Yes, check out' for the item to be checked out.
 
 -  Item being checked out is not recommended for a patron of this age
 
