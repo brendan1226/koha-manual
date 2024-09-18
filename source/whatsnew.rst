@@ -693,6 +693,18 @@ The new :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
 system preference allows you to automatically change an item's location when it
 is checked out.
 
+**UpdateItemLostStatusWhenPaid**
+
+The new :ref:`UpdateItemLostStatusWhenPaid <updateitemloststatuswhenpaid-label>`
+system preference allows you to set a status which will be automatically
+assigned to a lost item when the patron pays for it.
+
+**UpdateItemLostStatusWhenWriteoff**
+
+The new :ref:`UpdateItemLostStatusWhenWriteoff <updateitemloststatuswhenwriteoff-label>`
+system preference allows you to set a status which will be automatically
+assigned to a lost item when the charge is written off from the patron's account.
+
 **UpdateNotForLoanStatusOnCheckin**
 
 While not a new system preference,

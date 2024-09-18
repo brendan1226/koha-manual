@@ -4650,6 +4650,63 @@ Description:
 -  If no option is selected, the lost item will stay checked out in the
    patron's account.
 
+.. _updateitemloststatuswhenpaid-label:
+
+UpdateItemLostStatusWhenPaid
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Update item status to \_\_\_ when the outstanding balance is paid.
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  This system preference can be used to automatically change the
+   :ref:`lost status <9521-lost-status-label>` of a lost item when the patron
+   :ref:`pays for the item <pay-fine-in-full-label>`.
+
+-  For example, if the system preference has the value 'Lost and paid for',
+   when a patron :ref:`pays <pay-fine-in-full-label>` the replacement cost of
+   the lost item, the item's :ref:`lost status <9521-lost-status-label>` will
+   change to 'Lost and paid for'.
+
+.. _updateitemloststatuswhenwriteoff-label:
+
+UpdateItemLostStatusWhenWriteoff
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Update item status to \_\_\_ when the outstanding balance is written off.
+
+Values:
+
+-  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  This system preference can be used to automatically change the
+   :ref:`lost status <9521-lost-status-label>` of a lost item if the patron's
+   charge is :ref:`written off <writeoff-single-fine-label>`.
+
+-  For example, if the system preference has the value 'Lost and paid for',
+   when staff :ref:`writes off <writeoff-single-fine-label>` the replacement
+   cost of the lost item from a patron's account, the item's
+   :ref:`lost status <9521-lost-status-label>` will change to 'Lost and paid
+   for'.
+
 .. _patron-restrictions-preferences-label:
 
 Patron restrictions
