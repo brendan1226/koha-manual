@@ -856,6 +856,17 @@ Setting patron permissions
    expand the section and only check the permissions you want that staff members
    to have.
 
+-  To copy a patron's permssions to another, click the 'Copy settings' button,
+   then go to the other patron's permission and click 'Paste permissions'.
+
+   -  Click the arrow button next to the 'Copy settings' and choose
+      'Forget copied permissions' once you are done copying the permissions.
+
+   .. Admonition:: Version
+
+      The ability to copy permissions was added to Koha in version 24.05.
+
+
 .. _patron-permissions-defined-label:
 
 Patron permissions defined

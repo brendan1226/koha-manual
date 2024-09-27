@@ -100,6 +100,16 @@ It is now possible to assign catalog concerns to staff members when
 receive an email based on the TICKET\_ASSIGNED template, which is customizable
 in the :ref:`notices and slips tool <notices-and-slips-label>`.
 
+.. _whats-new-24-05-copy-permissions-label:
+
+Copying patron permissions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A 'Copy settings' button has been added to the
+:ref:`patron permissions <setting-patron-permissions-label>` as well as a
+'Paste permissions' button, which can be used to copy permissions from one
+patron to another,
+
 .. _whats-new-24-05-patron-email-messages-label:
 
 Sending custom emails to a patron
