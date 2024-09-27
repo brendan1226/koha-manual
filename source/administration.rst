@@ -5704,7 +5704,7 @@ The table shows:
 
   -  Punctuation: removes punctuation.
 
-  .  None: values are indexed as they are.
+  -  None: values are indexed as they are.
 
   .. Admonition:: Version
 
@@ -5884,7 +5884,7 @@ The table shows:
 
   -  Punctuation: removes punctuation.
 
-  .  None: values are indexed as they are.
+  -  None: values are indexed as they are.
 
   .. Admonition:: Version
 
