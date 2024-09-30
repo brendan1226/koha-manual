@@ -2657,9 +2657,9 @@ When an item in a rotating collection is checked in, library staff is
 notified that the item is part of a rotating collection and which branch
 it should be sent to if it is not at the correct one.
 
-   .. Warning::
+.. Warning::
 
-      The rotating collections tool will override all system preferences and circulation rules.
+   The rotating collections tool will override all system preferences and circulation rules.
 
 -  To create a new rotating collection, click the "New collection"
    button, fill in the title and description, and click "Submit". Once
