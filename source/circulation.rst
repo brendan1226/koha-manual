@@ -3264,6 +3264,13 @@ of the self check module.
 
 |image596|
 
+.. Note::
+
+   You can allow patrons from specific categories to check out several items at
+   once with the
+   :ref:`SCOBatchCheckoutsValidCategories <scobatchcheckoutsvalidcategories-label>`
+   system preference.
+
 When attempting to check items out there are some instances where error
 messages will appear and the patron will be directed to the librarian.
 This will happen even if you are allowing overrides on circulation

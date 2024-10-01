@@ -239,6 +239,8 @@ See also:
 
 -  :ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>`
 
+-  :ref:`SCOBatchCheckoutsValidCategories <scobatchcheckoutsvalidcategories-label>`
+
 .. _batchcheckoutsvalidcategories-label:
 
 BatchCheckoutsValidCategories
@@ -259,6 +261,8 @@ Description:
 See also:
 
 -  :ref:`BatchCheckouts <BatchCheckouts-label>`
+
+-  :ref:`SCOBatchCheckoutsValidCategories <scobatchcheckoutsvalidcategories-label>`
 
 .. _checkin-policy-label:
 
@@ -5442,6 +5446,47 @@ Description:
 -  This preference is used to determine if you want to allow patrons to return
    items through your self check machines. By default, Koha's self check-out
    interface is simply for checking items out.
+
+.. _scobatchcheckoutsvalidcategories-label:
+
+SCOBatchCheckoutsValidCategories
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Patron categories allowed to check out in a batch while logged into the
+self checkout system: \_\_\_
+
+Values:
+
+-  Values are the :ref:`patron categories <patron-categories-label>`; multiple
+   categories can be selected.
+
+Default: none
+
+Description:
+
+-  This system preference is used to determine which patron categories are
+   allowed to use batch checkout in the self checkout system.
+
+-  If this system preference is empty, no one can batch checkout through the
+   self checkout system. Checkouts must be done one at a time.
+
+.. Note::
+
+   The :ref:`BatchCheckouts <BatchCheckouts-label>` and
+   :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` system preferences must
+   be enabled for this system preference to have any effect.
+
+See also:
+
+-  :ref:`WebBasedSelfCheck <webbasedselfcheck-label>`
+
+-  :ref:`BatchCheckouts <batchcheckouts-label>`
+
+-  :ref:`BatchCheckoutsValidCategories <batchcheckoutsvalidcategories-label>`
 
 .. _scoloadcheckoutsbydefault-label:
 

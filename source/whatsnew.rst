@@ -248,6 +248,14 @@ preference allows libraries to choose which branchcode is stored in the
 statistics table when a renewal is done through the REST API. This helps for
 reports. The default is the API user library, which is the historical behavior.
 
+**SCOBatchCheckoutsValidCategories**
+
+The new :ref:`SCOBatchCheckoutsValidCategories <scobatchcheckoutsvalidcategories-label>`
+system preference, used with the :ref:`BatchCheckouts <BatchCheckouts-label>`
+and :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` system preferences,
+lets patrons of specific categories checkout several items at once in the
+:ref:`self checkout module <self-checkout-label>` rather than one by one.
+
 **SMSSendAdditionalOptions**
 
 The new :ref:`SMSSendAdditionalOptions <smssenduserdetails-label>`
