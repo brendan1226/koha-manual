@@ -1089,6 +1089,13 @@ after the number of days specified in the
 :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>` system
 preference.
 
+.. Note::
+
+   It is possible to set up return claims to be automatically resolved when the
+   item is checked in or checked out with the system preferences
+   :ref:`AutoClaimReturnStatusOnCheckin <autoclaimreturnstatusoncheckin-label>`
+   and :ref:`AutoClaimReturnStatusOnCheckout <autoclaimreturnstatusoncheckout-label>`.
+
 .. _bundles-circulation-label:
 
 Circulating bundles

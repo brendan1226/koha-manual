@@ -161,6 +161,20 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**AutoClaimReturnStatusOnCheckin**
+
+The new :ref:`AutoClaimReturnStatusOnCheckin <autoclaimreturnstatusoncheckin-label>`
+can be used to automatically
+:ref:`resolve return claims <resolve-return-claim-label>` when the item is
+checked in.
+
+**AutoClaimReturnStatusOnCheckout**
+
+The new :ref:`AutoClaimReturnStatusOnCheckout <autoclaimreturnstatusoncheckout-label>`
+can be used to automatically
+:ref:`resolve return claims <resolve-return-claim-label>` when the item is
+checked out.
+
 **EmailFieldSelection**
 
 The new :ref:`EmailFieldSelection <emailfieldselection-label>` system

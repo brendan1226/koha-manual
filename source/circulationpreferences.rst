@@ -4880,6 +4880,62 @@ These system preferences are used by the :ref:`return claims <return-claim-label
 feature, where staff can mark checkouts as 'claimed returned' when a patron
 says they returned an item, and track those claims.
 
+.. _autoclaimreturnstatusoncheckin-label:
+
+AutoClaimReturnStatusOnCheckin
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Automatically resolve the claim and change the resolution to the
+RETURN\_CLAIM\_RESOLUTION authorized value \_\_\_ upon check in.
+
+Values:
+
+-  Values are from the
+   :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  This system preference is used to automatically
+   :ref:`resolve return claims <resolve-return-claim-label>` when the item is
+   checked in.
+
+-  If the system preference is empty, the feature is disabled and return claims
+   must be resolved manually.
+
+.. _autoclaimreturnstatusoncheckout-label:
+
+AutoClaimReturnStatusOnCheckout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Automatically resolve the claim and change the resolution to the
+RETURN\_CLAIM\_RESOLUTION authorized value \_\_\_ upon check out.
+
+Values:
+
+-  Values are from the
+   :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <existing-values-label>`
+
+Default: none
+
+Description:
+
+-  This system preference is used to automatically
+   :ref:`resolve return claims <resolve-return-claim-label>` when the item is
+   checked out.
+
+-  If the system preference is empty, the feature is disabled and return claims
+   must be resolved manually.
+
 .. _claimreturnedchargefee-label:
 
 ClaimReturnedChargeFee
