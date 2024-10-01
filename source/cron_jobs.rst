@@ -655,14 +655,14 @@ Frequency suggestion: nightly
 
 ::
 
-  misc/cronjobs/longoverdue.pl --lost 30=1
+  misc/cronjobs/longoverdue.pl --lost 30=1 --confirm
 
 Will set the lost status to 1 for all items overdue for more than 30 days (up
 to 366 days).
 
 ::
 
-  misc/cronjobs/longoverdue.pl --lost 60=2 --charge 2
+  misc/cronjobs/longoverdue.pl --lost 60=2 --charge 2 --confirm
 
 Will set the lost status to 2 for all items overdue for more than 60 days (up
 to 366 days), and charge the patrons the replacement cost.
