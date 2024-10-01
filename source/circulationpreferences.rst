@@ -3495,16 +3495,21 @@ Description:
 .. _opacholdsifavailableatpickupexceptions-label:
 
 OPACHoldsIfAvailableAtPickupExceptions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: blank
+Asks: Patron categories not affected by
+:ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`: \_\_\_
 
-Asks: Patron categories not affected by :ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`
-\_\_\_ (list of patron categories separated with a pipe ^|^)
+Values:
+
+-  Values are the :ref:`patron categories <patron-categories-label>`; multiple
+   categories can be selected.
+
+Default: none
 
 Description:
 
--  Patron category codes listed here separated by a pipe ^|^ are unaffected by
+-  Patron categories selected here are unaffected by
    :ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`.
 
 .. _realtimeholdsqueue-label:
