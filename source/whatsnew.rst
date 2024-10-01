@@ -149,6 +149,20 @@ allows libraries to customize the text above the order table in a
 available when using the 'English 1-Page' option in the
 :ref:`OrderPdfFormat <orderpdfformat-label>` system preference.
 
+**DefaultLongOverduePatronCategories**
+
+The new :ref:`DefaultLongOverduePatronCategories <defaultlongoverduepatroncategories-label>`
+system preference can be used to limit the automatic long overdue process to
+specific patron categories. It replaces the :code:`--category` parameter in the
+:ref:`longoverdue cron job <cron-long-overdues-label>`.
+
+**DefaultLongOverdueSkipPatronCategories**
+
+The new :ref:`DefaultLongOverdueSkipPatronCategories <defaultlongoverdueskippatroncategories-label>`
+system preference can be used to *exclude* specific patron categories from the
+automatic long overdue process. It replaces the :code:`--skip-category`
+parameter in the :ref:`longoverdue cron job <cron-long-overdues-label>`.
+
 **EmailFieldSelection**
 
 The new :ref:`EmailFieldSelection <emailfieldselection-label>` system

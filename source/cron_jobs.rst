@@ -461,8 +461,10 @@ Frequency suggestion: nightly
     Staff can control some of the parameters for the longoverdue cron
     job with the
     :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`,
-    :ref:`DefaultLongOverdueSkipLostStatuses <defaultlongoverdueskiploststatuses-label>` and
-    :ref:`DefaultLongOverdueChargeValue <DefaultLongOverdueChargeValue-label>`
+    :ref:`DefaultLongOverdueSkipLostStatuses <defaultlongoverdueskiploststatuses-label>`,
+    :ref:`DefaultLongOverdueChargeValue <DefaultLongOverdueChargeValue-label>`,
+    :ref:`DefaultLongOverduePatronCategories <defaultlongoverduepatroncategories-label>`, and
+    :ref:`DefaultLongOverdueSkipPatronCategories <defaultlongoverdueskippatroncategories-label>`
     preferences.
 
 .. _cron-track-total-checkouts-label:

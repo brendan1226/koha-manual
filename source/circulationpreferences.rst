@@ -1206,6 +1206,98 @@ Description:
    :ref:`circulation and fines rules <circulation-and-fines-rules-label>` to 
    allow only a certain number of normal and on-site checkouts.
 
+.. _defaultlongoverduepatroncategories-label:
+
+DefaultLongOverduePatronCategories
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 24.05.
+
+Asks: Set the default patron categories to receive overdues to \_\_\_
+
+Values:
+
+-  Values are the :ref:`patron categories <patron-categories-label>`; multiple
+   categories can be selected.
+
+-  Default: none
+
+Description:
+
+.. Important::
+
+   This system preference will only be active if
+   :ref:`DefaultLongOverdueSkipPatronCategories <defaultlongoverdueskippatroncategories-label>`
+   is empty.
+
+-  This system preference is used to limit the automatic long overdue process
+   (enabled by the
+   :ref:`DefaultLongOverdueLostValue and DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
+   system preferences) to specific patron categories.
+
+   -  For example, you might want to only process long overdues automatically
+      for students but not anybody else.
+
+-  If this field is empty, all patron categories will be subject to the long
+   overdue process.
+
+-  This system preference is used when the
+   :ref:`longoverdue cron job <cron-long-overdues-label>` is called without the
+   :code:`--category` parameter.
+
+-  This system preference allows libraries to set the values of the
+   :ref:`longoverdue cron job <cron-long-overdues-label>` without having to edit
+   the crontab.
+
+.. _defaultlongoverdueskippatroncategories-label:
+
+DefaultLongOverdueSkipPatronCategories
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 24.05.
+
+Asks: Set the default patron categories to *not* receive overdues to \_\_\_
+
+Values:
+
+-  Values are the :ref:`patron categories <patron-categories-label>`; multiple
+   categories can be selected.
+
+-  Default: none
+
+Description:
+
+.. Important::
+
+   This system preference overrides the
+   :ref:`DefaultLongOverduePatronCategories <defaultlongoverduepatroncategories-label>`
+   system preference. Therefore, if it is filled, all patron categories except
+   the ones listed will be processed, regardless of the values in
+   :ref:`DefaultLongOverduePatronCategories <defaultlongoverduepatroncategories-label>`.
+
+-  This system preference is used to exclude specific patron categories from
+   the automatic long overdue process (enabled by the
+   :ref:`DefaultLongOverdueLostValue and DefaultLongOverdueDays <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
+   system preferences).
+
+   -  For example, you might want to process long overdues automatically
+      for everyone *except* students.
+
+-  If this field is empty, all patron categories will be subject to the long
+   overdue process.
+
+-  This system preference is used when the
+   :ref:`longoverdue cron job <cron-long-overdues-label>` is called without the
+   :code:`--skip-category` parameter.
+
+-  This system preference allows libraries to set the values of the
+   :ref:`longoverdue cron <cron-long-overdues-label>` without having to edit
+   the crontab.
+
 .. _homeorholdingbranch-label:
 
 HomeOrHoldingBranch
