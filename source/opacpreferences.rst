@@ -3594,23 +3594,27 @@ Description:
 PatronSelfRegistrationDefaultCategory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the patron category code \_\_\_ as the default patron category
-for patrons registered via the OPAC.
+Asks: Use \_\_\_ as the default patron category for patrons registered via the
+OPAC.
+
+Values:
+
+-  Values are the :ref:`patron categories <patron-categories-label>`
 
 Description:
 
--  Enter in the patron :ref:`category code <patron-categories-label>` for the 
-   category that all new patrons registered via the OPAC will be put in to.
+-  Choose the :ref:`patron category <patron-categories-label>` for the
+   category that all new patrons registered via the OPAC will be put into.
 
 .. Warning::
 
-    Do not use a regular :ref:`patron category <patron-categories-label>` for 
-    this, as any patron who has not completed the registration verification 
-    process will be deleted by the 
-    :ref:`cleanup\_database.pl script <cron-clean-up-database-label>` after the 
-    number of days indicated in 
-    :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>`, including regular 
-    patrons who have not registered online.
+    Do not use a regular :ref:`patron category <patron-categories-label>` for
+    this, as any patron who has not completed the registration verification
+    process will be deleted by the
+    :ref:`cleanup\_database.pl script <cron-clean-up-database-label>` after the
+    number of days indicated in
+    :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>`,
+    including regular patrons who have not registered online.
 
 .. Warning::
 
