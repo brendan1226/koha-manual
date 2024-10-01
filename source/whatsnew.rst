@@ -175,6 +175,20 @@ can be used to automatically
 :ref:`resolve return claims <resolve-return-claim-label>` when the item is
 checked out.
 
+**DefaultLongOverduePatronCategories**
+
+The new :ref:`DefaultLongOverduePatronCategories <defaultlongoverduepatroncategories-label>`
+system preference can be used to limit the automatic long overdue process to
+specific patron categories. It replaces the :code:`--category` parameter in the
+:ref:`longoverdue cron job <cron-long-overdues-label>`.
+
+**DefaultLongOverdueSkipPatronCategories**
+
+The new :ref:`DefaultLongOverdueSkipPatronCategories <defaultlongoverdueskippatroncategories-label>`
+system preference can be used to *exclude* specific patron categories from the
+automatic long overdue process. It replaces the :code:`--skip-category`
+parameter in the :ref:`longoverdue cron job <cron-long-overdues-label>`.
+
 **EmailFieldSelection**
 
 The new :ref:`EmailFieldSelection <emailfieldselection-label>` system
