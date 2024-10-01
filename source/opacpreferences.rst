@@ -3601,6 +3601,8 @@ Values:
 
 -  Values are the :ref:`patron categories <patron-categories-label>`
 
+Default: none
+
 Description:
 
 -  Choose the :ref:`patron category <patron-categories-label>` for the
