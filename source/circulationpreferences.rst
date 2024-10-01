@@ -248,9 +248,12 @@ BatchCheckoutsValidCategories
 
 Asks: Patron categories allowed to checkout in a batch: \_\_\_
 
-Default: none
+Values:
 
-Values: :ref:`patron categories<patron-categories-label>`
+-  Values are the :ref:`patron categories <patron-categories-label>`; multiple
+   categories can be selected.
+
+Default: none
 
 Description:
 
