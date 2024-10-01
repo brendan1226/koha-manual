@@ -231,6 +231,8 @@ Values:
 
 -  Values are the :ref:`patron categories <patron-categories-label>`
 
+Default: none
+
 Description:
 
 -  When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` 
