@@ -227,15 +227,15 @@ GoogleOpenIDConnectDefaultCategory
 Asks: Use this category code when automatically registering a Google OpenID 
 patron: \_\_\_
 
+Values:
+
+-  Values are the :ref:`patron categories <patron-categories-label>`
+
 Description:
 
 -  When :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` and :ref:`GoogleOpenIDConnectAutoRegister <GoogleOpenIDConnectAutoRegister-label>` 
    are enabled, this system preference determines the default patron category for 
    those patrons created automatically.
-
--  Enter a category code. Category codes can be found in the
-   :ref:`patron categories<patron-categories-label>` section of the 
-   administration module.
    
 -  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultBranch <GoogleOpenIDConnectDefaultBranch-label>` also.
 
