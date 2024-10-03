@@ -210,6 +210,13 @@ The new :ref:`HoldRatioDefault <holdratiodefault-label>` system preference
 enables libraries to choose the default value for the
 :ref:`hold ratios report <hold-ratios-label>`.
 
+**OPACAuthorIdentifiersAndInformation**
+
+The :ref:`OPACAuthorIdentifiersAndInformation <opacauthoridentifiersandinformation-label>`
+system preference replaces the :ref:`OPACAuthorIdentifiers <opacauthoridentifiers-label>`
+system preference. It is now used to display more information than simply the
+identifiers, such as the places of birth and death, the field of activity, etc.
+
 **PurgeListShareInvitesOlderThan**
 
 The :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`

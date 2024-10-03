@@ -1815,6 +1815,12 @@ Description:
 OPACAuthorIdentifiers
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference was replaced by the
+   :ref:`OPACAuthorIdentifiersAndInformation <opacauthoridentifiersandinformation-label>`
+   system preference from Koha version 24.05 on.
+
 Asks: \_\_\_ identifiers for authors and contributors to the detail pages in
 the OPAC.
 
@@ -1858,6 +1864,75 @@ Description:
          -  scopus
 
          -  viaf
+
+    -  Subfield a must contain the identifier
+
+.. _opacauthoridentifiersandinformation-label:
+
+OPACAuthorIdentifiersAndInformation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05. It replaces the
+   :ref:`OPACAuthorIdentifiers <opacauthoridentifiers-label>` system preference.
+
+Asks: Display this information about authors and contributors on OPAC detail
+pages: \_\_\_
+
+Values:
+
+-  Activity (372 $a $s $t)
+
+-  Address (371 $a $b $d $e)
+
+-  Associated group (373 $a $s $t $u $v $0)
+
+-  Electronic mail address (371 $m)
+
+-  Identifiers (024 $2 $a)
+
+-  Occupation (374 $a $s $t $u $v $0)
+
+-  Place of birth (370$a)
+
+-  Place of death (370$b)
+
+-  URI (371$u)
+
+Default: none
+
+.. Note::
+
+   This is currently only available for MARC21.
+
+Description:
+
+-  This system preference is used to display an 'Author information' tab in
+   the OPAC bibliographic record details page with the information selected.
+   This information comes from the authority record.
+
+   |authoridentifiersopac|
+
+.. Note::
+
+   In order to have the identifiers display, the authors' authority records
+   must have identifying information in 024.
+
+   |authority024|
+
+   -  Subfield 2 must contain the source of the identifier. Valid source codes
+      in $2 are currently:
+
+      -  loop
+
+      -  orcid
+
+      -  rid
+
+      -  scopus
+
+      -  viaf
 
     -  Subfield a must contain the identifier
 
