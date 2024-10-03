@@ -72,6 +72,15 @@ Values:
 
    |opacSerialDefaultTab-subtab|
 
+-  title notes tab
+
+   -  The title notes tab is the tab that shows the notes in the MARC record
+      (5XX in MARC21, for example).
+
+      .. Admonition:: Version
+
+         The 'title notes tab' option was added to Koha in version 24.05.
+
 Description:
 
 -  This system preference allows you to choose which tab user will see first 
