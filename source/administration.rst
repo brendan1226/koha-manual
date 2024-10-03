@@ -1496,13 +1496,26 @@ To add a new category:
 
    |addauthcat|
 
--  Limit your category code to 32 characters (something short to make it
-   clear what the category is for)
+-  Fill out the form
 
-   .. Warning::
+   -  Category: enter the category code for yhe new category. Limit your
+      category code to 32 characters (something short to make it clear what
+      the category is for).
 
-      A category code cannot have spaces or special characters other than
-      underscores and hyphens in it.
+      .. Warning::
+
+         A category code cannot have spaces or special characters other than
+         underscores and hyphens in it.
+
+   -  Restrict value to numbers only: check the box if the values in this
+      category should be numerical only. This will prevent staff from creating
+      authorized values that don't comply to this rule.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 24.05.
+
+-  Click 'Save'
 
 |authvalemptycat|
 
