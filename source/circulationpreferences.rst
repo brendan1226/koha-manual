@@ -3888,15 +3888,21 @@ Description:
 .. _circautoprintquickslip-label:
 
 CircAutoPrintQuickSlip
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: When an empty barcode field is submitted in circulation \_\_\_ .
 
 Default: open a print quick slip window
-
-Asks: When an empty barcode field is submitted in circulation \_\_\_
 
 Values:
 
 -  clear the screen
+
+-  do nothing
+
+   .. Admonition:: Version
+
+      The option to 'do nothing' was added to Koha in version 24.05.
 
 -  open a print quick slip window
 
