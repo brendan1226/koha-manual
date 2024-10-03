@@ -3203,66 +3203,80 @@ not on hold a local use will be recorded.
 .. _self-checkout-label:
 
 Self checkout
----------------------------------
+-------------------------------------------------------------------------------
 
-Koha comes with a very basic self checkout module. To enable this module
-you need to set the :ref:`WebBasedSelfCheck <WebBasedSelfCheck-label>` system
-preference to 'Enable.' To use this module you have to log in as a
+Koha comes with a very basic Web-based self checkout module where patrons can
+check out items to themselves.
+
+.. _self-checkout-setup-label:
+
+Setting up the self checkout module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+To enable this module, set the
+:ref:`WebBasedSelfCheck <webbasedselfcheck-label>` system preference to 'Enable'.
+
+To use this module you have to log in as a
 :ref:`staff member <add-a-staff-patron-label>` with the
 :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`.
 
-    **Note**
+.. Note::
 
-    Create a :ref:`staff patron <add-a-staff-patron-label>` specifically for this
-    action so that you don't leave a real staff client logged into a
-    computer all day
+   Create a :ref:`staff patron <add-a-staff-patron-label>` specifically for this
+   action so that you don't leave a real staff user logged into a computer all
+   day.
 
-There is no link to the Self checkout module, but a simple addition to
-the :ref:`OPACUserJS <OPACUserJS-label>` system preference can add one.
+   Furthermore, the
+   :ref:`self\_checkout\_module permission <permission-self-checkout-module-label>`
+   prevents the user from using the OPAC.
 
-::
+You can use the
+:ref:`AutoSelfCheckAllowed, AutoSelfCheckID and AutoSelfCheckPass <autoselfcheck-preferences-label>`
+system preferences to log in automatically as this staff user.
 
-    $(document).ready(function(){
-        $("#login .btn").parent().after("<p><a href=\"http://YOUR_KOHA_OPAC_URL/cgi-bin/koha/sco/sco-main.pl\" target=\"_blank\">Self-Checkout</a></p>");
-    });
+You can add content, like instructions on how to use the self checkout system
+for example, by using the SCOMainUserBlock or the SelfCheckHelpMessage display
+locations in the :ref:`HTML customizations tool <html-customizations-label>`.
 
-    **Important**
+Check the other
+:ref:`self checkout module system preferences <self-checkout-system-preferences-label>`
+to make sure they work for your library.
 
-    The code above has line breaks added to make it more readable,
-    please be sure to enter the above as one line in when putting it in
-    the system preference.
+.. _self-checkout-usage-label:
 
-The link will then appear at the bottom of the log in page:
+Using the self checkout module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-|image591|
-
-You can also access this module by going to:
+The module is available at:
 http://YOUR\_KOHA\_OPAC\_URL/cgi-bin/koha/sco/sco-main.pl
 
-When on the self checkout page, depending on the value in your
+.. Tip::
+
+   There is no link to the self checkout module from the OPAC. You can use
+   :ref:`HTML customizations <html-customizations-label>` to add the link on
+   the OPAC.
+
+When on the self checkout page, depending on the value in the
 :ref:`SelfCheckoutByLogin <selfcheckoutbylogin-label>` system preference
-you will be asked to enter your cardnumber
+you will be asked to enter either your card number
 
-|image592|
+|selfcheckout-logincardnumber|
 
-or your username and password
+or your username and password.
 
-|image593|
+|selfcheckout-login|
 
-Once you're logged in to the self check module you will be asked to scan
-the items you are checking out
+Once you're logged in to the self check module, you will be asked to scan
+the barcodes of the items to check out. A barcode scanner will usually do it
+automatically, but if you are entering the item barcode manually, hit 'Enter'
+or click the 'Submit' button after each barcode.
 
-|image594|
+|selfcheckoutuser|
 
-As you scan items they will appear below the barcode box
+As you scan items they will appear in the 'Checkouts' tab at the bottom of the
+page.
 
-|image595|
-
-When you are finished scanning items it is important to click the
-'Finish' button. This will prompt you to print a receipt and log you out
-of the self check module.
-
-|image596|
+|selfcheckoutsummary|
 
 .. Note::
 
@@ -3271,17 +3285,22 @@ of the self check module.
    :ref:`SCOBatchCheckoutsValidCategories <scobatchcheckoutsvalidcategories-label>`
    system preference.
 
-When attempting to check items out there are some instances where error
-messages will appear and the patron will be directed to the librarian.
+When you are finished scanning items, click the 'Finish' button. This will
+prompt you to print a receipt and log you out of the self check module.
+
+|selfcheckoutprintreceipt|
+
+When attempting to check items out, there are some instances where error
+messages will appear and the patron will be directed to the library staff.
 This will happen even if you are allowing overrides on circulation
-functions. Only a librarian can override a circulation block and so
-patrons must go to the librarian for help in these situations.
+functions. Only a staff member can override a circulation block and so
+patrons must go to the library staff for help in these situations.
 
-|image597|
+.. Note::
 
-You can add content, like instructions on how to use the self check-out system
-for example, by using the SCOMainUserBlock display location in the
-:ref:`HTML customizations tool <html-customizations-label>`.
+   The self checkout module can also be used to check in items, if the
+   :ref:`SCOAllowCheckin <scoallowcheckin-label>` system preference is set to
+   'Allow'.
 
 .. _self-checkin-label:
 

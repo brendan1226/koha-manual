@@ -5608,24 +5608,28 @@ SelfCheckoutByLogin
 Asks: Have patrons login into the web-based self checkout system with
 their \_\_\_.
 
-Default: Cardnumber
+Default: Username and password
 
 Values:
 
--  Cardnumber
+-  cardnumber
 
-   |image44|
-
--  Username and password
-
-   |image45|
+-  username and password
 
 Description:
 
 -  This preference lets you decide how your patrons will log in to the
-   self checkout machine. Either the patron's card number (barcode) or their
-   username and password set using the opac/staff username and
-   password fields on the :ref:`patron record <add-a-new-patron-label>`.
+   :ref:`self checkout module <self-checkout-label>`. Either the patron's
+   card number (barcode) or their username and password (the OPAC/Staff
+   interface login username and password fields in the
+   :ref:`patron record <add-a-new-patron-label>`).
+
+.. Warning::
+
+   If using 'cardnumber' and
+   :ref:`AutoSelfCheckAllowed <autoselfcheck-preferences-label>`, you should
+   set :ref:`SelfCheckAllowByIPRanges <selfcheckallowbyipranges-label>` to
+   prevent brute force attacks to gain patron information outside the library.
 
 .. _selfcheckreceiptprompt-label:
 
@@ -5731,5 +5735,3 @@ Description:
 
 -  If set to 'Enable', the :ref:`stock rotation module <stock-rotation-label>`
    will appear under Cataloging > Automation.
-
-

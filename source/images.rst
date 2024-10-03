@@ -1955,6 +1955,21 @@
 .. |schedule-pickup| image:: images/circ/curbsidepickups/schedule-pickup.png
         :alt: Curbside pickup management page, the Schedule pickup tab is selected and it contains a patron search box
 
+.. |selfcheckout-login| image:: images/circ/selfcheckout/selfcheckout-login.png
+        :alt: Self checkout login screen asking for the patron's login and password. It reads Self checkout system Log in to your account, there are two text input fields labeled Login and Password followed by a Log in button.
+
+.. |selfcheckout-logincardnumber| image:: images/circ/selfcheckout/selfcheckout-logincardnumber.png
+        :alt: Self checkout login screen asking for the patron's card number. It reads Self checkout system Please enter your card number, there is an input field followed by a Submit button.
+
+.. |selfcheckoutprintreceipt| image:: images/circ/selfcheckout/selfcheckoutprintreceipt.png
+        :alt: Pop-up modal asking Would you like to print a receipt? With two buttons: Print receipt and end session, and End session.
+
+.. |selfcheckoutsummary| image:: images/circ/selfcheckout/selfcheckoutsummary.png
+        :alt: Self checkout screen. At the bottom of the page in the Checkouts tab, the title, callnumber, and due date of the checked out item are displayed, as well as a Renew button.
+
+.. |selfcheckoutuser| image:: images/circ/selfcheckout/selfcheckoutuser.png
+        :alt: Self checkout screen. It reads Self checkout system You are logged in as Jordan Alford. Checkout, return, or renew an item: Scan a new item or enter its barcode. There is an input field followed by two buttons: Submit and Finish. At the bottom of the page, there are tabs to see the patron's checkouts, holds, and charges, currently all at 0.
+
 .. |setlibrary| image:: images/circ/setlibrarydropdown.png
         :alt: Dropdown menu with branches list in the Set library setting.
 
@@ -3672,8 +3687,6 @@
 .. |image39| image:: images/admin/globalprefs/ExportWithCsvProfile.png
 .. |image40| image:: images/admin/globalprefs/itemBarcodeFallbackSearch.png
 .. |image43| image:: images/admin/globalprefs/WaitingNotifyAtCheckin.png
-.. |image44| image:: images/circ/selfcheckout.png
-.. |image45| image:: images/circ/SelfCheckoutByLogin.png
 .. |image46| image:: images/admin/globalprefs/editionstab.png
 .. |image47| image:: images/admin/globalprefs/editions.png
 .. |image48| image:: images/admin/globalprefs/Babeltheque.png
@@ -3840,13 +3853,6 @@
 .. |image588| image:: images/circ/localuserecorded.png
 .. |image589| image:: images/circ/localusecheckin.png
 .. |image590| image:: images/circ/LOCvalues.png
-.. |image591| image:: images/circ/selfcheckoutlink.png
-.. |image592| image:: images/circ/selfcheckout.png
-.. |image593| image:: images/circ/SelfCheckoutByLogin.png
-.. |image594| image:: images/circ/selfcheckoutuser.png
-.. |image595| image:: images/circ/selfcheckoutsummary.png
-.. |image596| image:: images/circ/selfreceiptprint.png
-.. |image597| image:: images/circ/selfcheckoutfines.png
 .. |image598| image:: images/circ/offlinecirc.png
 .. |image599| image:: images/circ/syncoffline.png
 .. |image600| image:: images/circ/downloadoffline.png
