@@ -417,13 +417,29 @@ Description:
 -  This system preference determines after how many days expired patrons are 
    'administratively locked'. 
 
+-  The value should be a positive number.
+
 -  Administrative lock prevents patrons from logging into the OPAC.
 
-.. Note ::
+.. Note::
 
    This system preference requires the 
    :ref:`misc/cronjobs/cleanup_database.pl<cron-clean-up-database-label>` 
-   cronjob (no parameter necessary other than --confirm)
+   cronjob (no parameter necessary other than :code:`--confirm`)
+
+.. Note::
+
+   When the patron account is locked, there will be a message 'Account has been
+   administratively locked' in the patron's brief information panel on the left
+   side of the screen.
+
+   |patronadminlock|
+
+   To unlock a patron's account, a library staff member must manually
+   :ref:`change their password <patron-password-label>` from the staff
+   interface. If the :ref:`OpacResetPassword <opacresetpassword-label>` system
+   preference allows it, staff can manually send a password recovery email from
+   the patron's account.
 
 .. _maxfine-label:
 
@@ -1803,7 +1819,24 @@ Default: blank
 Description:
 
 -  This is used to block a patron's account after they entered the wrong password 
-   too many times
+   too many times.
+
+-  The value should be a positive number.
+
+.. Note::
+
+   When the patron reaches the number of failed attempts, their account will
+   be locked. There will be a message 'Account has been locked' in the patron's
+   brief information panel on the left side of the screen.
+
+   |patronlocked|
+
+   To unlock a patron's account, the patron can reset their password from the
+   OPAC if the :ref:`OpacResetPassword <opacresetpassword-label>` system
+   preference allows it. If patrons are not allowed to reset their password
+   from the OPAC, a library staff member must manually
+   :ref:`change their password <patron-password-label>` from the staff
+   interface.
 
 .. _minpasswordlength-label:
 

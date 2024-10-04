@@ -523,8 +523,14 @@
 .. |pa_class| image:: images/admin/patroncirc/pa_class.png
         :alt: Tables of all patron attribute types already set up, separated in two tables, 'Unclassified types' and 'Additional ID'
 
+.. |patronadminlock| image:: images/patrons/patronadminlock.png
+        :alt: Patron's brief information panel showing the patron's name, cardnumber, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been administratively locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
+
 .. |patroncatlist| image:: images/admin/patroncirc/patroncatlist.png
         :alt: Patron categories table
+
+.. |patronlocked| image:: images/patrons/patronlocked.png
+        :alt: Patron's brief information panel showing the patron's name, cardnumber, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
 
 .. |patronpermissions| image:: images/patrons/patronpermissions.png
         :alt: Form showing all patron permissions with none currently selected

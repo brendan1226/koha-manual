@@ -474,7 +474,11 @@ Patron passwords are not recoverable.
 The stars on the patron details page next to the password label are always there
 even if a password isn't set.
 
-If a patron forgets their password, the only option is to reset their password.
+If a patron forgets their password, or if a patron's account is 'locked' or
+'administratively locked' (see the
+:ref:`FailedLoginAttempts <failedloginattempts-label>` and the
+:ref:`LockExpiredDelay <lockexpireddelay-label>` system preferences,
+respectively), the only option is to reset their password.
 
 This can be done from the staff interface. To change the patron's password,
 click the 'Change password' button.
