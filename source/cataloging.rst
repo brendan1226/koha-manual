@@ -296,11 +296,11 @@ cataloging
 .. _advanced-editor-cataloging-label:
 
 Advanced editor cataloging
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-In order to use the Advanced cataloging editor you need to enable the
+In order to use the advanced cataloging editor, you need to enable the
 :ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>`
-preference.
+system preference.
 
 .. Note::
 
@@ -311,65 +311,67 @@ preference.
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to be able to use the advanced editor.
 
-    **Note**
+.. Note::
 
-    This feature does not currently include any support for
-    UNIMARC or NORMARC fixed fields.
+   This feature does not currently include any support for UNIMARC fixed fields.
 
-In the advanced editor once you've opened a blank framework or imported
-a record via Z39.50 you will be presented with the form to continue
-cataloging
+To catalog with the advanced editor, click the 'Advanced editor' button from the
+main cataloging page, or use the switch in the upper right corner of the
+:ref:`basic editor <basic-editor-cataloging-label>` screen.
 
-|image1263|
+Once you've opened a blank framework or imported a record via Z39.50 in the
+advanced editor, you will be presented with the form to continue cataloging.
 
-Using the search box on the left you can perform Z39.50 searches
+|advancededitor|
 
-|image642|
+Using the search boxes on the left, you can perform Z39.50 searches.
 
-And from those Z39.50 results you can view the marc record by clicking
+|advancedzresults|
+
+From those Z39.50 results you can view the MARC record by clicking
 the link to the right
 
-|image643|
+|advancedzviewmarc|
 
 Clicking 'Import' will bring the record in to the editor where you can
-perform your edits
+perform your edits.
 
-|image644|
+|advancedcataloging|
 
-    **Note**
+.. Note::
 
-    When adding a new field in the Advanced Editor, you need to key
-    underscores for a blank indicator, and surround the indicators with
-    spaces.
+   When adding a new field in the Advanced Editor, you need to key underscores
+   for a blank indicator, and surround the indicators with spaces.
 
-    **Note**
+.. Note::
 
-    You need to key a space before the first subfield delimiter, but not
-    before or after other subfield delimiters in the field.
+   You need to key a space before the first subfield delimiter, but not before
+   or after other subfield delimiters in the field.
 
 At the bottom of the editor you will see help from the Library of
-Congress for the field you are on. In cases where your MARC is invalid
-you will see red highlighting. To edit the record using only keyboard
-functions the Keyboard shortcuts button will inform you of the necessary
-commands.
+Congress (or the documentation from :ref:`MarcFieldDocURL <marcfielddocurl-label>`)
+for the field you are on.
 
-A clipboard is available to copy and paste text between fields. See the image
-and table below for the shortcuts used with the clipboard.
+In cases where your MARC is invalid, you will see red highlighting.
 
-|image645|
+The 'Keyboard shortcuts' button will inform you of the necessary commands to
+edit the record using only keyboard functions.
+
+A clipboard is available to copy and paste text between fields. See the table
+below for the shortcuts used with the clipboard.
 
 .. _advanced-cataloging-keyboard-shortcuts-label:
 
 Advanced cataloging keyboard shortcuts
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 The following keyboard shortcuts can be used in the advanced cataloging
-module to save time and clicking.
+editor to save time and clicks.
 
 +----------------+--------------------------------+
 | Shortcut       | Behavior                       |
 +================+================================+
-| Ctrl-C         | Copy current field             |
+| Ctrl-Alt-C     | Copy current field             |
 +----------------+--------------------------------+
 | Shift-Ctrl-C   | Copy current subfield          |
 +----------------+--------------------------------+
@@ -410,6 +412,14 @@ module to save time and clicking.
 |                | remapped)                      |
 +----------------+--------------------------------+
 
+.. Attention::
+
+   The default shortcut to copy the currrent field changed in Koha version
+   24.11. In prior versions, it was Ctrl-C.
+
+It is possible to change the keyboard shortcuts if the default ones don't suit
+your workflow by clicking 'Redefine shortcuts'. This will bring you to the
+:ref:`keyboard shortcuts <keyboard-shortcuts-label>` administration page.
 
 .. _advanced-cataloging-virtual-keyboard-label:
 

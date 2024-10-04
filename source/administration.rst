@@ -8015,4 +8015,25 @@ Because we made the field searchable, it will also be in the invoice search.
 
 .. TO DO: add an example for order basket additional field
 
-.. TO DO: add keyboard shortcuts section
+.. _keyboard-shortcuts-label:
+
+Keyboard shortcuts
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This section is used to redefine the keyboard shortcuts used in the
+:ref:`advanced cataloging editor <advanced-cataloging-keyboard-shortcuts-label>`.
+
+.. Note::
+
+   This section will only appear if the
+   :ref:`EnableAdvancedCatalogingEditor <enableadvancedcatalogingeditor-label>`
+   system preference is enabled.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_keyboard\_shortcuts permission <permission-manage-keyboard-shortcuts-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this section.
+
+.. TO DO: FINISH!

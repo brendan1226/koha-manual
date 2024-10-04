@@ -969,6 +969,18 @@
 .. |addtoitemgroup| image:: images/cataloging/itemgroups/addtoitemgroup.png
         :alt: Set item group for items form, there is only a drop-down with the different groups available
 
+.. |advancedcataloging| image:: images/cataloging/advancedcataloging.png
+        :alt: Advanced cataloging editor screen. The record is visible in the editor.
+
+.. |advancededitor| image:: images/cataloging/advancededitor.png
+        :alt: Advanced cataloging editor screen
+
+.. |advancedzresults| image:: images/cataloging/advancedzresults.png
+        :alt: Advanced cataloging editor Z39.50 search results. Servers are listed on the left with the number of results in parentheses. A table shows the results with the source, title, author, LCCN, ISBN, Edition, Published, and Tools. The Tools column contains links to View MARC and Import for each result.
+
+.. |advancedzviewmarc| image:: images/cataloging/advancedzviewmarc.png
+        :alt: Advanced cataloging editor Z39.50 search results. The MARC record is shown for one of the results. For that result, the link 'View MARC' in the Tools column is now 'Hide MARC'.
+
 .. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
         :alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
 
@@ -3859,10 +3871,6 @@
 .. |image637| image:: images/cataloging/clonesubfield.png
 .. |image640| image:: images/cataloging/savecataloging.png
 .. |image641| image:: images/cataloging/duprecordwarn.png
-.. |image642| image:: images/cataloging/advancedzresults.png
-.. |image643| image:: images/cataloging/advancedzviewmarc.png
-.. |image644| image:: images/cataloging/advancedcataloging.png
-.. |image645| image:: images/cataloging/advancedkeyshort.png
 .. |image646| image:: images/cataloging/analyticslink.png
 .. |image647| image:: images/cataloging/analyticsbarcode.png
 .. |image648| image:: images/cataloging/analyticlinksuccess.png
@@ -4139,7 +4147,6 @@
 .. |image1246| image:: images/circ/paypalpaid.png
 .. |image1260| image:: images/circ/pendingonsite.png
 .. |image1261| image:: images/circ/syncedoffline.png
-.. |image1263| image:: images/cataloging/advancededitor.png
 .. |image1264| image:: images/cataloging/uploadwarning.png
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
