@@ -3293,10 +3293,10 @@ Default: home library (homebranch)
 
 Description:
 
--  For an item currently away at a library that matches the pickup location of
-   holds placed on the 'next available item', this system preference determines
-   whether priority within the holds queue should be given to patrons from the
-   item's holding library or to patrons from the item's home library.
+-  This system preference determines whether a hold should be filled in priority
+   by an item currently at the library the hold will be collected from (holding library
+   option) or by an item whose home library matches the pickup library (home library
+   option).
 
 -  Setting this preference to 'holding library (holdingbranch)' will help minimize
    the number of items transferred between libraries.
@@ -3310,8 +3310,15 @@ Description:
 -  This preference can be used either on its own or in conjunction with the
    :ref:`LocalHoldsPriority, LocalHoldsPriorityPatronControl and LocalHoldsPriorityItemControl <localholdspriority-preferences-label>`
    preferences. After checking LocalHoldsPriority, Koha will look at
-   HoldsQueuePrioritizeBranch to decide how to fill the waiting holds. Using
-   HoldsQueuePrioritizeBranch means Koha will not skip any waiting patrons. 
+   HoldsQueuePrioritizeBranch to decide how to fill the waiting holds.
+
+   .. Note::
+
+      The difference between HoldsQueuePrioritizeBranch on one hand and
+      :ref:`LocalHoldsPriority, LocalHoldsPriorityPatronControl, LocalHoldsPriorityItemControl <localholdspriority-preferences-label>`
+      on the other is that the first only affects which item is chosen to fill a
+      hold, whereas the latter apply to which patron is given priority in
+      getting that item.
 
 .. _holdssplitqueue-label:
 
@@ -3396,11 +3403,11 @@ Description:
    returned, a local hold may be given priority for fulfillment even
    though it is of lower priority in the list of unfilled holds.
 
--  It means that when LocalHoldsPriority is set to 'Give', matching patrons will
+-  This means that when LocalHoldsPriority is set to 'Give', matching patrons will
    potentially jump the queue and be given priority for the item over other
    patrons whose holds were placed earlier.
 
--  Prioritization in the holds queue can also be refined using the :ref:`HoldsQueuePrioritizeBranch <holdsqueueprioritizebranch-label>`
+-  Prioritization of items in the holds queue can be refined using the :ref:`HoldsQueuePrioritizeBranch <holdsqueueprioritizebranch-label>`
    system preference.
 
 .. _maxreserves-label:
