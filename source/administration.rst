@@ -2775,7 +2775,7 @@ type' button at the top of the page
    in the OPAC.
 
 -  Searchable: check this box to make this attribute searchable in the staff
-   interface's patron search.
+   interface's :ref:`patron search <patron-search-label>`.
 
 -  Search by default: check this box to make this attribute searchable in the
    staff interface's 'standard' patron search, i.e., not a search on a

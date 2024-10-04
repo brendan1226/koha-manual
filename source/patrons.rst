@@ -4872,6 +4872,9 @@ for patrons in various different ways.
 
    -  Search all of the patron's other names fields
 
+Any :ref:`patron attribute type <patron-attribute-types-label>` marked as
+searchable will also be listed in this list.
+
 You can also choose to either search for fields that start with the
 string you entered or contain the string. Choosing 'Contains' will work
 like a wildcard search.
