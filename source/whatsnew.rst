@@ -274,6 +274,19 @@ path to that file needed to be specified in the koha-conf.xml file. With the
 system preference, the options can be updated without the need for a system
 administrator to change the file.
 
+**StaffLoginLibraryBasedOnIP**
+
+The new :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+system preference can be used to determine which library staff log into when
+accessing the staff interface, based on their computer's IP address.
+
+**StaffLoginRestrictLibraryByIP**
+
+The :ref:`StaffLoginRestrictLibraryByIP <StaffLoginRestrictLibraryByIP>`
+system preference replaces the AutoLocation system preference. It is used to
+determine which libraries a staff member can choose to log into when accessing
+the staff interface.
+
 **WaitingNotifyAtCheckout**
 
 The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`

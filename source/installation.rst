@@ -483,6 +483,12 @@ You have now finished using the onboarding tool and can log into the staff inter
       the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
       will be able to log into a library different from their home library.
 
+   .. Note::
+
+      The :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+      and :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
+      system preferences can limit which library you can log into.
+
 4. Click the *login* button to access the staff interface
 
 For example:

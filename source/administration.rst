@@ -142,12 +142,15 @@ To add a new library:
       |opacinfo|
 
    -  IP: this field does not have be filled in unless you plan on limiting
-      access to the staff interface to a specific IP address
+      access to the staff interface to a specific IP address or range of IP
+      addresses.
 
-      .. Warning::
+      .. Note::
 
-         An IP address is required if you have enabled
-         :ref:`AutoLocation <AutoLocation-label>`
+         Library IP addresses and ranges are used by the
+         :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+         and the :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
+         system preferences.
 
    -  MARC organization code: if this library has a specific
       `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_,
