@@ -468,8 +468,8 @@ top of the Item types page.
 
 -  Item types can be grouped together for searching at the same time.
    For example you can put DVDs and Blu-rays in to a group called Movie
-   and then they can be searched together. These groups are defined in
-   the ITEMTYPECAT :ref:`authorized value category <existing-values-label>`.
+   and then they can be searched together. These groups are defined in the
+   :ref:`ITEMTYPECAT authorized value category <itemtypecat-av-category-label>`.
 
 -  You can choose to have an image associated with your item type
 
@@ -1790,8 +1790,10 @@ To add a value:
          Authorized value is limited to 80 characters and cannot have spaces or
          special characters other than underscores and hyphens in it.
 
-         Some categories, such as SUGGEST\_STATUS, may have stricter limits.
-         Refer to the :ref:`Existing authorized values categories <existing-values-label>`
+         Some categories, such as
+         :ref:`SUGGEST\_STATUS <suggeststatus-av-category-label>`, may have
+         stricter limits. Refer to the
+         :ref:`existing authorized values categories <existing-values-label>`
          section above for specified limits.
 
    -  Description: use this field for the actual value that will be
@@ -8151,7 +8153,7 @@ Fill out the form
 
 -  Name: this is the name of the field as you want it to appear.
 
--  Authorized value category: if you want to add a drop-down menu to the field
+-  Authorized value category: if you want to add a dropdown menu to the field
    choose an :ref:`authorized value category <existing-values-label>` here (you
    can also :ref:`create a new authorized value category <add-new-authorized-value-category-label>`
    if you need to).
