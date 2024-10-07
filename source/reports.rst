@@ -154,8 +154,8 @@ Fill in the form presented
 
    |reportgroup|
 
-   Report groups are set in the REPORT\_GROUP
-   :ref:`authorized value category <existing-values-label>`.
+   Report groups are set in the
+   :ref:`REPORT\_GROUP authorized value category <reportgroup-av-category-label>`.
 
    .. Warning::
 
@@ -166,8 +166,8 @@ Fill in the form presented
    further organize your reports. Choose a subgroup from the list, or create
    one on the fly by choosing the 'or create' radio button.
 
-   Report subgroups are set in the REPORT\_SUBGROUP
-   :ref:`authorized value category <existing-values-label>`.
+   Report subgroups are set in the
+   :ref:`REPORT\_SUBGROUP authorized value category <reportsubgroup-av-category-label>`.
 
    .. Note::
 
