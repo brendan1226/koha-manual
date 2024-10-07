@@ -85,7 +85,7 @@ fill out the 'Collect payment' form.
    .. Note::
 
       The values are managed in the
-      :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+      :ref:`PAYMENT\_TYPE authorized value <paymenttype-av-category-label>`.
 
 -  Cash register: choose the cash register in which to enter the transaction.
 
