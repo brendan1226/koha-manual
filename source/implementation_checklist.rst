@@ -46,7 +46,7 @@ bit for importing into Koha.
 
       -  Lost status (:ref:`LOST <lost-av-category-label>`)
 
-      -  Not for loan status (:ref:`NOT\_LOAN <enotloan-av-category-label>`)
+      -  Not for loan status (:ref:`NOT\_LOAN <notloan-av-category-label>`)
 
       -  Damaged status (:ref:`DAMAGED <damaged-av-category-label>`)
 
