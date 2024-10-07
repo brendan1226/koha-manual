@@ -127,8 +127,8 @@ Once there you can add a new patron.
 
    .. Note::
 
-      The street type drop-down menu is populated by the ROADTYPE
-      :ref:`authorized values <existing-values-label>`
+      The street type drop-down menu is populated by the
+      :ref:`ROADTYPE authorized value category <roadtype-av-category-label>`.
 
    |addcontact|
 
@@ -172,8 +172,10 @@ Once there you can add a new patron.
 
    -  Sort 1 and 2 are used for statistical purposes within your library
 
-      -  You can create drop-down menus for these fields by adding values 
-         in the Bsort1 and Bsort2 :ref:`authorized values categories <existing-values-label>`
+      -  You can create dropdown menus for these fields by
+         :ref:`adding authorized values <add-new-authorized-value-label>` in
+         the :ref:`Bsort1 authorized value category <bsort1-av-category-label>`
+         or the :ref:`Bsort2 authorized value category <bsort2-av-category-label>`
 
    -  'Allow auto-renewal of items' is used to control whether this patron’s
       checkouts will be renewed according to the circulation rules. If set to
@@ -621,8 +623,8 @@ message in the drop-down menu.
 
 .. Note::
 
-   Predefined messages are added in the BOR\_NOTES
-   :ref:`authorized value category <existing-values-label>`
+   Predefined messages are added in the
+   :ref:`BOR\_NOTES authorized value category <bornotes-av-category-label>`.
 
 Once saved, the internal message is shown in bold red on the patron's detail
 page in the staff interface, at the top of the page just under the row of action
@@ -3578,8 +3580,8 @@ tendered' fields.
 
       .. Note::
 
-         This field will only appear if one or more values are defined under
-         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+         This field will only appear if one or more values are defined in the
+         :ref:`PAYMENT\_TYPE authorized value category <paymenttype-av-category-label>`.
 
       .. Note::
 
@@ -3674,8 +3676,8 @@ tendered' fields.
 
       .. Note::
 
-         This field will only appear if one or more values are defined under
-         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+         This field will only appear if one or more values are defined in the
+         :ref:`PAYMENT\_TYPE authorized value category <paymenttype-av-category-label>`.
 
       .. Note::
 
@@ -3763,8 +3765,8 @@ populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
 
       .. Note::
 
-         This field will only appear if one or more values are defined under
-         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+         This field will only appear if one or more values are defined in the
+         :ref:`PAYMENT\_TYPE authorized value category <paymenttype-av-category-label>`.
 
       .. Note::
 
@@ -3857,8 +3859,8 @@ populated for you in the 'Amount being paid' and the 'Amount tendered' fields.
 
       .. Note::
 
-         This field will only appear if one or more values are defined under
-         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+         This field will only appear if one or more values are defined in the
+         :ref:`PAYMENT\_TYPE authorized value category <paymenttype-av-category-label>`.
 
       .. Note::
 
@@ -4197,8 +4199,8 @@ fine amount.
 
       .. Note::
 
-         This field will only appear if one or more values are defined under
-         the :ref:`PAYMENT\_TYPE authorized value <existing-values-label>`.
+         This field will only appear if one or more values are defined in the
+         :ref:`PAYMENT\_TYPE authorized value category <paymenttype-av-category-label>`.
 
       .. Note::
 
@@ -4591,8 +4593,8 @@ From there, you can edit their housebound profile information.
 
   .. Note::
 
-     The frequencies are managed through the HSBND\_FREQ list of
-     :ref:`authorized values <existing-values-label>`.
+     The frequencies are managed through in the
+     :ref:`HSBND\_FREQ authorized value category <hsbndfreq-av-category-label>`.
 
 - Preferred materials: enter notes that will help the chooser choose appropriate
   documents for the housebound patron.
@@ -4962,8 +4964,8 @@ in the box, or choose a predefined message in the drop-down menu.
 
 .. Note::
 
-   Predefined messages are added in the BOR\_NOTES
-   :ref:`authorized value category <existing-values-label>`
+   Predefined messages are added in the
+   :ref:`BOR\_NOTES authorized value category <bornotes-av-category-label>`.
 
 Once saved, the patron will be able to see the message in the 
 :ref:`'Your summary' section <your-summary-label>` of their online account.
