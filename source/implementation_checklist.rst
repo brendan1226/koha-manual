@@ -38,19 +38,19 @@ bit for importing into Koha.
 
 -  Define all of your :ref:`authorized values <authorized-values-label>`
 
-   -  Collection codes (:ref:`CCODE <existing-values-label>`)
+   -  Collection codes (:ref:`CCODE <ccode-av-category-label>`)
 
-   -  Shelving locations (:ref:`LOC <existing-values-label>`)
+   -  Shelving locations (:ref:`LOC <loc-av-category-label>`)
 
    -  Item statuses
 
-      -  Lost status (:ref:`LOST <existing-values-label>`)
+      -  Lost status (:ref:`LOST <lost-av-category-label>`)
 
-      -  Not for loan status (:ref:`NOT\_LOAN <existing-values-label>`)
+      -  Not for loan status (:ref:`NOT\_LOAN <enotloan-av-category-label>`)
 
-      -  Damaged status (:ref:`DAMAGED <existing-values-label>`)
+      -  Damaged status (:ref:`DAMAGED <damaged-av-category-label>`)
 
-      -  Withdrawn status (:ref:`WITHDRAWN <existing-values-label>`)
+      -  Withdrawn status (:ref:`WITHDRAWN <withdrawn-av-category-label>`)
 
    -  Plus any others that are needed in your library
 
