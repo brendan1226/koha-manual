@@ -86,14 +86,15 @@ New functionalities in catalog concerns feature
 The :ref:`catalog concerns feature <catalog-concerns-label>` has been developed
 further in this cycle.
 
-You can now define custom statuses in the new TICKET\_STATUS
-:ref:`authorized value category <existing-values-label>` and these will appear
-when updating :ref:`catalog concerns <manage-catalog-concerns-label>`.
+You can now define custom statuses in the new
+:ref:`TICKET\_STATUS authorized value category <ticketstatus-av-category-label>`
+and these will appear when updating
+:ref:`catalog concerns <manage-catalog-concerns-label>`.
 
-You can now define custom resolutions in the new TICKET\_RESOLUTION
-:ref:`authorized value category <existing-values-label>` and these will appear
-when marking :ref:`catalog concerns <manage-catalog-concerns-label>` as
-'Resolved'.
+You can now define custom resolutions in the new
+:ref:`TICKET\_RESOLUTION authorized value category <ticketresolution-av-category-label>`
+and these will appear when marking
+:ref:`catalog concerns <manage-catalog-concerns-label>` as 'Resolved'.
 
 It is now possible to assign catalog concerns to staff members when
 :ref:`managing catalog concerns <manage-catalog-concerns-label>`. They will
