@@ -190,7 +190,7 @@ charge the patron for not picking up the hold.
 
 It is possible to add a cancellation reason with the --reason parameter.
 Use the cancellation code from the 
-:ref:`HOLD\_CANCELLATION authorized value category <existing-values-label>`
+:ref:`HOLD\_CANCELLATION authorized value category <holdcancellation-av-category-label>`
 
 Frequency suggestion: daily
 
