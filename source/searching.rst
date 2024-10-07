@@ -194,7 +194,7 @@ about indexes and which MARC fields are indexed in each in the
 
 .. Note::
 
-   If using :ref:`LOC authorized values<existing-values-label>` in the
+   If using :ref:`LOC authorized values <loc-av-category-label>` in the
    :ref:`item location field<adding-items-label>`, the location indexed is the
    authorized value code.
 
