@@ -1873,9 +1873,9 @@ To simply add the comment as an update, click the 'Update' button.
 
 .. Note::
 
-   If there are authorized values in the TICKET\_STATUS
-   :ref:`authorized value category <existing-values-label>`, the 'Update'
-   button will offer status options with your custom statuses.
+   If there are authorized values in the
+   :ref:`TICKET\_STATUS authorized value category <ticketstatus-av-category-label>`,
+   the 'Update' button will offer status options with your custom statuses.
 
    .. Admonition:: Version
 
@@ -1894,9 +1894,10 @@ If this concern is resolved, click the 'Resolve' button.
 
 .. Note::
 
-   If there are authorized values in the TICKET\_RESOLUTION
-   :ref:`authorized value category <existing-values-label>`, the 'Resolve'
-   button will offer resolution options with your custom resolution statuses.
+   If there are authorized values in the
+   :ref:`TICKET\_RESOLUTION authorized value category <ticketresolution-av-category-label>`,
+   the 'Resolve' button will offer resolution options with your custom
+   resolution statuses.
 
    .. Admonition:: Version
 
@@ -4298,7 +4299,7 @@ will return the number of items updated and a list of problematic items.
 -  No barcode: the barcode doesn't exist.
 
 -  Unknown not-for-loan status: the item has 'not for loan' status that is not 
-   in the :ref:`NOT\_LOAN authorized values list <existing-values-label>`
+   in the :ref:`NOT\_LOAN authorized value category <notloan-av-category-label>`
 
 -  Item may be shelved out of order: the callnumber is out of order
 
@@ -4645,8 +4646,8 @@ indicates if the record should be hidden from the OPAC.
 In this field, '1' means the record will be hidden in the OPAC, and '0' (or 
 empty) means the record will be visible in the OPAC.
 
-You can use the :ref:`YES\_NO authorized value list<existing-values-label>` in 
-this field if you don't want to remember the numerical values.
+You can use the :ref:`YES\_NO authorized value category <yesno-av-category-label>`
+in this field if you don't want to remember the numerical values.
 
 Indexed in: suppress
 
@@ -4706,10 +4707,10 @@ Values
 -  The withdrawn status is numerical, '0' (or empty) means 'not withdrawn' and any 
    other number means 'withdrawn'.
 
--  By default, the field is associated with the WITHDRAWN 
-   :ref:`authorized value category <existing-values-label>` so you don't have to 
-   remember the numerical values. The default values in the WITHDRAWN authorized 
-   value category are:
+-  By default, the field is associated with the
+   :ref:`WITHDRAWN authorized value category <withdrawn-av-category-label>` so
+   you don't have to remember the numerical values. The default values in the
+   :ref:`WITHDRAWN authorized value category <withdrawn-av-category-label>` are
 
    -  1: Withdrawn
 
@@ -4778,24 +4779,26 @@ Values
 -  The lost status is numerical, '0' (or empty) means 'not lost' and any 
    other number means 'lost'.
 
--  By default, the field is associated with the LOST 
-   :ref:`authorized value category <existing-values-label>` so you don't have to 
-   remember the numerical values. The default values in the LOST authorized 
-   value category are:
+-  By default, the field is associated with the
+   :ref:`LOST authorized value category <lost-av-category-label>` so you don't
+   have to remember the numerical values. The default values in the
+   :ref:`LOST authorized value category <lost-av-category-label>` are
 
    -  1: Lost
 
-   -  2: Long Overdue (Lost)
+   -  2: Long overdue (lost)
 
-   -  3: Lost and Paid For
+   -  3: Lost and paid for
 
    -  4: Missing
+
+   -  5: Missing from bundle
 
 Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>` (lost items will be marked 
+   -  :ref:`Search results <search-results-label>` (lost items will be marked
       as unavailable)
   
    -  Holdings table in the record's detail page
@@ -4928,7 +4931,7 @@ Uses
 
 -  This field is used to set the damaged status of the item. 
 
--  In the :ref:`search results<search-results-label>`, the damaged item will be 
+-  In the :ref:`search results<search-results-label>`, the damaged item will be
    marked as unavailable.
 
 Effects on circulation 
@@ -4943,10 +4946,10 @@ Values
 -  The damaged status is numerical, '0' (or empty) means 'not damaged' and any 
    other number means 'damaged'.
 
--  By default, the field is associated with the DAMAGED 
-   :ref:`authorized value category <existing-values-label>` so you don't have to 
-   remember the numerical values. The default values in the DAMAGED authorized 
-   value category are:
+-  By default, the field is associated with the
+   :ref:`DAMAGED authorized value category <damaged-av-category-label>` so you
+   don't have to remember the numerical values. The default values in the
+   :ref:`DAMAGED authorized value category <damaged-av-category-label>` are
 
    -  1: Damaged
 
@@ -4954,7 +4957,7 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>` (damaged items will be 
+   -  :ref:`Search results <search-results-label>` (damaged items will be
       marked as unavailable)
  
    -  Holdings table in the record's detail page
@@ -4964,7 +4967,7 @@ Display
  
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (damaged items will be 
+   -  :ref:`Search results <search-results-label>` (damaged items will be
       marked as unavailable)
 
    -  Holdings table in the record's detail page
@@ -5007,12 +5010,13 @@ Values
    Unlike other statuses, the restricted status can only be 0 (not restricted) 
    or 1 (restricted).
 
--  By default, the field is associated with the RESTRICTED 
-   :ref:`authorized value category <existing-values-label>` so you don't have to 
-   remember the numerical values. The default values in the RESTRICTED authorized 
-   value category are:
+-  By default, the field is associated with the
+   :ref:`RESTRICTED authorized value category <restricted-av-category-label>`
+   so you don't have to remember the numerical values. The default values in
+   the :ref:`RESTRICTED authorized value category <restricted-av-category-label>`
+   are
 
-   -  1: Access Restricted
+   -  1: Restricted access
 
 Display
 
@@ -5107,22 +5111,24 @@ Values
 -  Positive values (> 0) mean that the item cannot be checked out nor be put on 
    hold.
 
--  By default, the field is associated with the NOT\_LOAN 
-   :ref:`authorized value category <existing-values-label>` so you don't have to 
-   remember the numerical values. The default values in the NOT\_LOAN authorized 
-   value category are:
+-  By default, the field is associated with the
+   :ref:`NOT\_LOAN authorized value category <notloan-av-category-label>` so
+   you don't have to remember the numerical values. The default values in the
+   :ref:`NOT\_LOAN authorized value category <notloan-av-category-label>` are
 
-   -  -1: Ordered
+   -  -1: On order
 
-   -  1: Not For Loan 
+   -  1: Not for loan
 
-   -  2: Staff Collection
+   -  2: Staff collection
+
+   -  3: Added to bundle
 
 Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>` (not for loan item will be 
+   -  :ref:`Search results <search-results-label>` (not for loan item will be
       marked as unavailable or for reference use only (see 
       :ref:`Reference_NFL_Statuses <Reference_NFL_Statuses-label>`))
    
@@ -5174,9 +5180,10 @@ Uses
    
 Values 
 
--  By default, the field is associated with the CCODE 
-   :ref:`authorized value category <existing-values-label>`. The default values 
-   in the CCODE authorized value category are:
+-  By default, the field is associated with the
+   :ref:`CCODE authorized value category <ccode-av-category-label>`. The
+   default values in the
+   :ref:`CCODE authorized value category <ccode-av-category-label>` are
 
    -  FIC: Fiction
 
@@ -5480,29 +5487,30 @@ Uses
    
 Values 
 
--  By default, the field is associated with the LOC 
-   :ref:`authorized value category <existing-values-label>`. The default values 
-   in the LOC authorized value category are:
+-  By default, the field is associated with the
+   :ref:`LOC authorized value category <loc-av-category-label>`. The default
+   values in the :ref:`LOC authorized value category <loc-av-category-label>`
+   are
+
+   -  AV: Audio visual
+
+   -  CART: Book cart
+
+   -  CHILD: Children's area
 
    -  FIC: Fiction
 
-   -  CHLID: Children's Area 
+   -  GEN: General stacks
 
-   -  DISPLAY: On Display 
-   
-   -  NEW: New Materials Shelf 
-   
-   -  STAFF: Staff Office 
-   
-   -  GEN: General Stacks 
-   
-   -  AV: Audio Visual 
-   
-   -  REF: Reference 
-   
-   -  CART: Book Cart 
-   
-   -  PROC: Processing Center 
+   -  NEW: New materials shelf
+
+   -  DISPLAY: On display
+
+   -  PROC: Processing center
+
+   -  REF: Reference
+
+   -  STAFF: Staff office
    
 -  The default value for new items can be set using the 
    :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>` system preference 
@@ -5511,7 +5519,7 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>`
+   -  :ref:`Search results <search-results-label>`
    
    -  The locations will be part of the 
       :ref:`facets in the search results <search-results-label>`
@@ -5814,9 +5822,9 @@ Values
 
 -  The stack number should be numerical
 
--  By default, the field is associated with the STACK
-   :ref:`authorized value category <existing-values-label>` so you don't have to 
-   remember the numerical values. There are no default values.
+-  By default, the field is associated with the
+   :ref:`STACK authorized value category <stack-av-category-label>` so you
+   don't have to remember the numerical values. There are no default values.
    
 Display 
 
