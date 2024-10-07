@@ -76,7 +76,7 @@ contacts and ordering information.
 
          By default, this field is a free text field. If you'd rather have a
          drop-down menu, :ref:`add values <add-new-authorized-value-label>` in
-         the VENDOR\_TYPE :ref:`authorized value category <existing-values-label>`.
+         the :ref:`VENDOR\_TYPE authorized value category <vendortype-av-category-label>`.
 
    -  Aliases: add one or more aliases to a vendor as additional keywords to
       search with in the :ref:`vendor search <vendor-search-label>`. For example,
@@ -127,8 +127,7 @@ contacts and ordering information.
          .. Note::
 
             Values in this drop-down menu are managed in the
-            VENDOR\_INTERFACE\_TYPE
-            :ref:`authorized value category <existing-values-label>`.
+            :ref:`VENDOR\_INTERFACE\_TYPE authorized value category <vendorinterfacetype-av-category-label>`.
 
       -  URI: enter the interface's URL address.
 
@@ -361,8 +360,8 @@ To record a new issue,
 
       .. Note::
 
-         Values in this drop-down menu are managed in the VENDOR\_ISSUE\_TYPE
-         :ref:`authorized value category <existing-values-label>`.
+         Values in this drop-down menu are managed in the
+         :ref:`VENDOR\_ISSUE\_TYPE authorized value category <vendorissuetype-av-category-label>`.
 
    -  Started on: choose the date on which the issue started.
 
@@ -449,8 +448,8 @@ Ordered and Rejected.
 .. Note::
   
    If your workflow requires more statuses for suggestion management, you can 
-   add more using the SUGGEST\_STATUS 
-   :ref:`authorized values category <existing-values-label>`.
+   add more using the
+   :ref:`SUGGEST\_STATUS authorized values category <suggeststatus-av-category-label>`.
 
 Each suggestion will show the name of the staff member who managed the 
 suggestion as well as the date when it was managed.
@@ -497,11 +496,11 @@ for your selection in the 'Change selected suggestions' section below.
 .. Note::
   
    If your workflow requires more statuses for suggestion management, you can 
-   add more using the SUGGEST\_STATUS 
-   :ref:`authorized values category <existing-values-label>`.
+   add more using the
+   :ref:`SUGGEST\_STATUS authorized values category <suggeststatus-av-category-label>`.
 
 Reasons for accepting and rejecting suggestions are defined by the
-SUGGEST :ref:`authorized value category <existing-values-label>`.
+:ref:`SUGGEST authorized value category <suggest-av-category-label>`.
 
 |suggestionsreasons|
 
@@ -545,11 +544,11 @@ made the suggestion. The notices can be edited in the
 
 .. Note::
   
-   If you add custom statuses in the SUGGEST\_STATUS 
-   :ref:`authorized values<existing-values-label>`, you can 
-   :ref:`add corresponding notices<adding-notices-and-slips-label>` with the same 
-   names, taking care to choose the 'Suggestions' module when creating the new 
-   notices.
+   If you add custom statuses in the
+   :ref:`SUGGEST\_STATUS authorized values <suggeststatus-av-category-label>`,
+   you can :ref:`add corresponding notices <adding-notices-and-slips-label>`
+   with the same names, taking care to choose the 'Suggestions' module when
+   creating the new notices.
 
 .. _editing-suggestions-label:
 
@@ -570,12 +569,12 @@ and choosing the new item type in the 'Update item types with' drop down menu.
 
 .. Note::
 
-   The item types in this list are populated by the SUGGEST\_FORMAT 
-   :ref:`authorized value category<existing-values-label>`.
+   The item types in this list are populated by the
+   :ref:`SUGGEST\_FORMAT authorized value category <suggestformat-av-category-label>`.
 
 You can also change the manager of the selected suggestions by clicking the 
 'Select manager' link and searching your user database. The new manager will 
-receive the :ref:`NOTIFY\_MANAGER notice<existing-notices-and-slips-label>`.
+receive the :ref:`NOTIFY\_MANAGER notice <existing-notices-and-slips-label>`.
 
 .. Note::
   
@@ -1751,7 +1750,7 @@ This will prompt you to enter your reason and confirm cancellation.
 .. Note::
   
    The cancellation reasons drop-down menu are populated by the 
-   ORDER\_CANCELLATION\_REASON :ref:`authorized values category<existing-values-label>`.
+   :ref:`ORDER\_CANCELLATION\_REASON authorized values category <ordercancellationreason-av-category-label>`.
    If there aren't any authorized values in that category, it will be a free 
    text field instead of a drop-down menu.
 
