@@ -501,8 +501,8 @@ Description:
 -  This system preference is used to completely exclude items with 'not for loan' 
    values from filling holds.
 
--  Enter :ref:`NOT\_LOAN authorized values <existing-values-label>` separated 
-   by pipes (\|).
+-  Enter :ref:`NOT\_LOAN authorized values <notloan-av-category-label>`
+   separated by pipes (\|).
 
 .. _storelastborrower-label:
 
@@ -574,9 +574,9 @@ Values:
 
 Description: 
 
--  This system preference controls whether or not items that have a 
-   :ref:`NOT_LOAN authorized value <existing-values-label>` smaller than 0 
-   (which means that the item can be put on hold, but not checked out), should 
+-  This system preference controls whether or not items that have a
+   :ref:`NOT_LOAN authorized value <notloan-av-category-label>` smaller than 0
+   (which means that the item can be put on hold, but not checked out), should
    be used to fill holds.
 
 .. _updateitemlocationoncheckin-label:
@@ -596,7 +596,7 @@ Description:
    the item's current location, it will be updated to match the location value
    on the right of the colon (:).
 
--  The values are the LOC :ref:`authorised values <existing-values-label>`.
+-  The values are the :ref:`LOC authorized values <loc-av-category-label>`.
 
 -  For example, :code:`STAFF: GEN` will move an item from the staff office to the
    general collection when the item is checked in.
@@ -662,7 +662,7 @@ Description:
    the item's current status, it will be updated to match the status value
    on the right of the colon (:).
 
--  The values are the NOT\_LOAN :ref:`authorised values <existing-values-label>`.
+-  The values are the :ref:`NOT\_LOAN authorized values <notloan-av-category-label>`.
 
 -  The item type codes are from the :ref:`item types <item-types-label>`.
 
@@ -2024,7 +2024,7 @@ Description:
    the item's current location, it will be updated to match the location value
    on the right of the colon (:).
 
--  The values are the LOC :ref:`authorised values <existing-values-label>`.
+-  The values are the :ref:`LOC authorized values <loc-av-category-label>`.
 
 -  For example, :code:`STAFF: GEN` will move an item from the staff office to the
    general collection when the item is checked out.
@@ -2082,7 +2082,7 @@ Description:
    the item's current status, it will be updated to match the status value
    on the right of the colon (:).
 
--  The values are the NOT\_LOAN :ref:`authorised values <existing-values-label>`.
+-  The values are the :ref:`NOT\_LOAN authorized values <notloan-av-category-label>`.
 
 -  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be
    available for loan
@@ -3768,35 +3768,34 @@ Description:
 -  This is a list of values to update an item when it is marked as lost from
    the holds to pull screen. For example, write "itemlost: 1" to set the items.
    itemlost value to 1 when the item is marked as lost. This will use the authorized
-   value 1 from the :ref:`LOST authorized value list<existing-values-label>`.
+   value 1 from the :ref:`LOST authorized value category <lost-av-category-label>`.
 
 -  Examples of keywords:
 
-   -  itemlost: lost status, uses the 
-      :ref:`LOST authorized values list<existing-values-label>`
+   -  itemlost: lost status, uses the
+      :ref:`LOST authorized value category <lost-av-category-label>`
 
-   -  notforloan: not for loan status, uses the 
-      :ref:`NOT_LOAN authorized values list<existing-values-label>`
+   -  notforloan: not for loan status, uses the
+      :ref:`NOT\_LOAN authorized value category <notloan-av-category-label>`
 
-   -  withdrawn: withdrawn status, uses the 
-      :ref:`WITHDRAWN authorized values list<existing-values-label>`
+   -  withdrawn: withdrawn status, uses the
+      :ref:`WITHDRAWN authorized value category <withdrawn-av-category-label>`
 
-   -  damaged: damaged status, uses the 
-      :ref:`DAMAGED authorized values list<existing-values-label>`
+   -  damaged: damaged status, uses the
+      :ref:`DAMAGED authorized value category <damaged-av-category-label>`
 
-   -  location: location code, uses the 
-      :ref:`LOC authorized values list<existing-values-label>`
+   -  location: location code, uses the
+      :ref:`LOC authorized value category <loc-av-category-label>`
 
-   -  ccode: collection code, uses the 
-      :ref:`CCODE authorized values list<existing-values-label>`
+   -  ccode: collection code, uses the
+      :ref:`CCODE authorized value category <ccode-av-category-label>`
 
 -  This preference requires that the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>` system
    preference be set to either 'Allow' option
 
+.. Warning::
 
-.. Warning ::
-
-   Requires YAML syntax to work
+   Requires YAML syntax to work.
 
    This means
 
@@ -4542,12 +4541,12 @@ Item bundles
 BundleLostValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to 
+Asks: Use the :ref:`LOST authorized value <lost-av-category-label>` \_\_\_ to
 represent 'missing from bundle' at return.
 
 Values:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: Missing from bundle
 
@@ -4557,27 +4556,29 @@ Description:
    status of the item when it is missing from it's bundle upon checkin.
 
 -  The default value for this preference is the 'Missing from bundle'
-   status in the default values for the LOST category. If you didn't install the
-   default values, make sure the system preference value refers to an actual
-   lost status.
+   status in the default values for the
+   :ref:`LOST authorized value category <lost-av-category-label>`. If you
+   didn't install the default values, make sure the system preference value
+   refers to an actual lost status.
 
 .. Attention::
 
    Prior to Koha version 23.11, you have to enter a numerical value in this
-   system preference, representing a lost 
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
+   system preference, representing a lost
+   status in the :ref:`LOST authorized values category <lost-av-category-label>`.
 
 .. _bundlenotloanvalue-label:
 
 BundleNotLoanValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the :ref:`NOT_LOAN authorized value<existing-values-label>` \_\_\_ to
-represent 'added to bundle' when an item is attached to bundle.
+Asks: Use the :ref:`NOT\_LOAN authorized value <notloan-av-category-label>`
+\_\_\_ to represent 'added to bundle' when an item is attached to bundle.
 
 Values:
 
--  Values are from the :ref:`NOT_LOAN authorized value category <existing-values-label>`
+-  Values are from the
+   :ref:`NOT\_LOAN authorized value category <notloan-av-category-label>`
 
 Default: Added to bundle
 
@@ -4588,16 +4589,17 @@ Description:
    cannot be circulated by itself, but only as part as the bundle.
 
 -  The default value for this preference is the 'Added to bundle'
-   status in the default values for the NOT\_LOAN category. If you didn't
-   install the default values, make sure the system preference value refers to
-   an actual not for loan status (the status should be positive so that patrons
-   cannot place holds on the bundled item).
+   status in the default values for the
+   :ref:`NOT\_LOAN authorized values category <notloan-av-category-label>`. If
+   you didn't install the default values, make sure the system preference value
+   refers to an actual not for loan status (the status should be positive so
+   that patrons cannot place holds on the bundled item).
 
 .. Attention::
 
    Prior to Koha version 23.11, you have to enter a numerical value in this
-   system preference, representing a not for loan
-   status in the :ref:`NOT\_LOAN authorized values list<existing-values-label>`.
+   system preference, representing a not for loan status in the
+   :ref:`NOT\_LOAN authorized values category <notloan-av-category-label>`.
 
 .. _lostitempolicy-preferences-label:
 
@@ -4609,12 +4611,13 @@ Lost item policy
 DefaultLongOverdueChargeValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Charge a lost item to the patron's account when the
-:ref:`LOST value<existing-values-label>` of the item changes to: \_\_\_
+Asks: Charge a lost item to the borrower's account when the
+:ref:`LOST authorized value <lost-av-category-label>` of the item changes to
+\_\_\_
 
 Values:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: none
 
@@ -4622,31 +4625,30 @@ Description:
 
 -  Leave this field empty if you don't want to charge the user for lost
    items. If you want the user to be charged, enter the
-   :ref:`LOST authorized value<existing-values-label>` you are using in the
+   :ref:`LOST authorized value <lost-av-category-label>` you are using in the
    :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
    preference.
 
--  This preference is used when the
-   :ref:`longoverdue cron job <cron-long-overdues-label>` is called without the
-   :code:`--charge` parameter.
+-  This preference is used when the :ref:`longoverdue cron
+   job <cron-long-overdues-label>` is called without the --charge parameter.
 
 .. Attention::
 
    Prior to Koha version 23.11, you have to enter a numerical value in this
    system preference, representing a lost
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
+   status in the :ref:`LOST authorized value category <lost-av-category-label>`.
 
 .. _defaultlongoverduelostvalue-and-defaultlongoverduedays-label:
 
 DefaultLongOverdueLostValue and DefaultLongOverdueDays
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: By default, set the :ref:`LOST value <existing-values-label>`
+Asks: By default, set the :ref:`LOST authorized value <lost-av-category-label>`
 of an item to \_\_\_ when the item has been overdue for more than \_\_\_ days.
 
 Values for DefaultLongOverdueLostValue:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: none
 
@@ -4670,7 +4672,7 @@ Description:
 
    Prior to Koha version 23.11, you have to enter a numerical value in
    DefaultLongOverdueLostValue, representing a lost
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
+   status in the :ref:`LOST authorized value category <lost-av-category-label>`.
 
 .. _defaultlongoverdueskiploststatuses-label:
 
@@ -4678,11 +4680,11 @@ DefaultLongOverdueSkipLostStatuses
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When using the automatic item loss process, skip items with
-:ref:`LOST values <existing-values-label>` matching any of \_\_\_ .
+:ref:`LOST values <lost-av-category-label>` matching any of \_\_\_ .
 
-Values for DefaultLongOverdueSkipLostStatuses:
+Values:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: none
 
@@ -4704,7 +4706,7 @@ Description:
 - Leave this field empty if you don't want to skip any lost statuses.
 
 - Set to a list of comma separated values from the
-  :ref:`LOST authorized value category <existing-values-label>`, e.g. 5,6,7.
+  :ref:`LOST authorized value category <lost-av-category-label>`, e.g. 5,6,7.
 
 .. _issuelostitem-label:
 
@@ -4807,7 +4809,7 @@ Asks: Update item status to \_\_\_ when the outstanding balance is paid.
 
 Values:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: none
 
@@ -4835,7 +4837,7 @@ Asks: Update item status to \_\_\_ when the outstanding balance is written off.
 
 Values:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: none
 
@@ -5034,12 +5036,13 @@ AutoClaimReturnStatusOnCheckin
    This system preference was added to Koha in version 24.05.
 
 Asks: Automatically resolve the claim and change the resolution to the
-RETURN\_CLAIM\_RESOLUTION authorized value \_\_\_ upon check in.
+:ref:`RETURN\_CLAIM\_RESOLUTION authorized value <returnclaimresolution-av-category-label>`
+\_\_\_ upon check in.
 
 Values:
 
 -  Values are from the
-   :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <existing-values-label>`
+   :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <returnclaimresolution-av-category-label>`
 
 Default: none
 
@@ -5062,12 +5065,13 @@ AutoClaimReturnStatusOnCheckout
    This system preference was added to Koha in version 24.05.
 
 Asks: Automatically resolve the claim and change the resolution to the
-RETURN\_CLAIM\_RESOLUTION authorized value \_\_\_ upon check out.
+:ref:`RETURN\_CLAIM\_RESOLUTION authorized value <returnclaimresolution-av-category-label>`
+\_\_\_ upon check out.
 
 Values:
 
 -  Values are from the
-   :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <existing-values-label>`
+   :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <returnclaimresolution-av-category-label>`
 
 Default: none
 
@@ -5104,12 +5108,12 @@ Description:
 ClaimReturnedLostValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the :ref:`LOST authorized value<existing-values-label>` \_\_\_ to
+Asks: Use the :ref:`LOST authorized value <lost-av-category-label>` \_\_\_ to
 represent returns claims.
 
 Values:
 
--  Values are from the :ref:`LOST authorized value category <existing-values-label>`
+-  Values are from the :ref:`LOST authorized value category <lost-av-category-label>`
 
 Default: none
 
@@ -5123,7 +5127,7 @@ Description:
 
    Prior to Koha version 23.11, you have to enter a numerical value in this
    system preference, representing a lost
-   status in the :ref:`LOST authorized values list<existing-values-label>`.
+   status in the :ref:`LOST authorized values category <lost-av-category-label>`.
 
 .. _claimreturnedwarningthreshold-label:
 
