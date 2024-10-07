@@ -1401,7 +1401,7 @@ Description:
 -  This allows you to set a specific location for all new items.
 
 -  Make sure to use location codes, from the 
-   :ref:`LOC authorized values list<existing-values-label>`
+   :ref:`LOC authorized value category <loc-av-category-label>`
 
 -  You can use the :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`
    system preference or the :ref:`UpdateItemLocationOnCheckout <updateitemlocationoncheckout-label>`
