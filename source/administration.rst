@@ -8036,4 +8036,17 @@ This section is used to redefine the keyboard shortcuts used in the
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will have access to this section.
 
-.. TO DO: FINISH!
+To change a shortcut, enter the combination of keys to use in the field in the
+'Shortcut keys' column, and click 'Save shortcuts'.
+
+Make sure to follow the key map rules when entering your key combinations:
+
+-  Separate keys using a hyphen '-'
+
+-  Control key is 'Ctrl'
+
+-  Alt key is 'Alt'
+
+-  Shift is 'Shift'
+
+-  If combining multiple keys they must be in specified order: Shift-Cmd-Ctrl-Alt
