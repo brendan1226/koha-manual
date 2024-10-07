@@ -975,6 +975,9 @@
 .. |advancededitor| image:: images/cataloging/advancededitor.png
         :alt: Advanced cataloging editor screen
 
+.. |advancedkeyboard| image:: images/cataloging/advancedkeyboard.png
+        :alt: Advanced cataloging editor screen with a virtual keyboard at the bottom of the page.
+
 .. |advancedzresults| image:: images/cataloging/advancedzresults.png
         :alt: Advanced cataloging editor Z39.50 search results. Servers are listed on the left with the number of results in parentheses. A table shows the results with the source, title, author, LCCN, ISBN, Edition, Published, and Tools. The Tools column contains links to View MARC and Import for each result.
 
@@ -4194,7 +4197,6 @@
 .. |image1430| image:: images/reports/manasearchresults.png
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
-.. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
 .. |image1468| image:: images/patrons/deletepatronfines.png
