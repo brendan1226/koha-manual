@@ -666,820 +666,1055 @@ Existing authorized values categories
 Koha installs with pre-defined authorized values categories that your library 
 is likely to use or that are used by the system.
 
--  AR\_CANCELLATION
+.. _arcancellation-av-category-label:
 
-   -  Reasons why an :ref:`article request<article-requests-circulation-label>`
-      might have been cancelled
+AR\_CANCELLATION
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  If you chose to install the default values for this category, you will have
+This category contains reasons why an
+:ref:`article request<article-requests-circulation-label>` might have been
+cancelled.
 
-      -  Item could not be located on shelves (NOT\_FOUND)
+If you chose to install the default values for this category, you will have
 
-      -  Item was found to be too damaged to fill article request (DAMAGED)
+-  Item could not be located on shelves (NOT\_FOUND)
 
-      -  Cancelled from the OPAC user page (OPAC)
+-  Item was found to be too damaged to fill article request (DAMAGED)
 
-      You can change those to suit your organization's needs.
+-  Cancelled from the OPAC user page (OPAC)
 
--  Asort1
+You can change those to suit your organization's needs.
 
-   -  Used for acquisitions statistical purposes. You can use this as 
-      statistical categories when :ref:`creating a fund <add-a-fund-label>` 
-      in acquisitions.
+.. _asort1-av-category-label:
 
--  Asort2
+Asort1
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Used for acquisitions statistical purposes. You can use this as 
-      statistical categories when :ref:`creating a fund <add-a-fund-label>` 
-      in acquisitions.
+These values are used for acquisitions statistical purposes. You can use this
+as statistical categories when :ref:`creating a fund <add-a-fund-label>` in
+acquisitions.
 
--  BOR\_NOTES
+.. _asort2-av-category-label:
 
-   -  Values for pre-defined :ref:`patron messages <opac-messages-label>` and
-      :ref:`circulation messages <circulation-messages-label>` that appear on
-      the circulation screen and the patron's account on the OPAC.
+Asort2
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Write the message you want to appear in the 'Description' field.
+These values are used for acquisitions statistical purposes. You can use this
+as statistical categories when :ref:`creating a fund <add-a-fund-label>` in
+acquisitions.
 
-      |bor_notes|
+.. _bornotes-av-category-label:
 
-   -  Note that this field is limited to 200 characters. However, the message
-      field in the patron record can hold more than that. Write the first 200
-      characters in the description and write the rest when adding the message.
+BOR\_NOTES
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  Bsort1
+These values are used for predefined
+:ref:`patron messages <opac-messages-label>` and
+:ref:`circulation messages <circulation-messages-label>` that appear on the
+circulation screen and the patron's account on the OPAC.
 
-   -  Values that can be entered to fill in the 
-      :ref:`patron's sort 1 field <add-a-new-patron-label>`
+Write the message you want to appear in the 'Description' field.
 
--  Bsort2
+|bor_notes|
 
-   -  Values that can be entered to fill in the 
-      :ref:`patron's sort 2 field <add-a-new-patron-label>`
+.. Note::
 
--  CAND
+   This field is limited to 200 characters. However, the message field in the
+   patron record can hold more than that. Write the first 200 characters in the
+   description and write the rest when adding the message.
 
-   -  A list used in UNIMARC
+.. _bsort1-av-category-label:
 
--  CCODE
+Bsort1
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Collection codes (appears when 
-      :ref:`cataloging and working with items <adding-items-label>`)
+These values can be entered to fill in the
+:ref:`patron's sort 1 field <add-a-new-patron-label>`.
 
-   -  This is normally mapped to items.ccode in the Koha database.
+.. _bsort2-av-category-label:
 
-   -  If you chose to install the default values for this category, you will have 
+Bsort2
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Fiction (FIC)
+These values can be entered to fill in the
+:ref:`patron's sort 2 field <add-a-new-patron-label>`
 
-      -  Non-fiction (NFIC)
+.. _cand-av_category-label:
 
-      -  Reference (REF)
+CAND
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      You can change those to suit your organization's needs.
+A list used in UNIMARC.
 
-      .. Warning::
+.. _ccode-av-category-label:
 
-         For best results when searching, avoid using hyphens in location
-         codes.
+CCODE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  CONTROL\_NUM\_SEQUENCE
+These values are collection codes. They appear when
+:ref:`cataloging and working with items <adding-items-label>`.
 
-   -  Used to generate control numbers in the 
-      :ref:`advanced cataloging editor <advanced-editor-cataloging-label>`.
-      Enter a string ending with a number as the authorized value and use
-      the description to describe the type of number. For example: 'sprLib0001'
-      'Springfield library'. In the advanced editor this will activate a
-      new widget that will allow you to choose the type of number and
-      generate the next number in the sequence.
+This is normally mapped to items.ccode in the Koha database.
 
--  COUNTRY
+If you chose to install the default values for this category, you will have
 
-   -  A list of country names used in UNIMARC 102 $a
+-  Fiction (FIC)
 
--  DAMAGED
+-  Non-fiction (NFIC)
 
-   -  Descriptions for items marked as damaged (appears when 
-      :ref:`cataloging and working with items <adding-items-label>`).
+-  Reference (REF)
 
-   -  This is normally mapped to items.damaged in the database.
+You can change those to suit your organization's needs.
 
-   -  If you chose to install the default values for this category, you will have 
+.. Warning::
 
-      -  Damaged (1)
+   For best results when searching, avoid using hyphens in collection codes.
 
-      You can change those to suit your organization's needs, but the values must 
-      be numerical.
+.. _controlnumsequence-av-category-label:
+
+CONTROL\_NUM\_SEQUENCE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This category is used to generate control numbers in the
+:ref:`advanced cataloging editor <advanced-editor-cataloging-label>`.
+
+Enter a string ending with a number as the authorized value and use
+the description to describe the type of number. For example, 'sprLib0001'
+'Springfield library'. In the advanced editor, this will activate a
+new widget that will allow you to choose the type of number and
+generate the next number in the sequence.
+
+.. _country-av-category-label:
+
+COUNTRY
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+A list of country names used in UNIMARC 102 $a.
+
+.. _damaged-av-category-label:
+
+DAMAGED
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This category contains descriptions for items marked as damaged. They appear
+when :ref:`cataloging and working with items <adding-items-label>`.
+
+This is normally mapped to items.damaged in the database.
+
+If you chose to install the default values for this category, you will have
+
+-  Damaged (1)
+
+You can change those to suit your organization's needs, but the values must be
+numerical.
+
+.. Warning::
+
+   The authorized values for DAMAGED must be numerical.
+
+.. _department-av-category-label:
+
+DEPARTMENT
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This category contains departments, which are required by and are used in the
+:ref:`course reserves <course-reserves-label>` module.
+
+
+.. _ermagreementclosurereason-av-category-label:
+
+ERM\_AGREEMENT\_CLOSURE\_REASON
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are used to describe the closure reason for an
+:ref:`agreement record <erm-agreements-label>` once the has been marked as
+'Closed' in the :ref:`e-resource management module <erm-label>`.
+
+They can also be used in :ref:`reporting <report-from-sql-label>`.
+
+Default values are
+
+-  Expired (expired)
+
+-  Cancelled (cancelled)
+
+.. _ermagreementlicenselocation-av-category-label:
+
+ERM\_AGREEMENT\_LICENSE\_LOCATION
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are used to describe the physical location of a
+:ref:`license record <erm-licenses-label>` in the case where you may still
+have a paper copy of the license (rather than electronic).
+
+Default values are
+
+-  Filing cabinet (filing cabinet)
+
+-  Cupboard (cupboard)
+
+.. _ermagreementlicensestatus-av-category-label:
+
+ERM\_AGREEMENT\_LICENSE\_STATUS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are used to describe the status of a
+:ref:`license <erm-licenses-label>` linked to an agreement record in the
+:ref:`e-resource management module <erm-label>`. It helps staff flag licenses
+in their life cycle.
+
+They can also be used in :ref:`reporting <report-from-sql-label>`.
+
+Default values are
+
+-  Controlling (controlling)
+
+-  Future (future)
+
+-  Historic (historic)
+
+.. _ermagreementrenewalpriority-av-category-label:
+
+ERM\_AGREEMENT\_RENEWAL\_PRIORITY
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are used to describe the renewal priority for an
+:ref:`agreement record <erm-agreements-label>` in the
+:ref:`e-resource management module <erm-label>`, in order to flag up how
+important the renewal of that agreement is.
+
+They can also be used in :ref:`reporting <report-from-sql-label>`.
+
+Default values are
+
+-  For review (for\_review)
+
+-  Renew (renew)
+
+-  Cancel (cancel)
+
+.. _ermagreementstatut-av-category-label:
+
+ERM\_AGREEMENT\_STATUS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are used to describe the status of an
+:ref:`agreement record <erm-agreements-label>` in the
+:ref:`e-resource management module <erm-label>`.
+
+They can also be used in :ref:`reporting <report-from-sql-label>`.
+
+Default values are
+
+-  Active (active)
+
+-  In negotiation (in\_negotiation)
+
+-  Closed (closed)
 
    .. Warning::
 
-      The authorized values for DAMAGED must be numerical.
+      Do not change the authorized value for 'Closed' (the description
+      can be changed), it is used to activate the 'Closure reason'
+      dropdown menu.
 
--  DEPARTMENT
+.. _ermdatabasereportsmetrics-av-category-label:
 
-   -  Departments are required by and are used in the 
-      :ref:`course reserves <course-reserves-label>` module
+.. ERM\_DATABASE\_REPORTS\_METRICS
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  ERM\_AGREEMENT\_STATUS
+.. _ermitemreportsmetrics-av-category-label:
 
-   -  Used to describe the status of an :ref:`agreement record <erm-agreements-label>`
-      in the :ref:`e-resources management module <erm-label>`.
+.. ERM\_ITEM\_REPORTS\_METRICS
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+.. _ermlicensestatus-av-category-label:
 
-   -  Default values are
+ERM\_LICENSE\_STATUS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Active (active)
+These values are used to describe the status of a
+:ref:`license record <erm-licenses-label>` in the
+:ref:`e-resource management module <erm-label>`. It helps staff flag up
+licenses in their life cycle.
 
-      -  In negotiation (in\_negotiation)
+They can also be used in :ref:`reporting <report-from-sql-label>`.
 
-      -  Closed (closed)
+Default values are
 
-         .. Warning::
+-  In negotiation (in\_negotiation)
 
-            Do not change the authorized value for 'Closed' (the description
-            can be changed), it is used to activate the 'Closure reason'
-            drop-down menu.
+-  Not yet active (not\_yet\_active)
 
--  ERM\_AGREEMENT\_CLOSURE\_REASON
+-  Active (active)
 
-   -  Used to describe the closure reason for an :ref:`agreement record <erm-agreements-label>`
-      once the has been marked as Closed in the :ref:`e-resources management module <erm-label>`.
+-  Rejected (rejected)
 
-   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+-  Expired (expired)
 
-   -  Default values are
+.. _ermlicensetype-av-category-label:
 
-      -  Expired (expired)
+ERM\_LICENSE\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Cancelled (cancelled)
+These values are used to describe the type of :ref:`license <erm-licenses-label>`
+in the :ref:`e-resource management module <erm-label>`.
 
--  ERM\_AGREEMENT\_RENEWAL\_PRIORITY
+They an also be used in :ref:`reporting <report-from-sql-label>`.
 
-   -  Used to describe the renewal priority for an :ref:`agreement record <erm-agreements-label>`
-      in the :ref:`e-resources management module <erm-label>`, in order to flag
-      up how important the renewal of that agreement is.
+Default values are
 
-   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+-  Local (local)
 
-   -  Default values are
+-  Consortial (consortial)
 
-      -  For review (for\_review)
+-  National (national)
 
-      -  Renew (renew)
+-  Alliance (alliance)
 
-      -  Cancel (cancel)
+.. _ermpackagecontenttype-av-category-label:
 
--  ERM\_AGREEMENT\_USER\_ROLES
+ERM\_PACKAGE\_CONTENT\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Used to describe the role of a staff user who is attached to an
-      :ref:`agreement <erm-agreements-label>` or :ref:`license record <erm-licenses-label>`
-      in the :ref:`e-resources management module <erm-label>`.
+These values are used to describe the types of material found in a local
+package in the :ref:`e-resource management module <erm-label>`.
 
-   -  Default values are
+This is for local packages **only**.
 
-      -  ERM librarian (librarian)
+Default values are
 
-      -  Subject specialist (subject\_specialist)
+-  Aggregated full (AggregatedFullText)
 
--  ERM\_LICENSE\_TYPE
+-  Abstract and index (AbstractAndIndex)
 
-   -  Used to describe the type of :ref:`license <erm-licenses-label>`
-      in the :ref:`e-resources management module <erm-label>`.
+-  E-book (EBook)
 
-   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+-  E-journal (EJournal)
 
-   -  Default values are
+-  Mixed content (MixedContent)
 
-      -  Local (local)
+-  Online reference (OnlineReference)
 
-      -  Consortial (consortial)
+-  Print (Print)
 
-      -  National (national)
+-  Streaming media (StreamingMedia)
 
-      -  Alliance (alliance)
+-  Unknown (Unknown)
 
--  ERM\_LICENSE\_STATUS
+.. _ermpackagetype-av-category-label:
 
-   -  Used to describe the status of a :ref:`license record <erm-licenses-label>`
-      in the :ref:`e-resources management module <erm-label>`. Helps staff flag
-      up licenses in their life cycle. Can also be used in reporting.
+ERM\_PACKAGE\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+These values are used to describe the types of package in the
+:ref:`e-resource management module <erm-label>`.
 
-   -  Default values are
+This is for local packages **only**.
 
-      -  In negotiation (in\_negotiation)
+Default values are
 
-      -  Not yet active (not\_yet\_active)
+-  Local (local)
 
-      -  Active (active)
+-  Complete (complete)
 
-      -  Rejected (rejected)
+.. _ermplatformreportsmetrics-av-category-label:
 
-      -  Expired (expired)
+.. ERM\_PLATFORM\_REPORTS\_METRICS
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  ERM\_AGREEMENT\_LICENSE\_STATUS
+.. _ermreporttypes-av-category-label:
 
-   -  Used to describe the status of a :ref:`license <erm-licenses-label>`
-      linked to an agreement record in the :ref:`e-resources management module <erm-label>`.
-      Helps staff flag licenses in their life cycle.
+.. ERM\_REPORT\_TYPES
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Can also be used in :ref:`reporting <report-from-sql-label>`.
+.. _ermtitlepublicationtype-av-category-label:
 
-   -  Default values are
+ERM\_TITLE\_PUBLICATION\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Controlling (controlling)
+These values are used to describe the type of material of a title in the
+:ref:`e-resource management module <erm-label>`.
 
-      -  Future (future)
+This is for local titles **only**
 
-      -  Historic (historic)
+Default values are
 
--  ERM\_AGREEMENT\_LICENSE\_LOCATION
+-  AudioBook (audiobook)
 
-   -  Used to describe the physical location of an
-      :ref:`license record <erm-licenses-label>` in the case where you may still
-      have a paper copy of the license (rather than electronic)
+-  Book (book)
 
-   -  Default values are
+-  Bookseries (bookseries)
 
-      -  Filing cabinet (filing cabinet)
+-  Database (database)
 
-      -  Cupboard (cupboard)
+-  E-book (ebook)
 
--  ERM\_PACKAGE\_TYPE
+-  Journal (journal)
 
-   -  Used to describe the types of package
-      in the :ref:`e-resources management module <erm-label>`.
+-  Newsletter (newsletter)
 
-   -  For local packages **only**
+-  Newspaper (newspaper)
 
-   -  Default values are
+-  Proceedings (proceedings)
 
-      -  Local (local)
+-  Report (report)
 
-      -  Complete (complete)
+-  Streaming audio (streamingaudio)
 
--  ERM\_PACKAGE\_CONTENT\_TYPE
+-  Streaming video (streamingvideo)
 
-   -  Used to describe the types of material found in a local package
-      in the :ref:`e-resources management module <erm-label>`.
+-  Thesis/Dissertation (thesisdissertation)
 
-   -  For local packages **only**
+-  Unspecified (unspecified)
 
-   -  Default values are
+-  Website (website)
 
-      -  Aggregated full (AggregatedFullText)
+.. _ermtitlereportsmetrics-av-category-label:
 
-      -  Abstract and index (AbstractAndIndex)
+.. ERM\_TITLE\_REPORTS\_METRICS
+.. '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  E-book (EBook)
+.. _ermuserroles-av-category-label:
 
-      -  E-journal (EJournal)
+ERM\_USER\_ROLES
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Mixed content (MixedContent)
+These values are used to describe the role of a staff user who is attached to
+an :ref:`agreement <erm-agreements-label>` or
+:ref:`license record <erm-licenses-label>` in the
+:ref:`e-resource management module <erm-label>`.
 
-      -  Online reference (OnlineReference)
+Default values are
 
-      -  Print (Print)
+-  ERM librarian (librarian)
 
-      -  Streaming media (StreamingMedia)
+-  Subject specialist (subject\_specialist)
 
-      -  Unknown (Unknown)
+.. _etat-av-category-label:
 
--  ERM\_TITLE\_PUBLICATION\_TYPE
+ETAT
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Used to describe the type of material of a title
-      in the :ref:`e-resources management module <erm-label>`.
+These values are used in French UNIMARC installations in field 995 $o to
+identify item status. Similar to NOT\_LOAN.
 
-   -  For local titles **only**
+.. _hingsas-av-category-label:
 
-   -  Default values are
+HINGS\_AS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  AudioBook (audiobook)
+These values are used as general holdings acquisition status designator. This
+data element specifies acquisition status for the unit at the time of the
+holdings report.
 
-      -  Book (book)
+.. _hingsc-av-category-label:
 
-      -  Bookseries (bookseries)
+HINGS\_C
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Database (database)
+These values are used as general holdings completeness designator.
 
-      -  E-book (ebook)
+.. _hingspf-av-category-label:
 
-      -  Journal (journal)
+HINGS\_PF
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Newsletter (newsletter)
+These values are used as physical form designators.
 
-      -  Newspaper (newspaper)
+.. _hingsrd-av-category-label:
 
-      -  Proceedings (proceedings)
+HINGS\_RD
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Report (report)
+These values are used as general holdings retention designator. This data
+element specifies the retention policy for the unit at the time of the holdings
+report.
 
-      -  Streaming audio (streamingaudio)
+.. _hingsut-av-category-label:
 
-      -  Streaming video (streamingvideo)
+HINGS\_UT
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Thesis/Dissertation (thesisdissertation)
+These values are used as general holdings type of unit designator.
 
-      -  Unspecified (unspecified)
+.. _holdcancellation-av-category-label:
 
-      -  Website (website)
+HOLD\_CANCELLATION
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  ETAT
+These values are used when :ref:`cancelling holds <managing-holds-label>` as
+reasons why the hold has been cancelled.
 
-   -  Used in French UNIMARC installations in field 995 $o to identify item status.
-      Similar to NOT\_LOAN
+If you chose to install the default values for this category, you will have
 
--  HINGS\_AS
+-  Item could not be located on shelves (NOT\_FOUND)
 
-   -  General holdings: acquisition status designator :: This data
-      element specifies acquisition status for the unit at the time of
-      the holdings report.
+-  Item was found to be too damaged to fill hold (DAMAGED)
 
--  HINGS\_C
+You can change those to suit your organization's needs.
 
-   -  General holdings: completeness designator
+.. _hsbndfreq-av-category-label:
 
--  HINGS\_PF
+HSBND\_FREQ
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Physical form designators
+These values are delivery frequencies used by the housebound module. They are
+displayed on the :ref:`housebound tab <housebound-patrons-label>` in the
+patron's account in the staff interface.
 
--  HINGS\_RD
+If you chose to install the default values for this category, you will have
 
-   -  General holdings: retention designator :: This data element
-      specifies the retention policy for the unit at the time of the
-      holdings report.
+-  Every week (EW)
 
--  HINGS\_UT
+You can change those to suit your organization's needs.
 
-   -  General holdings: type of unit designator
+.. _illstatusalias-av-category-label:
 
--  HOLD\_CANCELLATION
+ILL\_STATUS\_ALIAS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Reasons why a hold might have been canceled. These are used when 
-      :ref:`cancelling holds <managing-holds-label>`.
+These values are interlibrary loan (ILL) request statuses used in the
+:ref:`ILL module <ill-requests-label>`.
 
-   -  If you chose to install the default values for this category, you will have 
-
-      -  Item could not be located on shelves (NOT\_FOUND)
-
-      -  Item was found to be too damaged to fill hold (DAMAGED)
-
-      You can change those to suit your organization's needs.
-
--  HSBND\_FREQ
-
-   -  Delivery frequencies used by the housebound module. They are displayed on
-      the :ref:`housebound tab <housebound-patrons-label>` in the patron's 
-      account in the staff interface.
-
-   -  If you chose to install the default values for this category, you will have 
-
-      -  Every week (EW)
-
-      You can change those to suit your organization's needs.
-
--  ILL\_STATUS\_ALIAS
-
-   -  Interlibrary loan (ILL) request statuses used in the 
-      :ref:`ILL module <ill-requests-label>`.
+.. _itemtypecat-av-category-label:
       
--  ITEMTYPECAT
+ITEMTYPECAT
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Search categories for item types. These values allow multiple item types 
-      to be searched at the same time.
+These values are search categories for item types. They allow multiple item
+types to be searched at the same time.
 
-   -  To combine item types in categories, choose the category in the 
-      :ref:`item type settings <item-types-label>`.
+To combine item types in categories, choose the category in the
+:ref:`item type settings <item-types-label>`.
 
-   -  For example, an ITEMTYPECAT value could be 'NEW'. This search category 
-      could be set for the item types 'NEW BOOKS' and 'NEW DVDS'. This will 
-      replace NEW BOOKS and NEW DVDS item types in the advanced search form by 
-      'NEW'. When a patron chooses the searched for the category 'NEW', they 
-      will search multiple item types with a single search.
+For example, an ITEMTYPECAT value could be 'NEW'. This search category could be
+set for the item types 'NEW BOOKS' and 'NEW DVDS'. This will replace NEW BOOKS
+and NEW DVDS item types in the advanced search form by 'NEW'. When a patron
+chooses the searched for the category 'NEW', they will search multiple item
+types with a single search.
 
--  LANG
+.. _lang-av-category-label:
 
-   -  A list of ISO 639-2 standard language codes.
+LANG
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  LOC
+This category is a list of ISO 639-2 standard language codes.
 
-   -  Shelving locations (usually appears when 
-      :ref:`adding or editing an item <adding-items-label>`). 
+.. _loc-av-category-label:
 
-   -  This is normally mapped to items.location in the Koha database.
+LOC
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  If you chose to install the default values for this category, you will have 
+These values are shelving locations. They usually appear when
+:ref:`adding or editing an item <adding-items-label>`.
 
-      -  Audio visual (AV)
+This is normally mapped to items.location in the Koha database.
 
-      -  Book cart (CART)
+If you chose to install the default values for this category, you will have
 
-         -  CART is used by :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`
+-  Audio visual (AV)
 
-      -  Children's area (CHILD)
+-  Book cart (CART)
 
-      -  Fiction (FIC)
+   -  CART is used by
+      :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`
 
-      -  General stacks (GEN)
+-  Children's area (CHILD)
 
-      -  New materials shelf (NEW)
+-  Fiction (FIC)
 
-      -  On display (DISPLAY)
+-  General stacks (GEN)
 
-      -  Processing center (PROC)
+-  New materials shelf (NEW)
 
-         -  PROC can be used with :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>` and
-            :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`.
+-  On display (DISPLAY)
 
-      -  Reference (REF)
+-  Processing center (PROC)
 
-      -  Staff office (STAFF)
+   -  PROC can be used with
+      :ref:`NewItemsDefaultLocation <NewItemsDefaultLocation-label>` and
+      :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>`.
 
-      You can change those to suit your organization's needs.
+-  Reference (REF)
 
-      .. Warning::
+-  Staff office (STAFF)
 
-         For best results when searching, avoid using hyphens in location
-         codes.
+You can change those to suit your organization's needs.
 
--  LOST
+.. Warning::
 
-   -  Descriptions for the items marked as lost (appears when 
-      :ref:`adding or editing an item <adding-items-label>`).
+   For best results when searching, avoid using hyphens in location
+   codes.
 
-   -  This is normally mapped to items.itemlost in the Koha database.
+.. _lost-av-category-label:
 
-   -  If you chose to install the default values for this category, you will have 
+LOST
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Lost (1)
+These values are descriptions for the items marked as lost. They appear when
+:ref:`adding or editing an item <adding-items-label>`.
 
-      -  Long overdue (lost) (2)
+This is normally mapped to items.itemlost in the Koha database.
 
-      -  Lost and paid for (3)
+If you chose to install the default values for this category, you will have
 
-      -  Missing (4)
+-  Lost (1)
 
-      -  Missing from bundle (5)
+-  Long overdue (lost) (2)
 
-      You can change those to suit your organization's needs, but the values must 
-      be numerical.
+-  Lost and paid for (3)
 
-   .. Warning::
+-  Missing (4)
 
-      The authorized values for LOST must be numerical.
+-  Missing from bundle (5)
 
--  OPAC\_SUG
+You can change those to suit your organization's needs, but the values must be
+numerical.
 
-   -  A list of reasons displayed in the 
-      :ref:`suggestion form <purchase-suggestions-opac-label>` on the OPAC.
+.. Warning::
 
-   -  If you chose to install the default values for this category, you will have 
+  The authorized values for LOST must be numerical.
 
-      -  The copy on the shelf is damaged (damaged)
+.. _notloan-av-category-label:
 
-      -  Upcoming title by popular author (bestseller)
+NOT\_LOAN
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      You can change those to suit your organization's needs.
+These values are reasons why an item is not for loan. They appear when
+:ref:`adding or editing an item <adding-items-label>`.
 
--  NOT\_LOAN
+This is normally mapped to items.notforloan in the Koha database.
 
-   -  Reasons why a title is not for loan (appears when 
-      :ref:`adding or editing an item <adding-items-label>`)
+If you chose to install the default values for this category, you will have
 
-   -  This is normally mapped to items.notforloan in the Koha database.
+-  On order (-1)
 
-   -  If you chose to install the default values for this category, you will have 
+-  Not for loan (1)
 
-      -  On order (-1)
+-  Staff collection (2)
 
-      -  Not for loan (1)
+-  Added to bundle (3)
 
-      -  Staff collection (2)
+You can change those to suit your organization's needs, but the values must be
+numerical.
 
-      -  Added to bundle (3)
+.. Warning::
 
-      You can change those to suit your organization's needs, but the values must 
-      be numerical.
+   The authorized values for NOT\_LOAN must be numerical.
 
-   .. Warning::
+-  Negative number values will still allow holds (use for 'on order' statuses,
+   for example).
 
-      The authorized values for NOT\_LOAN must be numerical.
+-  Positive numbers will not allow holds or checkouts.
 
-   -  Negative number values will still allow holds (use for 'on order' 
-      statuses, for example) 
+-  A value of 0 means 'for loan'.
 
-   -  Positive numbers will not allow holds or checkouts. 
+.. _opacsug-av-category-label:
 
-   -  A value of 0 means 'for loan'.
+OPAC\_SUG
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  ORDER\_CANCELLATION\_REASON
+This category contains a list of reasons displayed in the
+:ref:`suggestion form <purchase-suggestions-opac-label>` on the OPAC.
 
-   -  Reasons why an order might have been canceled, used in 
-      :ref:`acquisitions <cancelling-an-order-label>`
+If you chose to install the default values for this category, you will have
 
-   -  If you chose to install the default values for this category, you will have 
+-  The copy on the shelf is damaged (damaged)
 
-      -  No reason provided (0)
+-  Upcoming title by popular author (bestseller)
 
-      -  Out of stock (1)
+You can change those to suit your organization's needs.
 
-      -  Restocking (2)
+.. _ordercancellationreason-av-category-label:
 
-      You can change those to suit your organization's needs.
+ORDER\_CANCELLATION\_REASON
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  PA\_CLASS
+These values are reasons why an order might have been cancelled. They are used
+in :ref:`acquisitions <cancelling-an-order-label>`.
 
-   -  Values used to group 
-      :ref:`patron attributes <patron-attribute-types-label>` together in 
-      the patron add form
+If you chose to install the default values for this category, you will have
 
--  PAYMENT\_TYPE
+-  No reason provided (0)
 
-   -  Populates a dropdown list of custom payment types when 
-      :ref:`paying fines <pay-and-writeoff-fines-label>`
+-  Out of stock (1)
 
-   -  If you chose to install the default values for this category, you will have 
+-  Restocking (2)
 
-      -  Cash via SIP2 (SIP00)
+You can change those to suit your organization's needs.
 
-      -  Visa via SIP2 (SIP01)
+.. _paclass-av-category-label:
 
-      -  Creditcard via SIP2 (SIP02)
+PA\_CLASS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      You can change those to suit your organization's needs.
+These values are used to group
+:ref:`patron attributes <patron-attribute-types-label>` together in the
+:ref:`patron add and edit form <add-a-new-patron-label>`.
 
--  qualif
+.. _paymenttype-av-category-label:
 
-   -  Function codes (author, editor, collaborator, etc.) used in UNIMARC 7XX $4
-      (French)
+PAYMENT\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  RELTERMS
+This category populates a dropdown list of custom payment types when
+:ref:`paying fines <pay-and-writeoff-fines-label>`.
 
-   -  List of relator codes and terms
+If you chose to install the default values for this category, you will have
 
-   -  This list is based on the Library of Congress'
-      `MARC21 code list for relators <https://www.loc.gov/marc/relators/>`_
+-  Cash via SIP2 (SIP00)
 
-   -  It can be linked to a subfield in a
-      :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>`
-      in order to create a dropdown menu for cataloguers to choose from instead
-      of typing the relator code. In MARC21, relator codes are usually in
-      subfield $4.
+-  Visa via SIP2 (SIP01)
 
--  REPORT\_GROUP
+-  Creditcard via SIP2 (SIP02)
 
-   -  A way to sort and filter your reports. These will appear as tabs in the 
-      :ref:`saved reports page <edit-custom-reports-label>`.
+You can change those to suit your organization's needs.
 
-   -  If you chose to install the default values for this category, you will have 
+.. _qualif-av-category-label:
 
-      -  Account (ACC)
+qualif
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Acquisitions (ACQ)
+These values are function codes (author, editor, collaborator, etc.) used in
+UNIMARC 7XX $4 (French).
 
-      -  Catalog (CAT)
+.. _relterms-av-category-label:
 
-      -  Circulation (CIRC)
+RELTERMS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Patrons (PAT)
+This category is a list of relator codes and terms.
 
-      -  Serials (SER)
+This list is based on the Library of Congress'
+`MARC21 code list for relators <https://www.loc.gov/marc/relators/>`_
 
-      You can change those to suit your organization's needs.
+.. Important::
 
--  REPORT\_SUBGROUP
+   This list is not kept up to date in existing installations. Make sure to
+   :ref:`add new values <add-new-authorized-value-label>` to your installation
+   as they are published by the Library of Congress.
 
-   -  These values can be used to further sort and filter your reports. 
+It can be linked to a subfield in a
+:ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>` in
+order to create a dropdown menu for cataloguers to choose from instead of
+typing the relator code. In MARC21, relator codes are usually in subfield $4.
 
-   -  Values here need to include the authorized value code from REPORT\_GROUP 
-      in the Description (OPAC) field to link the subgroup to the appropriate group.
+.. _reportgroup-av-category-label:
 
-      |report_subgroup|
+REPORT\_GROUP
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  RESTRICTED
+These values can be used as a way to sort and filter your reports. They will
+appear as tabs in the :ref:`saved reports page <edit-custom-reports-label>`.
 
-   -  Restricted status of an item (appears when 
-      :ref:`adding or editing an item <adding-items-label>`)
+If you chose to install the default values for this category, you will have
 
-   -  This is normally mapped to items.restricted in the Koha database.
+-  Account (ACC)
 
-   -  If you chose to install the default values for this category, you will have 
+-  Acquisitions (ACQ)
 
-      -  Restricted access (1)
+-  Catalog (CAT)
 
-      You can change those to suit your organization's needs, but the values must 
-      be numerical.
+-  Circulation (CIRC)
 
-    .. Warning::
+-  Patrons (PAT)
 
-       The authorized values for this category must be numerical.
+-  Serials (SER)
 
--  RETURN\_CLAIM\_RESOLUTION
+You can change those to suit your organization's needs.
 
-   -  Reasons why a return claim has been resolved
+.. _reportsubgroup-av-category-label:
 
-   -  If you chose to install the default values for this category, you will have 
+REPORT\_SUBGROUP
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Returned by patron (RET_BY_PATRON)
+These values can be used to further sort and filter your reports.
 
-      -  Found in library (FOUND_IN_LIB)
+Values here need to include the authorized value code from
+:ref:`REPORT\_GROUP <reportgroup-av-category-label>` in the Description (OPAC)
+field to link the subgroup to the appropriate group.
 
-      You can change those to suit your organization's needs.
+|report_subgroup|
 
--  ROADTYPE
+.. _restricted-av-category-label:
 
-   -  Road types to be used in patron addresses ('street type' field in the 
-      :ref:`patron form <add-a-new-patron-label>`)
+RESTRICTED
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  SIP\_MEDIA\_TYPE
+These values are used as the restricted status of an item. They appear when
+:ref:`adding or editing an item <adding-items-label>`.
 
-   -  Used when :ref:`creating <adding-item-types-label>` or
-      :ref:`editing <editing-item-types-label>` an item type to assign a SIP specific
-      media type for devices like lockers and sorters.
+This is normally mapped to items.restricted in the Koha database.
 
-   -  If you chose to install the default values for this category, you will have
+If you chose to install the default values for this category, you will have
 
-      -  Other (000)
+-  Restricted access (1)
 
-      -  Book (001)
+You can change those to suit your organization's needs, but the values must be
+numerical.
 
-      -  Magazine (002)
+.. Warning::
 
-      -  Bound journal (003)
+   The authorized values for this category must be numerical.
 
-      -  Audio tape (004)
+.. _returnclaimresolution-av-category-label:
 
-      -  Video tape (005)
+RETURN\_CLAIM\_RESOLUTION
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  CD/CDROM (006)
+These values are reasons why a
+:ref:`return claim has been resolved <resolve-return-claim-label>`.
 
-      -  Diskette (007)
+If you chose to install the default values for this category, you will have
 
-      -  Book with diskette (008)
+-  Returned by patron (RET_BY_PATRON)
 
-      -  Book with CD (009)
+-  Found in library (FOUND_IN_LIB)
 
-      -  Book with audio tape (010)
+You can change those to suit your organization's needs.
 
-   .. Warning::
+.. _roadtype-av-category-label:
 
-      SIP media types are limited to 3 characters. Make sure your authorized
-      values for SIP\_MEDIA\_TYPE do not have more than 3 characters.
+ROADTYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  STACK
+These values are road types to be used in patron addresses, in the 'street
+type' field in the :ref:`patron form <add-a-new-patron-label>`.
 
-   -  Shelving control number (appears when 
-      :ref:`adding or editing an item <adding-items-label>`)
+.. _sipmediatype-av-category-label:
 
-   -  This is normally mapped to items.stack in the Koha database.
+SIP\_MEDIA\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   .. Warning::
+These values are used when :ref:`creating <adding-item-types-label>` or
+:ref:`editing <editing-item-types-label>` an item type to assign a SIP specific
+media type for devices like lockers and sorters.
 
-      The authorized values for this category must be numerical.
+If you chose to install the default values for this category, you will have
 
--  SUGGEST
+-  Other (000)
 
-   -  Reasons for acceptance or rejection of suggestions in acquisitions 
-      (appears when :ref:`managing suggestions <managing-purchase-suggestions-label>`)
+-  Book (001)
 
-   -  If you chose to install the default values for this category, you will have 
+-  Magazine (002)
 
-      -  Available via ILL (AVILL)
+-  Bound journal (003)
 
-      -  Bestseller (BSELL)
+-  Audio tape (004)
 
-      -  Document not corresponding to our acquisition policy (Poldoc)
+-  Video tape (005)
 
-      -  Document too expensive (Expensive)
+-  CD/CDROM (006)
 
-      -  Insufficient budget (Budget)
+-  Diskette (007)
 
-      -  Library copy lost (LCL)
+-  Book with diskette (008)
 
-      -  Shelf copy damaged (SCD)
+-  Book with CD (009)
 
-      You can change those to suit your organization's needs.
+-  Book with audio tape (010)
 
--  SUGGEST\_FORMAT
+.. Warning::
 
-   -  List of item types to display in a drop down menu on the 
-      :ref:`suggestion form <purchase-suggestions-opac-label>` on the OPAC.
+   SIP media types are limited to 3 characters. Make sure your authorized
+   values for SIP\_MEDIA\_TYPE do not have more than 3 characters.
+
+.. _stack-av-category-label:
+
+STACK
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are shelving control number. They appear when
+:ref:`adding or editing an item <adding-items-label>`.
+
+This is normally mapped to items.stack in the Koha database.
+
+.. Warning::
+
+   The authorized values for this category must be numerical.
+
+.. _suggest-av-category-label:
+
+SUGGEST
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+These values are reasons for acceptance or rejection of purchase suggestions in
+acquisitions. They appear when
+:ref:`managing suggestions <managing-purchase-suggestions-label>`.
+
+If you chose to install the default values for this category, you will have
+
+-  Available via ILL (AVILL)
+
+-  Bestseller (BSELL)
+
+-  Document not corresponding to our acquisition policy (Poldoc)
+
+-  Document too expensive (Expensive)
+
+-  Insufficient budget (Budget)
+
+-  Library copy lost (LCL)
+
+-  Shelf copy damaged (SCD)
+
+You can change those to suit your organization's needs.
+
+.. _suggestformat-av-category-label:
+
+SUGGEST\_FORMAT
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This is a list of item types to display in a dropdown menu on the
+:ref:`suggestion form <purchase-suggestions-opac-label>` on the OPAC.
    
-   -  If you chose to install the default values for this category, you will have 
+If you chose to install the default values for this category, you will have
 
-      -  Audiobook (AUDIOBOOK)
+-  Audiobook (AUDIOBOOK)
 
-      -  Book (BOOK)
+-  Book (BOOK)
 
-      -  EBook (EBOOK)
+-  EBook (EBOOK)
 
-      -  DVD (DVD)
+-  DVD (DVD)
 
-      -  Large print (LP)
+-  Large print (LP)
 
-      You can change those to suit your organization's needs.
+You can change those to suit your organization's needs.
 
-      .. Warning::
+.. Warning::
 
-         Suggestion format types are limited to 30 characters. Make sure your
-         authorized values for this category do not have more than 30 characters.
+   Suggestion format types are limited to 30 characters. Make sure your
+   authorized values for this category do not have more than 30 characters.
 
--  SUGGEST\_STATUS
+.. _suggeststatus-av-category-label:
 
-   -  A list of additional custom status values for 
-      :ref:`suggestions <managing-purchase-suggestions-label>` that can be used 
-      in addition to the default values. 
+SUGGEST\_STATUS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      .. Warning::
+This is a list of additional custom status values for
+:ref:`suggestions <managing-purchase-suggestions-label>` that can be used in
+addition to the default values.
 
-         The suggestion status is limited to 10 characters. Make sure your 
-         authorized value does not have more than 10 characters.
+.. Warning::
 
-      .. Warning::
+   The suggestion status is limited to 10 characters. Make sure your
+   authorized value does not have more than 10 characters.
 
-         The suggestion status must **not** contain any spaces.
+.. Warning::
 
--  TERM
+   The suggestion status must **not** contain any spaces.
 
-   -  Terms to be used in `Course Reserves <#coursereserves>`__ module.
-      Enter terms that will show in the drop down menu when setting up a Course
-      reserve. (For example: Spring, Summer, Winter, Fall).
+.. _term-av-category-label:
 
--  TICKET\_RESOLUTION
+TERM
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Types of resolutions to be used when marking
-      :ref:`catalog concerns <manage-catalog-concerns-label>` as 'Resolved'.
+These values are terms to be used in the
+:ref:`course reserves module <course-reserves-label>`. For example: Spring,
+Summer, Winter, Fall.
 
-      .. Admonition:: Version
+These terms will appear in the dropdown menu when
+:ref:`adding a new course <adding-courses-label>`.
 
-         This category was added to Koha in version 24.05.
+.. _ticketresolution-av-category-label:
 
--  TICKET\_STATUS
+TICKET\_RESOLUTION
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Statuses to be used when updating
-      :ref:`catalog concerns <manage-catalog-concerns-label>`.
+.. Admonition:: Version
 
-      .. Admonition:: Version
+   This category was added to Koha in version 24.05.
 
-         This category was added to Koha in version 24.05.
+These values are types of resolutions to be used when marking
+:ref:`catalog concerns <manage-catalog-concerns-label>` as 'Resolved'.
 
--  UPLOAD
+.. _ticketstatus-av-category-label:
 
-   -  Categories to be assigned to :ref:`file uploads <upload-label>`. Without 
-      a category, an upload is considered temporary and may be removed during 
-      automated cleanup.
+TICKET\_STATUS
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  VENDOR\_INTERFACE\_TYPE
+.. Admonition:: Version
 
-   -  Values used as types of interfaces for :ref:`vendor <add-a-vendor-label>`
-      interfaces in the acquisitions module.
+   This category was added to Koha in version 24.05.
 
--  VENDOR\_ISSUE\_TYPE
+These values are statuses to be used when updating
+:ref:`catalog concerns <manage-catalog-concerns-label>`.
 
-   -  Values used as a type of issue with a vendor when
-      :ref:`adding an issue <vendor-issues-label>` in the acquisitions module.
+.. _upload-av-category-label:
 
--  VENDOR\_TYPE
+UPLOAD
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  Values used to categorize :ref:`vendors <add-a-vendor-label>` in the
-      acquisitions module.
+These values are categories to be assigned to
+:ref:`file uploads <upload-label>`. Without a category, an upload is considered
+temporary and may be removed during automated cleanup.
 
--  WITHDRAWN
+.. _vendorinterfacetype-av-category-label:
 
-   -  Description of a withdrawn item (appears when 
-      :ref:`adding or editing an item <adding-items-label>`)
+VENDOR\_INTERFACE\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   -  This is normally mapped to items.withdrawn in the Koha database.
+These values are used as types of interfaces for
+:ref:`vendor <add-a-vendor-label>` interfaces in the acquisitions module.
 
-   -  If you chose to install the default values for this category, you will have 
+.. _vendorissuetype-av-category-label:
 
-      -  Withdrawn (1)
+VENDOR\_ISSUE\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      You can change those to suit your organization's needs, but the values must 
-      be numerical.
+These values are used as a type of issue with a vendor when
+:ref:`adding an issue <vendor-issues-label>` in the acquisitions module.
 
-   .. Warning::
+.. _vendortype-av-category-label:
 
-      The authorized values for this category must be numerical.
+VENDOR\_TYPE
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
--  YES\_NO
+These values are used to categorize :ref:`vendors <add-a-vendor-label>` in the
+acquisitions module.
 
-   -  A generic authorized value field that can be used anywhere you
-      need a simple yes/no pull down menu.
+.. _withdrawn-av-category-label:
 
-   -  If you chose to install the default values for this category, you will have 
+WITHDRAWN
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-      -  Yes (1)
+These values are descriptions for withdrawn items. They appear when
+:ref:`adding or editing an item <adding-items-label>`.
 
-      -  No (0)
+This is normally mapped to items.withdrawn in the Koha database.
 
-   .. Warning::
+If you chose to install the default values for this category, you will have
 
-      In general, binary fields require a 1 or 0 value. If you change these
-      values, make sure the field you intend to attach it to can take other
-      values than 0 or 1.
+-  Withdrawn (1)
+
+You can change those to suit your organization's needs, but the values must be
+numerical.
+
+.. Warning::
+
+   The authorized values for this category must be numerical.
+
+.. _yesno-av-category-label:
+
+YES\_NO
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This is a generic authorized value field that can be used anywhere you need a
+simple yes/no dropdown menu.
+
+If you chose to install the default values for this category, you will have
+
+-  Yes (1)
+
+-  No (0)
+
+.. Warning::
+
+   In general, binary fields require a 1 or 0 value. If you change these
+   values, make sure the field you intend to attach it to can take other
+   values than 0 or 1.
 
 .. _add-new-authorized-value-category-label:
 
