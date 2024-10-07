@@ -1071,15 +1071,15 @@ To resolve a claim,
 
       .. Note::
 
-         The values are managed in the RETURN\_CLAIM\_RESOLUTION
-         :ref:`authorized value category <existing-values-label>`.
+         The values are managed in the
+         :ref:`RETURN\_CLAIM\_RESOLUTION authorized value category <returnclaimresolution-av-category-label>`.
 
    -  New item lost value: this is the new lost status for this item.
 
       .. Note::
 
-         The values are managed in the LOST
-         :ref:`authorized value category <existing-values-label>`.
+         The values are managed in the
+         :ref:`LOST authorized value category <lost-av-category-label>`.
 
 -  Click 'Resolve claim'.
 
@@ -1325,9 +1325,10 @@ You can also view a list of the missing items.
 Any items that were missing during the verification stage will
 automatically be marked with an appropriate Lost status and a return
 claim added to track which checkout lost the contained item. You can add
-your own Lost statuses as :ref:`authorized values<existing-values-label>` and
+your own lost statuses in the
+:ref:`LOST authorized value category <lost-av-category-label>` and you
 can control which lost status is used via the
-:ref:`BundleLostValue system preference<bundlelostvalue-label>`. For example a
+:ref:`BundleLostValue system preference <bundlelostvalue-label>`. For example, a
 ‘Missing from bundle’ status as shown below.
 
 |missingfrombundlestatus|
@@ -1825,7 +1826,8 @@ to cancel the hold and choose a hold cancellation reason.
 
 .. Note::
 
-   Hold cancellation reasons are connected to the :ref:`authorized values<existing-values-label>`.
+   Hold cancellation reasons are connected to the
+   :ref:`HOLD\_CANCELLATION authorized value category <holdcancellation-av-category-label>`.
 
 |holdwaitingcheckinwarn|
 
@@ -2712,7 +2714,7 @@ Depending on the value of the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPull
 system preference, clicking the "Mark item as lost" button or "Mark item as lost
 and notify patron" button will mark item as lost and notify the requesting patron.
 
-You can choose which :ref:`LOST value<existing-values-label>` to set the
+You can choose which :ref:`LOST value <lost-av-category-label>` to set the
 item to with the :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>`
 system preference.
 
