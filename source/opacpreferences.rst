@@ -1718,8 +1718,8 @@ Description:
       When the not for loan status is NOT in the Reference\_NFL\_Statuses list, 
       it will appear as 'Not available' in red text in the OPAC.
 
--  The values for the not for loan statuses are found in the NOT\_LOAN 
-   :ref:`authorized value category<existing-values-label>`.
+-  The values for the not for loan statuses are found in the
+   :ref:`NOT\_LOAN authorized value category <notloan-av-category-label>`.
 
 -  Values must be separated by a pipe (|).
 
