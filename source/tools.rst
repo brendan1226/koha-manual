@@ -19,7 +19,7 @@ Patrons and circulation
 .. _patron-lists-label:
 
 Patron lists
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
@@ -30,22 +30,25 @@ Patron lists
 
 -  *Get there:* More > Tools > Patrons and circulation > Patron lists
 
-Patron lists are a way to store a group of patrons for easy modification
-via the :ref:`batch patron modification tool <batch-patron-modification-label>` or
-reporting.
+Patron lists are a way to store a group of patrons for
+:ref:`modifying patrons in batches <batch-patron-modification-label>`,
+:ref:`deleting patrons in batches <patrons-anonymize-bulk-delete-label>`,
+:ref:`merging patrons <merge-patron-records-label>`,
+:ref:`printing patron card batches <patron-card-creator-label>`, or reporting.
 
 |patronlists|
 
-To create a new list of patrons click the 'New patron list' button
+To create a new list of patrons click the 'New patron list' button.
 
 |newpatronlist|
 
-Enter a list name.
+-  Name: enter a list name.
 
-Checking the 'Shared' box will make this list visible to all users with
-the :ref:`manage\_patron\_lists permission <permission-manage-patron-lists-label>`.
+-  Shared: checking the 'Shared' box will make this list visible to all users
+   with the
+   :ref:`manage\_patron\_lists permission <permission-manage-patron-lists-label>`.
 
-Save the list.
+Click 'Save'.
 
 |addtopatronlist|
 
@@ -53,29 +56,53 @@ Each list has an 'Actions' menu with more list options.
 
 |patronlistmenu|
 
-To add patrons to the list click the 'Add patrons' link in the 'Actions'
-menu.
+-  Add patrons: add patrons to the list
 
-|image248|
+-  Edit list: edit the list name, or shared status
 
-Enter the patron's name or cardnumber in the search box and click on the
+-  Delete list: delete the list (but not the patrons)
+
+-  Print patron cards: send the patrons in the list to the
+   :ref:`patron card creator <patron-card-creator-label>`
+
+-  Batch edit patrons: send the patrons in the list to the
+   :ref:`batch patron modification tool <batch-patron-modification-label>`
+
+-  Batch delete patrons: send the patrons in the list to the
+   :ref:`batch patron deletion tool <patrons-anonymize-bulk-delete-label>`
+
+To add patrons to the list, click the 'Add patrons' link in the 'Actions'
+menu, or click the list name.
+
+Enter the patron's name or card number in the search box and click on the
 right result to add the patron.
 
-Alternatively, you can click on the 'Enter multiple card numbers' link and
-scan (or type in) barcodes in the box.
+|addpatrontolist|
+
+When you have found all the patrons to add, click the 'Add patrons' button
+to save them to the list.
 
 |patronstoadd|
 
-Once you have all of the patrons you would like to add you can click the
-'Add patrons' button to save them to the list.
+Alternatively, you can click on the 'Add multiple patrons' link and
+scan (or type in) card numbers in the box. Then click the 'Submit' button to
+save them to the list.
+
+|addmultiplepatrons|
+
+It is also possible to add patrons to a list from the
+:ref:`patron search <patron-search-label>` or from the
+:ref:`patron lists tab in the patron record <patron-lists-tab-label>`.
+
+The added patrons will be displayed in the list table.
 
 |patronlist|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: patron-list-table).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: patron-list-table).
 
 To delete a list, click the 'Actions' button and choose the 'Delete list' option.
 

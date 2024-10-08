@@ -2938,6 +2938,9 @@
 .. |patronimageempty| image:: images/patrons/patronimageempty.png
         :alt: Patron details page, the patron's image on the left of the screen is a placeholder represented by a silhouette with an interrogation mark
 
+.. |patronliststab| image:: images/patrons/patronliststab.png
+        :alt: Patron lists tab in a patron record. Shows a table of Patron lists with this patron, with the list name, number of patrons in the list, if the list is shared and by whom, and an actions button. There is also an option at the bottom of the tab to add the patron to a list.
+
 .. |patronpassword| image:: images/patrons/patronpassword.png
         :alt: Change username and/or password form
 
@@ -3447,11 +3450,17 @@
 .. |additionalcontentdisplaylocations| image:: images/tools/additionalcontent/additionalcontentdisplaylocations.png
         :alt: Drop-down menu of display locations for additional content
 
+.. |addmultiplepatrons| image:: images/tools/patronlists/addmultiplepatrons.png
+        :alt: Form to add multiple patrons to a patron list. There is a link 'Search for patrons', then a choice 'Choose the type of IDs to enter' with radio buttons for either Cardnumbers or Borrowernumbers, and finally a box to add the list of IDs (one ID per line). At the bottom of the form, there is a Submit button.
+
 .. |addnews| image:: images/tools/additionalcontent/addnews.png
         :alt: New news entry form
 
 .. |addpage| image:: images/tools/additionalcontent/addpage.png
         :alt: New page entry form
+
+.. |addpatrontolist| image:: images/tools/patronlists/addpatrontolist.png
+        :alt: View of patron list. "mar" is typed in the patron search in the Add patrons section, and a list of patrons who name contains "mar" is displayed under the field.
 
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
         :alt: View of patrons in the list and search form to add new patrons to the list
@@ -3778,7 +3787,6 @@
 .. |image236| image:: images/admin/additional/didyoumeandrag.png
 .. |image237| image:: images/admin/additional/didyoumeanopacexplode.png
 .. |image238| image:: images/admin/additional/didyoumeanopacauth.png
-.. |image248| image:: images/tools/patronlists/addpatrontolist.png
 .. |image255| image:: images/tools/importpatrons/importpatrons.png
 .. |image256| image:: images/tools/importpatrons/patronmatch.png
 .. |image257| image:: images/tools/importpatrons/patronmatching.png

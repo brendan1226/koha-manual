@@ -3280,6 +3280,34 @@ and the second number is the number of clubs the patron is not enrolled in.
 
 |clubstab|
 
+.. _patron-lists-tab-label:
+
+Patron lists
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Admonition:: Version
+
+   This tab was added to Koha in version 23.11.
+
+If the patron is in one or more :ref:`patron lists <patron-lists-label>`, the
+list or lists they are in will be shown in this tab.
+
+|patronliststab|
+
+At the bottom of the tab, there is a dropdown menu to add the patron to another
+list. Choose the list from the dropdown menu, and click the '+' button to add
+them to the list.
+
+Note that this dropdown menu only shows lists which don't already have this
+patron. If the patron is in all the lists, this option is not visible.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_patron\_lists permission <permission-manage-patron-lists-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add the patron to a list.
+
 .. _fines-label:
 
 Accounting

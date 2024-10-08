@@ -509,6 +509,15 @@ You may now define some of your
 default, meaning that a standard patron search, without any specified search
 field, will also search in the values of this attribute.
 
+.. _whats-new-23-11-patron-lists-tab-label:
+
+Patron lists tab in patron records
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There is a new :ref:`patron lists tab <patron-lists-tab-label>` in patron
+records, showing which :ref:`patron lists <patron-lists-label>` this patron is
+a part of.
+
 .. _whats-new-23-11-batch-operations-from-item-search-label:
 
 Batch operations from item search
