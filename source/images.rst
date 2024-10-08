@@ -2740,12 +2740,6 @@
 .. |addGuarantor| image:: images/patrons/addGuarantor.png
         :alt: 'Patron guarantor' and 'Non-patron guarantor' sections of the patron form
 
-.. |addGuarantor2| image:: images/patrons/addGuarantor2.png
-        :alt: Search for patron pop up window
-
-.. |addGuarantor3| image:: images/patrons/addGuarantor3.png
-        :alt: List of results from the patron search when searching for a guarantor
-
 .. |addGuarantor4| image:: images/patrons/addGuarantor4.png
         :alt: Patron guarantor section of the add new patron form with a patron selected as guarantor, the Relationship drop down menu is open, the options are father and mother
 
@@ -2974,8 +2968,17 @@
 .. |patronsearchfilters| image:: images/patrons/patronsearchfilters.png
         :alt: Form showing a search field and several other fields for filtering patron searches
 
-.. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
-        :alt: Pop up window for patron search
+.. |patronsearchpopup-addguarantor| image:: images/patrons/patronsearchpopup-addguarantor.png
+        :alt: Pop up window for patron search, titled 'Add guarantor'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, library, date of birth and address. There is an 'Select' button to add the patron. At the bottom of the pop-up, there is a 'Close' button.
+
+.. |patronsearchpopup-addpatron| image:: images/patrons/patronsearchpopup-addpatron.png
+        :alt: Pop up window for patron search, titled 'Add patrons'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, library, date of expiry and notes. There is an 'Add' button to add the patron, and a checkbox to select the patron. At the top of the table, there is a button to 'Add selected patrons'. At the bottom of the pop-up, there is a 'Close' button.
+
+.. |patronsearchpopup-addrecipient| image:: images/patrons/patronsearchpopup-addrecipient.png
+        :alt: Pop up window for patron search, titled 'Add recipients'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, and library. There is an 'Add' button to add the patron. At the bottom of the pop-up, there is a 'Close' button.
+
+.. |patronsearchpopup-adduser| image:: images/patrons/patronsearchpopup-adduser.png
+        :alt: Pop up window for patron search, titled 'Add user'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, and library. There is an 'Add' button to add the patron. At the bottom of the pop-up, there is a 'Close' button.
 
 .. |patronsearchresults| image:: images/patrons/patronsearchresults.png
         :alt: Patron search results table
@@ -3295,9 +3298,6 @@
 
 .. |addsub2| image:: images/serials/addsub2.png
         :alt: Add a new subscription form (2 of 2), with additional fields at the bottom
-
-.. |addtorouting| image:: images/serials/addtorouting.png
-        :alt: Patron search to add to routing list
 
 .. |advancedpattern| image:: images/serials/advancedpattern.png
         :alt: Form to create a new numbering pattern from the subscription form

@@ -97,11 +97,9 @@ Once there you can add a new patron.
    -  If the guarantor is a patron of the library, click 'Add guarantor' to 
       search your system for an existing patron
 
-      |addGuarantor2|
-
    -  Click 'Select' to choose the patron
 
-      |addGuarantor3|
+      |patronsearchpopup-addguarantor|
 
    -  The relationships are set using the
       :ref:`borrowerRelationship <borrowerRelationship-label>` system preference

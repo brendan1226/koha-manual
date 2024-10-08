@@ -806,7 +806,7 @@ From here, click 'Add recipients' to add users to the routing list. In the menu
 that appears you can filter patrons by part of their name, their library,  
 or their patron category.
 
-|addtorouting|
+|patronsearchpopup-addrecipient|
 
 Click 'Add' to the right of each name to add them to the routing
 list. When you have chosen all of the people for the list, click the

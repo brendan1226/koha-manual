@@ -2188,7 +2188,7 @@ be processed in this batch.
 After choosing the 'Add patron(s)' button the Patron Search window pops
 up.
 
-|patronsearchpopup|
+|patronsearchpopup-addpatron|
 
 From here you can search for patrons to add to your batch by any part of
 their name, their category and/or library. Entering \* in the search box
