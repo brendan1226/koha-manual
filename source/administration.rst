@@ -5921,7 +5921,7 @@ The table shows:
       -  :code:`008_/15-17` will index positions 15 to 17 of field 008, as one
          entity.
 
-You can :ref:`add mappings <earch-engine-configuration-add-mapping-label>` and
+You can :ref:`add mappings <search-engine-configuration-add-mapping-label>` and
 :ref:`delete mappings <search-engine-configuration-delete-mapping-label>` for
 authorities, the process is the same as for bibliographic records (see above).
 
