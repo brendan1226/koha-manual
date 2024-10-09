@@ -740,7 +740,7 @@ Currently available facets include:
 .. Note::
 
    When using Elasticsearch, it is possible to remove facets and reorder them
-   from the :ref:`search engine configuration page<search-engine-configuration>`.
+   from the :ref:`search engine configuration page<search-engine-configuration-label>`.
 
 By default, facets are constructed using the first twenty records. You can
 customize this with the :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` system preference.

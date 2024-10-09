@@ -123,6 +123,18 @@ a CSS file, printed notices and slips can now be styled individually with CSS
 using the 'Format' tab in the
 :ref:`notices and slips tool <notices-and-slips-label>`.
 
+.. _whats-new-24-05-elasticsearch-configuration-label:
+
+Elasticsearch  configuration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In the :ref:`search engine configuration <search-engine-configuration-label>`
+it is now possible to add new search fields from the staff interface.
+
+The customization of facets was also extended. It is now possible to
+:ref:`add new facets <search-engine-configuration-facets-label>` and link
+facets to authorized value categories to improve the display.
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations
@@ -162,6 +174,20 @@ The new :ref:`DefaultLongOverdueSkipPatronCategories <defaultlongoverdueskippatr
 system preference can be used to *exclude* specific patron categories from the
 automatic long overdue process. It replaces the :code:`--skip-category`
 parameter in the :ref:`longoverdue cron job <cron-long-overdues-label>`.
+
+**AutoClaimReturnStatusOnCheckin**
+
+The new :ref:`AutoClaimReturnStatusOnCheckin <autoclaimreturnstatusoncheckin-label>`
+can be used to automatically
+:ref:`resolve return claims <resolve-return-claim-label>` when the item is
+checked in.
+
+**AutoClaimReturnStatusOnCheckout**
+
+The new :ref:`AutoClaimReturnStatusOnCheckout <autoclaimreturnstatusoncheckout-label>`
+can be used to automatically
+:ref:`resolve return claims <resolve-return-claim-label>` when the item is
+checked out.
 
 **EmailFieldSelection**
 
@@ -446,6 +472,18 @@ When using the :ref:`item search <item-searching-label>`, you can now select
 items and send them directly to the
 :ref:`batch item modification tool <batch-item-modification-label>` or to the
 :ref:`batch item deletion tool <batch-item-deletion-label>`.
+
+.. _whats-new-23-11-elasticsearch-configuration-label:
+
+Elasticsearch configuration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+In the :ref:`search engine configuration <search-engine-configuration-label>`
+it is now possible to add a filter on specific mappings to index those fields
+without punctuation. This will enable searching without punctuation. For
+example, if there is a punctuation filter on the title, and the title is
+"1,000 Japanese Words", a search for "1000 japanese words" will return the
+title.
 
 .. _whats-new-23-11-html-customization-new-locations-label:
 

@@ -1177,7 +1177,8 @@ management section.
 Manage keyboard shortcuts for the advanced cataloging editor (manage\_keyboard\_shortcuts)
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-This permission gives access to the keyboard shortcuts management section.
+This permission gives access to the
+:ref:`keyboard shortcuts management section <keyboard-shortcuts-label>`.
 
 .. _permission-manage-libraries-label:
 
@@ -1278,7 +1279,7 @@ Manage search engine configuration (manage\_search\_engine\_config)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This permission gives access to the
-:ref:`search engine configuration <search-engine-configuration>` section.
+:ref:`search engine configuration <search-engine-configuration-label>` section.
 
 .. Note::
 

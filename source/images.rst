@@ -969,6 +969,21 @@
 .. |addtoitemgroup| image:: images/cataloging/itemgroups/addtoitemgroup.png
         :alt: Set item group for items form, there is only a drop-down with the different groups available
 
+.. |advancedcataloging| image:: images/cataloging/advancedcataloging.png
+        :alt: Advanced cataloging editor screen. The record is visible in the editor.
+
+.. |advancededitor| image:: images/cataloging/advancededitor.png
+        :alt: Advanced cataloging editor screen
+
+.. |advancedkeyboard| image:: images/cataloging/advancedkeyboard.png
+        :alt: Advanced cataloging editor screen with a virtual keyboard at the bottom of the page.
+
+.. |advancedzresults| image:: images/cataloging/advancedzresults.png
+        :alt: Advanced cataloging editor Z39.50 search results. Servers are listed on the left with the number of results in parentheses. A table shows the results with the source, title, author, LCCN, ISBN, Edition, Published, and Tools. The Tools column contains links to View MARC and Import for each result.
+
+.. |advancedzviewmarc| image:: images/cataloging/advancedzviewmarc.png
+        :alt: Advanced cataloging editor Z39.50 search results. The MARC record is shown for one of the results. For that result, the link 'View MARC' in the Tools column is now 'Hide MARC'.
+
 .. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
         :alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
 
@@ -1457,6 +1472,9 @@
 
 .. |ShowComponentRecordsStaffInterface| image:: images/cataloging/ShowComponentRecordsStaffInterface.png
         :alt: Record with component records shown in the 'Component' tab, in the staff interface
+
+.. |showtags| image:: images/cataloging/showtags.png
+        :alt: The basic cataloging editor, the Settings button is open and the mouse cursor is on the Show tags option. Other options are Switch to advanced editor, Show MARC tag documentation links, and Change framework with the list of existing frameworks.
 
 .. |sr_catalog_add| image:: images/cataloging/stockrotation/sr_catalog_add.png
         :alt: The 'Rota' tab in a detailed record in the staff interface catalog, the options are to add the item to a rota
@@ -3852,17 +3870,12 @@
 .. |image624| image:: images/circ/offlinesummary.png
 .. |image625| image:: images/circ/offlinecirclog.png
 .. |image626| image:: images/circ/offlinecircsuccess.png
-.. |image632| image:: images/cataloging/showtags.png
 .. |image634| image:: images/cataloging/catauthoritysearch.png
 .. |image635| image:: images/cataloging/catauthoritysearchresults.png
 .. |image636| image:: images/cataloging/dupfield.png
 .. |image637| image:: images/cataloging/clonesubfield.png
 .. |image640| image:: images/cataloging/savecataloging.png
 .. |image641| image:: images/cataloging/duprecordwarn.png
-.. |image642| image:: images/cataloging/advancedzresults.png
-.. |image643| image:: images/cataloging/advancedzviewmarc.png
-.. |image644| image:: images/cataloging/advancedcataloging.png
-.. |image645| image:: images/cataloging/advancedkeyshort.png
 .. |image646| image:: images/cataloging/analyticslink.png
 .. |image647| image:: images/cataloging/analyticsbarcode.png
 .. |image648| image:: images/cataloging/analyticlinksuccess.png
@@ -4139,7 +4152,6 @@
 .. |image1246| image:: images/circ/paypalpaid.png
 .. |image1260| image:: images/circ/pendingonsite.png
 .. |image1261| image:: images/circ/syncedoffline.png
-.. |image1263| image:: images/cataloging/advancededitor.png
 .. |image1264| image:: images/cataloging/uploadwarning.png
 .. |image1268| image:: images/cataloging/editindividual.png
 .. |image1269| image:: images/cataloging/edititemssearch.png
@@ -4187,7 +4199,6 @@
 .. |image1430| image:: images/reports/manasearchresults.png
 .. |image1433| image:: images/admin/globalprefs/autoreturncheckedoutitems-do.png
 .. |image1434| image:: images/admin/globalprefs/autoreturncheckedoutitems-dont.png
-.. |image1458| image:: images/cataloging/advancedkeyboard.png
 .. |image1461| image:: images/circ/patronagecategory.png
 .. |image1462| image:: images/patrons/delete_with_holds.png
 .. |image1468| image:: images/patrons/deletepatronfines.png

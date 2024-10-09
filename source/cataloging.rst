@@ -179,7 +179,7 @@ cataloging
    value in your :ref:`hide\_marc <hide-marc-label>` system preference or each
    user can check the box next to 'Show tags' found under 'Settings'.
 
-   |image632|
+   |showtags|
 
 -  To expand a collapsed tag click on the tag description
 
@@ -296,11 +296,11 @@ cataloging
 .. _advanced-editor-cataloging-label:
 
 Advanced editor cataloging
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-In order to use the Advanced cataloging editor you need to enable the
+In order to use the advanced cataloging editor, you need to enable the
 :ref:`EnableAdvancedCatalogingEditor <EnableAdvancedCatalogingEditor-label>`
-preference.
+system preference.
 
 .. Note::
 
@@ -311,65 +311,67 @@ preference.
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to be able to use the advanced editor.
 
-    **Note**
+.. Note::
 
-    This feature does not currently include any support for
-    UNIMARC or NORMARC fixed fields.
+   This feature does not currently include any support for UNIMARC fixed fields.
 
-In the advanced editor once you've opened a blank framework or imported
-a record via Z39.50 you will be presented with the form to continue
-cataloging
+To catalog with the advanced editor, click the 'Advanced editor' button from the
+main cataloging page, or use the switch in the upper right corner of the
+:ref:`basic editor <basic-editor-cataloging-label>` screen.
 
-|image1263|
+Once you've opened a blank framework or imported a record via Z39.50 in the
+advanced editor, you will be presented with the form to continue cataloging.
 
-Using the search box on the left you can perform Z39.50 searches
+|advancededitor|
 
-|image642|
+Using the search boxes on the left, you can perform Z39.50 searches.
 
-And from those Z39.50 results you can view the marc record by clicking
+|advancedzresults|
+
+From those Z39.50 results you can view the MARC record by clicking
 the link to the right
 
-|image643|
+|advancedzviewmarc|
 
 Clicking 'Import' will bring the record in to the editor where you can
-perform your edits
+perform your edits.
 
-|image644|
+|advancedcataloging|
 
-    **Note**
+.. Note::
 
-    When adding a new field in the Advanced Editor, you need to key
-    underscores for a blank indicator, and surround the indicators with
-    spaces.
+   When adding a new field in the Advanced Editor, you need to key underscores
+   for a blank indicator, and surround the indicators with spaces.
 
-    **Note**
+.. Note::
 
-    You need to key a space before the first subfield delimiter, but not
-    before or after other subfield delimiters in the field.
+   You need to key a space before the first subfield delimiter, but not before
+   or after other subfield delimiters in the field.
 
 At the bottom of the editor you will see help from the Library of
-Congress for the field you are on. In cases where your MARC is invalid
-you will see red highlighting. To edit the record using only keyboard
-functions the Keyboard shortcuts button will inform you of the necessary
-commands.
+Congress (or the documentation from :ref:`MarcFieldDocURL <marcfielddocurl-label>`)
+for the field you are on.
 
-A clipboard is available to copy and paste text between fields. See the image
-and table below for the shortcuts used with the clipboard.
+In cases where your MARC is invalid, you will see red highlighting.
 
-|image645|
+The 'Keyboard shortcuts' button will inform you of the necessary commands to
+edit the record using only keyboard functions.
+
+A clipboard is available to copy and paste text between fields. See the table
+below for the shortcuts used with the clipboard.
 
 .. _advanced-cataloging-keyboard-shortcuts-label:
 
 Advanced cataloging keyboard shortcuts
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 The following keyboard shortcuts can be used in the advanced cataloging
-module to save time and clicking.
+editor to save time and clicks.
 
 +----------------+--------------------------------+
 | Shortcut       | Behavior                       |
 +================+================================+
-| Ctrl-C         | Copy current field             |
+| Ctrl-Alt-C     | Copy current field             |
 +----------------+--------------------------------+
 | Shift-Ctrl-C   | Copy current subfield          |
 +----------------+--------------------------------+
@@ -410,24 +412,34 @@ module to save time and clicking.
 |                | remapped)                      |
 +----------------+--------------------------------+
 
+.. Attention::
+
+   The default shortcut to copy the current field changed in Koha version
+   24.11. In prior versions, it was Ctrl-C.
+
+It is possible to change the keyboard shortcuts if the default ones don't suit
+your workflow by clicking 'Redefine shortcuts'. This will bring you to the
+:ref:`keyboard shortcuts <keyboard-shortcuts-label>` administration page.
 
 .. _advanced-cataloging-virtual-keyboard-label:
 
 Advanced cataloging virtual keyboard
-''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
-
-|image1458|
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 A virtual keyboard is available for adding diacritics and symbols. Use the
-shortcut Shift-Ctrl-K to display the keyboard. A 'Keyboard layouts' button will
-display at the top of the advanced editor that allows you to set the virtual
-keyboard layout for different languages.
+shortcut Shift-Ctrl-K to display the keyboard.
 
+|advancedkeyboard|
+
+A 'Keyboard layouts' button will display at the top of the advanced editor
+that allows you to set the virtual keyboard layout for different languages.
 
 .. _macros-in-advanced-cataloging-label:
 
 Macros in advanced cataloging
-'''''''''''''''''''''''''''''''''''''''''''''''''''''
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+Macros can be used to enter repetitive information in records.
 
 .. Note::
 
@@ -443,15 +455,16 @@ Macros in advanced cataloging
 
 To record a new macro:
 
--  Select the "Macros..." button
+-  Click the 'Macros...' button.
 
--  A window will pop up. In this window, select "New macro...," key the
-   new macro's name in the pop-up box and select OK.
+-  In the pop-up window, click the 'New macro...' button.
 
--  Now click to the right of the little number 1, and key the first line
-   of your macro. For a multi-line, i.e., multi-field macro, hit the
-   return key so that a little number 2 appears, and key the second
-   line/field, etc.
+-  Enter the new macro's name in the pop-up box and click 'OK'.
+
+-  Now click to the right of the little number 1, and enter the first line
+   of your macro (see macro syntax below). For a multi-line, or multi-field,
+   macro, hit the return key so that a little number 2 appears, and enter the
+   second line/field, etc.
 
 -  Your macros will be automatically saved. When finished you can select
    the "x" to close the window, or select a macro to run on the record
@@ -459,54 +472,61 @@ To record a new macro:
 
 To edit an existing macro:
 
--  Select the "Macros..." button
+-  Click the 'Macros...' button.
 
--  A window will pop up. In this window, select the macro that you wish
-   to edit & make your changes.
+-  In the pop-up window, select the macro that you wish to edit & make your
+   changes.
 
 -  Your work will automatically be saved, and when finished you can
    select the "x" to close the window, or select a macro to run on the
    record that you're editing, or select another macro to run.
 
+To run a macro:
+
+-  Click the 'Macros...' button.
+
+-  In the pop-up window, select the macro that you wish to run
+
+-  Click 'Run macro'
+
 The basic syntax of the macro language:
 
--  new 500=‡aEdited with Rancor
+:code:`new 500=‡aEdited with Rancor`
 
-   -  Creates a new 500 with a ‡a subfield and sets it to "Edited with
-      Rancor".
+-  Creates a new 500 with a ‡a subfield and sets it to "Edited with Rancor".
 
--  245c= by J.K. Rowling.
+:code:`245c= by J.K. Rowling.`
 
-   -  Sets the first ‡c subfield of the first 245 tag in the record to "
-      by J.K. Rowling", creating it if necessary.
+-  Sets the first ‡c subfield of the first 245 tag in the record to
+   ' by J.K. Rowling', creating it if necessary.
 
--  082a={084a}
+:code:`082a={084a}`
 
-   -  Sets the ‡a subfield of the first 082 tag (creating the subfield
-      if necessary) to the contents of the first 084‡a.
+-  Sets the ‡a subfield of the first 082 tag (creating the subfield if
+   necessary) to the contents of the first 084‡a.
 
--  indicators=\_1
+:code:`indicators=\_1`
 
-   -  Sets the indicators of the last mentioned tag (in this case, 082)
-      to "\_" and "1".
+-  Sets the indicators of the last mentioned tag (in this case, 082) to "\_"
+   and "1".
 
--  new 090a=Z674.75.W67
+:code:`new 090a=Z674.75.W67`
 
-   -  Creates a new ‡a subfield on the first 090 (but only if that field
-      already exists) and sets it to Z674.75.W67.
+-  Creates a new ‡a subfield on the first 090 (but only if that field already
+   exists) and sets it to "Z674.75.W67".
 
--  new 090a at end=Z674.75.W67
+:code:`new 090a at end=Z674.75.W67`
 
-   -  Same as above.
+-  Same as above.
 
--  new 245b after a= a tale of might and magic /
+:code:`new 245b after a= a tale of might and magic /``
 
-   -  Creates a new ‡b after the first a subfield and sets it to " a
-      tale of might and magic /".
+-  Creates a new ‡b after the first a subfield and sets it to " a tale of might
+   and magic /".
 
--  delete 245b
+:code:`delete 245b`
 
-   -  Deletes the first ‡b subfield on the first 245 to ‡b
+-  Deletes the first ‡b subfield on the first 245 to ‡b.
 
 .. _importing-records-label:
 

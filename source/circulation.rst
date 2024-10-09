@@ -1089,6 +1089,13 @@ after the number of days specified in the
 :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>` system
 preference.
 
+.. Note::
+
+   It is possible to set up return claims to be automatically resolved when the
+   item is checked in or checked out with the system preferences
+   :ref:`AutoClaimReturnStatusOnCheckin <autoclaimreturnstatusoncheckin-label>`
+   and :ref:`AutoClaimReturnStatusOnCheckout <autoclaimreturnstatusoncheckout-label>`.
+
 .. _bundles-circulation-label:
 
 Circulating bundles
@@ -2618,11 +2625,17 @@ will be requested to fulfill an on-shelf hold will be randomized each
 time the list is regenerated.
 
 An alternative to static and randomized is using the
-:ref:`Tansport cost matrix <transport-cost-matrix-label>`.
+:ref:`Transport cost matrix <transport-cost-matrix-label>`.
 It takes precedence in controlling where holds are filled from and allows you
 to define the 'cost' of transport between any two libraries.
 To use the Transport cost matrix simply set your
 :ref:`UseTransportCostMatrix <UseTransportCostMatrix-label>` preference to 'Use'.
+
+.. Note::
+
+   Other system preferences will have an impact on prioritization in the holds
+   queue, namely: :ref:`LocalHoldsPriority, LocalHoldsPriorityPatronControl, LocalHoldsPriorityItemControl <localholdspriority-preferences-label>`
+   and :ref:`HoldsQueuePrioritizeBranch <holdsqueueprioritizebranch-label>`.
 
 .. _holds-to-pull-label:
 
