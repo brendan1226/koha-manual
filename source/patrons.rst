@@ -867,7 +867,6 @@ Setting patron permissions
 
       The ability to copy permissions was added to Koha in version 24.05.
 
-
 .. _patron-permissions-defined-label:
 
 Patron permissions defined
