@@ -437,6 +437,9 @@ From this screen, you can scan several barcodes or load a file of barcodes.
 If the :ref:`SpecifyDueDate <SpecifyDueDate-label>` system preference is
 enabled, you will have the option to set a due date for the checkouts.
 
+If the :ref:`OnSiteCheckouts <onsitecheckouts-label>` system preference is
+enabled, there will be an option to specify these are on-site checkouts.
+
 If the items cannot be checked out, a warning will be provided on the following
 screen, with the option to uncheck the items that are not to be checked out.
 
