@@ -1492,12 +1492,12 @@ place a hold on.
 -  Non-priority hold: if you are placing a hold for internal purposes, such as
    checking for missing pages or needing to add a label, check the 'Non-priority
    hold' box. This type of hold will not prevent the patron who currently has
-   the item to renew their checkout.
+   the item from renewing their checkout.
 
 To place a hold on the next available item (default setting), fill the next
-part of the form. If not, choose an item group in the 'Hold next available item
-from an item group' section or a specific item in the 'Hold a specific
-item' section below.
+part of the form. For more specific hold settings, choose an item group in the
+'Hold next available item from an item group' section or a specific item in the
+'Hold a specific item' section below.
 
 |placeholdnextavailableitem|
 
@@ -1535,8 +1535,8 @@ and fill it out.
 
    This section will only appear if the
    :ref:`EnableItemGroupHolds <enableitemgroupholds-label>` system preference
-   is set to 'Enable' and the record has :ref:`item groups <item-groups-label>`,
-   you can choose to place a hold on the next available item of a group, 
+   is set to 'Enable' and the record has :ref:`item groups <item-groups-label>`.
+   You can choose to place a hold on the next available item of a group.
 
 -  Pickup at: choose the library where the patron will pick up the item
 
