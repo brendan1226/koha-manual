@@ -1629,10 +1629,10 @@
         :alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
 
 .. |batchcheckoutwarn| image:: images/circ/batchcheckoutwarn.png
-        :alt: Warning messages when performing a batch of checkouts
+        :alt: Batch checkout confirmation page shows a table of the items to be checked out. Each entry has the following columns: selection check box, barcode, title (including author and barcode), and information. The information column has a warning message 'This item is checked out to another patron. Check in and check out?'. There is a Checkout or renew button at the bottom of the page.
 
 .. |batchlocaluse| image:: images/circ/batchlocaluse.png
-        :alt: Batch checkout to a statistical patron, all checkouts were recorded as local use
+        :alt: Batch checkout results page showing a table of the checked out items. Each entry has the following columns: barcode, title (including author and barcode), and information. The information column has a warning message 'Local use recorded'.
 
 .. |belongstootherbundle| image:: images/circ/bundles/belongstootherbundle.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failure: item xxxx belongs to another bundle'
