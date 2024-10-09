@@ -1498,14 +1498,14 @@ To add a new category:
 
 -  Fill out the form
 
-   -  Category: enter the category code for yhe new category. Limit your
+   -  Category: enter the category code for the new category. Limit your
       category code to 32 characters (something short to make it clear what
       the category is for).
 
       .. Warning::
 
-         A category code cannot have spaces or special characters other than
-         underscores and hyphens in it.
+         A category code cannot contain spaces or special characters other than
+         underscores and hyphens.
 
    -  Restrict value to numbers only: check the box if the values in this
       category should be numerical only. This will prevent staff from creating
