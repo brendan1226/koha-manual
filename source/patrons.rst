@@ -3534,8 +3534,32 @@ For fees that are not automatically charged, staff can create a manual invoice.
 
    -  Note: if needed, add a note about this charge.
 
+   -  Cost: if the type is a :ref:`custom debit type <debit-types-label>`, there
+      will be a 'Cost' field where you can enter the cost of the item. This is
+      mainly for physical items being sold to the patron, such as used books or
+      reusable bags, for example.
+
+      .. Admonition:: Version
+
+         This field was added to Koha in version 23.11.
+
+   -  Quantity: if the type is a :ref:`custom debit type <debit-types-label>`,
+      there will be a 'Quantity' field where you can enter quantity of items
+      being charged. This is mainly for physical items being sold to the patron,
+      such as used books or reusable bags, for example.
+
+      .. Admonition:: Version
+
+         This field was added to Koha in version 23.11.
+
    -  Amount: enter the amount of the charge, do not enter currency symbols, only
-      numbers and decimals
+      numbers and decimals.
+
+      .. Note::
+
+         If the type is a :ref:`custom debit type <debit-types-label>`, and you
+         entered a cost and quantity, the amount will be automatically
+         calculated.
 
    -  If any :ref:`additional fields <additional-fields-label>` were set up for
       account line debits, they will appear here.

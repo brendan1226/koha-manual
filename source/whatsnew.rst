@@ -540,6 +540,19 @@ example, if there is a punctuation filter on the title, and the title is
 "1,000 Japanese Words", a search for "1000 japanese words" will return the
 title.
 
+.. _whats-new-23-11-cost-quantity-manual-invoice-label:
+
+Specify cost and quantity in manual invoices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When :ref:`creating a manual invoice <creating-manual-invoices-label>` for a
+:ref:`custom debit type <debit-types-label>`, there will be a 'Cost' and a
+'Quantity' field where you will be able to enter the cost of the individual
+item and the quantity to be charged to the patron. The total amount will
+automatically be calculated from these two values. This is useful mainly for
+physical items being sold to the patron, such as used books or reusable bags,
+for example.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
