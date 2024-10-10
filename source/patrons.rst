@@ -4593,7 +4593,7 @@ From there, you can edit their housebound profile information.
 
   .. Note::
 
-     The frequencies are managed through in the
+     The frequencies are managed in the
      :ref:`HSBND\_FREQ authorized value category <hsbndfreq-av-category-label>`.
 
 - Preferred materials: enter notes that will help the chooser choose appropriate

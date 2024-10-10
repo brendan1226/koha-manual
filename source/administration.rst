@@ -672,7 +672,7 @@ AR\_CANCELLATION
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This category contains reasons why an
-:ref:`article request<article-requests-circulation-label>` might have been
+:ref:`article request <article-requests-circulation-label>` might have been
 cancelled.
 
 If you chose to install the default values for this category, you will have
@@ -805,8 +805,7 @@ If you chose to install the default values for this category, you will have
 
 -  Damaged (1)
 
-You can change those to suit your organization's needs, but the values must be
-numerical.
+You can change those to suit your organization's needs.
 
 .. Warning::
 
@@ -827,7 +826,7 @@ ERM\_AGREEMENT\_CLOSURE\_REASON
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 These values are used to describe the closure reason for an
-:ref:`agreement record <erm-agreements-label>` once the has been marked as
+:ref:`agreement record <erm-agreements-label>` once it has been marked as
 'Closed' in the :ref:`e-resource management module <erm-label>`.
 
 They can also be used in :ref:`reporting <report-from-sql-label>`.
@@ -1269,8 +1268,7 @@ If you chose to install the default values for this category, you will have
 
 -  Missing from bundle (5)
 
-You can change those to suit your organization's needs, but the values must be
-numerical.
+You can change those to suit your organization's needs.
 
 .. Warning::
 
@@ -1296,8 +1294,7 @@ If you chose to install the default values for this category, you will have
 
 -  Added to bundle (3)
 
-You can change those to suit your organization's needs, but the values must be
-numerical.
+You can change those to suit your organization's needs.
 
 .. Warning::
 
@@ -1451,8 +1448,7 @@ If you chose to install the default values for this category, you will have
 
 -  Restricted access (1)
 
-You can change those to suit your organization's needs, but the values must be
-numerical.
+You can change those to suit your organization's needs.
 
 .. Warning::
 
@@ -1689,8 +1685,7 @@ If you chose to install the default values for this category, you will have
 
 -  Withdrawn (1)
 
-You can change those to suit your organization's needs, but the values must be
-numerical.
+You can change those to suit your organization's needs.
 
 .. Warning::
 
