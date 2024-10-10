@@ -1755,7 +1755,7 @@
         :alt: Form to place a hold for a club
 
 .. |holdconfirm| image:: images/circ/holdconfirm.png
-        :alt: Hold found pop up message. The options are 'Confirm hold', 'Print slip and confirm' or 'Ignore'
+        :alt: Hold found pop up message. Shows the title and barcode of the item, folloed by 'Hold for' and the patron's name, category, address and phone number. There is a note 'Patron is not notified' and 'Main contact method: phone'. The options are 'Confirm hold (Y)', 'Print slip and confirm (P)' or 'Ignore (I)'.
 
 .. |holdconfirmtransfer| image:: images/circ/holdconfirmtransfer.png
         :alt: Hold found pop up message indicating the item should be transferred to Centerville, the pickup library. The options are 'Confirm hold and transfer', 'Print slip, transfer, and confirm' or 'Ignore'
