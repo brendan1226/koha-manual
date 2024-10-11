@@ -4163,7 +4163,6 @@
 .. |image1205| image:: images/admin/cataloging/itemsearchfields.png
 .. |image1206| image:: images/admin/cataloging/additemsearchfields.png
 .. |image1207| image:: images/admin/cataloging/customsearch.png
-.. |image1212| image:: images/admin/acquisitions/newedi.png
 .. |image1213| image:: images/admin/additional/alerts.png
 .. |image1214| image:: images/admin/additional/editalert.png
 .. |image1215| image:: images/admin/additional/smsproviders.png
