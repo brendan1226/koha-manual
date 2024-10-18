@@ -1848,6 +1848,63 @@ to cancel the hold and choose a hold cancellation reason.
    If you want to send a notice with the cancellation reason, you will need to :ref:`add a new notice     
    <adding-notices-and-slips-label>` with code "HOLD_CANCELLATION" if you do not have one already.
    
+.. _bookings-label:
+
+Bookings
+-------------------------------------------------------------------------------
+
+.. Admonition:: Version
+
+   This feature was added in version 23.11 of Koha.
+
+A 'booking' in Koha is another way to reserve an item.
+
+-  A :ref:`hold <holds-circulation-label>` is a reservation that joins a waiting
+   list and is filled as soon as the item is available. The item is loaned for
+   the period set in the
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>` for
+   that library, patron category and item type.
+
+-  A booking is an advance reservation filled for the dates specified. The booking
+   period becomes the loan period.
+
+Bookings may be especially useful for items such as models, story sacks,
+memory boxes, etc. that are used for events and programs at specific dates.
+
+.. Note::
+
+   Staff members must have the
+   :ref:`manage\_bookings permission <permission-manage-bookings-label>` (or the
+   :ref:`superlibrarian permission <permission-superlibrarian-label>`) in
+   order to be able to place and manage bookings.
+
+.. _make-items-bookable-label:
+
+Make items bookable
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Before items can be booked, they need to be set as 'bookable'.
+
+-  From the bibliographic record, go to the :ref:`Items tab <item-information-label>`
+and scroll down to the relevant item's Priority section.
+
+|itemstab-priority|
+
+-  Set 'Bookable' to 'Yes' to make the item bookable.
+
+If at least one of the items on a bibliographic record is bookable, the
+'Place booking' button is displayed above the record view.
+
+|recordviewplacebooking|
+
+.. _place-booking-label:
+
+Place a booking
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bookings can only be placed in the staff interface.
+
+
 .. _curbside-pickups-label:
 
 Curbside pickups

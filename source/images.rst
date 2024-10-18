@@ -1937,6 +1937,9 @@
 .. |recallstopulltransfer| image:: images/circ/recalls/recallstopulltransfer.png
         :alt: Recalls to pull table, the Cancel button is replaced by Cancel and return to if the item is in transit
 
+.. |recordviewplacebooking|  image:: images/circ/bookings/recordviewplacebooking.png
+        :alt: Bibliographic record view in the staff interface. The button displayed to the right of 'Place hold' is 'Place booking'.
+
 .. |refineholdstopull| image:: images/circ/refineholdstopull.png
         :alt: Refine results filters on the holds to pull page, start date and end date
 
