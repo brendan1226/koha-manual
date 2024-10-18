@@ -27,6 +27,8 @@ pages.
 
 |searchbar-admin|
 
+The bookmark icon next to a system preference can be used to create a URL that links directly to the specific system preference, narrowing down your view to only this and related terms. The bookmarked URL can be helpful when you need to point people to a specific system preference and do not want to send the general link.
+
 When editing system preferences a *(modified)* flag will appear next to elements
 that were changed until you click the 'Save all ... preferences' button.
 
