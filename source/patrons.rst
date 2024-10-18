@@ -933,6 +933,13 @@ restriction in the following cases:
 
 -  the item is on hold
 
+.. _permission-manage-bookings-label:
+
+Manage item bookings (manage\_bookings)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission allows staff to manage :ref:`item bookings <bookings-label>`.
+
 .. _permission-manage-checkout-notes-label:
 
 Mark checkout notes as seen\/not seen (manage\_checkout\_notes)
