@@ -643,7 +643,7 @@ Staging records for import
              are not already in your catalog (new titles for example)
 
           -  Ignore incoming record: choose this if you don't want to import 
-             records that are not already in your catalogue (for example, if you're 
+             records that are not already in your catalog (for example, if you're 
              only replacing existing records and don't want to add anything)
 
    -  Check for embedded item record data?: choose whether or not to import 
@@ -1961,7 +1961,7 @@ fields should be entered for new items:
 
 -  :ref:`o - Full call number <952o-callnumber-label>`
 
-   -  If you'd like you can use the :ref:`cataloguing plugin <valuebuilder-label>` 'call number browser' (cn_browser.pl)
+   -  If you'd like you can use the :ref:`cataloging plugin <valuebuilder-label>` 'call number browser' (cn_browser.pl)
       for this field. If it's enabled you'll
       see a ... to the right of the field. When clicked that will open a
       call number browser window if the row is highlighted in Red then
@@ -2014,7 +2014,7 @@ to authorized value categories such as Shelving location (subfield$c) or Collect
       Only staff with the
       :ref:`manage\_auth\_values permission <permission-manage-auth-values-label>`
       (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
-      will be able to add authorized values from cataloguing.
+      will be able to add authorized values from cataloging.
 
 Below the add form there are 3 buttons for adding the item.
 
@@ -4895,7 +4895,7 @@ Display
          
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and\/or otherholdings\_table
          -  Column: holdings\_materials or otherholdings\_materials
 
@@ -5206,7 +5206,7 @@ Display
          
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column 
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_ccode or otherholdings\_ccode
          
@@ -5326,7 +5326,7 @@ Display
         
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_homebranch or otherholdings\_homebranch
       
@@ -5423,7 +5423,7 @@ Display
          
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_holdingbranch or otherholdings\_holdingbranch
       
@@ -5604,7 +5604,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_dateaccessioned or otherholdings\_dateaccessioned
          
@@ -5742,7 +5742,7 @@ Display
             
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_enumchron or otherholdings\_enumchron
 
@@ -5797,7 +5797,7 @@ Display
             
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_stocknumber or otherholdings\_stocknumber
 
@@ -5958,7 +5958,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_itemcallnumber or otherholdings\_itemcallnumber     
           
@@ -6039,7 +6039,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_barcode or otherholdings\_barcode 
 
@@ -6110,7 +6110,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_lastseen or otherholdings\_lastseen 
 
@@ -6147,7 +6147,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_datelastborrowed or otherholdings\_datelastborrowed 
 
@@ -6186,7 +6186,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_copynumber or otherholdings\_copynumber 
 
@@ -6240,7 +6240,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_uri or otherholdings\_uri 
 
@@ -6367,7 +6367,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          
          -  Table id: holdings\_table and/or otherholdings\_table
          
@@ -6431,7 +6431,7 @@ Display
          
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column 
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_itype or otherholdings\_itype
          
@@ -6498,7 +6498,7 @@ Display
      
          Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
          that column
-         -  Module: Catalogue
+         -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
          -  Column: holdings\_itemnotes or otherholdings\_itemnotes\ 
 
