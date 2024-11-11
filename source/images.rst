@@ -3460,7 +3460,7 @@
         :alt: New page entry form
 
 .. |addpatrontolist| image:: images/tools/patronlists/addpatrontolist.png
-        :alt: View of patron list. "mar" is typed in the patron search in the Add patrons section, and a list of patrons who name contains "mar" is displayed under the field.
+        :alt: View of patron list. "mar" is typed in the patron search in the Add patrons section, and a list of patrons whose name contains "mar" is displayed under the field.
 
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
         :alt: View of patrons in the list and search form to add new patrons to the list
