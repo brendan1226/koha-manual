@@ -1096,7 +1096,7 @@ Patron notification search
 -  In the window that pops up search for the patrons you'd like to
    notify and click 'Add'
 
-   |patronsearchpopup|
+   |patronsearchpopup-adduser|
 
 -  Once you're done you can close the window and you'll see the list of
    patrons under the 'Patrons' section

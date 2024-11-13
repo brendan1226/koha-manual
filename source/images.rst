@@ -1629,10 +1629,10 @@
         :alt: Batch checkout page in a patron file, there is an option to import a file, manually enter barcodes, and add a hard due date
 
 .. |batchcheckoutwarn| image:: images/circ/batchcheckoutwarn.png
-        :alt: Warning messages when performing a batch of checkouts
+        :alt: Batch checkout confirmation page shows a table of the items to be checked out. Each entry has the following columns: selection check box, barcode, title (including author and barcode), and information. The information column has a warning message 'This item is checked out to another patron. Check in and check out?'. There is a Checkout or renew button at the bottom of the page.
 
 .. |batchlocaluse| image:: images/circ/batchlocaluse.png
-        :alt: Batch checkout to a statistical patron, all checkouts were recorded as local use
+        :alt: Batch checkout results page showing a table of the checked out items. Each entry has the following columns: barcode, title (including author and barcode), and information. The information column has a warning message 'Local use recorded'.
 
 .. |belongstootherbundle| image:: images/circ/bundles/belongstootherbundle.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failure: item xxxx belongs to another bundle'
@@ -1755,7 +1755,7 @@
         :alt: Form to place a hold for a club
 
 .. |holdconfirm| image:: images/circ/holdconfirm.png
-        :alt: Hold found pop up message. The options are 'Confirm hold', 'Print slip and confirm' or 'Ignore'
+        :alt: Hold found pop up message. Shows the title and barcode of the item, folloed by 'Hold for' and the patron's name, category, address and phone number. There is a note 'Patron is not notified' and 'Main contact method: phone'. The options are 'Confirm hold (Y)', 'Print slip and confirm (P)' or 'Ignore (I)'.
 
 .. |holdconfirmtransfer| image:: images/circ/holdconfirmtransfer.png
         :alt: Hold found pop up message indicating the item should be transferred to Centerville, the pickup library. The options are 'Confirm hold and transfer', 'Print slip, transfer, and confirm' or 'Ignore'
@@ -2740,12 +2740,6 @@
 .. |addGuarantor| image:: images/patrons/addGuarantor.png
         :alt: 'Patron guarantor' and 'Non-patron guarantor' sections of the patron form
 
-.. |addGuarantor2| image:: images/patrons/addGuarantor2.png
-        :alt: Search for patron pop up window
-
-.. |addGuarantor3| image:: images/patrons/addGuarantor3.png
-        :alt: List of results from the patron search when searching for a guarantor
-
 .. |addGuarantor4| image:: images/patrons/addGuarantor4.png
         :alt: Patron guarantor section of the add new patron form with a patron selected as guarantor, the Relationship drop down menu is open, the options are father and mother
 
@@ -2944,6 +2938,9 @@
 .. |patronimageempty| image:: images/patrons/patronimageempty.png
         :alt: Patron details page, the patron's image on the left of the screen is a placeholder represented by a silhouette with an interrogation mark
 
+.. |patronliststab| image:: images/patrons/patronliststab.png
+        :alt: Patron lists tab in a patron record. Shows a table of Patron lists with this patron, with the list name, number of patrons in the list, if the list is shared and by whom, and an actions button. There is also an option at the bottom of the tab to add the patron to a list.
+
 .. |patronpassword| image:: images/patrons/patronpassword.png
         :alt: Change username and/or password form
 
@@ -2974,8 +2971,17 @@
 .. |patronsearchfilters| image:: images/patrons/patronsearchfilters.png
         :alt: Form showing a search field and several other fields for filtering patron searches
 
-.. |patronsearchpopup| image:: images/patrons/patronsearchpopup.png
-        :alt: Pop up window for patron search
+.. |patronsearchpopup-addguarantor| image:: images/patrons/patronsearchpopup-addguarantor.png
+        :alt: Pop up window for patron search, titled 'Add guarantor'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, library, date of birth and address. There is an 'Select' button to add the patron. At the bottom of the pop-up, there is a 'Close' button.
+
+.. |patronsearchpopup-addpatron| image:: images/patrons/patronsearchpopup-addpatron.png
+        :alt: Pop up window for patron search, titled 'Add patrons'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, library, date of expiry and notes. There is an 'Add' button to add the patron, and a checkbox to select the patron. At the top of the table, there is a button to 'Add selected patrons'. At the bottom of the pop-up, there is a 'Close' button.
+
+.. |patronsearchpopup-addrecipient| image:: images/patrons/patronsearchpopup-addrecipient.png
+        :alt: Pop up window for patron search, titled 'Add recipients'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, and library. There is an 'Add' button to add the patron. At the bottom of the pop-up, there is a 'Close' button.
+
+.. |patronsearchpopup-adduser| image:: images/patrons/patronsearchpopup-adduser.png
+        :alt: Pop up window for patron search, titled 'Add user'. On the left side are search fields: search (text field), library (library dropdown), category (patron category dropdown), sort 1 (text field), sort 2 (text field), with 'Search' and 'Clear' buttons. A search for 'alford' has been done. On the right side are the patron search results showing the card number, name, patron category, and library. There is an 'Add' button to add the patron. At the bottom of the pop-up, there is a 'Close' button.
 
 .. |patronsearchresults| image:: images/patrons/patronsearchresults.png
         :alt: Patron search results table
@@ -3296,9 +3302,6 @@
 .. |addsub2| image:: images/serials/addsub2.png
         :alt: Add a new subscription form (2 of 2), with additional fields at the bottom
 
-.. |addtorouting| image:: images/serials/addtorouting.png
-        :alt: Patron search to add to routing list
-
 .. |advancedpattern| image:: images/serials/advancedpattern.png
         :alt: Form to create a new numbering pattern from the subscription form
 
@@ -3447,11 +3450,17 @@
 .. |additionalcontentdisplaylocations| image:: images/tools/additionalcontent/additionalcontentdisplaylocations.png
         :alt: Drop-down menu of display locations for additional content
 
+.. |addmultiplepatrons| image:: images/tools/patronlists/addmultiplepatrons.png
+        :alt: Form to add multiple patrons to a patron list. There is a link 'Search for patrons', then a choice 'Choose the type of IDs to enter' with radio buttons for either Cardnumbers or Borrowernumbers, and finally a box to add the list of IDs (one ID per line). At the bottom of the form, there is a Submit button.
+
 .. |addnews| image:: images/tools/additionalcontent/addnews.png
         :alt: New news entry form
 
 .. |addpage| image:: images/tools/additionalcontent/addpage.png
         :alt: New page entry form
+
+.. |addpatrontolist| image:: images/tools/patronlists/addpatrontolist.png
+        :alt: View of patron list. "mar" is typed in the patron search in the Add patrons section, and a list of patrons whose name contains "mar" is displayed under the field.
 
 .. |addtopatronlist| image:: images/tools/patronlists/addtopatronlist.png
         :alt: View of patrons in the list and search form to add new patrons to the list
@@ -3778,7 +3787,6 @@
 .. |image236| image:: images/admin/additional/didyoumeandrag.png
 .. |image237| image:: images/admin/additional/didyoumeanopacexplode.png
 .. |image238| image:: images/admin/additional/didyoumeanopacauth.png
-.. |image248| image:: images/tools/patronlists/addpatrontolist.png
 .. |image255| image:: images/tools/importpatrons/importpatrons.png
 .. |image256| image:: images/tools/importpatrons/patronmatch.png
 .. |image257| image:: images/tools/importpatrons/patronmatching.png
@@ -4155,7 +4163,6 @@
 .. |image1205| image:: images/admin/cataloging/itemsearchfields.png
 .. |image1206| image:: images/admin/cataloging/additemsearchfields.png
 .. |image1207| image:: images/admin/cataloging/customsearch.png
-.. |image1212| image:: images/admin/acquisitions/newedi.png
 .. |image1213| image:: images/admin/additional/alerts.png
 .. |image1214| image:: images/admin/additional/editalert.png
 .. |image1215| image:: images/admin/additional/smsproviders.png

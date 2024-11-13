@@ -142,12 +142,15 @@ To add a new library:
       |opacinfo|
 
    -  IP: this field does not have be filled in unless you plan on limiting
-      access to the staff interface to a specific IP address
+      access to the staff interface to a specific IP address or range of IP
+      addresses.
 
-      .. Warning::
+      .. Note::
 
-         An IP address is required if you have enabled
-         :ref:`AutoLocation <AutoLocation-label>`
+         Library IP addresses and ranges are used by the
+         :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+         and the :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
+         system preferences.
 
    -  MARC organization code: if this library has a specific
       `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_,
@@ -7018,6 +7021,11 @@ acquisitions vendors.
 
 .. Note::
 
+   This section will only appear if the :ref:`EDIFACT <edifact-syspref-label>`
+   system preference is enabled.
+
+.. Note::
+
    Only staff with the
    :ref:`edi\_manage permission <permission-edi-manage-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
@@ -7030,9 +7038,7 @@ acquisitions vendors.
 
 To add account information click the 'New account' button.
 
-    |image1212|
-
-In the form that appears you will want to enter your vendor information.
+Enter your vendor's information in the form.
 
 See the :ref:`EDI questions for vendors<edi-accounts-for-vendors-label>` section 
 of the :ref:`acquisitions module chapter<acquisitions-label>` for a description 
@@ -7048,6 +7054,11 @@ Library EANs
 A library EAN is the identifier the vendor gives the library to send
 back to them so they know which account to use when billing. One EDI
 account can have multiple EANs.
+
+.. Note::
+
+   This section will only appear if the :ref:`EDIFACT <edifact-syspref-label>`
+   system preference is enabled.
 
 .. Note::
 

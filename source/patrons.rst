@@ -97,11 +97,9 @@ Once there you can add a new patron.
    -  If the guarantor is a patron of the library, click 'Add guarantor' to 
       search your system for an existing patron
 
-      |addGuarantor2|
-
    -  Click 'Select' to choose the patron
 
-      |addGuarantor3|
+      |patronsearchpopup-addguarantor|
 
    -  The relationships are set using the
       :ref:`borrowerRelationship <borrowerRelationship-label>` system preference
@@ -3282,6 +3280,34 @@ and the second number is the number of clubs the patron is not enrolled in.
 
 |clubstab|
 
+.. _patron-lists-tab-label:
+
+Patron lists
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Admonition:: Version
+
+   This tab was added to Koha in version 23.11.
+
+If the patron is in one or more :ref:`patron lists <patron-lists-label>`, the
+list or lists they are in will be shown in this tab.
+
+|patronliststab|
+
+At the bottom of the tab, there is a dropdown menu to add the patron to another
+list. Choose the list from the dropdown menu, and click the '+' button to add
+them to the list.
+
+Note that this dropdown menu only shows lists which don't already have this
+patron. If the patron is in all the lists, this option is not visible.
+
+.. Note::
+
+   Only staff with the
+   :ref:`manage\_patron\_lists permission <permission-manage-patron-lists-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to add the patron to a list.
+
 .. _fines-label:
 
 Accounting
@@ -3508,8 +3534,32 @@ For fees that are not automatically charged, staff can create a manual invoice.
 
    -  Note: if needed, add a note about this charge.
 
+   -  Cost: if the type is a :ref:`custom debit type <debit-types-label>`, there
+      will be a 'Cost' field where you can enter the cost of the item. This is
+      mainly for physical items being sold to the patron, such as used books or
+      reusable bags, for example.
+
+      .. Admonition:: Version
+
+         This field was added to Koha in version 23.11.
+
+   -  Quantity: if the type is a :ref:`custom debit type <debit-types-label>`,
+      there will be a 'Quantity' field where you can enter quantity of items
+      being charged. This is mainly for physical items being sold to the patron,
+      such as used books or reusable bags, for example.
+
+      .. Admonition:: Version
+
+         This field was added to Koha in version 23.11.
+
    -  Amount: enter the amount of the charge, do not enter currency symbols, only
-      numbers and decimals
+      numbers and decimals.
+
+      .. Note::
+
+         If the type is a :ref:`custom debit type <debit-types-label>`, and you
+         entered a cost and quantity, the amount will be automatically
+         calculated.
 
    -  If any :ref:`additional fields <additional-fields-label>` were set up for
       account line debits, they will appear here.

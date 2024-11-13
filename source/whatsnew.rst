@@ -274,6 +274,19 @@ path to that file needed to be specified in the koha-conf.xml file. With the
 system preference, the options can be updated without the need for a system
 administrator to change the file.
 
+**StaffLoginLibraryBasedOnIP**
+
+The new :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+system preference can be used to determine which library staff log into when
+accessing the staff interface, based on their computer's IP address.
+
+**StaffLoginRestrictLibraryByIP**
+
+The :ref:`StaffLoginRestrictLibraryByIP <StaffLoginRestrictLibraryByIP>`
+system preference replaces the AutoLocation system preference. It is used to
+determine which libraries a staff member can choose to log into when accessing
+the staff interface.
+
 **WaitingNotifyAtCheckout**
 
 The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`
@@ -496,6 +509,15 @@ You may now define some of your
 default, meaning that a standard patron search, without any specified search
 field, will also search in the values of this attribute.
 
+.. _whats-new-23-11-patron-lists-tab-label:
+
+Patron lists tab in patron records
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There is a new :ref:`patron lists tab <patron-lists-tab-label>` in patron
+records, showing which :ref:`patron lists <patron-lists-label>` this patron is
+a part of.
+
 .. _whats-new-23-11-batch-operations-from-item-search-label:
 
 Batch operations from item search
@@ -517,6 +539,19 @@ without punctuation. This will enable searching without punctuation. For
 example, if there is a punctuation filter on the title, and the title is
 "1,000 Japanese Words", a search for "1000 japanese words" will return the
 title.
+
+.. _whats-new-23-11-cost-quantity-manual-invoice-label:
+
+Specify cost and quantity in manual invoices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When :ref:`creating a manual invoice <creating-manual-invoices-label>` for a
+:ref:`custom debit type <debit-types-label>`, there will be a 'Cost' and a
+'Quantity' field where you will be able to enter the cost of the individual
+item and the quantity to be charged to the patron. The total amount will
+automatically be calculated from these two values. This is useful mainly for
+physical items being sold to the patron, such as used books or reusable bags,
+for example.
 
 .. _whats-new-23-11-html-customization-new-locations-label:
 
