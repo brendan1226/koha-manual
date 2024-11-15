@@ -154,20 +154,53 @@ To add new new pattern click the 'New numbering pattern' button.
    :ref:`numbering patterns table (see above)<manage-serial-numbering-patterns-label>`.
 
 -  Numbering formula: this is what is used to create the number for each issue.
-   You can use up to three variables {X}, {Y}, and {Z} (see below). Along with
-   the variables, you can enter any text you want to have appear in the issue
-   number. You must also include any spaces you want to see in the issue numbers.
-   The text will stay the same for each issue and the variables will vary.
+   You can use placeholders for up to three variables {X}, {Y}, and {Z} (which
+   can be defined below), as well as predetermined variables:
+
+   -  {Day} will be replaced by the date (two digits)
+
+   -  {Month} will be replaced by the month number (two digits)
+
+   -  {Year} will be replaced by the year (four digits)
+
+   -  {DayName} will be replaced by the name of the day of the week
+
+      .. Warning::
+
+         Locale is ignored in the DayName variable. It will always be displayed
+         in English. Use one of the X, Y, or Z variables in the table with the
+         formatting 'Name of day' to have the day name in a language other than
+         English.
+
+   -  {MonthName} will be replaced by the name of the month
+
+      .. Warning::
+
+         Locale is ignored in the MonthName variable. It will always be
+         displayed in English. Use one of the X, Y, or Z variables in the table
+         with the formatting 'Name of month' to have the month name in a
+         language other than English.
+
+      .. Admonition:: Version
+
+         The placeholders {Day}, {Month}, {Year}, {DayName}, and {MonthName}
+         were added to Koha in version 24.05.
+
+   Along with the variables, you can enter any text you want to have appear in
+   the issue number. You must also include any spaces you want to see in the
+   issue numbers. The text will stay the same for each issue and the variables
+   will vary.
 
    .. Warning::
 
-      The variables must be in capital letters and between curly brackets.
+      The variables X, Y and Z must be in capital letters and between curly
+      brackets.
 
       **Examples**
 
       -  Vol. {X} No {Y}
 
-      -  Issue {X}
+      -  Issue {X} ({Year}-{Month}-{Day})
 
       -  {X} {Y}
 

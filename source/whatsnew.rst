@@ -146,6 +146,25 @@ The customization of facets was also extended. It is now possible to
 :ref:`add new facets <search-engine-configuration-facets-label>` and link
 facets to authorized value categories to improve the display.
 
+.. _whats-new-24-05-serial-numbering-placeholders-label:
+
+New placeholders for serial numbering patterns
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New placeholders can now be used in
+:ref:`serial numbering patterns <adding-serial-numbering-pattern-label>` in
+addition to the three existing variables {X}, {Y}, and {Z}:
+
+-  {Day} will be replaced by the date (two digits)
+
+-  {Month} will be replaced by the month number (two digits)
+
+-  {Year} will be replaced by the year (four digits)
+
+-  {DayName} will be replaced by the name of the day of the week
+
+-  {MonthName} will be replaced by the name of the month
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations
