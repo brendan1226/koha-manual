@@ -301,7 +301,7 @@ accessing the staff interface, based on their computer's IP address.
 
 **StaffLoginRestrictLibraryByIP**
 
-The :ref:`StaffLoginRestrictLibraryByIP <StaffLoginRestrictLibraryByIP>`
+The :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
 system preference replaces the AutoLocation system preference. It is used to
 determine which libraries a staff member can choose to log into when accessing
 the staff interface.
