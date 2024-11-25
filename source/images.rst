@@ -1697,6 +1697,12 @@
 .. |checkinbundleditem| image:: images/circ/bundles/checkinbundleditem.png
         :alt: Warning when checking in an item that says 'Item belongs in bundle This item belongs in a bundle' followed by the title and barcode of the bundle and a button 'Remove from bundle'
 
+.. |checkinmessage-alert| image:: images/circ/checkinmessage-alert.png
+        :alt: Message reading 'Please return to ILL shelf' in a yellow box in the checkin page
+
+.. |checkinmessage-msg| image:: images/circ/checkinmessage-msg.png
+        :alt: Message reading 'Please return to ILL shelf' in a pale blue box in the checkin page
+
 .. |checkinsettings| image:: images/circ/checkinsettings.png
         :alt: The check in page of the circulation module. The field to scan the barcode is visible, as well as the checkin settings underneath: specify return date, remember return date for next check in, and book drop mode.
 
@@ -3758,12 +3764,6 @@
 .. |image132| image:: images/admin/basicparams/groupproperties.png
 .. |image134| image:: images/admin/basicparams/itemtypes.png
         :alt: Item types table
-.. |image136| image:: images/admin/basicparams/itemtype-msgsetup.png
-        :alt: 'Checkin message' field in the new item type form
-.. |image137| image:: images/admin/basicparams/itemtype-msg.png
-        :alt: Checkin message 'This is a book' in a blue message box
-.. |image138| image:: images/admin/basicparams/itemtype-alert.png
-        :alt: Checkin message 'This is a book' in a yellow message box
 .. |image139| image:: images/admin/basicparams/newitemtype.png
         :alt: Item types table with the item type 'book'
 .. |image140| image:: images/admin/basicparams/nodeleteitemtype.png

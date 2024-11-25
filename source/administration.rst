@@ -529,69 +529,84 @@ To add a new item type,
          :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
          Ask you system administrator to schedule it.
 
-   -  For items that you charge a rental fee for, there are several ways that rental
-   fees can be charged to a patron by item type. A flat rental charge
-   (process fee) or a daily/hourly rental charge.
+   -  Rental charge: if you charge a flat rental fee for checking out items of
+      this type, enter the fee here. This fee will be charged to the patron
+      upon checkout and renewal. 
 
-    -  For items that a library would charge a flat rental charge (process fee)
-       for, enter the total fee you charge in the ‘Rental charge’ field.
-       This will charge the patron on checkout (and renewal).
+      .. Important::
 
-    -  For items that a rental charge will be charged by the number of days
-       the item is checked out for, enter the daily fee in the 'Daily rental
-       charge'. This will be charged to the patron upon checkout -
-       the cost per day and how many days this item can be checked out to the
-       patron. This daily rental charge will also be applied if/when a renewal
-       occurs. 
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
-       -  Check the 'Daily rentals use calendar', to exclude holidays from 
-          the rental fee calculation.
+    -  Daily rental charge: if a rental charge should be charged by the number
+       of days the item is checked out for, enter the daily fee here. This fee
+       will be charged to the patron upon checkout multiplied by the number of
+       days this item is checked out. For example, for an item checked out for
+       7 days with a daily rental charge of 1$, the patron will be charged 7$
+       upon checkout. This daily rental charge will also be applied for renewals.
 
-    -  For items that are loaned out hourly, enter the cost per hour in 'Hourly 
-       rental charge'. Again, the total (hourly cost * number of hours loaned) 
+      .. Important::
+
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
+
+    -  Daily rentals use calendar: check this option to exclude holidays from 
+       the daily rental fee calculation.
+
+       .. Note::
+
+          Make sure to enter the closed days in the
+          :ref:`calendar <calendar-label>` to exclude them from the daily rental
+          charge.
+
+    -  Hourly rental charge: if items are loaned out hourly, enter the cost per
+       hour here. Again, the total (hourly cost * number of hours loaned) 
        will be charged to the patron upon checkout and renewal.
 
-       -  Check the 'Hourly rentals use calendar', to exclude holidays from 
-          the rental fee calculation.
+      .. Important::
 
-    - Each amount will charge the patron on checkout.
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
-      **Important**
+    -  Hourly rentals use calendar: check this option to exclude holidays from 
+       the hourly rental fee calculation.
 
-      Do not enter symbols in this field, only numbers and decimal
-      points (ex. $5.00 should be entered as 5 or 5.00)
+       .. Note::
 
--  You can add a default replacement cost for this type of item. This is the
-   amount that will be charged to the patron when lost if the item doesn't have 
-   a replacement cost. If the item has a replacement cost, that is the amount 
-   that will be charged to the patron.
+          Make sure to enter the closed days in the
+          :ref:`calendar <calendar-label>` to exclude them from the daily rental
+          charge.
 
-    **Important**
+    -  Default replacement cost: this is the amount that will be charged to the
+       patron when an item of this type is lost AND the item doesn't have a
+       :ref:`replacement cost <952v-replacement-cost-label>`. If the item has a
+       replacement cost, that is the amount that will be charged to the patron.
 
-    Do not enter symbols in this field, only numbers and decimal
-    points (ex. $5.00 should be entered as 5 or 5.00)
+      .. Important::
 
-- You can also add a processing fee that will be added to the replacement cost.
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
-  **Important**
+    - Processing fee (when lost): this processing fee will be added to the
+      replacement cost if a patron loses an item of this type.
 
-  Do not enter symbols in this field, only numbers and decimal
-  points (ex. $5.00 should be entered as 5 or 5.00)
+      .. Important::
 
--  If you would like a message or alert to appear when items of this
-   type are checked in you can enter that in the 'Checkin message' box
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
-   |image136|
+    -  Checkin message: if you would like a message or alert to appear when
+       items of this type are checked in, enter the message here.
 
-   -  The check-in message type can be a 'message' or an 'alert'. The only
-      difference between these two is the styling. By default a message
-      is blue
+    -  Checkin message type: the checkin message can be a 'message' or an
+       'alert'. The only difference between these two is the styling. A message
+       is blue
 
-      |image137|
+       |checkinmessage-msg|
 
-      and an alert is yellow.
+       and an alert is yellow.
 
-      |image138|
+       |checkinmessage-alert|
 
 -  Some SIP devices need you to use a SIP-specific media type instead of
    Koha's item type (usually lockers and sorters need this media type).
