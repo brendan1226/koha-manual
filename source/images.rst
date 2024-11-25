@@ -421,6 +421,9 @@
 .. |addauthcat| image:: images/admin/basicparams/addauthcat.png
         :alt: New authorized value category form
 
+.. |additemtype| image:: images/admin/basicparams/additemtype.png
+        :alt: Add new item type form
+
 .. |addlibgroup| image:: images/admin/basicparams/addlibgroup.png
         :alt: New library group form
 
@@ -462,6 +465,9 @@
 
 .. |newlibrary| image:: images/admin/basicparams/newlibrary.png
         :alt: New library form
+
+.. |parentitemtype| image:: images/admin/basicparams/parentitemtype.png
+        :alt: Item types DVD and Blu-ray, where DVD is the parent of Blu-ray
 
 .. |report_subgroup| image:: images/admin/basicparams/report_subgroup.png
         :alt: Authorized values for the REPORT\_SUBGROUP categories, this screen capture shows that the code for the report group is saved in the Description (OPAC) field of the subgroup authorized value. At the top of the page, two buttons 'New category' and 'New authorized value for REPORT\_SUBGROUP'
@@ -522,6 +528,9 @@
 
 .. |pa_class| image:: images/admin/patroncirc/pa_class.png
         :alt: Tables of all patron attribute types already set up, separated in two tables, 'Unclassified types' and 'Additional ID'
+
+.. |parentitemtypecircrule| image:: images/admin/patroncirc/parentitemtypecircrule.png
+        :alt: Creating a circulation rule for a parent item type, the dropdown menu for item types is open, there are options for the various item types, DVD (All) and Blu-Ray are indented under DVD
 
 .. |patronadminlock| image:: images/patrons/patronadminlock.png
         :alt: Patron's brief information panel showing the patron's name, cardnumber, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been administratively locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
@@ -3749,8 +3758,6 @@
 .. |image132| image:: images/admin/basicparams/groupproperties.png
 .. |image134| image:: images/admin/basicparams/itemtypes.png
         :alt: Item types table
-.. |image135| image:: images/admin/basicparams/additemtype.png
-        :alt: Add new item type form
 .. |image136| image:: images/admin/basicparams/itemtype-msgsetup.png
         :alt: 'Checkin message' field in the new item type form
 .. |image137| image:: images/admin/basicparams/itemtype-msg.png
@@ -4247,11 +4254,7 @@
 .. |image1498| image:: images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: images/reports/ordersbyfund.png
 .. |image1500| image:: images/reports/ordersbyfundresult.png
-        :alt: Example of a report result of Orders by fund
-.. |image1510| image:: images/admin/basicparams/parentitemtype.png
-        :alt: Item types DVD and Blu-ray, where DVD is the parent of Blu-ray
-.. |image1511| image:: images/admin/patroncirc/parentitemtypecircrule.png
-        :alt: Creating a circulation rule for a parent item type                                
+        :alt: Example of a report result of Orders by fund                            
 .. |image1512| image:: images/admin/patroncirc/parentchilditemtyperule.png                        
         :alt: Circulation rules table with a rule for DVDs for which the maximum is 5 checkouts and a rule for Blu-ray (child of DVD) for which the maximum is 2 checkouts
 .. |image1515| image:: images/cash-management/cashup_summary.png

@@ -441,82 +441,95 @@ but can be used in any way that works for your library.
 Adding item types
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To add a new item type, simply click the 'New item type' button at the
-top of the Item types page.
+To add a new item type, 
 
-|image135|
+-  Click the 'New item type' button at the top of the item types page.
 
--  In the 'Item type' field, enter a short code for your item type (maximum
-   of 10 characters)
+|additemtype|
 
--  The the 'Parent item type' field, you can choose an item type that will act 
-   as a parent category for this item type. You can then define 
-   :ref:`circulation rules <circulation-and-fines-rules-label>` based on those 
-   parent item types.
+-  Fill out the form:
 
-   -  For example, you could have DVD and Blu-ray item types, and the DVD would 
-      be the parent of the Blu-ray item type.
+   -  Item type: enter a short code for your item type (maximum of 10
+      characters)
 
-      |image1510|
+   -  Parent item type: you can choose an item type that will act as a parent
+      category for this item type. You can then define 
+      :ref:`circulation rules <circulation-and-fines-rules-label>` based on
+      that parent item type.
 
-      You can then create a :ref:`circulation rule <circulation-and-fines-rules-label>` 
-      for either Blu-ray only or DVD and Blu-ray (DVD (All))
+      -  For example, you could have DVD and Blu-ray item types, and the DVD
+         would be the parent of the Blu-ray item type.
 
-      |image1511|
+         |parentitemtype|
 
--  The description is the plain text definition of the item type (for
-   those with multiple languages installed you can translate the item
-   type description in to all of those languages using the 'Translate in
-   to other languages' link)
+         You can then create a :ref:`circulation rule <circulation-and-fines-rules-label>` 
+         for either Blu-ray only or DVD and Blu-ray (DVD (All))
 
--  Item types can be grouped together for searching at the same time.
-   For example you can put DVDs and Blu-rays in to a group called Movie
-   and then they can be searched together. These groups are defined in the
-   :ref:`ITEMTYPECAT authorized value category <itemtypecat-av-category-label>`.
+         |parentitemtypecircrule|
 
--  You can choose to have an image associated with your item type
+   -  Description: enter the plain text definition of the item type
 
-   -  You can choose from a series of image collections
+      -  In systems with multiple languages installed, you can translate the
+         item type description in to all of those languages using the
+         'Translate into other languages' link.
 
-   -  You can link to a remote image
+   -  Search category: item types can be grouped together for searching at the
+      same time in the OPAC advanced search. For example, you can put DVDs and
+      Blu-rays in a group called 'Movies' and then patrons can search them
+      together. These groups are defined in the
+      :ref:`ITEMTYPECAT authorized value category <itemtypecat-av-category-label>`.
 
-   -  Or you can just have no image associated with the item type
+      .. Note::
+
+         Search categories are used in the OPAC only. Staff can search for
+         individual item types in the staff interface advanced search.
+
+   -  Choose an icon: you can choose to have an image associated with your item
+      type. These images will appear in the staff interface and the OPAC, in
+      the advanced search and in the holdings table, or the bibliographic record
+      if the :ref:`item-level\_itypes <item-level_itypes-label>` system
+      preference is set to record-level. You can choose an icon from a series
+      of image collections, or you can link to a remote image.
 
       .. Warning::
 
          If this option is not enabled, you can change the setting of the
-         :ref:`noItemTypeImages <noItemTypeImages-label>` or :ref:`OPACNoItemTypeImages <OPACNoItemTypeImages-label>`.
+         :ref:`noItemTypeImages <noItemTypeImages-label>` or
+         :ref:`OPACNoItemTypeImages <OPACNoItemTypeImages-label>`.
 
       .. Note::
 
          To have your item type images appear in the OPAC you need to
          set :ref:`OPACnoItemTypeImages <OPACnoItemTypeImages-label>` to 'Show'.
 
--  For items that you are suppressing from the OPAC you can hide their
-   item type from being searched in the OPAC
+   -  Hide in OPAC: for items that you are suppressing from the OPAC, you can
+      hide their item type from being searched in the OPAC.
 
-      **Note**
-      This will not prevent those items to appear in search results, it
-      will simply remove the item type from the advanced search form.
+      .. Important::
 
-      If you want to completely hide items from a certain item type, let's
-      say that you have a professional library with books reserved for staff
-      and you don't want those to appear in the OPAC, use the
-      :ref:`OpacHiddenItems <OpacHiddenItems-label>` system preference.
+         This will not prevent those items to appear in search results, it
+         will simply remove the item type from the advanced search form.
 
--  For items that do not circulate, check the 'Not for loan' options
+         If you want to completely hide items from a certain item type, let's
+         say that you have a professional library with books reserved for staff
+         and you don't want those to appear in the OPAC, use the
+         :ref:`OpacHiddenItems <OpacHiddenItems-label>` system preference.
 
-   -  Items marked 'Not for loan' will appear in the catalog, but cannot
-      be checked out to patrons
+   -  Not for loan: check this option for items type that should not circulate.
+      Items marked 'Not for loan' will appear in the catalog, but cannot
+      be checked out to patrons.
 
--  For items that are not physical, but for which you still have circulation rules, 
-   such as museum passes or ebooks, you can set up automatic checkins. 
+   -  Automatic check-in: you can check this option for items that are not
+      physical, but for which you still have circulation rules, such as museum
+      passes or ebooks.
 
-   -  Check the 'Automatic checkin' box
+      .. Note::
 
-   -  Schedule the :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
+         This option requires the 
+         :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
+         Ask you system administrator to schedule it.
 
--  For items that you charge a rental fee for, there are several ways that rental
+   -  For items that you charge a rental fee for, there are several ways that rental
    fees can be charged to a patron by item type. A flat rental charge
    (process fee) or a daily/hourly rental charge.
 
