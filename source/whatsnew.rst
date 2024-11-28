@@ -12,6 +12,15 @@ This section is updated as the manual is updated. Therefore, it may not contain
 all the new features and enhancements in the release. Please consult the release
 notes to find an exhaustive list of all changes in Koha for each version.
 
+.. _whats-new-24-11-label:
+
+24.11
+-------------------------------------------------------------------------------
+
+.. Tip::
+
+   `Read the full release notes for Koha 24.05.00 <https://koha-community.org/koha-24-11-00-released/>`_.
+
 .. _whats-new-24-05-label:
 
 24.05
