@@ -19,7 +19,7 @@ notes to find an exhaustive list of all changes in Koha for each version.
 
 .. Tip::
 
-   `Read the full release notes for Koha 24.05.00 <https://koha-community.org/koha-24-11-00-released/>`_.
+   `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
 
 .. _whats-new-24-11-bookable-item-types:
 
