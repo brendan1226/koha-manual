@@ -447,9 +447,9 @@ To add a new item type,
 
 -  Click the 'New item type' button at the top of the item types page.
 
-|additemtype|
-
 -  Fill out the form:
+
+|additemtype|
 
    -  Item type: enter a short code for your item type (maximum of 10
       characters)
