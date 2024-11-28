@@ -546,56 +546,56 @@ To add a new item type,
          Do not enter symbols in this field, only numbers and decimal
          points (ex. $5.00 should be entered as 5 or 5.00).
 
-    -  Daily rental charge: if a rental charge should be charged by the number
-       of days the item is checked out for, enter the daily fee here. This fee
-       will be charged to the patron upon checkout multiplied by the number of
-       days this item is checked out. For example, for an item checked out for
-       7 days with a daily rental charge of 1$, the patron will be charged 7$
-       upon checkout. This daily rental charge will also be applied for renewals.
+   -  Daily rental charge: if a rental charge should be charged by the number
+      of days the item is checked out for, enter the daily fee here. This fee
+      will be charged to the patron upon checkout multiplied by the number of
+      days this item is checked out. For example, for an item checked out for
+      7 days with a daily rental charge of 1$, the patron will be charged 7$
+      upon checkout. This daily rental charge will also be applied for renewals.
 
       .. Important::
 
          Do not enter symbols in this field, only numbers and decimal
          points (ex. $5.00 should be entered as 5 or 5.00).
 
-    -  Daily rentals use calendar: check this option to exclude holidays from 
-       the daily rental fee calculation.
+   -  Daily rentals use calendar: check this option to exclude holidays from 
+      the daily rental fee calculation.
 
-       .. Note::
+      .. Note::
 
-          Make sure to enter the closed days in the
-          :ref:`calendar <calendar-label>` to exclude them from the daily rental
-          charge.
+         Make sure to enter the closed days in the
+         :ref:`calendar <calendar-label>` to exclude them from the daily rental
+         charge.
 
-    -  Hourly rental charge: if items are loaned out hourly, enter the cost per
-       hour here. Again, the total (hourly cost * number of hours loaned) 
-       will be charged to the patron upon checkout and renewal.
-
-      .. Important::
-
-         Do not enter symbols in this field, only numbers and decimal
-         points (ex. $5.00 should be entered as 5 or 5.00).
-
-    -  Hourly rentals use calendar: check this option to exclude holidays from 
-       the hourly rental fee calculation.
-
-       .. Note::
-
-          Make sure to enter the closed days in the
-          :ref:`calendar <calendar-label>` to exclude them from the daily rental
-          charge.
-
-    -  Default replacement cost: this is the amount that will be charged to the
-       patron when an item of this type is lost AND the item doesn't have a
-       :ref:`replacement cost <952v-replacement-cost-label>`. If the item has a
-       replacement cost, that is the amount that will be charged to the patron.
+   -  Hourly rental charge: if items are loaned out hourly, enter the cost per
+      hour here. Again, the total (hourly cost * number of hours loaned) 
+      will be charged to the patron upon checkout and renewal.
 
       .. Important::
 
          Do not enter symbols in this field, only numbers and decimal
          points (ex. $5.00 should be entered as 5 or 5.00).
 
-    - Processing fee (when lost): this processing fee will be added to the
+   -  Hourly rentals use calendar: check this option to exclude holidays from 
+      the hourly rental fee calculation.
+
+      .. Note::
+
+         Make sure to enter the closed days in the
+         :ref:`calendar <calendar-label>` to exclude them from the daily rental
+         charge.
+
+   -  Default replacement cost: this is the amount that will be charged to the
+      patron when an item of this type is lost AND the item doesn't have a
+      :ref:`replacement cost <952v-replacement-cost-label>`. If the item has a
+      replacement cost, that is the amount that will be charged to the patron.
+
+      .. Important::
+
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
+
+   -  Processing fee (when lost): this processing fee will be added to the
       replacement cost if a patron loses an item of this type.
 
       .. Important::
@@ -603,40 +603,40 @@ To add a new item type,
          Do not enter symbols in this field, only numbers and decimal
          points (ex. $5.00 should be entered as 5 or 5.00).
 
-    -  Checkin message: if you would like a message or alert to appear when
-       items of this type are checked in, enter the message here.
+   -  Checkin message: if you would like a message or alert to appear when
+      items of this type are checked in, enter the message here.
 
-    -  Checkin message type: the checkin message can be a 'message' or an
-       'alert'. The only difference between these two is the styling. A message
-       is blue
+   -  Checkin message type: the checkin message can be a 'message' or an
+      'alert'. The only difference between these two is the styling. A message
+      is blue
 
-       |checkinmessage-msg|
+      |checkinmessage-msg|
 
-       and an alert is yellow.
+      and an alert is yellow.
 
-       |checkinmessage-alert|
+      |checkinmessage-alert|
 
-    -  SIP media type: some SIP devices need you to use a SIP-specific media type
-       instead of Koha's item type (usually lockers and sorters need this media
-       type). If you use a device like this choose the SIP media type for this
-       item type.
+   -  SIP media type: some SIP devices need you to use a SIP-specific media type
+      instead of Koha's item type (usually lockers and sorters need this media
+      type). If you use a device like this choose the SIP media type for this
+      item type.
 
-    -  Library limitation: if this item type is only to be used in specific 
-       libraries, you can select them here. Select 'All libraries' if this item
-       type is used across the library system.
+   -  Library limitation: if this item type is only to be used in specific 
+      libraries, you can select them here. Select 'All libraries' if this item
+      type is used across the library system.
 
-       .. Note:: 
+      .. Note:: 
 
-          If this is left blank, 'All libraries' is assumed.
+         If this is left blank, 'All libraries' is assumed.
 
-       .. Tip::
+      .. Tip::
 
-          To select more than one library, hold the 'Ctrl' key while selecting the 
-          libraries.
+         To select more than one library, hold the 'Ctrl' key while selecting the 
+         libraries.
 
-    -  Summary: this summary is used in non-XSLT displays only.
+   -  Summary: this summary is used in non-XSLT displays only.
 
-       .. add description of 'Summary', unless bug 17598 passes...
+      .. add description of 'Summary', unless bug 17598 passes...
 
 -  When finished, click 'Save changes'.
 
