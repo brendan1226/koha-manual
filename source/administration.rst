@@ -411,10 +411,7 @@ right of the desk to remove.
 .. _item-types-label:
 
 Item types
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Koha allows you to organize your collection by item types and collection
-codes.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Administration > Basic parameters > Item types
 
@@ -425,16 +422,21 @@ codes.
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will have access to this section.
 
+Koha allows you to organize your collection by item types and collection
+codes. Along with :ref:`libraries <libraries-label>`
+and :ref:`patron categories <patron-categories-label>`, item types are used to
+control :ref:`circulation rules <circulation-and-fines-rules-label>`.
+
 Item types typically refer to the material type (Book, CD, DVD, etc),
 but can be used in any way that works for your library.
 
-|image134|
+|itemtypes|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: table_item_type).
+   You can customize the columns of this table in the 
+   :ref:`'Table settings'<column-settings-label>` section of the 
+   Administration module (table id: table_item_type).
 
 .. _adding-item-types-label:
 
@@ -608,64 +610,67 @@ To add a new item type,
 
        |checkinmessage-alert|
 
--  Some SIP devices need you to use a SIP-specific media type instead of
-   Koha's item type (usually lockers and sorters need this media type).
-   If you use a device like this you'll want to enter the SIP media
-   type.
+    -  SIP media type: some SIP devices need you to use a SIP-specific media type
+       instead of Koha's item type (usually lockers and sorters need this media
+       type). If you use a device like this choose the SIP media type for this
+       item type.
 
--  If this item type is only to be used in certain libraries, you can select 
-   them here. Select 'All libraries' if this item type is used across the library 
-   system.
+    -  Library limitation: if this item type is only to be used in specific 
+       libraries, you can select them here. Select 'All libraries' if this item
+       type is used across the library system.
 
-   **Note** 
+       .. Note:: 
 
-   If this is left blank, 'All libraries' is assumed.
+          If this is left blank, 'All libraries' is assumed.
 
-   **Note**
+       .. Tip::
 
-   To select more than one library, hold the 'Ctrl' key while selecting the 
-   libraries.
+          To select more than one library, hold the 'Ctrl' key while selecting the 
+          libraries.
 
-.. add description of 'Summary', unless bug 17598 passes...
+    -  Summary: this summary is used in non-XSLT displays only.
 
--  When finished, click 'Save changes'
+       .. add description of 'Summary', unless bug 17598 passes...
 
-   **Note**
+-  When finished, click 'Save changes'.
 
-   All fields, with the exception of the 'Item type' will be
-   editable from the item types list
+.. Note::
 
--  Your new item type will now appear on the list
+   All fields, with the exception of the 'Item type' will be editable from the
+   item types list.
 
-   |image139|
+Your new item type will now appear on the list.
 
 .. _editing-item-types-label:
 
 Editing item types
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Each item type has an Edit button beside it. To edit an item simply
-click the 'Edit' button.
+To edit an item type, click the 'Edit' button next to it, or click the item
+type code.
 
-    **Important**
+See the :ref:`Adding item types <adding-item-types-label>` section for a
+description of each field.
 
-    You will not be able to edit the code you assigned as the 'Item
-    type' but you will be able to edit the description for the item.
+.. Important::
+
+   You will not be able to edit the code you assigned as the 'Item type' but
+   you will be able to edit the description for the item.
 
 .. _deleting-item-types-label:
 
 Deleting item types
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Each item has a Delete button beside it. To delete an item type, simply click
-the 'Delete' button.
+To delete an item type, click the 'Delete' button next to it.
 
-    **Important**
+.. Important::
 
-    You will not be able to delete item types that are being used by
-    items within your system.
+   You will not be able to delete item types that are being used by items or
+   bibliographic records within your system. If that is the case, a message
+   will alert you that the item type is in use.
 
-|image140|
+   |nodeleteitemtype|
 
 .. _authorized-values-label:
 

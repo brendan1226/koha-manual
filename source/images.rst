@@ -454,6 +454,9 @@
 .. |grouplists| image:: images/admin/basicparams/grouplists.png
         :alt: Library groups page, with groups containing libraries
 
+.. |itemtypes| image:: images/admin/basicparams/itemtypes.png
+        :alt: Item types table
+
 .. |librarydetails| image:: images/admin/basicparams/librarydetails.png
         :alt: Library details page
 
@@ -465,6 +468,9 @@
 
 .. |newlibrary| image:: images/admin/basicparams/newlibrary.png
         :alt: New library form
+
+.. |nodeleteitemtype| image:: images/admin/basicparams/nodeleteitemtype.png
+        :alt: Alert reading 'Cannot delete this item type. This record is in use. Deletion is not possible.'
 
 .. |parentitemtype| image:: images/admin/basicparams/parentitemtype.png
         :alt: Item types DVD and Blu-ray, where DVD is the parent of Blu-ray
@@ -3762,11 +3768,6 @@
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
 .. |image130| image:: images/admin/basicparams/searchgroup.png
 .. |image132| image:: images/admin/basicparams/groupproperties.png
-.. |image134| image:: images/admin/basicparams/itemtypes.png
-        :alt: Item types table
-.. |image139| image:: images/admin/basicparams/newitemtype.png
-        :alt: Item types table with the item type 'book'
-.. |image140| image:: images/admin/basicparams/nodeleteitemtype.png
 .. |image156| image:: images/admin/patroncirc/selectissuinglibrary.png
         :alt: 'Select a library' drop down menu
 .. |image157| image:: images/admin/patroncirc/addcircrule.png
