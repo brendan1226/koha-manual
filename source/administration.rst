@@ -531,6 +531,12 @@ To add a new item type,
          :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
          Ask you system administrator to schedule it.
 
+   -  Bookable: check this option to make all items of this item type bookable.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 24.11.
+
    -  Rental charge: if you charge a flat rental fee for checking out items of
       this type, enter the fee here. This fee will be charged to the patron
       upon checkout and renewal. 

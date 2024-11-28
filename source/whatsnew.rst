@@ -21,6 +21,14 @@ notes to find an exhaustive list of all changes in Koha for each version.
 
    `Read the full release notes for Koha 24.05.00 <https://koha-community.org/koha-24-11-00-released/>`_.
 
+.. _whats-new-24-11-bookable-item-types:
+
+Bookable item types
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to make items bookable at the
+:ref:`item type level <item-types-label>`.
+
 .. _whats-new-24-05-label:
 
 24.05
