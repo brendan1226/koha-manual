@@ -364,7 +364,7 @@ There is an ongoing effort to converge the APIs above into a single versioned
 set of modern RESTful endpoints documented using the OpenAPI standard and
 available by default under https://YOURKOHACATALOG/api/v1/
 
-Full documentation for these API's for your version of Koha can be found at 
+Full documentation for these APIs for your version of Koha can be found at 
 `api.koha-community.org <https://api.koha-community.org>`_.
 
 .. _oauth2-client-credentials-grant-label:
