@@ -10,7 +10,12 @@ releases.
 
 This section is updated as the manual is updated. Therefore, it may not contain
 all the new features and enhancements in the release. Please consult the release
-notes to find an exhaustive list of all changes in Koha for each version.
+notes for an exhaustive list of all changes in Koha for each version.
+
+The version number indicated in the manual is the newest in which the feature or
+enhancement appears. Be aware that bugs may have been backported to previous
+Koha versions. If this is the case, you may come across a feature in an
+earlier version than indicated throughout these pages.
 
 .. _whats-new-24-11-label:
 
