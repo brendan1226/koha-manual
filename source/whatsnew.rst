@@ -594,6 +594,21 @@ automatically be calculated from these two values. This is useful mainly for
 physical items being sold to the patron, such as used books or reusable bags,
 for example.
 
+.. _whats-new-23-11-serial-alerts-label:
+
+List of patron's serial alerts
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Patrons can subscribe to email alerts for new serial issues from the OPAC.
+They can now
+:ref:`view a list of the serials they've chosen to receive alerts for <opac-alert-subscriptions-label>`
+in their online account. This page also allows them to unsubscribe from alerts
+if needed.
+
+Staff also has access to the
+:ref:`list of email alerts in the patron's account <patron-alert-subscriptions-label>`
+and can unsubscribe patrons.
+
 .. _whats-new-23-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations

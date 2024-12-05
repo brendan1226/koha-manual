@@ -1688,6 +1688,27 @@ From here, patrons can view public lists and
 
 |yourlists|
 
+.. _opac-alert-subscriptions-label:
+
+Alert subscriptions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This section was added to Koha in version 23.11.
+
+If the :ref:`RoutingSerials <routingserials-label>` system preference is
+enabled, patrons who have opted in to email alerts for new serial issues via
+the 'Subscriptions' tab in the
+:ref:`bibliographic record <bibliographic-record-label>` will see an 'Alert
+subscriptions' tab in their account.
+
+|opacalertsubscriptions|
+
+This tab lists all the serial email alerts the patron has subscribed to.
+Patrons can cancel alerts by clicking the 'Unsubscribe from email alerts'
+link if desired.
+
 .. _ask-for-a-discharge-label:
 
 Ask for a discharge

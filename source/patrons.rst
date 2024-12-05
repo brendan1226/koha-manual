@@ -4729,6 +4729,35 @@ in this tab.
 From here staff members can see the status of each recall and
 :ref:`manage them<recalls-manage-label>`.
 
+.. _patron-alert-subscriptions-label:
+
+Alert subscriptions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This section was added to Koha in version 23.11.
+
+.. Note::
+
+   Only staff with any one of the 
+   :ref:`serial permissions <permission-serials-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will be able to see the patron's email alert subscriptions.
+
+If the :ref:`RoutingSerials <routingserials-label>` system preference is
+enabled, patrons who have opted in to email alerts for new serial issues via
+the 'Subscriptions' tab in the
+:ref:`bibliographic record <bibliographic-record-label>` will have an 'Alert
+subscriptions' tab in their account.
+
+|patronalertsubscriptions|
+
+This tab lists all the serial email alerts the patron has subscribed to.
+Staff can cancel alerts for the patron by clicking the 'Unsubscribe from email
+alerts' link. Note that patrons can unsubscribe themselves from the
+:ref:`'Alert subscriptions' tab in their online account <opac-alert-subscriptions-label>`.
+
 .. _two-factor-authentication-staff-label:
 
 Two factor authentication in the staff interface

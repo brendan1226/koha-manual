@@ -2552,6 +2552,9 @@
 .. |opacadvancedsearch-itypetabs| image:: images/opac/opacadvancedsearch-itypetabs.png
         :alt: Advanced search tabbed limits for item type, shelving location and collection
 
+.. |opacalertsubscriptions| image:: images/opac/opacalertsubscriptions.png
+        :alt: The alert subcriptions page in a patron's account in the OPAC. Shown is a table of the serials for which the patron has subscribed to new issue alerts. The table shows the ISSN, title, library, location, and call number of the serial. In the last column, there is a link to 'Unsubscribe from email alerts'.
+
 .. |opacauthoritysearch| image:: images/opac/opacauthoritysearch.png
         :alt: Authority search form in the OPAC; options are authority type (set to default by default), search options (set to contains by default), terms, where (set to in the complete record by default), and order by (set to heading ascendant by default)
 
@@ -2943,6 +2946,9 @@
 
 .. |patronagelimit| image:: images/patrons/patronagelimit.png
         :alt: Warning 'The following fields are wrong. Please fix them. Patron's age is incorrect for their category. Ages allowed are 5-17.'
+
+.. |patronalertsubscriptions| image:: images/patrons/patronalertsubscriptions.png
+        :alt: The alert subcriptions page in a patron's account in the staff interface. Shown is a table of the serials for which the patron has subscribed to new issue alerts. The table shows the ISSN, title, library, location, and call number of the serial. In the last column, there is a button to 'Unsubscribe from email alerts'.
 
 .. |patronedit| image:: images/patrons/patronedit.png
         :alt: Row of action buttons at the top of the patron's detail page: Edit, Add guarantee, Change password, Duplicate, Print, Search to hold, Add message, Schedule pickup, and More
