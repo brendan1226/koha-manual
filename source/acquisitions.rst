@@ -142,6 +142,13 @@ contacts and ordering information.
             will be a 'Show' link in place of the password which can be clicked
             to display the password.
 
+         .. Danger::
+
+            Please note that Koha is not a password manager. While the password
+            is encrypted and access to it is permission-based, it is still a
+            security risk to save it here. Using an actual password manager is
+            recommended. Use this field at your own risk.
+
       -  Account email: enter the email used for the account on this interface.
 
       -  Notes: enter any notes regarding this interface.
