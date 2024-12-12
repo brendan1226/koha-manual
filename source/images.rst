@@ -1482,6 +1482,9 @@
 .. |showtags| image:: images/cataloging/showtags.png
         :alt: The basic cataloging editor, the Settings button is open and the mouse cursor is on the Show tags option. Other options are Switch to advanced editor, Show MARC tag documentation links, and Change framework with the list of existing frameworks.
 
+.. |ShowVolumes| image:: images/cataloging/show_volumes.png
+        :alt: Record with 'Volumes: Show volumes' label and link in the bibliographic detail view
+
 .. |sr_catalog_add| image:: images/cataloging/stockrotation/sr_catalog_add.png
         :alt: The 'Rota' tab in a detailed record in the staff interface catalog, the options are to add the item to a rota
 
