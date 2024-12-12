@@ -988,11 +988,13 @@ Setup:
   'Don't use.'
 
 .. Note::
-   Set the system preference 'UseControlNumber' to 'Don’t use,' so the 'In’ label is replaced with the label and link ‘Volumes: Show volumes’ on the Parent record. Child records will not display the ‘Show volumes’ link. If 'UseControlNumber' is set to 'Use', the ‘In’ label and link will be displayed.
+
+   Set the system preference :ref:`UseControlNumber <UseControlNumber-label>` to 'Don’t use,' so the 'In’ label is replaced with the label and link ‘Volumes: Show volumes’ on the Parent record. Child records will not display the ‘Show volumes’ link. If 'UseControlNumber' is set to 'Use', the ‘In’ label and link will be displayed.
 
 Catalog the parent record. Take note of the 001 control number.
 
 .. code-block:: Example:
+
    000 LDR, pos. 19 = a - Set
    001 xxx
    773 _ _ $a  volume set title
@@ -1000,14 +1002,14 @@ Catalog the parent record. Take note of the 001 control number.
 Catalog the child record. Enter the control number from the parent record into tag 773 subfield w.
 
 .. code-block::
+
    000 LDR, pos. 7 = m - Monograph/Item
    000 LDR, pos. 19 = c - Part with dependent title
    773 _  _ $a  volume set title $w xxx
 
-The Parent record will display the ‘Volumes:’ label with the ‘Show volumes’ link. Clicking on the link will take the user to the child record or a search result page of child records.
+The Parent record will display the 'Volumes:' label with the ‘Show volumes’ link. Clicking on the link will take the user to the child record or a search result page of child records.
 
-.. |ShowVolumes| image:: images/cataloging/show_volumes.png
-                  :alt: Show Volumes
+|ShowVolumes|
 
 .. _editing-records-label:
 
