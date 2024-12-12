@@ -90,7 +90,7 @@ Google and your application.
 
    |image7|
 
--  Go to 'Credentials' and set the OAuth cosent screen values
+-  Go to 'Credentials' and set the OAuth consent screen values
 
    |image8|
 
