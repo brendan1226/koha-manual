@@ -817,7 +817,7 @@ Description:
 
 -  This preference lets you decide if you staff can check out to patrons
    who owe more money than you usually let them carry on their account.
-   If set to 'Allow' staff will be warned that the patron owes OR the patrons owe,
+   If set to 'Allow' staff will be warned that the patron owes,
    but it won't stop the staff from checking out to the patron.
 
 .. _allowitemsonholdcheckoutsco-label:
