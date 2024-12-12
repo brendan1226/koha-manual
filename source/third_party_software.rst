@@ -15,12 +15,12 @@ such as converting records in spreadsheet data formats to MARC records.
 If you'd like to do this you will need to download it at:
 http://marcedit.reeset.net/ 
 
-    **Important**
+    .. Note::
 
-    Many of the actions described on the Koha Community wiki 
-    at https://wiki.koha-community.org/wiki/MARCEdit can be done in Koha
-    using :ref:`Marc Modification Templates <marc-modification-templates-label>`, but 
-    instructions are provided on the Wiki for those who are used to MarcEdit.
+       Many of the actions described on the Koha Community wiki 
+       at https://wiki.koha-community.org/wiki/MARCEdit can be done in Koha
+       using :ref:`Marc Modification Templates <marc-modification-templates-label>`, but 
+       instructions are provided on the Wiki for those who are used to MarcEdit.
 
 .. _oclc-cataloging-services-label:
 
