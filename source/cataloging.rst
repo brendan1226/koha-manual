@@ -973,37 +973,41 @@ you will see two options.
 -  Clicking 'Delink' will remove the 773 field and the link between the
    analytic and the host.
 
+.. _showing-volumes-label:
+
 Showing volumes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-When cataloging a set with volumes, Koha will display a ‘Volumes:’ label and a link to the items in the bibliographic detail view.
+When cataloging a set with volumes, Koha will display a 'Volumes:' label and a link to the items in the bibliographic detail view.
 
 Setup:
 
-- When cataloging a set with volumes, the framework being used will need to have MARC field 773$w and 830$w available.
+-  When cataloging a set with volumes, the framework being used will need to have MARC field 773$w and 830$w available.
 
-- Set the system preference :ref:`UseControlNumber <UseControlNumber-label>` preference to
+-  Set the system preference :ref:`UseControlNumber <UseControlNumber-label>` preference to
   'Don't use.'
 
-Note About the System Preference UseControlNumber:
-
-With the system preference 'UseControlNumber' set to 'Don’t use,' the ‘In’ label is replaced with the label and link ‘Volumes: Show volumes’ on the Parent record. Child records will not display the ‘Show volumes’ link. If UseControlNumber is set to Use, the ‘In’ label and link will be displayed.
+.. Note::
+   Set the system preference 'UseControlNumber' to 'Don’t use,' so the 'In’ label is replaced with the label and link ‘Volumes: Show volumes’ on the Parent record. Child records will not display the ‘Show volumes’ link. If 'UseControlNumber' is set to 'Use', the ‘In’ label and link will be displayed.
 
 Catalog the parent record. Take note of the 001 control number.
 
-000 LDR, pos. 19 = a - Set
-001 xxx
-773 _ _ $a  volume set title
+.. code-block:: Example:
+   000 LDR, pos. 19 = a - Set
+   001 xxx
+   773 _ _ $a  volume set title
 
 Catalog the child record. Enter the control number from the parent record into tag 773 subfield w.
 
-LDR, pos. 7 = m - Monograph/Item
-LDR, pos. 19 = c - Part with dependent title
-773 _  _ $a  volume set title $w xxx
+.. code-block::
+   000 LDR, pos. 7 = m - Monograph/Item
+   000 LDR, pos. 19 = c - Part with dependent title
+   773 _  _ $a  volume set title $w xxx
 
 The Parent record will display the ‘Volumes:’ label with the ‘Show volumes’ link. Clicking on the link will take the user to the child record or a search result page of child records.
 
-|ShowVolumes|
+.. |ShowVolumes| image:: images/cataloging/show_volumes.png
+                  :alt: Show Volumes
 
 .. _editing-records-label:
 
