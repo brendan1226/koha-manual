@@ -648,7 +648,7 @@ UpdateNotForLoanStatusOnCheckin
    In previous versions, only use not for loan value pairs.
 
 Asks: This is a list of item types and value pairs. When an item is checked in,
-if it's item type matches, and if the value on the left matches the item's not
+if its item type matches, and if the value on the left matches the item's not
 for loan value it will be updated to the value on the right.
 
 Description:
@@ -4553,7 +4553,7 @@ Default: Missing from bundle
 Description:
 
 -  This system preference is used when circulating item bundles to set the lost
-   status of the item when it is missing from it's bundle upon checkin.
+   status of the item when it is missing from its bundle upon checkin.
 
 -  The default value for this preference is the 'Missing from bundle'
    status in the default values for the
