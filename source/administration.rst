@@ -1941,10 +1941,10 @@ To add a new patron category click 'New category' at the top of the page
    -  This field is required in order to save your patron category. If left 
       blank you will be presented with an error.
 
-.. Warning::
+   .. Warning::
 
-   You cannot enter both a month limit and a date until for one category. 
-   Choose to enter either one or the other.
+      You cannot enter both a month limit and a date until for one category.
+      Choose to enter either one or the other.
 
 -  Password expiration: enter the number of days after which a patron has to
    change their password.
