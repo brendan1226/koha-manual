@@ -34,6 +34,30 @@ Bookable item types
 It is now possible to make items bookable at the
 :ref:`item type level <item-types-label>`.
 
+
+.. _whats-new-24-11-label:
+
+24.11
+-------------------------------------------------------------------------------
+
+.. Tip::
+
+   `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
+
+.. _whats-new-24-11-modified-system-preferences-label:
+
+Modified system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**BlockExpiredPatronOpacActions**
+
+It is now possible to determine which actions are blocked in the OPAC when a
+patron's account is expired: placing a hold on an item, placing an ill request,
+or renewing an item. Previously, the
+:ref:`BlockExpiredPatronOpacActions <blockexpiredpatronopacactions-label>`
+system preference was a simple on/off switch. It now allows more flexibility.
+
+
 .. _whats-new-24-05-label:
 
 24.05

@@ -2770,23 +2770,35 @@ Policy
 BlockExpiredPatronOpacActions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't block
+.. Warning::
 
-Asks: \_\_\_ expired patrons from OPAC actions such as placing a hold or
-renewing.
+   Prior to Koha version 24.11, this system preference is a simple on/off
+   choice, and all actions are blocked if it is turned on.
+
+Asks: Expired patrons are blocked from performing the following actions in the
+OPAC: \_\_\_
 
 Values:
 
--  Block
+-  [Select all]
 
--  Don't block
+-  Placing a hold on an item
+
+-  Placing an ILL request
+
+-  Renewing an item
+
+Default: no selection
 
 Description:
 
--  This system preference lets you set a default value for how Koha handles
-   permissions for patrons who are expired. This system preference can be
-   overwritten by the setting on :ref:`individual patron
-   categories <patron-categories-label>`.
+-  This system preference is used to choose which OPAC actions are denied to
+   expired patrons.
+
+-  If no actions are selected, expired patrons are not blocked.
+
+-  This system preference can be overridden by the setting in
+   :ref:`individual patron categories <patron-categories-label>`.
 
 .. _opacallowpubliclistcreation-label:
 
