@@ -2094,20 +2094,28 @@ To add a new patron category click 'New category' at the top of the page
    -  No: patrons of this category will *not* be required to have a strong 
       password regardless of the setting in :ref:`RequireStrongPassword <RequireStrongPassword-label>`.
 
--  Block expired patrons: decide if this patrons from this category are blocked 
-   from performing actions in the OPAC if their card is expired. By default it 
-   will follow the rule set in the :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>` 
-   preference.
+-  Block expired patrons OPAC actions: decide if patrons from this
+   category are blocked from performing actions in the OPAC if their account is
+   expired. By default, it will follow the rule set in the
+   :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`
+   system preference.
 
-   -  Follow the system preference :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+   -  Follow the system preference
+      :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
 
-   -  Block: patrons of this category whose membership has expired will be 
-      blocked from renewing and placing holds in the OPAC, regardless of the 
-      setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+   -  Block specific actions:
 
-   -  Don't block: patrons of this category whose membership has expired will 
-      *not* be blocked from renewing and placing holds in the OPAC, regardless 
-      of the setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+      -  :ref:`Placing a hold on an item <placing-holds-label>`.
+
+      -  :ref:`Placing ILL requests <your-interlibrary-loan-requests-label>`.
+
+      -  :ref:`Renewing an item <your-summary-label>`.
+
+   .. Note::
+
+      This setting overrides what is in the
+      :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`
+      system preference.
 
 -  Check for previous checkouts: if the
    :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is set
