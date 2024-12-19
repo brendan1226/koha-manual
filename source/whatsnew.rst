@@ -57,6 +57,9 @@ or renewing an item. Previously, the
 :ref:`BlockExpiredPatronOpacActions <blockexpiredpatronopacactions-label>`
 system preference was a simple on/off switch. It now allows more flexibility.
 
+The system preference can be overridden by the setting in
+:ref:`patron categories <adding-a-patron-category-label>`.
+
 
 .. _whats-new-24-05-label:
 
