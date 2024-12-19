@@ -2041,11 +2041,13 @@ To add a new patron category click 'New category' at the top of the page
    yes. This will make the 'Patron guarantor' and 'Non-patron guarantor'
    sections appear in the :ref:`patron form<add-a-new-patron-label>`.
 
--  Branch limitations: if necessary, limit this patron category to only some 
-   branches in your library system. Select 'All branches' if you would like 
-   any library to be able to use this category.
+-  Library limitations: if necessary, limit this patron category to only some
+   libraries in your library system. Select 'All libraries' if any library
+   should to be able to use this category.
 
-   -  To select more than one branch, hold the Ctrl key while making your 
+   .. Tip::
+
+      To select more than one library, hold the Ctrl key while making your
       selection.
 
 -  Password reset in OPAC: decide whether patrons of this category are allowed 
