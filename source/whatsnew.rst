@@ -44,6 +44,19 @@ It is now possible to make items bookable at the
 
    `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
 
+.. _whats-new-24-11-noissuescharge-patron-category-label:
+
+Setting checkout blocking limits at the patron category level
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The system preferences :ref:`noissuescharge <noissuescharge-label>`,
+:ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`, and
+:ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+are used to determine the maximum outstanding balance a patron can have before
+checkouts are blocked. These limits can now be overridden at the
+:ref:`patron category <adding-a-patron-category-label>` level, enabling
+different thresholds for different patron categories.
+
 .. _whats-new-24-11-new-system-preferences-label:
 
 New system preferences

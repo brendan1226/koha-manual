@@ -2192,6 +2192,53 @@ To add a new patron category click 'New category' at the top of the page
    -  No: holds for patrons of this category are subjected to the setting in 
       :ref:`LocalHoldsPriority <localholdspriority-preferences-label>`.
 
+-  Checkout charge limit: prevent patrons from this category from checking out
+   items if they owe more than the specified amount.
+
+   -  If this field is left empty, or is at 0, the value in the
+      :ref:`noissuescharge <noissuescharge-label>` will be used for patrons
+      from this category.
+
+   -  If this field has a value, it will override the value in the
+      :ref:`noissuescharge <noissuescharge-label>` for patrons from this
+      category.
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
+-  Guarantees checkout charge limit: prevent patrons from this category from
+   checking out items if their guarantees collectively owe more than the
+   specified amount.
+
+   -  If this field is left empty, or is at 0, the value in the
+      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>` will be
+      used for patrons from this category.
+
+   -  If this field has a value, it will override the value in the
+      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>` for
+      patrons from this category.
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
+-  Guarantors with guarantees checkout charge limit: prevent patrons from this
+   category from checking out items if the patron has guarantors and those
+   guarantors' guarantees collectively owe more than the specified amount.
+
+   -  If this field is left empty, or is at 0, the value in the
+      :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+      will be used for patrons from this category.
+
+   -  If this field has a value, it will override the value in the
+      :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+      for patrons from this category.
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
 -  Default messaging preferences for this patron category: assign
    :ref:`advanced messaging preferences <advance-notices-and-hold-notices-label>`
    by default to the patron category

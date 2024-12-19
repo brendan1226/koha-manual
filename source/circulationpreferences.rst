@@ -1454,6 +1454,11 @@ Description:
    using the 'Included in noissuescharge' option when
    :ref:`creating or editing a debit type <add-debit-type-label>`.
 
+.. Note::
+
+   The setting can also be set at the
+   :ref:`patron category <adding-a-patron-category-label>` level.
+
 See also:
 
 -  :ref:`maxoutstanding <maxoutstanding-label>`
@@ -1479,6 +1484,10 @@ Description:
 -  Allows a library to prevent patrons from checking out items if his or
    her guarantees owe too much in fines.
 
+.. Note::
+
+   The setting can also be set at the
+   :ref:`patron category <adding-a-patron-category-label>` level.
 
 .. _noissueschargeguarantorswithguarantees-label:
 
@@ -1494,6 +1503,11 @@ Description:
    guarantees or their guarantees' other guarantors owe too much in fines.
 
 -  This effectively blocks the entire family.
+
+.. Note::
+
+   The setting can also be set at the
+   :ref:`patron category <adding-a-patron-category-label>` level.
 
 .. _norenewalbeforeprecision-label:
 
