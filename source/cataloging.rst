@@ -985,7 +985,7 @@ Setup:
 -  When cataloging a set with volumes, the framework being used will need to have MARC field 773$w and 830$w available.
 
 -  Set the system preference :ref:`UseControlNumber <UseControlNumber-label>` preference to
-  'Don't use.'
+   'Don't use.'
 
 .. Note::
 
@@ -993,7 +993,9 @@ Setup:
 
 Catalog the parent record. Take note of the 001 control number.
 
-.. code-block:: Example:
+Example:
+
+.. code-block::
 
    000 LDR, pos. 19 = a - Set
    001 xxx
