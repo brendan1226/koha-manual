@@ -2094,6 +2094,27 @@ To add a new patron category click 'New category' at the top of the page
    -  No: patrons of this category will *not* be required to have a strong 
       password regardless of the setting in :ref:`RequireStrongPassword <RequireStrongPassword-label>`.
 
+-  Force new patron password reset: choose whether staff-created patrons of
+   this category are forced to change their password after their first OPAC
+   login.
+
+   -  Follow system preference
+      :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
+
+   -  Force: patrons of this category will be forced to change their password
+      when they log into the OPAC for the first time, regardless of the setting
+      in :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
+
+   -  Don't force: patrons of this category will *not* be forced to change
+      their password when they log into the OPAC for the first time, regardless
+      of the setting in
+      :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
+
+   .. Note::
+
+      This only applies to patrons whose account was manually created by staff
+      members (as opposed to self-registered patrons).
+
 -  Block expired patrons OPAC actions: decide if patrons from this
    category are blocked from performing actions in the OPAC if their account is
    expired. By default, it will follow the rule set in the
