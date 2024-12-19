@@ -44,6 +44,20 @@ It is now possible to make items bookable at the
 
    `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
 
+.. _whats-new-24-11-new-system-preferences-label:
+
+New system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**ForcePasswordResetWhenSetByStaff**
+
+This new system preference can be used to force patrons whose accounts were
+manually created by staff patrons (as opposed to self-registered patrons) to
+change their password when they log into the OPAC for the first time.
+
+The setting can also be set at the
+:ref:`patron category <adding-a-patron-category-label>` level.
+
 .. _whats-new-24-11-modified-system-preferences-label:
 
 Modified system preferences
@@ -59,7 +73,6 @@ system preference was a simple on/off switch. It now allows more flexibility.
 
 The system preference can be overridden by the setting in
 :ref:`patron categories <adding-a-patron-category-label>`.
-
 
 .. _whats-new-24-05-label:
 
