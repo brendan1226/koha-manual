@@ -1843,6 +1843,10 @@ Description:
 ForcePasswordResetWhenSetByStaff
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This system preference was added in Koha version 24.11.
+
 Asks: \_\_\_ a staff created patron account to reset its password after its
 first OPAC login.
 

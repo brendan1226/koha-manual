@@ -2114,6 +2114,10 @@ To add a new patron category click 'New category' at the top of the page
       This only applies to patrons whose account was manually created by staff
       members (as opposed to self-registered patrons).
 
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
 -  Block expired patrons OPAC actions: decide if patrons from this
    category are blocked from performing actions in the OPAC if their account is
    expired. By default, it will follow the rule set in the
