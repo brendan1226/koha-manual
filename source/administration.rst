@@ -2137,6 +2137,11 @@ To add a new patron category click 'New category' at the top of the page
       :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`
       system preference.
 
+   .. Warning::
+
+      Prior to Koha version 24.11, this setting is a simple on/off choice, and
+      all actions are blocked if it is turned on.
+
 -  Check for previous checkouts: if the
    :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is set
    to either 'Unless overridden by patron category' options, you will be able
