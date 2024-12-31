@@ -64,7 +64,7 @@ master_doc = 'index'
 
 # General information about the project.
 project = 'Koha Manual'
-copyright = '2022-23, Koha Community'
+copyright = 'Copyleft - Written by the Koha Community and published under the GNU Public General License.'
 author = 'Koha Community'
 
 # The version info for the project you're documenting, acts as replacement for
@@ -232,7 +232,7 @@ html_last_updated_fmt = '%Y-%m-%d %H:%M:%S'
 
 # If true, "(C) Copyright ..." is shown in the HTML footer. Default is True.
 #
-# html_show_copyright = True
+html_show_copyright = False
 
 # If true, an OpenSearch description file will be output, and all pages will
 # contain a <link> tag referring to it.  The value of this option must be the
