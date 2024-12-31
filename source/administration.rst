@@ -529,7 +529,7 @@ To add a new item type,
 
          This option requires the 
          :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
-         Ask you system administrator to schedule it.
+         Ask your system administrator to schedule it.
 
    -  Bookable: check this option to make all items of this item type bookable.
 
