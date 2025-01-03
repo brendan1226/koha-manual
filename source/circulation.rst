@@ -1902,17 +1902,12 @@ Items can be made bookable individually:
 -  From the bibliographic record, go to the :ref:`Items tab <item-information-label>`
    and scroll down to the relevant item's Priority section.
 
-|itemstab-priority|
-
 -  Set 'Bookable' to 'Yes' to make the item bookable.
 
-If at least one of the items on a bibliographic record is bookable, the
-'Place booking' button is displayed above the record view.
-
-|recordviewplacebooking|
+|itemstab-priority|
 
 Alternatively, you can make all items in an item type bookable by using the
-:ref:`Item types parameters <item-types-label>.
+:ref:`Item types parameters <item-types-label>`.
 
 .. Admonition:: Version
 
@@ -1927,8 +1922,77 @@ used for bookable items unholdable.
 Place a booking
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Bookings can only be placed in the staff interface.
+Bookings can only be placed in the staff interface and only on items set as 
+:ref:`bookable <make-items-bookable-label>`.
 
+If at least one of the items on a bibliographic record is bookable, the
+'Place booking' button is displayed above the record view.
+
+|recordviewplacebooking|
+
+To place a booking, click the 'Place booking' button. This opens the booking modal.
+
+|placebookingmodal|
+
+-  Patron: enter the card number or start typing the name of the patron this
+   booking is for.
+
+-  Pickup at: choose the library where the patron will pick up the item.
+
+   .. Admonition:: Version
+
+      This option was first introduced in version 24.05 of Koha.
+
+-  Itemtype: optionally, select which item type the booking will target. This is
+   useful when you have items of different types on the same record, each
+   with different circulation rules.
+
+   .. Admonition:: Version
+
+      This option was first introduced in version 24.11 of Koha.
+
+-  Item: optionally, choose whether the booking can be fulfilled by any item or
+   only by the item whose barcode you select.
+
+.. Note::
+
+   Despite these options being optional, either an itemtype or a specific item
+   has to be selected in order to unlock the booking dates picker.
+
+-  Booking dates: click on a date in the calendar to make it the booking's start
+   date; click on another date for the booking end date. Use the cross button on
+   the right of the input field to clear dates and start again.
+
+   -  Bookings on the same item cannot overlap.
+
+   -  Dates for which the selected item is already booked are marked on the
+   calendar by blue dots.
+
+      |calendarexistingbooking|
+
+      .. Admonition:: Version
+
+         This feature was first introduced in version 24.05 of Koha.
+
+   -  The booking cannot exceed the maximum loan period for that item type,
+      patron category and library set out in the
+      :ref:`circulation rules <circulation-and-fines-rules-label>`. Once the
+      booking start date is chosen, any dates beyond the maximum loan period are
+      greyed out and cannot be selected.
+      
+      .. Note::
+         
+         The maximum loan period is calculated using: loan period + (renewal
+         period * maximum number of renewals).
+
+      Dates that correspond to the end of the initial loan period and the
+      renewal periods are highlighted in bold.
+
+      |calendarmaxloan|
+
+      .. Admonition:: Version
+
+         This feature was first introduced in version 24.11 of Koha.
 
 .. _curbside-pickups-label:
 

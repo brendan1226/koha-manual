@@ -1673,6 +1673,12 @@
 .. |bundleverified| image:: images/circ/bundles/bundleverified.png
         :alt: 'Bundle verified' checkin message with a button to view the bundle contents
 
+.. |calendarexistingbooking| image:: images/circ/bookings/calendarexistingbooking.png
+        :alt: Booking dates calendar widget, showing some dates in black and some greyed out with a blue dot.
+
+.. |calendarmaxloan| image:: images/circ/bookings/calendarmaxloan.png
+        :alt: Booking dates calendar widget, with the start date of 7 January selected and the mouse hovering over the 17 January. 7 and 17 are highlighted with a yellow background; the dates in between with grey. 7, 14 and 21 January are in bold. Dates before 7 and after 21 are greyed out.
+
 .. |cancelholds| image:: images/circ/cancelholds.png
         :alt: The list of existing holds on a record, the Priority drop-down is open and the mouse cursor is on the 'del' option.
 
@@ -1909,6 +1915,9 @@
 
 .. |pickup-slots| image:: images/circ/curbsidepickups/pickup-slots.png
         :alt: Curbside pickup management page, the Schedule pickup tab is selected, a patron and a date have been entered, all the possible time slots are displayed, in 10-minute intervals, most have (0) underneath the time, some have (1) or (2), one has (3) and is displayed in red
+
+.. |placebookingmodal| image:: images/circ/bookings/placebookingmodal.png
+        :alt: Place booking modal, with input fields labelled: Patron, Pickup at, Itemtype, Item, Booking dates.
 
 .. |placeclubhold| image:: images/circ/placeclubhold.png
         :alt: Club search box when placing a hold for a patron club
