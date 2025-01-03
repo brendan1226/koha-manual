@@ -142,12 +142,15 @@ To add a new library:
       |opacinfo|
 
    -  IP: this field does not have be filled in unless you plan on limiting
-      access to the staff interface to a specific IP address
+      access to the staff interface to a specific IP address or range of IP
+      addresses.
 
-      .. Warning::
+      .. Note::
 
-         An IP address is required if you have enabled
-         :ref:`AutoLocation <AutoLocation-label>`
+         Library IP addresses and ranges are used by the
+         :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+         and the :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
+         system preferences.
 
    -  MARC organization code: if this library has a specific
       `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_,
@@ -408,10 +411,7 @@ right of the desk to remove.
 .. _item-types-label:
 
 Item types
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Koha allows you to organize your collection by item types and collection
-codes.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there:* More > Administration > Basic parameters > Item types
 
@@ -422,219 +422,261 @@ codes.
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will have access to this section.
 
+Koha allows you to organize your collection by item types and collection
+codes. Along with :ref:`libraries <libraries-label>`
+and :ref:`patron categories <patron-categories-label>`, item types are used to
+control :ref:`circulation rules <circulation-and-fines-rules-label>`.
+
 Item types typically refer to the material type (Book, CD, DVD, etc),
 but can be used in any way that works for your library.
 
-|image134|
+|itemtypes|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: table_item_type).
+   You can customize the columns of this table in the 
+   :ref:`'Table settings'<column-settings-label>` section of the 
+   Administration module (table id: table_item_type).
 
 .. _adding-item-types-label:
 
 Adding item types
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To add a new item type, simply click the 'New item type' button at the
-top of the Item types page.
+To add a new item type, 
 
-|image135|
+-  Click the 'New item type' button at the top of the item types page.
 
--  In the 'Item type' field, enter a short code for your item type (maximum
-   of 10 characters)
+-  Fill out the form:
 
--  The the 'Parent item type' field, you can choose an item type that will act 
-   as a parent category for this item type. You can then define 
-   :ref:`circulation rules <circulation-and-fines-rules-label>` based on those 
-   parent item types.
+|additemtype|
 
-   -  For example, you could have DVD and Blu-ray item types, and the DVD would 
-      be the parent of the Blu-ray item type.
+   -  Item type: enter a short code for your item type (maximum of 10
+      characters)
 
-      |image1510|
+   -  Parent item type: you can choose an item type that will act as a parent
+      category for this item type. You can then define 
+      :ref:`circulation rules <circulation-and-fines-rules-label>` based on
+      that parent item type.
 
-      You can then create a :ref:`circulation rule <circulation-and-fines-rules-label>` 
-      for either Blu-ray only or DVD and Blu-ray (DVD (All))
+      -  For example, you could have DVD and Blu-ray item types, and the DVD
+         would be the parent of the Blu-ray item type.
 
-      |image1511|
+         |parentitemtype|
 
--  The description is the plain text definition of the item type (for
-   those with multiple languages installed you can translate the item
-   type description in to all of those languages using the 'Translate in
-   to other languages' link)
+         You can then create a :ref:`circulation rule <circulation-and-fines-rules-label>` 
+         for either Blu-ray only or DVD and Blu-ray (DVD (All))
 
--  Item types can be grouped together for searching at the same time.
-   For example you can put DVDs and Blu-rays in to a group called Movie
-   and then they can be searched together. These groups are defined in the
-   :ref:`ITEMTYPECAT authorized value category <itemtypecat-av-category-label>`.
+         |parentitemtypecircrule|
 
--  You can choose to have an image associated with your item type
+   -  Description: enter the plain text definition of the item type
 
-   -  You can choose from a series of image collections
+      -  In systems with multiple languages installed, you can translate the
+         item type description in to all of those languages using the
+         'Translate into other languages' link.
 
-   -  You can link to a remote image
+   -  Search category: item types can be grouped together for searching at the
+      same time in the OPAC advanced search. For example, you can put DVDs and
+      Blu-rays in a group called 'Movies' and then patrons can search them
+      together. These groups are defined in the
+      :ref:`ITEMTYPECAT authorized value category <itemtypecat-av-category-label>`.
 
-   -  Or you can just have no image associated with the item type
+      .. Note::
+
+         Search categories are used in the OPAC only. Staff can search for
+         individual item types in the staff interface advanced search.
+
+   -  Choose an icon: you can choose to have an image associated with your item
+      type. These images will appear in the staff interface and the OPAC, in
+      the advanced search and in the holdings table, or the bibliographic record
+      if the :ref:`item-level\_itypes <item-level_itypes-label>` system
+      preference is set to record-level. You can choose an icon from a series
+      of image collections, or you can link to a remote image.
 
       .. Warning::
 
          If this option is not enabled, you can change the setting of the
-         :ref:`noItemTypeImages <noItemTypeImages-label>` or :ref:`OPACNoItemTypeImages <OPACNoItemTypeImages-label>`.
+         :ref:`noItemTypeImages <noItemTypeImages-label>` or
+         :ref:`OPACNoItemTypeImages <OPACNoItemTypeImages-label>`.
 
       .. Note::
 
          To have your item type images appear in the OPAC you need to
          set :ref:`OPACnoItemTypeImages <OPACnoItemTypeImages-label>` to 'Show'.
 
--  For items that you are suppressing from the OPAC you can hide their
-   item type from being searched in the OPAC
+   -  Hide in OPAC: for items that you are suppressing from the OPAC, you can
+      hide their item type from being searched in the OPAC.
 
-      **Note**
-      This will not prevent those items to appear in search results, it
-      will simply remove the item type from the advanced search form.
+      .. Important::
 
-      If you want to completely hide items from a certain item type, let's
-      say that you have a professional library with books reserved for staff
-      and you don't want those to appear in the OPAC, use the
-      :ref:`OpacHiddenItems <OpacHiddenItems-label>` system preference.
+         This will not prevent those items to appear in search results, it
+         will simply remove the item type from the advanced search form.
 
--  For items that do not circulate, check the 'Not for loan' options
+         If you want to completely hide items from a certain item type, let's
+         say that you have a professional library with books reserved for staff
+         and you don't want those to appear in the OPAC, use the
+         :ref:`OpacHiddenItems <OpacHiddenItems-label>` system preference.
 
-   -  Items marked 'Not for loan' will appear in the catalog, but cannot
-      be checked out to patrons
+   -  Not for loan: check this option for items type that should not circulate.
+      Items marked 'Not for loan' will appear in the catalog, but cannot
+      be checked out to patrons.
 
--  For items that are not physical, but for which you still have circulation rules, 
-   such as museum passes or ebooks, you can set up automatic checkins. 
+   -  Automatic check-in: you can check this option for items that are not
+      physical, but for which you still have circulation rules, such as museum
+      passes or ebooks.
 
-   -  Check the 'Automatic checkin' box
+      .. Note::
 
-   -  Schedule the :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
+         This option requires the 
+         :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
+         Ask your system administrator to schedule it.
 
--  For items that you charge a rental fee for, there are several ways that rental
-   fees can be charged to a patron by item type. A flat rental charge
-   (process fee) or a daily/hourly rental charge.
+   -  Bookable: check this option to make all items of this item type bookable.
 
-    -  For items that a library would charge a flat rental charge (process fee)
-       for, enter the total fee you charge in the ‘Rental charge’ field.
-       This will charge the patron on checkout (and renewal).
+      .. Admonition:: Version
 
-    -  For items that a rental charge will be charged by the number of days
-       the item is checked out for, enter the daily fee in the 'Daily rental
-       charge'. This will be charged to the patron upon checkout -
-       the cost per day and how many days this item can be checked out to the
-       patron. This daily rental charge will also be applied if/when a renewal
-       occurs. 
+         This option was added to Koha in version 24.11.
 
-       -  Check the 'Daily rentals use calendar', to exclude holidays from 
-          the rental fee calculation.
+   -  Rental charge: if you charge a flat rental fee for checking out items of
+      this type, enter the fee here. This fee will be charged to the patron
+      upon checkout and renewal. 
 
-    -  For items that are loaned out hourly, enter the cost per hour in 'Hourly 
-       rental charge'. Again, the total (hourly cost * number of hours loaned) 
-       will be charged to the patron upon checkout and renewal.
+      .. Important::
 
-       -  Check the 'Hourly rentals use calendar', to exclude holidays from 
-          the rental fee calculation.
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
-    - Each amount will charge the patron on checkout.
+   -  Daily rental charge: if a rental charge should be charged by the number
+      of days the item is checked out for, enter the daily fee here. This fee
+      will be charged to the patron upon checkout multiplied by the number of
+      days this item is checked out. For example, for an item checked out for
+      7 days with a daily rental charge of 1$, the patron will be charged 7$
+      upon checkout. This daily rental charge will also be applied for renewals.
 
-      **Important**
+      .. Important::
 
-      Do not enter symbols in this field, only numbers and decimal
-      points (ex. $5.00 should be entered as 5 or 5.00)
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
--  You can add a default replacement cost for this type of item. This is the
-   amount that will be charged to the patron when lost if the item doesn't have 
-   a replacement cost. If the item has a replacement cost, that is the amount 
-   that will be charged to the patron.
+   -  Daily rentals use calendar: check this option to exclude holidays from 
+      the daily rental fee calculation.
 
-    **Important**
+      .. Note::
 
-    Do not enter symbols in this field, only numbers and decimal
-    points (ex. $5.00 should be entered as 5 or 5.00)
+         Make sure to enter the closed days in the
+         :ref:`calendar <calendar-label>` to exclude them from the daily rental
+         charge.
 
-- You can also add a processing fee that will be added to the replacement cost.
+   -  Hourly rental charge: if items are loaned out hourly, enter the cost per
+      hour here. Again, the total (hourly cost * number of hours loaned) 
+      will be charged to the patron upon checkout and renewal.
 
-  **Important**
+      .. Important::
 
-  Do not enter symbols in this field, only numbers and decimal
-  points (ex. $5.00 should be entered as 5 or 5.00)
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
 
--  If you would like a message or alert to appear when items of this
-   type are checked in you can enter that in the 'Checkin message' box
+   -  Hourly rentals use calendar: check this option to exclude holidays from 
+      the hourly rental fee calculation.
 
-   |image136|
+      .. Note::
 
-   -  The check-in message type can be a 'message' or an 'alert'. The only
-      difference between these two is the styling. By default a message
+         Make sure to enter the closed days in the
+         :ref:`calendar <calendar-label>` to exclude them from the daily rental
+         charge.
+
+   -  Default replacement cost: this is the amount that will be charged to the
+      patron when an item of this type is lost AND the item doesn't have a
+      :ref:`replacement cost <952v-replacement-cost-label>`. If the item has a
+      replacement cost, that is the amount that will be charged to the patron.
+
+      .. Important::
+
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
+
+   -  Processing fee (when lost): this processing fee will be added to the
+      replacement cost if a patron loses an item of this type.
+
+      .. Important::
+
+         Do not enter symbols in this field, only numbers and decimal
+         points (ex. $5.00 should be entered as 5 or 5.00).
+
+   -  Checkin message: if you would like a message or alert to appear when
+      items of this type are checked in, enter the message here.
+
+   -  Checkin message type: the checkin message can be a 'message' or an
+      'alert'. The only difference between these two is the styling. A message
       is blue
 
-      |image137|
+      |checkinmessage-msg|
 
       and an alert is yellow.
 
-      |image138|
+      |checkinmessage-alert|
 
--  Some SIP devices need you to use a SIP-specific media type instead of
-   Koha's item type (usually lockers and sorters need this media type).
-   If you use a device like this you'll want to enter the SIP media
-   type.
+   -  SIP media type: some SIP devices need you to use a SIP-specific media type
+      instead of Koha's item type (usually lockers and sorters need this media
+      type). If you use a device like this choose the SIP media type for this
+      item type.
 
--  If this item type is only to be used in certain libraries, you can select 
-   them here. Select 'All libraries' if this item type is used across the library 
-   system.
+   -  Library limitation: if this item type is only to be used in specific 
+      libraries, you can select them here. Select 'All libraries' if this item
+      type is used across the library system.
 
-   **Note** 
+      .. Note:: 
 
-   If this is left blank, 'All libraries' is assumed.
+         If this is left blank, 'All libraries' is assumed.
 
-   **Note**
+      .. Tip::
 
-   To select more than one library, hold the 'Ctrl' key while selecting the 
-   libraries.
+         To select more than one library, hold the 'Ctrl' key while selecting the 
+         libraries.
 
-.. add description of 'Summary', unless bug 17598 passes...
+   -  Summary: this summary is used in non-XSLT displays only.
 
--  When finished, click 'Save changes'
+      .. add description of 'Summary', unless bug 17598 passes...
 
-   **Note**
+-  When finished, click 'Save changes'.
 
-   All fields, with the exception of the 'Item type' will be
-   editable from the item types list
+.. Note::
 
--  Your new item type will now appear on the list
+   All fields, with the exception of the 'Item type' will be editable from the
+   item types list.
 
-   |image139|
+Your new item type will now appear on the list.
 
 .. _editing-item-types-label:
 
 Editing item types
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Each item type has an Edit button beside it. To edit an item simply
-click the 'Edit' button.
+To edit an item type, click the 'Edit' button next to it, or click the item
+type code.
 
-    **Important**
+See the :ref:`Adding item types <adding-item-types-label>` section for a
+description of each field.
 
-    You will not be able to edit the code you assigned as the 'Item
-    type' but you will be able to edit the description for the item.
+.. Important::
+
+   You will not be able to edit the code you assigned as the 'Item type' but
+   you will be able to edit the description for the item.
 
 .. _deleting-item-types-label:
 
 Deleting item types
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Each item has a Delete button beside it. To delete an item type, simply click
-the 'Delete' button.
+To delete an item type, click the 'Delete' button next to it.
 
-    **Important**
+.. Important::
 
-    You will not be able to delete item types that are being used by
-    items within your system.
+   You will not be able to delete item types that are being used by items or
+   bibliographic records within your system. If that is the case, a message
+   will alert you that the item type is in use.
 
-|image140|
+   |nodeleteitemtype|
 
 .. _authorized-values-label:
 
@@ -7018,6 +7060,11 @@ acquisitions vendors.
 
 .. Note::
 
+   This section will only appear if the :ref:`EDIFACT <edifact-syspref-label>`
+   system preference is enabled.
+
+.. Note::
+
    Only staff with the
    :ref:`edi\_manage permission <permission-edi-manage-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
@@ -7030,9 +7077,7 @@ acquisitions vendors.
 
 To add account information click the 'New account' button.
 
-    |image1212|
-
-In the form that appears you will want to enter your vendor information.
+Enter your vendor's information in the form.
 
 See the :ref:`EDI questions for vendors<edi-accounts-for-vendors-label>` section 
 of the :ref:`acquisitions module chapter<acquisitions-label>` for a description 
@@ -7048,6 +7093,11 @@ Library EANs
 A library EAN is the identifier the vendor gives the library to send
 back to them so they know which account to use when billing. One EDI
 account can have multiple EANs.
+
+.. Note::
+
+   This section will only appear if the :ref:`EDIFACT <edifact-syspref-label>`
+   system preference is enabled.
 
 .. Note::
 

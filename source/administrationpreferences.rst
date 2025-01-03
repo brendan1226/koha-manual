@@ -90,7 +90,7 @@ Google and your application.
 
    |image7|
 
--  Go to 'Credentials' and set the OAuth cosent screen values
+-  Go to 'Credentials' and set the OAuth consent screen values
 
    |image8|
 
@@ -549,6 +549,11 @@ These preferences are related to logging into your Koha system
 AutoLocation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   As of Koha version 24.05, this system preference has been renamed
+   :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`.
+
 Default: Don't require
 
 Asks: \_\_\_ staff to log in from a computer in the IP address range
@@ -727,6 +732,109 @@ Description:
 
 -  This system preference allows administrators to choose what format session
    data is stored in during web sessions.
+
+.. _staffloginlibrarybasedonip-label:
+
+StaffLoginLibraryBasedOnIP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+Asks: Set logged in library for staff by matching their current IP to the
+:ref:`library configuration <libraries-label>`: \_\_\_.
+
+Values:
+
+-  No
+
+-  Yes
+
+Default: Yes
+
+Description:
+
+-  This system preference is used to detect which library a staff member
+   :ref:`logs into <login-staff-label>` based on their IP address.
+
+-  It is a security feature to prevent staff from logging into another library
+   or from logging in from outside (such as from home or from a bookstore).
+
+-  The library's IP address or IP address range must be set in the
+   :ref:`library administration <libraries-label>` for this system preference to
+   have any effect.
+
+.. Important::
+
+   This system preference will be overridden by the
+   :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
+   system preference.
+
+.. Note::
+
+   If IP addresses or range overlap, the first found match will be used. In the
+   event of multiple libraries with matching IP addresses or ranges, the
+   library code (branchcode) will be the tie breaker (alphabetically).
+
+.. _staffloginrestrictlibrarybyip-label:
+
+StaffLoginRestrictLibraryByIP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference has replaced the
+   :ref:`AutoLocation <autolocation-label>` system preference as of Koha
+   version 24.05.
+
+Asks: Limit the libraries staff can select at login to those where their
+computer's IP address is within the library's specified range or to libraries
+without an IP restriction: \_\_\_
+
+Values:
+
+-  No
+
+-  Yes
+
+Default: No
+
+Description:
+
+-  This system preference is used to limit which library or libraries staff can
+   :ref:`log into <login-staff-label>` based on their IP address.
+
+-  It is a security feature to prevent staff from logging into another library
+   or from logging in from outside (such as from home or from a bookstore).
+
+-  The library's IP address or IP address range must be set in the
+   :ref:`library administration <libraries-label>` for this system preference to
+   have any effect.
+
+   -  If a library does not have an IP address or IP address range filled in,
+      it will not be restricted and will always be available to select.
+
+.. Note::
+
+   Staff can only choose their library at login if they have the
+   :ref:`loggedinlibrary permission <permission-loggedinlibrary-label>`.
+
+   If they do not have that permission, they will only be able to log into
+   their home library. If this system preference is enabled, they will only be
+   able to log in if their computer's IP matches their home library's IP address
+   or IP address range, or if their home library doesn't have an IP address set.
+
+.. Important::
+
+   This system preference will override the
+   :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>` system
+   preference.
+
+.. Note::
+
+   In the event of multiple libraries with matching IPs, the library code
+   (branchcode) will be the tie breaker (alphabetically).
 
 .. _timeout-label:
 

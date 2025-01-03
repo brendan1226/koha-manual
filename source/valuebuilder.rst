@@ -2,10 +2,10 @@
 
 .. _valuebuilder-label:
 
-Cataloguing plugins (value builders)
+Cataloging plugins (value builders)
 ===============================================================================
 
-With value builders you can enhance your cataloguing with additional features 
+With value builders you can enhance your cataloging with additional features 
 like validation, link creation, auto-generation of numbers etc.
 
 A value builder is a perl script that, within a MARC framework, is linked to a 
@@ -13,7 +13,7 @@ certain subfield in bibliographic records, authority records or items.
 
 .. Note::
 
-   Cataloguing plugins are not to be confused with 
+   Cataloging plugins are not to be confused with 
    :ref:`Koha plugins <plugin-system-label>`
 
 .. _setup-valuebuilder-label:

@@ -421,26 +421,38 @@ Batch checkouts
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you would like to perform a batch check out you can do so by turning
-on the :ref:`BatchCheckouts <BatchCheckouts-label>` system preference and assigning the proper patron
-categories via the :ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>` system preference. This
-will allow you to use an RFID pad that reads multiple barcodes or perform a
-batch check out for training internal use.
+on the :ref:`BatchCheckouts <BatchCheckouts-label>` system preference and
+assigning the proper patron categories via the
+:ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>`
+system preference. This will allow you to use an RFID pad that reads multiple
+barcodes or perform a batch check out for training internal use.
+
+Access the batch checkout screen by going to the patron record and clicking the
+'Batch check out' tab on the left.
 
 |batchcheckout|
 
-From this screen you can scan several barcodes or load a file of
-barcodes.
+From this screen, you can scan several barcodes or load a file of barcodes.
 
-If you have the :ref:`SpecifyDueDate <SpecifyDueDate-label>` system preference enabled you will
-have the option to set a due date for the checkouts. 
+If the :ref:`SpecifyDueDate <SpecifyDueDate-label>` system preference is
+enabled, you will have the option to set a due date for the checkouts.
+
+If the :ref:`OnSiteCheckouts <onsitecheckouts-label>` system preference is
+enabled, there will be an option to specify these are on-site checkouts.
+
+.. Admonition:: Version
+
+   The on-site checkout option in batch check out was added to Koha in version
+   23.11.
 
 If the items cannot be checked out, a warning will be provided on the following
 screen, with the option to uncheck the items that are not to be checked out.
 
 |batchcheckoutwarn|
 
-If you are using a statistical patron type then you'll see that local
-use was recorded for each item you scanned.
+If you are using a statistical patron type to
+:ref:`record in-house use <tracking-in-house-use-label>`, you'll see that local
+use was recorded for each scanned item.
 
 |batchlocaluse|
 

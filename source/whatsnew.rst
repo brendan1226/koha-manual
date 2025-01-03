@@ -10,7 +10,29 @@ releases.
 
 This section is updated as the manual is updated. Therefore, it may not contain
 all the new features and enhancements in the release. Please consult the release
-notes to find an exhaustive list of all changes in Koha for each version.
+notes for an exhaustive list of all changes in Koha for each version.
+
+The version number indicated in the manual is the newest in which the feature or
+enhancement appears. Be aware that bugs may have been backported to previous
+Koha versions. If this is the case, you may come across a feature in an
+earlier version than indicated throughout these pages.
+
+.. _whats-new-24-11-label:
+
+24.11
+-------------------------------------------------------------------------------
+
+.. Tip::
+
+   `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
+
+.. _whats-new-24-11-bookable-item-types:
+
+Bookable item types
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to make items bookable at the
+:ref:`item type level <item-types-label>`.
 
 .. _whats-new-24-05-label:
 
@@ -146,6 +168,25 @@ The customization of facets was also extended. It is now possible to
 :ref:`add new facets <search-engine-configuration-facets-label>` and link
 facets to authorized value categories to improve the display.
 
+.. _whats-new-24-05-serial-numbering-placeholders-label:
+
+New placeholders for serial numbering patterns
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New placeholders can now be used in
+:ref:`serial numbering patterns <adding-serial-numbering-pattern-label>` in
+addition to the three existing variables {X}, {Y}, and {Z}:
+
+-  {Day} will be replaced by the date (two digits)
+
+-  {Month} will be replaced by the month number (two digits)
+
+-  {Year} will be replaced by the year (four digits)
+
+-  {DayName} will be replaced by the name of the day of the week
+
+-  {MonthName} will be replaced by the name of the month
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations
@@ -273,6 +314,19 @@ additional parameters in a YAML file named after the SMS::Send driver, and the
 path to that file needed to be specified in the koha-conf.xml file. With the
 system preference, the options can be updated without the need for a system
 administrator to change the file.
+
+**StaffLoginLibraryBasedOnIP**
+
+The new :ref:`StaffLoginLibraryBasedOnIP <staffloginlibrarybasedonip-label>`
+system preference can be used to determine which library staff log into when
+accessing the staff interface, based on their computer's IP address.
+
+**StaffLoginRestrictLibraryByIP**
+
+The :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>`
+system preference replaces the AutoLocation system preference. It is used to
+determine which libraries a staff member can choose to log into when accessing
+the staff interface.
 
 **WaitingNotifyAtCheckout**
 
@@ -496,6 +550,15 @@ You may now define some of your
 default, meaning that a standard patron search, without any specified search
 field, will also search in the values of this attribute.
 
+.. _whats-new-23-11-patron-lists-tab-label:
+
+Patron lists tab in patron records
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There is a new :ref:`patron lists tab <patron-lists-tab-label>` in patron
+records, showing which :ref:`patron lists <patron-lists-label>` this patron is
+a part of.
+
 .. _whats-new-23-11-batch-operations-from-item-search-label:
 
 Batch operations from item search
@@ -517,6 +580,19 @@ without punctuation. This will enable searching without punctuation. For
 example, if there is a punctuation filter on the title, and the title is
 "1,000 Japanese Words", a search for "1000 japanese words" will return the
 title.
+
+.. _whats-new-23-11-cost-quantity-manual-invoice-label:
+
+Specify cost and quantity in manual invoices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When :ref:`creating a manual invoice <creating-manual-invoices-label>` for a
+:ref:`custom debit type <debit-types-label>`, there will be a 'Cost' and a
+'Quantity' field where you will be able to enter the cost of the individual
+item and the quantity to be charged to the patron. The total amount will
+automatically be calculated from these two values. This is useful mainly for
+physical items being sold to the patron, such as used books or reusable bags,
+for example.
 
 .. _whats-new-23-11-html-customization-new-locations-label:
 
