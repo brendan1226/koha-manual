@@ -1994,6 +1994,51 @@ To place a booking, click the 'Place booking' button. This opens the booking mod
 
          This feature was first introduced in version 24.11 of Koha.
 
+.. _view-bookings-label:
+
+Manage bookings
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bookings can be viewed, altered and cancelled from the Bookings link in the
+left-hand menu of the bibliographic record.
+
+|bibrecbookingstab|
+
+.. _edit-booking-label:
+
+Edit a booking
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+From the list of bookings, use the 'Edit' button on the booking you want to alter.
+This opens a modal with the same options you have when :ref:`placing a booking <place-booking-label>`.
+
+|editbookingmodal|
+
+You can also edit a booking's dates from the calendar view above the list of
+bookings.
+
+-  Click on a booking's placeholder; it turns yellow and the mouse cursor changes to four arrows.
+
+-  Drag and drop the booking to match your new desired dates.
+
+|editbookingyellow|
+
+.. _cancel-booking-label:
+
+Cancel a booking
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+-  From the calendar view , click on a booking's placeholder. When it turns
+   yellow, use the red cross icon to its right.
+
+-  From the list of bookings, use the 'Cancel' button on the booking you want to
+   alter.
+
+After confirmation, the cancelled booking will be hidden from both the calendar
+and the list of bookings.
+
+|cancelbookingmodal|
+
 .. _curbside-pickups-label:
 
 Curbside pickups

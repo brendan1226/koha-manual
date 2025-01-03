@@ -1655,6 +1655,9 @@
 .. |belongstootherbundle| image:: images/circ/bundles/belongstootherbundle.png
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failure: item xxxx belongs to another bundle'
 
+.. |bibrecbookingstab| image:: images/circ/bookings/bibrecbookingstab.png
+        :alt: Bookings view from the bibliographic record. A calendar for all bookable items is displayed above a list of bookings. Each booking has its own placeholder in the calendar, showing the name of the patron on the line for the corresponding item. The list of bookings is a table with the columns: Item, Patron, Pickup library, Start date, End date, Actions.
+
 .. |bookdropmode| image:: images/circ/bookdropmode.png
         :alt: The check in page of the circulation module. The field to scan the barcode is visible, as well as the checkin settings underneath: specify return date, remember return date for next check in, and book drop mode. The book drop mode box is checked, the barcode field is yellow and there is a message saying "Book drop mode. ( Effective checkin date is 01/16/2024 19:40 )".
 
@@ -1678,6 +1681,9 @@
 
 .. |calendarmaxloan| image:: images/circ/bookings/calendarmaxloan.png
         :alt: Booking dates calendar widget, with the start date of 7 January selected and the mouse hovering over the 17 January. 7 and 17 are highlighted with a yellow background; the dates in between with grey. 7, 14 and 21 January are in bold. Dates before 7 and after 21 are greyed out.
+
+.. |cancelbookingmodal| image:: images/circ/bookings/cancelbookingmodal.png
+        :alt: The modal has the message: 'Are you sure you want to cancel this booking?' displayed above an input box for Cancellation reason. The buttons at the bottom are: 'Yes, cancel booking' and 'No, do not cancel'.
 
 .. |cancelholds| image:: images/circ/cancelholds.png
         :alt: The list of existing holds on a record, the Priority drop-down is open and the mouse cursor is on the 'del' option.
@@ -1771,6 +1777,12 @@
 
 .. |decreaseLoanHighHoldsDuration| image:: images/circ/warnings/decreaseLoanHighHoldsDuration.png
         :alt: Alert message upon checkout that says "Please confirm checkout High demand item Loan period shortened to 7 days (due 08/04/2022). Check out anyway?"
+
+.. |editbookingmodal| image:: images/circ/bookings/editbookingmodal.png
+        :alt: Edit booking modal, with input fields labelled: Patron, Pickup at, Itemtype, Item, Booking dates. The fields for Patron, Pickup and Item are already filled.
+
+.. |editbookingyellow| image:: images/circ/bookings/editbookingyellow.png
+        :alt: A booking's placeholder on the calendar view is highlighted in yellow, with a red cross icon to the side of it.
 
 .. |existingrecallsbibliorecord| image:: images/circ/recalls/existingrecallsbibliorecord.png
         :alt: Recalls tab of a bibliographic record show all the existing recalls on this record, the Actions button is clicked and the mouse cursor is on the Cancel option.
