@@ -3106,6 +3106,19 @@ cancel or suspend holds.
    system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
    job <cron-unsuspend-holds-label>` is activated.
 
+.. _patron-bookings-label:
+
+Bookings
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+If the patron has bookings, the number of bookings will appear on this tab's
+title and the details will appear in the tab.
+
+|patronbookingsummary|
+
+From here you can cancel any of the patron's bookings: use the 'Cancel' button
+in the Actions column.
+
 .. _patron-recalls-label:
 
 Recalls
