@@ -1867,7 +1867,7 @@ Bookings
 
 .. Admonition:: Version
 
-   This feature was added in version 23.11 of Koha.
+   This feature was first introduced in version 23.11 of Koha.
 
 A 'booking' in Koha is another way to reserve an item.
 
@@ -1897,8 +1897,10 @@ Make items bookable
 
 Before items can be booked, they need to be set as 'bookable'.
 
+Items can be made bookable individually:
+
 -  From the bibliographic record, go to the :ref:`Items tab <item-information-label>`
-and scroll down to the relevant item's Priority section.
+   and scroll down to the relevant item's Priority section.
 
 |itemstab-priority|
 
@@ -1908,6 +1910,17 @@ If at least one of the items on a bibliographic record is bookable, the
 'Place booking' button is displayed above the record view.
 
 |recordviewplacebooking|
+
+Alternatively, you can make all items in an item type bookable by using the
+:ref:`Item types parameters <item-types-label>.
+
+.. Admonition:: Version
+
+   The 'Bookable' option for item types was first introduced in version 24.11
+   of Koha.
+
+To avoid clashing requests on popular items, it is advised to make the item type
+used for bookable items unholdable.
 
 .. _place-booking-label:
 
