@@ -1661,6 +1661,9 @@
 .. |bookdropmode| image:: images/circ/bookdropmode.png
         :alt: The check in page of the circulation module. The field to scan the barcode is visible, as well as the checkin settings underneath: specify return date, remember return date for next check in, and book drop mode. The book drop mode box is checked, the barcode field is yellow and there is a message saying "Book drop mode. ( Effective checkin date is 01/16/2024 19:40 )".
 
+.. |bookingearlycollection| image:: images/circ/bookings/bookingearlycollection.png
+        :alt: Check out warning on a yellow background. The message says: 'Please confirm checkout. Patron has this item booked for checkout on 01/13/2025. Allow early collection?' The options are: Remember for the session for this patron; Yes, check out (Y); No, don't check out (N).
+
 .. |bundlecontents| image:: images/circ/bundles/bundlecontents.png
         :alt: 'Bundle contents' pop-up showing the barcode and title of each bundled item; there are two buttons: Close and Print
 

@@ -2039,6 +2039,33 @@ and the list of bookings.
 
 |cancelbookingmodal|
 
+.. _checkout-booked-items-label:
+
+Check out booked items
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When a patron comes to collect one of their booked items, issue it following the
+:ref:`standard checking out <check-out-(issuing)-label>` workflow.
+
+-  Switch to Check out and search for the patron.
+
+-  Scan the item barcode or enter it manually and click 'Check out'.
+
+.. Note::
+   
+   The booked item's due date will be the booking end date.
+
+If the patron tries to collect their item earlier than the booking start date, a
+check out warning will appear. You can decide whether to allow the early
+collection and check out the item or to decline the check out.
+
+|bookingearlycollection|
+
+.. Note::
+   
+   In case of an early collection, the due date will remain the original booking
+   end date. The loan period will therefore be longer than the original booking.
+
 .. _curbside-pickups-label:
 
 Curbside pickups
