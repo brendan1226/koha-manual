@@ -539,6 +539,18 @@ acknowledged before you will be able to continue checking items out.
 
    |image506|
 
+-  Item booked for someone else
+
+   |checkoutitembookedforother|
+
+   -  Bookable items can be issued without a prior :ref:`booking <bookings-label>`,
+      in accordance with the circulation rules. If a booking on the item being
+      checked out is due to start before the end of the loan period, this
+      warning will appear.
+   
+   -  Koha will automatically suggest to reduce the item due date to a new date
+      prior to the start of the booking. You can adjust this before checking out.
+
 -  Item already checked out to this patron
 
    |image507|
@@ -1916,6 +1928,12 @@ Alternatively, you can make all items in an item type bookable by using the
 
 To avoid clashing requests on popular items, it is advised to make the item type
 used for bookable items unholdable.
+
+.. Note::
+   
+   Bookable items can still be issued without a prior booking, according to the
+   :ref:`circulation rules <circulation-and-fines-rules-label>` for the library,
+   patron category and item type.
 
 .. _place-booking-label:
 
