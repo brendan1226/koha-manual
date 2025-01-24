@@ -150,12 +150,24 @@ Description:
    preference to control where this selector will appear on the page: top,
    footer or both.
 
+-  If more than one language is enabled, the first one listed in this preference
+   will be the default language of your system. You will also see references to
+   the default when translating notices (if using :ref:`TranslateNotices <translatenotices-label>`)
+   and in :ref:`HTML customizations <html-customizations-label>`, :ref:`News <news-label>`
+   and :ref:`Pages <additional-content-pages-label>`.
+   
+-  If more than one language is installed, languages will appear (in the language
+   selector, HTML customizations, etc.) in the same order as they are listed in
+   this preference. You can change the order of the languages using drag and
+   drop: click on a language, hold, move it to its new position, drop it there,
+   then save your changes to the preference.
+
 .. _opaclanguages-label:
 
 OPACLanguages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Enable the following languages on the OPAC
+Asks: Enable the following languages on the OPAC \_\_\_
 
 Values:
 
@@ -163,10 +175,35 @@ Values:
 
 Default: English (en)
 
-.. Note::
+Description:
 
-    To install additional languages, please refer to the Koha Wiki page `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
-    Once an additional language are installed, it will show as an option in this preference.
+-  This system preference controls which of the installed languages are enabled
+   in the OPAC.
+
+   .. Note::
+
+      To install additional languages, please refer to the Koha Wiki page
+      `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
+      Once a new language is installed, it will show as an option in this preference.
+
+-  Tick a language and save the system preference to enable that language; untick
+   it and save to disable.
+
+-  The first enabled language listed in this preference will be the default
+   language of your OPAC.
+
+-  If more than one language is enabled and :ref:`opaclanguagesdisplay <opaclanguagesdisplay-label>`
+   is set to 'Allow', you will see a language selector on OPAC pages.
+   
+   -  Where this selector appears is determined by the :ref:`OpacLangSelectorMode <OpacLangSelectorMode-label>`
+      preference.
+      
+   -  The languages will be displayed in the selector in the same order as they
+      are listed in OPACLanguages.
+      
+-  You can change the order of the languages using drag and drop: click on
+   a language, hold, move it to its new position, drop it there, then save
+   your changes to the preference.
 
 .. _opaclanguagesdisplay-label:
 
@@ -228,6 +265,18 @@ Description:
    staff interface. Use the :ref:`StaffLangSelectorMode <stafflangselectormode-label>`
    preference to control where this selector will appear on the page: top,
    footer or both.
+
+-  If more than one language is enabled, the first one listed in this preference
+   will be the default language of your system. You will also see references to
+   the default when translating notices (if using :ref:`TranslateNotices <translatenotices-label>`)
+   and in :ref:`HTML customizations <html-customizations-label>`, :ref:`News <news-label>`
+   and :ref:`Pages <additional-content-pages-label>`.
+   
+-  If more than one language is installed, languages will appear (in the language
+   selector, HTML customizations, etc.) in the same order as they are listed in
+   this preference. You can change the order of the languages using drag and
+   drop: click on a language, hold, move it to its new position, drop it there,
+   then save your changes to the preference.
 
 .. _timeformat-label:
 
