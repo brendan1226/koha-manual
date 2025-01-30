@@ -2204,12 +2204,12 @@ To add a new patron category click 'New category' at the top of the page
    items if they owe more than the specified amount.
 
    -  If this field is left empty, or is at 0, the value in the
-      :ref:`noissuescharge <noissuescharge-label>` will be used for patrons
-      from this category.
+      :ref:`noissuescharge <noissuescharge-label>` system preference will be
+      used for patrons from this category.
 
    -  If this field has a value, it will override the value in the
-      :ref:`noissuescharge <noissuescharge-label>` for patrons from this
-      category.
+      :ref:`noissuescharge <noissuescharge-label>` system preference for
+      patrons from this category.
 
    .. Admonition:: Version
 
@@ -2220,12 +2220,12 @@ To add a new patron category click 'New category' at the top of the page
    specified amount.
 
    -  If this field is left empty, or is at 0, the value in the
-      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>` will be
-      used for patrons from this category.
+      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`
+      system preference will be used for patrons from this category.
 
    -  If this field has a value, it will override the value in the
-      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>` for
-      patrons from this category.
+      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`
+      system preference for patrons from this category.
 
    .. Admonition:: Version
 
@@ -2237,11 +2237,11 @@ To add a new patron category click 'New category' at the top of the page
 
    -  If this field is left empty, or is at 0, the value in the
       :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
-      will be used for patrons from this category.
+      system preference will be used for patrons from this category.
 
    -  If this field has a value, it will override the value in the
       :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
-      for patrons from this category.
+      system preference for patrons from this category.
 
    .. Admonition:: Version
 
