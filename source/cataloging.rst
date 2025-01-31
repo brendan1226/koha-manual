@@ -2506,8 +2506,9 @@ applied.
 
 |itemstab-statuses-lost|
 
-The 'Priority' section shows if the item is excluded from
-:ref:`local holds priority <localholdspriority-preferences-label>`.
+The 'Priority' section shows whether the item is excluded from
+:ref:`local holds priority <localholdspriority-preferences-label>` and whether
+a :ref:`booking <bookings-label>` can be placed on this item.
 
 |itemstab-priority|
 

@@ -418,6 +418,22 @@ step of the preservation workflow, data is attached to the Koha items.
 
 The module comes with its own set of :ref:`system preferences<preservation-system-preferences-label>`.
 
+.. _whats-new-23-11-bookings-label:
+
+Item bookings
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A :ref:`booking <bookings-label>` is a new way to reserve an item. Where a
+:ref:`hold <holds-circulation-label>` is a reservation that joins a waiting list
+and is filled as soon as the item is available, a booking is an advance
+reservation filled for the dates specified.
+
+Bookings are useful for items such as models, story sacks, memory boxes, etc.
+that are used for events and programs at specific dates.
+
+Bookings can only be :ref:`placed in the staff interface <place-booking-label>`,
+on items that have been made :ref:`bookable <make-items-bookable-label>`.
+
 .. _whats-new-23-11-protected-patrons-label:
 
 Protected patrons

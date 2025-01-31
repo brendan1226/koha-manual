@@ -931,6 +931,13 @@ restriction in the following cases:
 
 -  the item is on hold
 
+.. _permission-manage-bookings-label:
+
+Manage item bookings (manage\_bookings)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission allows staff to manage :ref:`item bookings <bookings-label>`.
+
 .. _permission-manage-checkout-notes-label:
 
 Mark checkout notes as seen\/not seen (manage\_checkout\_notes)
@@ -3098,6 +3105,19 @@ cancel or suspend holds.
    automatically resume the hold, set the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
    system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
    job <cron-unsuspend-holds-label>` is activated.
+
+.. _patron-bookings-label:
+
+Bookings
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+If the patron has bookings, the number of bookings will appear on this tab's
+title and the details will appear in the tab.
+
+|patronbookingsummary|
+
+From here you can cancel any of the patron's bookings: use the 'Cancel' button
+in the Actions column.
 
 .. _patron-recalls-label:
 
