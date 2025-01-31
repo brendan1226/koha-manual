@@ -531,7 +531,8 @@ To add a new item type,
          :ref:`cronjob misc/cronjobs/automatic_checkin.pl <cron-automatic-checkin-label>`.
          Ask your system administrator to schedule it.
 
-   -  Bookable: check this option to make all items of this item type bookable.
+   -  Bookable: check this option to allow :ref:`bookings <bookings-label>` for
+      all items of this item type.
 
       .. Admonition:: Version
 
@@ -1941,10 +1942,10 @@ To add a new patron category click 'New category' at the top of the page
    -  This field is required in order to save your patron category. If left 
       blank you will be presented with an error.
 
-.. Warning::
+   .. Warning::
 
-   You cannot enter both a month limit and a date until for one category. 
-   Choose to enter either one or the other.
+      You cannot enter both a month limit and a date until for one category.
+      Choose to enter either one or the other.
 
 -  Password expiration: enter the number of days after which a patron has to
    change their password.
@@ -2040,11 +2041,13 @@ To add a new patron category click 'New category' at the top of the page
    yes. This will make the 'Patron guarantor' and 'Non-patron guarantor'
    sections appear in the :ref:`patron form<add-a-new-patron-label>`.
 
--  Branch limitations: if necessary, limit this patron category to only some 
-   branches in your library system. Select 'All branches' if you would like 
-   any library to be able to use this category.
+-  Library limitations: if necessary, limit this patron category to only some
+   libraries in your library system. Select 'All libraries' if any library
+   should to be able to use this category.
 
-   -  To select more than one branch, hold the Ctrl key while making your 
+   .. Tip::
+
+      To select more than one library, hold the Ctrl key while making your
       selection.
 
 -  Password reset in OPAC: decide whether patrons of this category are allowed 
@@ -2091,20 +2094,58 @@ To add a new patron category click 'New category' at the top of the page
    -  No: patrons of this category will *not* be required to have a strong 
       password regardless of the setting in :ref:`RequireStrongPassword <RequireStrongPassword-label>`.
 
--  Block expired patrons: decide if this patrons from this category are blocked 
-   from performing actions in the OPAC if their card is expired. By default it 
-   will follow the rule set in the :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>` 
-   preference.
+-  Force new patron password reset: choose whether staff-created patrons of
+   this category are forced to change their password after their first OPAC
+   login.
 
-   -  Follow the system preference :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+   -  Follow system preference
+      :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
 
-   -  Block: patrons of this category whose membership has expired will be 
-      blocked from renewing and placing holds in the OPAC, regardless of the 
-      setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+   -  Force: patrons of this category will be forced to change their password
+      when they log into the OPAC for the first time, regardless of the setting
+      in :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
 
-   -  Don't block: patrons of this category whose membership has expired will 
-      *not* be blocked from renewing and placing holds in the OPAC, regardless 
-      of the setting in :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+   -  Don't force: patrons of this category will *not* be forced to change
+      their password when they log into the OPAC for the first time, regardless
+      of the setting in
+      :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
+
+   .. Note::
+
+      This only applies to patrons whose account was manually created by staff
+      members (as opposed to self-registered patrons).
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
+-  Block expired patrons OPAC actions: decide if patrons from this
+   category are blocked from performing actions in the OPAC if their account is
+   expired. By default, it will follow the rule set in the
+   :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`
+   system preference.
+
+   -  Follow the system preference
+      :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`.
+
+   -  Block specific actions:
+
+      -  :ref:`Placing a hold on an item <placing-holds-label>`.
+
+      -  :ref:`Placing ILL requests <your-interlibrary-loan-requests-label>`.
+
+      -  :ref:`Renewing an item <your-summary-label>`.
+
+   .. Note::
+
+      This setting overrides what is in the
+      :ref:`BlockExpiredPatronOpacActions <BlockExpiredPatronOpacActions-label>`
+      system preference.
+
+   .. Warning::
+
+      Prior to Koha version 24.11, this setting is a simple on/off choice, and
+      all actions are blocked if it is turned on.
 
 -  Check for previous checkouts: if the
    :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is set
@@ -2159,6 +2200,53 @@ To add a new patron category click 'New category' at the top of the page
 
    -  No: holds for patrons of this category are subjected to the setting in 
       :ref:`LocalHoldsPriority <localholdspriority-preferences-label>`.
+
+-  Checkout charge limit: prevent patrons from this category from checking out
+   items if they owe more than the specified amount.
+
+   -  If this field is left empty, or is at 0, the value in the
+      :ref:`noissuescharge <noissuescharge-label>` system preference will be
+      used for patrons from this category.
+
+   -  If this field has a value, it will override the value in the
+      :ref:`noissuescharge <noissuescharge-label>` system preference for
+      patrons from this category.
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
+-  Guarantees checkout charge limit: prevent patrons from this category from
+   checking out items if their guarantees collectively owe more than the
+   specified amount.
+
+   -  If this field is left empty, or is at 0, the value in the
+      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`
+      system preference will be used for patrons from this category.
+
+   -  If this field has a value, it will override the value in the
+      :ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`
+      system preference for patrons from this category.
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
+
+-  Guarantors with guarantees checkout charge limit: prevent patrons from this
+   category from checking out items if the patron has guarantors and those
+   guarantors' guarantees collectively owe more than the specified amount.
+
+   -  If this field is left empty, or is at 0, the value in the
+      :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+      system preference will be used for patrons from this category.
+
+   -  If this field has a value, it will override the value in the
+      :ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+      system preference for patrons from this category.
+
+   .. Admonition:: Version
+
+      This setting was added to Koha in version 24.11.
 
 -  Default messaging preferences for this patron category: assign
    :ref:`advanced messaging preferences <advance-notices-and-hold-notices-label>`

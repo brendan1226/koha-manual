@@ -1838,6 +1838,41 @@ Description:
    :ref:`change their password <patron-password-label>` from the staff
    interface.
 
+.. _forcepasswordresetwhensetbystaff-label:
+
+ForcePasswordResetWhenSetByStaff
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added in Koha version 24.11.
+
+Asks: \_\_\_ a staff created patron account to reset its password after its
+first OPAC login.
+
+Values:
+
+-  Don't force
+
+-  Force
+
+Default: Don't force
+
+Description:
+
+-  This system preference is used to force patrons whose account was manually
+   created by staff members (as opposed to self-registered patrons) to change
+   their password when they first log into the OPAC.
+
+-  This setting can be overidden at the
+   :ref:`patron category <adding-a-patron-category-label>` level.
+
+.. Important::
+
+   This system preference requires that the
+   :ref:`EnableExpiredPasswordReset <enableexpiredpasswordreset-label>` system
+   preference be enabled.
+
 .. _minpasswordlength-label:
 
 minPasswordLength

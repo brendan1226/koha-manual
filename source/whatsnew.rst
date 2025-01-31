@@ -34,6 +34,59 @@ Bookable item types
 It is now possible to make items bookable at the
 :ref:`item type level <item-types-label>`.
 
+
+.. _whats-new-24-11-label:
+
+24.11
+-------------------------------------------------------------------------------
+
+.. Tip::
+
+   `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
+
+.. _whats-new-24-11-noissuescharge-patron-category-label:
+
+Setting checkout blocking limits at the patron category level
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The system preferences :ref:`noissuescharge <noissuescharge-label>`,
+:ref:`NoIssuesChargeGuarantees <noissueschargeguarantees-label>`, and
+:ref:`NoIssuesChargeGuarantorsWithGuarantees <noissueschargeguarantorswithguarantees-label>`
+are used to determine the maximum outstanding balance a patron can have before
+checkouts are blocked. These limits can now be overridden at the
+:ref:`patron category <adding-a-patron-category-label>` level, enabling
+different thresholds for different patron categories.
+
+.. _whats-new-24-11-new-system-preferences-label:
+
+New system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**ForcePasswordResetWhenSetByStaff**
+
+This new system preference can be used to force patrons whose accounts were
+manually created by staff patrons (as opposed to self-registered patrons) to
+change their password when they log into the OPAC for the first time.
+
+The setting can also be set at the
+:ref:`patron category <adding-a-patron-category-label>` level.
+
+.. _whats-new-24-11-modified-system-preferences-label:
+
+Modified system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**BlockExpiredPatronOpacActions**
+
+It is now possible to determine which actions are blocked in the OPAC when a
+patron's account is expired: placing a hold on an item, placing an ill request,
+or renewing an item. Previously, the
+:ref:`BlockExpiredPatronOpacActions <blockexpiredpatronopacactions-label>`
+system preference was a simple on/off switch. It now allows more flexibility.
+
+The system preference can be overridden by the setting in
+:ref:`patron categories <adding-a-patron-category-label>`.
+
 .. _whats-new-24-05-label:
 
 24.05
@@ -364,6 +417,22 @@ preservation treatments into the Koha workflow and keep track of them. For every
 step of the preservation workflow, data is attached to the Koha items.
 
 The module comes with its own set of :ref:`system preferences<preservation-system-preferences-label>`.
+
+.. _whats-new-23-11-bookings-label:
+
+Item bookings
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A :ref:`booking <bookings-label>` is a new way to reserve an item. Where a
+:ref:`hold <holds-circulation-label>` is a reservation that joins a waiting list
+and is filled as soon as the item is available, a booking is an advance
+reservation filled for the dates specified.
+
+Bookings are useful for items such as models, story sacks, memory boxes, etc.
+that are used for events and programs at specific dates.
+
+Bookings can only be :ref:`placed in the staff interface <place-booking-label>`,
+on items that have been made :ref:`bookable <make-items-bookable-label>`.
 
 .. _whats-new-23-11-protected-patrons-label:
 
