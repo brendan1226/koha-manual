@@ -408,6 +408,11 @@ preference, patrons may also be able to
    access the suggestion management tool from 'Suggestions' under the 'More'
    menu in the header bar.
 
+.. Tip::
+
+   Changes to purchase suggestions can be logged: set the :ref:`SuggestionsLog system preference <suggestionslog-label>`
+   to 'Log' for any subsequent updates to be recorded in the action\_logs table.
+
 When a suggestion is waiting for library review, it will
 appear on the Acquisitions home page next to the vendor search. The suggestions 
 for the branch where you are logged in will be separated from the rest of 

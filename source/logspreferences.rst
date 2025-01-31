@@ -836,3 +836,42 @@ Description:
       -  MODIFY: a :ref:`serial subscription was edited<edit-subscription-label>`
 
       -  RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`
+
+.. _suggestionslog-label:
+
+SuggestionsLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ any changes to purchase suggestions (create, modify, delete).
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Default: Don't log
+
+Description:
+
+-  This system preference controls whether Koha should keep a log of :ref:`purchase suggestions <managing-purchase-suggestions-label>`
+   being added, updated and deleted. This is helpful when you need
+   to troubleshoot a suggestion by checking its lifecycle.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'SUGGESTION'.
+
+   -  Possible actions are:
+
+      -  CREATE: a new suggestion was created;
+
+      -  MODIFY: a suggestion was edited (includes updated and archived);
+
+      -  DELETE: a suggestion was deleted.
