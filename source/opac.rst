@@ -1443,8 +1443,8 @@ system preference :ref:`PrivacyPolicyURL <privacy-policy-url-label>`.
 .. Admonition:: Version
 
    A new plugin hook for 'patron_consent_type' was added in version 23.11 of Koha to allow for 
-   further types of consent in the OPAC. See https://wiki.koha-community.org/wiki/Koha_Plugin_Hooks for
-   more information.
+   further types of consent in the OPAC. See the `Plugin Hooks <https://wiki.koha-community.org/wiki/Koha_Plugin_Hooks>`_ 
+   page on the wiki for more information.
 
 .. _your-tags-label:
 
