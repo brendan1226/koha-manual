@@ -1730,6 +1730,9 @@ Description:
 -  When set to 'Enforced' or 'Permissive', :ref:`PrivacyPolicyURL <privacy-policy-url-label>`
    should contain a URL to the privacy policy.
 
+-  Logged in patrons can review their personal consent settings in the :ref:`Consents <your-consents-label>` tab of
+   their account.
+
 .. _privacy-policy-url-label:
 
 PrivacyPolicyURL
