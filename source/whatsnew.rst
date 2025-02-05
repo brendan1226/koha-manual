@@ -34,16 +34,6 @@ Bookable item types
 It is now possible to make items bookable at the
 :ref:`item type level <item-types-label>`.
 
-
-.. _whats-new-24-11-label:
-
-24.11
--------------------------------------------------------------------------------
-
-.. Tip::
-
-   `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
-
 .. _whats-new-24-11-noissuescharge-patron-category-label:
 
 Setting checkout blocking limits at the patron category level
@@ -70,6 +60,11 @@ change their password when they log into the OPAC for the first time.
 
 The setting can also be set at the
 :ref:`patron category <adding-a-patron-category-label>` level.
+
+**SuggestionsLog**
+
+Set the new :ref:`SuggestionsLog <suggestionslog-label>` system preference to 'Log'
+to start logging the creation, modifications and deletion of :ref:`purchase suggestions <managing-purchase-suggestions-label>`.
 
 .. _whats-new-24-11-modified-system-preferences-label:
 
