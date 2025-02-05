@@ -1984,7 +1984,7 @@ To place a booking, click the 'Place booking' button. This opens the booking mod
    -  Bookings on the same item cannot overlap.
 
    -  Dates for which the selected item is already booked are marked on the
-   calendar by blue dots.
+      calendar by blue dots.
 
       |calendarexistingbooking|
 
