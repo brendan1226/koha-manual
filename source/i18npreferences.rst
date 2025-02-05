@@ -237,7 +237,7 @@ StaffInterfaceLanguages
 .. Admonition:: Version
 
    This system preference was first introduced in version 24.11 of Koha. It
-   replaces the :ref:`language <language-label>`system preference.
+   replaces the :ref:`language <language-label>` system preference.
 
 Asks: Enable the following languages on the staff interface: \_\_\_
 
