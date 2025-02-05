@@ -2980,7 +2980,7 @@
 .. |patronalertsubscriptions| image:: images/patrons/patronalertsubscriptions.png
         :alt: The alert subcriptions page in a patron's account in the staff interface. Shown is a table of the serials for which the patron has subscribed to new issue alerts. The table shows the ISSN, title, library, location, and call number of the serial. In the last column, there is a button to 'Unsubscribe from email alerts'.
 
-.. |patronbookingsummary| image:: images/circ/patrons/patronbookingsummary.png
+.. |patronbookingsummary| image:: images/patrons/patronbookingsummary.png
         :alt: Table of patron's current bookings, showing the title, item, start and end date.
 
 .. |patronedit| image:: images/patrons/patronedit.png
