@@ -232,7 +232,7 @@ html_last_updated_fmt = '%Y-%m-%d %H:%M:%S'
 
 # If true, "(C) Copyright ..." is shown in the HTML footer. Default is True.
 #
-html_show_copyright = False
+# html_show_copyright = True
 
 # If true, an OpenSearch description file will be output, and all pages will
 # contain a <link> tag referring to it.  The value of this option must be the

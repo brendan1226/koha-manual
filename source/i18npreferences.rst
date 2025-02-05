@@ -14,7 +14,7 @@ I18N/L10N
 .. _addressformat-label:
 
 AddressFormat
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Format postal addresses using \_\_\_
 
@@ -41,7 +41,7 @@ Description:
 .. _alphabet-label:
 
 alphabet
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Use the alphabet \_\_\_ for lists of browsable letters. This
 should be a space separated list of uppercase letters. Hint: Changing collation in the database for the 'surname' column of the 'borrowers' table is helpful to make browsing by last name work in members-home.pl when using an alphabet outside of A-Z.
@@ -58,7 +58,7 @@ Description:
 .. _calendarfirstdayofweek-label:
 
 CalendarFirstDayOfWeek
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Use \_\_\_ as the first day of week in the calendar.
 
@@ -91,7 +91,7 @@ Description:
 .. _dateformat-label:
 
 dateformat
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Format dates like \_\_\_
 
@@ -119,7 +119,12 @@ Description:
 .. _language-label:
 
 language
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference was replaced by :ref:`StaffInterfaceLanguages <staffinterfacelanguages-label>`
+   from version 24.11 of Koha.
 
 Asks: Enable the following languages on the staff interface
 
@@ -132,14 +137,37 @@ Default: English (en)
 .. Note::
 
     To install additional languages, please refer to the Koha Wiki page `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
-    Once an additional language are installed, it will show as an option in this preference.
+    Once an additional language is installed, it will show as an option in this preference.
+
+Description:
+
+-  This system preference controls which of the installed languages are enabled
+   in the staff interface. Tick a language and save the system preference to
+   enable that language; untick it and save to disable.
+
+-  If more than one language is enabled, you will see a language selector in the
+   staff interface. Use the :ref:`StaffLangSelectorMode <stafflangselectormode-label>`
+   preference to control where this selector will appear on the page: top,
+   footer or both.
+
+-  If more than one language is enabled, the first one listed in this preference
+   will be the default language of your system. You will also see references to
+   the default when translating notices (if using :ref:`TranslateNotices <translatenotices-label>`)
+   and in :ref:`HTML customizations <html-customizations-label>`, :ref:`News <news-label>`
+   and :ref:`Pages <additional-content-pages-label>`.
+   
+-  If more than one language is installed, languages will appear (in the language
+   selector, HTML customizations, etc.) in the same order as they are listed in
+   this preference. You can change the order of the languages using drag and
+   drop: click on a language, hold, move it to its new position, drop it there,
+   then save your changes to the preference.
 
 .. _opaclanguages-label:
 
 OPACLanguages
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Enable the following languages on the OPAC
+Asks: Enable the following languages on the OPAC \_\_\_
 
 Values:
 
@@ -147,15 +175,40 @@ Values:
 
 Default: English (en)
 
-.. Note::
+Description:
 
-    To install additional languages, please refer to the Koha Wiki page `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
-    Once an additional language are installed, it will show as an option in this preference.
+-  This system preference controls which of the installed languages are enabled
+   in the OPAC.
+
+   .. Note::
+
+      To install additional languages, please refer to the Koha Wiki page
+      `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
+      Once a new language is installed, it will show as an option in this preference.
+
+-  Tick a language and save the system preference to enable that language; untick
+   it and save to disable.
+
+-  The first enabled language listed in this preference will be the default
+   language of your OPAC.
+
+-  If more than one language is enabled and :ref:`opaclanguagesdisplay <opaclanguagesdisplay-label>`
+   is set to 'Allow', you will see a language selector on OPAC pages.
+   
+   -  Where this selector appears is determined by the :ref:`OpacLangSelectorMode <OpacLangSelectorMode-label>`
+      preference.
+      
+   -  The languages will be displayed in the selector in the same order as they
+      are listed in OPACLanguages.
+      
+-  You can change the order of the languages using drag and drop: click on
+   a language, hold, move it to its new position, drop it there, then save
+   your changes to the preference.
 
 .. _opaclanguagesdisplay-label:
 
 opaclanguagesdisplay
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ patrons to change the language they see on the OPAC.
 
@@ -176,10 +229,59 @@ Description:
 
 -  When Don't allow is selected, there is no option for a patron to choose their preferred language on the public catalog.
 
+.. _staffinterfacelanguages-label:
+
+StaffInterfaceLanguages
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was first introduced in version 24.11 of Koha. It
+   replaces the :ref:`language <language-label>` system preference.
+
+Asks: Enable the following languages on the staff interface: \_\_\_
+
+Values:
+
+-  English (en)
+
+Default: English (en)
+
+Description:
+
+-  This system preference controls which of the installed languages are enabled
+   in the staff interface.
+
+   .. Note::
+
+      To install additional languages, please refer to the Koha Wiki page
+      `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
+      Once a new language is installed, it will show as an option in this preference.
+
+-  Tick a language and save the system preference to enable that language; untick
+   it and save to disable.
+
+-  If more than one language is enabled, you will see a language selector in the
+   staff interface. Use the :ref:`StaffLangSelectorMode <stafflangselectormode-label>`
+   preference to control where this selector will appear on the page: top,
+   footer or both.
+
+-  If more than one language is enabled, the first one listed in this preference
+   will be the default language of your system. You will also see references to
+   the default when translating notices (if using :ref:`TranslateNotices <translatenotices-label>`)
+   and in :ref:`HTML customizations <html-customizations-label>`, :ref:`News <news-label>`
+   and :ref:`Pages <additional-content-pages-label>`.
+   
+-  If more than one language is installed, languages will appear (in the language
+   selector, HTML customizations, etc.) in the same order as they are listed in
+   this preference. You can change the order of the languages using drag and
+   drop: click on a language, hold, move it to its new position, drop it there,
+   then save your changes to the preference.
+
 .. _timeformat-label:
 
 TimeFormat
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Format times in \_\_\_
 

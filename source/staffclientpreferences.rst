@@ -581,8 +581,6 @@ StaffLangSelectorMode
 
 Asks: Display language selector on \_\_\_
 
-Default: only footer
-
 Values:
 
 -  both top and footer
@@ -591,14 +589,20 @@ Values:
 
 -  top
 
+Default: only footer
+
 Description:
 
 -  If your staff interface is available in more than one language, you can 
-   choose where the language switch is located
+   choose where the language switch is located.
 
-See also:
+-  To enable installed languages, use the `language <language-label>` system
+   preference.
 
--  :ref:`language <language-label>`
+   .. Note::
+
+      The language system preference was replaced by :ref:`StaffInterfaceLanguages <staffinterfacelanguages-label>`
+      from Koha version 24.11.
 
 .. _stafflogininstructions-label:
 

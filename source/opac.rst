@@ -1427,6 +1427,25 @@ If the :ref:`OPACPatronDetails <OPACPatronDetails-label>` preference is set to
 'Don't allow' then patrons will simply see their details and a message
 stating that they should contact the library for changes.
 
+.. _your-consents-label:
+
+Consents
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If you have set the system preference :ref:`PrivacyPolicyConsent <privacypolicyconsent-label>` 
+to 'permissive' or 'enforced' then logged in patrons in the OPAC will have a tab labeled 'Consents'
+where their consent statements are saved. By default the library's privacy policy is referred 
+to in the consent statement. You can use a URL to link to your own privacy policy using the 
+system preference :ref:`PrivacyPolicyURL <privacy-policy-url-label>`.
+
+|consentstab|
+
+.. Admonition:: Version
+
+   A new plugin hook for 'patron_consent_type' was added in version 23.11 of Koha to allow for 
+   further types of consent in the OPAC. See the `Plugin Hooks <https://wiki.koha-community.org/wiki/Koha_Plugin_Hooks>`_ 
+   page on the wiki for more information.
+
 .. _your-tags-label:
 
 Your tags

@@ -2498,6 +2498,9 @@
 .. |confirmremovefromlist| image:: images/opac/confirmremovefromlist.png
         :alt: Confirmation alert reading Are you sure you want to remove this item from the list? Followed by the title. Options are Yes, delete from list or No, do not delete from list.
 
+.. |consentstab| image:: images/opac/consentstab.png
+        :alt: View of the tab 'Consents' in the logged in patron's account showing a message about the privacy policy of the library. An option is given to choose to agree or to disagree with the processing of personal data as defined by the privacy policy.
+
 .. |curbsidepickuptimeslots| image:: images/opac/curbsidepickuptimeslots.png
         :alt: The 'Curbside pickups' tab in the patron's account in the OPAC, shows a 'Schedule a pickup' tab, a library is chosen in the library drop-down, a date is selected in the date field, all the time slots for that day are displayed and one is chosen in green, one is greyed out
 

@@ -13,8 +13,26 @@ Setup
 >
 > sudo pip3 install sphinx_rtd_theme
 
+If you have python 3.11 or more, the second command might give you a warning message and fail.
+
+To find your python version
+
+> python3 -V
+
+Instead of the command to install sphinx_rtd_theme described above, do the following
+
+> python3 -m venv env #create virtual environment
+>
+> source env/bin/activate #enter virtual environment
+>
+> pip install sphinx_rtd_theme #install sphinx_rtd_theme
+
 Outputing Docs
 --------------
+
+If using python 3.11 or more, you need to enter your virtual environment first
+
+> source env/bin/activate
 
 ### For HTML
 > make html
