@@ -1058,7 +1058,7 @@ OPAC. If you have the
 
 |opachomeloginform|
 
-When the patron clicks the 'Register here' link they will be brought to a
+When the patron clicks the 'Create an account' link they will be brought to a
 registration page. The options on the registration page can be controlled
 by editing the
 :ref:`PatronSelfRegistrationBorrowerMandatoryField <PatronSelfRegistrationBorrowerMandatoryField-label>`
@@ -1140,10 +1140,10 @@ If you have the :ref:`OpacResetPassword <OpacResetPassword-label>` system prefer
 patrons can reset their password by clicking the 'Forgot your password?'
 link found under the login box.
 
-|forgotpwlink|
+|opachomeloginform|
 
 Once clicked, they will be presented with a form asking for their
-username and their email address.
+login or their email address.
 
 |passwordrecover|
 

@@ -2613,7 +2613,7 @@
         :alt: Screenshot of the holds history table in the patron's account on the OPAC.
 
 .. |opachomeloginform| image:: images/opac/opachomeloginform.png
-        :alt: "Log in to your account" section on the OPAC homepage. Underneath the Log in button is the mention: "Don't have an account? Register here."
+        :alt: 'Log in to your account' section on the OPAC homepage, showing input fields for Card number and Password. Underneath the 'Log in' button are two hyperlinks: 'Forgot your password?' and 'Create an account'.
 
 .. |opacinfo| image:: images/opac/opacinfo.png
         :alt: Pop-up with the content of OpacLibraryInfo HTML customization for Centerville
@@ -2673,7 +2673,7 @@
         :alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
 
 .. |passwordrecover| image:: images/opac/passwordrecover.png
-        :alt: The password recovery form
+        :alt: Forgotten password recovery form, showing the explanation: 'To reset your password, enter your login or your email address.' Underneath are two input fields entitled Card number and Email, and a 'Submit' button.
 
 .. |passwordreset| image:: images/opac/passwordreset.png
         :alt: The reset password form
