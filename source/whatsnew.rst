@@ -62,7 +62,16 @@ change their password when they log into the OPAC for the first time.
 The setting can also be set at the
 :ref:`patron category <adding-a-patron-category-label>` level.
 
-.. OPACLoginLabelTextContent
+**OPACLoginLabelTextContent**
+
+This relates to an accessibility improvement. The 'Login' label on the OPAC login
+form failed compliance with the WCAG 2.1 AA standard because it was not clear
+what type of information was expected in the input field. To solve this issue,
+'Login' has been renamed 'Card number' as the default label.
+
+The :ref:`OPACLoginLabelTextContent <opacloginlabeltextcontent-label>` system
+preference gives you additional options for renaming the former Login label:
+'Card number or username'; 'Username'.
 
 .. OpacMetaRobots
 

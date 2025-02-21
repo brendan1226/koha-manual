@@ -808,6 +808,37 @@ Description:
 -  Defines where the shelving location should be displayed, under the
    home library, the holding library, or both, or in a separate column.
 
+.. _opacloginlabeltextcontent-label:
+
+OPACLoginLabelTextContent
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: Use \_\_\_ as the label of the userid input field on the OPAC login form.
+
+Values:
+
+-  card number
+
+-  card number or username
+
+-  username
+
+Default: card number
+
+Description:
+
+-  This system preference lets you choose the label of the first input field of
+   the OPAC login form.
+
+   |opachomeloginform|
+
+-  It is useful for libraries that do not use the term 'card number' for their
+   patrons' library ID.
+
 .. _opacmaintenance-label:
 
 OpacMaintenance
