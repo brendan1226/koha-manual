@@ -61,6 +61,11 @@ change their password when they log into the OPAC for the first time.
 The setting can also be set at the
 :ref:`patron category <adding-a-patron-category-label>` level.
 
+**OPACShowLibraries**
+
+The :ref:`OPACShowLibraries <opacshowlibraries-label>` system preference lets
+you decide whether to display the 'Libraries' link underneath the search bar of the OPAC.
+
 **SuggestionsLog**
 
 Set the new :ref:`SuggestionsLog <suggestionslog-label>` system preference to 'Log'

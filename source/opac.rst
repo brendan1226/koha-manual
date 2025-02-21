@@ -1976,16 +1976,20 @@ the ordered record in the OPAC.
 Libraries
 -------------------------------------------------------------------------------
 
-The 'Libraries' page shows the contact information (address lines, city, state,
-zip/postal code, country, phone number, fax number, website) for
-:ref:`libraries <libraries-label>` in the system that are set as 'Public'.
+If you have the :ref:`OPACShowLibraries <opacshowlibraries-label>` system preference
+set to 'Show' and at least one of your :ref:`libraries <libraries-label>` is
+'Public', a link to the Libraries page will be displayed below the search bar.
+
+The Libraries page shows a list of all :ref:`libraries <libraries-label>` set as
+'Public', with their contact information (address lines, city, state,
+zip/postal code, country, phone number, fax number, website).
 
 |librariespage|
 
-The library name is a link to a specific page for this library. This second
+The library name itself is a link to a specific page for that library. This second
 page also includes
 :ref:`'OpacLibraryInfo' HTML customizations <html-customizations-label>` for
-this library.
+that library.
 
 |librarypage|
 
