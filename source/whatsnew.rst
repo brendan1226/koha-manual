@@ -54,17 +54,26 @@ New system preferences
 
 **ForcePasswordResetWhenSetByStaff**
 
-This new system preference can be used to force patrons whose accounts were
+The :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
+system preference can be used to force patrons whose accounts were
 manually created by staff patrons (as opposed to self-registered patrons) to
 change their password when they log into the OPAC for the first time.
 
 The setting can also be set at the
 :ref:`patron category <adding-a-patron-category-label>` level.
 
+.. OPACLoginLabelTextContent
+
+.. OpacMetaRobots
+
+.. OPACOverDrive
+
 **OPACShowLibraries**
 
 The :ref:`OPACShowLibraries <opacshowlibraries-label>` system preference lets
 you decide whether to display the 'Libraries' link underneath the search bar of the OPAC.
+
+.. OPACVirtualCard, OPACVirtualCardBarcode
 
 **SuggestionsLog**
 
