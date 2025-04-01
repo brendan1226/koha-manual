@@ -1,6 +1,14 @@
 GNU General Public License version 3
 ====================================
 
+.. Note::
+
+   Please note: Only the original English text of the GNU GPL, as
+   published by the Free Software Foundation, legally defines the
+   distribution terms for the Koha manual. Any translation is
+   provided solely for ease of understanding and has no legal
+   validity.
+
 Version 3, 29 June 2007
 
 Copyright © 2007 Free Software Foundation, Inc. http://fsf.org/
