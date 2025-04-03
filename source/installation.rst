@@ -191,7 +191,7 @@ MARC21 setup
 
 9. **Patron attributes:** This does not install any data, and it needs to be removed.
 
-10. **Sample frequencies for subscriptions:** For items that arrive on a regular and predictable basis (e.g. monthly magazines), installing sample frequencies is useful because you can simply select a pre-installed sample frequency when you create the item.
+10. **Sample frequencies for subscriptions:** For items that arrive on a regular and predictable basis (e.g. monthly magazines), installing sample frequencies is useful because you can simply select a preinstalled sample frequency when you create the item.
 
 11. **Sample notices:** This inserts sample notices into the database, meaning all you have to do is customize these sample notices before you use them. Creating these by hand can be very time consuming and error prone.
 
@@ -380,7 +380,7 @@ You will need to input/select:
 5. *Library* dropdown box: If a library has been created using this onboarding tool, it will be the only option. Otherwise select a random library from the sample libraries installed by the web installer.
 6. *Patron category* dropdown box: If a patron category was created using this onboarding tool, it will be the only option. Otherwise select the *Staff* patron category.
 7. **Superlibrarian permission:** This non-editable setting allows access to all librarian and web based Koha administration tasks in the staff interface. This user is the most powerful user in any Koha, so protect the credentials well.
-8. **Username:** The username to log into the staff interface and OPAC (Online Patron Access Catalogue) with.
+8. **Username:** The username to log into the staff interface and OPAC (Online Patron Access Catalog) with.
 9. **Password:** A password consisting of letters, numbers, and spaces only which is greater than 8 characters.
 10. **Confirm password:** Repeat the above password again
 11. Click the *Submit* button to create the patron account
@@ -428,7 +428,7 @@ ______________________________
 
 This screen will always be displayed no matter what sample data you installed with the web installer.
 
-Here you are creating a rule which applies the pre-defined organizational decisions of your library as to what restrictions you place on patrons borrowing items.
+Here you are creating a rule which applies the predefined organizational decisions of your library as to what restrictions you place on patrons borrowing items.
 
    |image1161|
 

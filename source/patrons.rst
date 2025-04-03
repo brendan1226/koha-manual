@@ -187,7 +187,7 @@ Once there you can add a new patron.
       Use this for system patrons such as
       :ref:`statistical patrons <add-a-statistical-patron-label>`,
       :ref:`SIP2 patrons <sip2-label>`, the
-      :ref:`self checkout user <self-checkout-label>`, or superadmins.
+      :ref:`self checkout user <self-checkout-label>`, or superlibrarians.
 
       .. Admonition:: Version
 
@@ -990,7 +990,7 @@ Requires that the staff member also have
 
 .. _permission-catalogue-label:
 
-Staff access, allows viewing the catalogue in staff interface (catalogue)
+Staff access, allows viewing the catalog in staff interface (catalogue)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. Important::
@@ -1000,7 +1000,7 @@ Staff access, allows viewing the catalogue in staff interface (catalogue)
 
 This permission allows access to the staff interface, with the possibility of
 
--  searching the catalogue (:ref:`simple search <basic-searching-label>`,
+-  searching the catalog (:ref:`simple search <basic-searching-label>`,
    :ref:`advanced search <advanced-searching-label>` and
    :ref:`item search <item-searching-label>`)
 

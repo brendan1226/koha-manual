@@ -131,7 +131,7 @@ This new feature allows libraries to define
 :ref:`record sources <record-sources-label>`, with the option to 'lock' the
 records from specific sources to prevent them from being edited in Koha.
 
-This is particularly useful in instances where records are catalogued in another
+This is particularly useful in instances where records are cataloged in another
 system and pushed to Koha. Sometimes, in those cases, it's best to edit the
 records in the source system rather than in Koha.
 

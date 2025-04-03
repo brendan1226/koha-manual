@@ -401,7 +401,7 @@ Description:
 
 .. Warning::
 
-   Since this occurs whenever a title is catalogued or edited, and the whole
+   Since this occurs whenever a title is cataloged or edited, and the whole
    record is saved in the action\_logs table, it can be very resource intensive,
    thus slowing down your system or taking a lot of space.
 

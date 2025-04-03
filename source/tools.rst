@@ -3844,7 +3844,7 @@ Now the page has been created, there are a number of ways to make the page acces
 
 |pageexample|
 
-One option is to use an HTML customisation to add the link to the page to a section of the OPAC. The page can be added as 
+One option is to use an HTML customization to add the link to the page to a section of the OPAC. The page can be added as 
 a navigation link (in OpacNav, OpacNavBottom, or OpacNavRight). Depending on the page, it may be more suitable in the header 
 (opacheader), footer (opaccredits), or main section of the homepage (OpacMainUserBlock).
 
@@ -3871,17 +3871,17 @@ frequently asked questions pages for the library, and enquiry forms.
 
 |pageexample-form|
 
-Another way to make custom Koha page content accessible for users, would be to catalogue those pages so 
+Another way to make custom Koha page content accessible for users, would be to catalog those pages so 
 they pop in in Koha search results, for example library tutorials that patrons may be looking for.
 
 |pageexample-record|
 
-Once the page has been created, it can be catalogued in the URI field of a record (856$u). Alternatively, it could 
-be catalogued in the URI field of an item attached to a record (952$u). Both of these fields get converted into hyperlinks
-by Koha. If catalogued in a record or item, it would then be indexed and become searchable.
+Once the page has been created, it can be cataloged in the URI field of a record (856$u). Alternatively, it could 
+be cataloged in the URI field of an item attached to a record (952$u). Both of these fields get converted into hyperlinks
+by Koha. If cataloged in a record or item, it would then be indexed and become searchable.
 
-Once catalogued, these pages could be used in other ways that are typically reserved for books and other records. The records 
-representing pages can be added to lists, or stored in virtual collections or locations that make them easier to find in the catalogue. 
+Once cataloged, these pages could be used in other ways that are typically reserved for books and other records. The records 
+representing pages can be added to lists, or stored in virtual collections or locations that make them easier to find in the catalog. 
 They could even be captured and displayed in carousels!
 
 

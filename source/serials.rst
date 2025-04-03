@@ -573,7 +573,7 @@ pattern information.
    hand, the date from which the prediction pattern will start
 
 -  Frequency: choose the frequency of your serial. There are several
-   pre-defined options all of which are visible alongside your own custom
+   predefined options all of which are visible alongside your own custom
    frequencies in ':ref:`manage frequencies <manage-serial-frequencies-label>`'.
    If the frequency you are looking for is not there, you can
    :ref:`add a custom frequency<adding-serial-frequency-label>`.

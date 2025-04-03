@@ -270,7 +270,7 @@ Values:
 Babeltheque\_url\_js
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ Defined the url for the Babelthèque javascript file (eg.
+Asks: \_\_\_ Defined the url for the Babelthèque javascript file (for example 
 http://www.babeltheque.com/bw\_XX.js)
 
 .. _babeltheque-url-update-label:
@@ -511,7 +511,7 @@ HTML5MediaEnabled
 
 Default: not at all
 
-Asks: Show a tab with a HTML5 media player for files catalogued in field
+Asks: Show a tab with a HTML5 media player for files cataloged in field
 856 \_\_\_
 
 Values:
@@ -1552,13 +1552,13 @@ Description:
 TagsExternalDictionary
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Allow tags in the dictionary of the ispell executable \_\_\_ on
+Asks: Allow tags in the dictionary of the Ispell executable \_\_\_ on
 the server to be approved without moderation.
 
 Description:
 
 -  The dictionary includes a list of accepted and rejected tags. The
-   accepted list includes all the tags that have been pre-allowed. The
+   accepted list includes all the tags that have been preallowed. The
    rejected list includes tags that are not allowed. This preference
    identifies the "accepted" dictionary used. Ispell is an open source
    dictionary which can be used as a list of accepted terms. Since the
@@ -1566,7 +1566,7 @@ Description:
    policy may dictate that modifications are made to the Ispell
    dictionary if this preference is use. For more information about
    Ispell http://www.gnu.org/software/ispell/ispell.html. Enter the path
-   on your server to a local ispell executable, used to set
+   on your server to a local Ispell executable, used to set
    $Lingua::Ispell::path.
 
 .. _tagsinputondetail-label:

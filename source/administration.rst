@@ -706,7 +706,7 @@ control the values that can be entered into MARC fields by catalogers.
 Existing authorized values categories
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Koha installs with pre-defined authorized values categories that your library 
+Koha installs with predefined authorized values categories that your library 
 is likely to use or that are used by the system.
 
 .. _arcancellation-av-category-label:
@@ -716,7 +716,7 @@ AR\_CANCELLATION
 
 This category contains reasons why an
 :ref:`article request <article-requests-circulation-label>` might have been
-cancelled.
+canceled.
 
 If you chose to install the default values for this category, you will have
 
@@ -1185,8 +1185,8 @@ These values are used as general holdings type of unit designator.
 HOLD\_CANCELLATION
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-These values are used when :ref:`cancelling holds <managing-holds-label>` as
-reasons why the hold has been cancelled.
+These values are used when :ref:`canceling holds <managing-holds-label>` as
+reasons why the hold has been canceled.
 
 If you chose to install the default values for this category, you will have
 
@@ -1437,7 +1437,7 @@ This list is based on the Library of Congress'
 
 It can be linked to a subfield in a
 :ref:`MARC bibliographic framework <marc-bibliographic-frameworks-label>` in
-order to create a dropdown menu for cataloguers to choose from instead of
+order to create a dropdown menu for catalogers to choose from instead of
 typing the relator code. In MARC21, relator codes are usually in subfield $4.
 
 .. _reportgroup-av-category-label:
@@ -3933,7 +3933,7 @@ of them default or remove the default status, and archive or restore an
 archived register.
 
 The default status is only useful in libraries that have more than one register 
-per branch. The default register will be pre-selected when :ref:`entering a 
+per branch. The default register will be preselected when :ref:`entering a 
 payment <pay-and-writeoff-fines-label>`. If there is only one cash register per 
 branch, the branch's cash register will be selected when paying.
 
@@ -4142,7 +4142,7 @@ To the right of each job, there are action buttons.
 
       -  New: the job has been queued
 
-      -  Cancelled: the job was cancelled by a user
+      -  Cancelled: the job was canceled by a user
 
       -  Finished: the job was successfully carried out
 
@@ -4197,7 +4197,7 @@ To the right of each job, there are action buttons.
          bibliographic or authority records to be imported in the catalog.
 
       -  Revert import MARC records: imported bibliographic or authority records
-         to be unimported.
+         to be reverted.
 
    -  Queued: date and time when the job was queued
 
@@ -4364,7 +4364,7 @@ The next screen shows details of the tag.
    'Important' flag will display as a prompt.
 
 -  Indicator default values: add default values for indicators here so that they
-   will be pre-filled to save time when cataloging, but can still be edited if
+   will be prefilled to save time when cataloging, but can still be edited if
    required.
 
 -  Authorized value: define an :ref:`authorized value <authorized-values-label>`
@@ -4539,7 +4539,7 @@ constraints and Other options.
       :ref:`Authority types <authority-types-label>` section.
 
    -  Plugin: means the value is calculated or managed by a
-      :ref:`cataloguing plugin <valuebuilder-label>`. Cataloguing plugins, or
+      :ref:`cataloging plugin <valuebuilder-label>`. Cataloging plugins, or
       value builders, can do almost anything.
 
       -  Examples:
@@ -4854,7 +4854,7 @@ For example, a Dewey call number such as '636.8/07 SHAW' will become
 The sorted call number is saved in the items.cn\_sort or biblioitems.cn\_sort 
 fields in the database
 
-Values that are pre-configured in Koha are:
+Values that are preconfigured in Koha are:
 
 -  Dewey
 
@@ -4946,7 +4946,7 @@ For example, a Dewey call number such as '636.8/07 SHAW' will become
 
 once printed on a spine label.
 
-Values that are pre-configured in Koha are:
+Values that are preconfigured in Koha are:
 
 -  Dewey
 
@@ -5245,7 +5245,7 @@ Record sources
 Record sources are used to indicate where records come from and optionally
 prevent records from specific sources to be edited in Koha.
 
-This is particularly useful in instances where records are catalogued in another
+This is particularly useful in instances where records are cataloged in another
 system and pushed to Koha. Sometimes, in those cases, it's best to edit the
 records in the source system rather than in Koha.
 
@@ -5914,7 +5914,7 @@ the right.
 
 .. Note::
 
-   Search filters can be used as pre-defined search URLs that you can use on
+   Search filters can be used as predefined search URLs that you can use on
    your website or in :ref:`HTML customizations <html-customizations-label>`.
 
    Search filters are available through relatively short links.
@@ -5968,7 +5968,7 @@ The table shows:
 -  Name: the name of the search field, as defined in the mappings file.
 
 -  Aliases: some fields have aliases, for example, "author" can also be "au".
-   These are hardcoded and cannot be changed.
+   These are hard-coded and cannot be changed.
 
 -  Label: some fields have labels that are different from their name. These are
    used as the facet header when the field is used as a facet.
@@ -6181,7 +6181,7 @@ in the OPAC and staff interface.
 
 -  Authorized value category: for some facets, it is possible to define an
    authorized value category that will manage the text displayed for the facet
-   items. Some facets have hardcoded authorized value categories, such as LOC
+   items. Some facets have hard-coded authorized value categories, such as LOC
    for location and CCODE for collections.
 
    .. Admonition:: Version
@@ -7106,7 +7106,7 @@ On the left are filters that can be used to limit what is shown in the table.
 
 |planningfilters|
 
--  Select planning type: choose to plan by months, libraries, itemtypes, or any
+-  Select planning type: choose to plan by months, libraries, item types, or any
    authorized value category used as statistic 1 or 2 in the funds.
 
 -  Show my funds only: this will filter out funds of which you are not the owner.

@@ -600,7 +600,7 @@ When you land on the page, the "Author" search type and "Fuzzy" search mode are 
 |browsesearchpage|
 
 When you click the search button, you will see a list of results that begin with the text you entered in the search box.
-Clicking on a result opens a section listing the catalogue records that match this search result.
+Clicking on a result opens a section listing the catalog records that match this search result.
 From there, it is possible to click through to the full record.
 
 |browsesearchresults|
@@ -819,7 +819,7 @@ actions on selected records.
       order for that button to appear.
 
 -  Z39.50/SRU search: opens the Z39.50/SRU search popup window with the fields
-   pre-filled with the search terms.
+   prefilled with the search terms.
 
 -  Edit: batch edit, batch delete or merge selected records.
 
@@ -1022,7 +1022,7 @@ overview to the documentation describes Zebra as:
 
     "...Zebra is a high-performance, general-purpose structured text
     indexing and retrieval engine. It reads records in a variety of
-    input formats (eg. email, XML, MARC) and provides access to them
+    input formats (for example email, XML, MARC) and provides access to them
     through a powerful combination of Boolean search expressions and
     relevance-ranked free-text queries.
 

@@ -884,7 +884,7 @@ OpacMaintenanceNotice
 
 Asks: Show the following HTML when OpacMaintenance is enabled
 
-Descritpion:
+Description:
 
 -  This system preference will allow you to set the text the OPAC displays when
    the :ref:`OpacMaintenance <OpacMaintenance-label>` preference is set to
@@ -3442,7 +3442,7 @@ Values:
 
 Description:
 
--  These system preferences allow libraries to receive notifications when patrons self-register. The notice text can be customised in the :ref:`Notices and slips <notices-and-slips-label>` tool; the letter code is OPAC_REG.
+-  These system preferences allow libraries to receive notifications when patrons self-register. The notice text can be customized in the :ref:`Notices and slips <notices-and-slips-label>` tool; the letter code is OPAC_REG.
 -  If the value of EmailPatronRegistrations is set to 'none', no notifications will be sent.
 -  If the value of EmailPatronRegistrations is set to 'email address of library', notifications will be sent to the registration library using the email address entered in the :ref:`Libraries settings <libraries-label>`.
 -  If the value is set to 'EmailAddressForPatronRegistrations', notifications will be sent to the email address in the input field.

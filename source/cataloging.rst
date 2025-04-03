@@ -569,10 +569,10 @@ Staging records for import
 
    |stagemarc-pt2|
 
-   -  Pre-fill values with profile: if you already have staging profiles set up, 
+   -  Prefill values with profile: if you already have staging profiles set up, 
       you can choose the appropriate profile from the dropdown list
 
-      -  Profiles are used to pre-fill the rest of the staging settings form.
+      -  Profiles are used to prefill the rest of the staging settings form.
 
       -  You can create a profile by choosing the various settings in the 
          sections below and enter a profile name at the end of the form. 
@@ -1987,7 +1987,7 @@ The item edit form will appear:
 |additem|
 
 If you already have :ref:`item templates <item-templates-label>`, you can choose 
-the template to apply and click 'Apply template'. This will pre-fill the item 
+the template to apply and click 'Apply template'. This will prefill the item 
 form with the template values.
 
 At the very least, if you plan on circulating the item, the following
@@ -2554,7 +2554,7 @@ The image will display in a Cover image column in the holdings display.
 
 |itemcoverimagedisplay|
 
-To delete an image, click on the image in the holdings display. You will see a greyed out copy of the 
+To delete an image, click on the image in the holdings display. You will see a grayed out copy of the 
 image with the option to delete.
 
 |itemcoverimagedelete|

@@ -1867,7 +1867,7 @@ Description:
    created by staff members (as opposed to self-registered patrons) to change
    their password when they first log into the OPAC.
 
--  This setting can be overidden at the
+-  This setting can be overridden at the
    :ref:`patron category <adding-a-patron-category-label>` level.
 
 .. Important::

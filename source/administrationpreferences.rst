@@ -464,7 +464,7 @@ Description:
    appear in the staff interface.
 
 -  The :ref:`OpacNoItemTypeImages <OpacNoItemTypeImages-label>` system preference is used to show or hide the 
-   itemtype images in the OPAC.
+   item type images in the OPAC.
 
 .. _replytodefault-label:
 

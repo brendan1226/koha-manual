@@ -671,7 +671,7 @@ of the cart are several buttons.
 
    |cartmoredetails|
 
-   When clicked, tThe 'More details' button will become 'Brief display'.
+   When clicked, the 'More details' button will become 'Brief display'.
    Clicking this will return to the default display in table form of the title,
    author, copyright date and item location and status.
 
@@ -693,7 +693,7 @@ of the cart are several buttons.
       The message sent when emailing the cart is CART, which can be customized
       in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
--  Download: you can download the contents of the cart in several pre-defined
+-  Download: you can download the contents of the cart in several predefined
    formats or using a :ref:`CSV profile <csv-profiles-label>` that you defined
    in the tools module.
 
@@ -940,7 +940,7 @@ see that there are no comments on the item.
 |image993|
 
 Once the comment is approved the patron will see the number of comments
-on the 'Comments' tab and their comment labeled amongst the other
+on the 'Comments' tab and their comment labeled among the other
 comments. If the :ref:`ShowReviewerPhoto <ShowReviewerPhoto-label>` system preference is set to 'Show',
 the patron's photo pulled from the `Libravatar <https://www.libravatar.org>`_
 library will be displayed next to their comment.
@@ -1893,7 +1893,7 @@ patron will be able to schedule their own curbside pickup appointment.
       appointments for that time. If the maximum number of appointments has been
       reached, based on the 'Maximum patrons per interval' setting in the
       :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`,
-      the time slot will be greyed out and the patron will not be able to select
+      the time slot will be grayed out and the patron will not be able to select
       it.
 
 -  The patron can optionally add a note about their pickup

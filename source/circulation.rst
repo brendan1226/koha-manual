@@ -1162,7 +1162,7 @@ Creating bundles
 ~~~~~~~~~~~~~~~~
 
 The bundle functionality will only be displayed if you create a
-catalogue record with the Leader, (000 MARC tag) position 7 set to ‘c’
+catalog record with the Leader, (000 MARC tag) position 7 set to ‘c’
 for Collection.
 
 |leader|
@@ -1174,11 +1174,11 @@ for Collection.
    regularly. You can also add any custom fields to the template that might
    be unique to bundles such as size or weight.
 
-Your catalogue record will contain information to identify the content 
+Your catalog record will contain information to identify the content 
 of the bundle. 
 
 For example, if the bundle is a box of resources for school children on 
-the topic of oceans, the catalogue record might look something like the 
+the topic of oceans, the catalog record might look something like the 
 one shown below.
 
 |bundlerecord|
@@ -1188,7 +1188,7 @@ want a specific item type for bundles so that you can identify them
 easily and create circulation rules for them. In this case the bundle
 has the item type COLLECTION.
 
-An item record attached to this type of catalogue record can be
+An item record attached to this type of catalog record can be
 converted into a bundle via the Manage bundle button on the far
 right-hand side of the holdings table for each item as shown below.
 
@@ -1216,7 +1216,7 @@ if required.
 .. Warning::
 
    Items added to bundles are still attached to their permanent
-   catalogue record, however, they cannot be checked out individually. When
+   catalog record, however, they cannot be checked out individually. When
    added to a bundle an item’s
    :ref:`Not for Loan status<9527-notforloan-status-label>` is updated and can
    be viewed in the holdings table of the permanent record along with a link
@@ -1293,8 +1293,7 @@ You can see the checkout from the patron’s list of checkouts.
 |checkedoutbundle|
 
 You can also see that the bundle is checked out from the status column
-of the Holdings table of the catalogue record.from the catalogue record
-display.
+of the Holdings table of the catalog record.
 
 |checkedoutbundle-record|
 
@@ -1996,7 +1995,7 @@ To place a booking, click the 'Place booking' button. This opens the booking mod
       patron category and library set out in the
       :ref:`circulation rules <circulation-and-fines-rules-label>`. Once the
       booking start date is chosen, any dates beyond the maximum loan period are
-      greyed out and cannot be selected.
+      grayed out and cannot be selected.
       
       .. Note::
          
@@ -2769,9 +2768,9 @@ library' on the main circulation page.
    Only staff with the
    :ref:`loggedinlibrary permission <permission-loggedinlibrary-label>` (or
    the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
-   will be able to change the ibrary they are logged in at.
+   will be able to change the library they are logged in at.
 
-This will bring you to a page where you can choose at which library you are.
+This will bring you to a page where you can choose which library you are logged in to.
 
 |setlibrary|
 

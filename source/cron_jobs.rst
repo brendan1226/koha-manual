@@ -142,7 +142,7 @@ Description:
    allows borrowers to place on-shelf holds. This script decides which
    library should be responsible for fulfilling a given hold request.
 
-   It's behavior is controlled by the system preferences
+   Its behavior is controlled by the system preferences
    :ref:`StaticHoldsQueueWeight <holds-queue-system-preferences-label>` and
    :ref:`RandomizeHoldsQueueWeight <holds-queue-system-preferences-label>`.
 
@@ -1651,7 +1651,7 @@ Frequency: nightly
 
           -  Spaces, if necessary, must be escaped by a backslash. 
 
-          -  Qoutes or double qoutes must be escaped by a backslash.
+          -  Quotes or double quotes must be escaped by a backslash.
 
           -  For example:
 

@@ -36,21 +36,6 @@ Default: blank
 Asks: Did you mean? configuration for the OPAC. Do not change, as this is
 controlled by /cgi-bin/koha/admin/didyoumean.pl.
 
-.. _printcirculationships-label:
-
-printcirculationships
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Default: ON
-
-Asks: If ON, enable printing circulation receipts
-
-Values:
-
--  ON
-
--  OFF
-
 .. _usagestatsid-label:
 
 UsageStatsID
@@ -88,6 +73,6 @@ Version
 Default: automatically generated
 
 Asks: The Koha database version. WARNING: Do not change this value
-manually. It is maintained by the webinstaller
+manually. It is maintained by the webinstaller.
 
 

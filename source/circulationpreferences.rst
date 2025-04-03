@@ -561,7 +561,7 @@ Description:
 TrapHoldsOnOrder
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ items that are not for loan but holdable (notforlan < 0) to fill 
+Asks: \_\_\_ items that are not for loan but holdable (notforloan < 0) to fill 
 holds.
 
 Default: Trap

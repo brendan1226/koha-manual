@@ -1309,7 +1309,7 @@ From the basket, you can edit or remove the items that you have added.
 .. Note::
 
    If the order was created from a suggestion, the status of the suggestion
-   will be reset from 'Ordered' back to 'Accepted' if the order is cancelled.
+   will be reset from 'Ordered' back to 'Accepted' if the order is canceled.
 
 On the summary page, you also have the several option through the buttons
 at the top of the basket header.
@@ -1738,7 +1738,7 @@ basket.
 
 .. _cancelling-an-order-label:
 
-Cancelling orders
+Canceling orders
 -------------------------------------------------------------------------------
 
 .. Note::
@@ -1766,7 +1766,7 @@ This will prompt you to enter your reason and confirm cancellation.
    If there aren't any authorized values in that category, it will be a free 
    text field instead of a drop-down menu.
 
-You will also see that the item is cancelled if you view the basket.
+You will also see that the item is canceled if you view the basket.
 
 |cancelledorders|
 

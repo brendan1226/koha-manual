@@ -1207,7 +1207,7 @@ report output, you will have the option to toggle by year if you have selected
 data for more than one year.
 
 When set to No, you will have one column for every month selected. Obviously,
-if you have many months selected you may be required to use your scrollbar to
+if you have many months selected you may be required to use your scroll bar to
 navigate the results on the page.
 
 You can save your report by entering a name and selecting 'Save report'.

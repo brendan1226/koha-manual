@@ -346,7 +346,7 @@ Description:
 
 -  If set to "require", it will block
    :ref:`AutoCreateAuthorities <AutoCreateAuthorities-label>`. Authorities will
-   have to be catalogued manually (or imported).
+   have to be cataloged manually (or imported).
 
 .. _unimarcauthorityfield100-label:
 
