@@ -795,6 +795,14 @@ To add a new notice or slip
          slips or notice you can enter data in the Other name or
          Initials field for each patron and use that value instead.
 
+   -  View default: the 'view default' button allows you to display the default
+      sample notice in a popup modal and even reset the notice to that default.
+      This is available for the notices and slips that come with Koha.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 24.11.
+
 -  The system preference :ref:`TranslateNotices <translatenotices-label>` will
    add tabs for each installed language to the notices editor. The notice
    defined in the 'Default' tab will be used if there is no preferred language set
