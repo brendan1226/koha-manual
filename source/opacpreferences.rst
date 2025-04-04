@@ -4163,6 +4163,72 @@ Description:
    The :ref:`opacuserlogin <opacuserlogin-label>` system preference needs to be
    set to 'Allow'.
 
+.. _opacvirtualcard-label:
+
+OPACVirtualCard and OPACVirtualCardBarcode
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ patrons to access the 'My virtual card' tab on their account page
+on the OPAC. If set to allow, show a \_\_\_ barcode in the patron's virtual card.
+
+OPACVirtualCard values:
+
+-  Don't allow
+
+-  Allow
+
+OPACVirtualCard default: Allow
+
+OPACVirtualCardBarcode values:
+
+-  CODE128
+
+-  CODE39
+
+-  COOP 2 of 5
+
+-  EAN-13
+
+-  EAN-8
+
+-  IATA 2 of 5
+
+-  Industrial 2 of 5
+
+-  ITF-14
+
+-  Matrix 2 of 5
+
+-  QR code
+
+-  UPC-A
+
+-  UPC-E
+
+OPACVirtualCardBarcode default: CODE39
+
+Description:
+
+-  These two system preferences enable an electronic version of the patron's
+   library card barcode, which they can access when logged in to the OPAC.
+
+-  This is helpful for patrons who need to scan their library card to use
+   services but do not carry their physical card with them: they can now access
+   their barcode by logging to their account on the OPAC from their mobile device.
+   It will also be useful for library teams that do not issue physical cards to
+   their patrons.
+
+-  The OPACVirtualCard preference is the master switch for the feature, while
+   OPACVirtualCardBarcode allows you to set the barcode format your library
+   devices can read.
+
+-  The barcode is generated from the patron's cardnumber field and displayed in
+   the OPAC in the 'My virtual card' tab.
+
 .. _suggestion-label:
 
 suggestion
