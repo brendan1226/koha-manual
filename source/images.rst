@@ -2669,6 +2669,9 @@
 .. |OPACUserSummary| image:: images/opac/OPACUserSummary.png
         :alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
 
+.. |opacvirtualcard| image:: images/opac/opacvirtualcard.png
+        :alt: The 'My virtual card' tab of the patron's OPAC account, showing a large barcode above the text 'Library: Riverside'.
+
 .. |passwordrecover| image:: images/opac/passwordrecover.png
         :alt: Forgotten password recovery form, showing the explanation: 'To reset your password, enter your login or your email address.' Underneath are two input fields entitled Card number and Email, and a 'Submit' button.
 
