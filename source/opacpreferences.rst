@@ -888,7 +888,7 @@ Description:
 
 -  This system preference will allow you to set the text the OPAC displays when
    the :ref:`OpacMaintenance <OpacMaintenance-label>` preference is set to
-   'Show.^
+   'Show.
 
 .. _opacmaxitemstodisplay-label:
 
@@ -3562,7 +3562,7 @@ Description:
     librarian. For this reason it is recommended that you set up a
     provisional :ref:`patron category <patron-categories-label>` with no :ref:`circulation
     rights <circulation-and-fines-rules-label>`. That way patrons will have to come in to
-    the library to verify their identity before given circulation rights
+    the library to verify their identity before being given circulation rights
     at the library. Once the patron confirms their identity the library
     staff can change the category to one with permissions to check items
     out and place holds.
