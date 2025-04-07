@@ -888,7 +888,7 @@ Description:
 
 -  This system preference will allow you to set the text the OPAC displays when
    the :ref:`OpacMaintenance <OpacMaintenance-label>` preference is set to
-   'Show.
+   'Show'.
 
 .. _opacmaxitemstodisplay-label:
 
