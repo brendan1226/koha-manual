@@ -47,6 +47,17 @@ checkouts are blocked. These limits can now be overridden at the
 :ref:`patron category <adding-a-patron-category-label>` level, enabling
 different thresholds for different patron categories.
 
+.. _whats-new-24-11-view-default-notice-label:
+
+View default notice
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When :ref:`editing notices and slips <adding-notices-and-slips-label>`, there
+is a new option to view the default notice and reset the notice to that default,
+if needed.
+
+This is available for the notices and slips that come with Koha.
+
 .. _whats-new-24-11-new-system-preferences-label:
 
 New system preferences
