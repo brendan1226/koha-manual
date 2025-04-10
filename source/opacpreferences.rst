@@ -3153,8 +3153,7 @@ Description:
 .. Important::
 
    This system preference requires the
-   :ref:`misc/cronjobs/cleanup\_database.pl cronjob <cron-clean-up-database-label>`
-   cronjob.
+   :ref:`misc/cronjobs/cleanup\_database.pl cronjob <cron-clean-up-database-label>`.
 
 .. Warning::
 
