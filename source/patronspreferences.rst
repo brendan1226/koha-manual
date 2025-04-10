@@ -14,7 +14,7 @@ General
 
 .. _allowpatrontocontrolautorenewal-label:
 
-AllowPatronToControlAutoRenewalDefaultPatronSearchMethod
+AllowPatronToControlAutoRenewal
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks : \_\_\_ to allow/disallow auto-renewal for account. If allowed a patron 
@@ -1103,7 +1103,7 @@ Description:
    preference, so make sure a Perl module is available before
    choosing an SMS service.
 
--   Once a driver is entered in the preference an option will appear in
+-  Once a driver is entered in the preference an option will appear in
    the staff client and the OPAC on the patron messaging form to choose
    to receive messages as SMS
 
