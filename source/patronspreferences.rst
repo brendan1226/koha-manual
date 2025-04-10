@@ -14,7 +14,7 @@ General
 
 .. _allowpatrontocontrolautorenewal-label:
 
-AllowPatronToControlAutoRenewal
+AllowPatronToControlAutoRenewalDefaultPatronSearchMethod
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks : \_\_\_ to allow/disallow auto-renewal for account. If allowed a patron 
@@ -668,14 +668,18 @@ Values:
 
 -  current membership expiry date.
 
+-  the latter of the current and expiry date.
+
 Description:
 
--  This preference controls what the patron's new expiration date will
+-  This system preference controls what the patron's new expiration date will
    be when you :ref:`renew their card <renew-patron-account-label>`. Using 
    the 'current date' will add the subscription period to today's date when 
    calculating the new expiration date. Using 'current membership expiry date' 
    will add the subscription period to the old expiration date for the patron 
-   when renewing their account.
+   when renewing their account. Using 'the latter of the current and expiry date'
+   will add the subscription period to the latter date between these two dates
+   when calculating the new expiration date.
 
 .. _membershipexpirydaysnotice-label:
 
@@ -743,7 +747,7 @@ Description:
 -  This system preference determines if library users are sent a welcome email 
 
 -  The notice used is the WELCOME, it can be edited in the 
-   :ref:`notices and slips<notices-and-slips-label>`
+   :ref:`notices and slips tool<notices-and-slips-label>`
 
 -  The welcome notice is sent to the email address specified in the
    :ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference.
@@ -830,7 +834,7 @@ Description:
    Otherwise, the system will use the email address you specify.
 
 -  This is used for all email notices, including
-   :ref:`welcome messages <autoemailnewuser-label>`),
+   :ref:`welcome messages <autoemailnewuser-label>`,
    :ref:`overdue notices <overdue-notice/status-triggers-label>`, and
    :ref:`advance notices <enhancedmessagingpreferences-label>`, among others.
 
@@ -913,7 +917,7 @@ Description:
       patron has just checked out and/or renewed, this is an electronic
       form of the checkout receipt
 
-   -  Item due: A notice on the day and item is due back at the library
+   -  Item due: A notice on the day an item is due back at the library
 
    -  Hold filled: A notice when you have confirmed the hold is waiting
       for the patron
@@ -1096,10 +1100,10 @@ Description:
 .. Important::
 
    Only drivers available as Perl modules will work in this
-       preference, so make sure a Perl module is available before
-       choosing an SMS service.
+   preference, so make sure a Perl module is available before
+   choosing an SMS service.
 
-   Once a driver is entered in the preference an option will appear in
+-   Once a driver is entered in the preference an option will appear in
    the staff client and the OPAC on the patron messaging form to choose
    to receive messages as SMS
 
@@ -1138,7 +1142,7 @@ Description:
    Email SMS send driver.
 
 -  If an SMS::Send driver requires additional parameters, those parameters can
-   be specified in the SMSSendAdditionalOptions in YAML format.
+   be specified in the SMSSendAdditionalOptions system preference in YAML format.
 
 .. _talkingtechitivaphonenotification-label:
 
@@ -1319,7 +1323,7 @@ Description:
 
 -  The length can be a single number to specify an exact length, a range
    separated by a comma (i.e., 'Min,Max'), or a maximum with no minimum
-   (i.e., ^,Max'). If 'cardnumber' is included in the
+   (i.e., '^,Max'). If 'cardnumber' is included in the
    :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>` list, the
    minimum length, if not specified here, defaults to one.
 
