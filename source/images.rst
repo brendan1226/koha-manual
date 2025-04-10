@@ -2531,9 +2531,6 @@
 .. |emojipicker| image:: images/opac/emojipicker.png
         :alt: The smiling face emoji in the input box is activated and a list of emojis is open underneath
 
-.. |forgotpwlink| image:: images/opac/forgotpwlink.png
-        :alt: Under the login fields, there is a 'Forgot your password' link
-
 .. |frozenaccount| image:: images/opac/frozenaccount.png
         :alt: Message in the patron's account that says 'Please note: Your account has been frozen. Comment: Vandalism in study room 3 End date: 08/15/2022 Usually the reason for freezing an account is old overdues or damage fees. If your account shows to be clear, please contact the library. Go to your account page'
 
