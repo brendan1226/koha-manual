@@ -1700,12 +1700,31 @@ Lists
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If the :ref:`virtualshelves <virtualshelves-label>` system preference is set
-to 'Allow', patron will see a 'Lists' tab.
+to 'Allow', patrons will see a 'Lists' tab.
 
 From here, patrons can view public lists and
 :ref:`create or edit their own private lists <creating-lists-label>`.
 
 |yourlists|
+
+.. _virtual-card-label:
+
+My virtual card
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+If the :ref:`OPACVirtualCard <opacvirtualcard-label>` system preference is set
+to 'Allow', patrons will see a 'My virtual card' tab where their library card
+barcode is displayed.
+
+|opacvirtualcard|
+
+If the patron has logged in to their OPAC account from a
+mobile device, their barcode can then easily be scanned by library self-service
+kiosks and other services.
 
 .. _opac-alert-subscriptions-label:
 
