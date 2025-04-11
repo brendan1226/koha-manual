@@ -93,7 +93,11 @@ preference gives you additional options for renaming the former Login label:
 The :ref:`OPACShowLibraries <opacshowlibraries-label>` system preference lets
 you decide whether to display the 'Libraries' link underneath the search bar of the OPAC.
 
-.. OPACVirtualCard, OPACVirtualCardBarcode
+**OPACVirtualCard, OPACVirtualCardBarcode**
+
+The :ref:`OPACVirtualCard and OPACVirtualCardBarcode <opacvirtualcard-label>`
+system preferences enable an electronic version of the patron's library card
+barcode, which they can access when logged in to the OPAC.
 
 **SuggestionsLog**
 
