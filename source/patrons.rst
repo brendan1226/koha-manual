@@ -3288,6 +3288,11 @@ cumulate their restriction periods or not through the
      you want to prevent patron whose membership has expired to place hold or
      renew their loans from the OPAC.
 
+.. Admonition:: Version
+
+   As of Koha version 24.05, changes to patron restrictions can be logged with
+   the :ref:`BorrowersLog <borrowerslog-label>` system preference.
+
 .. _clubs-tab-label:
 
 Clubs

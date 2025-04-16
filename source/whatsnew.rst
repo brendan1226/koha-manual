@@ -273,6 +273,29 @@ addition to the three existing variables {X}, {Y}, and {Z}:
 
 -  {MonthName} will be replaced by the name of the month
 
+.. _whats-new-24-05-log-patron-restrictions-label:
+
+Logging changes to patron restrictions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If the :ref:`BorrowersLog <borrowerslog-label>` system preference is enabled,
+changes to :ref:`patron restrictions <patron-restrictions-label>` will now be
+logged.
+
+These changes are saved in the action\_logs table of the database and they can
+be viewed in the :ref:`log viewer tool <log-viewer-label>`.
+
+The module is 'MEMBERS' and the new actions are:
+
+-  CREATE\_RESTRICITON : a :ref:`restriction <patron-restrictions-label>` was
+   added to a patron's account
+
+-  DELETE_RESTRICTION : a :ref:`restriction <patron-restrictions-label>` was
+   removed from a patron's account
+
+-  MODIFY_RESTRICTION : a :ref:`restriction <patron-restrictions-label>` in a
+   patron's account was changed
+
 .. _whats-new-24-05-html-customization-new-locations-label:
 
 New display locations for HTML customizations

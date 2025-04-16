@@ -321,7 +321,7 @@ Description:
 BorrowersLog
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ changes to patron records.
+Asks: \_\_\_ changes to patron records and patron restrictions.
 
 Default: Log
 
@@ -334,7 +334,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when a
-   patron's account is edited.
+   patron's account is edited. This includes changes to a patron's restrictions.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -351,11 +351,35 @@ Description:
 
       -  CREATE: a :ref:`new patron was added<add-a-new-patron-label>`
 
+      -  CREATE\_RESTRICITON : a :ref:`restriction <patron-restrictions-label>`
+         was added to a patron's account
+
+         .. Admonition:: Version
+
+            The ability to log changes to patron restrictions was added to Koha
+            in version 24.05.
+
       -  DELCIRCMESSAGE: an internal message or OPAC message was deleted
 
       -  DELETE: a :ref:`patron's account was deleted<delete-patron-account-label>`
 
+      -  DELETE_RESTRICTION : a :ref:`restriction <patron-restrictions-label>`
+         was removed from a patron's account
+
+         .. Admonition:: Version
+
+            The ability to log changes to patron restrictions was added to Koha
+            in version 24.05.
+
       -  MODIFY: a :ref:`patron's account was edited<editing-patrons-label>`
+
+      -  MODIFY_RESTRICTION : a :ref:`restriction <patron-restrictions-label>`
+         in a patron's account was changed
+
+         .. Admonition:: Version
+
+            The ability to log changes to patron restrictions was added to Koha
+            in version 24.05.
 
       -  RENEW: a :ref:`patron's membership was renewed<renew-patron-account-label>`
 
