@@ -212,7 +212,7 @@ Description:
 
       -  MODIFY\_BASKET\_USERS: a basket's users were edited
 
-      -  MODIFY\_BUDGET: a budget was edited (this does not include clo)
+      -  MODIFY\_BUDGET: a budget was edited (this does not include closing the budget)
 
       -  MODIFY\_FUND: a fund was edited
 
