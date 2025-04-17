@@ -39,7 +39,7 @@ If you installed Koha using Debian packages then SIP2 setup is easy, simply foll
 *sudo koha-enable-sip <instancename>*
 
 2. Now you need to configure the SIP2 settings, to do this you need to edit the SIPconfig.xml file which exists in the /etc/koha/sites/<instancename>/ directory.
-You will need to edit this file as root because it contains passwords (to do so write ‘sudo’  at the start of your command).
+You will need to edit this file as root because it contains passwords (to do so write ‘sudo’ at the start of your command).
 
 e.g.
 *sudo vi /etc/koha/sites/<instancename>/SIPconfig.xml*
@@ -155,7 +155,7 @@ e.g. To get information about a patron you start your command with the prefix: 6
 
 Below is an example of a SIP2 request message to request patron information (in this example a Koha patron account with the user name ‘joe’, password ‘joes’, and card number ‘y76t5r43’ has been created in the Koha staff interface).
 
-Additionally a library with the branchcode of ‘WEL’ has been created in the Koha staff interface and is also defined in the institution area of the SIPconfig.xml file):
+Additionally a library with the branchcode of ‘WEL’ has been created in the Koha staff interface and is also defined in the institution area of the SIPconfig.xml file:
 
 |image1123|
 
@@ -254,7 +254,7 @@ Response message:
 
 |image1132|
 
-**Item status update  This uses the request message prefix of 19 and the response message prefix of 20**
+**Item status update:  This uses the request message prefix of 19 and the response message prefix of 20**
 
 Request message:
 
@@ -280,7 +280,7 @@ Response message:
 
 |image1136|
 
-.. note:: The value displayed for <patronvalidity> is Y (valid) and N (invalid)
+.. note:: The value displayed for <patronvalidity> is Y (valid) and N (invalid).
 					The value in the <YYYYMMDD>    < HHMMSS> is the current date/time.
 
 					The reason for the gap between the two values is to define that you want to use localtime rather than UTC.
@@ -297,13 +297,13 @@ Response message:
 
 |image1138|
 
-**Renew This uses the request message prefix of 29 and the response message prefix of 30**
+**Renew: This uses the request message prefix of 29 and the response message prefix of 30**
 
 Request message:
 
 |image1139|
 
-.. note:: * <thirdpartyallowed> is  a single character value which is either Y or N. If it is Y then third parties can renew items.
+.. note:: * <thirdpartyallowed> is a single character value which is either Y or N. If it is Y then third parties can renew items.
 
 					* <noblock> is a single character value which is either Y or N. If it is Y then this means that the item was checkin/out when the ACS was offline.
 
@@ -349,7 +349,7 @@ Request message:
 
 					* <paymenttype> is a two character numerical value between 00 and 99. 00 is cash, 01 is Visa, and 02 is credit card.
 
-					* <currencytype> is a 3 alphanumeric character long value identifying the currency the fee paid was in.
+					* <currencytype> is a 3 alphanumeric character long value identifying the currency the fee was paid in.
 
 Response message:
 
@@ -403,8 +403,8 @@ Request message:
 
 Response message:
 *941* is a successful login.
-*940* is an unsuccessful login
-*[connection closed by foreign host.]* is a unsuccessful login
+*940* is an unsuccessful login.
+*[connection closed by foreign host.]* is a unsuccessful login.
 
 **Resend**
 
@@ -424,9 +424,13 @@ Request message:
 
 .. note:: The status code is one of 3 values.
  					* 0: SC is ok
+
 					* 1: SC is out of paper
+
 					* 2: SC is shutting down
+
 					max print width is a 3 character long value which is the integer number of characters the client can print
+					
 					Protocol version is a 4 character value in the format x.xx
 
 Response message:
@@ -496,7 +500,7 @@ information/actions from the organisation**
 1 In Linux terminal navigate to the directory containing the koha-conf.xml file which will either be in:
 * /etc/koha/sites/<instance-name>/
 OR
-*  /etc/koha/
+* /etc/koha/
 
 2 Open the koha-conf.xml file with root permissions:
 sudo vi koha-conf.xml
@@ -566,14 +570,14 @@ sudo vi koha-conf.xml
 
 ldapsearch -H ldaps://host.name  -s base -x  -w "" -d 1
 
-.. note:: Note about hostname
+.. note:: Note about hostname:
 					Hostname can either be a alphanumerical name or it can be the LDAP server IP address (its optional to write port number). By default the ldaps default port number is 636, whilst ldap default port number is 389
 
-.. note:: Note about the replicate and update fields
+.. note:: Note about the replicate and update fields:
 					The replicate LDAP config field for LDAP in the koha-conf.xml file allow the Koha database to be added to with a new borrower account whenever a user logs into Koha (either the staff client or OPAC) with their LDAP username and password (assuming the same username and password does not already exist in the Koha database).
 
 					Whereas the update LDAP config field (in the same file allows) allows for user information in the LDAP database to be synced down to the Koha database.
-					e.g. if someone gets married and their surname changes then the new surname only needs to 	be updated in the existing LDAP database and that will be synced down to the Koha 	database automatically if the update configuration is set to 1.
+					e.g. if someone gets married and their surname changes then the new surname only needs to be updated in the existing LDAP database and that will be synced down to the Koha database automatically if the update configuration is set to 1.
 
 About the mapping fields (the fields highlighted green)
 <city is="l">Athens, OH</city>
@@ -634,7 +638,7 @@ The values in the mapping area are not always the same, and it depends on what i
 
 The log that LDAP errors are printed to depends on several factors:
 
-If plack is not disabled then LDAP errors are displayed in the plack-error.log file
+If plack is not disabled then LDAP errors are displayed in the plack-error.log file.
 If plack is disabled then the location that LDAP errors are printed to is either the opac-error.log file (if the user is logging into the OPAC) or the intranet-error.log file (if the user is logging into the staff client)
 All of these three log files are accessible in the following directory:
 
