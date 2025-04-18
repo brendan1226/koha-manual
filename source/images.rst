@@ -592,6 +592,9 @@
 .. |addframework| image:: images/admin/cataloging/addframework.png
         :alt: New MARC bibliographic framework form
 
+.. |additemsearchfields| image:: images/admin/cataloging/additemsearchfields.png
+        :alt: New item search field form
+
 .. |addrecordsource| image:: images/admin/cataloging/addrecordsource.png
         :alt: Form to add a record source
 
@@ -633,6 +636,9 @@
 
 .. |importtimer| image:: images/admin/cataloging/importtimer.png
         :alt: Pop-up to choose the file to import into a MARC framework, underneath is a spinning icon with the text Importing to framework
+
+.. |itemsearchfields| image:: images/admin/cataloging/itemsearchfields.png
+        :alt: Table of existing custom item search fields. Columns are Name, Label, MARC field, MARC subfield, Authorized value category, and Actions. The Actions column has an 'Edit' and 'Delete' button.
 
 .. |kohamarcmapping| image:: images/admin/cataloging/kohamarcmapping.png
         :alt: Koha to MARC mapping table showing the database field with the linked MARC tag, subfield, and label
@@ -3312,6 +3318,9 @@
 .. |itemsearchbatchactions| image:: images/searching/itemsearchbatchactions.png
         :alt: Top of the item search results page, the mouse cursor is on the 'Batch operations' button, the options are 'Batch item modification' and 'Batch item deletion'
 
+.. |itemsearch-customsearchfields| image:: images/searching/itemsearch-customsearchfields.png
+        :alt: Item search fields dropdown menu opened, showing the custom search fields
+
 .. |itemsearchinmenu| image:: images/searching/itemsearchinmenu.png
         :alt: Menu bar at the top of the staff interface, the Search sub-menu is open and the mouse cursor is on the Item search option
 
@@ -4213,9 +4222,6 @@
 .. |image1196| image:: images/admin/globalprefs/AnonymousPatron.png
 .. |image1201| image:: images/admin/globalprefs/idref1.png
 .. |image1202| image:: images/admin/globalprefs/idref2.png
-.. |image1205| image:: images/admin/cataloging/itemsearchfields.png
-.. |image1206| image:: images/admin/cataloging/additemsearchfields.png
-.. |image1207| image:: images/admin/cataloging/customsearch.png
 .. |image1213| image:: images/admin/additional/alerts.png
 .. |image1214| image:: images/admin/additional/editalert.png
 .. |image1215| image:: images/admin/additional/smsproviders.png

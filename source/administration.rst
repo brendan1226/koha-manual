@@ -5825,12 +5825,12 @@ is done by calling the script misc/migration\_tools/build\_oai\_sets.pl.
 .. _item-search-fields-label:
 
 Item search fields
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From here you can add custom search fields to the :ref:`item
-search <item-searching-label>` option in the staff client.
+-  *Get there:* More > Administration > Catalog > Item search fields
 
-    |image1205|
+This section allows you to add custom search fields to the :ref:`item
+search <item-searching-label>` option in the staff interface.
 
 .. Note::
 
@@ -5839,25 +5839,58 @@ search <item-searching-label>` option in the staff client.
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will have access to this section.
 
-To add a new search term simply click the 'New search field' button
+.. _adding-item-search-field-label:
 
-    |image1206|
+Adding a custom item search field
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  Name is a field for you to identify the search term
+To add a new search field, click the 'New search field' button.
 
--  Label is what will appear on the item search page
+|additemsearchfields|
 
--  MARC field allows you to pick which field you'd like to search in
+-  Name: enter the search field's name
 
--  MARC subfield is the subfield you'd like to search in
+-  Label: enter the label of the search field as it will appear on the
+   :ref:`item search page <item-searching-label>`
 
--  Authorized values category can be used to turn this search field in
-   to a pull down instead of a free text field
+-  MARC field: enter the MARC field number to search in; the MARC field will
+   also appear on the :ref:`item search page <item-searching-label>`
 
-Once your new field is added it will be visible at the top of this page
-and on the item search page
+-  MARC subfield: enter the MARC subfield code to search in
 
-    |image1207|
+-  Authorized value category: if needed, choose an authorized value category
+   for this search field; this will effectively turn this search field in a
+   dropdown menu instead of a free text field
+
+Click 'Submit'.
+
+Once the new field is added, it will be visible on the
+:ref:`item search page <item-searching-label>`, in the dropdown that starts
+with 'Barcode'.
+
+|itemsearch-customsearchfields|
+
+.. _editing-item-search-field-label:
+
+Editing a custom item search field
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To edit an item search field, click the 'Edit' button next to the search field
+in the table.
+
+|itemsearchfields|
+
+Make the changes and click 'Submit'.
+
+.. _deleting-item-search-field-label:
+
+Deleting a custom item search field
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To edit an item search field, click the 'Delete' button next to the search field
+in the table and confirm the deletion.
+
+|itemsearchfields|
 
 .. _search-filter-administration-label:
 
