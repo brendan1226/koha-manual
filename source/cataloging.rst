@@ -6064,9 +6064,12 @@ Effects on circulation
    
 Values
 
--  This should be a date in the YYYY-MM-DD format (there is a handy date picker 
-   to ensure the date is in the correct format)
 -  This is a free text field
+
+   .. Note::
+
+      The barcodes in Koha are case **insensitive**, meaning that `ABC123` and
+      `abc123` are be considered to be the same barcode.
 
 -  The field in the database is limited to 20 characters
 
