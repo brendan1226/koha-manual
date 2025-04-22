@@ -5887,8 +5887,8 @@ Make the changes and click 'Submit'.
 Deleting a custom item search field
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To edit an item search field, click the 'Delete' button next to the search field
-in the table and confirm the deletion.
+To delete an item search field, click the 'Delete' button next to the search
+field in the table and confirm the deletion.
 
 |itemsearchfields|
 
