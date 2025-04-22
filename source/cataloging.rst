@@ -6069,7 +6069,7 @@ Values
    .. Note::
 
       The barcodes in Koha are case **insensitive**, meaning that `ABC123` and
-      `abc123` are be considered to be the same barcode.
+      `abc123` are considered to be the same barcode.
 
 -  The field in the database is limited to 20 characters
 
