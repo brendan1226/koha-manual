@@ -2584,6 +2584,10 @@ Does: reveals problems in data, such as
       The :ref:`misc/maintenance/fix\_invalid\_dates.pl <cron-fix-invalid-dates-label>`
       script can be used to change those invalid dates to 'NULL'.
 
+   .. Admonition:: Version
+
+      This check was added to Koha in version 24.11.
+
 Some of these issues can cause problems in circulation or catalog search, so
 it's important that they be corrected.
 

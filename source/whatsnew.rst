@@ -124,6 +124,25 @@ system preference was a simple on/off switch. It now allows more flexibility.
 The system preference can be overridden by the setting in
 :ref:`patron categories <adding-a-patron-category-label>`.
 
+.. _whats-new-24-11-command-line-tools-label:
+
+New and improved command-line tools
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**fix\_invalid\_dates.pl**
+
+A new script, :ref:`misc/maintenance/fix\_invalid\_dates.pl <cron-fix-invalid-dates-label>`,
+was added to replace '0000-00-00' values in date, datetime, and timestamp type
+fields to 'NULL', because '0000-00-00' values can cause problems in Koha.
+
+**search\_for\_data\_inconsistencies.pl**
+
+New checks were added to the :ref:`search\_for\_data\_inconsistencies.pl <cron-search-data-inconsistencies-label>`
+script:
+
+-  invalid dates: the script now checks if there are '0000-00-00' dates in
+   date, datetime, or timestamp type fields.
+
 .. _whats-new-24-05-label:
 
 24.05
