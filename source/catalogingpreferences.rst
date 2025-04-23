@@ -215,12 +215,12 @@ Description:
 MergeReportFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ fields to display for deleted records after merge
+Asks: Display the following fields for deleted records after merge: \_\_\_
 
 Description:
 
 -  When merging records together you can receive a report of the merge
-   process once it's done, this preference lets you set the default
+   process once it's done. This system preference lets you set the default
    values for this report.
 
 Example: '001,245ab,600' displays:
@@ -245,7 +245,7 @@ Description:
 -  This system preference lets you define which of your note fields are hidden
    from the title notes (OPAC) and descriptions (Staff) tabs. Enter the
    values as a comma separated list. For example to hide the local note
-   and the bibliography note in MARC21 enter 504, 590.
+   and the bibliography note in MARC21 enter 504,590.
 
 .. _opacsuppression-preferences-label:
 
@@ -575,7 +575,7 @@ URLLinkText
 
 Default: Online Resource
 
-Asks: Show \_\_\_ as the text of links embedded in MARC records.
+Asks: Show \_\_\_ as the text of links embedded in MARC records and items.
 
 Description:
 
@@ -1080,7 +1080,7 @@ Description:
 
 -  This system preference is used to determine when default values as defined
    in the :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>`
-   or the :ref:`authority frameworks <authority-types-label>`.
+   or the :ref:`authority frameworks <authority-types-label>` apply.
 
 -  If choosing values other than for a new record, the default values will
    only be filled if the fields are empty. It will not overwrite the existing
@@ -1160,7 +1160,7 @@ Description:
 ContentWarningField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use MARC field \_\_­\_ for storing content warnings.
+Asks: Use MARC field \_\_\_ for storing content warnings.
 
 Default: none
 
@@ -1256,7 +1256,7 @@ item-level\_itypes
 Default: specific item
 
 Asks: Use the item type of the \_\_\_ as the authoritative item type
-(for determining circulation and fines rules, etc).
+(for determining circulation and fines rules, for displaying an item type icon on either opac detail or results page, etc).
 
 Values:
 

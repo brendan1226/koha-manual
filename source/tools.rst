@@ -3268,8 +3268,8 @@ Log viewer
 
 -  *Get there:* More > Tools > Additional tools > Log viewer
 
-Actions within the Koha system are tracked in log files. Your :ref:`system
-preferences <logs-label>` can be changed to prevent the logging of
+Actions within the Koha system are tracked in log files. Your :ref:`Logs <logs-label>` system
+preferences can be changed to prevent the logging of
 different actions. These logs can be viewed using the log viewer.
 
 |logviewer|

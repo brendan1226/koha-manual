@@ -906,7 +906,7 @@
         :alt: Screenshot of the Features system preferences for the Accounting section. Preferences are in reverse alphabetical order.
 
 .. |SpineLabelShowPrintOnBibDetails| image:: images/admin/globalprefs/SpineLabelShowPrintOnBibDetails.png
-        :alt: A holdings table in the catalog in the staff interface, the next to last column on the right is titled 'Spine label' and there is a 'Print button' label for each item in the table
+        :alt: A holdings table in the catalog in the staff interface, the next to last column on the right is titled 'Spine label' and there is a 'Print label' button for each item in the table
 
 .. |StaffDetailItemSelection| image:: images/admin/globalprefs/StaffDetailItemSelection.png
         :alt: Checkboxes are displayed next to every item in the holdings tab of a detailed bibliographic record
