@@ -2576,6 +2576,13 @@ Does: reveals problems in data, such as
 -  patrons who are too old or too young for their
    :ref:`category <patron-categories-label>`
 
+-  loops in guarantor/guarantee relationships (for example, patron A is
+   guarantor of patron B who is guarantor of patron A)
+
+   .. Admonition:: Version
+
+      This check was added to Koha in version 24.05.
+
 -  date fields (timestamp, datetime, and date types) that contain the value
    '0000-00-00'
 

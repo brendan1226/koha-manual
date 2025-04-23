@@ -137,7 +137,7 @@ fields to 'NULL', because '0000-00-00' values can cause problems in Koha.
 
 **search\_for\_data\_inconsistencies.pl**
 
-New checks were added to the :ref:`search\_for\_data\_inconsistencies.pl <cron-search-data-inconsistencies-label>`
+A new check was added to the :ref:`search\_for\_data\_inconsistencies.pl <cron-search-data-inconsistencies-label>`
 script:
 
 -  invalid dates: the script now checks if there are '0000-00-00' dates in
@@ -488,6 +488,20 @@ Deprecated system preferences
 The ILLModuleCopyrightClearance system preference was moved to an
 :ref:`HTML customization location <html-customizations-label>`. This allows to
 have texts in different languages in a multilingual OPAC.
+
+.. _whats-new-24-05-command-line-tools-label:
+
+Improved command-line tools
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**search\_for\_data\_inconsistencies.pl**
+
+A new check was added to the :ref:`search\_for\_data\_inconsistencies.pl <cron-search-data-inconsistencies-label>`
+script:
+
+-  loops in patron relationships: the script now checks if there are patrons
+   whose guarantor/guarantee relationship is circular (patron A is guarantor of
+   patron B who is guarantor of patron A).
 
 .. _whats-new-23-11-label:
 
