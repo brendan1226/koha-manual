@@ -443,6 +443,18 @@ The new :ref:`WaitingNotifyAtCheckout <waitingnotifyatcheckout-label>`
 generates a pop-up in the circulation module alerting staff that the patron
 they are checking out items to also has holds waiting for them.
 
+.. _whats-new-24-05-modified-sysprefs-label:
+
+Modified system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**PrefillGuaranteeField**
+
+The :ref:`PrefillGuaranteeField <prefillguaranteefield-label>` system
+preference used to apply only when creating a new patron using the 'Add
+guarantee' in the guarantor's file. As of version 24.05, the setting also
+applies when adding a guarantor to an existing patron.
+
 .. _whats-new-24-05-deprecated-sysprefs-label:
 
 Deprecated system preferences

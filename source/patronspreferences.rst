@@ -1544,8 +1544,9 @@ Description:
 PrefillGuaranteeField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: When adding a guarantee to a guarantor patron fill the following fields 
-in the guarantee's member entry form from the guarantor's record: \_\_\_
+Asks: When adding a guarantee to a guarantor, whether it's from the guarantor's
+form or the guarantee's form, fill the following fields in the guarantee's
+member entry form from the guarantors record: \_\_\_
 
 Default:
 
@@ -1568,7 +1569,15 @@ Default:
 Description:
 
 -  This system preference is used to copy information from a guarantor account 
-   to a guarantee account when using the 'Add guarantee' button
+   to a guarantee account when using the 'Add guarantee' button, or when
+   adding a guarantor to an existing patron.
+
+.. Warning::
+
+   As of Koha version 24.05, this system preference also applies when adding a
+   guarantor to an existing guarantee. In previous versions, it only applies
+   when adding a new guarantee using the 'Add guarantee' button in the
+   guarantor's file.
 
 .. _redirectguaranteeemail-label:
 
