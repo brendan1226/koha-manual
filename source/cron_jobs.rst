@@ -2603,7 +2603,7 @@ There is no suggested frequency. This is a tool to be used when needed.
 .. _cron-fix-invalid-dates-label:
 
 Fix invalid dates
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. Admonition:: Version
 
