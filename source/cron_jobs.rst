@@ -2634,6 +2634,7 @@ used to change those dates to 'NULL'.
 **USAGE EXAMPLES**
 
 ::
+
    ./misc/maintenance/fix_invalid_dates.pl --verbose
 
 This will show which which columns contain invalid dates and the number of
@@ -2642,6 +2643,7 @@ occurrences.
 It will also warn that the :code:`--confirm` flag is required to do anything.
 
 ::
+
    ./misc/maintenance/fix_invalid_dates.pl --confirm
 
 This will replace the '0000-00-00' dates with 'NULL' and will report how many
