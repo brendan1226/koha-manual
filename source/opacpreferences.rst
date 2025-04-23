@@ -918,6 +918,53 @@ Description:
 -  This system preference adds functionality to add a meta description tag with content (up to 160 characters).
    This is used by search engines to add a description to the library in search results.
 
+.. _opacmetarobots-label:
+
+OpacMetaRobots
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition::Version
+
+   This system preference was added to Koha in version 24.11.
+
+Asks: Control how search engines index the OPAC by adding a robots meta tag
+with \_\_\_ options.
+
+Values:
+
+-  [Select all]
+
+-  nofollow
+
+-  noindex
+
+Default: [Select all]
+
+Description:
+
+-  This system preference lets you set a basic robots meta tag across all OPAC
+   pages to control how search engines can interact with the site.
+
+-  Select the options to add in the tag.
+
+   -  nofollow: This option tells search engines not to follow any links on the
+      OPAC. If you don't specify this rule, search engines may use links on the
+      page to discover those linked pages.
+
+   -  noindex: This option instructs search engines not to index the OPAC at
+      all. This means the OPAC won't appear in search results. This might be
+      useful for internal library catalogs that are not intended for public
+      search or for test instances.
+
+   -  If you check both options, search engines won't follow any links on the
+      OPAC and won't index the OPAC itself.
+
+.. Important::
+
+   The default value will prevent law-abiding web crawlers from finding and
+   indexing the OPAC. Make sure to change this system preference in production
+   environments if you want your OPAC to be found on search engines.
+
 .. _opacmysummaryhtml-label:
 
 OPACMySummaryHTML

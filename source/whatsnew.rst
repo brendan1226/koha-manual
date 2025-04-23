@@ -84,7 +84,11 @@ The :ref:`OPACLoginLabelTextContent <opacloginlabeltextcontent-label>` system
 preference gives you additional options for renaming the former Login label:
 'Card number or username'; 'Username'.
 
-.. OpacMetaRobots
+**OpacMetaRobots**
+
+The new :ref:`OpacMetaRobots <opacmetarobots-label>` system preference lets you
+set a generic meta tag in your OPAC to control how search engine crawlers find
+and index your site.
 
 .. OPACOverDrive
 

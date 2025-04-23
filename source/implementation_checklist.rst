@@ -645,6 +645,10 @@ There are a lot of ways you can customize your OPAC in Koha.
    -  If you have :ref:`custom RSS feeds <custom-rss-feeds-label>`, decide 
       when you want the :ref:`feed to be populated <cron-rss-feeds-label>`
 
+-  Once you go live, change the :ref:`OpacMetaRobots <opacmetarobots-label>`
+   system preference to allow search engine crawlers to find and index your
+   OPAC, if that is what you want.
+
 .. _editable-opac-regions-label:
 
 Editable OPAC regions
