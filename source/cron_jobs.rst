@@ -2564,7 +2564,7 @@ Does: reveals problems in data, such as
 
 -  bibliographic records without biblionumber or biblioitemnumber in MARCXML
 
--  bibliographic records without title
+-  bibliographic records without a title
 
 -  invalid values in fields where the
    :ref:`framework <marc-bibliographic-frameworks-label>` limits to an
@@ -2576,10 +2576,65 @@ Does: reveals problems in data, such as
 -  patrons who are too old or too young for their
    :ref:`category <patron-categories-label>`
 
+-  date fields (timestamp, datetime, and date types) that contain the value
+   '0000-00-00'
+
+   .. Note::
+
+      The :ref:`misc/maintenance/fix\_invalid\_dates.pl <cron-fix-invalid-dates-label>`
+      script can be used to change those invalid dates to 'NULL'.
+
 Some of these issues can cause problems in circulation or catalog search, so
 it's important that they be corrected.
 
 There is no suggested frequency. This is a tool to be used when needed.
+
+.. _cron-fix-invalid-dates-label:
+
+Fix invalid dates
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This script was added in version 24.11 of Koha.
+
+Script path: misc/maintenance/fix\_invalid\_dates.pl
+
+Does: changes '0000-00-00' dates to 'NULL'
+
+Problems can arise when date fields contain '0000-00-00'. This script can be
+used to change those dates to 'NULL'.
+
+.. Note::
+
+   You can use the :ref:`search\_for\_data\_inconsistencies.pl <cron-search-data-inconsistencies-label>`
+   script to find the problematic dates.
+
+**PARAMETERS**
+
+-  :code:`-v | --verbose`
+
+   -  Prints the columns that contain invalid dates
+
+-  :code:`-c | --confirm`
+
+   -  This parameter is necessary for the script to change anything
+
+**USAGE EXAMPLES**
+
+::
+   ./misc/maintenance/fix_invalid_dates.pl --verbose
+
+This will show which which columns contain invalid dates and the number of
+occurrences.
+
+It will also warn that the :code:`--confirm` flag is required to do anything.
+
+::
+   ./misc/maintenance/fix_invalid_dates.pl --confirm
+
+This will replace the '0000-00-00' dates with 'NULL' and will report how many
+occurrences in each column it fixed.
 
 .. _cron-acquisitions-label:
 
