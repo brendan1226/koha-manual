@@ -487,9 +487,6 @@
 .. |add_statistical_patron| image:: images/patrons/add_statistical_patron.png
         :alt: Add statistical patron
 
-.. |addattribute| image:: images/admin/patroncirc/addattribute.png
-        :alt: Patron attribute form
-
 .. |attributes| image:: images/admin/patroncirc/attributes.png
         :alt: Table of all patron attribute types already set up
 
@@ -525,6 +522,9 @@
 
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
         :alt: Default holds policy by item type section of the circulation rules
+
+.. |newpatronattributetype| image:: images/admin/patroncirc/newpatronattributetype.png
+        :alt: New patron attribute type form
 
 .. |newpatroncategory| image:: images/admin/patroncirc/newpatroncategory.png
         :alt: New patron category form

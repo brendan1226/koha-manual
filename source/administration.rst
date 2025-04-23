@@ -3091,7 +3091,7 @@ Adding patron attribute types
 To add a new patron attribute type, click the 'New patron attribute
 type' button at the top of the page
 
-|addattribute|
+|newpatronattributetype|
 
 -  Patron attribute type code: enter a short code to identify this field
 
