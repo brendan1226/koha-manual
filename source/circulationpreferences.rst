@@ -2270,7 +2270,7 @@ Values:
 
 Description:
 
--  The `Course Reserves <#coursereserves>`__ module in Koha allows you
+-  The :ref:`course reserves module<course-reserves-label>` in Koha allows you
    to temporarily move items to 'reserve' and assign different
    circulation rules to these items while they are being used for a
    specific course.

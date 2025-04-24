@@ -582,7 +582,7 @@ LibraryThing for Libraries is a pay service. You must first contact
 LibraryThing directly for pricing and subscription information. Learn
 more at http://www.librarything.com/forlibraries. Also, for further
 configuration instructions please see the LibraryThing Wiki:
-http://www.librarything.com/wiki/index.php/Koha
+https://wiki.librarything.com/index.php/Koha
 
 .. _librarythingforlibrariesenabled-label:
 

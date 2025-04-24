@@ -286,7 +286,7 @@ Description:
    that you don't want to be duplicated. These field names come from the
    subscription table in the Koha database. Learn what fields are in
    that table on the `Koha DB
-   Schema <http://schema.koha-community.org/master/tables/subscription.html>`__
+   Schema <http://schema.koha-community.org/main/tables/subscription.html>`__
    site.
 
 .. _subscriptionhistory-label:

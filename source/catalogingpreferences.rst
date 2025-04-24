@@ -1348,14 +1348,10 @@ Values:
    -  The standard style used in France, Italy, Portugal, Russia, and
       other countries
 
--  NORMARC
-
-   -  The standard style for Norway
 
 Description:
 
--  This system preference defines global MARC style (MARC21, UNIMARC or
-   NORMARC) used for encoding.
+-  This system preference defines global MARC style (MARC21 or UNIMARC) used for encoding.
 
     **Important**
 
@@ -1381,7 +1377,7 @@ Learn more and find your library's MARC21 code on the `MARC Code list
 for
 Organizations <http://www.loc.gov/marc/organizations/orgshome.html>`__
 or in Canada on the `Canadian Symbols
-Directory <http://www.collectionscanada.gc.ca/illcandir-bin/illsear/l=0/c=1>`__.
+Directory <https://sigles-symbols.bac-lac.gc.ca/eng/Search>`__.
 
     **Note**
 

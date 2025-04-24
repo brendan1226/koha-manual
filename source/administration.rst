@@ -2325,7 +2325,7 @@ figuring out which circulation rule to follow.
    :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` chooses if the item's home library  or its holding
    library is used.
 
--  If :ref:`IndependentBranches <IndependentBranches-label>` is set to 'Prevent'
+-  If :ref:`IndependentBranches <IndependentBranches-label>` is set to 'Yes'
    then the value of :ref:`HomeOrHoldingBranch <HomeOrHoldingBranch-label>` is used in figuring out if the
    item can be checked out. If the item's home library does not match
    the logged in library, the item cannot be checked out unless you have the
@@ -6341,7 +6341,7 @@ Acquisitions
 The Koha Acquisitions module provides a way for the library to record
 orders placed with vendors and manage purchase budgets.
 
-Before using the `Acquisitions Module <#acqmodule>`__, you will want to
+Before using the :ref:`acquisitions module <acquisitions-label>`, you will want to
 make sure that you have completed all of the set up.
 
 -  *Get there:* More > Administration > Acquisitions

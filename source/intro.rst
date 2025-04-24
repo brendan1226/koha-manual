@@ -63,13 +63,12 @@ Contributing to the manual
 This manual is an ever-changing document and edits to the manual are
 welcome at any time.
 
-The `Koha manual <http://manual.koha-community.org/>`__ is managed by
+The `Koha manual <https://koha-community.org/documentation/>`__ is managed by
 the documentation team, but that doesn't mean we can't all
 participate in making the best manual possible.
 
 The manual is stored in git at:
-https://gitlab.com/koha-community/koha-manual (see a summary
-`here <http://git.koha-community.org/gitweb/?p=kohadocs.git;a=summary>`__)
+https://gitlab.com/koha-community/koha-manual
 
 The instructions for contributing to the manual are on the Koha wiki
 https://wiki.koha-community.org/wiki/Editing_the_Koha_Manual

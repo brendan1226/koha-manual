@@ -3545,7 +3545,7 @@ PatronSelfModificationBorrowerUnwantedField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: The following `database
-columns <http://schema.koha-community.org/master/tables/borrowers.html>`__ will
+columns <http://schema.koha-community.org/main/tables/borrowers.html>`__ will
 not appear on the patron self-modification screen: \_\_\_
 
 Description:
@@ -3561,7 +3561,7 @@ PatronSelfModificationMandatoryField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: The following `database
-columns <http://schema.koha-community.org/master/tables/borrowers.html>`__ must be filled in on the patron self-modification screen: \_\_\_
+columns <http://schema.koha-community.org/main/tables/borrowers.html>`__ must be filled in on the patron self-modification screen: \_\_\_
 
 Description:
 
@@ -3655,7 +3655,7 @@ Description:
 
     For help with field names, ask your system administrator or `view
     the database
-    structure <http://schema.koha-community.org/master/tables/borrowers.html>`__
+    structure <http://schema.koha-community.org/main/tables/borrowers.html>`__
     associated with the borrowers table.
 
     **Note**
