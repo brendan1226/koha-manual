@@ -94,16 +94,17 @@ It is also possible to add custom patron attributes to SIP2 profiles using the f
 
 **Institution value definitions:**
 
-	1. Institution id: The branchcode of the library. - Modify this accordingly.
+1. Institution id: The branchcode of the library. - Modify this accordingly.
 	Must be the same as created in Koha and the account area.
 
 2. Implementation: Defines the code that will be run. - Leave as default
 
- 3. Policy: Policy defines the permitted SIP2 commands allowed from SC’s in this institution.
+3. Policy: Policy defines the permitted SIP2 commands allowed from SC’s in this institution.
  For example: renewal=”true” means that SC’s at that institution have permission to send renewal item SIP2 commands.
 
- 4. Starting SIP2
- Simply write in the command:
+4. Starting SIP2
+
+Simply write in the command:
  *sudo koha-start-sip <instancename>*
 
 .. note:: Now you have a running SIP2 server.
@@ -141,10 +142,8 @@ To find this information look at the service area at the top of the SIPconfig.xm
 
 2. Now write in the username and password set in one of the accounts in the SIPconfig.xml file.
 
-3. Now you are connected to the SIP2 server you can start writing and sending request commands. The connection to the SIP2 server does time out fast so if haven’t finished writing and receiving commands simply write in:
-
-   *telnet localhost <portnumber>*
-
+3. Now you are connected to the SIP2 server you can start writing and sending request commands. The connection to the SIP2 server does time out fast so if haven’t finished writing and receiving commands simply write in: 
+   *telnet localhost <portnumber>* 
    to restart the SIP2 connection.
 
 **SIP2 command syntax**
@@ -211,10 +210,15 @@ Response message:
 
 .. note:: Alert type could have one of several values:
 	00 : Unknown
+
 	01: local hold
+
 	02: remote hold
+
 	03: ILL Transfer
+
 	04: transfer
+
 	99: Other
 
 If an item is resensitized then the value of <resensitize> should be Y otherwise it should be N. Rensensitizing items is done to ensure that if someone tries to steal the item they are detected.
@@ -402,9 +406,11 @@ Request message:
 					Writing in the value of 0 means these values will not be encrypted.
 
 Response message:
-*941* is a successful login.
-*940* is an unsuccessful login.
-*[connection closed by foreign host.]* is a unsuccessful login.
+*941* is a successful login
+
+*940* is an unsuccessful login
+
+*[connection closed by foreign host.]* is a unsuccessful login
 
 **Resend**
 
@@ -423,15 +429,15 @@ Request message:
 |image1150|
 
 .. note:: The status code is one of 3 values.
-	  -* 0: SC is ok
+	  - 0: SC is ok
 
-	  -* 1: SC is out of paper
+	  - 1: SC is out of paper
 
-	  -* 2: SC is shutting down
+	  - 2: SC is shutting down
 
-	  max print width is a 3 character long value which is the integer number of characters the client can print
+	  - max print width is a 3 character long value which is the integer number of characters the client can print
 
-	  Protocol version is a 4 character value in the format x.xx
+	  - Protocol version is a 4 character value in the format x.xx
 
 Response message:
 
@@ -498,9 +504,11 @@ information/actions from the organisation**
 **Steps to set up LDAP with your Koha instance**
 
 1 In Linux terminal navigate to the directory containing the koha-conf.xml file which will either be in:
-* /etc/koha/sites/<instance-name>/
-OR
-* /etc/koha/
+	* /etc/koha/sites/<instance-name>/
+
+	  OR
+
+	* /etc/koha/
 
 2 Open the koha-conf.xml file with root permissions:
 sudo vi koha-conf.xml
@@ -571,19 +579,19 @@ sudo vi koha-conf.xml
 ldapsearch -H ldaps://host.name  -s base -x  -w "" -d 1
 
 .. note:: Note about hostname:
-   Hostname can either be a alphanumerical name or it can be the LDAP server IP address (its optional to write port number).
+	Hostname can either be a alphanumerical name or it can be the LDAP server IP address (its optional to write port number).
    
-   By default the ldaps default port number is 636, whilst ldap default port number is 389.
+	By default the ldaps default port number is 636, whilst ldap default port number is 389.
 
 .. note:: Note about the replicate and update fields:
-   The replicate LDAP config field for LDAP in the koha-conf.xml file allow the Koha database to be added to 
+	The replicate LDAP config field for LDAP in the koha-conf.xml file allow the Koha database to be added to 
    with a new borrower account whenever a user logs into Koha (either the staff client or OPAC) with their 
    LDAP username and password (assuming the same username and password does not already exist in the Koha database).
 
-   Whereas the update LDAP config field (in the same file allows) allows for user information in the LDAP database 
+ 	Whereas the update LDAP config field (in the same file allows) allows for user information in the LDAP database 
    to be synced down to the Koha database.
    
-   e.g. if someone gets married and their surname changes then the new surname only needs to be updated in the 
+	e.g. if someone gets married and their surname changes then the new surname only needs to be updated in the 
    existing LDAP database and that will be synced down to the Koha database automatically if the update configuration is set to 1.
 
 About the mapping fields (the fields highlighted green)
