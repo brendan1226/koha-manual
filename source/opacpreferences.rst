@@ -923,7 +923,7 @@ Description:
 OpacMetaRobots
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-.. Admonition::Version
+.. Admonition:: Version
 
    This system preference was added to Koha in version 24.11.
 
