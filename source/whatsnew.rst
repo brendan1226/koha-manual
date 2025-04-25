@@ -79,6 +79,16 @@ change their password when they log into the OPAC for the first time.
 The setting can also be set at the
 :ref:`patron category <adding-a-patron-category-label>` level.
 
+**IncludeSeeAlsoFromInSearches**
+
+The :ref:`IncludeSeeAlsoFromInSearches <includeseealsofrominsearches-label>`
+system preference works in a similar way to :ref:`IncludeSeeFromInSearches <includeseefrominsearches-label>`
+but for related terms (authority fields 5XX).
+
+Related headings from the authority record are indexed alongside the main heading
+for each bibliographic record. Even if your bibliographic record solely uses a
+narrower heading, it will be returned in a search for the broader heading.
+
 **OPACLoginLabelTextContent**
 
 This relates to an accessibility improvement. The 'Login' label on the OPAC login
