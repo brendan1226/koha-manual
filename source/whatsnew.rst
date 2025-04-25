@@ -63,6 +63,12 @@ This is available for the notices and slips that come with Koha.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**AlwaysLoadCheckoutsTable**
+
+When :ref:`AlwaysLoadCheckoutsTable <alwaysloadcheckoutstable-label>` is set to
+'Do', the checkouts table in the patron account will load automatically without
+staff having to click anything else.
+
 **ForcePasswordResetWhenSetByStaff**
 
 The :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
