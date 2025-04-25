@@ -3015,6 +3015,8 @@ Circulation summary
 Below the patron's information on the details screen is a tabbed display
 of the items they have checked out, overdue, and on hold, among other things.
 
+.. _circ-summary-checkouts-label:
+
 Checkouts
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
@@ -3031,6 +3033,8 @@ of current checkouts will be displayed in the tab title.
 
    Click 'Configure' at the top right of the table to access the administration
    module directly.
+
+.. _circ-summary-relatives-checkouts:
 
 Relatives' checkouts
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -3050,6 +3054,8 @@ will be displayed in the tab title.
    Click 'Configure' at the top right of the table to access the administration
    module directly.
 
+.. _circ-summary-charges-label:
+
 Charges
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
@@ -3061,6 +3067,8 @@ The tab will show the total amount, without any details. To see the details,
 go to the :ref:`accounting tab <fines-label>`.
 
 |finescharges|
+
+.. _circ-summary-guarantees-charges:
 
 Guarantees' charges
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
