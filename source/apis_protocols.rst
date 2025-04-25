@@ -100,7 +100,7 @@ It is also possible to add custom patron attributes to SIP2 profiles using the f
 2. Implementation: Defines the code that will be run. - Leave as default
 
 3. Policy: Policy defines the permitted SIP2 commands allowed from SC’s in this institution.
- For example: renewal=”true” means that SC’s at that institution have permission to send renewal item SIP2 commands.
+   For example: renewal=”true” means that SC’s at that institution have permission to send renewal item SIP2 commands.
 
 4. Starting SIP2
 
@@ -578,21 +578,34 @@ sudo vi koha-conf.xml
 
 ldapsearch -H ldaps://host.name  -s base -x  -w "" -d 1
 
-.. note:: Note about hostname:
-	Hostname can either be a alphanumerical name or it can be the LDAP server IP address (its optional to write port number).
-   
-	By default the ldaps default port number is 636, whilst ldap default port number is 389.
+.. Note::
 
-.. note:: Note about the replicate and update fields:
-	The replicate LDAP config field for LDAP in the koha-conf.xml file allow the Koha database to be added to 
-   with a new borrower account whenever a user logs into Koha (either the staff client or OPAC) with their 
-   LDAP username and password (assuming the same username and password does not already exist in the Koha database).
+   Note about hostname:
 
- 	Whereas the update LDAP config field (in the same file allows) allows for user information in the LDAP database 
-   to be synced down to the Koha database.
+   Hostname can either be a alphanumerical name or it can be the LDAP server
+   IP address (its optional to write port number).
    
-	e.g. if someone gets married and their surname changes then the new surname only needs to be updated in the 
-   existing LDAP database and that will be synced down to the Koha database automatically if the update configuration is set to 1.
+   By default the ldaps default port number is 636, whilst ldap default port
+   number is 389.
+
+.. Note::
+
+   Note about the replicate and update fields:
+
+   The replicate LDAP config field for LDAP in the koha-conf.xml file allow the
+   Koha database to be added to with a new borrower account whenever a user
+   logs into Koha (either the staff client or OPAC) with their LDAP username
+   and password (assuming the same username and password does not already exist
+   in the Koha database).
+
+   Whereas the update LDAP config field (in the same file allows) allows for
+   user information in the LDAP database to be synced down to the Koha
+   database.
+   
+   e.g. if someone gets married and their surname changes then the new surname
+   only needs to be updated in the existing LDAP database and that will be
+   synced down to the Koha database automatically if the update configuration
+   is set to 1.
 
 About the mapping fields (the fields highlighted green)
 <city is="l">Athens, OH</city>
