@@ -66,8 +66,8 @@ New system preferences
 **AlwaysLoadCheckoutsTable**
 
 When :ref:`AlwaysLoadCheckoutsTable <alwaysloadcheckoutstable-label>` is set to
-'Do', the checkouts table in the patron account will load automatically without
-staff having to click anything else.
+'Do', the :ref:`checkouts table in the patron account <circ-summary-checkouts-label>`
+will load automatically without staff having to click anything else.
 
 **ForcePasswordResetWhenSetByStaff**
 

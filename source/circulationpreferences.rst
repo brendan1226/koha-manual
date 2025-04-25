@@ -1064,8 +1064,8 @@ Default: Don't
 
 Description:
 
--  In the patron account, any current loans are listed in the 'Checkouts' tab.
-   When this system preference is set to 'Don't', staff have to click the 'Show
+-  In the patron account, any current loans are listed in the :ref:`'Checkouts' <circ-summary-checkouts-label>`
+   tab. When this system preference is set to 'Don't', staff have to click the 'Show
    checkouts' button to load the list of loans. They can choose to tick 'Always
    show checkouts automatically'; their choice will be remembered for the length
    of their browser session.
