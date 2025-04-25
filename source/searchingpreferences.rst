@@ -176,6 +176,39 @@ Description:
    'Elasticsearch' and the :ref:`QueryAutoTruncate <queryautotruncate-label>`
    system preference is set to 'automatically'.
 
+.. _includeseealsofrominsearches-label:
+
+IncludeSeeAlsoFromInSearches
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ *see also from* headings in bibliographic searches. Please note:
+you will need to reindex your bibliographic database when changing this preference. 
+
+Values:
+
+-  Don't include
+
+-  Include
+
+Default: Don't include
+
+Description:
+
+-  When this system preference is set to 'Include', *see also from* authority
+   record headings (fields 5XX) will be indexed by the Koha search engine. A
+   search on a related term will return relevant bibliographic records. For
+   example, when you search for 'Internet literacy', you will also see titles
+   with the heading 'Information literacy' (the related term).
+
+.. Warning::
+
+   You will need to launch a reindex of your bibliographic records when changing
+   this system preference.
+
 .. _includeseefrominsearches-label:
 
 IncludeSeeFromInSearches
