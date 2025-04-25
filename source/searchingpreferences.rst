@@ -198,16 +198,20 @@ Default: Don't include
 
 Description:
 
--  When this system preference is set to 'Include', *see also from* authority
-   record headings (fields 5XX) will be indexed by the Koha search engine. A
-   search on a related term will return relevant bibliographic records. For
-   example, when you search for 'Internet literacy', you will also see titles
-   with the heading 'Information literacy' (the related term).
+-  When this system preference is set to 'Include', the search engine indexer
+   will insert *see also from* headings from authority records (fields 5XX) into
+   bibliographic records when indexing, so that a search on a term will also
+   return records with the related terms.
+   
+-  For example, when set to 'Include': if your authority record
+   for 'Internet literacy' has 'Information literacy' (broader heading) in the
+   550 field, when searching for 'Information literacy' you will also see titles
+   that use solely the narrower heading 'Internet literacy'.
 
 .. Warning::
 
-   You will need to launch a reindex of your bibliographic records when changing
-   this system preference.
+   You will need to do a reindex of your bibliographic records to see the effect
+   of changing this system preference.
 
 .. _includeseefrominsearches-label:
 
@@ -216,28 +220,28 @@ IncludeSeeFromInSearches
 
 Asks: \_\_\_ *see from* (non-preferred form) headings in bibliographic searches.
 
-Default: Don't include
-
 Values:
 
 -  Don't include
 
 -  Include
 
+Default: Don't include
+
 Description:
 
--  When this system preference is set to 'include', the search engine indexer
-   will insert *see from* headings from authority records into bibliographic
-   records when indexing, so that a search on an obsolete term will turn
-   up relevant records. For example when you search for cookery (the old
-   term) you get titles with the heading of cooking (the new term).
+-  When this system preference is set to 'Include', the search engine indexer
+   will insert *see from* headings from authority records (fields 4XX) into
+   bibliographic records when indexing, so that a search on an obsolete term
+   will return newer relevant records. For example, searching for 'cookery'
+   (the old term) will also return titles with the heading 'cooking' (the new term).
 
 |seefrominadvancedsearch|
 
 .. Warning::
 
-    You will need to reindex your bibliographic database when changing
-    this system preference.
+   You will need to do a reindex of your bibliographic records to see the effect
+   of changing this system preference.
 
 .. _queryautotruncate-label:
 
