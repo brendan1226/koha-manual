@@ -1441,18 +1441,21 @@ LoadCheckoutsTableDelay
 
 .. Admonition:: Version
 
-   This system preference was added in Koha version 23.11.
+   This system preference was added in Koha version 23.11 and updated in 24.11.
 
 Asks: Delay the automatic loading of the checkouts table on the checkouts page
-by \_\_\_ seconds when "Always show checkouts automatically" is enabled.
+by \_\_\_ seconds when "Always show checkouts automatically" or
+:ref:`AlwaysLoadCheckoutsTable <alwaysloadcheckoutstable-label>` are enabled.
 
 Default: 0
 
 Description:
 
 -  This system preference is used to delay the loading of the checkouts table
-   in a patron's account to prevent too many service queries when
-   :ref:`checking out <checking-items-out-label>` a number of items in a row.
+   in a patron's account to prevent too many service queries and the system
+   slowing down. This can happen when :ref:`checking out <checking-items-out-label>`
+   a number of items in a row or when a patron has a large number of items
+   already checked out.
 
 -  Enter a positive integer, such as 5, to delay the loading of the table
    and prevent it from reloading after each check out.
