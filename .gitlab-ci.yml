@@ -30,7 +30,7 @@ production:
     - mkdir ~/environments
     - python3 -m venv ~/environments/sphinx-koha-manual
     - source ~/environments/sphinx-koha-manual/bin/activate
-    - python -m pip install sphinx pyenchant sphinxcontrib-spelling sphinx_rtd_theme
+    - python -m pip install sphinx pyenchant sphinxcontrib-spelling sphinx_rtd_theme sphinx_design sphinx_external_toc
     - make html
     - make epub
     - rsync -c -u -r -e "ssh" --del --progress build/html chrisc@www.koha-community.org:/var/www/manual/latest/en/

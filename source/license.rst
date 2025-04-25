@@ -1,3 +1,7 @@
+:orphan:
+
+.. _license-gpl-v3-label:
+
 GNU General Public License version 3
 ====================================
 

@@ -2,42 +2,117 @@
 
 .. _koha-installation-process-label:
 
-Introduction to the Koha installation process
-================================================
+Installing Koha
+===============================================================================
 
-This is the Koha installation manual.
+.. contents::
 
-The Koha installation process uses 2 tools:
+Overview
+-------------------------------------------------------------------------------
 
-* Web installer
-* Onboarding tool
+Koha is server-based software than runs on a GNU/Linux operating system, such 
+as Debian or Ubuntu. It is not a desktop application, and does not run natively
+on Windows or macOS.
 
-This documentation will outline both of these tools.
+Successfully using these installation instructions will result in a working 
+Koha installation, suitable for testing and experimenting. 
 
-What is the Koha web installer?
-_________________________________
-The web installer sets up the database tables that store the all the data you work with in Koha, for example the library branches, patrons and items.
+For production systems, and systems available on the internet, additional steps 
+are required to manage and secure the server. These require specialist skills 
+and are outside the scope of these instructions and support available from the 
+Koha Community.
 
-The web installer starts with a login screen for you to enter the database administrator account credentials.
+.. _koha-recommendations-label:
 
-The installer will then create the tables and fill the tables with data. The next step in the process is to set up a few mandatory first use settings, via the onboarding tool.
+System requirements
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-What is the Koha onboarding tool?
-_________________________________
+Current system requirements and recommendations are available on the Koha wiki 
+at https://wiki.koha-community.org/wiki/System_requirements_and_recommendations
 
-The onboarding tool makes sure you have at least one library, patron category, patron, item type and circulation rule before you start using Koha.
+.. _skill-requirements-label:
 
-If you installed sample data for library, patron category, and/or item type then the screens to create these will be skipped.
+Skill requirements
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You will, however, always have to create a patron (to log into the staff interface at the end of the onboarding tool) and a circulation rule.
+There are many specialist skills required to successfully run a GNU/Linux 
+server-based application such as Koha. These include:
+
+-  System administration: installing Debian and Ubuntu operating systems, using 
+   the command line, installing and configuring packages, managing backups, and 
+   securing services and hardening the server.
+-  Web server administration: configuring and managing the Apache web server.
+-  Database administration: configuring and managing a MariaDB or MySQL database
+   server, including basic SQL and server optimisation.
+-  Search engine: configuring and managing the search engine used by Koha, such 
+   as Zebra (the default search engine), and Elasticsearch or Open Search 
+   (requires separate installation).
+-  Caching services: configuring and managing caching services to help improve 
+   performance, such as memcached and Plack.
+-  Message broker: managing background jobs and queues used by Koha, including 
+   RabbitMQ.
+-  Email server administration: configuring and managing mail servers, used to 
+   send notices to patrons.
+
+These skills can be learned, but expect a steep learning curve (and many 
+challenges along the way) if you are not an experienced GNU/Linux system 
+administrator.
+
+Alternative options
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Other options available to test Koha:
+
+-  `Demo servers <https://koha-community.org/demo/>`_: these are provided by 
+   Koha support providers, include sample data, but are reset each day.
+
+-  `Sandboxes <https://wiki.koha-community.org/wiki/Sandboxes>`_: while 
+   primarily intended for testing changes to Koha, they do provide a functional
+   Koha system, but are deleted when not in use.
+
+-  `Koha development environment <https://gitlab.com/koha-community/koha-testing-docker>`_ (koha-testing-docker, or KTD): primarily intended for 
+   Koha development, the provide a fully configured system with sample data.
+
+-  Installing locally in a virtual machine: it is possible to install Koha 
+   locally using virtual machines, such as Virtual Box, or using the Windows 
+   Subsystem for Linux (WSL).
+
+At the current time there is no production-ready Docker container for Koha.
+
+The main stages for installing Koha
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The three main stages for installing Koha are:
+
+#. **Server install**: Install Koha on a Debian or Ubuntu server using packages.
+#. **Web installer**: Use the web installer to set up the database for Koha.
+#. **Onboarding tool**: Use the onboarding tool to initially configure Koha.
+
+.. _server-install-label:
+
+Server install
+-------------------------------------------------------------------------------
+
+The current instructions to install Koha on a Debian or Ubuntu server are 
+available on the Koha wiki at https://wiki.koha-community.org/wiki/Koha_on_Debian
+
+.. _web-installer-label:
 
 Web installer
-====================
+-------------------------------------------------------------------------------
+
+The web installer sets up the database tables that store the all the data you 
+work with in Koha, for example the library branches, patrons and items.
+
+The web installer starts with a login screen for you to enter the database 
+administrator account credentials.
+
+The installer will then create the tables and fill the tables with data. The 
+next step in the process is to set up a few mandatory first use settings, via 
+the onboarding tool.
 
 Web installer login
-________________________
-
-**Web installer login**
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This login screen is the first screen that appears when installing Koha.
 
@@ -54,9 +129,7 @@ This login screen is the first screen that appears when installing Koha.
 4. *Log in*: Select this button to login
 
 Language picker
-___________________
-
-**Installer start screen**
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This is the first screen of the web installer.
 
@@ -72,7 +145,7 @@ This is the first screen of the web installer.
 2. Click the *Continue to the next step* button to load the next stage of the web installer.
 
 Installer perl modules installed
-___________________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This screen tells you that the installer has all the dependencies it needs, to create the database in the next screen.
 
@@ -83,7 +156,7 @@ This screen tells you that the installer has all the dependencies it needs, to c
 Click on the *Continue to the next step* button to load the next stage of the web installer.
 
 Database settings
-__________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This screen informs you of the database settings and asks you to confirm them by clicking the *Continue to the next step* button.
 
@@ -96,8 +169,6 @@ Database settings
 
 1. **Database settings:** Check these database settings are correct.
 2. Click the *Continue to the next step* button to confirm the database settings
-
-----------------------------------------------------------------------------------------
 
 **Connection established**
 
@@ -113,7 +184,7 @@ Database connection established
 .. Note:: If you have database connection difficulties here, the installer will not proceed. Double check the connection information in your koha-conf.xml file, and verify that the permissions and credentials on the database itself are correct.
 
 Ready to fill tables with data
-____________________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This screen is informing you everything is set up for you to create the database tables in the next screen.
 
@@ -127,7 +198,7 @@ Click the *Continue to the next step* button to load the next stage
   This step can take some time. Please be patient.
 
 Database tables created
-__________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    |image1171|
 
@@ -136,7 +207,7 @@ __________________________
 Click the *Continue to the next step* button
 
 Ready for basic configurations
-__________________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This screen leads onto installing basic configurations necessary to use Koha.
 
@@ -147,13 +218,11 @@ This screen leads onto installing basic configurations necessary to use Koha.
 Click the *Continue to the next step* button
 
 Select MARC flavour
-__________________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You must choose your MARC flavour (format you want the bibliographic (catalog) records to be stored in the database) on this screen:
 
    |image1173|
-
-   Select MARC flavour
 
 1. **Unimarc:** This is frequently used in European countries (except for the UK) such as Italy.
 
@@ -162,12 +231,12 @@ You must choose your MARC flavour (format you want the bibliographic (catalog) r
 3. Click the *Continue to the next step* button to confirm your choices
 
 MARC21 and UNIMARC setup
-___________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. note:: In the previous screen you either choose MARC21 or UNIMARC as your MARC flavour. This page outlines both.
 
 MARC21 setup
-_______________
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 |image1174|
 
@@ -234,7 +303,7 @@ MARC21 setup
 30. Click the *Import* button to install the default and selected data values.
 
 UNIMARC setup
-__________________________________
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 There are only two data values in the UNIMARC advanced setup which are unique:
 
@@ -254,7 +323,7 @@ UNIMARC setup
 3. Click the *Import* button to install the sample data
 
 Selected data added
-____________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 After you have clicked the *Import* button in either the MARC21 or UNIMARC setup screen this screen will appear. It shows you if the selected/default data values were successfully inserted into the database.
 
@@ -273,7 +342,7 @@ After you have clicked the *Import* button in either the MARC21 or UNIMARC setup
 5. Click the *Set up some of Koha's basic requirements* button to go to a redirection screen, which in turn will take you to the onboarding tool.
 
 Redirect to onboarding tool
-__________________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you wait for around 10 seconds this screen should redirect you to the onboarding tool start screen.
 
@@ -284,11 +353,19 @@ If you wait for around 10 seconds this screen should redirect you to the onboard
 .. note::
   If after waiting you are not redirected select the link pointed out by the arrow in the above screenshot.
 
+.. _onboarding-tool-label:
+
 Onboarding tool
-====================
+-------------------------------------------------------------------------------
+
+The onboarding tool makes sure you have at least one library, patron category, patron, item type and circulation rule before you start using Koha.
+
+If you installed sample data for library, patron category, and/or item type then the screens to create these will be skipped.
+
+You will, however, always have to create a patron (to log into the staff interface at the end of the onboarding tool) and a circulation rule.
 
 Create a library
-___________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 The installer will prompt to create the first library or branch if the sample libraries were not installed.
 
 A library in Koha is the digital representation of a "physical" place. More libraries can be added later by going to Administration -> Libraries and groups.
@@ -311,7 +388,7 @@ For example:
 **Library code:** The regular expression that filters the acceptable inputs for library code only accepts up to 10 letters.
 
 Create a patron category
-_____________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 All patrons in Koha must have a patron category. The patron category is like a jelly mold; multiple individual patron accounts can share common characteristics, such as circulation rules, notice frequency, holds allowed, and much more. Koha requires at least one patron category in order to add patrons.
 
@@ -353,7 +430,7 @@ For example:
    |image1156|
 
 Create a patron
-___________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 A superlibrarian patron user is required to log into the Koha staff interface, once the onboarding process has been completed.
 
@@ -394,7 +471,7 @@ For example:
    Create a patron example
 
 Create an item type
-______________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you did not install sample item types in the web installer then this screen will be displayed.
 
@@ -424,7 +501,7 @@ For example:
 .. note:: The regular expression filtering item type code input will only accept letters.
 
 Create a circulation rule
-______________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This screen will always be displayed no matter what sample data you installed with the web installer.
 
@@ -451,7 +528,7 @@ Here you are creating a rule which applies the predefined organizational decisio
 12. Click the *submit* button to create the circulation rule.
 
 Onboarding tool complete
-____________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This page tells you if the circulation rule was created successfully, and that the Koha installation is complete
 
@@ -464,7 +541,7 @@ This page tells you if the circulation rule was created successfully, and that t
 .. _login-staff-label:
 
 Login to access staff interface
-_________________________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 You have now finished using the onboarding tool and can log into the staff interface using the patron account credentials you created in the onboarding tool
 
@@ -498,7 +575,7 @@ For example:
    Login example
 
 Staff interface
-____________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The staff interface should now appear
 
@@ -506,16 +583,16 @@ The staff interface should now appear
 
 .. _advanced-configurations-label:
 
-Advanced configurations
-=======================
+Advanced configuration
+-------------------------------------------------------------------------------
 
 VirtualHost overrides
-_____________________
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Koha allows for the override of some system settings at a VirtualHost level.
 
 OPAC_BRANCH_DEFAULT
-~~~~~~~~~~~~~~~~~~~
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The `OPAC_BRANCH_DEFAULT` directive can be used to specify the default branch for anonymous users of the OPAC.
 

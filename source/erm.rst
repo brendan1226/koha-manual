@@ -2,7 +2,7 @@
 
 .. _erm-label:
 
-E-resource management
+ERM (Electronic resource management)
 ===============================================================================
 
 The E-resource management (ERM) module is used to track the selection,

@@ -2,8 +2,8 @@
 
 .. _configuring-receipt-printers-label:
 
-Configuring receipt printers
-============================
+Receipt printers
+===============================================================================
 
 The following instructions are for specific receipt printers, but can
 probably be used to help with setup of other brands as well.

@@ -2,8 +2,8 @@
 
 .. _administration-label:
 
-Administration
-==============
+Koha administration
+===================
 
 .. _basic-parameters-label:
 

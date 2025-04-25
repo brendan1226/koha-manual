@@ -1,9 +1,11 @@
+:orphan:
+
 .. include:: images.rst
 
 .. _important-links-label:
 
-Important links
-===============
+Useful links
+============
 
 .. _koha-related-label:
 

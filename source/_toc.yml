@@ -1,0 +1,68 @@
+root: index
+subtrees:
+- entries:
+  - file: whatsnew
+  - file: getting-started
+  - file: installation
+  - file: implementing-koha
+    subtrees:
+    - entries:
+      - file: implementation_checklist
+  - file: using-koha
+    entries:
+      - file: about
+      - file: acquisitions
+      - file: cataloging
+      - file: valuebuilder
+      - file: circulation
+      - file: course_reserves
+      - file: erm
+        title: ERM (Electronic resource management)
+      - file: ILL_requests
+        title: ILL (Interlibrary loan requests)
+      - file: administration
+        title: Koha administration
+      - file: lists
+        title: Lists and the cart
+      - file: opac
+      - file: patrons
+      - file: cash_management
+      - file: preservation
+      - file: reports
+      - file: searching
+      - file: serials
+      - file: tools
+  - file: how-tos/index
+  - file: system-administration
+    subtrees:
+    - entries:
+      - file: cron_jobs
+      - file: extending_koha
+      - file: apis_protocols
+      - file: plugins
+      - file: hardware
+      - file: third_party_software
+      - file: webservices
+  - file: globalpreferences
+    subtrees:
+    - entries:
+      - file: accountspreferences
+      - file: acquisitionspreferences
+      - file: administrationpreferences
+      - file: authoritiespreferences
+      - file: catalogingpreferences
+      - file: circulationpreferences
+      - file: enhancedcontentpreferences
+      - file: ermpreferences
+      - file: i18npreferences
+      - file: illpreferences
+      - file: localusepreferences
+      - file: logspreferences
+      - file: opacpreferences
+      - file: patronspreferences
+      - file: preservationpreferences
+      - file: searchingpreferences
+      - file: serialspreferences
+      - file: staffclientpreferences
+      - file: toolspreferences
+      - file: webservicespreferences

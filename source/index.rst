@@ -2,42 +2,59 @@
 Koha Manual (en)
 ================
 
-Author: The Koha Community
+.. grid:: 1 1 2 3 
+   :gutter: 4 
 
-.. include:: images.rst
-.. toctree::
-   :maxdepth: 2
+   .. grid-item-card:: What's new
+      :link: whatsnew
+      :link-type: any 
 
-   whatsnew
-   intro
-   installation
-   globalpreferences
-   administration
-   tools
-   patrons
-   cash_management
-   circulation
-   cataloging
-   valuebuilder
-   course_reserves
-   serials
-   acquisitions
-   erm
-   preservation
-   lists
-   reports
-   opac
-   searching
-   plugins
-   about
-   ILL_requests
-   implementation_checklist
-   cron_jobs
-   webservices
-   apis_protocols
-   extending_koha
-   third_party_software
-   hardware
-   links
-   faq
-   license
+      What's new in the manual.
+
+   .. grid-item-card:: Getting started :bdg-primary:`WIP`
+      :link: getting-started
+      :link-type: any
+
+      New to Koha? A brief overview of Koha, and how to get started. 
+
+   .. grid-item-card:: Installing Koha
+      :link: installation
+      :link-type: any 
+
+      How to install and setup Koha. 
+
+   .. grid-item-card:: Implementing Koha :bdg-primary:`WIP`
+      :link: implementing-koha
+      :link-type: any 
+
+      A guide to implementing Koha—from intial planning to go live.
+
+   .. grid-item-card:: Using Koha
+      :link: using-koha
+      :link-type: any 
+
+      Guides about Koha's modules, features, and tools.
+
+   .. grid-item-card:: How-tos :bdg-primary:`WIP`
+      :link: how-tos/index
+      :link-type: any
+
+      Step-by-step instructions for library workflows and use cases.
+
+   .. grid-item-card:: System administration
+      :link: system-administration
+      :link-type: any
+
+      Managing your Koha system.
+
+   .. grid-item-card:: System preferences
+      :link: globalpreferences 
+      :link-type: any 
+
+      Reference for Koha's system preferences.
+
+----
+
+:ref:`About the manual <introduction-label>` | :ref:`Help and support <help-and-support-label>` | :ref:`Useful links <important-links-label>` | :ref:`Site map <site-map-label>` | :ref:`Glossary <glossary-label>` | :ref:`genindex`
+
+----

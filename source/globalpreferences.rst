@@ -65,10 +65,3 @@ administration section.
    restarting the web server, that one library will no longer see
    highlighted terms. Consult with your system administrator for more
    information.
-
-.. toctree::
-    :maxdepth: 2
-    :hidden:
-    :glob:
-
-    *preferences
