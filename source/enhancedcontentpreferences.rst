@@ -403,7 +403,7 @@ images in Koha:
 
 -  If a book cover is not available from a provider, but is available
    from another one, Koha will be able to display a book cover, which
-   isn't the case if you don't use set Coce up.
+   isn't the case if you don't set Coce up.
 
 -  Since URLs are cached, it isn't necessary for each book cover to
    request, again and again, the provider, and several of them if
