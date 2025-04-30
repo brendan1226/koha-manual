@@ -371,10 +371,10 @@ HighlightOwnItemsOnOPACWhich Values:
 
     **Important**
 
-    This system preference will only effect sites that are not using an XSLT
+    This system preference will only affect sites that are not using an XSLT
     stylesheet. XSLT stylesheets are defined in the
     :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` and
-    :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` preferences.
+    :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` susyem preferences.
 
 .. _libraryname-label:
 
@@ -405,7 +405,7 @@ settings from the default stylesheet.
 
 Description:
 
--  The preference can look for stylesheets in the template directory for
+-  The system preference can look for stylesheets in the template directory for
    your OPAC language, for instance: /koha-tmpl/opac-tmpl/prog/en/css.
    If you upload a custom file, opac-mystyles.css to this directory, you
    can specify it by entering opac-mystyles.css in your
@@ -417,7 +417,7 @@ Description:
    instead using the copy in the browser's cache.
 
 -  If you would rather, you can upload your CSS to another server and
-   enter the full URL pointing to it's location remember to begin the
+   enter the full URL pointing to its location. Remember to begin the
    URL with http://
 
     **Note**
@@ -1586,7 +1586,7 @@ Description:
    be found at
    http://your\_koha\_address/opac-tmpl/bootstrap/css/opac.css. Unlike
    :ref:`OpacAdditionalStylesheet <OpacAdditionalStylesheet-label>` and
-   :ref:`opaclayoutstylesheet <opaclayoutstylesheet-label>` this preference will
+   :ref:`opaclayoutstylesheet <opaclayoutstylesheet-label>` this system preference will
    embed the CSS directly on your OPAC pages.
 
 .. Note::

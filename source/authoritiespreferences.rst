@@ -315,8 +315,8 @@ control field 008 position 06-39 (fixed length data elements).
 
 Description:
 
--  This preference controls the default value in the 008 field on
-   Authority records. It does not effect bibliographic records.
+-  This system preference controls the default value in the 008 field on
+   Authority records. It does not affect bibliographic records.
 
 .. _requirechoosingexistingauthority-label:
 
@@ -360,14 +360,14 @@ Asks: Use the following text for the contents of UNIMARC authority field
 
     **Important**
 
-    Do not include the date (position 00-07) in this preference, Koha
+    Do not include the date (position 00-07) in this system preference, Koha
     will calculate automatically and put that in before the values in
     this preference.
 
 Description:
 
--  This preference controls the default value in the 100 field on
-   Authority records cataloged in UNIMARC. It does not effect
+-  This system preference controls the default value in the 100 field on
+   Authority records cataloged in UNIMARC. It does not affect
    bibliographic records.
 
 .. _useauthoritiesfortracings-label:

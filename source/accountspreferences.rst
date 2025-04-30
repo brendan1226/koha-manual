@@ -141,7 +141,7 @@ Values:
 Description:
 
 -  This preference controls whether or not credits are automatically used to
-   to reduce the owed amounts in a patron's account.
+   reduce the owed amounts in a patron's account.
 
 .. _finepaymentautopopup-label:
 

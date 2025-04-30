@@ -319,7 +319,7 @@ Values:
 
 Description:
 
--  This preference controls whether and item with a lost status
+-  This system preference controls whether an item with a lost status
    (952$1 in MARC21) can be checked in or not.
 
 .. _blockreturnofwithdrawnitems-label:
@@ -339,7 +339,7 @@ Values:
 
 Description:
 
--  This preference controls whether and item with a withdrawn status
+-  This system preference controls whether an item with a withdrawn status
    (952$0 in MARC21) can be checked in or not.
 
 .. _calculatefinesonbackdate-label:
@@ -896,16 +896,16 @@ Values:
 
 Description:
 
--  If this preference is set to 'Allow' then patrons will be able to
+-  If this system preference is set to 'Allow' then patrons will be able to
    check out multiple copies of the same title at the same time. If it's
    set to "Don't allow" then patrons will only be allowed to check out
    one item attached to a record at a time. Regardless of the option
-   chosen in this preference records with subscriptions attached will
+   chosen in this system preference records with subscriptions attached will
    allow multiple check outs.
 
        **Important**
 
-       This will only effect records without a subscription attached.
+       This will only affect records without a subscription attached.
 
 .. _allownotforloanoverride-label:
 
@@ -2763,11 +2763,11 @@ Values:
 
 -  Allow to mark items as lost and notify the patron
 
--  Do not allow to mark items as lot
+-  Do not allow to mark items as lost
 
 Description:
 
--  This preference lets you choose whether the staff can mark items
+-  This system preference lets you choose whether the staff can mark items
    as lost directly from the :ref:`'Holds to pull' list <holds-to-pull-label>`
    if they can't find the item on the shelf.
 
@@ -3659,12 +3659,12 @@ RandomizeHoldsQueueWeight Values:
 
 Descriptions:
 
--  These preferences control how the :ref:`Holds Queue
+-  These system preferences control how the :ref:`Holds Queue
    report <holds-queue-label>` is generated using :ref:`a cron
    job <cron-holds-queue-report-label>`.
 
    If you do not want all of your libraries to participate in the
-   on-shelf holds fulfillment process, you should list the the libraries
+   on-shelf holds fulfillment process, you should list the libraries
    that \*do\* participate in the process here by inputting all the
    participating library's branchcodes, separated by commas ( e.g.
    "MPL,CPL,SPL,BML" etc. ).
@@ -3907,12 +3907,12 @@ Values:
 
 Description:
 
--  Setting this preference to 'Enable' allows you to use the Koha
+-  Setting this system preference to 'Enable' allows you to use the Koha
    interface for :ref:`offline circulation <offline-circulation-utilities-label>`. This system
    preference does not affect the :ref:`Firefox
    plugin <firefox-plugin-label>` or the :ref:`desktop
    application <offline-circ-tool-for-windows-label>`, any of these three options can
-   be used for offline circulation without effecting the other.
+   be used for offline circulation without affecting the other.
 
 .. _autoswitchpatron-label:
 
@@ -4147,10 +4147,10 @@ Values:
 
 Description:
 
--  With this preference set to 'Notify' all books that have overdue
+-  With this system preference set to 'Notify' all books that have overdue
    fines owed on them will pop up a warning when checking them in. This
-   warning will need to acknowledged before you can continue checking
-   items in. With this preference set to 'Don't notify,^ you will still
+   warning will need to be acknowledged before you can continue checking
+   items in. With this preference set to 'Don't notify,' you will still
    see fines owed on the patron record, you just won't have an
    additional notification at check in.
 
@@ -4357,7 +4357,7 @@ Values:
 Description:
 
 -  When items that are not currently checked out are checked in they
-   don't show on the list of checked in items. This preference allows
+   don't show on the list of checked in items. This system preference allows
    you to choose how you'd like the log of checked in items displays.
 
 .. _specifyduedate-label:
@@ -4459,7 +4459,7 @@ Values:
 
 Description:
 
--  Koha can track the number of times and item is checked out and store
+-  Koha can track the number of times an item is checked out and store
    that on the item record in the database. This information is not
    stored by default. Setting this preference to 'Do' will tell Koha to
    track that info every time the item is checked out in real time.

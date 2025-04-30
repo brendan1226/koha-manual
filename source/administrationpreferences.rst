@@ -5,7 +5,7 @@
 Administration
 --------------------------------
 
-These preferences are general settings for your system.
+These system preferences are general settings for your system.
 
 *Get there:* More > Administration > System preferences >
 Administration
@@ -262,7 +262,7 @@ Description:
 Interface options
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-These preference are related to your Koha interface
+These system preferences are related to your Koha interface.
 
 .. _addressforfailedoverduenotices-label:
 
@@ -542,7 +542,7 @@ Description:
 Login options
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-These preferences are related to logging into your Koha system
+These system preferences are related to logging into your Koha system.
 
 .. _autolocation-label:
 
@@ -904,7 +904,7 @@ Share anonymous usage statistics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 As an open source project Koha is used all over the world. These
-preference will help us keep more accurate statistics on where Koha is
+system preferences will help us keep more accurate statistics on where Koha is
 being used. If you choose to share your information, it will be
 published on the `Hea Koha community
 website <http://hea.koha-community.org>`__. You will need to enable the

@@ -163,10 +163,10 @@ Values:
 
 Description:
 
--  This preference makes it possible to either allow or prevent Amazon
+-  This system preference makes it possible to either allow or prevent Amazon
    cover images from being displayed in the Staff Client. Cover images
    are retrieved by Amazon, which pulls the content based on the first
-   ISBN number in the item's MARC record. Amazon offers this service
+   ISBN in the item's MARC record. Amazon offers this service
    free of charge. If the value for this preference is set to "Show",
    the cover images will appear in the Staff Client, and if it is set to
    "Don't show", the images will not appear. Finally, if you're using
@@ -217,10 +217,10 @@ Values:
 
 Description:
 
--  This preference makes it possible to either allow or prevent Amazon
+-  This system preference makes it possible to either allow or prevent Amazon
    cover images from being displayed in the OPAC. Cover images are
    retrieved by Amazon, which pulls the content based on the first ISBN
-   number in the item's MARC record. Amazon offers this service free of
+   in the item's MARC record. Amazon offers this service free of
    charge. If the value for this preference is set to "Show", the cover
    images will appear in the OPAC, and if it is set to "Don't show", the
    images will not appear. Finally, if you're using Amazon cover images,
@@ -1508,12 +1508,12 @@ Values:
 
 Description:
 
--  This preference allows staff and patrons to review the Table of
+-  This system preference allows staff and patrons to review the Table of
    Contents from a wide variety of publications from popular self-help
    books to conference proceedings. Specific Information access is the
    main purpose for this option, allowing patrons guidance to their
    preferred section of the book. Special arrangements with selected
-   book services is used to obtain the table of contents for new
+   book services are used to obtain the table of contents for new
    publications each year. Automatic links provided by the ISBNs within
    local MARC records are required to integrate Syndetics secured,
    high-speed Internet servers to the library OPACs. For more
@@ -1559,12 +1559,12 @@ Description:
 
 -  The dictionary includes a list of accepted and rejected tags. The
    accepted list includes all the tags that have been preallowed. The
-   rejected list includes tags that are not allowed. This preference
+   rejected list includes tags that are not allowed. This system preference
    identifies the "accepted" dictionary used. Ispell is an open source
    dictionary which can be used as a list of accepted terms. Since the
-   dictionary allows for accurately spelled obscenities, the libraries
+   dictionary allows for accurately spelled obscenities, the library's
    policy may dictate that modifications are made to the Ispell
-   dictionary if this preference is use. For more information about
+   dictionary if this system preference is used. For more information about
    Ispell http://www.gnu.org/software/ispell/ispell.html. Enter the path
    on your server to a local Ispell executable, used to set
    $Lingua::Ispell::path.

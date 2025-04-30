@@ -517,7 +517,7 @@ To add a new item type,
          and you don't want those to appear in the OPAC, use the
          :ref:`OpacHiddenItems <OpacHiddenItems-label>` system preference.
 
-   -  Not for loan: check this option for items type that should not circulate.
+   -  Not for loan: check this option for item types that should not circulate.
       Items marked 'Not for loan' will appear in the catalog, but cannot
       be checked out to patrons.
 
