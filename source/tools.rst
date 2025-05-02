@@ -3709,6 +3709,9 @@ Display locations
 
 -  Staff interface locations
 
+   -  IntranetmainUserblock: content will appear at the bottom of the
+      staff interface homepage, underneath the module icons.
+
    -  StaffAcquisitionsHome: content will appear at the bottom of the
       :ref:`Acquisitions module <acquisitions-label>` main page.
 

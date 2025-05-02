@@ -314,6 +314,11 @@ See also:
 IntranetmainUserblock
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+      This system preference is deprecated as of version 24.11 of Koha. It is
+      now an :ref:`HTML customization location <html-customizations-label>`.
+
 Asks: Show the following HTML in its own column on the main page of the staff 
 interface
 
@@ -323,8 +328,6 @@ Description:
    page. You can add links, memos or any other content.
 
 |IntranetmainUserblock|
-
-|IntranetmainUserblock-html|
 
 See also:
 

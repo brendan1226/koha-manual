@@ -837,10 +837,7 @@
         :alt: The HTML code entered in IntranetCirculationHomeHTML
 
 .. |IntranetmainUserblock| image:: images/admin/globalprefs/IntranetmainUserblock.png
-        :alt: Screenshot that shows where the content of IntranetmainUserBlock appears on the staff interface's main page, under the module buttons
-
-.. |IntranetmainUserblock-html| image:: images/admin/globalprefs/IntranetmainUserblock-html.png
-        :alt: The HTML code entered in IntranetmainUserBlock
+        :alt: There is a block of text below the module icons on the staff interface homepage, with the title IntranetmainUserBlock and some bullet points.
 
 .. |IntranetNav| image:: images/admin/globalprefs/IntranetNav.png
         :alt: Screenshot that shows where the content of IntranetNav is displayed at the top of the staff interface pages, to the right of the More menu

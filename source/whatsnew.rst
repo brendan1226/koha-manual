@@ -58,6 +58,18 @@ if needed.
 
 This is available for the notices and slips that come with Koha.
 
+.. _whats-new-24-11-html-customization-new-locations-label:
+
+New display locations for HTML customizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are new display locations for the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+-  IntranetmainUserblock: content will appear at the bottom of the staff interface
+   homepage, underneath the module icons. This display location replaces the
+   deprecated IntranetmainUserblock system preference.
+
 .. _whats-new-24-11-new-system-preferences-label:
 
 New system preferences
