@@ -4150,7 +4150,7 @@ Description:
 -  With this system preference set to 'Notify' all books that have overdue
    fines owed on them will pop up a warning when checking them in. This
    warning will need to be acknowledged before you can continue checking
-   items in. With this preference set to 'Don't notify,' you will still
+   items in. With this preference set to 'Don't notify', you will still
    see fines owed on the patron record, you just won't have an
    additional notification at check in.
 

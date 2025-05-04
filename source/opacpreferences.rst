@@ -374,7 +374,7 @@ HighlightOwnItemsOnOPACWhich Values:
     This system preference will only affect sites that are not using an XSLT
     stylesheet. XSLT stylesheets are defined in the
     :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` and
-    :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` susyem preferences.
+    :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` system preferences.
 
 .. _libraryname-label:
 
