@@ -435,6 +435,39 @@ Description:
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    to be able to create and edit saved search filters.
 
+.. _searchcancelledinvalidISBNISSN:
+
+SearchCancelledAndInvalidISBNandISSN
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ search for cancelled or invalid forms of ISBN/ISSN when performing
+ISBN/ISSN search (when using Elasticsearch). 
+
+Values:
+
+-  Don't
+
+-  Do
+
+Default: Don't
+
+Description:
+
+-  This system preference controls whether an ISBN or ISSN search will return
+   records that have the search term in the 020$z MARC field (Cancelled/invalid ISBN)
+   or 022$z (Cancelled ISSN) respectively.
+
+-  Cancelled or invalid ISBN or ISSN will be returned by a keyword search regardless.
+   This system preference applies solely when searching the ISBN or ISSN fields.
+
+-  This system preference is only relevant if using Elasticsearch as the Koha search
+   engine. If your :ref:` SearchEngine system preference <searchengine-label>`
+   is set to `Zebra`, SearchCancelledAndInvalidISBNandISSN will not apply.
+
 .. _tracecompletesubfields-label:
 
 TraceCompleteSubfields
