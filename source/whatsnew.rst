@@ -103,6 +103,13 @@ The :ref:`OPACVirtualCard and OPACVirtualCardBarcode <opacvirtualcard-label>`
 system preferences enable an electronic version of the patron's library card
 barcode, which they can access when logged in to the OPAC.
 
+**SearchCancelledAndInvalidISBNandISSN**
+
+The :ref:`SearchCancelledAndInvalidISBNandISSN <searchcancelledinvalidISBNISSN>`
+system preference controls whether an ISBN or ISSN search will return records
+that have the search term in the 020$z MARC field (Cancelled/invalid ISBN) or
+022$z (Cancelled ISSN) respectively.
+
 **SuggestionsLog**
 
 Set the new :ref:`SuggestionsLog <suggestionslog-label>` system preference to 'Log'
