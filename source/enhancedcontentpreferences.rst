@@ -406,26 +406,23 @@ images in Koha:
    isn't the case if you don't set Coce up.
 
 -  Since URLs are cached, it isn't necessary for each book cover to
-   request, again and again, the provider, and several of them if
-   necessary.
+   be requested again.
 
 -  Amazon book covers are retrieved with Amazon Product Advertising
    API, which means that more covers are retrieved (ISBN13).
 
-    **Important**
+   .. Important::
 
-    Coce does not come bundled with Koha. Your Koha install will not
-    already have a Coce server set up. Before enabling this
-    functionality you will want to be sure to have a Coce server set
-    up. Instructions on installing and setting up Coce can be found
-    on the official github page at https://github.com/fredericd/coce.
+      Coce does not come bundled with Koha. Your Koha install will not
+      already have a Coce server set up. Before enabling this
+      functionality you will want to be sure to have a Coce server set
+      up. Instructions on installing and setting up Coce can be found
+      on the official github page at https://github.com/fredericd/coce.
 
 .. _intranetcoce-label:
 
 IntranetCoce
 ^^^^^^^^^^^^^^^^
-
-Default: Don't enable
 
 Asks: \_\_\_ a Coce image cache service in the staff interface.
 
@@ -434,6 +431,8 @@ Values:
 -  Don't enable
 
 -  Enable
+
+Default: Don't enable
 
 Description:
 
@@ -446,8 +445,6 @@ Description:
 OpacCoce
 ^^^^^^^^^^^^^^^^
 
-Default: Don't enable
-
 Asks: \_\_\_ a Coce image cache service in the OPAC.
 
 Values:
@@ -455,6 +452,8 @@ Values:
 -  Don't enable
 
 -  Enable
+
+Default: Don't enable
 
 Description:
 
