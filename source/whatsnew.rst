@@ -75,6 +75,12 @@ There are new display locations for the
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**AllowItemsOnLoanCheckoutSIP**
+
+The :ref:`AllowItemsOnLoanCheckoutSIP <allowitemsonloancheckoutsip-label>`
+system preference controls whether a patron can check out on a SIP self-service
+kiosk an item currently on loan to someone else.
+
 **AlwaysLoadCheckoutsTable**
 
 When :ref:`AlwaysLoadCheckoutsTable <alwaysloadcheckoutstable-label>` is set to
