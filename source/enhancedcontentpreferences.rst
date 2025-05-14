@@ -411,13 +411,13 @@ images in Koha:
 -  Amazon book covers are retrieved with Amazon Product Advertising
    API, which means that more covers are retrieved (ISBN13).
 
-   .. Important::
+.. Important::
 
-      Coce does not come bundled with Koha. Your Koha install will not
-      already have a Coce server set up. Before enabling this
-      functionality you will want to be sure to have a Coce server set
-      up. Instructions on installing and setting up Coce can be found
-      on the official github page at https://github.com/fredericd/coce.
+   Coce does not come bundled with Koha. Your Koha install will not
+   already have a Coce server set up. Before enabling this
+   functionality you will want to be sure to have a Coce server set
+   up. Instructions on installing and setting up Coce can be found
+   on the official github page at https://github.com/fredericd/coce.
 
 .. _intranetcoce-label:
 
