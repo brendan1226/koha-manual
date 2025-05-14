@@ -854,21 +854,23 @@ Description:
 AllowItemsOnHoldCheckoutSIP
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ checkouts of items reserved to someone else via SIP checkout 
-messages.
-
-Default: Don't allow
+Asks: \_\_\_ checkouts of items reserved to someone else via SIP checkout
+messages. If allowed do not generate RESERVED warning. This allows self
+checkouts for those items. If using the holds queue items with pending holds
+will be marked as "unavailable" if this set to "Don't allow". 
 
 Values:
 
--  Allow
-
 -  Don't allow
 
-    **Important**
+-  Allow
 
-    This system preference relates only to SIP-based self-checkout, not
-    Koha's web based self checkout.
+Default: Don't allow
+
+.. Note::
+
+   This system preference relates only to SIP-based self-checkout, not
+   Koha's web based self checkout.
 
 Description:
 
