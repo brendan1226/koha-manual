@@ -3712,6 +3712,12 @@ Display locations
    -  IntranetmainUserblock: content will appear at the bottom of the
       staff interface homepage, underneath the module icons.
 
+      .. Admonition:: Version
+
+         Prior to Koha version 24.11, this was a system preference. See
+         :ref:`IntranetmainUserblock <intranetmainuserblock-label>`
+         for more information.
+
    -  StaffAcquisitionsHome: content will appear at the bottom of the
       :ref:`Acquisitions module <acquisitions-label>` main page.
 
