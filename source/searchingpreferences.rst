@@ -502,8 +502,8 @@ Description:
    This system preference applies solely when searching the ISBN or ISSN fields.
 
 -  This system preference is only relevant if using Elasticsearch as the Koha search
-   engine. If your :ref:` SearchEngine system preference <searchengine-label>`
-   is set to `Zebra`, SearchCancelledAndInvalidISBNandISSN will not apply.
+   engine. If your :ref:`SearchEngine system preference <searchengine-label>`
+   is set to 'Zebra', SearchCancelledAndInvalidISBNandISSN will not apply.
 
 .. _tracecompletesubfields-label:
 
