@@ -117,7 +117,7 @@ this process.
         
             systemctl status koha-oclc-connexion
 
-More information on using OCLC_Connexion_Client or OCLC WorldShare_Record_Manager
+More information on using OCLC Connexion Client or OCLC WorldShare Record_Manager
 is available on the Koha Wiki at https://wiki.koha-community.org/wiki/OCLC_Connexion_Client
 or https://wiki.koha-community.org/wiki/OCLC_Worldshare_Collection_Manager
 
