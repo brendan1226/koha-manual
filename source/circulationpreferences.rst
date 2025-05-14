@@ -911,8 +911,11 @@ Description:
 -  Setting this system preference to 'Allow' will be particularly useful for
    libraries that have unstaffed hours. It means that even if an item was not
    correctly checked in and is still marked as checked out in Koha, the patron
-   who picks it from the library shelves will still be able to borrow it
-   without needing the help of a librarian.
+   who picks it from the library shelves will still be able to borrow it on the
+   self-service kiosk without needing the help of a librarian.
+
+-  This system preference has no impact on checkouts performed by library staff
+   using the Koha staff interface.
 
 .. _allowmultipleissuesonabiblio-label:
 
