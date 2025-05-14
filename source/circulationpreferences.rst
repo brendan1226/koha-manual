@@ -879,6 +879,41 @@ Description:
 -  If you would like Koha to prevent people from checking out books that are 
    on hold for someone else set this preference to 'Don't allow'.
 
+.. _allowitemsonloancheckoutsip-label:
+
+AllowItemsOnLoanCheckoutSIP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ checkouts of items already checked out to someone else via SIP
+checkout messages. If allowed do not generate ISSUED_TO_ANOTHER warning. This
+allows self checkouts for those items. 
+
+Values:
+
+-  Don't allow
+
+-  Allow
+
+Default: Don't allow
+
+Description:
+
+-  This system preference controls whether a patron can check out on a SIP
+   self-service kiosk an item currently on loan to someone else.
+
+-  If set to 'Don't allow', the kiosk will block checkouts of items already on
+   loan.
+
+-  Setting this system preference to 'Allow' will be particularly useful for
+   libraries that have unstaffed hours. It means that even if an item was not
+   correctly checked in and is still marked as checked out in Koha, the patron
+   who picks it from the library shelves will still be able to borrow it
+   without needing the help of a librarian.
+
 .. _allowmultipleissuesonabiblio-label:
 
 AllowMultipleIssuesOnABiblio
