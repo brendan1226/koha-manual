@@ -991,6 +991,10 @@ Description:
    entries to the host records<easy-analytics-label>`, and this system
    preference adds several new menu options to the staff cataloging detail
    pages to allow that to happen.
+-  Choosing 'Don't show' will result in the linked item record from the host
+   record not displaying as the analytic's item in the catalog details display.
+-  Choosing 'Show' will result in the linked item record from the host 
+   record displaying as the analytic's item in the catalog details display.
 
 .. Warning::
 
