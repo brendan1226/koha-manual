@@ -569,8 +569,8 @@ TrackLastPatronActivityTriggers
    :ref:`TrackLastPatronActivity <tracklastpatronactivity-label>`.
 
 Asks: Select which patron activities should be tracked to signify patron
-activity. The first time each day that one of these activities occurs,
-borrowers.lastseen will update with the current date and time. \_\_\_
+activity. Each time that one of these activities occurs, borrowers.lastseen will
+update with the current date and time. \_\_\_
 
 Default: none
 
@@ -578,24 +578,35 @@ Values:
 
 -  [Select all]
 
+-  Checking in an item
+
 -  Checking out an item
 
 -  Connection to Koha via SIP or ILSDI
 
--  Login
+-  Creating a patron
 
--  Places an article request
+   .. Admonition:: Version
+
+      This option was first introduced in version 24.11 of Koha.
+
+-  Logging in
 
 -  Placing a hold on an item
 
--  Renewing an item
+-  Placing an article request
 
--  Returning an item
+-  Renewing an item
 
 Description:
 
--  This system preference allows libraries to decide which action triggers an
-   update of the patron's "Date last seen".
+-  This system preference allows libraries to decide which actions trigger an
+   update of the patron's "Date last seen" (database field borrowers.lastseen).
+   This date gives an indication of activity on the patron's account, which is
+   used for library statistics reporting and workflows.
+
+   -  Checking in an item: date last seen is updated when
+      :ref:`staff checks in an item <check-in-(returning)-label>` for the patron.
 
    -  Checking out an item: date last seen is updated when staff
       :ref:`checks out an item to the patron <check-out-(issuing)-label>`.
@@ -603,12 +614,23 @@ Description:
    -  Connection to Koha via SIP or ILSDI: date last seen is updated when the
       patron logs into a third-party service using SIP or ILSDI (online
       resources, for example).
+   
+   -  Creating a patron: date last seen is filled at the time the patron's
+      account is created.
 
-   -  Login: date last seen is updated when
+      -  If this option is not selected, the date last seen field is empty
+         when a patron is first created.
+
+   -  Logging in: date last seen is updated when
       :ref:`the patron logs into the OPAC <your-account-label>` or when
       a staff member logs into the staff interface.
 
-   -  Places an article request: date last seen is updated when the patron
+   -  Placing a hold on an item: date last seen is updated when the patron
+      :ref:`places a hold in the OPAC <placing-holds-label>`, or when a staff
+      member :ref:`places a hold in the staff interface <placing-holds-in-staff-client-label>`
+      on the patron's behalf.
+
+   -  Placing an article request: date last seen is updated when the patron
       places an article request in the OPAC, or when a staff member
       :ref:`places an article request in the staff interface <placing-article-requests-label>`
       on behalf of the patron.
@@ -616,9 +638,12 @@ Description:
    -  Renewing an item: date last seen is updated either when
       :ref:`staff renews a checked out item for the patron <renewing-label>`, or
       :ref:`the patron renews their checkout through their OPAC account <your-summary-label>`.
+   
+   .. Note::
 
-   -  Returning an item: date last seen is updated when
-      :ref:`staff checks in an item <check-in-(returning)-label>` for the patron.
+      The date last seen will only be updated the first time each day that one
+      of the selected activities occur. If another activity takes place later
+      that same day, the value in borrowers.lastseen will not change.
 
 -  If no activities are selected, patron activity is not tracked and the
    borrowers.lastseen field is not updated.

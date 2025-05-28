@@ -165,6 +165,13 @@ system preference was a simple on/off switch. It now allows more flexibility.
 The system preference can be overridden by the setting in
 :ref:`patron categories <adding-a-patron-category-label>`.
 
+**TrackLastPatronActivityTriggers**
+
+The :ref:`TrackLastPatronActivityTriggers system preference <tracklastpatronactivitytriggers-label>`
+allows library teams to choose which actions update the patron's last seen date.
+A new option has been added: 'Creating a patron'. When selected, the last seen date
+will be filled at the point of creation of the patron's account.
+
 .. _whats-new-24-11-command-line-tools-label:
 
 New and improved command-line tools
