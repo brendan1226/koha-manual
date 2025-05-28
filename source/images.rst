@@ -2639,6 +2639,9 @@
 .. |opacrecorddetails| image:: images/opac/opacrecorddetails.png
         :alt: Bibliographic record details page in the OPAC
 
+.. |opacsearch-linkoverdrive| image:: images/opac/opacsearch-linkoverdrive.png
+        :alt: Results of OPAC search for 'garden'. Above the list of titles, the main heading is 'Your search returned 2 results.' A smaller hyperlink underneath reads: 'Found 692 results in the library's OverDrive collection.'
+
 .. |opacsearchresultsingle| image:: images/opac/opacsearchresultsingle.png
         :alt: A single search result in the OPAC, visible is a checkbox on the left, some bibliographic information, the title being a link, availability of items, star ratings, place hold option, place recall option, save to lists option and add to cart option
 
@@ -2674,6 +2677,9 @@
 
 .. |opacvirtualcard| image:: images/opac/opacvirtualcard.png
         :alt: The 'My virtual card' tab of the patron's OPAC account, showing a large barcode above the text 'Library: Riverside'.
+
+.. |overdrivesearchresults| image:: images/opac/overdrivesearchresults.png
+        :alt: OPAC OverDrive search for 'garden', with the mention 'Found 692 results in the library's OverDrive collection' above a list of titles.
 
 .. |passwordrecover| image:: images/opac/passwordrecover.png
         :alt: Forgotten password recovery form, showing the explanation: 'To reset your password, enter your login or your email address.' Underneath are two input fields entitled Card number and Email, and a 'Submit' button.
@@ -3775,7 +3781,6 @@
 .. |image50| image:: images/admin/globalprefs/HTML5MediaEnabled-staff.png
 .. |image55| image:: images/admin/globalprefs/novelisttab.png
 .. |image56| image:: images/admin/globalprefs/novelistside.png
-.. |image57| image:: images/admin/globalprefs/Overdrive.png
 .. |image59| image:: images/admin/globalprefs/TagsInputOnDetail.png
 .. |image63| image:: images/admin/globalprefs/hidelostitems.png
 .. |image64| image:: images/admin/globalprefs/LibraryName.png

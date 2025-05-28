@@ -1112,17 +1112,52 @@ Values:
 .. _overdrive-label:
 
 Overdrive
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-OverDrive is a paid-for service. You must first contact OverDrive directly
-for pricing and subscription information. Enabling this service will
-integrate Overdrive results in your OPAC searches. You will have to
-apply for these 3 pieces of information through an application as an API
-developer. Overdrive API applications are evaluated once a week so you
-may not be able to use this feature immediately after signing up. To
-learn more please contact your OverDrive representative.
+OverDrive is a paid-for service. You must first contact OverDrive directly for
+pricing and subscription information. Using the system preferences below will
+integrate :ref:`Overdrive results in your OPAC searches <opac-overdrivesearch-label>`.
 
-|image57|
+Additionally, you can use :ref:`OverDriveCirculation <overdrivecirculation-and-overdriveusername-and-overdrivepasswordrequired-label>`
+to allow your patrons to manage their OverDrive checkouts from their Koha OPAC account.
+
+Once your library has a subscription, you will need to request from OverDrive:
+
+-  the OverDrive Authname for your subscription
+
+-  OverDrive API Client key and Client secret
+
+-  OverDrive Library ID
+
+-  OverDrive Website ID
+
+.. _opacoverdrive-label:
+
+OPACOverDrive
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_  OverDrive integration in the OPAC.
+
+Values:
+
+-  Don't enable
+
+-  Enable
+
+Default: Don't enable
+
+Description:
+
+-  This system preference acts as the main switch for the OverDrive integration
+   in the OPAC.
+
+-  Before switching this preference to 'Enable', add your :ref:`OverDriveAuthname <overdriveauthname-label>`,
+   :ref:`OverDriveLibraryID <overdrivelibraryid-label>`,
+   :ref:`OverDriveClientKey and OverDriveClientSecret <overdriveclientkey-and-overdriveclientsecret-label>`.
 
 .. _overdriveauthname-label:
 

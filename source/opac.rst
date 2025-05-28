@@ -869,52 +869,6 @@ as in  their recall history list.
 Enhanced content
 -------------------------------------------
 
-.. _opac-tagging-label:
-
-Tagging
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Depending on the settings for the :ref:`TagsEnabled <TagsEnabled-label>`,
-:ref:`TagsInputOnList <TagsInputOnList-label>` and
-:ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preferences, patrons
-may be able to add tags to bibliographic records from the search results and/or
-from the bibliographic records' detail page.
-
-If you are allowing patrons to add tags from the search results list (see
-:ref:`TagsInputOnDetail <TagsInputOnDetail-label>`), patron will see an 'Add
-tag' button below each result and a 'Tag' option at the top of the screen.
-
-|opacsearchresults|
-
-To add a tag to one item, click 'Add tag', type the tag or tags (separated by
-commas) in the 'New tag' box and click 'Add'. You will be presented with a
-confirmation of your tags being added.
-
-|tagsadded-results|
-
-From the results you can also tag items in bulk by clicking the
-checkboxes on the left and then clicking the 'Tag' button at the top.
-After clicking the button it will change into an input box for you to
-add tags to all of the items you have selected.
-
-|tagaddmultiple-results|
-
-If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
-enabled, patrons will also have the possibility to add tags from a
-:ref:`list <lists-opac-label>` and from the :ref:`cart <cart-opac-label>`.
-
-If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
-enabled, patrons will have the possibility of adding tags from the record detail
-page by clicking the 'Add tag(s)' link. The link will be replaced by an input
-box.
-
-|tagadd-detail|
-
-Emojis can also be included using the emoji picker when adding tags from the
-record detail page.
-
-|emojipicker|
-
 .. _opac-comments-label:
 
 Comments
@@ -960,6 +914,73 @@ set to show then you'll see the approved comments on that page.
 
 From this page patrons can subscribe to the recent comments using RSS if
 they would like.
+
+.. _opac-overdrivesearch-label:
+
+OverDrive
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If the :ref:`OverDrive system preferences <overdrive-label>` are used, an
+OPAC search will also search the library's OverDrive collection.
+
+After conducting a search, you will see a hyperlink above the library catalogue
+results: 'Found X results in the library's OverDrive collection'.
+
+|opacsearch-linkoverdrive|
+
+When you click on this link, you will see all the corresponding OverDrive
+results without navigating away from the OPAC.
+
+|overdrivesearchresults|
+
+Clicking on a title in this list will take you to the record on the OverDrive
+website.
+
+.. _opac-tagging-label:
+
+Tagging
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Depending on the settings for the :ref:`TagsEnabled <TagsEnabled-label>`,
+:ref:`TagsInputOnList <TagsInputOnList-label>` and
+:ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preferences, patrons
+may be able to add tags to bibliographic records from the search results and/or
+from the bibliographic records' detail page.
+
+If you are allowing patrons to add tags from the search results list (see
+:ref:`TagsInputOnDetail <TagsInputOnDetail-label>`), patron will see an 'Add
+tag' button below each result and a 'Tag' option at the top of the screen.
+
+|opacsearchresults|
+
+To add a tag to one item, click 'Add tag', type the tag or tags (separated by
+commas) in the 'New tag' box and click 'Add'. You will be presented with a
+confirmation of your tags being added.
+
+|tagsadded-results|
+
+From the results you can also tag items in bulk by clicking the
+checkboxes on the left and then clicking the 'Tag' button at the top.
+After clicking the button it will change into an input box for you to
+add tags to all of the items you have selected.
+
+|tagaddmultiple-results|
+
+If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
+enabled, patrons will also have the possibility to add tags from a
+:ref:`list <lists-opac-label>` and from the :ref:`cart <cart-opac-label>`.
+
+If the :ref:`TagsInputOnDetail <TagsInputOnDetail-label>` system preference is
+enabled, patrons will have the possibility of adding tags from the record detail
+page by clicking the 'Add tag(s)' link. The link will be replaced by an input
+box.
+
+|tagadd-detail|
+
+Emojis can also be included using the emoji picker when adding tags from the
+record detail page.
+
+|emojipicker|
 
 .. _zotero-label:
 

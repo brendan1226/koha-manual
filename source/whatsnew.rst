@@ -130,7 +130,12 @@ The new :ref:`OpacMetaRobots <opacmetarobots-label>` system preference lets you
 set a generic meta tag in your OPAC to control how search engine crawlers find
 and index your site.
 
-.. OPACOverDrive
+**OPACOverDrive**
+
+The :ref:`OPACOverDrive <opacoverdrive-label>` system preference acts as the main
+switch for the OverDrive integration in the OPAC. It makes it easier for libraries
+to disable OverDrive features, without having to remove one or more of their
+OverDrive credentials.
 
 **OPACShowLibraries**
 
