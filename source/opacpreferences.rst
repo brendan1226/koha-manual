@@ -160,8 +160,13 @@ Description:
 See also:
 
 -  :ref:`AuthorityXSLTOpacResultsDisplay <authorityxsltopacresultsdisplay-label>`
+   for authority search results in the OPAC
 
--  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>`
+-  :ref:`OPACXSLTDetailsDisplay <OPACXSLTDetailsDisplay-label>` for bibliographic
+   record display in the OPAC
+
+-  :ref:`AuthorityXSLTDetailsDisplay <authorityxsltdetailsdisplay-label>` for
+   authority record display in the staff interface
 
 .. _authorityxsltopacresultsdisplay-label:
 
@@ -206,11 +211,14 @@ Description:
 
 See also:
 
--  :ref:`OPACXSLTListsDisplay <OPACXSLTListsDisplay-label>`
+-  :ref:`AuthorityXSLTOpacDetailsDisplay <authorityxsltopacdetailsdisplay-label>`
+   for authority records display in the OPAC
 
--  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
+-  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` for bibliographic
+   record results in the OPAC
 
--  :ref:`AuthorityXSLTResultsDisplay <authorityxsltresultsdisplay-label>`
+-  :ref:`AuthorityXSLTResultsDisplay <authorityxsltresultsdisplay-label>` for
+   authority search results in the staff interface
 
 .. _bibliodefaultview-label:
 

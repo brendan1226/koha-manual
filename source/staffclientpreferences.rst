@@ -13,6 +13,55 @@ interface
 Appearance
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _authorityxsltdetailsdisplay-label:
+
+AuthorityXSLTDetailsDisplay
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: Display authority details in the staff interface using XSLT stylesheet at: \_\_\_
+
+Default: empty (uses the default non-XSLT display)
+
+Description:
+
+-  XSLT stylesheets allow for the customization of the details shown on the
+   screen when viewing a record. This system preference allows you to choose
+   the appearance of full authority records in the staff interface. You can
+   either use the default look that comes with Koha (no XSLT) or design your own
+   stylesheet.
+
+-  To use the default display rather than a custom XSLT display, leave this
+   system preference empty.
+
+-  To use a custom display, either:
+
+   -  enter a path to an XSLT file, e.g. :code:`/path/to/koha/and/your/stylesheet.xsl`
+
+   -  enter a URL to an external stylesheet, e.g. :code:`https://mykohaopac.org/stylesheet.xsl`
+
+-  In a multi-language system, use :code:`{langcode}` in the file path or
+   external URL to tell Koha to look in the right language folder, e.g.
+   :code:`http://mykohaopac.org/{langcode}/stylesheet.xsl`
+
+-  If you have different stylesheets for different authority types, use the
+   :code:`{authtypecode}` placeholder for the authority type code in the file
+   path or external URL, e.g. :code:`http://mykohaopac.org/{authtypecode}/stylesheet.xsl`
+
+See also:
+
+-  :ref:`AuthorityXSLTResultsDisplay <authorityxsltresultsdisplay-label>` for
+   authority search results in the staff interface
+
+-  :ref:`XSLTDetailsDisplay <xsltdetailsdisplay-label>` for bibliographic record
+   display in the staff interface
+
+-  :ref:`AuthorityXSLTOpacDetailsDisplay <authorityxsltopacdetailsdisplay-label>`
+   for authority record display in the OPAC
+
 .. _authorityxsltresultsdisplay-label:
 
 AuthorityXSLTResultsDisplay
@@ -23,42 +72,41 @@ at: \_\_\_
 
 Default: empty (uses the default non-XSLT display)
 
-Values:
-
--  Enter a path to an XSLT file
-
-   -  For example, /path/to/koha/and/your/stylesheet.xsl
-
-   -  In a multi-language system you can enter {langcode} in the path
-      to tell Koha to look in the right language folder
-
-      -  For example,
-         /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/intranetDetail.xsl
-
-      -  For example, http://mykohaopac.org/{langcode}/stylesheet.xsl
-
-   -  If you have different stylesheets for different authority types, you can
-      use the {authtypecode} placeholder
-
--  Enter an URL to an external stylesheet
-
-   -  For example, http://mykohaopac.org/stylesheet.xsl
-
 Description:
 
--  XSLT stylesheets allow for the customization of the details shown on
-   the screen when viewing the authority search results. This preference will
-   allow you either use the default look that comes with Koha or design
-   your own stylesheet.
+-  XSLT stylesheets allow for the customization of the details shown on the
+   screen when viewing a record. This system preference allows you to choose
+   the appearance of authority search results in the staff interface. You can
+   either use the default look that comes with Koha (no XSLT) or design your own
+   stylesheet.
 
--  This system preference controls the display of the records in the
-   authorities search results in the staff interface.
+-  To use the default display rather than a custom XSLT display, leave this
+   system preference empty.
+
+-  To use a custom display, either:
+
+   -  enter a path to an XSLT file, e.g. :code:`/path/to/koha/and/your/stylesheet.xsl`
+
+   -  enter a URL to an external stylesheet, e.g. :code:`https://mykohaopac.org/stylesheet.xsl`
+
+-  In a multi-language system, use :code:`{langcode}` in the file path or
+   external URL to tell Koha to look in the right language folder, e.g.
+   :code:`/home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/intranetDetail.xsl`
+
+-  If you have different stylesheets for different authority types, use the
+   :code:`{authtypecode}` placeholder for the authority type code in the file
+   path or external URL, e.g. :code:`http://mykohaopac.org/{authtypecode}/stylesheet.xsl`
 
 See also:
 
--  :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>`
+-  :ref:`AuthorityXSLTDetailsDisplay <authorityxsltdetailsdisplay-label>` for
+   authority record display in the staff interface
 
--  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>`
+-  :ref:`XSLTResultsDisplay <XSLTResultsDisplay-label>` for bibliographic record
+   results in the staff interface
+
+-  :ref:`AuthorityXSLTOpacResultsDisplay <authorityxsltopacresultsdisplay-label>`
+   for authority search results in the OPAC
 
 .. _display856uasimage-label:
 

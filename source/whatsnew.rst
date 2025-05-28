@@ -87,6 +87,12 @@ When :ref:`AlwaysLoadCheckoutsTable <alwaysloadcheckoutstable-label>` is set to
 'Do', the :ref:`checkouts table in the patron account <circ-summary-checkouts-label>`
 will load automatically without staff having to click anything else.
 
+**AuthorityXSLTDetailsDisplay**
+
+Set the :ref:`AuthorityXSLTDetailsDisplay <authorityxsltdetailsdisplay-label>`
+system preference to use your XSLT stylesheet in order to customise how authority
+records display in the staff interface.
+
 **ForcePasswordResetWhenSetByStaff**
 
 The :ref:`ForcePasswordResetWhenSetByStaff <forcepasswordresetwhensetbystaff-label>`
