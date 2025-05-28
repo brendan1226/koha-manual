@@ -3481,7 +3481,7 @@
 .. |marcdetail| image:: images/staffinterface/marcdetail.png
         :alt: MARC details of a record in the staff interface
 
-.. |staffnews| image:: images/staffinterface/news.png
+.. |staffnews| image:: images/staffinterface/staffnews.png
         :alt: A news block on the main page of the staff interface, followed by a quote of the day
 
 .. |pendingrequests| image:: images/staffinterface/pendingrequests.png
