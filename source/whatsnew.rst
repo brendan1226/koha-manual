@@ -113,6 +113,12 @@ Related headings from the authority record are indexed alongside the main headin
 for each bibliographic record. Even if your bibliographic record solely uses a
 narrower heading, it will be returned in a search for the broader heading.
 
+**NoRefundOnLostFinesPaidAge**
+
+The :ref:`NoRefundOnLostFinesPaidAge <norefundonlostfinespaidage-label>` system
+preference is useful for libraries who want to refund recently paid fees but not
+fees paid a long time ago.
+
 **OPACLoginLabelTextContent**
 
 This relates to an accessibility improvement. The 'Login' label on the OPAC login

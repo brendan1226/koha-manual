@@ -2964,8 +2964,15 @@ Here, you can specify the default policy for lost item fees on return.
 This policy will apply to this library. This rule is to be used with the
 :ref:`RefundLostOnReturnControl <RefundLostOnReturnControl-label>` system preference.
 
-You can limit the number of days during which a lost item is refundable using 
-the :ref:`NoRefundOnLostReturnedItemsAge <NoRefundOnLostReturnedItemsAge-label>` system preference.
+.. Note::
+
+   You can limit refunds based on age:
+
+   -  use the :ref:`NoRefundOnLostReturnedItemsAge <NoRefundOnLostReturnedItemsAge-label>`
+      system preference to limit refunds based on when the item was marked lost;
+   
+   -  use the :ref:`NoRefundOnLostFinesPaidAge <norefundonlostfinespaidage-label>`
+      system preference to limit refunds based on when the fee was paid.
 
 .. _item-hold-policies-label:
 

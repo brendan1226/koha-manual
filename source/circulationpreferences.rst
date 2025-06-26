@@ -2486,6 +2486,41 @@ Values:
 
 -  only if all items are checked out and the record has at least one hold already.
 
+.. _norefundonlostfinespaidage-label:
+
+NoRefundOnLostFinesPaidAge
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: Don't refund lost fees if the fee was paid in full or if the balance of
+the fee was paid more than \_\_\_ days ago.
+
+Default: empty
+
+Description:
+
+-  This system preference allows you to set the length of time for which a
+   lost fee will be refunded after it has been paid, in full or in part. This
+   is useful for libraries who want to refund recently paid fees but not fees
+   paid a long time ago.
+
+.. Note::
+
+   Refunds for lost fees are controlled by the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>` 
+   in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
+
+-  Enter a number to start using this system preference.
+
+-  If the preference is empty, lost fees will be refunded according to the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`,
+   no matter how old the payment is.
+
+See also:
+
+-  :ref:`NoRefundOnLostReturnedItemsAge <norefundonlostreturneditemsage-label>`
+
 .. _norefundonlostreturneditemsage-label:
 
 NoRefundOnLostReturnedItemsAge
@@ -2496,12 +2531,24 @@ after it was marked lost.
 
 Description:
 
--  Enter a number of days after which lost items are not refunded.
+-  This system preference allows you to set the length of time for which a
+   lost fee will be refunded when the lost item is checked in. This is useful
+   for libraries who want to refund fees for recently lost items but not for
+   items marked lost a long time ago.
 
-**Note**
+.. Note::
 
-Set the refund policy in the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>` 
-rule in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
+   Refunds for lost fees are controlled by the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>` 
+   in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
+
+-  Enter a number to start using this system preference.
+
+-  If the preference is empty, lost fees will be refunded according to the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`,
+   no matter how long ago the item was marked lost.
+
+See also:
+
+-  :ref:`NoRefundOnLostFinesPaidAge <norefundonlostfinespaidage-label>`
 
 .. _processingfeenote-label:
 
