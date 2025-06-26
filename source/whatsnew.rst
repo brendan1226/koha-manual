@@ -17,6 +17,16 @@ enhancement appears. Be aware that bugs may have been backported to previous
 Koha versions. If this is the case, you may come across a feature in an
 earlier version than indicated throughout these pages.
 
+.. _whats-new-25-05-label:
+
+25.05
+-------------------------------------------------------------------------------
+
+.. Tip::
+
+   While waiting for 25.05 features to be documented by fellow community members,
+   you can `read the full release notes for Koha 25.05.00 <https://koha-community.org/koha-25-05-00-released/>`_.
+
 .. _whats-new-24-11-label:
 
 24.11
