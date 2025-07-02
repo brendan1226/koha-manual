@@ -3325,27 +3325,39 @@ Description:
 .. _anonymouspatron-label:
 
 AnonymousPatron
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. dropdown:: :octicon:`history` History  :bdg-light:`24.11`
+   :color: light
+   :chevron: down-up
+
+   :bdg-muted:`24.11` Anonymous patron prevented from logging into the OPAC, staff
+   interface, and the self-checkout system (SCO). (Bugs `36679 <https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36679>`_
+   and `37104 <https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37104>`_.)
+
+Asks: Use borrowernumber \_\_\_ as the anonymous patron (for anonymous
+suggestions and checkout history).
+
+Values: a patron borrower number
 
 Default: 0
 
-Asks: Use borrowernumber \_\_\_ as the Anonymous Patron (for anonymous
-suggestions and reading history)
+Description:
 
-    **Note**
+-  Before setting this preference, :ref:`create a patron <add-a-new-patron-label>`
+   to use for all anonymous suggestions and checkout history. This can be any
+   patron type. Make it clear in the patron name that the patron is the
+   anonymous patron, for example: Anonymous Patron.
 
-    Before setting this preference :ref:`create a patron <add-a-new-patron-label>`
-    to be used for all anonymous suggestions and/or reading history
-    items. This patron can be any type and should be named something to
-    make it clear to you that they're anonymous (ex. Anonymous Patron).
+-  Use the borrower number for this value, not the patron's card number. Find
+   the borrower number in the library use section on the patron's details page.
 
-    **Important**
+   |image1196|
 
-    Remember to use the borrowernumber not the patron's card number for
-    this value. The borrowernumber can be found on the patron record
-    under 'Library use' on the right.
+-  The anonymous patron can't log into the OPAC, staff interface, and
+   self-checkout system (SCO).
 
-    |image1196|
+-  Items can't be checked out to the anonymous patron in the staff interface.
 
 .. _enableopacsearchhistory-label:
 

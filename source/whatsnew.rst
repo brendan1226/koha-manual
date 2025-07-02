@@ -596,6 +596,11 @@ items as unavailable in a Z39.50 search.
 Modified system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**AnonymousPatron**
+
+The anonymous patron can no longer log into the OPAC, staff interface, and
+self-checkout system (SCO).
+
 **BlockExpiredPatronOpacActions**
 
 It is now possible to determine which actions are blocked in the OPAC when a
