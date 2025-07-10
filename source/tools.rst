@@ -1827,8 +1827,11 @@ those slips are used for:
    -  The transfer slip is printed when you confirm a transfer from one
       branch to another in your system
 
-This tool also allows you to modify database entries for some specific purposes.
-So far, only the overdue fine description is available.
+In addition to managing and customizing notices and slips, the "Notices and
+slips" tool contains some additional templates which allow you to customize
+database entries for some specific purposes. So far, the only template
+available for this purpose is to modify the overdue fine description. Some
+more may be added in the future.
 
 -  OVERDUE\_FINE\_DESC
 
