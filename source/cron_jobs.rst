@@ -2200,7 +2200,7 @@ Frequency suggestion: nightly
       
       -  :code:`--del-exp-selfreg`
          
-         -  To delete expired self registration accounts (accounts that haven't been 
+         -  To delete expired self-registration accounts (accounts that haven't been 
             upgraded from the 'temporary' category) from the borrowers table.
        
          -  The number of days for expiry is set in the 
@@ -2214,7 +2214,7 @@ Frequency suggestion: nightly
 
          -  Followed by a number of days.
          
-         -  To delete all unverified self registrations in borrower_modifications 
+         -  To delete all unverified self-registrations in borrower_modifications 
             older than the number of days specified.
 
       -  :code:`--deleted-catalog`
