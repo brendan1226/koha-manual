@@ -7613,10 +7613,6 @@ The following targets have been used successfully by other Koha libraries:
 
 .. Check if they still work! 
 
--  ACCESS PENNSYLVANIA 205.247.101.11:210 INNOPAC
-
--  CUYAHOGA COUNTY PUBLIC webcat.cuyahoga.lib.oh.us:210 INNOPAC
-
 -  GREATER SUDBURY PUBLIC 216.223.90.51:210 INNOPAC
 
 -  HALIFAX PUBLIC catalog.halifaxpubliclibraries.ca:210 horizon
@@ -7634,8 +7630,6 @@ The following targets have been used successfully by other Koha libraries:
 -  NATIONAL LIBRARY OF WALES cat.llgc.org.uk:210 default
 
 -  NHUPAC 199.192.6.130:211 nh\_nhupac
-
--  OCEAN STATE LIBRARIES (RI) catalog.oslri.net:210 INNOPAC
 
 -  OHIOLINK olc1.ohiolink.edu:210 INNOPAC
 
