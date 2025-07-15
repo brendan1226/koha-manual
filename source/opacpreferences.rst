@@ -3476,7 +3476,7 @@ Description:
 
 .. _self-registration-label:
 
-Self registration and modification
+Self-registration and modification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _emailpatronregistrations-and-emailaddressforpatronregistrations-label:
@@ -3652,7 +3652,7 @@ Default: surname\|firstname
 Description:
 
 -  This system preference allows you to define what fields patrons must fill in
-   on their self registration form. If any of the required fields are
+   on their self-registration form. If any of the required fields are
    blank Koha will not let the patron register.
 
     **Important**
@@ -3769,7 +3769,7 @@ Description:
 PatronSelfRegistrationEmailMustBeUnique
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ patron's email (borrowers.email) as unique on self registering.
+Asks: \_\_\_ patron's email (borrowers.email) as unique on self-registering.
 An email won't be accepted if it already exists in the database.
 
 Values:
@@ -3813,7 +3813,7 @@ Description:
 PatronSelfRegistrationLibraryList
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Enable the self registration for the following libraries: \_\_\_
+Asks: Enable the self-registration for the following libraries: \_\_\_
 (separate branchcode with \|). If empty, all libraries will be listed.
 
 Description:
@@ -3829,7 +3829,7 @@ Description:
 PatronSelfRegistrationPrefillForm
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ password and login form after a patron has self registered.
+Asks: \_\_\_ password and login form after a patron has self-registered.
 
 Default: Show and prefill
 
@@ -3842,7 +3842,7 @@ Values:
 Description:
 
 -  This system preference is used to prefill (or not) the login form on the 
-   OPAC after :ref:`self registration<opac-self-registration-label>`, so the
+   OPAC after :ref:`self-registration<opac-self-registration-label>`, so the
    patron doesn't have to type in the information.
 
 .. _patronselfregistrationverifybyemail-label:
@@ -3867,7 +3867,7 @@ Description:
    sent by Koha. If you don't require this then patrons will be able to
    log in as soon as they fill in the registration form. You can set the
    :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>`
-   preference to delete the un-verified self registrations after a
+   preference to delete the un-verified self-registrations after a
    certain number of days.
 
     **Note**
