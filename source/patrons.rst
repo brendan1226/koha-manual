@@ -4450,7 +4450,7 @@ you will see checkins and outs on this screen as well.
 Notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The `patron's messaging preferences <#setpatronmessaging>`__ are set
+The patron's messaging preferences are set
 when :ref:`adding <add-a-new-patron-label>` or :ref:`editing <editing-patrons-label>` the
 patron. This tab will show the messages that have been sent and those
 that are queued to be sent:
