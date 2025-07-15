@@ -1069,7 +1069,7 @@ To set up cookie information:
 
 .. _opac-self-registration-label:
 
-OPAC self registration
+OPAC self-registration
 ----------------------------------------------
 
 If you allow it, patrons can register for their own accounts via the
@@ -1109,7 +1109,7 @@ one by the library, but will have access to all OPAC functionality
 immediately. For this reason it is recommended that you:
 
 -  set up a provisional :ref:`patron category <adding-a-patron-category-label>` for self
-   registered patrons (such as 'Self Registered) instead of using an
+   registered patrons (such as 'Self-Registered) instead of using an
    existing patron category and set that value in the
    :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>`
    preference
@@ -1121,7 +1121,7 @@ immediately. For this reason it is recommended that you:
 That way patrons will either have to come in to the library to verify
 their identity before given a cardnumber and the ability to check items
 out or the library will have to come up with internal policy on
-generating cardnumbers before providing them to self registered patrons.
+generating cardnumbers before providing them to self-registered patrons.
 Once this is done the library can change the category to one that is
 more appropriate (be it an adult, resident, non resident, student, etc)
 and add a cardnumber/barcode.
