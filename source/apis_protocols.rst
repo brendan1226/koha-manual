@@ -327,7 +327,7 @@ Response message:
 
 					* <magneticmedia> is a single character value which is either Y (for yes), N ( for no), or U (for unknown).
 
-					* <mediatype> is a three numerical character long value. For a list of the values go to: http://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf
+					* <mediatype> is a three numerical character long value. For a list of the values go to: https://web.archive.org/web/20190712041755/https://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf
 
 **End session**
 
@@ -349,7 +349,7 @@ Request message:
 
 |image1143|
 
-.. note:: * <feetype> is a two numerical character value which is between 01 and 99. To see a list of fee type values go to http://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf
+.. note:: * <feetype> is a two numerical character value which is between 01 and 99. To see a list of fee type values go to https://web.archive.org/web/20190712041755/https://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf
 
 					* <paymenttype> is a two character numerical value between 00 and 99. 00 is cash, 01 is Visa, and 02 is credit card.
 
@@ -467,7 +467,7 @@ Then view the output of the sip-error.log and the sip-output.log files which giv
 
 **Useful links on SIP2 commands:**
 
-http://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf
+https://web.archive.org/web/20190712041755/https://multimedia.3m.com/mws/media/355361O/sip2-protocol.pdf
 
 .. _ldap-label:
 
