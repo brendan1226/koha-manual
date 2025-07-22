@@ -38,3 +38,51 @@ production:
     only:
         - main@koha-community/koha-manual
     environment: production
+
+sync-docs-images:
+    stage: deploy
+    before_script:
+    - apt-get update
+    - apt-get install -y git rsync ca-certificates
+    - git config --global user.name "Jonathan Druart (bot)"
+    - git config --global user.email "jonathan.druart@bugs.koha-community.org"
+    - export IMAGES_REPO="https://gitlab+deploy-token:${KOHA_MANUAL_IMAGES_TOKEN}@gitlab.com/koha-community/koha-manual-images.git"
+    script:
+    - echo "[CI] Checking for changes in source/images..."
+    - |
+      if [ -n "$CI_MERGE_REQUEST_TARGET_BRANCH_NAME" ]; then
+        echo "[CI] Merge request detected, diffing against target branch $CI_MERGE_REQUEST_TARGET_BRANCH_NAME"
+        git fetch origin "$CI_MERGE_REQUEST_TARGET_BRANCH_NAME"
+        git diff --name-only origin/"$CI_MERGE_REQUEST_TARGET_BRANCH_NAME"...HEAD > changed_files.txt
+      else
+        echo "[CI] Push pipeline, diffing from $CI_COMMIT_BEFORE_SHA to $CI_COMMIT_SHA"
+        git diff --name-only "$CI_COMMIT_BEFORE_SHA"...HEAD > changed_files.txt
+      fi
+
+      ls source/images | wc -l
+      cat changed_files.txt
+
+      if ! grep -q '^source/images/' changed_files.txt; then
+        echo "[CI] No changes in source/images/, skipping sync."
+        exit 0
+      fi
+
+    - echo "[CI] Cloning docs-images repo..."
+    - TMP_DIR=$(mktemp -d)
+    - git clone "$IMAGES_REPO" "$TMP_DIR"
+
+    - echo "[CI] Syncing image files..."
+    - rsync -a --exclude='.git/' --delete source/images/ "$TMP_DIR/"
+
+    - cd "$TMP_DIR"
+    - if git status --porcelain | grep -q .; then
+        git add . &&
+        git commit -m "Sync images from docs repo ($CI_COMMIT_SHORT_SHA)" &&
+        git push "$IMAGES_REPO";
+      else
+        echo "[CI] No changes to push.";
+      fi
+    rules:
+      - if: '$CI_COMMIT_BRANCH == "main" && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "merge_request_event")'
+        when: always
+      - when: never
