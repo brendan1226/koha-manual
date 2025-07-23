@@ -3415,11 +3415,10 @@ the layout you want to delete, and confirm the deletion.
 
 .. _label-profiles-label:
 
-Pinter profiles
+Printer profiles
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
--  *Get there:* More > Cataloging > Tools > Label creator > Manage >
-    Printer profiles
+-  *Get there:* More > Cataloging > Tools > Label creator > Manage > Printer profiles
 
 A profile is a set of "adjustments" applied to a given
 :ref:`template <label-add-a-template-label>` just prior to printing which
