@@ -164,6 +164,18 @@ The :ref:`OPACVirtualCard and OPACVirtualCardBarcode <opacvirtualcard-label>`
 system preferences enable an electronic version of the patron's library card
 barcode, which they can access when logged in to the OPAC.
 
+**ReportsExportFormatODS**
+
+The :ref:`ReportsExportFormatODS <reportsexportformatods-label>` system preference
+controls whether a report's results can be downloaded in the Open Document
+Spreadsheet (ODS) format.
+
+**ReportsExportLimit**
+
+You can use the :ref:`ReportsExportLimit <reportsexportlimit-label>` system
+preference to set a maximum number of results that can be downloaded after
+running a report.
+
 **SearchCancelledAndInvalidISBNandISSN**
 
 The :ref:`SearchCancelledAndInvalidISBNandISSN <searchcancelledinvalidISBNISSN>`

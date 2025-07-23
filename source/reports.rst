@@ -750,18 +750,25 @@ the page.
       |runwithtemplateex|   
 
 -  Schedule: schedule the report to be run at a later time with the
-   :ref:`task scheduler tool <task-scheduler-label>`
+   :ref:`task scheduler tool <task-scheduler-label>`.
 
--  Download: download the results
+-  Download: download the results. The number of results downloaded can be
+   limited using the :ref:`ReportsExportLimit <reportsexportlimit-label>` system
+   preference.
 
-   -  Comma separated text (.csv): a comma separated text file is a CSV file
-      and it can be opened by any spreadsheet application or a text editor
+   -  Comma separated text (.csv): a CSV file can be opened by any spreadsheet
+      application or by a text editor.
 
-   -  Tab separated text: a tab separated text can also be opened by any
-      spreadsheet or a text editor
+   -  Tab separated text: a tab separated text file can also be opened by any
+      spreadsheet application or by a text editor.
 
    -  Open Document Spreadsheet: ODS is an open-source spreadsheet file that can
-      be opened in most spreadsheet applications
+      be opened in most spreadsheet applications.
+
+      .. Note::
+
+         This download format may be hidden using the :ref:`ReportsExportFormatODS <reportsexportformatods-label>`
+         system preference.
 
    -  Rendered template: this option only appears if there are notice templates
       in the :ref:`notices and slips tool <notices-and-slips-label>` that are
@@ -772,12 +779,12 @@ the page.
 
          This option was added to Koha in version 23.11.
 
--  Show SQL code: show the SQL query used to get those results
+-  Show SQL code: show the SQL query used to get those results.
 
--  Create chart: create a pie chart or a line/bar chart with the visible results
+-  Create chart: create a pie chart or a line/bar chart with the visible results.
 
 -  Fetch all data for chart: make all the data visible to make a chart with all
-   the data
+   the data.
 
 
 .. _send-report-output-to-batch-modification-tools-label:

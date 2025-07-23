@@ -554,6 +554,39 @@ See also:
 
 -  :ref:`OPACUserJS <OPACUserJS-label>`
 
+.. _reportsexportformatods-label:
+
+ReportsExportFormatODS
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ Open Document Spreadsheet (ODS) as download format in reports.
+
+Values:
+
+-  Do not allow
+
+-  Allow
+
+Default: Allow
+
+Description:
+
+-  This system preference controls whether, after :ref:`running an SQL report <running-custom-reports-label>`,
+   the Open Document Spreadsheet format should appear as an option when clicking
+   'Download' from a custom report's results page.
+
+-  Library teams may wish to disable the ODS download option as it is the most
+   resource intensive. When report results are particularly large, attempting to
+   download as ODS may cause performance issues.
+
+See also:
+
+-  :ref:`ReportsExportLimit <reportsexportlimit-label>`
+
 .. _slipcss-label:
 
 SlipCSS
@@ -1059,7 +1092,43 @@ Default: Don't show
 Description:
 
 -  This system preference allows you to show a drop-down list of indexes for 
-   the 'Search the catalog' tab at the top of the staff interface pages
+   the 'Search the catalog' tab at the top of the staff interface pages.
+
+.. _reportsexportlimit-label:
+
+ReportsExportLimit
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: Download a maximum of \_\_\_  records when downloading from the reports
+module.
+
+Default: empty
+
+Description:
+
+-  This system preference sets a maximum number of rows than can be
+   exported when using the 'Download' button from a report's results.
+      
+   -  For example: if ReportsExportLimit is set to 100 and a report has 123
+      results, only the first 100 results displayed will be downloaded.
+
+-  This preference was introduced to help library teams avoid system performance
+   issues caused by downloading large numbers of results.
+
+-  Only a positive figure will enforce a limit. When the preference is empty, no
+   limit is enforced.
+
+.. Note::
+
+   A specific limit in the report (using a LIMIT clause) overrides this setting.
+
+See also:
+
+-  :ref:`ReportsExportFormatODS <reportsexportformatods-label>`
 
 .. _showLastPatron-label:
 .. _showlastpatroncount-label:
