@@ -2249,12 +2249,13 @@ Items can be edited in several ways.
    tool <batch-item-modification-label>` where you can edit all of the items on
    this record as a batch.
 
--  You can also enable :ref:`StaffDetailItemSelection <StaffDetailItemSelection-label>` to have
-   checkboxes appear to the left of each item on the detail display. You
-   can then check off the items you would like to edit and click 'Modify
-   selected items' at the top of the list.
+-  You can check the items you would like to edit and click 'Modify selected
+   items' at the top of the list.
 
-   |image688|
+   |editwithitemchecks|
+
+   This will open up the :ref:`batch item modification tool <batch-item-modification-label>`
+   where you will be able to edit all of the selected items as a batch.
 
 -  You can click 'Edit' to the right of each item in the Holdings
    tab
@@ -2630,12 +2631,13 @@ the 'Edit menu' and it will remove all items from the record.
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    in order to be able to delete all of a record's items.
 
-You can also enable :ref:`StaffDetailItemSelection <StaffDetailItemSelection-label>` to have
-checkboxes appear to the left of each item on the detail display. You
-can then check off the items you would like to delete and click 'Delete
-selected items' at the top of the list.
+You can also check the items to delete and click 'Delete selected items' at
+the top of the list.
 
-|image699|
+|editwithitemchecks|
+
+This will open up the :ref:`batch item deletion tool <batch-item-deletion-label>`
+where you will be able to deleted all of the selected items as a batch.
 
 Finally you can use the :ref:`batch delete tool <batch-item-deletion-label>` to
 delete a batch of items.

@@ -905,9 +905,6 @@
 .. |SpineLabelShowPrintOnBibDetails| image:: images/admin/globalprefs/SpineLabelShowPrintOnBibDetails.png
         :alt: A holdings table in the catalog in the staff interface, the next to last column on the right is titled 'Spine label' and there is a 'Print label' button for each item in the table
 
-.. |StaffDetailItemSelection| image:: images/admin/globalprefs/StaffDetailItemSelection.png
-        :alt: Checkboxes are displayed next to every item in the holdings tab of a detailed bibliographic record
-
 .. |stafffavicon| image:: images/admin/globalprefs/stafffavicon.png
         :alt: The small green 'k' on the browser tab is the default favicon
 
@@ -1172,6 +1169,9 @@
 
 .. |editinbatch| image:: images/cataloging/editinbatch.png
         :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Edit items in batch' option
+
+.. |editwithitemchecks| image:: images/cataloging/editwithitemchecks.png
+        :alt: The 'Holdings' tab in a detailed record in the staff interface, two items are checked. There are Action links at the top of the table to 'Delete selected items' and 'Modify selected items'.
 
 .. |encoding| image:: images/cataloging/marcimport/encoding.png
         :alt: Dropdown list of available encoding schemes: UTF-8 is the default, MARC8, ISO 5426, ISO 6937, ISO 8859-1, or EUC-KR
@@ -3984,11 +3984,9 @@
 .. |image683| image:: images/cataloging/edititem.png
 .. |image684| image:: images/cataloging/edititemlink.png
 .. |image686| image:: images/cataloging/edititemlinkfromtab.png
-.. |image688| image:: images/cataloging/editwithitemchecks.png
 .. |image692| image:: images/cataloging/edititemlink.png
 .. |image697| image:: images/cataloging/edititemstodelete.png
 .. |image698| image:: images/cataloging/deleteitemlink.png
-.. |image699| image:: images/cataloging/editwithitemchecks.png
 .. |image701| image:: images/cataloging/itemspecifichistory.png
 .. |image710| image:: images/cataloging/authorityresults.png
 .. |image711| image:: images/cataloging/authrecord.png

@@ -1173,6 +1173,14 @@ Description
 StaffDetailItemSelection
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference was removed in Koha version 24.11.
+
+   The item selection column in the holdings table is now configurable via
+   :ref:`Table settings <column-settings-label>` section of the Administration
+   module (table id: holdings_table and otherholdings_table).
+
 Asks: \_\_\_ item selection in record detail page.
 
 Values:
@@ -1189,8 +1197,6 @@ Description:
    the left of every item in the holdings tab on the detail display of a
    record in the staff interface. Showing these checkboxes allows staff
    members to select multiple items to edit or delete at once.
-
-   |StaffDetailItemSelection|
 
 .. _usewysiwyginsystempreferences-label:
 

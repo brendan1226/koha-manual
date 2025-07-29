@@ -229,6 +229,18 @@ allows library teams to choose which actions update the patron's last seen date.
 A new option has been added: 'Creating a patron'. When selected, the last seen date
 will be filled at the point of creation of the patron's account.
 
+.. _whats-new-24-11-deprecated-system-preferences-label:
+
+Deprecated system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**StaffDetailItemSelection**
+
+The StaffDetailItemSelection system preference was deprecated. The item
+selection column in the holdings table is now configurable via
+:ref:`Table settings <column-settings-label>` section of the Administration
+module (table id: holdings_table and otherholdings_table).
+
 .. _whats-new-24-11-command-line-tools-label:
 
 New and improved command-line tools
