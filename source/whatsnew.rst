@@ -176,6 +176,12 @@ You can use the :ref:`ReportsExportLimit <reportsexportlimit-label>` system
 preference to set a maximum number of results that can be downloaded after
 running a report.
 
+**RestrictPatronsWithFailedNotices**
+
+Use the :ref:`RestrictPatronsWithFailedNotices <restrictpatronswithfailednotices-label>`
+system preference to automatically add a restriction to a patron's account when
+an email or SMS notice intended for them fails to send.
+
 **SearchCancelledAndInvalidISBNandISSN**
 
 The :ref:`SearchCancelledAndInvalidISBNandISSN <searchcancelledinvalidISBNISSN>`

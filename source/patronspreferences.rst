@@ -1633,6 +1633,44 @@ Description:
 
 -  This does not affect patrons without guarantors.
 
+.. _patronrestrictions-patronsprefs-label:
+
+Patron restrictions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _restrictpatronswithfailednotices-label:
+
+RestrictPatronsWithFailedNotices
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+	This system preference was first introduced in version 24.11 of Koha.
+
+Asks: \_\_\_ a restriction to a patron when their email and SMS messages fail to
+send at the Koha level.
+
+Values:
+
+-  Don't apply
+
+-  Apply
+
+Default: Don't apply
+
+Description:
+
+-  When this system preference is set to 'Apply', a :ref:`restriction <patron-restrictions-label>`
+   will automatically be added to a patron's account when an email or SMS notice
+   fails to send.
+
+   .. Note::
+
+      This system preference requires the :ref:`restrict_patrons_with_failed_notices.pl cronjob <cron-restrict-patrons-failed-notices-label>`. 
+
+-  The restriction is meant to prompt the patron to update their email address
+   or SMS number.
+
 .. _patronsprivacy-label:
 
 Privacy

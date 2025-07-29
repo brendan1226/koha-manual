@@ -3064,6 +3064,9 @@
 .. |patronsearchselectedoptions| image:: images/patrons/patronsearchselectedoptions.png
         :alt: Patron search results table with the first two results selected and the dropdown menu "Add to patron list" showing the option to create a new list
 
+.. |patronsentnoticesview| image:: images/patrons/patronsentnoticesview.png
+        :alt: A list of notices generated for a patron. The table has columns for Notice, Type, Status, Updated on, Time created, Delivery note. In the Notice columns are the subject of the notices. Some of the notices are of Type email and some sms. Some have status sent and others pending. In the Delivery note we see From and To addresses.
+
 .. |payamount| image:: images/patrons/payamount.png
         :alt: Form to pay an amount towards all charges
 
@@ -3093,6 +3096,9 @@
 
 .. |viewItemRenewals| image:: images/patrons/viewItemRenewals.png
         :alt: Item renewals pop-up
+
+.. |viewsentnoticemodal| image:: images/patrons/viewsentnoticemodal.png
+        :alt: Modal entitled 'Welcome to the library'. The text reads: 'Hello Sam Page. Thank you for joining the library. You can search for all our materials in our catalog. Your library card number is LIB200569. If you have any problems or questions regarding your account, please contact the library.'
 
 .. |writeofffine| image:: images/patrons/writeofffine.png
         :alt: Form to write off an individual charge
@@ -3889,9 +3895,6 @@
 .. |image463| image:: images/patrons/patronroutinglists.png
 .. |image465| image:: images/patrons/readinghistory-export.png
 .. |image466| image:: images/patrons/borrowerlog.png
-.. |image467| image:: images/patrons/patnoticestab.png
-.. |image468| image:: images/patrons/patnoticestab-full.png
-.. |image469| image:: images/patrons/resendnotice.png
 .. |image470| image:: images/patrons/patronstats.png
 .. |image471| image:: images/patrons/patronfilestab.png
 .. |image472| image:: images/patrons/nopatronfiles.png

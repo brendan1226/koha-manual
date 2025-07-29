@@ -868,6 +868,40 @@ Does: removes borrowernumbers
 from circulation history so that the stats are kept, but the patron
 information is removed for privacy reasons.
 
+.. _cron-restrict-patrons-failed-notices-label:
+
+Restrict patrons with failed notices
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+	This script was first introduced in version 24.11 of Koha.
+
+Script path: misc/cronjobs/restrict\_patrons\_with\_failed\_notices.pl 
+
+Does: adds restrictions to patrons' accounts when they are intended recipients
+of email or SMS notices that failed to send.
+
+Requires: :ref:` RestrictPatronsWithFailedNotices <restrictpatronswithfailednotices-label>`
+
+Frequency: weekly. By default, the script affects notices failed in the last 7
+days.
+
+**PARAMETERS**
+
+-  :code:`-h`or :code:`--help`
+
+   -  Display help message.
+
+-  :code:`-v`or :code:`--verbose`
+
+   -  Verbose mode.
+
+-  :code:`-c`or :code:`--confirm`
+
+   -  Confirm flag: the script will alter the database, placing a restriction on
+      patrons with failed SMS and email notices.
+
 .. _cron-update-patron-categories-label:
 
 Update patron categories

@@ -3244,6 +3244,11 @@ In the :ref:`circulation rules <circulation-and-fines-rules-label>`, you can cho
 to fine users by suspending them instead of (or in addition to) fining them money.
 In that case, returning an overdue document will trigger a suspension restriction.
 
+If using the :ref:` RestrictPatronsWithFailedNotices system preference <restrictpatronswithfailednotices-label>`,
+patrons will be restricted if an email or SMS notice intended for them failed to
+be sent. The restriction is meant to prompt them to update their email address
+or SMS number.
+
 Patrons may also be restricted if you have issued a
 :ref:`discharge <patron-discharges-label>` for them. Once the discharge is
 validated, the patron is automatically restricted.
@@ -4450,23 +4455,29 @@ you will see checkins and outs on this screen as well.
 Notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The patron's messaging preferences are set
-when :ref:`adding <add-a-new-patron-label>` or :ref:`editing <editing-patrons-label>` the
-patron. This tab will show the messages that have been sent and those
-that are queued to be sent:
+The Notices view shows the messages that have been generated for this patron.
 
-|image467|
+.. Note::
 
-Clicking on the message title will expand the view to show you the full
-text of the message that was sent.
+   The patron's messaging preferences are set when :ref:`adding <add-a-new-patron-label>`
+   or :ref:`editing <editing-patrons-label>` the patron. Other notices will be
+   generated through the :ref:`overdue notice/status triggers <overdue-notice/status-triggers-label>`
+   or the use of specific system preferences and features.
 
-|image468|
+|patronsentnoticesview|
 
-If the message has a status of sent or failed you will have the option
-to 'resend' the message to the patron by clicking the 'resend' button
-found under the status.
+Clicking on the notice title will open the full text of the message in a pop-up
+modal.
 
-|image469|
+|viewsentnoticemodal|
+
+If the message has a status of sent or failed, you will have the option
+to resend the message to the patron by clicking the 'Resend' button
+at the bottom of the modal.
+
+If the message has failed and you are using the :ref:`RestrictPatronsWithFailedNotices system preference <restrictpatronswithfailednotices-label>`,
+a :ref:`restriction <patron-restrictions-label>` will be added to the patron's
+account.
 
 .. _statistics-label:
 
