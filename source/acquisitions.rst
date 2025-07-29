@@ -188,6 +188,15 @@ contacts and ordering information.
          You can enter item specific discounts when 
          :ref:`placing an order<accounting-details-orders-label>`
 
+      .. Note::
+
+         Enter the discount percentage using a decimal point.
+
+         Discounts can have up to two digits before the decimal and three
+         digits after the decimal. For example: :code:`9`, :code:`99`,
+         :code:`-99`, :code:`99.9`, :code:`0.99`, :code:`99.99`,
+         :code:`99.999`.
+
    -  If you know how long it usually takes orders to arrive from
       this vendor you can enter a delivery time. This will allow Koha to
       estimate when orders will arrive at your library on the 
