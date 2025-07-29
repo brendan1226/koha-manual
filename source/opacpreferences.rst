@@ -847,6 +847,10 @@ Description:
 -  It is useful for libraries that do not use the term 'card number' for their
    patrons' library ID.
 
+.. Important::
+
+   This system preference does not change what can be input in the field. It only changes the label of the field. Patrons can login using either their username OR their card number, regardless of the label used.
+
 .. _opacmaintenance-label:
 
 OpacMaintenance
