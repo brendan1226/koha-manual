@@ -6467,6 +6467,13 @@ If a currency that you use is not already in your system, you can create it.
       the price with a space before the currency symbol (for example, 10.99 $
       rather than 10.99$).
 
+   -  Currency symbol precedes value: if checked, Koha will display the
+      currency symbol before the price (for example, $10.99 rather than 10.99$).
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 24.11.
+
    -  Active: check this box if this currency is the default currency used in
       the acquisitions module. Note that there can only be one active currency
       and that the active currency's rate must be 1.

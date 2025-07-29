@@ -68,6 +68,18 @@ if needed.
 
 This is available for the notices and slips that come with Koha.
 
+.. _whats-new-24-11-currency-symbol-label:
+
+Display currency symbol before or after price
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A new option in the :ref:`Currencies administration <currencies-and-exchange-rates-label>`,
+'Currency symbol precedes value', controls whether prices in a particular
+currency are displayed with the currency symbol before or after the value.
+
+For example, USD prices could have the symbol preceding the value ($10.99) and
+EUR prices could have the symbol after the value (10.99€).
+
 .. _whats-new-24-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations
