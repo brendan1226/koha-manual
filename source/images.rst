@@ -1008,9 +1008,6 @@
 .. |applyitemtemplate| image:: images/cataloging/applyitemtemplate.png
         :alt: At the top of the item form, there is a section to choose a template; a dropdown to choose the template, 'Apply template' button, 'For session' checkbox, 'Clear template' button, and 'Delete template' button
 
-.. |attachitem| image:: images/cataloging/attachitem.png
-        :alt: Detailed record, mouse cursor is on the 'Attach item' option in the 'Edit' menu
-
 .. |attachitemform| image:: images/cataloging/attachitemform.png
         :alt: Field to input an item's barcode to attach it to the record
 
@@ -1119,6 +1116,9 @@
 .. |catalogingform| image:: images/cataloging/catalogingform.png
         :alt: Basic cataloging form
 
+.. |catalogingsearchactions| image:: images/cataloging/catalogingsearchactions.png
+        :alt: Results from a cataloging search, the 'Actions' button is open and the options are: MARC preview, Card preview, Edit record, Add or edit items.
+
 .. |catalogingtoolbar-witherrors| image:: images/cataloging/catalogingtoolbar-witherrors.png
         :alt: Toolbar at the top of the cataloging form, the buttons are Save (with down arrow for more save options), Z39.50/SRU search, Link authorities automatically, Settings, Cancel and Errors. Also shown are the tabs of the form, tab 2 is selected and the field numbers in that tab are also displayed.
 
@@ -1141,22 +1141,13 @@
         :alt: Details of a catalog concern, the text the reporter submitted is visible, there is a field to enter an update, a 'Notify reporter' check box, a field to choose an assignee, and buttons are 'Resolve', 'Update', and 'Close'
 
 .. |concernstab| image:: images/cataloging/concernstab.png
-				:alt: The Concerns tab of a bibliographic record in the staff interface, it contains a table with the concerns reported for this record
+	:alt: The Concerns tab of a bibliographic record in the staff interface, it contains a table with the concerns reported for this record
 
 .. |confirmbatchdel| image:: images/cataloging/batchdelete/confirmbatchdel.png
         :alt: Details of the items to be deleted
 
-.. |createduplicate| image:: images/cataloging/createduplicate.png
-        :alt: Edit menu of a bibliographic record is open, the mouse cursor is on the 'Edit as new (duplicate)' option
-
 .. |createnewauthfromlink| image:: images/cataloging/createnewauthfromlink.png
         :alt: Screenshot of an authority record showing the MARC21 field 551 after opening the authority search by clicking on the tag editor
-
-.. |deleteitemsinbatch| image:: images/cataloging/deleteitemsinbatch.png
-        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
-
-.. |deleterecord| image:: images/cataloging/deleterecord.png
-        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option
 
 .. |detailsstagingjob| image:: images/cataloging/marcimport/detailsstagingjob.png
         :alt: Details of record staging background job
@@ -1167,8 +1158,41 @@
 .. |editauthority| image:: images/cataloging/editauthority.png
         :alt: Authority editing form
 
-.. |editinbatch| image:: images/cataloging/editinbatch.png
-        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Edit items in batch' option
+.. |editingrecord| image:: images/cataloging/editingrecord.png
+        :alt: Record open in the basic cataloging editor
+
+.. |edititemform| image:: images/cataloging/edititemform.png
+        :alt: Manage items page, one of the items is hightlighted in the table at the top of the page and its informations are in the edit item form.
+
+.. |editrecord-attachitem| image:: images/cataloging/editrecord-attachitem.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Attach item' option
+
+.. |editrecord-deleteallitems| image:: images/cataloging/editrecord-deleteallitems.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete all items' option
+
+.. |editrecord-deleterecord| image:: images/cataloging/editrecord-deleterecord.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option
+
+.. |editrecord-deleteitemsinbatch| image:: images/cataloging/editrecord-deleteitemsinbatch.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete items in a batch' option
+
+.. |editrecord-editasnewduplicate| image:: images/cataloging/editrecord-editasnewduplicate.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Edit as new (duplicate)' option
+
+.. |editrecord-edititemsinbatch| image:: images/cataloging/editrecord-edititemsinbatch.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Edit items in a batch' option
+
+.. |editrecord-editrecord| image:: images/cataloging/editrecord-editrecord.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Edit record' option
+
+.. |editrecord-manageitems| image:: images/cataloging/editrecord-manageitems.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Manage items' option
+
+.. |editrecord-nodeleterecord| image:: images/cataloging/editrecord-nodeleterecord.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying 'There are 3 item(s) are attached to this record. You must delete all items before deleting this record'.
+
+.. |editrecord-replaceviaz39| image:: images/cataloging/editrecord-replaceviaz39.png
+        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Replace record via Z39.50/SRU' option
 
 .. |editwithitemchecks| image:: images/cataloging/editwithitemchecks.png
         :alt: The 'Holdings' tab in a detailed record in the staff interface, two items are checked. There are Action links at the top of the table to 'Delete selected items' and 'Modify selected items'.
@@ -1208,6 +1232,18 @@
 
 .. |inventorybuttons| image:: images/cataloging/inventory/inventorybuttons.png
         :alt: Buttons in the inventory tool Mark seen and quit, Mark seen and continue, Continue without marking
+
+.. |itemactionbutton-edit| image:: images/cataloging/itemactionbutton-edit.png
+        :alt: Manage items page, the 'Actions' button next to an item is open and the options are Edit, Duplicate, Print label, Delete, and OPAC view. The mouse cursor is over the Edit option.
+
+.. |itemactionbutton-delete| image:: images/cataloging/itemactionbutton-delete.png
+        :alt: Manage items page, the 'Actions' button next to an item is open and the options are Edit, Duplicate, Print label, Delete, and OPAC view. The mouse cursor is over the Delete option.
+
+.. |itemactionbutton-duplicate| image:: images/cataloging/itemactionbutton-duplicate.png
+        :alt: Manage items page, the 'Actions' button next to an item is open and the options are Edit, Duplicate, Print label, Delete, and OPAC view. The mouse cursor is over the Duplicate option.
+
+.. |itemactionbutton-printlabel| image:: images/cataloging/itemactionbutton-printlabel.png
+        :alt: Manage items page, the 'Actions' button next to an item is open and the options are Edit, Duplicate, Print label, Delete, and OPAC view. The mouse cursor is over the Print label option.
 
 .. |itemcoverimagedisplay| image:: images/cataloging/itemcoverimagedisplay.png
         :alt: Display of a cover image for an item
@@ -1424,9 +1460,6 @@
 
 .. |newz3950fromframework| image:: images/cataloging/newz3950fromframework.png
         :alt: A choice of bibliographic frameworks opens when the arrow next to the 'New from Z39.50/SRU' button is clicked
-
-.. |nodeleterecord| image:: images/cataloging/nodeleterecord.png
-        :alt: The Edit menu in a bibliographic record, the mouse cursor is on the 'Delete record' option, the option is grey and there is a tooltip box saying '1 item(s) are attached to this record. You must delete all items before deleting this record'.
 
 .. |nondupfield| image:: images/cataloging/nondupfield.png
         :alt: System warning message saying 'The field is non-repeatable and already exists in the destination record. Therefore, you cannot add it'
@@ -3976,17 +4009,6 @@
 .. |image656| image:: images/cataloging/anayticbib.png
 .. |image657| image:: images/cataloging/hostrecords.png
 .. |image658| image:: images/cataloging/analyticdelink.png
-.. |image659| image:: images/cataloging/catalogsearch.png
-.. |image660| image:: images/cataloging/editrecord.png
-.. |image661| image:: images/cataloging/editingrecord.png
-.. |image662| image:: images/cataloging/replaceviaz39.png
-.. |image674| image:: images/cataloging/catalogsearch.png
-.. |image683| image:: images/cataloging/edititem.png
-.. |image684| image:: images/cataloging/edititemlink.png
-.. |image686| image:: images/cataloging/edititemlinkfromtab.png
-.. |image692| image:: images/cataloging/edititemlink.png
-.. |image697| image:: images/cataloging/edititemstodelete.png
-.. |image698| image:: images/cataloging/deleteitemlink.png
 .. |image701| image:: images/cataloging/itemspecifichistory.png
 .. |image710| image:: images/cataloging/authorityresults.png
 .. |image711| image:: images/cataloging/authrecord.png
@@ -4229,8 +4251,6 @@
 .. |image1260| image:: images/circ/pendingonsite.png
 .. |image1261| image:: images/circ/syncedoffline.png
 .. |image1264| image:: images/cataloging/uploadwarning.png
-.. |image1268| image:: images/cataloging/editindividual.png
-.. |image1269| image:: images/cataloging/edititemssearch.png
 .. |image1295| image:: images/opac/editadvanced.png
 .. |image1298| image:: images/opac/sharelist.png
 .. |image1299| image:: images/opac/iteminyourcart.png

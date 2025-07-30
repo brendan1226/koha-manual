@@ -1025,25 +1025,25 @@ Editing records
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to be able to edit bibliographic records.
 
-To edit a record you can click the 'Actions' button and choose 'Edit biblio'
-from the search results on the cataloging search page
+To edit a record, you can click the 'Actions' button and choose 'Edit record'
+from the search results on the cataloging search page.
 
-|image659|
+|catalogingsearchactions|
 
-or by clicking the Edit button on the Bibliographic Record and choosing
-'Edit Record'
+Or, click the 'Edit' button on the record's details page and choose
+'Edit record'.
 
-|image660|
+|editrecord-editrecord|
 
-The record will open in the MARC editor
+The record will open in the basic cataloging editor.
 
-|image661|
+|editingrecord|
 
 The alternative is to search via Z39.50 to overlay your record with a
 fuller record found at another library. You can do this by choosing
 'Replace record via Z39.50/SRU' from the 'Edit' menu.
 
-|image662|
+|editrecord-replaceviaz39|
 
 Once you choose that, you will be brought to a Z39.50 search window to
 search other libraries for the record in question.
@@ -1328,7 +1328,7 @@ the bibliographic record.
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to be able to duplicate bibliographic records.
 
-|createduplicate|
+|editrecord-editasnewduplicate|
 
 This will open a new MARC record with the fields filled in with the
 values from the original bibliographic record.
@@ -1715,7 +1715,7 @@ Deleting records
 To delete a bibliographic record, click the 'Edit' button and choose 'Delete
 record'.
 
-|deleterecord|
+|editrecord-deleterecord|
 
 Bibliographic records can only be deleted once all items have been
 deleted. If you try to delete a bibliographic record with items still
@@ -1723,7 +1723,7 @@ attached you will see that the delete option is grayed out. (See the
 :ref:`Deleting items section of this manual <deleting-items-label>` to learn
 how to delete items.)
 
-|nodeleterecord|
+|editrecord-nodeleterecord|
 
 .. _batch-record-deletion-label:
 
@@ -1952,16 +1952,16 @@ both of which can be customized in the
 .. _item-records-label:
 
 Item records
-----------------------------
+-------------------------------------------------------------------------------
 
-In Koha each bibliographic record can have one or more items attached.
+In Koha, each bibliographic record can have one or more items attached.
 These items are sometimes referred to as holdings. Each item includes
-information to the physical copy the library has.
+information about the physical copy the library has.
 
 .. _adding-items-label:
 
 Adding items
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
@@ -1972,19 +1972,20 @@ Adding items
 
 After saving a new bibliographic record, you will be redirected to a
 blank item record so that you can attach an item to the bibliographic
-record. You can also click 'Add/Edit items' from the cataloging search
-results
-
-|image674|
-
-or you can add new item at any time by clicking 'New' on the
-bibliographic record and choosing 'New item'
-
-|newitem|
-
-The item edit form will appear:
+record.
 
 |additem|
+
+Other ways to add an item to a record :
+
+-  From a record's details page, click 'New', and choose 'New item'.
+
+   |newitem|
+
+-  From the cataloging search results, click 'Actions' and choose 'Add or edit
+   items'.
+
+   |catalogingsearchactions|
 
 If you already have :ref:`item templates <item-templates-label>`, you can choose 
 the template to apply and click 'Apply template'. This will prefill the item 
@@ -2212,7 +2213,7 @@ To delete a template,
 .. _editing-items-label:
 
 Editing items
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
@@ -2223,31 +2224,35 @@ Editing items
 
 Items can be edited in several ways.
 
--  Clicking 'Edit' and 'Edit items' from the bibliographic record
+-  Clicking 'Edit' and 'Manage items' from the bibliographic record.
 
-   |image683|
+   |editrecord-manageitems|
 
-   Which will open up a list of items where you can click the 'Actions'
+   This will open up a list of items where you can click the 'Actions'
    button to the left of the specific item you would like to edit and
    choose 'Edit'.
 
-   |image684|
+   |itemactionbutton-edit|
 
--  Clicking 'Edit items' beside the item on the 'Items' tab
+   This will open the item in the form under the list of items where you will
+   be able to edit the item information.
+
+   |edititemform|
+
+-  Clicking 'Edit items' beside the item on the 'Items' tab.
 
    |itemstab|
 
-   Which will open up the editor on the item you'd like to edit
+   This will open up the editor on the item to edit.
 
-   |image686|
+   |edititemform|
 
--  Clicking 'Edit' and then 'Edit items in batch'
+-  Clicking 'Edit' and then 'Edit items in a batch'.
 
-   |editinbatch|
+   |editrecord-edititemsinbatch|
 
-   This will open up the :ref:`batch item modification
-   tool <batch-item-modification-label>` where you can edit all of the items on
-   this record as a batch.
+   This will open up the :ref:`batch item modification tool <batch-item-modification-label>`
+   where you can edit all of the items on this record as a batch.
 
 -  You can check the items you would like to edit and click 'Modify selected
    items' at the top of the list.
@@ -2257,18 +2262,22 @@ Items can be edited in several ways.
    This will open up the :ref:`batch item modification tool <batch-item-modification-label>`
    where you will be able to edit all of the selected items as a batch.
 
--  You can click 'Edit' to the right of each item in the Holdings
-   tab
+-  You can click 'Edit' to the right of each item in the 'Holdings' tab.
 
-   |image1268|
+   |items-withoutlabelprint|
 
--  There is also a link to Edit items from the search results in the
-   staff client
+-  There is also a link to 'Edit items' under each search result in the staff
+   interface.
 
-   |image1269|
+   |searchresultsingle|
 
--  Finally you can use the :ref:`batch item
-   modification <batch-item-modification-label>` tool
+   This will open up a list of items where you can click the 'Actions' button
+   to the left of the specific item to edit and choose 'Edit'.
+
+   |itemactionbutton-edit|
+
+-  Finally, you can use the :ref:`batch item modification <batch-item-modification-label>`
+   tool.
 
 .. _quick-item-status-updates-label:
 
@@ -2293,15 +2302,14 @@ damaged and withdrawn statuses.
 .. _duplicating-items-label:
 
 Duplicating items
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can easily duplicate each item by clicking the 'Actions' button the
-left of each item on the edit items screen
+You can easily duplicate an item by clicking the 'Actions' button the left of
+each item on the manage items screen and choosing 'Duplicate'.
 
-|image692|
+|itemactionbutton-duplicate|
 
-From here you can choose to 'Duplicate' the item and this will populate
-the form with the values from the item you chose.
+This will populate the form with the values from the item you chose.
 
 .. _batch-item-modification-label:
 
@@ -2366,9 +2374,9 @@ To see the edited items, click on 'View detail of the enqueued job'.
 Batch editing items from the bibliographic record
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 You can also edit items on one bibliographic record in a batch by going to the
-bibliographic record and clicking Edit > Edit items in batch
+bibliographic record and clicking Edit > Edit items in batch.
 
-|editinbatch|
+|editrecord-edititemsinbatch|
 
 This will bring you to the same 
 :ref:`batch item modification tool as above<batch-item-modification-label>`.
@@ -2560,7 +2568,6 @@ image with the option to delete.
 
 |itemcoverimagedelete|
 
-
 .. _moving-items-label:
 
 Moving items
@@ -2576,7 +2583,7 @@ Moving items
 Items can be moved from one bibliographic record to another using the
 'Attach item' option.
 
-|attachitem|
+|editrecord-attachitem|
 
 Visit the bibliographic record you want to attach the item to and choose
 'Attach item' from the 'Edit' menu.
@@ -2598,7 +2605,7 @@ tool <merging-bibliographic-records-via-lists-label>` instead.
 .. _deleting-items-label:
 
 Deleting items
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
@@ -2607,40 +2614,50 @@ Deleting items
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to be able to delete items.
 
-There are many ways to delete item records. If you only need to delete
-one item you can do this by opening up the detail page for the bib
-record and clicking the 'Edit' button at the top. From there you can
-choose to 'Edit items'.
+There are many ways to delete item records.
 
-|image697|
+-  If you only need to delete one item, you can go to the record's details page,
+   click the 'Edit' button at the top and choose 'Manage items'.
 
-You will be presented with a list of items and next to each one will be
-a link labeled 'Delete'. Click that link and if the item is not checked
-out it will delete that item.
+   |editrecord-manageitems|
 
-|image698|
+   Click the 'Actions' button next to the item to delete, and choose the
+   'Delete' option. If the item is not checked out, it will be deleted.
 
-If you know that all of the items attached to your record are not
-currently checked out you can use the 'Delete all items' option under
-the 'Edit menu' and it will remove all items from the record.
+   |itemactionbutton-delete|
 
-.. Note::
+-  If all the items attached to the record are not currently checked out, from
+   the record's details page, click the 'Edit' button at the top and choose
+   'Delete all items'. This will delete all the items from the record.
 
-   Staff members must have the
-   :ref:`delete\_all\_items permission <permission-delete-all-items-label>`
-   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
-   in order to be able to delete all of a record's items.
+   |editrecord-deleteallitems|
 
-You can also check the items to delete and click 'Delete selected items' at
-the top of the list.
+   .. Note::
 
-|editwithitemchecks|
+      Staff members must have the
+      :ref:`delete\_all\_items permission <permission-delete-all-items-label>`
+      (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+      in order to be able to delete all of a record's items.
 
-This will open up the :ref:`batch item deletion tool <batch-item-deletion-label>`
-where you will be able to deleted all of the selected items as a batch.
+-  You can also choose the option 'Delete items in a batch', from the same
+   'Edit' button to delete all the items from the record.
 
-Finally you can use the :ref:`batch delete tool <batch-item-deletion-label>` to
-delete a batch of items.
+   |editrecord-deleteitemsinbatch|
+
+   This will open up the :ref:`batch item deletion tool <batch-item-deletion-label>`
+   where you will be able to deleted all of the record's items as a batch.
+
+-  To delete several items from a record, but not necessarily all of them, you
+   can check the items to delete and click 'Delete selected items' at the top
+   of the list.
+
+   |editwithitemchecks|
+
+   This will open up the :ref:`batch item deletion tool <batch-item-deletion-label>`
+   where you will be able to deleted all of the selected items as a batch.
+
+-  Finally, you can use the :ref:`batch delete tool <batch-item-deletion-label>`
+   to delete a batch of items from different records.
 
 .. _batch-item-deletion-label:
 
@@ -2715,7 +2732,7 @@ from the bibliographic record details page.
 From the bibliographic record details page, click the 'Edit' button and choose 
 the 'Delete items in a batch' option.
 
-|deleteitemsinbatch|
+|editrecord-deleteitemsinbatch|
 
 This will open the :ref:`batch item deletion tool<batch-item-deletion-label>` 
 for the items of the specific record.
