@@ -3244,7 +3244,7 @@ In the :ref:`circulation rules <circulation-and-fines-rules-label>`, you can cho
 to fine users by suspending them instead of (or in addition to) fining them money.
 In that case, returning an overdue document will trigger a suspension restriction.
 
-If using the :ref:` RestrictPatronsWithFailedNotices system preference <restrictpatronswithfailednotices-label>`,
+If using the :ref:`RestrictPatronsWithFailedNotices system preference <restrictpatronswithfailednotices-label>`,
 patrons will be restricted if an email or SMS notice intended for them failed to
 be sent. The restriction is meant to prompt them to update their email address
 or SMS number.
