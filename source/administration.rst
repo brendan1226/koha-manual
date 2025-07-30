@@ -7580,7 +7580,7 @@ Adding a Z39.50 target
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To find additional Z39.50 targets, you can use IndexData's IRSpy:
-`http://irspy.indexdata.com <http://irspy.indexdata.com/>`__ or the
+`https://irspy.indexdata.com <https://irspy.indexdata.com/>`__ or the
 Library of Congress's list of targets http://www.loc.gov/z3950/. You can also
 contact individual libraries and ask for their Z39.50 information.
 
@@ -7654,68 +7654,77 @@ contact individual libraries and ask for their Z39.50 information.
 .. _suggested-bibliographic-z39.50-targets-label:
 
 Suggested bibliographic Z39.50 targets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Koha libraries with open Z39.50 targets can share and find connection
-information on the Koha wiki:
-http://wiki.koha-community.org/wiki/Koha_Open_Z39.50_Sources. You can
-also find open Z39.50 targets by visiting IRSpy:
-http://irspy.indexdata.com.
+Koha libraries that have shared their Z39.50 targets are listed on the Koha wiki
+at https://wiki.koha-community.org/wiki/Koha_Open_Z39.50_Sources.
 
-The following targets have been used successfully by other Koha libraries:
+Known publicly available targets are listed on the Koha wiki at
+https://wiki.koha-community.org/wiki/Configure_Z39.50/SRU_targets.
 
-.. Check if they still work! 
+You can also find open Z39.50 targets listed on the IRSpy website at
+https://irspy.indexdata.com/.
 
--  GREATER SUDBURY PUBLIC 216.223.90.51:210 INNOPAC
+These targets are known to work:
 
--  HALIFAX PUBLIC catalog.halifaxpubliclibraries.ca:210 horizon
+-  LIBRARY OF CONGRESS
 
--  HALTON HILLS PUBLIC cat.hhpl.on.ca:210 halton\_hills
+   :Server name: LIBRARY OF CONGRESS
+   :Hostname: lx2.loc.gov
+   :Port: 210
+   :Database: LCDB
+   :Preselected: select to search by default
+   :Rank: enter a value for the display order, for example 1
+   :Syntax: MARC21/USMARC
+   :Encoding: utf8
+   :Timeout: 0
+   :Record type: Bibliographic
 
--  LIBRARY OF CONGRESS lx2.loc.gov: 210 LCDB
+-  OHIOLINK
 
--  LONDON PUBLIC LIBRARY catalog.londonpubliclibrary.ca:210 INNOPAC
-
--  MANITOBA PUBLIC library.gov.mb.ca:210 horizon
-
--  MILTON PL cat.mpl.on.ca:210 horizon
-
--  NATIONAL LIBRARY OF WALES cat.llgc.org.uk:210 default
-
--  NHUPAC 199.192.6.130:211 nh\_nhupac
-
--  OHIOLINK olc1.ohiolink.edu:210 INNOPAC
-
--  PUBCAT prod890.dol.state.vt.us:2300 unicorn
-
--  SAN JOAQUIN VALLEY PUBLIC LIBRARY SYSTEM (CA) hip1.sjvls.org:210
-   ZSERVER
-
--  SEATTLE PUBLIC LIBRARY ZSERVER.SPL.ORG:210 HORIZON
-
--  TORONTO PUBLIC symphony.torontopubliclibrary.ca:2200 unicorn
-
--  TRI-UNI 129.97.129.194:7090 voyager
-
--  VANCOUVER PUBLIC LIBRARY z3950.vpl.ca:210 Horizon
+   :Server name: OHIOLINK
+   :Hostname: olc1.ohiolink.edu
+   :Port: 210
+   :Database: INNOPAC
+   :Preselected: select to search by default
+   :Rank: enter a value for the display order, for example 1
+   :Syntax: MARC21/USMARC
+   :Encoding: utf8
+   :Timeout: 0
+   :Record type: Bibliographic
 
 .. _suggested-authority-z39.50-targets-label:
 
 Suggested authority Z39.50 targets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The following targets have been used successfully by other Koha
-libraries (in the Americas):
+These targets are known to work:
 
-.. Check if they still work! 
+-  LIBRARY OF CONGRESS NAME AUTHORITIES
 
--  LIBRARIESAUSTRALIA AUTHORITIES
-   z3950-test.librariesaustralia.nla.gov.au:210 AuthTraining Userid:
-   ANLEZ / Password: z39.50
+   :Server name: LIBRARY OF CONGRESS NAMES
+   :Hostname: lx2.loc.gov
+   :Port: 210
+   :Database: NAF
+   :Preselected: select to search by default
+   :Rank: enter a value for the display order, for example 1
+   :Syntax: MARC21/USMARC
+   :Encoding: utf8
+   :Timeout: 0
+   :Record type: Authority
 
--  LIBRARY OF CONGRESS NAME AUTHORITIES lx2.loc.gov:210 NAF
+-  LIBRARY OF CONGRESS SUBJECT AUTHORITIES
 
--  LIBRARY OF CONGRESS SUBJECT AUTHORITIES lx2.loc.gov:210 SAF
+   :Server name: LIBRARY OF CONGRESS SUBJECTS
+   :Hostname: lx2.loc.gov
+   :Port: 210
+   :Database: SAF
+   :Preselected: select to search by default
+   :Rank: enter a value for the display order, for example 1
+   :Syntax: MARC21/USMARC
+   :Encoding: utf8
+   :Timeout: 0
+   :Record type: Authority
 
 .. _add-a-sru-target-label:
 
