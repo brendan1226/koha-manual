@@ -4465,7 +4465,7 @@ Description:
 .. _showallcheckins-label:
 
 ShowAllCheckins
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Default: Do not show
 
@@ -4474,15 +4474,15 @@ were not checked out.
 
 Values:
 
--  Do not show
+-  Don't show
 
 -  Show
 
 Description:
 
--  When items that are not currently checked out are checked in they
+-  When items that are not currently checked out are checked in, they
    don't show on the list of checked in items. This system preference allows
-   you to choose how you'd like the log of checked in items displays.
+   you to choose what is listed.
 
 .. _specifyduedate-label:
 
