@@ -52,7 +52,11 @@ of their name. The checkout option appears in three main places:
 
    |circulationsearchbar|
 
-Those two options are essentially a :ref:`patron search<patron-search-label>`.
+-  Go to Circulation > Check out
+
+   |checkout|
+
+Those options are essentially a :ref:`patron search <patron-search-label>`.
 If you only have one result, Koha will automatically go to the patron's file,
 in the 'Check out' tab.
 

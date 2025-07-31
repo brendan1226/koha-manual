@@ -1769,6 +1769,9 @@
 .. |checkintransfer| image:: images/circ/checkintransfer.png
         :alt: Pop-up indicating an item needs to be transferred back to its home library. Options are OK and Print slip.
 
+.. |checkout| image:: images/circ/checkout.png
+        :alt: Check out box in the circulation module. The text input asks for 'Enter patron card number or partial name'.
+
 .. |checkoutitembookedforother| image:: images/circ/warnings/checkoutitembookedforother.png
         :alt: Check out warning on a yellow background. The message says: 'Please confirm checkout. Due for another patron booking by: 01/13/2025. Reducing due date to: 01/12/2025'. There is an input field to change the due date. The buttons are: Remember for the session for this patron; Yes, check out (Y); No, don't check out (N).
 
