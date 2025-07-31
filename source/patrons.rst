@@ -4221,9 +4221,15 @@ by clicking the 'Cancel charge' button in the Actions column.
 
 |cancelcharge|
 
-Once clicked a new line will be added to the account for a 'Cancelled charge' 
-of the same amount as the cancelled charge. The charge that was cancelled will 
-now have the 'Cancelled' status and the amount outstanding will be 0.
+A pop-up will open to optionally enter a note, and confirm the cancellation of
+the charge.
+
+|cancelchargemodal|
+
+Once confirmed, a new line will be added to the account for a 'Cancelled
+charge' of the same amount as the cancelled charge. The charge that was
+cancelled will now have the 'Cancelled' status and the amount outstanding will
+be 0.
 
 |cancelledcharge|
 
