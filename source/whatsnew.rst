@@ -201,6 +201,12 @@ system preference controls whether an ISBN or ISSN search will return records
 that have the search term in the 020$z MARC field (Cancelled/invalid ISBN) or
 022$z (Cancelled ISSN) respectively.
 
+**SMSSendMaxChar**
+
+When using :ref:`SMSSendDriver <smssenddriver-label>` to send notices as SMS
+messages, you can set SMSSendMaxChar to enforce a character limit for the
+length of the message.
+
 **SuggestionsLog**
 
 Set the new :ref:`SuggestionsLog <suggestionslog-label>` system preference to 'Log'

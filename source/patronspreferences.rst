@@ -1090,55 +1090,71 @@ See also: :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotifica
 SMSSendDriver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the SMS::Send:: \_\_\_ driver to send SMS messages.
+.. Admonition:: Version
 
-.. Note::
+   The SMSSendMaxChar system preference was first introduced in version 24.11 of
+   Koha.
 
-    This may not work with all providers.
+Asks: Use the SMS::Send:: \_\_\_ driver to send SMS messages. Limit messages to
+\_\_\_ characters (no limitation if empty). 
 
 .. Important::
 
-    Please refer to your national laws concerning the sending of bulk
-    SMS messages before enabling this feature.
+   Please refer to your national laws concerning the sending of bulk
+   SMS messages before enabling this feature.
 
 Description:
 
--  There are two options for using SMS in Koha. You can use the Email
-   protocol for free by entering 'Email' as the SMSSendDriver or you can
-   pay for a SMS driver. Some examples of values for the driver are:
+-  The SMSSendDriver system preference allows you to enable sending Koha notices
+   by SMS.
 
-   -  SMS::Send::Us::Ipipi
+-  There are two options for using SMS in Koha.
 
-   -  SMS::Send::US::TMobile
+   #. You can use the Email protocol for free by entering 'Email' as the SMSSendDriver.
 
-   -  SMS::Send::US::Verizon
+      .. Note::
 
-   -  SMS::Send::IN::Unicel
+         Many mobile providers have deprecated support for the SMS::Send::Email
+         feature. It is not recommended for use unless you have a dedicated SMS
+         to Email gateway. 
 
-   Additional values can be found here:
-   http://search.cpan.org/search?query=sms%3A%3Asend&mode=all
+   #. You can pay for an SMS provider which has a driver.
 
-.. Note::
+      .. Important::
 
-   Many mobile providers have deprecated support for the SMS::Send::Email feature. It is not recommended for use unless you have a dedicated SMS to Email gateway. 
+         Only drivers available as Perl modules will work in this preference, so make
+         sure a Perl module is available before choosing an SMS service.
+   
+      A full list of available drivers can be found at: http://search.cpan.org/search?query=sms%3A%3Asend&mode=all
+      
+      Here are some examples values for the driver:
 
-.. Important::
+      -  US::TMobile
 
-   Only drivers available as Perl modules will work in this
-   preference, so make sure a Perl module is available before
-   choosing an SMS service.
+      -  US::Verizon
 
--  Once a driver is entered in the preference an option will appear in
-   the staff client and the OPAC on the patron messaging form to choose
-   to receive messages as SMS
+      -  IN::Unicel
 
-   |image105|
+-  Once a value is entered in the SMSSendDriver system preference, an option to
+   receive specified notices as SMS will appear in the patron messaging preferences.
+   
+   |patronmessagingpreferencessms|
 
-    **Important**
+-  Once SMSSendDriver is configured, the SMSSendMaxChar system preference allows you
+   to set a limit on the length of the message sent by SMS.
 
-    You must allow
-    :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` for
-    this to work.
+   -  With some SMS::Send providers, an SMS will not be sent if it exceeds the length
+      specific to the chosen driver. When a number is entered in SMSSendMaxChar, an
+      SMS that would otherwise have exceeded the driver length will still be sent,
+      though it will be trimmed. The patron will receive the start of the message up
+      to the character limit set in the system preference.
+
+      .. Note::
+
+         You can shorten the content of SMS messages by editing the notices templates
+         in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+   -  Leaving this preference empty means there is no limit.
 
 .. _smssenduserdetails-label:
 

@@ -878,6 +878,9 @@
 .. |opacSerialDefaultTab-subtab| image:: images/admin/globalprefs/opacSerialDefaultTab-subtab.png
         :alt: Example of a Subscription tab in the OPAC
 
+.. |patronmessagingpreferencessms| image:: images/admin/globalprefs/patronmessagingpreferencessms.png
+        :alt: Patron messaging preferences table, showing a column of tickboxes entitled SMS next to the one for Email.
+
 .. |prefsearch| image:: images/admin/globalprefs/prefsearch.png
         :alt: System preferences search box in the main page of the administration module
 
@@ -3838,7 +3841,6 @@
 .. |image99| image:: images/admin/globalprefs/OpacTopissue.png
 .. |image100| image:: images/admin/globalprefs/topissues.png
 .. |image104| image:: images/admin/globalprefs/OPACShelfBrowser.png
-.. |image105| image:: images/admin/globalprefs/SMSSendDriver.png
 .. |image106| image:: images/admin/globalprefs/StatisticsFields.png
 .. |image130| image:: images/admin/basicparams/searchgroup.png
 .. |image132| image:: images/admin/basicparams/groupproperties.png
