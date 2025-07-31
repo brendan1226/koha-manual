@@ -123,6 +123,17 @@ Description:
    record as a serial, the warning will only show if they try to check out the
    exact same item.
 
+.. Note::
+
+   When the :ref:`AllowMultipleIssuesOnABiblio <allowmultipleissuesonabiblio-label>`
+   system preference is enabled, this preference will also check the patron's
+   current checkouts. If the patron already has an item from the same record
+   on loan, a confirmation message will appear.
+
+   .. Admonition:: Version
+
+      This functionality was added to Koha in version 25.05.
+
 .. _checkprevcheckoutdelay-label:
 
 CheckPrevCheckoutDelay

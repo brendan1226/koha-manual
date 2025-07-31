@@ -27,6 +27,18 @@ earlier version than indicated throughout these pages.
    While waiting for 25.05 features to be documented by fellow community members,
    you can `read the full release notes for Koha 25.05.00 <https://koha-community.org/koha-25-05-00-released/>`_.
 
+.. _whats-new-25-05-modified-system-preferences-label:
+
+Modified system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**CheckPrevCheckout**
+
+When :ref:`AllowMultipleIssuesOnABiblio <allowmultipleissuesonabiblio-label>`
+is enabled, :ref:`CheckPrevCheckout <checkprevcheckout-label>` now checks both
+the patron's current checkouts and their history. A confirmation message will
+appear if they already have an item from the same record on loan.
+
 .. _whats-new-24-11-label:
 
 24.11
