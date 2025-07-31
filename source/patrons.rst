@@ -4239,18 +4239,25 @@ If you cancelled a charge by mistake, you can void the cancellation (see
 .. _void-payments-label:
 
 Void payments
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If you accidentally mark and item as paid, you can reverse that line item 
-by clicking 'Void' to the right of the line
+If you accidentally mark a charge as paid, you can reverse that line item by
+clicking 'Void payment' to the right of the line.
 
-   |image457|
+|voidpayment|
 
--  Once clicked a new line item will be added to the account showing
-   the payment as ‘Voided’. The payment line is added back to
-   the Pay fines tab as an outstanding charge.
+A pop-up will open to optionally enter a note, and confirm the voiding of the
+payment.
 
-   |image458|
+|voidpaymentmodal|
+
+Once confirmed, a new line will be added to the account for 'Credit has been
+voided' and the payment line will have the status 'Voided'.
+
+|voidedpayment|
+
+The payment line is added back to the 'Make a payment' tab as an outstanding
+charge.
 
 .. _creating-manual-credits-label:
 

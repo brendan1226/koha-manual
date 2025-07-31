@@ -2878,6 +2878,9 @@
 .. |cancelcharge| image:: images/patrons/cancelcharge.png
         :alt: A line in the patron's accounts for a manual fee, still unpaid. At the end of the line, there are buttons 'Print', 'Detail', 'Pay', 'Cancel charge', and 'Apply discount'
 
+.. |cancelchargemodal| image:: images/patrons/cancelchargemodal.png
+        :alt: Pop-up modal window to cancel a charge. There is a text box where the staff member can enter a note. The buttons at the bottom are 'Confirm' and 'Cancel'.
+
 .. |cancelledcharge| image:: images/patrons/cancelledcharge.png
         :alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
 
@@ -3135,6 +3138,15 @@
 
 .. |viewsentnoticemodal| image:: images/patrons/viewsentnoticemodal.png
         :alt: Modal entitled 'Welcome to the library'. The text reads: 'Hello Sam Page. Thank you for joining the library. You can search for all our materials in our catalog. Your library card number is LIB200569. If you have any problems or questions regarding your account, please contact the library.'
+
+.. |voidedpayment| image:: images/patrons/voidedpayment.png
+        :alt: Table of accounting transactions in a patron's account showing a 'credit has been voided', the payment (voided), and the charge.
+
+.. |voidpayment| image:: images/patrons/voidpayment.png
+        :alt: Table of accounting transactions in a patron's account showing a charge and a payment. The payment line has the action buttons 'Print', 'Details', and 'Void payment'.
+
+.. |voidpaymentmodal| image:: images/patrons/voidpaymentmodal.png
+        :alt: Pop-up modal window to void a payment. There is a text box where the staff member can enter a note. The buttons at the bottom are 'Confirm' and 'Cancel'.
 
 .. |writeofffine| image:: images/patrons/writeofffine.png
         :alt: Form to write off an individual charge
@@ -3923,8 +3935,6 @@
 .. |image443| image:: images/patrons/child.png
 .. |image444| image:: images/patrons/parent.png
 .. |image450| image:: images/patrons/patronaccount.png
-.. |image457| image:: images/patrons/reverselink.png
-.. |image458| image:: images/patrons/reversed.png
 .. |image461| image:: images/patrons/patroninvoice.png
 .. |image462| image:: images/patrons/routinglisttab.png
 .. |image463| image:: images/patrons/patronroutinglists.png
