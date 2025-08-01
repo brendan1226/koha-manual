@@ -56,6 +56,10 @@ of their name. The checkout option appears in three main places:
 
    |checkout|
 
+   .. Admonition:: Version
+
+      This option was added to Koha in version 25.05.
+
 Those options are essentially a :ref:`patron search <patron-search-label>`.
 If you only have one result, Koha will automatically go to the patron's file,
 in the 'Check out' tab.
