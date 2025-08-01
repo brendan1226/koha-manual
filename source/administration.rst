@@ -2505,6 +2505,18 @@ item types to apply the rules to
    lesser of the two, if both apply to the given overdue
    checkout.
 
+-  If you charge patrons a fine when they don't come to pick up their waiting
+   holds in time (see below the number of days set in 'Holds pickup period
+   (day)'), enter the amount of the fine in 'Expired hold charge'.
+
+   If this field is left empty, the value in the
+   :ref:`ExpireReservesMaxPickUpDelayCharge <expirereservesmaxpickupdelaycharge-label>`
+   system preference is used.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 25.05.
+
 -  If your library 'fines' patrons by suspending their account you can
    enter the number of days their fine should be suspended in the
    'Suspension in days' field.

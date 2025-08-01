@@ -3356,6 +3356,12 @@ Description:
    cancelled and charged if the :ref:`Expire Holds cron
    job <cron-expired-holds-label>` is running.
 
+.. Note::
+
+   This can also be set in a more granular fashion in the
+   :ref:`circulation rules <defining-circulation-rules-label>` under 'Expired
+   hold charge'.
+
 .. _expirereservesonholidays-label:
 
 ExpireReservesOnHolidays

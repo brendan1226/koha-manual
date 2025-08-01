@@ -40,6 +40,17 @@ visible.
 This is a minor behavior change, but it aligns with the interface used
 elsewhere in Koha, such as on the Circulation > Check in page.
 
+.. _whats-new-25-05-expired-hold-charge-label:
+
+Expired hold charge in circulation rules
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to define the charge for late hold pick-ups in the
+:ref:`circulation rules <defining-circulation-rules-label>`, under 'Expired
+hold charge'. If no value is defined in the circulation rules, the value set in
+the :ref:`ExpireReservesMaxPickUpDelayCharge <expirereservesmaxpickupdelaycharge-label>`
+system preference will be used.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences
