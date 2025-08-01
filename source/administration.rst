@@ -2696,6 +2696,16 @@ item types to apply the rules to
    enter the percentage discount (without the % symbol) in the 'Rental
    discount' field
 
+   .. Note::
+
+      Enter the discount percentage using a decimal point.
+
+      Discounts must be a positive number with no more than two digits after
+      the decimal. Whole numbers are also allowed. For example: :code:`5`,
+      :code:`10`, :code:`0.50`, :code:`3.25`, :code:`99.99`.
+
+      Values like :code:`0.5`, :code:`25.123`, or :code:`-10` are not accepted.
+
 -  If the :ref:`UseRecalls <UseRecalls-label>` system preference is enabled, you will have several
    options to control recalls.
 
