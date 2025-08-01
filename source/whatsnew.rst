@@ -27,6 +27,19 @@ earlier version than indicated throughout these pages.
    While waiting for 25.05 features to be documented by fellow community members,
    you can `read the full release notes for Koha 25.05.00 <https://koha-community.org/koha-25-05-00-released/>`_.
 
+.. _whats-new-25-05-renewal-date-label:
+
+Renewal date picker
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When renewing from the Circulation > Renew page, it is now necessary to click
+the renewal settings icon in the barcode field to access the date picker for
+setting a custom renewal date. Previously, the renewal date field was always
+visible.
+
+This is a minor behavior change, but it aligns with the interface used
+elsewhere in Koha, such as on the Circulation > Check in page.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences
@@ -48,7 +61,7 @@ appear if they already have an item from the same record on loan.
 
    `Read the full release notes for Koha 24.11.00 <https://koha-community.org/koha-24-11-00-released/>`_.
 
-.. _whats-new-24-11-bookable-item-types:
+.. _whats-new-24-11-bookable-item-types-label:
 
 Bookable item types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

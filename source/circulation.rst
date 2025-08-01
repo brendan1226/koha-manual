@@ -807,8 +807,21 @@ Scan the barcodes of the items you would like to renew.
 |renewbarcode|
 
 If you need to renew the checkout for a period different than the standard
-renewal period, you can pick a due date in the 'Renewal due date' box under the
-barcode field. Make sure to enter the date **before** scanning the barcode.
+renewal period, click the renewal settings icon in the field. This will open a
+'Renewal due date' date picker under the barcode field where you can pick a due
+date.
+
+|renewdate|
+
+.. Important::
+
+   Make sure to enter the date **before** scanning the barcode.
+
+.. Attention::
+
+   In versions of Koha prior to 25.05, the renewal date picker was always
+   visible. The renewal settings icon was introduced in version 25.05 to
+   make the interface consistent with other circulation pages in Koha.
 
 If the item is renewed, you will receive a confirmation message.
 

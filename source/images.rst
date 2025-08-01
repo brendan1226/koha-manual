@@ -2091,6 +2091,9 @@
         :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Renew as unseen if appropriate' is checked.
 
 .. |renewbarcode| image:: images/circ/renewbarcode.png
+        :alt: Text field to renew checked out items
+
+.. |renewdate| image:: images/circ/renewdate.png
         :alt: Text field to renew checked out items, with a date field at the bottom to define a specific due date for the renewal
 
 .. |renewbutton| image:: images/circ/renewbutton.png
