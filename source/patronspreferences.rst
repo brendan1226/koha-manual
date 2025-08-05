@@ -1098,7 +1098,7 @@ See also: :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotifica
 
 .. _smssenddriver-label:
 
-SMSSendDriver
+SMSSendDriver, SMSSendMaxChar
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. Admonition:: Version
