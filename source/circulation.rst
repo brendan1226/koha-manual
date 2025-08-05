@@ -2809,8 +2809,8 @@ Once you save your changes, your new library will appear in the top right.
 
 .. _fast-add-cataloging-label:
 
-Fast add cataloging
--------------------------------------
+Fast cataloging
+-------------------------------------------------------------------------------
 
 .. Note::
 
@@ -2819,46 +2819,65 @@ Fast add cataloging
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to be able to use the fast cataloging option.
 
-Sometimes circulation librarians need to quickly add a record to the
-system for an item they are about to check out. This is called 'Fast
-add'. 
+Sometimes, circulation staff need to quickly add a record and item to the system
+for an item they are about to check out. This is called 'Fast cataloging'.
 
-There are two ways to add titles via fast add. If you know that you're about to check
-out an item that isn't in you catalog you can go to the Circulation
-module and click 'Fast cataloging.'
+There are two ways to add records via fast cataloging: from the circulation
+home page or from checking out an item that is not currently in the system.
+
+.. _fast-add-cataloging-from-circ-home-label:
+
+Fast cataloging from the circulation home page
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+-  *Get there*: Circulation > Fast cataloging
+
+If you know that you're about to check out an item that isn't in your catalog,
+you can go to the Circulation module and click 'Fast cataloging'.
 
 |circmenu|
 
 The cataloging interface will open up with the short cataloging record:
 
-|image572|
+|fastadd|
 
-After adding your cataloging data you will be asked to enter item data.
-Enter the items barcode, collection code, etc and save the item before
-checking it out.
+After adding the record data and clicking 'Save', the item form will appear
+where you will be able to enter the item data.
 
-The other way to fast catalog is from the checkout screen. When you
-enter a barcode at checkout that Koha can't find, it will prompt you to
-use fast cataloging to add the item to Koha and check it out.
+|fastadditem|
 
-|image573|
+Enter the item's information (at minimum, the barcode, home library, current
+library, and item type) and click 'Add item'.
 
-Clicking 'Fast cataloging' will bring you to the fast cataloging form
-where you can enter the title information
+You can then :ref:`check out the item <check-out-(issuing)-label>` normally.
 
-|image574|
+.. _fast-add-cataloging-from-checkout-label:
 
-After clicking 'Save' you will be brought to the item record where the
-barcode will already be filled in with the barcode you're trying to
-check out.
+Fast cataloging by checking out
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-|image575|
+The other way to fast catalog is from the checkout screen. When you try to
+checkout a barcode that Koha can't find, it will prompt you to use fast
+cataloging to add the item to Koha and check it out.
 
-After clicking the 'Add item' button the item will automatically be
-checked out the patron you were trying to check the book out to
-originally.
+|barcodefastadd|
 
-|image576|
+Clicking 'Add record using fast cataloging' will bring you to the fast
+cataloging form where you can enter the record information.
+
+|fastadd|
+
+After adding the record data and clicking 'Save', the item form will appear
+where you will be able to enter the item data. The barcode will already be
+filled in with the barcode you tried to check out.
+
+|fastadditembarcode|
+
+Enter the rest of the item's information (at minimum, home library, current
+library, and item type) and click 'Add item'.
+
+The item will automatically be checked out the patron you were trying to check
+the item out to originally.
 
 .. _circulation-reports-label:
 

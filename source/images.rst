@@ -1679,6 +1679,9 @@
 .. |articlerequeststaffinterfacenotification| image:: images/circ/articlerequests/articlerequeststaffinterfacenotification.png
         :alt: Pending article request notification at the bottom of the main page of the staff interface
 
+.. |barcodefastadd| image:: images/circ/barcodefastadd.png
+        :alt: Alert message indicating that the barcode was not found, with an option to 'Add record using fast cataloging'
+
 .. |barcodematchedmultiple| image:: images/circ/bundles/barcodematchedmultiple.png
         :alt: 'Remove from bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failed: Barcode matched more than one item' followed by a barcode
 
@@ -1840,6 +1843,15 @@
 
 .. |ExportCircHistory| image:: images/circ/ExportCircHistory.png
         :alt: Checkouts table in a patron's account, the last column of the table is 'Export', and at the bottom of the table, there is an option to export checkouts and not export specific fields
+
+.. |fastadd| image:: images/circ/fastadd.png
+        :alt: Basic cataloging editor open with the Fast cataloging framework
+
+.. |fastadditem| image:: images/circ/fastadditem.png
+        :alt: Item form in the cataloging editor with the Fast cataloging framework
+
+.. |fastadditembarcode| image:: images/circ/fastadditembarcode.png
+        :alt: Item form in the cataloging editor with the Fast cataloging framework, the barcode field is already filled out
 
 .. |holdclub| image:: images/circ/holdclub.png
         :alt: Form to place a hold for a club
@@ -3968,11 +3980,6 @@
 .. |image536| image:: images/circ/waitingstatus.png
 .. |image538| image:: images/circ/intransithold.png
 .. |image539| image:: images/admin/globalprefs/FineNotifyAtCheckin.png
-.. |image572| image:: images/circ/fastadd.png
-.. |image573| image:: images/circ/barcodefastadd.png
-.. |image574| image:: images/circ/fastaddbarcode.png
-.. |image575| image:: images/circ/fastadditem.png
-.. |image576| image:: images/circ/fastaddcheckedout.png
 .. |image582| image:: images/circ/holdratio.png
 .. |image586| image:: images/circ/overduewfines.png
 .. |image587| image:: images/circ/checkoutinhouse.png
