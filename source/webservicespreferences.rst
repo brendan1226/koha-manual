@@ -328,9 +328,8 @@ RESTAPIRenewalBranch
 
    This system preference was added to Koha in version 24.05.
 
-Asks: Use \_\_\_ as branchcode to store in the statistics table.
-
-Default: the library of the API user
+Asks: Use \_\_\_ as branchcode to store in the statistics table for renewals
+done through the REST API.
 
 Values:
 
@@ -345,6 +344,8 @@ Values:
 -  NULL
 
 -  the patron's home library
+
+Default: the library of the API user
 
 Description:
 

@@ -3124,23 +3124,24 @@ Description:
 .. _opacrenewalbranch-label:
 
 OpacRenewalBranch
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: the library the item was checked out from
-
-Asks: Use \_\_\_ as branchcode to store in the statistics table
+Asks: Use \_\_\_ as branchcode to store in the statistics table for renewals
+done in the OPAC.
 
 Values:
+
+-  the library the item was checked out from
+
+-  the item's home library
 
 -  NULL
 
 -  'OPACRenew'
 
--  the item's home library
-
 -  the patron's home library
 
--  the library the item was checked out from
+Default: the library the item was checked out from
 
 Description:
 
