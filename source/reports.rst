@@ -1033,7 +1033,7 @@ Most circulated items
 This report will simply list the items that have the been checked out
 the most.
 
-|image919|
+|mostcirculateditems|
 
 If you choose to output to the browser your results will print to the
 screen.

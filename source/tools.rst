@@ -2278,7 +2278,7 @@ position (where on the sheet should printing begin).
 Once you click 'Export' you will be presented with a PDF of your labels
 for printing
 
-|image1230|
+|pdf|
 
 When you open the PDF you will see the cards for printing
 

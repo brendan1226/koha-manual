@@ -818,10 +818,10 @@
 .. |hide_marc-dontshow-staff| image:: images/admin/globalprefs/hide_marc-dontshow-staff.png
         :alt: The MARC view of a record in the staff interface, the MARC field numbers and indicator values are not displayed.
 
-.. |hide_marc-show-opac| image:: images/admin/globalprefs/hide_marc-dontshow-opac.png
+.. |hide_marc-show-opac| image:: images/admin/globalprefs/hide_marc-show-opac.png
         :alt: The MARC view of a record in the OPAC, the MARC field numbers and indicator values are displayed.
 
-.. |hide_marc-show-staff| image:: images/admin/globalprefs/hide_marc-dontshow-staff.png
+.. |hide_marc-show-staff| image:: images/admin/globalprefs/hide_marc-show-staff.png
         :alt: The MARC view of a record in the staff interface, the MARC field numbers and indicator values are displayed.
 
 .. |IntranetCatalogSearchPulldown-hide| image:: images/admin/globalprefs/IntranetCatalogSearchPulldown-hide.png
@@ -1152,6 +1152,9 @@
 .. |createnewauthfromlink| image:: images/cataloging/createnewauthfromlink.png
         :alt: Screenshot of an authority record showing the MARC21 field 551 after opening the authority search by clicking on the tag editor
 
+.. |detailsimportjob| image:: images/cataloging/marcimport/detailsimportjob.png
+        :alt: Details of record import background job
+
 .. |detailsstagingjob| image:: images/cataloging/marcimport/detailsstagingjob.png
         :alt: Details of record staging background job
 
@@ -1377,7 +1380,7 @@
 .. |mergereport| image:: images/cataloging/mergereport.png
         :alt: Report of merged records, shown are the biblionumbers of the merged records, as well as various MARC fields
 
-.. |mergereportvalues| image:: /images/cataloging/mergereportvalues.png
+.. |mergereportvalues| image:: images/cataloging/mergereportvalues.png
         :alt: Merge button followed by 'Fields to display in report:' with a text field, and an example '(Example: "001,245ab,600")'
 
 .. |mergesourcedestination| image:: images/cataloging/mergesourcedestination.png
@@ -1970,7 +1973,7 @@
 .. |overriderenew| image:: images/circ/overriderenew.png
         :alt: Bottom of the circulation summary table, there are two checkboxes 'Override renewal restrictions' and 'Renew as unseen if appropriate', followed by three buttons 'Check in selected items', 'Renew selected items', and 'Renew all'. The checkbox 'Override renewal restrictions' is checked.
 
-.. |patronhaswaitingholdspopup| image:: /images/circ/patronhaswaitingholdspopup.png
+.. |patronhaswaitingholdspopup| image:: images/circ/patronhaswaitingholdspopup.png
         :alt: Pop up with the text This patron has waiting holds This patron has waiting holds that are available for checkout. There is an 'OK' button.
 
 .. |patronnotecheckin| image:: images/circ/patronnotecheckin.png
@@ -3292,6 +3295,9 @@
 .. |newsql| image:: images/reports/newsql.png
         :alt: New report button is pressed and the options are New guided report and New SQL report
 
+.. |mostcirculateditems| image:: images/reports/mostcirculateditems.png
+        :alt: Form for the 'Most circulated items' report
+
 .. |patnocheckout| image:: images/reports/patnocheckout.png
         :alt: Report form for creating a report of patrons who have never checked out items
 
@@ -3801,6 +3807,9 @@
 .. |patronstoadd| image:: images/tools/patronlists/patronstoadd.png
         :alt: View of selected patron ready to be added to the list
 
+.. |pdf| image:: images/tools/patroncards/pdf.png
+        :alt: Link to a pdf for a card batch
+
 .. |qotdeditor| image:: images/tools/qotd/qotdeditor.png
         :alt: Main page of the quote of the day editor
 
@@ -3922,7 +3931,7 @@
 .. |image287| image:: images/tools/tagging/tagblacklisttest-neither.png
 .. |image288| image:: images/tools/tagging/tagfilters.png
 .. |image289| image:: images/tools/patronphotos/uploadphotosfile.png
-.. |image290| image:: images/tools/patronphotos/uploadimagetool.png
+.. |image290| image:: images/tools/patronphotos/uploadimagestool.png
 .. |image291| image:: images/tools/patronphotos/imageuploadconfirm.png
 .. |image292| image:: images/tools/rotatingcollections/rotatingcollectionnotice.png
 .. |image369| image:: images/tools/calendar/calendar.png
@@ -4061,7 +4070,6 @@
 .. |image914| image:: images/reports/serialsresults.png
 .. |image916| image:: images/reports/holdstatsresults.png
 .. |image918| image:: images/reports/topcheckoutsresult.png
-.. |image919| image:: images/reports/topcircform.png
 .. |image920| image:: images/reports/topcircresults.png
 .. |image922| image:: images/reports/patnocheckout-results.png
 .. |image924| image:: images/reports/nocheckoutsresults.png
@@ -4182,7 +4190,6 @@
 .. |image1108| image:: images/appendix-marcedit/excelimport/step-18.png
 .. |image1109| image:: images/appendix-marcedit/excelimport/step-19.png
 .. |image1110| image:: images/appendix-marcedit/excelimport/step-20.png
-.. |image1111| image:: images/appendix-oclc/oclcgatewaysetup.png
 .. |image1118| image:: images/appendix-extending/colorccode.png
 .. |image1119| image:: images/appendix-services/accounts.png
 .. |image1120| image:: images/appendix-services/institution.png
@@ -4287,11 +4294,6 @@
 .. |image1311| image:: images/opac/opacphonemsg.png
 .. |image1312| image:: images/opac/dischargetab.png
 .. |image1316| image:: images/appendix-coverflow/coverflow_2-300x170.png
-.. |image1317| image:: images/appendix-oclc/oclcexporttab.png
-.. |image1318| image:: images/appendix-oclc/oclcoptions.png
-.. |image1319| image:: images/appendix-oclc/oclcstatus.png
-.. |image1320| image:: images/appendix-oclc/oclcexportbatch.png
-.. |image1321| image:: images/appendix-oclc/oclcprocessbatch.png
 .. |image1326| image:: images/patrons/mergepatrons1.png
 .. |image1327| image:: images/patrons/mergepatrons2.png
 .. |image1328| image:: images/patrons/mergepatrons3.png

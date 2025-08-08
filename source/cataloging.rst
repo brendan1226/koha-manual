@@ -805,7 +805,7 @@ you can complete the import using this tool.
 
 -  You will be presented with a confirmation of your MARC import
 
-   |detailsstagingjob|
+   |detailsimportjob|
 
    -  Number of records added: new records added
 
