@@ -3659,6 +3659,43 @@ Description:
 -  Patron categories selected here are unaffected by
    :ref:`OPACHoldsIfAvailableAtPickup <OPACHoldsIfAvailableAtPickup-label>`.
 
+.. _placeholdsonordersfromsuggestions-label:
+
+PlaceHoldsOnOrdersFromSuggestions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.05 of Koha.
+
+Asks: \_\_\_ place a hold when ordering from a suggestion.
+
+Values:
+
+-  Don't
+
+-  Do
+
+Default: Don't
+
+Description:
+
+-  This system preference controls whether a hold is automatically placed for
+   the patron who made a :ref:`purchase suggestion <managing-purchase-suggestions-label>`
+   when the librarian :ref:`orders from that suggestion <order-from-purchase-suggestion-label>`.
+
+-  When this preference is set to 'do', a hold is placed for the patron as soon
+   as the order line is created from the suggestion. The hold pickup library is
+   set to the library managing the suggestion.
+
+-  This feature may create holds that would not otherwise be allowed by other
+   system preferences or by the :ref:`circulation rules <circulation-and-fines-rules-label>`.
+   For example, it can create holds on bibliographic records without items (if
+   the item is not created when placing the order) and on items with item types
+   that are not holdable. This is alleviated by the fact it is the library team
+   who decides whether to directly order from the suggestion and which item type
+   to allocate.
+
 .. _realtimeholdsqueue-label:
 
 RealTimeHoldsQueue

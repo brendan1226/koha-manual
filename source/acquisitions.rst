@@ -867,7 +867,7 @@ the order using this link.
 
 -  From the results, click 'Order' next to the item you want to order
    and you will be presented with the order form including a link to
-   the suggestion
+   the suggestion.
 
    |orderfromsuggestform|
 
@@ -878,12 +878,16 @@ the order using this link.
 
    |ordersuggestlink|
 
--  Orders added to the basket in this way will notify the patron via email that 
-   their suggestion has been ordered (with the 'ORDERED' notice in Tools > 
-   :ref:`Notices and slips <existing-notices-and-slips-label>`) and will update
-   the patron's 
-   ':ref:`your purchase suggestions <your-purchase-suggestions-label>`' page in 
-   the OPAC.
+When orders are added to a basket in this way, the suggestion status is updated
+to 'Ordered'. Patrons can see this on :ref:`their account's purchase suggestions page <your-purchase-suggestions-label>`
+in the OPAC. The suggestion's change of status also triggers the ORDERED notice;
+you can update its contents in Tools > :ref:`Notices and slips <notices-and-slips-label>`.
+
+.. Note::
+
+   It is possible for a hold to be automatically created for the patron who made
+   the suggestion, using the :ref:`PlaceHoldsOnOrdersFromSuggestions <placeholdsonordersfromsuggestions-label>`
+   system preference.
 
 .. _order-from-a-serial-subscription-label:
 

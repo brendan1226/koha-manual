@@ -567,6 +567,12 @@ system preference replaces the :ref:`OPACAuthorIdentifiers <opacauthoridentifier
 system preference. It is now used to display more information than simply the
 identifiers, such as the places of birth and death, the field of activity, etc.
 
+**PlaceHoldsOnOrdersFromSuggestions**
+
+When using the :ref:`PlaceHoldsOnOrdersFromSuggestions <placeholdsonordersfromsuggestions-label>`
+system preference, a hold is automatically placed for a patron who made a
+purchase suggestion, as soon as the suggested title is ordered.
+
 **PurgeListShareInvitesOlderThan**
 
 The :ref:`PurgeListShareInvitesOlderThan <purgelistshareinvitesolderthan-label>`
