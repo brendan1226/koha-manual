@@ -537,6 +537,47 @@ Description:
    interface and OPAC. If this is set to "Don't allow", no one will be able to
    create public or private lists.
 
+.. _jobs-adminprefs-label:
+
+Jobs
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _jobsnotificationmethod-label:
+
+JobsNotificationMethod
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: Use \_\_\_ as the preferred job worker notification method. STOMP
+(default) requires RabbitMQ running. Polling will be used as a fallback if
+RabbitMQ is not accessible.
+
+Values:
+
+-  polling
+
+-  STOMP
+
+Default: STOMP
+
+Description:
+
+-  This system preference lets you specify whether you are using RabbitMQ for
+   background jobs or not.
+
+-  Some libraries prefer not to use RabbitMQ due to reliability issues. Leaving
+   RabbitMQ disabled caused error messages to appear in the server logs, even
+   though these messages can generally be safely ignored.
+
+-  If you use RabbitMQ, set this preference to 'STOMP'.
+
+-  If you do not use RabbitMQ and rely on database polling instead, set this
+   preference to 'polling'. This will prevent unnecessary RabbitMQ error
+   messages from appearing in the server logs.
+
 .. _login-options-label:
 
 Login options

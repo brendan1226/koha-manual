@@ -171,6 +171,13 @@ Related headings from the authority record are indexed alongside the main headin
 for each bibliographic record. Even if your bibliographic record solely uses a
 narrower heading, it will be returned in a search for the broader heading.
 
+**JobsNotificationMethod**
+
+Use :ref:`JobsNotificationMethod <jobsnotificationmethod-label>` to specify your
+preferred job worker notification method. This is useful if you do not use
+RabbitMQ: set this system preference to 'polling' to avoid unnecessary error
+messages in the server logs.
+
 **NoRefundOnLostFinesPaidAge**
 
 The :ref:`NoRefundOnLostFinesPaidAge <norefundonlostfinespaidage-label>` system
