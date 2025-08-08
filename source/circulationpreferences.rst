@@ -4323,6 +4323,38 @@ Description:
 
    |image35|
 
+.. _holdsqueueparallelloopscount-label:
+
+HoldsQueueParallelLoopsCount
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+Asks: When building the holds queue, calculate hold matches using \_\_\_
+parallel loop(s). The more loops used, the faster it will calculate and the more
+computing resources it will use. 
+
+Default: 1
+
+Description:
+
+-  This system preference gives you the ability to increase the number of
+   parallel calculations or 'loops' used to build the :ref:`Holds queue <holds-queue-label>`.
+   
+-  The higher the number of parallel loops, the faster the holds queue will be
+   built.
+
+-  Increasing the number of loops is useful for library services with a very
+   large amount of pending holds (e.g., several thousand). Smaller libraries
+   should use the default 1 parallel loop.
+
+.. Warning::
+   
+   Increasing the number of loops causes Koha to use more server resource when
+   building the holds queue, which can slow your system down.
+
 .. _holdstopullstartdate-label:
 
 HoldsToPullStartDate

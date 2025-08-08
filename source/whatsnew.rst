@@ -161,6 +161,14 @@ change their password when they log into the OPAC for the first time.
 The setting can also be set at the
 :ref:`patron category <adding-a-patron-category-label>` level.
 
+**HoldsQueueParallelLoopsCount**
+
+Designed for library services with very large amounts of pending holds, the
+:ref:`HoldsQueueParallelLoopsCount <holdsqueueparallelloopscount-label>` system
+preference allows you to increase the number of parallel calculations or 'loops'
+used to build the Holds queue. The higher the number of parallel loops, the
+faster the holds queue will be built.
+
 **IncludeSeeAlsoFromInSearches**
 
 The :ref:`IncludeSeeAlsoFromInSearches <includeseealsofrominsearches-label>`
