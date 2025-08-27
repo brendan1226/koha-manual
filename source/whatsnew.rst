@@ -17,6 +17,28 @@ enhancement appears. Be aware that bugs may have been backported to previous
 Koha versions. If this is the case, you may come across a feature in an
 earlier version than indicated throughout these pages.
 
+.. _whats-new-25-11-label:
+
+25.11
+-------------------------------------------------------------------------------
+
+Koha version 25.11 is set to be released in November 2025. Here's a sneak peek
+of what is coming.
+
+.. _whats-new-25-11-checkprevcheckout-itemtype-label:
+
+CheckPrevCheckout at item type level
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This enhancement extends the :ref:`CheckPrevCheckout <checkprevcheckout-label>`
+functionality to :ref:`item types <adding-item-types-label>`. If the
+:ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is set to
+either 'Unless overridden by patron category or by item type, do' or 'Unless
+overridden by patron category or by item type, do not', an new option will
+appear in the :ref:`item type settings <adding-item-types-label>`. This lets
+libraries to customize whether Koha should warn staff when a patron has already
+checked out the same title, on a per-item type basis.
+
 .. _whats-new-25-05-label:
 
 25.05

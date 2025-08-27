@@ -639,6 +639,30 @@ To add a new item type,
 
       .. add description of 'Summary', unless bug 17598 passes...
 
+   -  Check for previous checkouts: this setting only appears if the
+      :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is
+      set to either 'Unless overridden by patron category or by item type, do'
+      or 'Unless overridden by patron category or by item type, do not'. This
+      allows libraries to customize whether Koha should warn staff when a
+      patron has already checked out the same title, on a per-item type basis.
+
+      -  Inherit from system preferences: use the setting from the
+         :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference.
+
+      -  Yes and override system preferences: always check the patron's
+         circulation history for this item type, regardless of the setting of
+         the :ref:`CheckPrevCheckout <checkprevcheckout-label>` system
+         preference.
+
+      -  No and override system preferences: never check the patron's
+         circulation history for this item type, regardless of the setting of
+         the :ref:`CheckPrevCheckout <checkprevcheckout-label>` system
+         preference.
+
+      .. Admonition:: Version
+
+         This option was added to Koha in version 25.11.
+
 -  When finished, click 'Save changes'.
 
 .. Note::

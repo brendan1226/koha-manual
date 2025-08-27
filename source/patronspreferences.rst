@@ -78,9 +78,13 @@ Values:
 
 -  Do not
 
--  Unless overridden by patron category, do
+-  Unless overridden by patron category or by item type, do
 
--  Unless overridden by patron category, do not
+-  Unless overridden by patron category or by item type, do not
+
+.. Admonition:: Version
+
+   The item type setting was added to Koha in version 25.11.
 
 Description:
 
@@ -94,17 +98,18 @@ Description:
 -  If the value is set to 'do not', Koha will not check the patron's circulation
    history.
 
--  When the value is set to 'Unless overridden by patron category, do', this will
-   check the patron's circulation history unless the patron's
-   :ref:`personal setting <add-a-new-patron-label>` or the
-   :ref:`patron category setting <adding-a-patron-category-label>` specifically
-   say not to.
+-  When the value is set to 'Unless overridden by patron category or by item
+   type, do', this will check the patron's circulation history unless the
+   patron's :ref:`personal setting <add-a-new-patron-label>`, the
+   :ref:`patron category setting <adding-a-patron-category-label>`, or the
+   :ref:`item type setting <adding-item-types-label>` specifically say not to.
 
--  Lastly, if the value is set to 'Unless overridden by patron category, do not',
-   Koha will not check circulation history unless the patron's
-   :ref:`personal setting <add-a-new-patron-label>` or the
-   :ref:`patron category setting <adding-a-patron-category-label>` specifically
-   say to check.
+-  Lastly, if the value is set to 'Unless overridden by patron category or by
+   item type, do not', Koha will not check circulation history unless the
+   patron's :ref:`personal setting <add-a-new-patron-label>`, the
+   :ref:`patron category setting <adding-a-patron-category-label>`, or the
+   :ref:`item type setting <adding-item-types-label>` specifically say to
+   check.
 
 .. Note::
 
