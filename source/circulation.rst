@@ -743,6 +743,14 @@ out to the patron.
    selected items' and served both for renewing and for checking in depending on
    which box was checked.
 
+.. Note::
+
+   By default, items that are due today or already overdue are preselected.
+
+   .. Attention::
+
+      Prior to Koha version 24.11, only overdue items were preselected.
+
 Sometimes renewals will be blocked based on your circulation rules. To
 override this block, the
 :ref:`AllowRenewalLimitOverride <AllowRenewalLimitOverride-label>` system
