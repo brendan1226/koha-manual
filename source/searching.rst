@@ -700,6 +700,9 @@ If records have a lot of items, only twenty items will be displayed in the
 search results by default. This number can be changed with the
 :ref:`maxItemsInSearchResults <maxItemsInSearchResults-label>` system preference.
 
+The library name displayed in the item information column can be either the current library or the home library.
+You can choose which using the :ref:`StaffSearchResultsDisplayBranch <staffsearchresultsdisplaybranch-label>` system preference.
+
 If cover image-related :ref:`Enhanced content system preferences <enhanced-content-system-preferences-label>`
 are enabled, cover images will appear next to the search results.
 
