@@ -840,7 +840,7 @@
         :alt: There is a block of text below the module icons on the staff interface homepage, with the title IntranetmainUserBlock and some bullet points.
 
 .. |IntranetNav| image:: images/admin/globalprefs/IntranetNav.png
-        :alt: Screenshot that shows where the content of IntranetNav is displayed at the top of the staff interface pages, to the right of the More menu
+        :alt: Navigation bar at the top of the staff interface page. Two links were added using the IntranetNav system preference : OPAC and Example. They appear to the left of the More menu.
 
 .. |lastpatron| image:: images/admin/globalprefs/lastpatron.png
         :alt: A small 'Last patron' button appears on the right side of the screen
