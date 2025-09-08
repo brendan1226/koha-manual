@@ -842,9 +842,6 @@
 .. |IntranetNav| image:: images/admin/globalprefs/IntranetNav.png
         :alt: Screenshot that shows where the content of IntranetNav is displayed at the top of the staff interface pages, to the right of the More menu
 
-.. |IntranetReportsHomeHTML| image:: images/admin/globalprefs/IntranetReportsHomeHTML.png
-        :alt: Screenshot that shows where the content of IntranetReportsHomeHTML appears on the reports module main page, under the report links
-
 .. |lastpatron| image:: images/admin/globalprefs/lastpatron.png
         :alt: A small 'Last patron' button appears on the right side of the screen
 

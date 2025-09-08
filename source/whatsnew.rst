@@ -39,6 +39,35 @@ appear in the :ref:`item type settings <adding-item-types-label>`. This lets
 libraries to customize whether Koha should warn staff when a patron has already
 checked out the same title, on a per-item type basis.
 
+.. _whats-new-25-11-html-customization-new-locations-label:
+
+New display locations for HTML customizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are several new display locations for the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+-  StaffReportsHome: content will appear at the bottom of the
+   :ref:`Reports <reports-label>` main page. This replaces the old
+   IntranetReportsHomeHTML system preference.
+
+The move of system preferences to HTML customizations continues. These were
+moved to the :ref:`HTML customization tool <html-customizations-label>` in
+version 25.11.
+
+-  IntranetReportsHomeHTML
+
+.. _whats-new-25-11-deprecated-system-preferences-label:
+
+Deprecated system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**IntranetReportsHomeHTML**
+
+This system preference was moved to the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+
 .. _whats-new-25-05-label:
 
 25.05

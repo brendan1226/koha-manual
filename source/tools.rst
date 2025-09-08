@@ -3739,6 +3739,15 @@ Display locations
    -  StaffPOSHome: content will appear at the bottom of the
       :ref:`Point of sale <point-of-sale-label>` main page.
 
+   -  StaffReportsHome: content will appear at the bottom of the
+      :ref:`Reports <reports-label>` main page.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 25.11, this was a system preference. See
+         :ref:`IntranetReportsHomeHTML <intranetreportshomehtml-label>`
+         for more information.
+
    -  StaffSerialsHome: content will appear at the bottom of the
       :ref:`Serials module <serials-label>` main page.
 

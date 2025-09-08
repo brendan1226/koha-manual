@@ -291,8 +291,6 @@ See also:
 
 -  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
-
 -  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetcolorstylesheet-label:
@@ -383,8 +381,6 @@ See also:
 
 -  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
-
 -  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetnav-label:
@@ -408,14 +404,17 @@ See also:
 
 -  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
--  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
-
 -  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetreportshomehtml-label:
 
 IntranetReportsHomeHTML
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference is deprecated as of version 25.11 of Koha. It is
+   now an :ref:`HTML customization location <html-customizations-label>`.
 
 Asks: Show the following HTML in its own div on the bottom of the home
 page of the reports module
@@ -425,8 +424,6 @@ Description:
 -  This system preference lets you add content to the 
    :ref:`reports home page <reports-label>`. You can add links, memos 
    or any other content.
-
-   |IntranetReportsHomeHTML|
 
 See also:
 
@@ -709,8 +706,6 @@ See also:
 -  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
 -  :ref:`IntranetNav <IntranetNav-label>`
-
--  :ref:`IntranetReportsHomeHTML <IntranetReportsHomeHTML-label>`
 
 .. _template-label:
 
