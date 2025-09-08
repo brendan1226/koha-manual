@@ -2020,6 +2020,11 @@ If you have the :ref:`OPACShowLibraries <opacshowlibraries-label>` system prefer
 set to 'Show' and at least one of your :ref:`libraries <libraries-label>` is
 'Public', a link to the Libraries page will be displayed below the search bar.
 
+.. Attention::
+
+   As of Koha version 25.05, the link is labeled 'Contact' if there is only one
+   library set as 'public'.
+
 The Libraries page shows a list of all :ref:`libraries <libraries-label>` set as
 'Public', with their contact information (address lines, city, state,
 zip/postal code, country, phone number, fax number, website).
