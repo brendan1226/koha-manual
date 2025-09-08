@@ -3818,8 +3818,9 @@ Description:
 PatronSelfRegistrationLibraryList
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Enable the self-registration for the following libraries: \_\_\_
-(separate branchcode with \|). If empty, all libraries will be listed.
+Asks: Enable the self-registration for these libraries: \_\_\_
+(separate branchcode with \|). If empty, self-registration is enabled for all
+libraries.
 
 Description:
 
