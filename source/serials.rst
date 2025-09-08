@@ -848,8 +848,9 @@ list. When you have chosen all of the people for the list, click the
 |editroutinglist|
 
 From this form, you can play with the order of the users and add notes. 
-If you always add the same note, you can enter it in the 
-:ref:`RoutingListNote <RoutingListNote-label>` system preference.
+If you always add the same note, you can create an
+:ref:`HTML customization <addhtmlcustomization-label>` with the display
+location 'RoutingListNote'.
 
 If the list looks the way you expect it to, click 'Save'. 
 

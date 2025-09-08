@@ -111,6 +111,24 @@ It is now possible to add :ref:`additional fields <additional-fields-label>`
 to :ref:`libraries <libraries-label>`, :ref:`credit types <credit-types-label>`,
 and :ref:`debit types <debit-types-label>`.
 
+.. _whats-new-25-05-html-customization-new-locations-label:
+
+New display locations for HTML customizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+There are several new display locations for the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+-  RoutingListNote: content will appear below the
+   :ref:`routing list information <routingserials-label>`. This replaces the
+   old RoutingListNote system preference.
+
+The move of system preferences to HTML customizations continues. These were
+moved to the :ref:`HTML customization tool <html-customizations-label>` in
+version 25.05.
+
+-  RoutingListNote
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences
@@ -122,6 +140,16 @@ When :ref:`AllowMultipleIssuesOnABiblio <allowmultipleissuesonabiblio-label>`
 is enabled, :ref:`CheckPrevCheckout <checkprevcheckout-label>` now checks both
 the patron's current checkouts and their history. A confirmation message will
 appear if they already have an item from the same record on loan.
+
+.. _whats-new-25-05-deprecated-system-preferences-label:
+
+Deprecated system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**RoutingListNote**
+
+This system preference was moved to the
+:ref:`HTML customization <html-customizations-label>` tool.
 
 .. _whats-new-24-11-label:
 

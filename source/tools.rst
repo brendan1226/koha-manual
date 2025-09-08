@@ -3721,6 +3721,14 @@ Display locations
          :ref:`IntranetmainUserblock <intranetmainuserblock-label>`
          for more information.
 
+   -  RoutingListNote: content will appear below the
+      :ref:`routing list information <routingserials-label>`.
+
+      .. Admonition:: Version
+
+         Prior to Koha version 25.05, this was a system preference. See
+         :ref:`RoutingListNote <routinglistnote-label>` for more information.
+
    -  StaffAcquisitionsHome: content will appear at the bottom of the
       :ref:`Acquisitions module <acquisitions-label>` main page.
 

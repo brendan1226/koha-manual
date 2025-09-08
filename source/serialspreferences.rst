@@ -187,12 +187,17 @@ Description:
 RoutingListNote
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference is deprecated as of version 25.05 of Koha. It is
+   now an :ref:`HTML customization location <html-customizations-label>`.
+
 Asks: Include following note on all routing lists
 
 Description:
 
 -  Text entered in this box will appear below the 
-   :ref:`routing list information<routingserials-label>`.
+   :ref:`routing list information <routingserials-label>`.
 
 .. _routingserials-label:
 
