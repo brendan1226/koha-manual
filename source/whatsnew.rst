@@ -123,11 +123,16 @@ There are several new display locations for the
    :ref:`routing list information <routingserials-label>`. This replaces the
    old RoutingListNote system preference.
 
+-  StaffLoginInstructions: content will appear above the login form of the
+   staff interface.
+
 The move of system preferences to HTML customizations continues. These were
 moved to the :ref:`HTML customization tool <html-customizations-label>` in
 version 25.05.
 
 -  RoutingListNote
+
+-  StaffLoginInstructions
 
 .. _whats-new-25-05-modified-system-preferences-label:
 
@@ -147,6 +152,11 @@ Deprecated system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **RoutingListNote**
+
+This system preference was moved to the
+:ref:`HTML customization <html-customizations-label>` tool.
+
+**StaffLoginInstructions**
 
 This system preference was moved to the
 :ref:`HTML customization <html-customizations-label>` tool.

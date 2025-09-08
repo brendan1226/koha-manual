@@ -3741,6 +3741,9 @@ Display locations
    -  StaffListsHome: content will appear at the bottom of the
       :ref:`Lists <lists-label>` main page.
 
+   -  StaffLoginInstructions: content will appear above the login form of the
+      staff interface.
+
    -  StaffPatronsHome: content will appear at the bottom of the
       :ref:`Patrons module <patrons-label>` main page.
 
