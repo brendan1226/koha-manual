@@ -384,15 +384,30 @@ See also:
 IntranetNav
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Show the following HTML in the More menu at the top of each page
-on the staff interface (should be a list of links or blank)
+Asks: Show the following HTML to the left of the More menu at the top of each
+page on the staff interface (should be a list of links or blank): \_\_\_
 
 Description:
 
 -  This system preference lets you add links at the top of the staff interface 
    pages.
 
-|IntranetNav|
+   |IntranetNav|
+
+-  The contents of this system preference should be a list of links in HTML
+   format.
+
+.. Tip::
+
+   To make sure your links look nice, you can use bootstrap classes
+   :code:`nav-item` and :code:`nav-link` like this::
+
+    <li class="nav-item">
+        <a class="nav-link" href="http://localhost:8080/" target="_blank">OPAC</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="https://example.com/" target="_blank">Example</a>
+    </li>
 
 See also:
 
