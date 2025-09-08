@@ -44,13 +44,6 @@ checked out the same title, on a per-item type basis.
 New display locations for HTML customizations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-There are several new display locations for the
-:ref:`HTML customization <html-customizations-label>` tool.
-
--  StaffReportsHome: content will appear at the bottom of the
-   :ref:`Reports <reports-label>` main page. This replaces the old
-   IntranetReportsHomeHTML system preference.
-
 The move of system preferences to HTML customizations continues. These were
 moved to the :ref:`HTML customization tool <html-customizations-label>` in
 version 25.11.
@@ -66,7 +59,6 @@ Deprecated system preferences
 
 This system preference was moved to the
 :ref:`HTML customization <html-customizations-label>` tool.
-
 
 .. _whats-new-25-05-label:
 
@@ -115,16 +107,6 @@ and :ref:`debit types <debit-types-label>`.
 
 New display locations for HTML customizations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-There are several new display locations for the
-:ref:`HTML customization <html-customizations-label>` tool.
-
--  RoutingListNote: content will appear below the
-   :ref:`routing list information <routingserials-label>`. This replaces the
-   old RoutingListNote system preference.
-
--  StaffLoginInstructions: content will appear above the login form of the
-   staff interface.
 
 The move of system preferences to HTML customizations continues. These were
 moved to the :ref:`HTML customization tool <html-customizations-label>` in
