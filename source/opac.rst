@@ -2013,7 +2013,7 @@ the ordered record in the OPAC.
 
 .. _opaclibrariespage-label:
 
-Libraries
+Libraries / Contact
 -------------------------------------------------------------------------------
 
 If you have the :ref:`OPACShowLibraries <opacshowlibraries-label>` system preference
