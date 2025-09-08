@@ -908,9 +908,6 @@
 .. |stafffavicon| image:: images/admin/globalprefs/stafffavicon.png
         :alt: The small green 'k' on the browser tab is the default favicon
 
-.. |stafflogininstructions| image:: images/admin/globalprefs/stafflogininstructions.png
-        :alt: Screenshot that shows where the content of StaffLoginInstructions appears on the staff login page, above the login fields
-
 .. |SubscriptionHistory-brief| image:: images/admin/globalprefs/SubscriptionHistory-brief.png
         :alt: Brief history of a subscription in the OPAC
 

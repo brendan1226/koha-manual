@@ -291,8 +291,6 @@ See also:
 
 -  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
-
 .. _intranetcolorstylesheet-label:
 
 intranetcolorstylesheet
@@ -381,8 +379,6 @@ See also:
 
 -  :ref:`IntranetNav <IntranetNav-label>`
 
--  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
-
 .. _intranetnav-label:
 
 IntranetNav
@@ -403,8 +399,6 @@ See also:
 -  :ref:`IntranetCirculationHomeHTML <IntranetCirculationHomeHTML-label>`
 
 -  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
-
--  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetreportshomehtml-label:
 
@@ -432,8 +426,6 @@ See also:
 -  :ref:`IntranetmainUserblock <IntranetmainUserblock-label>`
 
 -  :ref:`IntranetNav <IntranetNav-label>`
-
--  :ref:`StaffLoginInstructions <StaffLoginInstructions-label>`
 
 .. _intranetslipprinterjs-label:
 
@@ -690,14 +682,17 @@ Description:
 StaffLoginInstructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference is deprecated as of version 25.05 of Koha. It is
+   now an :ref:`HTML customization location <html-customizations-label>`.
+
 Asks: Show the following HTML on the staff interface login page
 
 Description:
 
 -  HTML entered in this field will appear above the login form
-   of your staff client
-
-   |stafflogininstructions|
+   of your staff interface.
 
 See also:
 
