@@ -2412,7 +2412,7 @@ Description:
   **Important**
 
   To make use of this setting your system administrator must first access 
-  Koha's :ref:calendar<calendar-label>` and mark closed days as 'holidays'
+  Koha's :ref:`calendar<calendar-label>` and mark closed days as 'holidays'
   ahead of time.
 
 The calendar is defined on a branch by branch basis. To learn more about
