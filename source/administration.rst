@@ -5063,23 +5063,23 @@ When creating or editing:
 
       -  Some examples of RegEx splitting routines:
 
-         -  Split on spaces::
+         -  Split on spaces ::
 
-             s/\s/\n/g         
+             s/\s/\n/g
 
-         -  Split on equal signs (=)::
+         -  Split on equal signs (=) ::
 
              s/(\s?=)/\n=/g
 
-         -  Split on forward slashes (\/)::
+         -  Split on forward slashes (\/) ::
 
              s/(\s?\/)/\n/g
 
-         -  Remove first split if call number starts with J or K::
+         -  Remove first split if call number starts with J or K ::
 
              s/^(J|K)\n/$1 /
 
-         -  Cut after 9 characters::
+         -  Cut after 9 characters ::
 
              s/(^.{9})/$1\n/
 
@@ -7383,7 +7383,7 @@ To add an identity provider, click the 'New identity provider' button.
       default OIDC configuration' button to prefill the field with some default
       values, which you can change for your own values.
 
-      The default OAuth configuration is::
+      The default OAuth configuration is ::
 
        {
         "key": "<enter client id>",
@@ -7394,7 +7394,7 @@ To add an identity provider, click the 'New identity provider' button.
         "scope": "email"
        }
 
-      The default OIDC configuration is::
+      The default OIDC configuration is ::
 
        {
         "key": "<enter client id>",
@@ -7418,7 +7418,7 @@ To add an identity provider, click the 'New identity provider' button.
       default OIDC mapping' button to prefill the field with some default
       values, which you can change for your own values.
 
-      Both the default OAuth mapping and default OIDC mapping are::
+      Both the default OAuth mapping and default OIDC mapping are ::
 
        {
         "email": "email",
@@ -7429,7 +7429,7 @@ To add an identity provider, click the 'New identity provider' button.
       If the external fields are nested, you can use periods to separate the
       levels.
 
-      For example, if the firstname is nested like so::
+      For example, if the firstname is nested like so ::
 
        <user>
           <given_name>First name</given_name>
@@ -7437,7 +7437,7 @@ To add an identity provider, click the 'New identity provider' button.
           <email>Email address</email>
        </user>
 
-      Use::
+      Use ::
 
        "firstname": "user.0.given_name"
 

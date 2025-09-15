@@ -1042,7 +1042,7 @@ for example), you can add it to your crontab.
          
           This option **cannot** be repeated.
           
-          For example:: 
+          For example ::
                   
             borrowers-force-messaging-defaults.pl --doit --category PT --category B
           
@@ -1077,7 +1077,7 @@ for example), you can add it to your crontab.
          
           This option can use specific or relative dates. 
           
-          For example::
+          For example ::
           
             borrowers-force-messaging-defaults.pl --doit --since "2022-07-12"
           

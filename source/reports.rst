@@ -725,7 +725,7 @@ the page.
       -  Fill out the code and name for the slip. The name will be what appears
          in the 'Run with template' menu.
 
-      -  In the 'Print' template section, paste the code::
+      -  In the 'Print' template section, paste the code ::
 
           [% FOREACH b IN data %]
           <div class="panel panel-default">

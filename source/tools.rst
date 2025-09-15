@@ -772,7 +772,7 @@ To add a new notice or slip
          -  The other option, only for overdue notices, is to use
             the :code:`<item></item>` tags to span the line so that it will
             print out multiple lines. One example for the
-            :code:`<item></item>` tag option is::
+            :code:`<item></item>` tag option is ::
 
               <item>"<<biblio.title>>" by <<biblio.author>>,
               <<items.itemcallnumber>>, Barcode: <<items.barcode>> ,
@@ -3021,7 +3021,7 @@ To add a CSV profile,
    -  Profile MARC fields (only available with MARC profile type): enter the
       fields or subfields to export, separated by pipes.
 
-      -  For example::
+      -  For example ::
 
           200\|210$a\|301
 
@@ -3031,11 +3031,11 @@ To add a CSV profile,
          subfield code, or simply write the field number and subfield code
          together.
 
-         For example::
+         For example ::
 
           200\|210$a\|301
 
-         Or without the dollar sign::
+         Or without the dollar sign ::
 
           200\|210a\|301
 
@@ -3044,7 +3044,7 @@ To add a CSV profile,
          You can use your own headers (instead of the ones from Koha) by
          prefixing the field number with a header, followed by the equal sign.
 
-         For example::
+         For example ::
 
           Personal name=100\|title=245$a\|300
 
@@ -3058,7 +3058,7 @@ To add a CSV profile,
    -  Profile SQL fields (only available with SQL profile type): enter the
       database fields to export, including the table name, separated by pipes.
 
-      -  For example::
+      -  For example ::
 
           biblio.title\|biblio.author
 
@@ -3067,7 +3067,7 @@ To add a CSV profile,
          You can use your own headers (instead of the ones from Koha) by
          prefixing the field with a header, followed by the equal sign.
 
-         For example::
+         For example ::
 
           Title=biblio.title\|Author=biblio.author
 
@@ -3134,7 +3134,7 @@ CSV columns with a pipe (\|).
 
 For example, this will return a two-column CSV file, with the first column
 titled "Title" and the second column titled "Author". The first column will
-contain 245$a and the second column will contain 100$a::
+contain 245$a and the second column will contain 100$a ::
 
   Title=[% fields.245.0.a.0 %]|Author=[% fields.100.0.a.0 %]
 
@@ -3145,7 +3145,7 @@ contain 245$a and the second column will contain 100$a::
 
 The '0' indicate which field or subfield to print if there are more than one.
 For example, this will fetch the first subfield 'a' of the first '245' field it
-finds in the record::
+finds in the record ::
 
   [% fields.245.0.a.0 %]
 
@@ -3153,7 +3153,7 @@ finds in the record::
 
 This is the syntax to get a single subfield from a MARC field.
 
-For example, to get 245$a::
+For example, to get 245$a ::
 
   [% fields.245.0.a.0 %]
 
@@ -3163,7 +3163,7 @@ To concatenate multiple subfields in one column, you'll need to use
 :code:`[% FOREACH %]`. Remember to always define the end of the FOREACH loop
 with :code:`[% END %]`.
 
-For example, to get both 245$a and 245$b in the same column::
+For example, to get both 245$a and 245$b in the same column ::
 
   [% FOREACH field IN fields.245 %][% field.a.0 %][% field.b.0 %][% END %]
 
@@ -3175,7 +3175,7 @@ In that case, you'll need to use the :code:`join()` key. The parentheses contain
 the separator character.
 
 For example, to get 260$a, $b, and $c, in a case where there might be more than
-one of each subfield, they will be separated by a semicolon followed by a space::
+one of each subfield, they will be separated by a semicolon followed by a space ::
 
   [% FOREACH field IN fields.260 %][% field.a.join('; ') %][% field.b.join('; ') %][% field.c.join('; ') %][% END %]
 
@@ -3183,7 +3183,7 @@ one of each subfield, they will be separated by a semicolon followed by a space:
 
 The indicators can be accessible using the :code:`indicator` key.
 
-For example, to get the value of the second indicator of the 245 field::
+For example, to get the value of the second indicator of the 245 field ::
 
   [% fields.245.0.indicator.2 %]
 
@@ -3192,7 +3192,7 @@ For example, to get the value of the second indicator of the 245 field::
 You can use :code:`substr()` (substring) to get values from specific positions in
 fixed-length data fields.
 
-For example, to get the language from the 008 field (positions 35-37)::
+For example, to get the language from the 008 field (positions 35-37) ::
 
   [% fields.008.0.substr(35,3) %]
 
@@ -3202,7 +3202,7 @@ Template Toolkit allows to add conditions, with :code:`[% IF %]`,
 :code:`[% ELSIF %]`, and :code:`[% ELSE %]`. Remember to always define the end
 of the condition with :code:`[% END %]`.
 
-For example, to get 650$a if indicator 2 for 650 is set::
+For example, to get 650$a if indicator 2 for 650 is set ::
 
   Subject=[% FOREACH field IN fields.650 %][% IF field.indicator.2 %][% field.a.0 %][% END %][% END %]
 
@@ -3212,11 +3212,11 @@ For example, to get 650$a if indicator 2 for 650 is set::
    the TT variables to remove extra whitespaces.
 
    For example, the following code might replace the FOREACH variable with a
-   space, making the title column start with a space::
+   space, making the title column start with a space ::
 
      Title=[% FOREACH field IN fields.245 %][% field.a.join(' ') %][% field.b.join(' ') %][% END %]
 
-   To correct this, add tildes at the beginning and end of the FOREACH variable::
+   To correct this, add tildes at the beginning and end of the FOREACH variable ::
 
      Title=[%~ FOREACH field IN fields.245 ~%][% field.a.join(' ') %][% field.b.join(' ') %][% END %]
 
@@ -3860,7 +3860,7 @@ To add a new page:
    .. Note::
 
       To link to a specific page, use the code in the URL with the :code:`code=`
-      parameter. For example::
+      parameter. For example ::
 
        OPACBASEURL/cgi-bin/koha/opac-page.pl?code=staff_and_opac_42
 
@@ -3868,7 +3868,7 @@ To add a new page:
 
       In multi-language installations, use the :code:`language=` parameter
       followed by the language code to link to the page in a specific language.
-      For example::
+      For example ::
 
        OPACBASEURL/cgi-bin/koha/opac-page.pl?code=staff_and_opac_42&language=fr-CA
 
