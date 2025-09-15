@@ -334,7 +334,7 @@ checked in today.
    -  Fill out the code and name for the slip. The name will be what appears
       in the 'Print' menu.
 
-   -  In the 'Print' template section, paste the code::
+   -  In the 'Print' template section, paste the code ::
 
        Patron has [% borrower.holds.count %] holds
 

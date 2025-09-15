@@ -508,7 +508,7 @@ Description:
       add the source to 650$2. For local terms, use 4 (Source not specified) as
       the indicator.
 
-      Example for a bibliographic record::
+      Example for a bibliographic record ::
 
        650 _ 0 $a Feminism
        650 _ 7 $a Feminism $2 sao
