@@ -106,7 +106,7 @@ To open a list, click the list name.
 
 |listcontents|
 
-From that page, click 'Add items' to add titles by scanning barcodes into the
+From that page, click 'Add records' to add titles by scanning barcodes into the
 box, or entering biblionumbers.
 
 |additemstolist|
@@ -159,7 +159,7 @@ From this list of items you can perform several actions
 
 -  New list: will allow you to create another list
 
--  Add items: will allow you to add items to the list with barcodes or
+-  Add records: will allow you to add items to the list with barcodes or
    biblionumbers
 
 -  Edit: will allow you to edit the description and permissions for
@@ -187,7 +187,7 @@ Cart
 The cart is a temporary holding place for items in the OPAC and/or staff
 client. The cart will be emptied once the session is ended (by closing
 the browser or logging out). The cart is best used for performing batch
-operations (holds, printing, emailing) or for getting a list of items to
+operations (holds, ...) or for getting a list of items to
 be printed or emailed to yourself or a patron.
 
 The cart feature can be turned off in the OPAC using the :ref:`opacbookbag <opacbookbag-label>`
@@ -226,7 +226,7 @@ From this list of items you can perform several actions
 
 -  'Print' will present you with a printable version of the cart
 
--  'Empty and close' will empty the list and close the window
+-  'Empty and close' will empty the cart and close the window
 
 -  'Hide window' will close the window
 
