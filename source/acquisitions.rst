@@ -401,7 +401,7 @@ You can create purchase suggestions via the staff interface either for the
 library or :ref:`on the patron's behalf <purchase-suggestions-label>` from 
 their record. Depending on your settings in the :ref:`suggestion <suggestion-label>` system 
 preference, patrons may also be able to 
-:ref:`make purchase suggestions via the OPAC<purchase-suggestions-opac-label>`.
+:ref:`make purchase suggestions via the OPAC <purchase-suggestions-opac-label>`.
 
 .. Note::
 
@@ -689,6 +689,13 @@ information when they are viewed.
 
 Deleting purchase suggestions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   Staff members must have the
+   :ref:`suggestions\_delete permission <permission-suggestions-delete-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   in order to delete purchase suggestions.
 
 Once you no longer need the purchase suggestions, you can completely delete 
 them from the system.

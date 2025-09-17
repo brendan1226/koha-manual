@@ -220,6 +220,19 @@ Making fields with authorized value categories repeatable will create a list
 of checkboxes instead of a dropdown menu allowing staff to choose more than one
 option.
 
+.. _whats-new-24-11-new-permissions-label:
+
+New permissions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+These staff permissions were added in version 24.11:
+
+-  :ref:`suggestions\_create <permission-suggestions-create-label>`: ability to
+   create new purchase suggestions.
+
+-  :ref:`suggestions\_delete <permission-suggestions-delete-label>`: ability to
+   delete purchase suggestions.
+
 .. _whats-new-24-11-html-customization-new-locations-label:
 
 New display locations for HTML customizations

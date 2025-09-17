@@ -2057,14 +2057,51 @@ currently only one sub-permission. Checking either suggestions or
 :ref:`suggestion\_manage <permission-suggestions-manage-label>` will have the
 same effect.
 
+.. _permission-suggestions-create-label:
+
+Create purchase suggestions (suggestions\_create)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to
+:ref:`create purchase suggestions <purchase-suggestions-label>` for patrons and
+view a patron's existing purchase suggestions.
+
+.. Admonition:: Version
+
+   This permission was added to Koha in version 24.11. In prior versions, the
+   permission :ref:`suggestions\_manage <permission-suggestions-manage-label>`
+   granted the ability to create new purchase suggestions as well as viewing
+   and editing existing suggestions.
+
+.. _permission-suggestions-delete-label:
+
+Delete purchase suggestions (suggestions\_delete)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the ability to view and
+:ref:`delete purchase suggestions <deleting-suggestions-label>`.
+
+.. Admonition:: Version
+
+   This permission was added to Koha in version 24.11. In prior versions, the
+   permission :ref:`suggestions\_manage <permission-suggestions-manage-label>`
+   granted the ability to delete purchase suggestions.
+
 .. _permission-suggestions-manage-label:
 
 Manage purchase suggestions (suggestions\_manage)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-This permission grants the ability to
-:ref:`create and manage purchase suggestions <managing-purchase-suggestions-label>`, 
-including creating new suggestions and changing the suggestions' statuses.
+This permission grants the ability to view and
+:ref:`manage purchase suggestions <managing-purchase-suggestions-label>`,
+including changing the suggestions' statuses.
+
+.. Attention::
+
+   Prior to version 24.11, this permission granted the ability to create new
+   purchase suggestions and delete existing suggestions as well as editing them.
+   As of version 24.11, staff member with this permission will only be able to
+   edit existing purchase suggestions.
 
 .. _permission-tools-label:
 
@@ -4535,7 +4572,7 @@ suggestions tab on the patron record.
 .. Note::
 
    Staff members must have the
-   :ref:`suggestions\_manage permission <permission-suggestions-manage-label>`
+   :ref:`suggestions\_create permission <permission-suggestions-create-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    in order to create purchase suggestions for patrons and view existing
    purchase suggestions.
