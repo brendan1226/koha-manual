@@ -3744,6 +3744,12 @@ Display locations
    -  StaffLoginInstructions: content will appear above the login form of the
       staff interface.
 
+      .. Admonition:: Version
+
+         Prior to Koha version 25.05, this was a system preference. See
+         :ref:`StaffLoginInstructions <stafflogininstructions-label>` for more
+         information.
+
    -  StaffPatronsHome: content will appear at the bottom of the
       :ref:`Patrons module <patrons-label>` main page.
 
