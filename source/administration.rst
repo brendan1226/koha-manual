@@ -3027,94 +3027,107 @@ This policy will apply to this library. This rule is to be used with the
 
 .. _item-hold-policies-label:
 
-Default holds policy by item type
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Default holds and bookings policies by item type
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-For this library, you can edit hold and return policies for a given item
-type, regardless of the patron's category.
+You can set and edit hold and bookings policies for a given item type,
+regardless of the patron's category.
+
+#. Select the item type from the dropdown menu.
+
+#. Set policies as explained below.
+
+#. Click 'Add' to save this rule.
+
+#. Add as many rules as you need.
 
 |holdsperitem|
 
-The various hold policies have the following effects:
+-  Hold policy: the various hold policies have the following effects.
 
--  From any library: Patrons from any library may put this item on hold.
-   (default if none is defined)
+   -  From any library: patrons from any library may put this item on hold.
+      (default if none is defined)
 
--  From local hold group: Only patrons from libraries in the same item's
-   home library hold groups may put this book on hold.
+   -  From local hold group: only patrons from libraries in the same item's
+      home library hold groups may put this book on hold.
    
--  From home library: Only patrons from the item's home library may put
-   this book on hold.
+   -  From home library: only patrons from the item's home library may put
+      this book on hold.
 
--  No holds allowed: No patron may put this book on hold.
+   -  No holds allowed: no patron may put this book on hold.
 
-    **Important**
+If the system preference :ref:`AllowHoldPolicyOverride <AllowHoldPolicyOverride-label>`
+is set to 'allow', these hold policies can be overridden by staff.
 
-    Note that if the system preference
-    :ref:`AllowHoldPolicyOverride <AllowHoldPolicyOverride-label>` set to
-    'allow', these policies can be overridden by your circulation staff.
+.. Note::
+   
+   The hold policies are applied based on the :ref:`ReservesControlBranch <reservescontrolbranch-label>`
+   system preference.
 
-    **Important**
+-  Hold and booking pickup library match: control where a patron can collect
+   holds and bookings of the specified item type.
 
-    These policies are applied based on the ReservesControlBranch
-    system preference.
+   -  any library
 
-Control where patron can pick up holds using the “Hold Pickup Library Match”
-menu
+   -  item's hold group
 
--  any library
+   -  patron's hold group
 
--  item's hold group
+   -  item's home library
 
--  patron' hold group
+   -  item's holding library
 
--  item's home library
+-  Booking pre-processing (days): add a buffer period before a new booking, to
+   give staff time to prepare the item in-between two bookings.
 
--  item's holding library
+   -  Enter a number of days. This will prevent a new booking from starting too
+      soon after an existing booking ends.
 
-The various return policies have the following effects:
+-  Booking post-processing (days): add a buffer period after a new booking, to
+   give staff time to receive the item in-between two bookings.
 
--  Item returns home: The item will prompt the librarian to transfer the
-   item to its home library
+   -  Enter a number of days. This will prevent a new booking from ending too
+      close to the start of an existing booking.
 
-   -  **Important**
+-  Return policy: the various return policies have the following effects.
 
-          If the :ref:`AutomaticItemReturn <AutomaticItemReturn-label>`
-          preference is set to automatically transfer the items home,
-          then a prompt will not appear
+   -  Item returns home: on check-in at another library, the librarian will be
+      prompted to transfer the item to its home library.
 
--  Item returns to issuing branch: The item will prompt the librarian to
-   transfer the item back to the library where it was checked out
+   -  Item returns to issuing branch: on check-in, the librarian will be prompted
+      to transfer the item to the library where it was checked out.
 
-   -  **Important**
+   -  Item floats: the item will not be transferred from the library it was
+      checked in at. It will remain at the check-in library until transferred
+      manually or checked in at another library.
 
-          If the :ref:`AutomaticItemReturn <AutomaticItemReturn-label>`
-          preference is set to automatically transfer the items home,
-          then a prompt will not appear
-
--  Item floats: The item will not be transferred from the branch it was
-   checked in at, instead it will remain there until transferred
-   manually or checked in at another branch
-
--  Item floats by library group: The item will not be transferred and will
-   stay at the library it was checked in at, if the check-in library is
-   within the same 'float group' in :ref:`library groups <library-groups-label>`
-   as the item's home library. If the library is not in the same float group,
-   the item will be transferred back to its home library.
-
-For example you might allow holds at your libraries but not what New
-items or DVDs to be placed on hold by other branches so you can set the
-'Hold policy' to 'From home library' so that those items can only be
-placed on hold if the items' owning library and the patron's home
-library are the same. You can also block holds completely on specific
-item types from this form. This is also how you can set up floating item
-types and types that remain with their home library.
+   -  Item floats by library group: the item will not be transferred and will
+      stay at the library it was checked in at, if the check-in library is
+      within the same 'float group' in :ref:`library groups <library-groups-label>`
+      as the item's home library. If the library is not in the same float group,
+      the item will be transferred back to its home library.
+   
+      -  When return policy is set to 'item floats by library group' the item's
+         homebranch will be used to find groups.
 
 .. Note::
 
    The library whose return policy is used is determined by the
    :ref:`CircControlReturnsBranch <circcontrolreturnsbranch-label>` system
    preference.
+
+**Example**
+
+You may allow holds in your library service generally. However, you do not want
+brand new stock in the 'New items' item type to be reserved by patrons at
+libraries other than the one to which the new stock belongs.
+
+For the 'New items' item type, you will set the 'Hold policy' to 'From home
+library' so that those items can only be placed on hold if the items' owning
+library and the patron's home library are the same. You can set 'Hold and
+booking pickup library match' to 'item's home library' to ensure the items on
+hold can only be collected from their home library. You should also set
+'Return policy' to 'item returns home'.
 
 .. _patron-attribute-types-label:
 
