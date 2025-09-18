@@ -2011,14 +2011,24 @@ To place a booking, click the 'Place booking' button. This opens the booking mod
 
    -  Bookings on the same item cannot overlap.
 
-   -  Dates for which the selected item is already booked are marked on the
-      calendar by blue dots.
-
-      |calendarexistingbooking|
+   -  Dates for which there are existing bookings are marked on the calendar by
+      blue dots.
 
       .. Admonition:: Version
 
          This feature was first introduced in version 24.05 of Koha.
+   
+   -  You can set pre-processing and post-processing days in the
+      :ref:`Default holds and bookings policies by item type <item-hold-policies-label>`.
+      These will appear on the calendar with a red background and an orange
+      background respectively. They prevent bookings on the same item from being
+      made too close to one another.
+
+      .. Admonition:: Version
+
+         This feature was first introduced in version 24.11 of Koha.
+      
+   |calendarexistingbooking|
 
    -  The booking cannot exceed the maximum loan period for that item type,
       patron category and library set out in the
