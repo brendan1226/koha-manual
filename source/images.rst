@@ -521,7 +521,7 @@
         :alt: The holds history table in a patron's account
 
 .. |holdsperitem| image:: images/admin/patroncirc/holdsperitem.png
-        :alt: Default holds policy by item type section of the circulation rules
+        :alt: Default holds and bookings policies by item type section of the circulation rules
 
 .. |newpatronattributetype| image:: images/admin/patroncirc/newpatronattributetype.png
         :alt: New patron attribute type form
