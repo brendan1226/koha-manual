@@ -73,6 +73,15 @@ hold charge'. If no value is defined in the circulation rules, the value set in
 the :ref:`ExpireReservesMaxPickUpDelayCharge <expirereservesmaxpickupdelaycharge-label>`
 system preference will be used.
 
+.. _whats-new-25-05-additional-fields-label:
+
+New locations for additional fields
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to add :ref:`additional fields <additional-fields-label>`
+to :ref:`libraries <libraries-label>`, :ref:`credit types <credit-types-label>`,
+and :ref:`debit types <debit-types-label>`.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences
@@ -137,6 +146,30 @@ currency are displayed with the currency symbol before or after the value.
 
 For example, USD prices could have the symbol preceding the value ($10.99) and
 EUR prices could have the symbol after the value (10.99€).
+
+.. _whats-new-24-11-additional-fields-label:
+
+New locations for additional fields
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to add :ref:`additional fields <additional-fields-label>`
+to :ref:`ERM agreements <erm-agreements-label>`,
+:ref:`ERM licenses <erm-licenses-label>`, and :ref:`ERM packages <packages-1>`.
+
+.. _whats-new-24-11-repeatable-additional-fields-label:
+
+Make additional fields repeatable
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+It is now possible to make :ref:`additional fields <additional-fields-label>`
+repeatable.
+
+Making free text fields repeatable will add a 'New' button next to the field
+allowing staff to repeat the field and add a new value.
+
+Making fields with authorized value categories repeatable will create a list
+of checkboxes instead of a dropdown menu allowing staff to choose more than one
+option.
 
 .. _whats-new-24-11-html-customization-new-locations-label:
 

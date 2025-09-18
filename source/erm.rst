@@ -90,6 +90,9 @@ The License info box can be used here if you **don’t** intend to use the
 Licenses part of ERM but still want to record information about a
 license alongside the agreement.
 
+If you have any :ref:`additional fields <additional-fields-label>` for
+ERM agreements (erm\_agreements), they will be displayed here.
+
 |newagreementform|
 
 -  Periods
@@ -271,6 +274,9 @@ you to keep a record of which vendor the license is with.
 
 The license will have both a start date and end date, these may differ
 from the dates in an agreement period.
+
+If you have any :ref:`additional fields <additional-fields-label>` for
+ERM licenses (erm\_licenses), they will be displayed here.
 
 |newlicenseform|
 
@@ -849,6 +855,9 @@ agreement prior to attaching it to a package.
 |newpackageform|
 
 The Vendor, Type, Content type and Notes fields are optional.
+
+If you have any :ref:`additional fields <additional-fields-label>` for
+ERM packages (erm\_packages), they will be displayed here.
 
 .. _eholdings-local-remove-title-package:
 

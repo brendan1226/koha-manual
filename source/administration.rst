@@ -207,6 +207,11 @@ To add a new library:
          General modifications applicable to all libraries can be put in the
          :ref:`OPACUserCSS <opacusercss-label>` system preference.
 
+   -  If you have any :ref:`additional fields <additional-fields-label>` for
+      libraries (branches), they will be displayed at the bottom of the form.
+
+-  Click 'Submit' to save the new library.
+
 .. _editing/deleting-a-library-label:
 
 Editing/deleting a library
@@ -3764,6 +3769,10 @@ To add a new debit type:
          You can select more than one library by pressing the 'Ctrl' key
          while selecting.
 
+   -  If you have any :ref:`additional fields <additional-fields-label>` for
+      account debit types (account\_debit\_types), they will be displayed
+      here.
+
 -  Click 'Save'
 
 .. _edit-debit-type-label:
@@ -3915,6 +3924,10 @@ To add a new credit type:
 
       You can select more than one library by pressing the 'Ctrl' key 
       while selecting.
+
+   -  If you have any :ref:`additional fields <additional-fields-label>` for
+      account credit types (account\_credit\_types), they will be displayed
+      here.
 
    -  Click 'Save'
 
@@ -8339,6 +8352,13 @@ subscriptions, and accountlines.
 
 To add a new field, first choose which table you want to add it to.
 
+**Acquisitions**
+
+-  Invoices (aqinvoices): a field added to aqinvoices will appear when viewing
+   an :ref:`invoice in the acquisitions module <invoices-label>`.
+
+   |invoice|
+
 -  Order baskets (aqbasket): a field added to aqbasket will appear upon
    the :ref:`creation of a new order basket <create-a-basket-label>`
    or the modification of an existing order basket in the
@@ -8350,17 +8370,44 @@ To add a new field, first choose which table you want to add it to.
    :ref:`adding orders to a basket <add-to-basket-label>` or editing orders in
    open baskets.
 
--  Invoices (aqinvoices): a field added to aqinvoices will appear when viewing
-   an :ref:`invoice in the acquisitions module <invoices-label>`.
+**Administration**
 
-   |invoice|
+-  Libraries (branches): a field added to branches will appear when
+   :ref:`editing libraries <editing/deleting-a-library-label>`.
 
--  Subscriptions (subscription): a field added to subscription will appear
-   when :ref:`creating a new subscription <add-a-subscription-label>` or
-   when :ref:`editing an existing subscription <edit-subscription-label>` in the
-   serials module.
+   .. Admonition:: Version
 
-   |addsub2|
+      Additional fields for libraries were added to Koha in version 25.05.
+
+   .. It should also be when adding libraries, see bug 40734.
+
+**ERM**
+
+-  Agreements (erm\_agreements): a field added to erm\_agreements will appear
+   when :ref:`creating or editing agreements <erm-agreements-label>` in the
+   ERM module.
+
+   .. Admonition:: Version
+
+      Additional fields for ERM agreements were added to Koha in version 24.11.
+
+-  Licenses (erm\_licenses): a field added to erm\_licenses will appear
+   when :ref:`creating or editing agreements <erm-agreements-label>` in the
+   ERM module.
+
+   .. Admonition:: Version
+
+      Additional fields for ERM licenses were added to Koha in version 24.11.
+
+-  Packages (erm_packages): a field added to erm\_packages will appear
+   when :ref:`creating or editing packages <packages-1>` in the
+   ERM module.
+
+   .. Admonition:: Version
+
+      Additional fields for ERM packages were added to Koha in version 24.11.
+
+**Patrons**
 
 -  Account lines (credit) (accountlines:credit): a field added to account line
    credits will appear when
@@ -8374,9 +8421,34 @@ To add a new field, first choose which table you want to add it to.
 
    |manualinvoice|
 
-Click on "Create field"
+-  Account credit types (account\_credit\_types): a field added to account credit
+   types will appear when adding or editing
+   :ref:`credit types <credit-types-label>`.
 
-Fill out the form
+   .. Admonition:: Version
+
+      Additional fields for credit types were added to Koha in version 25.05.
+
+-  Account debit types (account_debit_types): a field added to account debit
+   types will appear when adding or editing
+   :ref:`debit types <credit-types-label>`.
+
+   .. Admonition:: Version
+
+      Additional fields for debit types were added to Koha in version 25.05.
+
+**Serials**
+
+-  Subscriptions (subscription): a field added to subscription will appear
+   when :ref:`creating a new subscription <add-a-subscription-label>` or
+   when :ref:`editing an existing subscription <edit-subscription-label>` in the
+   serials module.
+
+   |addsub2|
+
+Click on 'New field'.
+
+Fill out the form.
 
 |addfield|
 
@@ -8386,6 +8458,16 @@ Fill out the form
    choose an :ref:`authorized value category <existing-values-label>` here (you
    can also :ref:`create a new authorized value category <add-new-authorized-value-category-label>`
    if you need to).
+
+-  Repeatable: if you want the field to be repeatable, check this box. For free
+   text fields, it will add a 'New' button next to the field so that staff can
+   repeat the field and add a new value. For fields with authorized value
+   categories, it will create a list of checkboxes instead of a dropdown menu
+   allowing staff to choose more than one option.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 24.11.
 
 -  MARC field: for additional subscription fields, it is possible to link
    the field to a MARC field. The additional field will be automatically
