@@ -600,6 +600,60 @@ Description:
 
 -  If set to "Use", the quotes will be replaced by curly brackets ({})
 
+.. _z3950status-label:
+
+z3950Status
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.11.
+
+Asks: \_\_\_ Define custom rules to show specific items as not available in
+Z39.50. Rules are defined with item database fields as keys and an array of
+values.
+
+Description:
+
+-  This system preference is used to mark items as unavailable in Z39.50
+   searches.
+
+-  To define rules, enter an item database field followed by a value or list
+   of values. For example:
+
+   ::
+
+      ccode: [REF, ARC]
+
+   This will mark all items with with either the collection code REF, or the
+   collection code ARC as unavailable in the Z39.50 search results.
+
+-  There can be multiple rules, items meeting any of the criteria will be
+   marked as unavailable. For example:
+
+   ::
+
+      itype: [REF]
+      holdingbranch: [REPAIR]
+
+   This will mark any item with the item type REF as unavailable, as well as
+   any item with the current library REPAIR.
+
+.. Warning::
+
+   Requires YAML syntax to work.
+
+   This means
+
+   -  Make sure there is NO space between the field name and the colon
+
+   -  Make sure there IS a space between the colon and the value
+
+   -  If there are more than one values for the same field, put them in
+      square brackets, separated by comma and space
+
+   -  Make sure each pair is on its own line
+
 .. _results-display-label:
 
 Results display

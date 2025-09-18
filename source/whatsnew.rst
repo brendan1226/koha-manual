@@ -386,6 +386,11 @@ length of the message.
 Set the new :ref:`SuggestionsLog <suggestionslog-label>` system preference to 'Log'
 to start logging the creation, modifications and deletion of :ref:`purchase suggestions <managing-purchase-suggestions-label>`.
 
+**z3950Status**
+
+Use the :ref:`z3950Status <z3950status-label>` system preference to mark some
+items as unavailable in a Z39.50 search.
+
 .. _whats-new-24-11-modified-system-preferences-label:
 
 Modified system preferences
