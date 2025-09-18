@@ -2741,6 +2741,22 @@ permissions.
    a staff member permission to edit or delete public lists that they
    have not created.
 
+.. _permission-create-public-lists-label:
+
+Create public lists (create\_public\_lists)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to
+:ref:`create new public lists <create-a-list-label>`.
+
+.. Admonition:: Version
+
+   This permission was added to Koha in version 24.11.
+
+   In previous versions, a staff member with the
+   :ref:`lists <permission-lists-label>` permission could create public as well
+   as private lists.
+
 .. _permission-delete-public-lists-label:
 
 Delete public lists (delete\_public\_lists)
@@ -2769,6 +2785,20 @@ of a public list owned by someone else.
 
    This does not give the staff member permission to change the contents
    of the list, unless the list permissions allow them to.
+
+.. _permission-use-public-lists-label:
+
+Use public lists (use\_public\_lists)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to view public lists.
+
+.. Admonition:: Version
+
+   This permission was added to Koha in version 24.11.
+
+   In previous versions, a staff member with the
+   :ref:`lists <permission-lists-label>` permission could view public lists.
 
 .. _permission-clubs-label:
 
