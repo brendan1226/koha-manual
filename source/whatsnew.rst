@@ -233,11 +233,17 @@ New permissions
 
 These staff permissions were added in version 24.11:
 
+-  :ref:`create\_public\_lists <permission-create-public-lists-label>`: ability
+   to create public lists.
+
 -  :ref:`suggestions\_create <permission-suggestions-create-label>`: ability to
    create new purchase suggestions.
 
 -  :ref:`suggestions\_delete <permission-suggestions-delete-label>`: ability to
    delete purchase suggestions.
+
+-  :ref:`use\_public\_lists <permission-use-public-lists-label>`: ability to
+   view public lists from the staff interface.
 
 .. _whats-new-24-11-html-customization-new-locations-label:
 

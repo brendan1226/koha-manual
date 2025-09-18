@@ -44,6 +44,13 @@ The new list form offers several options for creating your list:
 
    -  A public list can be seen by everybody, including OPAC users
 
+      .. Note::
+
+         Staff members must have the
+         :ref:`create\_public\_lists permission <permission-create-public-lists-label>`
+         (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+         in order to create public lists.
+
 -  Allow changes to contents from: decide who has permission to add or remove
    titles from the list
 
@@ -85,6 +92,13 @@ A list can also be created from the catalog search results
       -  A private list can be seen only by you
 
       -  A public list can be seen by everybody, including OPAC users
+
+         .. Note::
+
+            Staff members must have the
+            :ref:`create\_public\_lists permission <permission-create-public-lists-label>`
+            (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+            in order to create public lists.
 
    -  The list will have the default sort (title) and the default modification
       permissions (owner only).
