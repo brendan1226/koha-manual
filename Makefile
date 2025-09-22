@@ -58,7 +58,7 @@ html:
 
 .PHONY: all_html
 all_html:
-	for l in $$(echo "en `ls locales`");                                   \
+	for l in $$(echo "en `ls locales|grep -v LICENSE`");                   \
 	do                                                                     \
 		make -e SPHINXOPTS="-q -D language='$$l' -d build/doctrees" BUILDDIR="build/$$l" html ; \
 	done;
@@ -66,7 +66,7 @@ all_html:
 
 .PHONY: all_epub
 all_epub:
-	for l in $$(echo "en `ls locales`");                                   \
+	for l in $$(echo "en `ls locales|grep -v LICENSE`");                   \
 	do                                                                     \
 		make -e SPHINXOPTS="-q -D language='$$l' -d build/doctrees" BUILDDIR="build/$$l" epub ; \
 	done;
