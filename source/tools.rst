@@ -534,7 +534,7 @@ bring the data into Koha.
 .. _notices-and-slips-label:
 
 Notices and slips
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
@@ -551,11 +551,11 @@ predefined templates that will appear when you first visit this tool.
 
 |notices|
 
-     **Note**
+.. Note::
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
-        Administration module (table id: lettert).
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: lettert).
 
 Each notice can be edited, but only a few can be deleted, this is to
 prevent system errors should a message try to send without a template.
@@ -604,6 +604,14 @@ To add a new notice or slip
 
    -  Interlibrary loans: notice to be used in the
       :ref:`ILL request process <ill-requests-label>`
+
+   -  Lists: notice to be used with the :ref:`lists <lists-label>`
+
+      .. Admonition:: Version
+
+         This type of notice was added to Koha in version 24.11.
+
+         Previously, notices related to lists were categorized under Patrons.
 
    -  Order acquisition: notice to be used when
       :ref:`ordering acquisitions <ordering-closing-basket-label>`
@@ -1694,6 +1702,30 @@ Here are some of what those notices do:
 
    -  Requires the
       :ref:`notice\_unprocessed\_suggestions <cron-email-suggestions-to-process-label>` cron job
+
+-  TRANSFER\_OWNERSHIP
+
+   -  Sent to the patron to whom a :ref:`list <lists-label>` was transferred.
+
+   .. Admonition:: Version
+
+      This notice was added to Koha in version 24.11.
+
+   .. Important::
+
+      This notice is only included in new installations of versions 24.11 and
+      above.
+
+      .. Tip::
+
+      If you have upgraded from a previous version and need this notice,
+      :ref:`add the new notice <adding-notices-and-slips-label>`, making sure
+      to select the 'Lists' module and making sure to use the code
+      TRANSFER\_OWNERSHIP.
+
+      If you want the default text, you can use the 'View default' button and
+      the 'Copy to template' button. This will copy the default text to your
+      notice.
 
 -  WELCOME
 

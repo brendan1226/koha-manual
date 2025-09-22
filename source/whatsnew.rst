@@ -220,6 +220,31 @@ Making fields with authorized value categories repeatable will create a list
 of checkboxes instead of a dropdown menu allowing staff to choose more than one
 option.
 
+.. _whats-new-24-11-notices-label:
+
+New notices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+These new notices were added to Koha in version 24.11:
+
+-  TRANSFER\_OWNERSHIP: sent to the new owner of a list, when a list is
+   transferred.
+
+   .. Important::
+
+      This notice is only included in new installations.
+
+   .. Tip::
+   
+      If you have upgraded from a previous version and need this notice,
+      :ref:`add the new notice <adding-notices-and-slips-label>`, making sure
+      to select the 'Lists' module and making sure to use the code
+      TRANSFER\_OWNERSHIP.
+
+      If you want the default text, you can use the 'View default' button and
+      the 'Copy to template' button. This will copy the default text to your
+      notice.
+
 .. _whats-new-24-11-new-permissions-label:
 
 New permissions

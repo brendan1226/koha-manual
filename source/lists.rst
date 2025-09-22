@@ -165,6 +165,14 @@ From this page, you can perform some actions on the lists.
       This option will only appear to staff members with the
       :ref:`edit\_public\_lists permission <permission-edit-public-lists-label>`.
 
+   .. Note::
+
+      A notice will be sent to the new owner of the list.
+
+      The message sent when transferring ownership is TRANSFER\_OWNERSHIP,
+      which can be customized in the
+      :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 Clicking on the 'List name' will show the contents of the list
 
 |listcontents|
