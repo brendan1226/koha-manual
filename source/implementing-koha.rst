@@ -1,6 +1,6 @@
 .. _implementing-koha-label:
 
-Implementing Koha  :bdg-primary:`WIP`
+Implementing Koha
 ===============================================================================
 
 .. Note::

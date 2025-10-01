@@ -8,41 +8,7 @@ subtrees:
     subtrees:
     - entries:
       - file: implementation_checklist
-  - file: using-koha
-    entries:
-      - file: about
-      - file: acquisitions
-      - file: cataloging
-      - file: valuebuilder
-      - file: circulation
-      - file: course_reserves
-      - file: erm
-        title: ERM (Electronic resource management)
-      - file: ILL_requests
-        title: ILL (Interlibrary loan requests)
-      - file: administration
-        title: Koha administration
-      - file: lists
-        title: Lists and the cart
-      - file: opac
-      - file: patrons
-      - file: cash_management
-      - file: preservation
-      - file: reports
-      - file: searching
-      - file: serials
-      - file: tools
-  - file: how-tos/index
-  - file: system-administration
-    subtrees:
-    - entries:
-      - file: cron_jobs
-      - file: extending_koha
-      - file: apis_protocols
-      - file: plugins
-      - file: hardware
-      - file: third_party_software
-      - file: webservices
+  - file: administration
   - file: globalpreferences
     subtrees:
     - entries:
@@ -66,3 +32,36 @@ subtrees:
       - file: staffclientpreferences
       - file: toolspreferences
       - file: webservicespreferences
+  - file: using-koha
+    entries:
+      - file: about
+      - file: acquisitions
+      - file: cataloging
+      - file: valuebuilder
+      - file: circulation
+      - file: course_reserves
+      - file: erm
+        title: ERM (Electronic resource management)
+      - file: ILL_requests
+        title: ILL (Interlibrary loan requests)
+      - file: lists
+        title: Lists and the cart
+      - file: opac
+      - file: patrons
+      - file: cash_management
+      - file: preservation
+      - file: reports
+      - file: searching
+      - file: serials
+      - file: tools
+  - file: system-administration
+    subtrees:
+    - entries:
+      - file: cron_jobs
+      - file: extending_koha
+      - file: apis_protocols
+      - file: plugins
+      - file: hardware
+      - file: third_party_software
+      - file: webservices
+  - file: how-tos/index

@@ -57,12 +57,6 @@ Explore Koha's core modules, features, and tools.
       ILL (Interlibrary loan requests)
 
    .. grid-item-card:: 
-      :link: administration
-      :link-type: any 
-
-      Koha administration
-
-   .. grid-item-card:: 
       :link: lists
       :link-type: any 
 

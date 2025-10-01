@@ -1,9 +1,9 @@
 .. _system-administration-label:
 
-System administration
+Server administration
 ===============================================================================
 
-Managing your Koha system.
+Managing your Koha server.
 
 .. grid:: 1 1 2 3 
    :gutter: 4 

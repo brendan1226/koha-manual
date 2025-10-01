@@ -7,6 +7,8 @@ Installing Koha
 
 .. contents::
 
+.. _installation-overview-label:
+
 Overview
 -------------------------------------------------------------------------------
 
