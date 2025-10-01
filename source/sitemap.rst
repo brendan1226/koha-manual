@@ -21,95 +21,45 @@ Site map
 
 ----
 
--  :ref:`Getting started <getting-started-label>` :bdg-primary:`WIP`
+-  :ref:`Getting started <getting-started-label>`
 
 ----
 
 -  :ref:`Installing Koha <koha-installation-process-label>`
 
-   -  Overview
-   -  Server install
-   -  Web installer
-   -  Onboarding tool
-   -  Advanced configuration
+   -  :ref:`Overview <installation-overview-label>`
+   -  :ref:`Server install <server-install-label>`
+   -  :ref:`Web installer <web-installer-label>`
+   -  :ref:`Onboarding tool <onboarding-tool-label>`
+   -  :ref:`Advanced configuration <advanced-configurations-label>`
 
 ----
 
--  :ref:`Implementing Koha <implementing-koha-label>` :bdg-primary:`WIP`
+-  :ref:`Implementing Koha <implementing-koha-label>`
 
-   - :ref:`Implementation checklist <implementation-checklist-label>`
-
-----
-
--  :ref:`Using Koha <using-koha-label>`
-
-   -  :ref:`About Koha <about-koha-label>`
-
-   -  :ref:`Acquisitions <acquisitions-label>`
-
-   -  :ref:`Cataloguing <cataloging-label>`
-
-   -  :ref:`Cataloguing plugins (value builders) <valuebuilder-label>`
-
-   -  :ref:`Circulation <circulation-label>`
-
-   -  :ref:`Course reserves <course-reserves-label>`
-
-   -  :ref:`ERM (Electronic resource management) <erm-label>`
-
-   -  :ref:`ILL (Interlibrary loan requests) <ill-requests-label>`
-
-   -  :ref:`Koha administration <administration-label>`
-
-   -  :ref:`Lists and the cart <lists-and-cart-label>`
-
-   -  :ref:`OPAC <opac-label>`
-
-   -  :ref:`Patrons <patrons-label>`
-
-   -  :ref:`Preservation <preservation-label>`
-
-   -  :ref:`Point of sale <point-of-sale-label>`
-
-   -  :ref:`Reports <reports-label>`
-
-   -  :ref:`Searching <searching-label>`
-
-   -  :ref:`Serials <serials-label>`
-
-   -  :ref:`Tools <tools-label>`
+   -  :ref:`Implementation checklist <implementation-checklist-label>`
 
 ----
 
--  :ref:`How-tos <how-tos-label>` :bdg-primary:`WIP`
+-  :ref:`Administration <administration-label>`
 
-----
+   -  :ref:`Basic parameters <basic-parameters-label>`
 
--  :ref:`Tutorials <tutorials-label>` :bdg-primary:`WIP`
+   -  :ref:`Patrons and circulation <patrons-and-circulation-label>`
 
-----
+   -  :ref:`Accounting <accounting-administration-label>`
 
--  :ref:`Knowledge base <knowledge-base-label>` :bdg-primary:`WIP`
+   -  :ref:`Plugins <plugin-administration-label>`
 
-   - :ref:`FAQs <faqs-label>`
+   -  :ref:`Jobs <jobs-administration-label>`
 
-----
+   -  :ref:`Catalog administration <catalog-administration-label>`
 
--  :ref:`System administration <system-administration-label>`
+   -  :ref:`Search engine configuration <search-engine-configuration-label>`
 
-   -  :ref:`Cron jobs and daemons <cron-jobs-label>`
+   -  :ref:`Acquisitions <acquisitions-module-label>`
 
-   -  :ref:`Extending Koha <extending-koha-label>`
-
-   -  :ref:`Other APIs and protocols <other-apis-protocols-label>`
-
-   -  :ref:`Plugin system <plugin-system-label>`
-
-   -  :ref:`Receipt printers <configuring-receipt-printers-label>`
-
-   -  :ref:`Using third party software with Koha <using-third-party-software-with-koha-label>`
-
-   -  :ref:`Web services <webservices-label>`
+   -  :ref:`Additional parameters <additional-parameters-label>`
 
 ----
 
@@ -154,6 +104,76 @@ Site map
    -  :ref:`Tools <tools-system-preferences-label>`
 
    -  :ref:`Web services <web-services-system-preferences-label>`
+
+----
+
+-  :ref:`Using Koha <using-koha-label>`
+
+   -  :ref:`About Koha <about-koha-label>`
+
+   -  :ref:`Acquisitions <acquisitions-label>`
+
+   -  :ref:`Cataloguing <cataloging-label>`
+
+   -  :ref:`Cataloguing plugins (value builders) <valuebuilder-label>`
+
+   -  :ref:`Circulation <circulation-label>`
+
+   -  :ref:`Course reserves <course-reserves-label>`
+
+   -  :ref:`ERM (Electronic resource management) <erm-label>`
+
+   -  :ref:`ILL (Interlibrary loan requests) <ill-requests-label>`
+
+   -  :ref:`Lists and the cart <lists-and-cart-label>`
+
+   -  :ref:`OPAC <opac-label>`
+
+   -  :ref:`Patrons <patrons-label>`
+
+   -  :ref:`Preservation <preservation-label>`
+
+   -  :ref:`Point of sale <point-of-sale-label>`
+
+   -  :ref:`Reports <reports-label>`
+
+   -  :ref:`Searching <searching-label>`
+
+   -  :ref:`Serials <serials-label>`
+
+   -  :ref:`Tools <tools-label>`
+
+----
+
+-  :ref:`Server administration <system-administration-label>`
+
+   -  :ref:`Cron jobs and daemons <cron-jobs-label>`
+
+   -  :ref:`Extending Koha <extending-koha-label>`
+
+   -  :ref:`Other APIs and protocols <other-apis-protocols-label>`
+
+   -  :ref:`Plugin system <plugin-system-label>`
+
+   -  :ref:`Receipt printers <configuring-receipt-printers-label>`
+
+   -  :ref:`Using third party software with Koha <using-third-party-software-with-koha-label>`
+
+   -  :ref:`Web services <webservices-label>`
+
+----
+
+-  :ref:`How-tos <how-tos-label>`
+
+----
+
+-  :ref:`Tutorials <tutorials-label>`
+
+----
+
+-  :ref:`Knowledge base <knowledge-base-label>`
+
+   - :ref:`FAQs <faqs-label>`
 
 ----
 

@@ -1,6 +1,6 @@
 .. _getting-started-label:
 
-Getting started :bdg-primary:`WIP`
+Getting started
 ===============================================================================
 
 .. Note::

@@ -2,7 +2,7 @@
 
 .. _tutorials-label:
 
-Tutorials :bdg-primary:`WIP`
+Tutorials
 ===============================================================================
 
 .. Note::
