@@ -109,10 +109,13 @@ Additional features for bookings
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  It is now possible to make items bookable at the
-:ref:`item type level <item-types-label>`.
+   :ref:`item type level <item-types-label>`.
 
 -  You can define a number of booking pre-processing and post-processing
    days in the :ref:`Default holds and bookings policies by item type <item-hold-policies-label>`.
+
+-  Use the Circulation > :ref:`Bookings to collect <bookings-to-collect-label>`
+   report to check upcoming bookings at your library.
 
 .. _whats-new-24-11-noissuescharge-patron-category-label:
 
