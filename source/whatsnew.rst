@@ -105,11 +105,14 @@ appear if they already have an item from the same record on loan.
 
 .. _whats-new-24-11-bookable-item-types-label:
 
-Bookable item types
+Additional features for bookings
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-It is now possible to make items bookable at the
+-  It is now possible to make items bookable at the
 :ref:`item type level <item-types-label>`.
+
+-  You can define a number of booking pre-processing and post-processing
+   days in the :ref:`Default holds and bookings policies by item type <item-hold-policies-label>`.
 
 .. _whats-new-24-11-noissuescharge-patron-category-label:
 

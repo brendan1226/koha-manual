@@ -3030,8 +3030,8 @@ This policy will apply to this library. This rule is to be used with the
 Default holds and bookings policies by item type
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can set and edit hold and bookings policies for a given item type,
-regardless of the patron's category.
+You can set and edit :ref:`holds <holds-circulation-label>` and :ref:`bookings <bookings-label>`
+policies for a given item type, regardless of the patron's category.
 
 #. Select the item type from the dropdown menu.
 
