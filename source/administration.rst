@@ -8060,7 +8060,8 @@ page. It will not affect any other user.
 |                       | - :ref:`Catalog concern management <manage-catalog-concerns-label>` (table\_concerns)                    |
 |                       | - :ref:`Z39.50 search results <adding-records-label>` (resultst)                                         |
 +-----------------------+----------------------------------------------------------------------------------------------------------+
-| Circulation           | - Holds tab in the patron's checkout page (holds-table)                                                  |
+| Circulation           | - :ref:`Bookings to collect <bookings-to-collect-label>` (bookings-to-collect)                           |
+|                       | - Holds tab in the patron's checkout page (holds-table)                                                  |
 |                       | - :ref:`Checkouts <checking-items-out-label>` (issues-table)                                             |
 |                       | - Relatives' checkouts (relatives-issues-table)                                                          |
 |                       | - :ref:`Patron search results <check-out-(issuing)-label>` (table\_borrowers)                            |
