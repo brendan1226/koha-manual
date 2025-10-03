@@ -2055,8 +2055,11 @@ To place a booking, click the 'Place booking' button. This opens the booking mod
 Manage bookings
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Bookings can be viewed, altered and cancelled from the Bookings link in the
-left-hand menu of the bibliographic record.
+A list of all upcoming bookings can be viewed using the :ref:`Bookings to collect <bookings-to-collect-label>`
+report in the Circulation module.
+
+Individual bookings can be viewed, altered and cancelled from the Bookings link
+in the left-hand menu of the bibliographic record.
 
 |bibrecbookingstab|
 
@@ -2902,11 +2905,8 @@ the item out to originally.
 Circulation reports
 --------------------------------------
 
-Most reports can be found via the Reports module, but some of the more
-common circulation reports are available right from the Circulation
-module.
-
--  *Get there*: Circulation > Circulation reports
+Most reports can be found via the Reports module, but the more common
+circulation reports are available right from the Circulation module's homepage.
 
 .. _holds-queue-label:
 
@@ -3112,6 +3112,36 @@ additional items need to be purchased to meet this quota.
    You can customize the columns of this table in the 
    :ref:`'Table settings'<column-settings-label>` section of the 
    Administration module (table id: holds-ratios).
+
+.. _bookings-to-collect-label:
+
+Bookings to collect
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+This report will show you all upcoming :ref:`bookings <bookings-label>` to be
+collected at the selected library for the specified dates.
+
+|bookingstocollect|
+
+.. Note::
+
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
+   Administration module (table id: bookings-to-collect).
+
+By default:
+
+-  the holding library and pickup library are set to the library you are logged
+   in at;
+
+-  the bookings displayed start after today and within the next 7 days.
+
+You can update the selected libraries and dates using the filters to the left
+of the table.
 
 .. _transfers-to-receive-label:
 

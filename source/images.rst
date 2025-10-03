@@ -1709,6 +1709,9 @@
 .. |bookingearlycollection| image:: images/circ/bookings/bookingearlycollection.png
         :alt: Check out warning on a yellow background. The message says: 'Please confirm checkout. Patron has this item booked for checkout on 01/13/2025. Allow early collection?' The options are: Remember for the session for this patron; Yes, check out (Y); No, don't check out (N).
 
+.. |bookingstocollect| image:: images/circ/bookings/bookingstocollect.png
+        :alt: A list of bookings, with columns for Pickup library, Title, Item, Callnumber, Patron and Booking dates. Above the table is the text: 'Items required for bookings between 10/03/2025 and 10/10/2025. Reported on 10/03/2025. The following items have not been collected for bookings.'
+
 .. |bundlecontents| image:: images/circ/bundles/bundlecontents.png
         :alt: 'Bundle contents' pop-up showing the barcode and title of each bundled item; there are two buttons: Close and Print
 
