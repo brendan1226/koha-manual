@@ -3130,7 +3130,7 @@ collected at the selected library for the specified dates.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`'Table settings' <column-settings-label>` section of the
    Administration module (table id: bookings-to-collect).
 
 By default:
