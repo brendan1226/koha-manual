@@ -1720,14 +1720,14 @@ Here are some of what those notices do:
 
    .. Tip::
 
-      If you have upgraded from a previous version and need this notice,
-      :ref:`add the new notice <adding-notices-and-slips-label>`, making sure
-      to select the 'Lists' module and making sure to use the code
-      TRANSFER\_OWNERSHIP.
+         If you have upgraded from a previous version and need this notice,
+         :ref:`add the new notice <adding-notices-and-slips-label>`, making
+         sure to select the 'Lists' module and making sure to use the code
+         TRANSFER\_OWNERSHIP.
 
-      If you want the default text, you can use the 'View default' button and
-      the 'Copy to template' button. This will copy the default text to your
-      notice.
+         If you want the default text, you can use the 'View default' button
+         and the 'Copy to template' button. This will copy the default text to
+         your notice.
 
 -  WELCOME
 
