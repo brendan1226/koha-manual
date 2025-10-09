@@ -400,7 +400,9 @@ Description:
 .. Tip::
 
    To make sure your links look nice, you can use bootstrap classes
-   :code:`nav-item` and :code:`nav-link` like this::
+   :code:`nav-item` and :code:`nav-link` like this:
+
+   ::
 
     <li class="nav-item">
         <a class="nav-link" href="http://localhost:8080/" target="_blank">OPAC</a>
