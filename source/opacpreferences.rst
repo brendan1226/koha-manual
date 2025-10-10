@@ -1271,7 +1271,9 @@ OPACSearchForTitleIn
 Asks: Include a "More Searches" box on the detail pages of items on the
 OPAC, with the following HTML (leave blank to disable)
 
-Default ::
+Default:
+
+::
 
  <a href="https://worldcat.org/search?q={TITLE}" target="_blank">Other Libraries (WorldCat)</a>
  <a href="https://scholar.google.com/scholar?q={TITLE}" target="_blank">Other Databases (Google Scholar)</a>
@@ -1292,11 +1294,15 @@ Description:
 -  To search by OCLC number in Worldcat,
 
    -  the record must have the OCLC number in 035$a, with the (OCoLC) prefix,
-      for example ::
+      for example:
+
+    ::
 
         035    _a(OCoLC)62385712
 
-   -  the link to add in the preference is ::
+   -  the link to add in the preference is:
+
+   ::
 
         <a href="https://worldcat.org/search?q={OCLC_NO}" target="_blank">WorldCat (via OCLC number)</a>
 
@@ -2172,10 +2178,10 @@ Description:
 
 -  When set to "Enable", the "Browse search" option appears in the Opac "More searches" area.
 
-.. Warning ::
+.. Warning::
 
      This system preference only has an effect when Elasticsearch is set up as the search engine.
-     
+
      If you are not sure which search engine your Koha system is using, start by checking the :ref:`SearchEngine system preference <searchengine-label>`.
 
 

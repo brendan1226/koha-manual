@@ -412,7 +412,10 @@ Barcode image generator
 
 Koha provides a barcode image generator on both the staff interface and the public interface. Both require a user to be logged in to use the service, to prevent abuse by third parties.
 
-For example ::
+For example:
+
+::
+
     /cgi-bin/koha/svc/barcode?barcode=123456789&type=UPCE
 
 The URL above will generate a barcode image for the barcode "123456789", using the UPCE barcode format.
@@ -435,7 +438,9 @@ If no type is specified, Code39 will be used.
 
 By default, the barcode image will contain the text of the barcode as well. If this is not desired, the parameter "notext" may be passed to suppress this behavior.
 
-For example ::
+For example:
+
+::
 
     /cgi-bin/koha/svc/barcode?barcode=123456789&notext=1
 

@@ -676,7 +676,9 @@ Description:
 -  This system preference can also be used to only display the not for loan
    status. To do so, enter :code:`ONLYMESSAGE` on the right of the colon.
 
-Example ::
+Example:
+
+::
 
  _ALL_:
   -1: 0
@@ -2180,7 +2182,9 @@ Description:
 
 -  This system preference can also be used to only display the not for loan
    status. To do so, enter :code:`ONLYMESSAGE` on the right of the colon.
-   For example ::
+   For example:
+
+ ::
 
    -1: ONLYMESSAGE
 
