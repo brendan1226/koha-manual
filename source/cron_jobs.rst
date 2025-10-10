@@ -1905,6 +1905,15 @@ batch deletion tool for items, suitable for running in a cron job.
        -  Repeatable. If there are multiple :code:`--where` parameters, they
           will be joined by AND.
 
+    -  :code:`--del_bibs`
+
+       -  When this parameter is set, if the script deletes the last item attached
+          to a bibliographic record, the empty bibliographic record will also be deleted.
+
+       .. Admonition:: Version
+
+          The :code:`--del_bibs` parameter was added in Koha version 25.11.
+
     -  :code:`--commit`
 
        -  No items will be deleted unless this parameter is present.
