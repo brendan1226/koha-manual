@@ -174,7 +174,9 @@ Description:
    section.
 
 -  Enter the :ref:`letter codes <notices-and-slips-label>` for the notifications
-   to be sent, separated by pipes (\|). For example ::
+   to be sent, separated by pipes (\|). For example:
+
+ ::
 
     ILL_REQUEST_CANCEL|ILL_REQUEST_MODIFIED 
 
@@ -197,7 +199,9 @@ Description:
 -  This preference controls which ILL backend request forms are available for
    :ref:`OPAC requests <your-interlibrary-loan-requests-label>`.
 
--  Enter the backend codes, separated by pipes (\|). For example ::
+-  Enter the backend codes, separated by pipes (\|). For example:
+
+  ::
 
     FreeForm|BLDSS
 
@@ -270,7 +274,9 @@ Description:
    -  :code:`bypass`: allows for a specific request type to skip the disclaimer
       stage.
 
-   Example ::
+   Example:
+
+   ::
 
     all:
      text: |

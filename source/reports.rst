@@ -725,7 +725,9 @@ the page.
       -  Fill out the code and name for the slip. The name will be what appears
          in the 'Run with template' menu.
 
-      -  In the 'Print' template section, paste the code ::
+      -  In the 'Print' template section, paste the code:
+
+      ::
 
           [% FOREACH b IN data %]
           <div class="panel panel-default">
@@ -737,9 +739,9 @@ the page.
 
       -  Click 'Save'.
 
-      -  In a report with patron information, for example,
+      -  In a report with patron information, for example:
 
-         ::
+      ::
 
            SELECT * FROM borrowers LIMIT 50
 

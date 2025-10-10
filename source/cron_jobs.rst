@@ -172,7 +172,7 @@ Description:
    RandomizeHoldsQueueWeight. When this system preference is enabled,
    the order in which libraries will be requested to fulfill an on-shelf
    hold will be randomized each time the list is regenerated.
-   
+
 .. _cron-expired-holds-label:
 
 Expired holds
@@ -189,7 +189,7 @@ sitting on the hold shelf for too long and will (if the library does)
 charge the patron for not picking up the hold.
 
 It is possible to add a cancellation reason with the --reason parameter.
-Use the cancellation code from the 
+Use the cancellation code from the
 :ref:`HOLD\_CANCELLATION authorized value category <holdcancellation-av-category-label>`
 
 Frequency suggestion: daily
@@ -241,7 +241,7 @@ Frequency suggestion: nightly
 
        -  log the output to a file (optional if the -o parameter is given)
 
-    -  -o|--out 
+    -  -o|--out
 
        -  output directory for logs (defaults to env or /tmp if the directory does not exist)
 
@@ -253,9 +253,9 @@ Frequency suggestion: nightly
 
        -  how many days back of overdues to process
 
-       -  this can improve performance by simply the number of records that need 
-          to be processed. It can be safe to limit the overdues processed to those 
-          under X days overdues given that circulation policy often caps fines at 
+       -  this can improve performance by simply the number of records that need
+          to be processed. It can be safe to limit the overdues processed to those
+          under X days overdues given that circulation policy often caps fines at
           a maximum after a number of days.
 
 .. _cron-staticfines-label:
@@ -717,7 +717,7 @@ Frequency suggestion: nightly
 
     **Important**
 
-    To run this properly, you must use the --confirm parameter, otherwise it 
+    To run this properly, you must use the --confirm parameter, otherwise it
     will only run in test mode
 
     **PARAMETERS**
@@ -727,7 +727,7 @@ Frequency suggestion: nightly
 
     -  --send-notices
 
-       -  sends the AUTO_RENEWALS notice to patrons if the automatic renewal has 
+       -  sends the AUTO_RENEWALS notice to patrons if the automatic renewal has
           been done
 
     -  -v|--verbose
@@ -736,7 +736,7 @@ Frequency suggestion: nightly
 
     -  -c|--confirm
 
-       -  without this parameter no changes will be made, the script will run in 
+       -  without this parameter no changes will be made, the script will run in
           test mode
 
        -  without this parameter, the script will default to verbose mode as well
@@ -748,7 +748,7 @@ Automatic checkin
 
 Script path: misc/cronjobs/automatic\_checkin.pl
 
-Does: automatically checks in items after the loan period. This is set at the 
+Does: automatically checks in items after the loan period. This is set at the
 :ref:`item type level <item-types-label>`.
 
 Frequency suggestion: nightly
@@ -877,7 +877,7 @@ Restrict patrons with failed notices
 
 	This script was first introduced in version 24.11 of Koha.
 
-Script path: misc/cronjobs/restrict\_patrons\_with\_failed\_notices.pl 
+Script path: misc/cronjobs/restrict\_patrons\_with\_failed\_notices.pl
 
 Does: adds restrictions to patrons' accounts when they are intended recipients
 of email or SMS notices that failed to send.
@@ -909,9 +909,9 @@ Update patron categories
 
 Script path: misc/cronjobs/update\_patrons\_category.pl
 
-Does: Updates the patron category of patrons matching the given criteria to 
-another specified patron category. This can be used to convert child patrons 
-from a child patron category to an adult patron category when they reach 
+Does: Updates the patron category of patrons matching the given criteria to
+another specified patron category. This can be used to convert child patrons
+from a child patron category to an adult patron category when they reach
 the upper age limit defined in the :ref:`patron category <patron-categories-label>`.
 
 This script replaces the j2a.pl script.
@@ -920,17 +920,17 @@ Frequency suggestion: nightly
 
     **DESCRIPTION**
 
-    This script is designed to update patrons from one category to another using 
+    This script is designed to update patrons from one category to another using
     the criteria specified using command line arguments.
 
     **PARAMETERS**
 
     -  --too\_old
-       Update, if patron is over the upper age limit of their current 
+       Update, if patron is over the upper age limit of their current
        :ref:`patron category <patron-categories-label>`.
 
     -  --too\_young
-       Update, if patron is below the minimum age limit of their 
+       Update, if patron is below the minimum age limit of their
        :ref:`patron category <patron-categories-label>`.
 
     -  --fo=X|--fineover=X
@@ -987,17 +987,17 @@ Update patrons' messaging preferences
 
 Script path: misc/maintenance/borrowers-force-messaging-defaults.pl
 
-Does: updates patrons' messaging preferences to the default values set in the 
+Does: updates patrons' messaging preferences to the default values set in the
 :ref:`patron categories<patron-categories-label>`.
 
-Messaging preferences defaults are automatically set when 
-:ref:`adding a new patron <add-a-new-patron-label>` or when 
-:ref:`importing patrons with the patron import tool<patron-import-label>`. 
-However, if you import patrons directly in the database, these messaging 
+Messaging preferences defaults are automatically set when
+:ref:`adding a new patron <add-a-new-patron-label>` or when
+:ref:`importing patrons with the patron import tool<patron-import-label>`.
+However, if you import patrons directly in the database, these messaging
 preferences will not be set.
 
 There is no suggested frequency. This is a tool to be used when needed, although
-if you regularly import patrons directly in the database (through a third-party, 
+if you regularly import patrons directly in the database (through a third-party,
 for example), you can add it to your crontab.
 
     **DESCRIPTION**
@@ -1019,33 +1019,35 @@ for example), you can add it to your crontab.
        -  Display help message.
 
     -  :code:`--doit`
-    
+
        -  Update the patrons. The script will not update patrons' messaging
           preferences without this option. It will only list the patrons who
           would have been updated.
-    
+
     -  :code:`--not-expired`
-    
+
        -  Only update patrons who are still active (whose files are not yet
           expired).
-       
+
     -  :code:`--no-overwrite`
-    
+
        -  Only update patrons without any messaging preferences. This option will
           skip patrons who have already set their preferences.
-       
+
     -  :code:`--category`
-    
+
        -  Only update patrons from the specified category.
-       
+
        .. Warning::
-         
+
           This option **cannot** be repeated.
-          
-          For example ::
-                  
+
+          For example:
+
+          ::
+
             borrowers-force-messaging-defaults.pl --doit --category PT --category B
-          
+
           will only update patrons from category B (the last category specified).
 
     -  :code:`--library`
@@ -1070,53 +1072,55 @@ for example), you can add it to your crontab.
            The :code:`--message-name` parameter was added in Koha version 23.11.
 
     -  :code:`--since`
-    
+
        -  Only update patrons enrolled since the specified date.
-       
+
        .. Note::
-         
-          This option can use specific or relative dates. 
-          
-          For example ::
-          
+
+          This option can use specific or relative dates.
+
+          For example:
+
+          ::
+
             borrowers-force-messaging-defaults.pl --doit --since "2022-07-12"
-          
+
           will only update patrons enrolled since July 12, 2022.
-          
+
           And::
- 
+
             borrowers-force-messaging-defaults.pl --doit --since `date -d "1 day ago" '+%Y-%m-%d'
-          
+
           will only update patrons enrolled since yesterday.
 
     **USAGE EXAMPLES**
 
     .. code-block::
-    
+
       borrowers-force-messaging-defaults.pl --doit
-    
-    Updates all patrons to give them the default messaging preferences values 
+
+    Updates all patrons to give them the default messaging preferences values
     from their respective category.
-    
+
     .. code-block::
-      
+
       borrowers-force-messaging-defaults.pl --doit --not-expired
-    
-    Updates all patrons whose memberships are not expired to give them the 
+
+    Updates all patrons whose memberships are not expired to give them the
     default messaging preferences values from their respective category.
-       
+
     .. code-block::
-      
+
       borrowers-force-messaging-defaults.pl --doit --category PT
-    
-    Updates all patrons in the PT category to give them the default messaging 
+
+    Updates all patrons in the PT category to give them the default messaging
     preferences for that category.
-    
+
     .. code-block::
-      
+
       borrowers-force-messaging-defaults.pl --doit --no-overwrite --since "2022-03-01"
-      
-    Updates patrons who do not have any messaging preferences set and who are 
+
+    Updates patrons who do not have any messaging preferences set and who are
     enrolled since March 1st, 2022.
 
     .. code-block::
@@ -1254,8 +1258,8 @@ Frequency suggestion: nightly
 
     **DESCRIPTION**
 
-    This script creates and queues the overdue notices according to the 
-    parameters set in the 
+    This script creates and queues the overdue notices according to the
+    parameters set in the
     :ref:`overdue notice/status triggers tool<overdue-notice/status-triggers-label>`.
 
     **PARAMETERS**
@@ -1271,10 +1275,10 @@ Frequency suggestion: nightly
 
        -  Maximum days overdue to deal with.
 
-       -  Items overdue since longer than max days are assumed to be handled 
-          somewhere else, probably the :ref:`longoverdues<cron-long-overdues-label>` 
-          script. They are therefore ignored by this script. No notices are 
-          sent for them, and they are not added to any CSV files. 
+       -  Items overdue since longer than max days are assumed to be handled
+          somewhere else, probably the :ref:`longoverdues<cron-long-overdues-label>`
+          script. They are therefore ignored by this script. No notices are
+          sent for them, and they are not added to any CSV files.
 
        -  Defaults to 90 days.
 
@@ -1284,49 +1288,49 @@ Frequency suggestion: nightly
 
        -  Use the value in the branches.branchcode table.
 
-       -  This parameter is repeatable, to process overdues for a group of 
+       -  This parameter is repeatable, to process overdues for a group of
           libraries.
 
     -  --csv <filename>
 
-       -  Produces a CSV file. 
+       -  Produces a CSV file.
 
-       -  If the -n (no mail) flag is set, this CSV data is sent to standard 
-          out or to a filename if provided. Otherwise, only overdues that could 
+       -  If the -n (no mail) flag is set, this CSV data is sent to standard
+          out or to a filename if provided. Otherwise, only overdues that could
           not be emailed are sent in CSV format to the admin.
 
     -  --html <directory>
 
        -  Output html to a file in the given directory.
 
-       -  If a patron does not have an email address or if the -n (no mail) flag 
-          is set, an HTML file is generated in the specified directory. This 
+       -  If a patron does not have an email address or if the -n (no mail) flag
+          is set, an HTML file is generated in the specified directory. This
           can be downloaded or further processed by library staff.
 
-       -  The file will be called notices-YYYY-MM-DD.html and placed in the 
+       -  The file will be called notices-YYYY-MM-DD.html and placed in the
           directory specified.
 
     -  --text <directory>
 
        -  Output plain text to a file in the given directory.
 
-       -  If a patron does not have an email address or if the -n (no mail) flag 
-          is set, a text file is generated in the specified directory. This can 
+       -  If a patron does not have an email address or if the -n (no mail) flag
+          is set, a text file is generated in the specified directory. This can
           be downloaded or further processed by library staff.
 
-       -  The file will be called notices-YYYY-MM-DD.txt and placed in the 
+       -  The file will be called notices-YYYY-MM-DD.txt and placed in the
           directory specified.
 
-    -  --itemscontent <list of fields> 
+    -  --itemscontent <list of fields>
 
        -  Item information in templates.
 
-       -  Takes a comma separated list of fields that get substituted into 
-          templates in places of the \<\<items.content\>\> placeholder. 
+       -  Takes a comma separated list of fields that get substituted into
+          templates in places of the \<\<items.content\>\> placeholder.
 
        -  Defaults to due date,title,barcode,author
 
-       -  Other possible values come from fields in the biblio, items and issues 
+       -  Other possible values come from fields in the biblio, items and issues
           tables.
 
     -  --borcat <categorycode>
@@ -1347,12 +1351,12 @@ Frequency suggestion: nightly
 
     -  - t | --triggered
 
-       -  This option causes a notice to be generated if and only if an item is 
-          overdue by the number of days defined in the 
+       -  This option causes a notice to be generated if and only if an item is
+          overdue by the number of days defined in the
           :ref:`overdue notice trigger<overdue-notice/status-triggers-label>`.
 
-       -  By default, a notice is sent each time the script runs, which is 
-          suitable for less frequent run cron script, but requires syncing 
+       -  By default, a notice is sent each time the script runs, which is
+          suitable for less frequent run cron script, but requires syncing
           notice triggers with the cron schedule to ensure proper behavior.
 
        -  Add the --triggered option for daily cron, at the risk of no notice
@@ -1362,15 +1366,15 @@ Frequency suggestion: nightly
 
        -  This option makes the script run in test mode.
 
-       -  In test mode, the script won't make any changes on the DB. This is 
+       -  In test mode, the script won't make any changes on the DB. This is
           useful for debugging configuration.
 
     -  --list-all
 
-       -  By default, \<\<items.content\>\> lists only those items that fall in 
+       -  By default, \<\<items.content\>\> lists only those items that fall in
           the range of the currently processing notice.
 
-       -  Choose --list-all to include all overdue items in the list 
+       -  Choose --list-all to include all overdue items in the list
           (limited by the --max setting).
 
     -  --date <yyyy-mm-dd>
@@ -1381,20 +1385,20 @@ Frequency suggestion: nightly
 
        -  Specify the type of email that will be used.
 
-       -  Can be 'email', 'emailpro' or 'B_email'. 
+       -  Can be 'email', 'emailpro' or 'B_email'.
 
        -  This parameter is repeatable.
 
     -  --frombranch
 
-       -  Organize and send overdue notices by home library (item-homebranch) or 
+       -  Organize and send overdue notices by home library (item-homebranch) or
           checkout library (item-issuebranch).
 
        -  Defaults to item-issuebranch.
 
        .. Note::
 
-          This option is only used if the :ref:`OverdueNoticeFrom <OverdueNoticeFrom-label>` system 
+          This option is only used if the :ref:`OverdueNoticeFrom <OverdueNoticeFrom-label>` system
           preference is set to 'command-line option'.
 
     **USAGE EXAMPLES**
@@ -1410,7 +1414,7 @@ Frequency suggestion: nightly
 
     "overdue\_notices.pl -n --csv \/tmp\/overdues.csv"
 
-    (Sends no email and populates \/tmp\/overdues.csv with information about 
+    (Sends no email and populates \/tmp\/overdues.csv with information about
     all overdue items.)
 
     "overdue\_notices.pl --library MAIN max 14
@@ -1420,15 +1424,15 @@ Frequency suggestion: nightly
 .. Note::
 
    This script does not actually send the notices. It queues them in
-   the :ref:`message queue <cron-message-queue-label>` to be sent later or 
+   the :ref:`message queue <cron-message-queue-label>` to be sent later or
    generates the HTML for printing.
 
 .. Note::
 
    See also:
 
-   The :ref:`misc/cronjobs/advance\_notices.pl<cron-advanced-notice-label>` 
-   script allows you to send messages to patrons in advance of their items 
+   The :ref:`misc/cronjobs/advance\_notices.pl<cron-advanced-notice-label>`
+   script allows you to send messages to patrons in advance of their items
    becoming due, or to alert them of items that have just become due.
 
    The :ref:`misc/cronjobs/process\_message\_queue.pl<cron-message-queue-label>`
@@ -1539,11 +1543,13 @@ Frequency suggestion: nightly
        The following are examples of this script:
 
        ::
+
          holds_reminder.pl -library MAIN -days 14
 
        prepares notices of holds waiting for 2 weeks for the MAIN library
 
        ::
+
          holds_reminder.pl -lettercode LATE_HOLDS -library MAIN -days 14
 
       prepares notices of holds waiting for 2 weeks for the MAIN library, using
@@ -1683,7 +1689,7 @@ Frequency: nightly
           .. Is the "me."" really necessary? In the script, the example is
              --where 'lastseen IS NOT NULL' CCLR 2023-12-20
 
-          -  Spaces, if necessary, must be escaped by a backslash. 
+          -  Spaces, if necessary, must be escaped by a backslash.
 
           -  Quotes or double quotes must be escaped by a backslash.
 
@@ -2057,7 +2063,7 @@ to Koha, be located on the shelves of that branch, and which should be picked
 up and checked in.
 
 .. Note::
-  
+
    The email sent is based on the SR\_SLIP template. It can be customized in the
    :ref:`Notices and slips tool <notices-and-slips-label>`.
 
@@ -2215,92 +2221,92 @@ Frequency suggestion: nightly
       -  :code:`-h` or :code:`--help`
 
          -  Prints a brief help message and exits, ignoring all other options.
-      
+
       -  :code:`-v` or :code:`--verbose`
-       
+
          -  Verbose mode.
-      
+
       -  :code:`--confirm`
 
          -  Confirm flag: add this option after your other parameters. The script will only
             print a usage statement otherwise.
-      
+
       -  :code:`--cards`
 
          -  Followed by a number of days.
 
          -  To purge from the creator_batches table any patron card creator batches added before
             the number of days specified.
-      
+
       -  :code:`--del-exp-selfreg`
-         
-         -  To delete expired self-registration accounts (accounts that haven't been 
+
+         -  To delete expired self-registration accounts (accounts that haven't been
             upgraded from the 'temporary' category) from the borrowers table.
-       
-         -  The number of days for expiry is set in the 
-            :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system 
+
+         -  The number of days for expiry is set in the
+            :ref:`PatronSelfRegistrationExpireTemporaryAccountsDelay <PatronSelfRegistrationExpireTemporaryAccountsDelay-label>` system
             preference.
 
-         -  The temporary patron category is set in the 
+         -  The temporary patron category is set in the
             :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` system preference.
 
-      -  :code:`--del-unv-selfreg` 
+      -  :code:`--del-unv-selfreg`
 
          -  Followed by a number of days.
-         
-         -  To delete all unverified self-registrations in borrower_modifications 
+
+         -  To delete all unverified self-registrations in borrower_modifications
             older than the number of days specified.
 
       -  :code:`--deleted-catalog`
-       
+
          -  Followed by a number of days.
 
          -  To purge from tables deletedbiblio, deletedbiblio_metadata, deletedbiblioitems and
             deleteditems any bibliographic records deleted before the number of days specified.
 
       -  :code:`--deleted-patrons`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge from the deletedborrowers table any patrons deleted before the number of
             days specified.
 
       -  :code:`--edifact-messages`
 
          -  Followed by a number of days.
-         
+
          -  To purge from the edifact_messages table any EDIFACT messages older than the number of
             days specified. Messages with the status 'new' are exempt and will not be deleted.
 
          -  Defaults to 365 days if no number specified.
 
       -  :code:`--fees`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge entries in the accountlines table older than the number of days specified,
             where the amountoutstanding is 0 or NULL.
 
          -  For this parameter, the number of days specified must be greater than or equal to 1.
 
       -  :code:`import`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge from the import_batches, import_biblios, import_items, import_record_matches
             and import_records tables any entries older than the number of days specified.
-       
-         -  In import_batches, the batches that are the result of Z39.50 searches 
+
+         -  In import_batches, the batches that are the result of Z39.50 searches
             are removed with the :code:`--z3950` parameter (see further down).
-       
+
          -  Defaults to 60 days if no number specified.
 
       -  :code:`--jobs-days`
-       
+
          -  Followed by a number of days.
 
          -  To purge all completed background jobs older than the number of days specified.
-         
+
          -  Defaults to 1 day if no number specified.
 
       -  :code:`--jobs-type`
@@ -2309,33 +2315,33 @@ Frequency suggestion: nightly
 
          -  To specify what type(s) of background jobs will be purged according to
             :code:`--jobs-days`.
-         
+
          -  Using :code:`--jobs-type all` will purge all types.
 
          -  This parameter is repeatable.
 
          -  Defaults to the update_elastic_index type if omitted.
-      
+
       -  :code:`--labels`
 
          -  Followed by a number of days.
 
          -  To purge from the creator_batches table any item label batches added before
             the number of days specified.
-      
+
       -  :code:`--list-invites`
-       
+
          -  Followed by a number of days.
-         
-         -  To purge (unaccepted) list share invites from the virtualshelfshares table 
+
+         -  To purge (unaccepted) list share invites from the virtualshelfshares table
             older than the number of days specified.
-       
+
          -  Defaults to 14 days if no number specified.
 
       -  :code:`--logs`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge entries from the action\_logs table older than the number of days specified.
 
          -  Defaults to 180 days if no number specified.
@@ -2359,42 +2365,42 @@ Frequency suggestion: nightly
             for the module names.
 
       -  :code:`-m` or :code:`--mail`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge entries from the message_queue table that are older than the number of days
             specified.
-       
+
          -  Defaults to 30 days if no number specified.
 
       -  :code:`--merged`
-       
+
          -  To purge completed entries from the need_merge_authorities table.
 
       -  :code:`--messages`
 
          -  Followed by a number of days.
-         
+
          -  To purge from the messages table any entries older than the number of days
             specified.
-       
+
          -  Defaults to 365 days if no number specified.
 
       -  :code:`--oauth-tokens`
-       
+
          -  To delete expired OAuth2 tokens.
 
       -  :code:`--old-issues`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge from the old_issues table any checkouts of items returned before the number
             of days specified.
 
       -  :code:`--old-reserves`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge from the old_reserves table any holds older than the specified number of days.
 
       -  :code:`--pseudo-transactions`
@@ -2415,23 +2421,23 @@ Frequency suggestion: nightly
       -  :code:`--reports`
 
          -  Followed by a number of days.
-         
+
          -  To purge from the saved_reports table any data saved before the number of days specified.
             It concerns the data created by running :ref:`runreport.pl <cron-runreport-label>` with the
             :code:`--store-results` option.
-      
+
       -  :code:`--restrictions`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge from the borrower_debarments table any
             :ref:`patrons restrictions <patron-restrictions-label>` expired for longer than the
             specified number of days.
-       
+
          -  Defaults to 30 days if no days specified.
 
       -  :code:`--all-restrictions`
-      
+
          -  To purge all expired patrons restrictions from the borrower_debarments table.
 
       -  :code:`--return-claims`
@@ -2441,30 +2447,30 @@ Frequency suggestion: nightly
             :ref:`CleanUpDatabaseReturnClaims <cleanupdatabasereturnclaims-label>`.
 
       -  :code:`--searchhistory`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge entries from the search_history table older than the number of days specified.
-      
+
          -  Defaults to 30 days if no number specified.
 
       -  :code:`--sessions`
-       
+
          -  To purge the sessions table.
-       
-         -  If you use this while users are logged into Koha, they will have to 
+
+         -  If you use this while users are logged into Koha, they will have to
             login again.
 
       -  :code:`--sessdays`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge only sessions older than the specified number of days.
 
       -  :code:`--statistics`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge entries from the statistics tables that are older than the specified number of
             days.
 
@@ -2474,51 +2480,51 @@ Frequency suggestion: nightly
             consequences before using this parameter.
 
       -  :code:`--temp-uploads`
-       
-         -  To delete temporary uploads from the uploaded_files table older than the 
-            number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
+
+         -  To delete temporary uploads from the uploaded_files table older than the
+            number of days specified in the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>`
             system preference.
 
       -  :code:`--temp-uploads-days`
-       
+
          -  Followed by a number of days.
-         
+
          -  To override the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>`
             system preference value.
 
       -  :code:`--transfers`
-       
+
          -  Followed by a number of days.
 
          -  To purge from the branchtransfers table any transfers completed before the number
             of days specified .
 
       -  :code:`--unique-holidays`
-       
+
          -  Followed by a number of days.
-         
+
          -  To delete from the special_holidays table any unique holidays older than the number of
             days specified.
 
-      -  :code:`--uploads-missing` 
-       
+      -  :code:`--uploads-missing`
+
          -  Followed by a flag.
-         
+
          -  To delete upload records for missing files when the specified flag is true;
             and count them otherwise.
 
       -  :code:`--zebraqueue`
-       
+
          -  Followed by a number of days.
-         
+
          -  To purge completed zebraqueue entries older than the number of days specified.
-       
+
          -  Defaults to 30 days if no number specified.
 
       -  :code:`--z3950`
-       
+
          -  To purge records from import tables that are the result of Z39.50 searches.
-       
+
          -  If you are looking to purge all other import information, see the :code:`--import`
             parameter above.
 
@@ -2535,12 +2541,12 @@ Frequency suggestion: nightly
       -  delete OPAC sessions for users who last accessed the site over 7 days ago;
 
       -  keep the record of zebra reindexes to 30 days;
-   
+
       -  expire invitations to view a list shared over 14 days ago;
 
-      -  clear the temporary uploads according to the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>` 
+      -  clear the temporary uploads according to the :ref:`UploadPurgeTemporaryFilesDays <UploadPurgeTemporaryFilesDays-label>`
          system preference;
-   
+
       -  remove the record of notices sent to patrons when those notices were sent over 375 days ago;
 
       -  delete files uploaded for batch import after 375 days (though the bibliographic and item records
@@ -2771,23 +2777,23 @@ Frequency: it is recommended you set it up to run at a regular interval (e.g., e
    **PARAMETERS**
 
       -  :code:`--help or -h`
-      
+
          -  Prints a help message
-         
+
       -  :code:`--begin-date`
-      
+
          -  Set the start date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
-         
+
       -  :code:`--end-date`
-      
+
          -  Set the end date for the harvest in yyyy-mm-dd format (e.g.: '2023-08-21')
-         
+
       -  :code:`--dry-run`
-      
+
          -  Produces a run report, without actually doing anything permanent
-         
+
       -  :code:`--debug`
-      
+
          -  Prints additional debugging information during the run
 
    **USAGE EXAMPLE**
