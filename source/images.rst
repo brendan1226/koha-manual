@@ -1695,13 +1695,16 @@
         :alt: 'Add to bundle' pop-up, with a field to enter a barcode; above the field there is a message 'Failure: item xxxx belongs to another bundle'
 
 .. |bibrecbookingstab| image:: images/circ/bookings/bibrecbookingstab.png
-        :alt: Bookings view from the bibliographic record. A calendar for all bookable items is displayed above a list of bookings. Each booking has its own placeholder in the calendar, showing the name of the patron on the line for the corresponding item. The list of bookings is a table with the columns: Item, Patron, Pickup library, Start date, End date, Actions.
+        :alt: Bookings view from the bibliographic record. A calendar for all bookable items is displayed above a list of bookings. Each booking has its own placeholder in the calendar, showing the name of the patron on the line for the corresponding item. The list of bookings is a table with the columns: Status, Item, Patron, Pickup library, Start date, End date, Actions.
 
 .. |bookdropmode| image:: images/circ/bookdropmode.png
         :alt: The check in page of the circulation module. The field to scan the barcode is visible, as well as the checkin settings underneath: specify return date, remember return date for next check in, and book drop mode. The book drop mode box is checked, the barcode field is yellow and there is a message saying "Book drop mode. ( Effective checkin date is 01/16/2024 19:40 )".
 
 .. |bookingearlycollection| image:: images/circ/bookings/bookingearlycollection.png
         :alt: Check out warning on a yellow background. The message says: 'Please confirm checkout. Patron has this item booked for checkout on 01/13/2025. Allow early collection?' The options are: Remember for the session for this patron; Yes, check out (Y); No, don't check out (N).
+
+.. |bookingsincludecancelled| image:: images/circ/bookings/bookingsincludecancelled.png
+        :alt: A list of bookings, with columns for Status, Item, Patron, Pickup library, Start date, End date, Actions. One of the bookings has the status 'Cancelled: The item is missing'. Above the table are action buttons to filter it further: Include expired, Exclude cancelled, Include completed.
 
 .. |bookingstocollect| image:: images/circ/bookings/bookingstocollect.png
         :alt: A list of bookings, with columns for Pickup library, Title, Item, Callnumber, Patron and Booking dates. Above the table is the text: 'Items required for bookings between 10/03/2025 and 10/10/2025. Reported on 10/03/2025. The following items have not been collected for bookings.'

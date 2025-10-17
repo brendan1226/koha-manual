@@ -2065,6 +2065,8 @@ in the left-hand menu of the bibliographic record.
 
 |bibrecbookingstab|
 
+Use the buttons above the table to display expired, cancelled and completed bookings.
+
 .. _edit-booking-label:
 
 Edit a booking
@@ -2095,10 +2097,21 @@ Cancel a booking
 -  From the list of bookings, use the 'Cancel' button on the booking you want to
    alter.
 
-After confirmation, the cancelled booking will be hidden from both the calendar
-and the list of bookings.
-
 |cancelbookingmodal|
+
+On the 'Cancel booking' modal, you can optionally type a cancellation reason or
+select one from the dropdown menu.
+
+.. Note::
+
+   Values for the dropdown menu are managed in the
+   :ref:`BOOKING_CANCELLATION authorized value category <bookingcancellation-av-category-label>`.
+
+After confirmation, the cancelled booking will be hidden from both the calendar
+and the list of bookings. Use the 'Include cancelled' filter above the table to
+see those bookings in the list.
+
+|bookingsincludecancelled|
 
 .. _checkout-booked-items-label:
 
