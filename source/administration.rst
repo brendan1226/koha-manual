@@ -775,6 +775,18 @@ These values are used for acquisitions statistical purposes. You can use this
 as statistical categories when :ref:`creating a fund <add-a-fund-label>` in
 acquisitions.
 
+.. _bookingcancellation-av-category-label:
+
+BOOKING_CANCELLATION
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+.. Admonition:: Version
+
+   This authorized value category was first introduced in version 24.11 of Koha.
+
+These values are used when :ref:`canceling bookings <cancel-booking-label>`, as
+reasons why the booking has been canceled.
+
 .. _bornotes-av-category-label:
 
 BOR\_NOTES
