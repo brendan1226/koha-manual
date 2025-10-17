@@ -3186,8 +3186,8 @@ cancel or suspend holds.
 Bookings
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If the patron has bookings, the number of bookings will appear on this tab's
-title and the details will appear in the tab.
+If the patron has :ref:`bookings <bookings-label>`, the number of bookings will
+appear on this tab's title and the details will appear in the tab.
 
 |patronbookingsummary|
 
