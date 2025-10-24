@@ -586,6 +586,12 @@ To add a new notice or slip
 
    -  Acquisition: notice to be used in the :ref:`acquisitions module <acquisitions-label>`
 
+   -  Bookings: notice to be used in the :ref:`bookings process <bookings-label>`
+
+      .. Admonition:: Version
+
+         This type of notice was first introduced in version 24.11 of Koha.
+
    -  Catalog: notice to be used in the catalog
 
    -  Circulation: notice or slip to be used for circulation (such as overdue
@@ -1048,6 +1054,15 @@ Here are some of what those notices do:
       .. Note::
 
          If you don't want to send this notice, simply delete it.
+
+-  BOOKING\_CANCELLATION
+
+   -  This notice is sent to a patron when library staff
+      :ref:`cancel their booking <cancel-booking-label>`.
+   
+   .. Admonition:: Version
+
+      The BOOKING\_CANCELLATION notice was first introduced in version 24.11 of Koha.
 
 -  CART
 

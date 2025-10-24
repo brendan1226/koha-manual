@@ -169,6 +169,9 @@ Additional features for bookings
 -  When :ref:`cancelling a booking <cancel-booking-label>`, you can add a
    cancellation reason.
 
+-  When you cancel a booking, the patron is sent the BOOKING\_CANCELLATION notice.
+   The notice text can be edited in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _whats-new-24-11-noissuescharge-patron-category-label:
 
 Setting checkout blocking limits at the patron category level
@@ -234,25 +237,30 @@ option.
 New notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Important::
+
+   These notices are only included by default in new installations. If you have
+   upgraded from a previous version and need one of these notices, you will have
+   to manually :ref:`add a notice <adding-notices-and-slips-label>`.
+
 These new notices were added to Koha in version 24.11:
+
+-  BOOKING\_CANCELLATION: sent to a patron when their booking is cancelled.
+
+   -  If manually adding the notice after an upgrade, create it in the 'Bookings'
+      type and make sure to use the code BOOKING\_CANCELLATION.
 
 -  TRANSFER\_OWNERSHIP: sent to the new owner of a list, when a list is
    transferred.
 
-   .. Important::
+   -  If manually adding the notice after an upgrade, create it in the 'Lists'
+      type and make sure to use the code TRANSFER\_OWNERSHIP.
 
-      This notice is only included in new installations.
+.. Tip::
 
-   .. Tip::
-
-      If you have upgraded from a previous version and need this notice,
-      :ref:`add the new notice <adding-notices-and-slips-label>`, making sure
-      to select the 'Lists' module and making sure to use the code
-      TRANSFER\_OWNERSHIP.
-
-      If you want the default text, you can use the 'View default' button and
-      the 'Copy to template' button. This will copy the default text to your
-      notice.
+   If you are manually adding the notice and want to use the default text,
+   click the 'View default' then 'Copy to template' buttons. This will copy the
+   default text to your notice.
 
 .. _whats-new-24-11-new-permissions-label:
 

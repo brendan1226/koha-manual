@@ -777,7 +777,7 @@ acquisitions.
 
 .. _bookingcancellation-av-category-label:
 
-BOOKING_CANCELLATION
+BOOKING\_CANCELLATION
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 .. Admonition:: Version

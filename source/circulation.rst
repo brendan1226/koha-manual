@@ -2104,18 +2104,26 @@ select one from the dropdown menu.
 
 .. Admonition:: Version
 
-   This feature was first introduced in version 24.11 of Koha.
+   Cancellation reasons were first introduced in version 24.11 of Koha.
 
 .. Note::
 
    Values for the dropdown menu are managed in the
-   :ref:`BOOKING_CANCELLATION authorized value category <bookingcancellation-av-category-label>`.
+   :ref:`BOOKING\_CANCELLATION authorized value category <bookingcancellation-av-category-label>`.
 
 After confirmation, the cancelled booking will be hidden from both the calendar
 and the list of bookings. Use the 'Include cancelled' filter above the table to
 see those bookings in the list.
 
 |bookingsincludecancelled|
+
+Cancelling a booking triggers the BOOKING\_CANCELLATION notice. This notice is
+sent to the patron to inform them their booking has been cancelled. The notice
+can be edited in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. Admonition:: Version
+
+   The BOOKING\_CANCELLATION notice was first introduced in version 24.11 of Koha.
 
 .. _checkout-booked-items-label:
 
