@@ -1064,6 +1064,15 @@ Here are some of what those notices do:
 
       The BOOKING\_CANCELLATION notice was first introduced in version 24.11 of Koha.
 
+-  BOOKING\_CONFIRMATION
+
+   -  This notice is sent to a patron when library staff
+      :ref:`place a booking <place-booking-label>` on their behalf.
+   
+   .. Admonition:: Version
+
+      The BOOKING\_CONFIRMATION notice was first introduced in version 24.11 of Koha.
+
 -  BOOKING\_MODIFICATION
 
    -  This notice is sent to a patron when library staff

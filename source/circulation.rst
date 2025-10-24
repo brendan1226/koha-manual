@@ -2052,6 +2052,14 @@ To place a booking, click the 'Place booking' button. This opens the booking mod
 
          This feature was first introduced in version 24.11 of Koha.
 
+Placing a booking triggers the BOOKING\_CONFIRMATION notice. This notice is sent
+to the patron to inform them of their new booking's details. The notice can be
+edited in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. Admonition:: Version
+
+   The BOOKING\_CONFIRMATION notice was first introduced in version 24.11 of Koha.
+
 .. _view-bookings-label:
 
 Manage bookings
@@ -2090,6 +2098,10 @@ Amending a booking's pickup library, start date or end date triggers the
 BOOKING\_MODIFICATION notice. This notice is sent to the patron to inform
 them of the booking's updated details. The notice can be edited in the
 :ref:`Notices and slips tool <notices-and-slips-label>`.
+
+.. Admonition:: Version
+
+   The BOOKING\_MODIFICATION notice was first introduced in version 24.11 of Koha.
 
 .. _cancel-booking-label:
 
