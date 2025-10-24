@@ -1064,6 +1064,16 @@ Here are some of what those notices do:
 
       The BOOKING\_CANCELLATION notice was first introduced in version 24.11 of Koha.
 
+-  BOOKING\_MODIFICATION
+
+   -  This notice is sent to a patron when library staff
+      :ref:`update their booking <edit-booking-label>`'s pickup library, start
+      date or end date.
+   
+   .. Admonition:: Version
+
+      The BOOKING\_MODIFICATION notice was first introduced in version 24.11 of Koha.
+
 -  CART
 
    -  This notice is used when

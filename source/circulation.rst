@@ -2086,6 +2086,11 @@ bookings.
 
 |editbookingyellow|
 
+Amending a booking's pickup library, start date or end date triggers the
+BOOKING\_MODIFICATION notice. This notice is sent to the patron to inform
+them of the booking's updated details. The notice can be edited in the
+:ref:`Notices and slips tool <notices-and-slips-label>`.
+
 .. _cancel-booking-label:
 
 Cancel a booking

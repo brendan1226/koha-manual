@@ -166,6 +166,9 @@ Additional features for bookings
 -  Use the Circulation > :ref:`Bookings to collect <bookings-to-collect-label>`
    report to check upcoming bookings at your library.
 
+-  When you update a booking, the patron is sent the BOOKING\_MODIFICATION notice.
+   The notice text can be edited in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+
 -  When :ref:`cancelling a booking <cancel-booking-label>`, you can add a
    cancellation reason.
 
@@ -249,6 +252,11 @@ These new notices were added to Koha in version 24.11:
 
    -  If manually adding the notice after an upgrade, create it in the 'Bookings'
       type and make sure to use the code BOOKING\_CANCELLATION.
+
+-  BOOKING\_MODIFICATION: sent to a patron when their booking is updated.
+
+   -  If manually adding the notice after an upgrade, create it in the 'Bookings'
+      type and make sure to use the code BOOKING\_MODIFICATION.
 
 -  TRANSFER\_OWNERSHIP: sent to the new owner of a list, when a list is
    transferred.
