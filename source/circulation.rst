@@ -2102,6 +2102,10 @@ Cancel a booking
 On the 'Cancel booking' modal, you can optionally type a cancellation reason or
 select one from the dropdown menu.
 
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
 .. Note::
 
    Values for the dropdown menu are managed in the

@@ -166,6 +166,9 @@ Additional features for bookings
 -  Use the Circulation > :ref:`Bookings to collect <bookings-to-collect-label>`
    report to check upcoming bookings at your library.
 
+-  When :ref:`cancelling a booking <cancel-booking-label>`, you can add a
+   cancellation reason.
+
 .. _whats-new-24-11-noissuescharge-patron-category-label:
 
 Setting checkout blocking limits at the patron category level
