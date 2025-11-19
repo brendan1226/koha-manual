@@ -50,6 +50,18 @@ version 25.11.
 
 -  IntranetReportsHomeHTML
 
+.. _whats-new-25-11-new-system-preferences-label:
+
+New system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+ShowPatronFirstnameIfDifferentThanPreferredname
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The :ref:`ShowPatronFirstnameIfDifferentThanPreferredname <showpatronfirstnameifdifferentthanpreferredname-label>`
+system preference enables showing a patron's first name beside their 
+preferred name in patron serach results, if they are different.
+
 .. _whats-new-25-11-deprecated-system-preferences-label:
 
 Deprecated system preferences

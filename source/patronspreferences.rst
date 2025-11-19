@@ -533,6 +533,22 @@ Values:
 
 .. _statisticsfields-label:
 
+.. showpatronfirstnameifdifferentthanpreferredname-label:
+
+ShowPatronFirstnameIfDifferentThanPreferredname
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ a patron's firstname in search results if their preferred name is
+different.
+
+Default: Don't show
+
+Values:
+
+-  Don't show
+
+-  Show
+
 StatisticsFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
