@@ -531,9 +531,7 @@ Values:
 
 -  Allow only superlibrarians
 
-.. _statisticsfields-label:
-
-.. showpatronfirstnameifdifferentthanpreferredname-label:
+.. _showpatronfirstnameifdifferentthanpreferredname-label:
 
 ShowPatronFirstnameIfDifferentThanPreferredname
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -548,6 +546,8 @@ Values:
 -  Don't show
 
 -  Show
+
+.. _statisticsfields-label:
 
 StatisticsFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
