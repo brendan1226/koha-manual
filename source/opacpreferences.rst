@@ -3096,6 +3096,26 @@ Description:
    Users need to be logged into the OPAC to be able to see hidden items if they
    are part of the excepted categories.
 
+    .. _ OpacHiddenItemsHidesRecord-label:
+
+   OpacHiddenItemsHidesRecord
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+  Asks: \_\_\_ the bibliographic record when all its items are hidden by OpacHiddenItems.
+
+  Values:
+
+  -  Don't hide
+
+  -  Hide
+
+  Default: Don't hide
+
+  Description:  
+
+  -  This system preference controls hiding or displaying a bibliographic record if all linked
+  items are hidden by criteria defined in ref:`OpacHiddenItems <_opachiddenitems-label>`.
+
 .. _opacrenewalallowed-label:
 
 OpacRenewalAllowed
