@@ -5432,7 +5432,7 @@ There are three different context modules:
 
 borrower
   Allows for defining rules that will be applied if the currently logged
-  in user's borrower number matches the filter condition.
+  in user's borrowernumber matches the filter condition.
 
 categorycode
   Allows for defining rules that will be applied if the currently
@@ -5459,7 +5459,7 @@ a record is updated i Koha, a context is set an filter values populated with
 context dependent values.
 
 Examples of two different contexts are saving record in the staff client or the
-currently logged in user having a particular borrower number, for example "12".
+currently logged in user having a particular borrowernumber, for example "12".
 
 These two contexts are define as:
 
