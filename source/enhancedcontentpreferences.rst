@@ -49,9 +49,9 @@ Description:
    Bibliographic records, this option, when enabled, pulls all editions
    of the same title available in your collection regardless of material
    type. Items will appear under an 'Editions' tab on the detail page
-   for the title in question.. According to *Libraries Unlimited's
+   for the title in question. According to *Libraries Unlimited's
    Online Dictionary for Library and Information Science*
-   (http://lu.com/odlis/), FRBRizing the catalog involves collating MARC
+   (https://odlis.abc-clio.com/), FRBRizing the catalog involves collating MARC
    records of similar materials. FRBRization brings together entities
    (sets of Works, Expressions, or Manifestations), rather than just
    sets of Items. It can aid patrons in selecting related items,
