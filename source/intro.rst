@@ -29,8 +29,8 @@ the Koha documentation team as a merge request via gitlab or via the
 
 If you see an error or something missing, please file a bug report on
 `bugzilla <https://bugs.koha-community.org>`__ using the module
-'Documentation'. You can also send an email to the `koha-docs
-mailing list <http://lists.koha-community.org/cgi-bin/mailman/listinfo/koha-docs>`__.
+'Documentation'. You can also post a message in the Koha Community's 
+`Mattermost documentation channel <https://chat.koha-community.org/koha-community/channels/documentation>`_.
 
 The manual is organized by Koha module. At the start of most sections
 (and throughout) you will find 'Get there' tips. These lines tell you
