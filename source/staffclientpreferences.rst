@@ -139,10 +139,6 @@ Values:
       :ref:`XSLTDetailsDisplay <XSLTDetailsDisplay-label>` needs to have a value in it for this option to
       work.
 
-   .. Warning::
-  
-      This is only implemented for MARC21 and UNIMARC.
-
 -  Neither details or results page
 
 -  Results page only
