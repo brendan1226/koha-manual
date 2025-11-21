@@ -528,7 +528,7 @@ This example uses the string :code:`/cgi-bin/koha/members/boraccount.pl?borrower
 
   - :code:`CONCAT` - This SQL command combines separate queries and strings into a single column. Parentheses will enclose the next entries.
   - :code:`'<a href=\"/cgi-bin/koha/members/boraccount.pl?borrowernumber='` - The beginning of an HTML link tag and Koha URL that points to a specific borrower. The single quotation marks ensure the string is printed literally. You must escape the double quotation marks with a backslash to ensure Koha interprets it literally rather than as part of the SQL.
-  - :code:`borrowernumber` - The borrower number from the database. This is not enclosed by single quotation marks because we wish to query Koha.
+  - :code:`borrowernumber` - The borrowernumber from the database. This is not enclosed by single quotation marks because we wish to query Koha.
   - :code:`'\">'` - The end of an opening HTML tag for a link. Again wrapped in single quotation marks.
   - :code:`cardnumber` - The borrower's barcode number queried from Koha. This is what will be visible to the user and comprise the clickable link.
   - :code:`'</a>'` - A closing tag of an HTML link. Wrapped in single quotation marks.
