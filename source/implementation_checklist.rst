@@ -121,7 +121,7 @@ system, but there are a few that you might want to customize.
    -  :ref:`virtualshelves <virtualshelves-label>` : Decide if you want the
       staff and/or patrons to use lists in Koha
 
-   -  :ref:`AutoLocation <AutoLocation-label>` : Require staff to log in to the
+   -  :ref:`StaffLoginRestrictLibraryByIP <staffloginrestrictlibrarybyip-label>` : Require staff to log in to the
       staff client from a specific IP range
 
    -  :ref:`IndependentBranches <IndependentBranches-label>` : Prevent
