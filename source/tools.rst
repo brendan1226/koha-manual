@@ -3375,6 +3375,8 @@ Actions within the Koha system are tracked in log files. Your :ref:`Logs <logs-l
 preferences can be changed to prevent the logging of
 different actions. These logs can be viewed using the log viewer.
 
+Some actions are tracked by default, such as system preferences modifications, or search engine mappings updates.
+
 |logviewer|
 
 .. Note::
@@ -3385,6 +3387,19 @@ different actions. These logs can be viewed using the log viewer.
 
 Choosing different combinations of menu options will produce the log
 file for that query.
+
+The criteria: 
+
+-  Librarian: the borrowernumber of the staff member having done the action (or 0 if done by Koha)
+-  Modules: the module(s) for which one wish to see the logs (this may be useful to avoid some noise in the results)
+-  Actions: limit by the wished actions (for example update, creation).
+-  Object: depending on the module, it could be biblionumber, itemnumber, borrowernumber... 
+-  Info: description of the action. A word included in the description can be added if it is known (for example, a system preference name, or part of a system preference name)
+-  Interface: allow to limit for example to the actions done by the REST API of by SIP
+-  Display from / Display to: allow to see only the actions done up to, from, or between dates
+
+To see the possible values for the Actions related to a module, the kind of Object per module, and what is displayed as Info, check the table in `the wiki <https://wiki.koha-community.org/wiki/SQL_Reports_Library#action_logs>_.
+
 
 A query for all logs related to the Circulation module produces a result
 
