@@ -347,7 +347,7 @@ Description:
 CalculateFinesOnBackdate
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ calculate and update overdue charges when an item is returned with 
+Asks: \_\_\_ calculate and update overdue charges when an item is returned with
 a backdated return date.
 
 Default: Do
@@ -360,8 +360,8 @@ Values:
 
 Description:
 
--  This system preference is similar to :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` but is 
-   used when checkins are backdated either through the book drop mode or the 
+-  This system preference is similar to :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` but is
+   used when checkins are backdated either through the book drop mode or the
    specified return date (see :ref:`SpecifyReturnDate <SpecifyReturnDate-label>`).
 
 .. _calculatefinesonreturn-label:
@@ -397,7 +397,7 @@ Description:
 
 .. Warning::
 
-    The :ref:`finesMode <finesMode-label>` system preference must be set to 'Calculate and charge' 
+    The :ref:`finesMode <finesMode-label>` system preference must be set to 'Calculate and charge'
     in order for this system preference to have any effect.
 
 .. _hidepersonalpatrondetailoncirculation-label:
@@ -486,7 +486,7 @@ Values:
 
 Description:
 
--  This system preference controls whether or not holds are automatically filled 
+-  This system preference controls whether or not holds are automatically filled
    by items returned via SIP (sorter, auto check-in stations, etc.)
 
 .. _skipholdtraponnotforloanvalue-label:
@@ -498,7 +498,7 @@ Asks: Never trap items with 'not for loan' values of \_\_\_ to fill holds.
 
 Description:
 
--  This system preference is used to completely exclude items with 'not for loan' 
+-  This system preference is used to completely exclude items with 'not for loan'
    values from filling holds.
 
 -  Enter :ref:`NOT\_LOAN authorized values <notloan-av-category-label>`
@@ -535,7 +535,7 @@ Description:
 TransfersBlockCirc
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ staff from continuing to checkin items when a transfer is 
+Asks: \_\_\_ staff from continuing to checkin items when a transfer is
 triggered.
 
 Default: Block
@@ -561,7 +561,7 @@ Description:
 TrapHoldsOnOrder
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ items that are not for loan but holdable (notforloan < 0) to fill 
+Asks: \_\_\_ items that are not for loan but holdable (notforloan < 0) to fill
 holds.
 
 Default: Trap
@@ -572,7 +572,7 @@ Values:
 
 -  Trap
 
-Description: 
+Description:
 
 -  This system preference controls whether or not items that have a
    :ref:`NOT_LOAN authorized value <notloan-av-category-label>` smaller than 0
@@ -631,9 +631,9 @@ Description:
 
    -  Make sure each pair is on its own line
 
--  If using PROC or CART, use the 
-   :ref:`cart\_to\_shelf cron job <cron-in-processing/book-cart-label>` to 
-   return the items to their permanent location after a determined number of 
+-  If using PROC or CART, use the
+   :ref:`cart\_to\_shelf cron job <cron-in-processing/book-cart-label>` to
+   return the items to their permanent location after a determined number of
    hours.
 
 .. _updatenotforloanstatusoncheckin-label:
@@ -666,7 +666,7 @@ Description:
 
 -  The item type codes are from the :ref:`item types <item-types-label>`.
 
--  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be 
+-  For example, '-1: 0' will cause an item that was set to 'Ordered' to now be
    available for loan
 
 -  The :code:`_ALL_` code can be used in place of an item type code to apply to
@@ -859,7 +859,7 @@ AllowItemsOnHoldCheckoutSIP
 Asks: \_\_\_ checkouts of items reserved to someone else via SIP checkout
 messages. If allowed do not generate RESERVED warning. This allows self
 checkouts for those items. If using the holds queue items with pending holds
-will be marked as "unavailable" if this set to "Don't allow". 
+will be marked as "unavailable" if this set to "Don't allow".
 
 Values:
 
@@ -880,7 +880,7 @@ Description:
    your external self check machine to check out a book to themselves
    even if it's on hold for someone else.
 
--  If you would like Koha to prevent people from checking out books that are 
+-  If you would like Koha to prevent people from checking out books that are
    on hold for someone else set this preference to 'Don't allow'.
 
 .. _allowitemsonloancheckoutsip-label:
@@ -894,7 +894,7 @@ AllowItemsOnLoanCheckoutSIP
 
 Asks: \_\_\_ checkouts of items already checked out to someone else via SIP
 checkout messages. If allowed do not generate ISSUED_TO_ANOTHER warning. This
-allows self checkouts for those items. 
+allows self checkouts for those items.
 
 Values:
 
@@ -1268,9 +1268,9 @@ Description:
 ConsiderOnSiteCheckoutsAsNormalCheckouts
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ on-site checkouts as normal checkouts. If enabled, on-site 
-checkouts will count toward the checkout limit for regular checkouts. The 
-on-site limit will still apply for on-site checkouts. If disabled, both values 
+Asks: \_\_\_ on-site checkouts as normal checkouts. If enabled, on-site
+checkouts will count toward the checkout limit for regular checkouts. The
+on-site limit will still apply for on-site checkouts. If disabled, both values
 will be checked separately.
 
 Default: Consider
@@ -1283,10 +1283,10 @@ Values:
 
 Description:
 
--  This preference allows you to decide if checkouts that are considered 
+-  This preference allows you to decide if checkouts that are considered
    :ref:`on-site checkouts <onsitecheckouts-label>` are counted toward the total
-   checkouts a patron can have. You can also set your 
-   :ref:`circulation and fines rules <circulation-and-fines-rules-label>` to 
+   checkouts a patron can have. You can also set your
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>` to
    allow only a certain number of normal and on-site checkouts.
 
 .. _defaultlongoverduepatroncategories-label:
@@ -1744,7 +1744,7 @@ OverdueNoticeFrom
 
 Asks: Organize and send overdue notices using the \_\_\_.
 
-Default: command-line option 
+Default: command-line option
 
 Values:
 
@@ -1762,25 +1762,25 @@ Values:
 
 Description:
 
--  This system preference determines which library's information will be used 
-   in the overdue notices (if there is information in the 
-   :ref:`notice template<notices-and-slips-label>` such as 
-   \<\<branches.branchname\>\> or \<\<branches.branchphone\>\>, or, in the new 
-   syntax, \[\% branch.branchname \%\] or \[\% branch.branchphone \%\]) and 
+-  This system preference determines which library's information will be used
+   in the overdue notices (if there is information in the
+   :ref:`notice template<notices-and-slips-label>` such as
+   \<\<branches.branchname\>\> or \<\<branches.branchphone\>\>, or, in the new
+   syntax, \[\% branch.branchname \%\] or \[\% branch.branchphone \%\]) and
    which email address will be used to send the notices.
 
--  This system preference overrides the --frombranch parameter in the 
+-  This system preference overrides the --frombranch parameter in the
    :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>`.
 
--  When set to "command-line option", the library information will be that of 
-   the --frombranch parameter in the 
-   :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>` or the 
+-  When set to "command-line option", the library information will be that of
+   the --frombranch parameter in the
+   :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>` or the
    checkout library if the parameter is absent.
 
--  When set to "item home library", the library information will be that of the 
+-  When set to "item home library", the library information will be that of the
    overdue item's home library.
 
--  When set to "checkout library", the library information will be that of the 
+-  When set to "checkout library", the library information will be that of the
    library at which the overdue item was checked out.
 
 -  When set to "patron home library", the library information will be that of
@@ -1880,7 +1880,7 @@ Description:
 RenewAccruingItemInOpac
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: If a patron pays off all fines on an overdue item that is accruing fines 
+Asks: If a patron pays off all fines on an overdue item that is accruing fines
 in the OPAC via a payment plugin, \_\_\_ the item automatically.
 
 Default: Don't renew
@@ -1893,12 +1893,12 @@ Values:
 
 Description:
 
--  This system preference allows you to control whether or not overdue items 
+-  This system preference allows you to control whether or not overdue items
    are renewed if the patron pays the fine online.
 
      **Note**
 
-     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date', 
+     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date',
      renewed items may still be overdue even after renewal.
 
 .. _renewaccruingitemwhenpaid-label:
@@ -1906,7 +1906,7 @@ Description:
 RenewAccruingItemWhenPaid
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: If a patron pays off all fines on an overdue item that is accruing fines 
+Asks: If a patron pays off all fines on an overdue item that is accruing fines
 \_\_\_  the item automatically.
 
 Default: Don't renew
@@ -1919,12 +1919,12 @@ Values:
 
 Description:
 
--  This system preference allows you to control whether or not overdue items 
+-  This system preference allows you to control whether or not overdue items
    are renewed if the fine is paid in the staff interface.
 
      **Note**
 
-     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date', 
+     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date',
      renewed items may still be overdue even after renewal.
 
 .. _renewalperiodbase-label:
@@ -2076,8 +2076,8 @@ Description:
 UnseenRenewals
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ renewals to be recorded as "unseen" by the library, and count 
-against the patrons unseen renewals limit. 
+Asks: \_\_\_ renewals to be recorded as "unseen" by the library, and count
+against the patrons unseen renewals limit.
 
 Default: Don't allow
 
@@ -2089,11 +2089,11 @@ Values:
 
 Description:
 
--  This system preference enables the unseen renewals functionality. It allows 
-   staff to mark renewals as "unseen", i.e. the staff didn't actually see the 
+-  This system preference enables the unseen renewals functionality. It allows
+   staff to mark renewals as "unseen", i.e. the staff didn't actually see the
    item.
 
--  If you activate this preference, make sure to add a value in the 'Unseen 
+-  If you activate this preference, make sure to add a value in the 'Unseen
    renewals allowed (count)' column of the :ref:`circulation and fine rules <circulation-and-fines-rules-label>`.
 
 .. _updateitemlocationoncheckout-label:
@@ -2152,9 +2152,9 @@ Description:
 
    -  Make sure each pair is on its own line
 
--  If using PROC or CART, use the 
-   :ref:`cart\_to\_shelf cron job <cron-in-processing/book-cart-label>` to 
-   return the items to their permanent location after a determined number of 
+-  If using PROC or CART, use the
+   :ref:`cart\_to\_shelf cron job <cron-in-processing/book-cart-label>` to
+   return the items to their permanent location after a determined number of
    hours.
 
 .. _updatenotforloanstatusoncheckout-label:
@@ -2256,20 +2256,20 @@ Description:
 -  This preference controls how scheduled library closures affect the
    due date of a material.
 
--  The 'Use the calendar to skip all days the library is closed' setting allows 
-   for a scheduled closure not to count as a day in the loan period. 
+-  The 'Use the calendar to skip all days the library is closed' setting allows
+   for a scheduled closure not to count as a day in the loan period.
 
--  The 'Ignore the calendar' setting would not consider the scheduled closure 
+-  The 'Ignore the calendar' setting would not consider the scheduled closure
    at all
 
--  The 'Use the calendar to push the due date to the next open day' would only 
+-  The 'Use the calendar to push the due date to the next open day' would only
    affect the due date if the day the item is due would fall specifically on
    the day of closure.
 
--  The final option, 'Use the calendar to push the due date to the next open 
-   matching weekday for weekly loan periods, or the next open day otherwise' 
-   allows libraries to accommodate patrons who may only be able to visit the 
-   library on a certain day of the week, such as part-time students or patrons 
+-  The final option, 'Use the calendar to push the due date to the next open
+   matching weekday for weekly loan periods, or the next open day otherwise'
+   allows libraries to accommodate patrons who may only be able to visit the
+   library on a certain day of the week, such as part-time students or patrons
    who rely on public transport.
 
 Example:
@@ -2278,20 +2278,20 @@ Example:
    calendar. A book checked out by a patron has a due date of December
    25th according to the circulation and fine rules.
 
-   -  If this preference is set to 'Ignore the calendar' then the item will 
+   -  If this preference is set to 'Ignore the calendar' then the item will
       remain due on the 25th.
 
    -  If the preference is set to 'Use the calendar to push the due date to the
       next open day', then the due date will be December 26th.
 
    -  If the preference is set to 'Use the calendar to skip all days the library
-      is closed' then the due date will be pushed to the 27th of December to 
+      is closed' then the due date will be pushed to the 27th of December to
       accommodate for the two closed days.
 
-   -  If the preference is set to 'Use the calendar to push the due date to the 
-      next open matching weekday for weekly loan periods, or the next open day 
-      otherwise' the item would be due back on January 1st. If January 1st was 
-      also a closed day then the item would be due back on the next available 
+   -  If the preference is set to 'Use the calendar to push the due date to the
+      next open matching weekday for weekly loan periods, or the next open day
+      otherwise' the item would be due back on January 1st. If January 1st was
+      also a closed day then the item would be due back on the next available
       open day.
 
 The calendar is defined on a branch by branch basis. To learn more about
@@ -2404,18 +2404,18 @@ Values:
 Description:
 
 -  This preference will determine whether or not fines will be accrued
-   on days where the library is closed. Examples include holidays, library 
-   in-service days, etc. 
+   on days where the library is closed. Examples include holidays, library
+   in-service days, etc.
 
--  If set to 'Use the calendar', Koha will skip closed days when calculating 
+-  If set to 'Use the calendar', Koha will skip closed days when calculating
    the overdue fines.
 
--  If set to 'Ignore the calendar', fines will be calculated directly, with 
+-  If set to 'Ignore the calendar', fines will be calculated directly, with
    no consideration of closed days.
 
   **Important**
 
-  To make use of this setting your system administrator must first access 
+  To make use of this setting your system administrator must first access
   Koha's :ref:`calendar<calendar-label>` and mark closed days as 'holidays'
   ahead of time.
 
@@ -2464,14 +2464,14 @@ Values:
 
     **Important**
 
-    If this system preference is set to 'Calculate and charge', you must either 
-    add the :ref:`fines cron job <cron-fines-label>` to your crontab, or enable 
+    If this system preference is set to 'Calculate and charge', you must either
+    add the :ref:`fines cron job <cron-fines-label>` to your crontab, or enable
     :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>`
 
-    If the cronjobs/fines.pl cronjob is being run, accruing and final fines will 
-    be calculated when the cron runs and accruing fines will be finalized when 
-    an item is returned. If CalculateFinesOnReturn is enabled, final fines will 
-    be calculated when an item is returned.     
+    If the cronjobs/fines.pl cronjob is being run, accruing and final fines will
+    be calculated when the cron runs and accruing fines will be finalized when
+    an item is returned. If CalculateFinesOnReturn is enabled, final fines will
+    be calculated when an item is returned.
 
 .. _holdfeemode-label:
 
@@ -2513,7 +2513,7 @@ Description:
 
 .. Note::
 
-   Refunds for lost fees are controlled by the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>` 
+   Refunds for lost fees are controlled by the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`
    in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
 
 -  Enter a number to start using this system preference.
@@ -2530,8 +2530,8 @@ See also:
 NoRefundOnLostReturnedItemsAge
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Don't refund lost fees if a lost item is checked in more than \_\_\_ days 
-after it was marked lost. 
+Asks: Don't refund lost fees if a lost item is checked in more than \_\_\_ days
+after it was marked lost.
 
 Description:
 
@@ -2542,7 +2542,7 @@ Description:
 
 .. Note::
 
-   Refunds for lost fees are controlled by the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>` 
+   Refunds for lost fees are controlled by the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`
    in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
 
 -  Enter a number to start using this system preference.
@@ -2581,12 +2581,12 @@ Values:
 
 Description:
 
--  This refers to the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>` 
+-  This refers to the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`
    rule in the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
 
-**Note** 
+**Note**
 
-You can limit the number of days after which a lost item is not refunded using 
+You can limit the number of days after which a lost item is not refunded using
 the :ref:`NoRefundOnLostReturnedItemsAge <NoRefundOnLostReturnedItemsAge-label>` system preference.
 
 .. _suspensionscalendar-label:
@@ -2899,7 +2899,7 @@ Description:
    as lost directly from the :ref:`'Holds to pull' list <holds-to-pull-label>`
    if they can't find the item on the shelf.
 
--  The actual lost value that will be assigned to the item is defined in the 
+-  The actual lost value that will be assigned to the item is defined in the
    :ref:`UpdateItemWhenLostFromHoldList <UpdateItemWhenLostFromHoldList-label>`
    system preference.
 
@@ -3222,15 +3222,15 @@ Values:
 
 Description:
 
--  This system preference determines whether or not closed days in the 
-   :ref:`calendar<calendar-label>` are taken into account when calculating the 
-   time period for patrons to pick up their holds (see 
+-  This system preference determines whether or not closed days in the
+   :ref:`calendar<calendar-label>` are taken into account when calculating the
+   time period for patrons to pick up their holds (see
    :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`).
 
--  If set to 'Ignore the calendar', the pickup delay will be calculated 
+-  If set to 'Ignore the calendar', the pickup delay will be calculated
    directly.
 
--  If set to 'Use the calendar', holidays will be excluded from the pickup 
+-  If set to 'Use the calendar', holidays will be excluded from the pickup
    delay.
 
 .. _expirereservesmaxpickupdelay-label:
@@ -3373,7 +3373,7 @@ ExpireReservesOnHolidays
 
 Default: Allow
 
-Asks: If using :ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>`, \_\_\_ expired holds to be canceled on 
+Asks: If using :ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>`, \_\_\_ expired holds to be canceled on
 days the library is closed per the calendar.
 
 Values:
@@ -4091,7 +4091,7 @@ AutoSwitchPatron
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ the automatic redirection to another patron when a patron
-cardnumber is scanned instead of an item barcode.
+card number is scanned instead of an item barcode.
 
 Default: Don't enable
 
@@ -4108,7 +4108,7 @@ Description:
 
 .. Warning::
 
-   This should not be enabled if you have overlapping patron cardnumbers
+   This should not be enabled if you have overlapping patron card numbers
    and item barcodes.
 
 .. _circautoprintquickslip-label:
@@ -4150,7 +4150,7 @@ Description:
 CircConfirmItemParts
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ staff to confirm that all parts of an item are present at 
+Asks: \_\_\_ staff to confirm that all parts of an item are present at
 checkin/checkout.
 
 Default: Don't require
@@ -4164,18 +4164,18 @@ Values:
 Description:
 
 -  This system preference controls whether a message or an alert asking for
-   confirmation is shown when checking out or checking in an item with 
+   confirmation is shown when checking out or checking in an item with
    accompanying materials.
 
--  The message/alert will appear if the item has a value in the 
+-  The message/alert will appear if the item has a value in the
    "3 - Materials specified (bound volume or other part)" item field (952$3)
 
--  If the value is set to "Don't require", a simple message will appear at 
+-  If the value is set to "Don't require", a simple message will appear at
    checkin and checkout
 
    |CircConfirmItemParts-dontrequire|
 
--  If the value is set to "Require", there will be an alert asking staff to 
+-  If the value is set to "Require", there will be an alert asking staff to
    confirm that they checked that all parts are present
 
    At checkout
@@ -4338,7 +4338,7 @@ HoldsQueueParallelLoopsCount
 
 Asks: When building the holds queue, calculate hold matches using \_\_\_
 parallel loop(s). The more loops used, the faster it will calculate and the more
-computing resources it will use. 
+computing resources it will use.
 
 Default: 1
 
@@ -4346,7 +4346,7 @@ Description:
 
 -  This system preference gives you the ability to increase the number of
    parallel calculations or 'loops' used to build the :ref:`Holds queue <holds-queue-label>`.
-   
+
 -  The higher the number of parallel loops, the faster the holds queue will be
    built.
 
@@ -4355,7 +4355,7 @@ Description:
    should use the default 1 parallel loop.
 
 .. Warning::
-   
+
    Increasing the number of loops causes Koha to use more server resource when
    building the holds queue, which can slow your system down.
 
@@ -4466,7 +4466,7 @@ Asks : Show the \_\_\_ last returned items on the checkin screen.
 PatronAutoComplete
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ to guess the patron being entered while typing a patron search 
+Asks: \_\_\_ to guess the patron being entered while typing a patron search
 for circulation or patron search. Only returns the first 10 results at a time.
 
 Default: Try
@@ -4479,15 +4479,15 @@ Values:
 
 Description:
 
--  This system preference enables the auto-complete feature in the 
-   :ref:`patron search <patron-search-label>` in the Patrons and Circulation 
+-  This system preference enables the auto-complete feature in the
+   :ref:`patron search <patron-search-label>` in the Patrons and Circulation
    modules.
 
--  Setting it to "Try" would enable a staff member to begin typing a name or 
-   other value into the field and have a menu pop up with suggestions for 
-   completing it. Setting it to "Don't try" would disable this feature. 
+-  Setting it to "Try" would enable a staff member to begin typing a name or
+   other value into the field and have a menu pop up with suggestions for
+   completing it. Setting it to "Don't try" would disable this feature.
 
--  This preference can make staff members' jobs easier or it could potentially 
+-  This preference can make staff members' jobs easier or it could potentially
    slow down the page loading process.
 
    |image33|
@@ -4510,12 +4510,12 @@ Values:
 
 Description:
 
--  This system preference controls how you want the previous checkouts to appear 
+-  This system preference controls how you want the previous checkouts to appear
    in the patron's :ref:`checkout tab <checking-items-out-label>`.
 
 -  If you choose 'earliest to latest', the oldest checkout will be at the top.
 
--  If you choose 'latest to earliest', the most recent checkout will be at the 
+-  If you choose 'latest to earliest', the most recent checkout will be at the
    top.
 
 .. _recordlocaluseonreturn-label:
@@ -4631,12 +4631,12 @@ Values:
 
 Description:
 
--  This system preference controls how you want today's checkouts to appear 
+-  This system preference controls how you want today's checkouts to appear
    in the patron's :ref:`Checkout tab. <checking-items-out-label>`
 
 -  If you choose 'earliest to latest', the oldest checkout will be at the top.
 
--  If you choose 'latest to earliest', the most recent checkout will be at the 
+-  If you choose 'latest to earliest', the most recent checkout will be at the
    top.
 
 .. _updatetotalissuesoncirc-label:
@@ -4686,7 +4686,7 @@ Values:
 
 Description:
 
--  This preference enables the ability to manage various circulation desks 
+-  This preference enables the ability to manage various circulation desks
    within a single library.
 
 .. _waitingnotifyatcheckin-label:
@@ -5138,7 +5138,7 @@ Description:
    another restriction of 15 days, they will be restricted for 15 days.)
 
 -  If set to "Cumulate", the patron will be restricted for the sum of all the
-   restriction period. (For example, if a patron has a restriction of 10 days 
+   restriction period. (For example, if a patron has a restriction of 10 days
    and another restriction of 15 days, they will be restricted for 25 days.)
 
 .. _patronrestrictiontypes-label:
@@ -5146,7 +5146,7 @@ Description:
 PatronRestrictionTypes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the type of patron restriction to be specified when applying manually. 
+Asks: \_\_\_ the type of patron restriction to be specified when applying manually.
 
 Default: Don't allow
 
@@ -5169,7 +5169,7 @@ RestrictionBlockRenewing
 Default: Allow
 
 Asks: If patron is restricted, \_\_\_ renewing of items from the staff
-interface and via the 
+interface and via the
 :ref:`misc/cronjobs/automatic_renewals.pl <cron-automatic-renewal-label>`
 cronjob.
 
@@ -5180,8 +5180,8 @@ Values:
 
 Description:
 
-- This preference affects all forms of renewals made from the staff 
-  interface and the automatic renewals cron job. 
+- This preference affects all forms of renewals made from the staff
+  interface and the automatic renewals cron job.
 
 .. _recalls-preferences-label:
 
@@ -5497,7 +5497,7 @@ Mapping examples
 
    Before Koha version 23.11, each line can only have one 'item field' mapping. From 23.11, each line can use multiple item fields mappings.
 
-Having multiple item fields mappings allows for more refined sorting rules. For example, instead of only sorting by item type, a library may now sort by item type and collection code and not for loan status. 
+Having multiple item fields mappings allows for more refined sorting rules. For example, instead of only sorting by item type, a library may now sort by item type and collection code and not for loan status.
 
 There is no limit on the number of item field mappings that can be used in one line.
 
@@ -5523,25 +5523,25 @@ Centerville Library (branchcode 'CPL') has SIP equipment which sorts returned it
 Here is the content of their SIP2SortBinMapping system preference.
 
 .. code-block::
-      
+
    # Items to be transferred go to bin 4
 
    CPL:homebranch:ne:$holdingbranch:4
 
    # CPL toys, special stock and Floor 1 parent collection go to bin 3
-   
+
    CPL:itype:eq:TOY:3
-   
+
    CPL:notforloan:>=:1:3
-   
+
    CPL:location:eq:FLOOR1:ccode:eq:PARENT:3
-   
+
    # Other floor 1 CPL stock to bin 1
-   
+
    CPL:location:eq:FLOOR1:1
-   
+
    # Floor 2 CPL stock to bin 2
-   
+
    CPL:location:eq:FLOOR2:2
 
 Note that the mapping for bin 4 is at the top. This ensures that items to be transferred to other libraries are dealt with first; the next mappings will therefore only concern CPL items.

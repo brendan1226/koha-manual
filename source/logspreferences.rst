@@ -59,8 +59,8 @@ Description:
 -  This system preference allows you to view the search query used by Zebra or
    Elasticsearch, to help with troubleshooting.
 
--  Make sure to enable :ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-label>` and/or 
-   :ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>` otherwise this system preference will have no 
+-  Make sure to enable :ref:`DumpTemplateVarsIntranet <DumpTemplateVarsIntranet-label>` and/or
+   :ref:`DumpTemplateVarsOpac <DumpTemplateVarsOpac-label>` otherwise this system preference will have no
    effect.
 
 -  The dumped query will be in the page source under 'search_query'.
@@ -241,7 +241,7 @@ Values:
 
 Description:
 
--  This system preference controls whether or not Koha should log when a patron 
+-  This system preference controls whether or not Koha should log when a patron
    fails to successfully authenticate on the OPAC (or a staff member in the
    staff interface).
 
@@ -304,8 +304,8 @@ Values:
 
 Description:
 
--  This system preference controls whether or not Koha should log when a patron 
-   successfully authenticates on the OPAC (or a staff member in the staff 
+-  This system preference controls whether or not Koha should log when a patron
+   successfully authenticates on the OPAC (or a staff member in the staff
    interface)
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
@@ -385,7 +385,7 @@ Description:
 
 .. Note::
 
-   Enabling this system preference allows the tracking of cardnumber changes
+   Enabling this system preference allows the tracking of card number changes
    for patrons.
 
 .. _cataloguinglog-label:

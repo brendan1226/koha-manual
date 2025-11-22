@@ -157,6 +157,7 @@ Camins
 cancelled
 Cancelling
 canreservefromotherbranches
+card
 cardnumber
 cardnumbers
 casAuthentication
@@ -537,6 +538,8 @@ notifyMailsOp
 ns
 nt
 num
+number
+numbers
 numReturnedItemsToShow
 numSearchResults
 numSearchResultsDropdown

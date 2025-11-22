@@ -72,7 +72,7 @@
         :alt: Claim using notice drop down menu
 
 .. |closebasket| image:: /images/acquisitions/closebasket.png
-        :alt: Close basket confirmation message 
+        :alt: Close basket confirmation message
 
 .. |deletebasketconfirmation| image:: /images/acquisitions/deletebasketconfirmation.png
         :alt: Delete basket confirmation message with options to delete basket and orders or delete basket, orders and records
@@ -102,10 +102,10 @@
         :alt: When ordering from an existing record, the record part of the order form will be automatically filled in
 
 .. |filterorders| image:: /images/acquisitions/filterorders.png
-        :alt: At the top of the pending orders table, there are search fields 
+        :alt: At the top of the pending orders table, there are search fields
 
 .. |finalbasket| image:: /images/acquisitions/finalbasket.png
-        :alt: A basket with orders 
+        :alt: A basket with orders
 
 .. |fundbreakdown| image:: /images/acquisitions/fundbreakdown.png
         :alt: A table with all the ordered items in a fund
@@ -129,7 +129,7 @@
         :alt: Invoice search form, additional fields that are searchable are available in this search
 
 .. |itemfromstaged| image:: /images/acquisitions/itemfromstaged.png
-        :alt: Item form in the Item information tab 
+        :alt: Item form in the Item information tab
 
 .. |itemonorder| image:: /images/acquisitions/itemonorder.png
         :alt: New item form within the order form
@@ -146,7 +146,7 @@
 .. |mergeinvoices| image:: /images/acquisitions/mergeinvoices.png
         :alt: Merge invoices form
 
-.. |newbasketfromvendorpage| image:: /images/acquisitions/newbasketfromvendorpage.png 
+.. |newbasketfromvendorpage| image:: /images/acquisitions/newbasketfromvendorpage.png
         :alt: The 'Basket' option in the 'New' button on the vendor's page
 
 .. |newbasketfromvendorresults| image:: /images/acquisitions/newbasketfromvendorresults.png
@@ -158,7 +158,7 @@
 .. |newcontractform| image:: /images/acquisitions/newcontractform.png
         :alt: New contract form
 
-.. |newcontractfromvendorpage| image:: /images/acquisitions/newcontractfromvendorpage.png 
+.. |newcontractfromvendorpage| image:: /images/acquisitions/newcontractfromvendorpage.png
         :alt: The 'Contract' option in the 'New' button on the vendor's page
 
 .. |newcontractfromvendorresults| image:: /images/acquisitions/newcontractfromvendorresults.png
@@ -172,9 +172,9 @@
 
 .. |newvendor3| image:: /images/acquisitions/newvendor3.png
         :alt: Ordering information section of the new vendor form
-                                
+
 .. |newvendorbutton| image:: /images/acquisitions/newvendorbutton.png
-        :alt: New vendor button on the main page of the acquisitions module 
+        :alt: New vendor button on the main page of the acquisitions module
 
 .. |newvendor-interfaces| image:: /images/acquisitions/newvendor-interfaces.png
         :alt: Interfaces section of the new vendor form
@@ -204,7 +204,7 @@
         :alt: Z39.50 search form to order from an external source
 
 .. |orderfromz3950results| image:: /images/acquisitions/orderfromz3950results.png
-        :alt: Z39.50 search results 
+        :alt: Z39.50 search results
 
 .. |ordersearchadvanced| image:: /images/acquisitions/ordersearchadvanced.png
         :alt: The advanced order search form
@@ -219,16 +219,16 @@
         :alt: Search results for orders
 
 .. |ordersuggestlink| image:: /images/acquisitions/ordersuggestlink.png
-        :alt: Order in a basket with suggestion information 
+        :alt: Order in a basket with suggestion information
 
-.. |patronstonotify| image:: /images/acquisitions/patronstonotify.png 
+.. |patronstonotify| image:: /images/acquisitions/patronstonotify.png
         :alt: List of patrons to notify in order form
 
 .. |receive| image:: /images/acquisitions/receive.png
         :alt: Receive a new shipment form
 
 .. |receiveditems| image:: /images/acquisitions/receiveditems.png
-        :alt: Already received table in the receiving page 
+        :alt: Already received table in the receiving page
 
 .. |receiveitem| image:: /images/acquisitions/receiveitem.png
         :alt: Item receive page (the item is created at cataloging)
@@ -539,13 +539,13 @@
         :alt: Creating a circulation rule for a parent item type, the dropdown menu for item types is open, there are options for the various item types, DVD (All) and Blu-Ray are indented under DVD
 
 .. |patronadminlock| image:: /images/patrons/patronadminlock.png
-        :alt: Patron's brief information panel showing the patron's name, cardnumber, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been administratively locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
+        :alt: Patron's brief information panel showing the patron's name, card number, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been administratively locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
 
 .. |patroncatlist| image:: /images/admin/patroncirc/patroncatlist.png
         :alt: Patron categories table
 
 .. |patronlocked| image:: /images/patrons/patronlocked.png
-        :alt: Patron's brief information panel showing the patron's name, cardnumber, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
+        :alt: Patron's brief information panel showing the patron's name, card number, address, phone number, date of birth and age, email, category, home library, borrowernumber, date of last update and a message in red reading 'Account has been locked'. Under the patron's information are the patron account tabs: Check out, Details (currently selected), Accounting, Routing lists, Circulation history, Holds history, Modification log, Notices, Statistics, and Purchase suggestions.
 
 .. |patronpermissions| image:: /images/patrons/patronpermissions.png
         :alt: Form showing all patron permissions with none currently selected
@@ -883,7 +883,7 @@
 
 .. |Reference_NFL_Statuses-Available-for-reference| image:: /images/admin/globalprefs/Reference_NFL_Statuses-Available-for-reference.png
         :alt: When the not for loan status is in the Reference_NFL_Statuses list, it will appear as 'Available for reference' in the OPAC. The image shows a search result in the OPAC with one item 'Available for reference' (in green text)
-                                
+
 .. |Reference_NFL_Statuses-Not-available| image:: /images/admin/globalprefs/Reference_NFL_Statuses-Not-available.png
         :alt: When the not for loan status is NOT in the Reference_NFL_Statuses list, it will appear as 'Not available' in the OPAC. The image shows a search result in the OPAC with one item 'Not available' (in red text)
 
@@ -1024,7 +1024,7 @@
         :alt: Authority record cataloging form showing data imported from a Z39.50/SRU search
 
 .. |authoritysettings| image:: /images/cataloging/authoritysettings.png
-        :alt: 'Settings' dropdown menu for setting the authority record type during creation of an authority record 
+        :alt: 'Settings' dropdown menu for setting the authority record type during creation of an authority record
 
 .. |authrelationships| image:: /images/cataloging/authrelationships.png
         :alt: Dropdown menu for relationship information between authority records showing different relationship types
@@ -1102,7 +1102,7 @@
         :alt: Form to export bibliographic records
 
 .. |bibliographicrecorddetails| image:: /images/cataloging/bibliographicrecorddetails.png
-        :alt: Bibliographic record details page with the 'Normal' display tab selected showing some details of the record 'Ruby cookbook' 
+        :alt: Bibliographic record details page with the 'Normal' display tab selected showing some details of the record 'Ruby cookbook'
 
 .. |catalogconcerns| image:: /images/cataloging/catalogconcerns.png
         :alt: Catalog concerns report, showing the date, reporter's name, details, title of the concerned bibliographic record, and status, with a 'Details' button
@@ -1247,7 +1247,7 @@
 
 .. |itemcoverimagedisplay| image:: /images/cataloging/itemcoverimagedisplay.png
         :alt: Display of a cover image for an item
-                                
+
 .. |itemcoverimagedelete| image:: /images/cataloging/itemcoverimagedelete.png
         :alt: Deleting a cover image for an item
 
@@ -1354,7 +1354,7 @@
         :alt: List of currently available MARC modification templates
 
 .. |matchfound| image:: /images/cataloging/marcimport/matchfound.png
-        :alt: The matching record is linked under match details and a comparison of the two records is available under diff 
+        :alt: The matching record is linked under match details and a comparison of the two records is available under diff
 
 .. |matchrule| image:: /images/cataloging/marcimport/matchrule.png
         :alt: Dropdown list of available matching rules
@@ -1389,25 +1389,25 @@
 .. |multiplematches| image:: /images/cataloging/marcimport/multiplematches.png
         :alt: A staged record with two matches, each has it's radio button and it's diff view link
 
-.. |MergeAutsDiffFrameworksScreenshot1| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot1.png 
+.. |MergeAutsDiffFrameworksScreenshot1| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot1.png
         :alt: Screenshot of authority search results for Ahab, Captain, the top one a Topical Term and the bottom one a Personal Name
-                                
-.. |MergeAutsDiffFrameworksScreenshot2| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot2.png 
+
+.. |MergeAutsDiffFrameworksScreenshot2| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot2.png
         :alt: Same screenshot showing the opened Edit menu with Merge selected
 
-.. |MergeAutsDiffFrameworksScreenshot3| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot3.png 
+.. |MergeAutsDiffFrameworksScreenshot3| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot3.png
         :alt: Screenshot showing the authorized term and its authority record number, and Cancel Merge option at top of search results
 
-.. |MergeAutsDiffFrameworksScreenshot4| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot4.png 
+.. |MergeAutsDiffFrameworksScreenshot4| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot4.png
         :alt: Screenshot showing the top record selected as Primary with the Using Framework menu opened and Personal Name selected
 
-.. |MergeAutsDiffFrameworksScreenshot5| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot5.png 
+.. |MergeAutsDiffFrameworksScreenshot5| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot5.png
         :alt: Screenshot of the Merging Records window showing the Source Records and Destination Records in MARC
 
-.. |MergeAutsDiffFrameworksScreenshot6| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot6.png 
+.. |MergeAutsDiffFrameworksScreenshot6| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot6.png
         :alt: Screenshot showing the new Primary Record
 
-.. |MergeAutsDiffFrameworksScreenshot7| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot7.png 
+.. |MergeAutsDiffFrameworksScreenshot7| image:: /images/cataloging/MergeAutsDiffFrameworksScreenshot7.png
         :alt: Screenshot of one bibliographic record's linked subject heading for Ahab, Captain, now updated from a 650 Topic field to a 600 Personal Name field
 
 .. |missingmandatoryimportantfields| image:: /images/cataloging/missingmandatoryimportantfields.png
@@ -1417,7 +1417,7 @@
         :alt: Empty authority cataloging form for adding a chronological authority record showing MARC21 fields 000$ to 008$
 
 .. |newauthtypes| image:: /images/cataloging/newauthtypes.png
-        :alt: Dropdown menu for new authority record creation showing different authority types 
+        :alt: Dropdown menu for new authority record creation showing different authority types
 
 .. |newbarcoderange| image:: /images/cataloging/labelcreator/newbarcoderange.png
         :alt: 'New' menu in the label creator page is opened and the mouse cursor is on the 'Barcode range' option
@@ -1510,7 +1510,7 @@
         :alt: Table with existing automatic item modification by age rules
 
 .. |saveitemtemplate| image:: /images/cataloging/saveitemtemplate.png
-        :alt: Save item template form 
+        :alt: Save item template form
 
 .. |saveprofile| image:: /images/cataloging/marcimport/saveprofile.png
         :alt: Save profile section of the record staging tool
@@ -1564,7 +1564,7 @@
         :alt: New stage form
 
 .. |sr_summary| image:: /images/cataloging/stockrotation/sr_summary.png
-        :alt: Stock rotation page. Below the 'New rota' button, a table shows existing rotas. For each rota is displayed the rota name, whether it is cyclical, whether it is active, a description, the number of items in it. There are also action buttons to edit, manage, activate / deactivate or delete each rota. 
+        :alt: Stock rotation page. Below the 'New rota' button, a table shows existing rotas. For each rota is displayed the rota name, whether it is cyclical, whether it is active, a description, the number of items in it. There are also action buttons to edit, manage, activate / deactivate or delete each rota.
 
 .. |stagediff| image:: /images/cataloging/marcimport/stagediff.png
         :alt: A comparison of matching records
@@ -1755,7 +1755,7 @@
         :alt: Checkouts tab in a patron file in the staff interface, the checked out bundle appears as a normal checkout
 
 .. |checkedoutbundle-record| image:: /images/circ/bundles/checkedoutbundle-record.png
-        :alt: Holdings tab in a detailed record in the staff interface, the item is marked as checked out, with the name of the patron, their cardnumber and the due date
+        :alt: Holdings tab in a detailed record in the staff interface, the item is marked as checked out, with the name of the patron, their card number and the due date
 
 .. |checkedin| image:: /images/circ/checkedin.png
         :alt: The check in page of the circulation module. At the top is a field to scan a barcode, and at the bottom is a table showing the checked in items.
@@ -1815,7 +1815,7 @@
         :alt: The search bar at the top of the circulation module main page; the selected tab is Check out
 
 .. |claimedreturned| image:: /images/circ/bundles/claimedreturned.png
-        :alt: Warning message 'This item has been claimed as returned by' followed by the name and cardnumber of the patron and a button 'Resolve'
+        :alt: Warning message 'This item has been claimed as returned by' followed by the name and card number of the patron and a button 'Resolve'
 
 .. |claimreturnedmodal| image:: /images/circ/claimreturnedmodal.png
         :alt: Claim returned pop-up modal asking to add notes and whether or not to charge lost fees
@@ -2586,7 +2586,7 @@
         :alt: 'Sending your list' form
 
 .. |emailmustbeunique| image:: /images/opac/emailmustbeunique.png
-        :alt: Error message at the top of the self-registration page: "The following fields contain invalid information: This email address already exists in our database. Please correct and resubmit." 
+        :alt: Error message at the top of the self-registration page: "The following fields contain invalid information: This email address already exists in our database. Please correct and resubmit."
 
 .. |emojipicker| image:: /images/opac/emojipicker.png
         :alt: The smiling face emoji in the input box is activated and a list of emojis is open underneath
@@ -2661,7 +2661,7 @@
         :alt: Detailed record in the OPAC
 
 .. |OPACFineNoRenewals| image:: /images/opac/OPACFineNoRenewals.png
-        :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00. 
+        :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00.
 
 .. |OpacHoldNotes| image:: /images/opac/OpacHoldNotes.png
         :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labelled 'Hold notes'
@@ -2685,13 +2685,13 @@
         :alt: Top of the your summary page, under the title of the page, it is written Welcome Mary Burton, Click here if you're not Mary Burton and below that is a text that says This is OpacMySummaryNote.
 
 .. |opacplacehold| image:: /images/opac/opacplacehold.png
-        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and cardnumber, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to show more options and a button 'Confirm hold'
+        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and card number, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to show more options and a button 'Confirm hold'
 
 .. |opacplaceholdmore| image:: /images/opac/opacplaceholdmore.png
-        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and cardnumber, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to hide options, a date field 'Hold not needed after', an option to place the hold on the next available item or a specific item and a button 'Confirm hold'
+        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and card number, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to hide options, a date field 'Hold not needed after', an option to place the hold on the next available item or a specific item and a button 'Confirm hold'
 
 .. |opacplaceholdspecific| image:: /images/opac/opacplaceholdspecific.png
-        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and cardnumber, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to hide options, a date field 'Hold not needed after', an option to place the hold on the next available item or a specific item, the specific item option is selected, and it is followed by a table of the record's items with the following columns: Copy number which contains the copy number as well as the selection box, Item type, Barcode, Home library, Last location, Collection, Call number, Notes and Information. At the botton of the page is a 'Confirm hold' button.
+        :alt: Place hold confirmation screen on the OPAC. Shows the patron's name and card number, the title and author of the item to be placed on hold, a dropdown menu to choose the pickup location, a link to hide options, a date field 'Hold not needed after', an option to place the hold on the next available item or a specific item, the specific item option is selected, and it is followed by a table of the record's items with the following columns: Copy number which contains the copy number as well as the selection box, Item type, Barcode, Home library, Last location, Collection, Call number, Notes and Information. At the botton of the page is a 'Confirm hold' button.
 
 .. |opacrecorddetails| image:: /images/opac/opacrecorddetails.png
         :alt: Bibliographic record details page in the OPAC
@@ -2839,7 +2839,7 @@
 
 .. |yourlists| image:: /images/opac/yourlists.png
         :alt: List of private lists in a patron's account on the OPAC
-                                
+
 .. |yoursummary| image:: /images/opac/yoursummary.png
         :alt: View of the account summary on the OPAC
 
@@ -3185,26 +3185,26 @@
 
 .. |pointofsale| image:: /images/pointofsale/pointofsale.png
         :alt: Point of sale page, on the left is a list of items for purchase, on the right is a list of items in this transaction, followed by a payment form
-        
+
 .. PRESERVATION
 
 .. |addlastitemstotrain| image:: /images/preservation/addlastitemstotrain.png
-        :alt: pop-up window to add the last added items to the waiting list into a train  
+        :alt: pop-up window to add the last added items to the waiting list into a train
 
 .. |addpreservationitem| image:: /images/preservation/addpreservationitem.png
-        :alt: preservation item form where attributes can be attached  
+        :alt: preservation item form where attributes can be attached
 
 .. |addtowaitinglist| image:: /images/preservation/addtowaitinglist.png
         :alt: pop-up window to add items into the preservation module
-        
+
 .. |addpreservationitemmultivalued| image:: /images/preservation/addpreservationitemmultivalued.png
         :alt: item form showing multivalued attributes
 
 .. |eclectictrain| image:: /images/preservation/eclectictrain.png
-        :alt: An exemple of a preservation train containing items with diverse processings 
+        :alt: An exemple of a preservation train containing items with diverse processings
 
 .. |newprocessing| image:: /images/preservation/newprocessing.png
-        :alt: A form where you can set the processings used by the preservation module 
+        :alt: A form where you can set the processings used by the preservation module
 
 .. |mypreservationtrain| image:: /images/preservation/mypreservationtrain.png
         :alt: The inside of a preservation train
@@ -3213,7 +3213,7 @@
         :alt: Page to create and add a new preservation train to the preservation module
 
 .. |preservationsettings| image:: /images/preservation/preservationsettings.png
-        :alt: Settings of the preservation module, on the top are drop-down menus to the NOT_LOAN status, followed by the list of processings 
+        :alt: Settings of the preservation module, on the top are drop-down menus to the NOT_LOAN status, followed by the list of processings
 
 .. |receivedtrain| image:: /images/preservation/receivedtrain.png
         :alt: The inside of a train after it has been received from the bookbinding provider. Notice the actions on the right of the items
@@ -3222,7 +3222,7 @@
         :alt: The trains page, where all the preservation trains are listed and archived
 
 .. |waitinglist| image:: /images/preservation/waitinglist.png
-        :alt: The waiting list, the entrance hall of items into the preservation module, before being inserted into trains 
+        :alt: The waiting list, the entrance hall of items into the preservation module, before being inserted into trains
 
 .. REPORTS
 
@@ -3231,7 +3231,7 @@
 
 .. |autolinking| image:: /images/reports/autolinking.png
 	:alt: Options for which page to visit appear in a pop-up menu when clicking on an automatically generated link.
-	      
+
 .. |averloanform| image:: /images/reports/averloanform.png
         :alt: Wizard to generate report for average loan time, with options to select the report parameters (checkout date, patron category, item type...)
 
@@ -3254,7 +3254,7 @@
         :alt: Creating a guided report - define the cache expiry time
 
 .. |guidedreportstep2| image:: /images/reports/guided-report-step2.png
-        :alt: Second step of creating a guided report - choosing type 
+        :alt: Second step of creating a guided report - choosing type
 
 .. |guidedreportstep3| image:: /images/reports/guided-report-step3.png
         :alt: Third step of creating a guided report - select columns for display
@@ -3332,7 +3332,7 @@
         :alt: When running the report, the user is asked to choose a library from a drop-down menu and enter a barcode in an input text field
 
 .. |runtimeparameterex3| image:: /images/reports/runtimeparameterex3.png
-        :alt: When running the report, the user is asked to choose a bibliographic framework from a drop-down menu 
+        :alt: When running the report, the user is asked to choose a bibliographic framework from a drop-down menu
 
 .. |runtimeparameterex4| image:: /images/reports/runtimeparameterex4.png
         :alt: When running the report, the user is asked to pick a date in the calendar (date picker)
@@ -3363,7 +3363,7 @@
 
 .. |updatesavedreport| image:: /images/reports/updatesavedreport.png
         :alt: The edit report form with the 'update' button and 'save and run sql' button
-        
+
 .. SEARCHING
 
 .. |advancedsearch-date| image:: /images/searching/advancedsearch-date.png
@@ -3495,7 +3495,7 @@
         :alt: Click on New and choose New subscription in a bibliographic record
 
 .. |noclaimnotice| image:: /images/serials/noclaimnotice.png
-        :alt: Warning No claims notice defined. Please define one. 
+        :alt: Warning No claims notice defined. Please define one.
 
 .. |numberonly| image:: /images/serials/numberonly.png
         :alt: Table to enter the starting numbers for the numbering pattern
@@ -3607,7 +3607,7 @@
         :alt: Drop-down menu of display locations for additional content
 
 .. |addmultiplepatrons| image:: /images/tools/patronlists/addmultiplepatrons.png
-        :alt: Form to add multiple patrons to a patron list. There is a link 'Search for patrons', then a choice 'Choose the type of IDs to enter' with radio buttons for either Cardnumbers or Borrowernumbers, and finally a box to add the list of IDs (one ID per line). At the bottom of the form, there is a Submit button.
+        :alt: Form to add multiple patrons to a patron list. There is a link 'Search for patrons', then a choice 'Choose the type of IDs to enter' with radio buttons for either Card numbers or Borrowernumbers, and finally a box to add the list of IDs (one ID per line). At the bottom of the form, there is a Submit button.
 
 .. |addnews| image:: /images/tools/additionalcontent/addnews.png
         :alt: New news entry form
@@ -3660,16 +3660,16 @@
 .. |deletepatronlist| image:: /images/tools/patronlists/deletepatronlist.png
         :alt: View of the list of patron lists, the Actions button to the right of a list is pressed and the mouse cursor is on the Delete list option
 
-.. |deletequote| image:: /images/tools/qotd/deletequote.png 
+.. |deletequote| image:: /images/tools/qotd/deletequote.png
         :alt: Quote deletion confirmation modal
 
-.. |editimportquote| image:: /images/tools/qotd/editimportquote.png         
+.. |editimportquote| image:: /images/tools/qotd/editimportquote.png
         :alt: Clicking in the table on the source or the text of a quote will open a editable field
 
 .. |newsdisplaylocations| image:: /images/tools/additionalcontent/newsdisplaylocations.png
         :alt: Drop-down menu of display locations for news
 
-.. |importedsummary| image:: /images/tools/qotd/importedsummary.png 
+.. |importedsummary| image:: /images/tools/qotd/importedsummary.png
         :alt: A list of imported quotes in a table
 
 .. |importquotes| image:: /images/tools/qotd/importquotes.png
@@ -3691,7 +3691,7 @@
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Layouts" option
 
 .. |newcardprinterprofile| image:: /images/tools/patroncards/newcardprinterprofile.png
-        :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Printer profile" option  
+        :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Printer profile" option
 
 .. |newcardtemplate| image:: /images/tools/patroncards/newcardtemplate.png
         :alt: "New" button in the patron card creator is open, the mouse cursor is on the "Card template" option
@@ -3732,7 +3732,7 @@
 .. |newprint| image:: /images/tools/notices/newprint.png
         :alt: Form to create a new notice, the Print section is expanded
 
-.. |newquote| image:: /images/tools/qotd/newquote.png 
+.. |newquote| image:: /images/tools/qotd/newquote.png
         :alt: New quote form
 
 .. |newsms| image:: /images/tools/notices/newsms.png
@@ -4335,8 +4335,8 @@
 .. |image1498| image:: /images/opac/bibdetail/subscriptiontab.png
 .. |image1499| image:: /images/reports/ordersbyfund.png
 .. |image1500| image:: /images/reports/ordersbyfundresult.png
-        :alt: Example of a report result of Orders by fund                            
-.. |image1512| image:: /images/admin/patroncirc/parentchilditemtyperule.png                        
+        :alt: Example of a report result of Orders by fund
+.. |image1512| image:: /images/admin/patroncirc/parentchilditemtyperule.png
         :alt: Circulation rules table with a rule for DVDs for which the maximum is 5 checkouts and a rule for Blu-ray (child of DVD) for which the maximum is 2 checkouts
 .. |image1515| image:: /images/cash-management/cashup_summary.png
         :alt: A cashup summary view modal

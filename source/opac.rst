@@ -18,8 +18,8 @@ perform a more detailed search.
 
 If Elasticsearch is used and the :ref:`OpacBrowseSearch system preference <opacbrowsesearch-label>` is enabled, you will also see the :ref:`Browse search <browse-search-label>` option.
 
-.. Note:: 
-   
+.. Note::
+
    For more on searching check the :ref:`Searching<searching-label>` chapter in
    this manual.
 
@@ -35,26 +35,26 @@ will appear above the results.
 
 By default, the search results are sorted based on the
 :ref:`OPACdefaultSortField and OPACdefaultSortOrder <opacdefaultsortfield-and-opacdefaultsortorder-label>`
-system preference values. To change the sort order of these results, you can 
+system preference values. To change the sort order of these results, you can
 choose another sorting method from the drop-down menu on the right.
 
 |sortingresults|
 
-Under each title in the results list, there will be a series of values from the 
-record's leader (field 000). 
+Under each title in the results list, there will be a series of values from the
+record's leader (field 000).
 
 |opacsearchresultsingle|
 
-.. Note:: 
-  
-   These values have nothing to do with the item types or collection codes you 
-   have applied to your records or items. This data is all pulled from the 
+.. Note::
+
+   These values have nothing to do with the item types or collection codes you
+   have applied to your records or items. This data is all pulled from the
    record's control fields.
-   
+
    This can be turned on or off with the
    :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>` system preference.
 
-Below each title, there will be the availability for the items attached to the 
+Below each title, there will be the availability for the items attached to the
 record.
 
 .. Note::
@@ -182,8 +182,8 @@ In the tabs below the details you will find your holdings data
 
      **Note**
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
+     -  You can customize the columns of this table in the
+        :ref:`'Table settings'<column-settings-label>` section of the
         Administration module (table id: holdingst).
 
 Any notes (5xx fields) that have been cataloged will appear under 'Title
@@ -191,8 +191,8 @@ notes'
 
 |image956|
 
-If the bibliographic record is linked to a subscription in the 
-:ref:`Serials module<serials-label>`, there will be a 'Subscriptions' tab 
+If the bibliographic record is linked to a subscription in the
+:ref:`Serials module<serials-label>`, there will be a 'Subscriptions' tab
 with the subscription and issues information.
 
 |subscriptiontab|
@@ -238,7 +238,7 @@ search results on the detail page
 |image960|
 
 Below the search buttons you'll find the links to place a hold, print
-the record, save the record to your lists, add it to your cart or send to a 
+the record, save the record to your lists, add it to your cart or send to a
 device (using a QR code).
 
 Another option that will appear on this right hand side bar, if a library is
@@ -431,7 +431,7 @@ and populate the form that appears.
    A public list will be visible to all OPAC users.
 
    .. Note::
-     
+
       This field will only appear if the
       :ref:`OpacAllowPublicListCreation <opacallowpubliclistcreation-label>`
       system preference is set to 'Allow'. Otherwise all lists created by
@@ -439,19 +439,19 @@ and populate the form that appears.
 
 -  Allow changes to content from: the patron can choose who will be able to add
    or remove titles from the list.
-   
+
    -  Nobody: nobody, including the patron themselves will be able to add or
       remove titles.
 
    -  Owner only: only the patron who created the list will be able to add or
       remove titles. If the list is public or shared, the OPAC users or sharers
       will not be able to change the list contents.
-      
+
    -  Anyone seeing this list: everyone who has access to the list will be able
       to add or remove titles. If the list is public, this means everyone. If the
       list is private, only the owner will have the ability to change the contents.
       And if the list is shared, the owner and sharers will have this ability.
-      
+
    -  Staff only: this option will only appear to staff members, to make the
       list editable by all staff members.
 
@@ -1104,7 +1104,7 @@ You can add additional instructions on this page by creating an
 
 To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
 
-Patrons registered in this way will not have a cardnumber until assigned
+Patrons registered in this way will not have a card number until assigned
 one by the library, but will have access to all OPAC functionality
 immediately. For this reason it is recommended that you:
 
@@ -1119,12 +1119,12 @@ immediately. For this reason it is recommended that you:
    couple holds, but no check outs)
 
 That way patrons will either have to come in to the library to verify
-their identity before given a cardnumber and the ability to check items
+their identity before given a card number and the ability to check items
 out or the library will have to come up with internal policy on
-generating cardnumbers before providing them to self-registered patrons.
+generating card numbers before providing them to self-registered patrons.
 Once this is done the library can change the category to one that is
 more appropriate (be it an adult, resident, non resident, student, etc)
-and add a cardnumber/barcode.
+and add a card number/barcode.
 
 .. _your-account-label:
 
@@ -1134,11 +1134,11 @@ Your account
 If the :ref:`opacuserlogin <opacuserlogin-label>` system preference is set to 'Allow', patrons can
 log in and access their account.
 
-Once logged in patrons are brought to their 
-:ref:`account summary <your-summary-label>`. 
+Once logged in patrons are brought to their
+:ref:`account summary <your-summary-label>`.
 
-If patrons access the home page while logged in, and :ref:`OPACUserSummary <OPACUserSummary-label>` is 
-set to 'Show', they will see a small summary of their account instead of the 
+If patrons access the home page while logged in, and :ref:`OPACUserSummary <OPACUserSummary-label>` is
+set to 'Show', they will see a small summary of their account instead of the
 login fields.
 
 |OPACUserSummary|
@@ -1149,7 +1149,7 @@ savings the patron made by using the library rather than purchasing the items.
 
 |OPACShowSavings-summarybox|
 
-From any page on the OPAC, clicking on their name at the top right of the page 
+From any page on the OPAC, clicking on their name at the top right of the page
 will bring a patron back to their account.
 
 .. _resetting-your-password-label:
@@ -1171,7 +1171,7 @@ login or their email address.
 .. Warning::
 
    Patrons **must** have an email address on file to reset their password.
-   If they don't have an email address already in their file, they will get 
+   If they don't have an email address already in their file, they will get
    an error message
 
    |reseterror|
@@ -1182,7 +1182,7 @@ password.
 |resetconfirm|
 
 The content of the email can be customized with the
-:ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter 
+:ref:`Notices and slips tool <notices-and-slips-label>`. The code of the letter
 is PASSWORD\_RESET.
 
 If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
@@ -1198,8 +1198,8 @@ is PASSWORD\_CHANGE.
 Your summary
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-From the 'your summary' tab, patrons will see all of the items they have 
-checked out with the overdue items highlighted in red. 
+From the 'your summary' tab, patrons will see all of the items they have
+checked out with the overdue items highlighted in red.
 
 |yoursummary|
 
@@ -1223,22 +1223,22 @@ savings the patron made by using the library rather than purchasing the items.
 
 |OPACShowSavings-yoursummary|
 
-If :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` set to 'Allow', patrons will be able to renew 
+If :ref:`OpacRenewalAllowed <OpacRenewalAllowed-label>` set to 'Allow', patrons will be able to renew
 their checkouts from the OPAC.
 
-If the patron has pending charges exceeding the value set in 
-:ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`, a note will display explaining that renewals cannot 
+If the patron has pending charges exceeding the value set in
+:ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`, a note will display explaining that renewals cannot
 be made.
 
 |OPACFineNoRenewals|
 
-A note will display if the patron cannot place holds due to their charges 
+A note will display if the patron cannot place holds due to their charges
 exceeding the value set in the :ref:`maxoutstanding <maxoutstanding-label>` system preference.
 
 |maxoutstanding|
 
-If :ref:`AllowPatronToControlAutoRenewal <AllowPatronToControlAutoRenewal-label>` is set to 'Allow patrons', patrons 
-will be able to choose whether or not they want their checkouts to be 
+If :ref:`AllowPatronToControlAutoRenewal <AllowPatronToControlAutoRenewal-label>` is set to 'Allow patrons', patrons
+will be able to choose whether or not they want their checkouts to be
 renewed automatically. If they choose ‘Yes’, items for which automatic renewal is enabled in the circulation rules will renew as expected. If they choose ‘No’, the automatic renewals that would have applied to this patron’s checkouts will not take place.
 
 |allowautorenewal|
@@ -1453,18 +1453,18 @@ stating that they should contact the library for changes.
 Consents
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have set the system preference :ref:`PrivacyPolicyConsent <privacypolicyconsent-label>` 
+If you have set the system preference :ref:`PrivacyPolicyConsent <privacypolicyconsent-label>`
 to 'permissive' or 'enforced' then logged in patrons in the OPAC will have a tab labeled 'Consents'
-where their consent statements are saved. By default the library's privacy policy is referred 
-to in the consent statement. You can use a URL to link to your own privacy policy using the 
+where their consent statements are saved. By default the library's privacy policy is referred
+to in the consent statement. You can use a URL to link to your own privacy policy using the
 system preference :ref:`PrivacyPolicyURL <privacy-policy-url-label>`.
 
 |consentstab|
 
 .. Admonition:: Version
 
-   A new plugin hook for 'patron_consent_type' was added in version 23.11 of Koha to allow for 
-   further types of consent in the OPAC. See the `Plugin Hooks <https://wiki.koha-community.org/wiki/Koha_Plugin_Hooks>`_ 
+   A new plugin hook for 'patron_consent_type' was added in version 23.11 of Koha to allow for
+   further types of consent in the OPAC. See the `Plugin Hooks <https://wiki.koha-community.org/wiki/Koha_Plugin_Hooks>`_
    page on the wiki for more information.
 
 .. _your-tags-label:
@@ -1706,8 +1706,8 @@ Patrons can choose to receive their notices as a digest by checking the
 combination of all the messages of that type (so all items due in 3 days
 in one email) in to one email instead of multiple emails for each alert.
 
-If the :ref:`TranslateNotices <TranslateNotices-label>` preference is set to Allow the patron will also see 
-an option to choose 'Preferred language for notices' with a dropdown list of available languages.   
+If the :ref:`TranslateNotices <TranslateNotices-label>` preference is set to Allow the patron will also see
+an option to choose 'Preferred language for notices' with a dropdown list of available languages.
 
     **Important**
 

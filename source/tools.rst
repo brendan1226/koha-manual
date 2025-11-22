@@ -148,7 +148,7 @@ template, or a new enrollment is created for a given club based on the template.
 
 To create a new club template:
 
--  Click on the 'New club template' button. 
+-  Click on the 'New club template' button.
 
    |newclubtemplate|
 
@@ -342,7 +342,7 @@ To place a hold for a patron club from the clubs page:
 
 -  Search for a title and select a record.
 
--  Select 'Place hold for [CLUBNAME]' from either the action links for the record, 
+-  Select 'Place hold for [CLUBNAME]' from either the action links for the record,
 
    |placeholdforclub|
 
@@ -432,8 +432,8 @@ You can download a blank CSV file with a header from the start page
 of the patron import tool that you can use as a template for your
 patron import. The header contains all fields that can be used with
 the patron import tool. You can delete fields and columns you don't need
-with the exception of a few mandatory ones. When overlaying, if your new .csv 
-includes blank columns, any existing values in patron records will be overwritten 
+with the exception of a few mandatory ones. When overlaying, if your new .csv
+includes blank columns, any existing values in patron records will be overwritten
 with blanks. It is best to remove any blank columns in a .csv to ensure no existing data
 is removed.
 
@@ -502,7 +502,7 @@ bring the data into Koha.
 
    |image255|
 
--  Choose to match on 'cardnumber' or 'username' to prevent adding of
+-  Choose to match on 'card number' or 'username' to prevent adding of
    duplicate card numbers to the system. Additional matchpoints can be
    set up using patron attributes marked as unique.
 
@@ -1022,26 +1022,26 @@ Here are some of what those notices do:
 
 -  AUTO\_RENEWALS
 
-   -  This notice is sent to the patron if automatic renewals are enabled 
-      and the patron has chosen to receive it in their 
+   -  This notice is sent to the patron if automatic renewals are enabled
+      and the patron has chosen to receive it in their
       :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
    -  In order to send this notice, you must set the :ref:`AutoRenewalNotices <autorenewalnotices-label>`
       system preference to "according to patron messaging preferences".
 
-   -  This notice is set so that, depending on the result of the renewal, 
+   -  This notice is set so that, depending on the result of the renewal,
       whether is was successful or not, the message will be different.
 
 -  AUTO\_RENEWALS\_DGST
 
-   -  This notice is sent to the patron if automatic renewals are enabled 
-      and the patron has chosen to receive the digest in their 
+   -  This notice is sent to the patron if automatic renewals are enabled
+      and the patron has chosen to receive the digest in their
       :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.
 
    -  In order to send this notice, you must set the :ref:`AutoRenewalNotices <autorenewalnotices-label>`
       system preference to "according to patron messaging preferences".
 
-   -  This notice is set so that, depending on the result of the renewal, 
+   -  This notice is set so that, depending on the result of the renewal,
       whether is was successful or not, the message will be different.
 
 -  AVAILABLE
@@ -1059,7 +1059,7 @@ Here are some of what those notices do:
 
    -  This notice is sent to a patron when library staff
       :ref:`cancel their booking <cancel-booking-label>`.
-   
+
    .. Admonition:: Version
 
       The BOOKING\_CANCELLATION notice was first introduced in version 24.11 of Koha.
@@ -1068,7 +1068,7 @@ Here are some of what those notices do:
 
    -  This notice is sent to a patron when library staff
       :ref:`place a booking <place-booking-label>` on their behalf.
-   
+
    .. Admonition:: Version
 
       The BOOKING\_CONFIRMATION notice was first introduced in version 24.11 of Koha.
@@ -1078,7 +1078,7 @@ Here are some of what those notices do:
    -  This notice is sent to a patron when library staff
       :ref:`update their booking <edit-booking-label>`'s pickup library, start
       date or end date.
-   
+
    .. Admonition:: Version
 
       The BOOKING\_MODIFICATION notice was first introduced in version 24.11 of Koha.
@@ -1449,8 +1449,8 @@ Here are some of what those notices do:
       system preference is enabled.
 
 -  NOTIFY\_MANAGER
-   
-   -  This notice is sent to a staff member when they are :ref:`assigned as manager of 
+
+   -  This notice is sent to a staff member when they are :ref:`assigned as manager of
       a suggestion <managing-purchase-suggestions-label>` in the acquisitions module.
 
 -  ODUE (Overdue notice)
@@ -1497,8 +1497,8 @@ Here are some of what those notices do:
 
 -  PASSWORD\_RESET
 
-   -  This notice is sent when 
-      :ref:`a patron requests a new password from the OPAC <resetting-your-password-label>` 
+   -  This notice is sent when
+      :ref:`a patron requests a new password from the OPAC <resetting-your-password-label>`
       in order to validate the email address.
 
    -  The password reset feature is controlled by the :ref:`OpacResetPassword <opacresetpassword-label>`
@@ -1771,8 +1771,8 @@ Here are some of what those notices do:
 
    .. Note::
 
-      For security reasons, it is not possible to send the patron's password in 
-      a notice. 
+      For security reasons, it is not possible to send the patron's password in
+      a notice.
 
 There are also a set of predefined slips (or receipts) listed on this
 page. All of these slips can be customized by altering their text via
@@ -2536,15 +2536,15 @@ Batch patron modification
    modification
 
 With this tool you can make edits to a batch of patron records. Simply
-load in a file of cardnumbers (one per line), choose from a :ref:`list of
+load in a file of card numbers (one per line), choose from a :ref:`list of
 patrons <patron-lists-label>` or scan patron card numbers in to the box
 provided.
-All options are also available for use with borrowernumbers instead of 
-cardnumbers.
+All options are also available for use with borrowernumbers instead of
+card numbers.
 
 |batchmodify|
 
-Once you have the file loaded or the cardnumbers or borrowernumbers entered click 'Continue.'
+Once you have the file loaded or the card numbers or borrowernumbers entered click 'Continue.'
 You will be presented with a list of the patrons and the changes you can
 make.
 
@@ -2885,10 +2885,10 @@ apply the event to one branch or all branches. To add events, simply
    -  The day information will also be filled in automatically based on
       the date you clicked on the calendar
 
-      -  If this holiday extends on more than one day, enter the end date in 
+      -  If this holiday extends on more than one day, enter the end date in
          'To date'
 
-   -  In the 'title' enter the name of the holiday or the reason for the 
+   -  In the 'title' enter the name of the holiday or the reason for the
       closing
 
    -  In the 'description' enter more information about this holiday
@@ -2896,29 +2896,29 @@ apply the event to one branch or all branches. To add events, simply
    -  Next you can choose if this event is a one time event or if it is
       repeatable.
 
-      -  'Holiday only on this day': this is a one day holiday 
+      -  'Holiday only on this day': this is a one day holiday
 
-      -  'Holiday repeated every same day of the week': this is a weekly 
+      -  'Holiday repeated every same day of the week': this is a weekly
          closing (if you're closed every Sunday, for example)
 
-      -  'Holiday repeated yearly on the same date': this is an annual 
-         holiday closing (if you're closed on January 1st each year, for 
-         example) 
+      -  'Holiday repeated yearly on the same date': this is an annual
+         holiday closing (if you're closed on January 1st each year, for
+         example)
 
-      -  'Holiday on a range': this is a holiday that extends on several 
+      -  'Holiday on a range': this is a holiday that extends on several
          days
 
             **Note**
 
-            Make sure to enter a 'To Date' at the top if you choose 
+            Make sure to enter a 'To Date' at the top if you choose
             'Holiday on a range'
 
-      -  'Holiday repeated yearly on a range': this is a holiday that extends 
-         on several days each year (such as summer holidays for schools) 
+      -  'Holiday repeated yearly on a range': this is a holiday that extends
+         on several days each year (such as summer holidays for schools)
 
             **Note**
 
-            Make sure to enter a 'To Date' at the top if you choose 'Holiday 
+            Make sure to enter a 'To Date' at the top if you choose 'Holiday
             repeated yearly on a range'
 
    -  Finally decide if this event should be applied to all libraries or
@@ -2959,9 +2959,9 @@ To edit events
    |image374|
 
    -  In the form above you will note that there is now an option to
-      'Generate an exception for this repeated holiday' and 'Generate exceptions 
-      on a range of dates' choosing one of these options will allow you to 
-      make it so that this date is not closed even though the library is 
+      'Generate an exception for this repeated holiday' and 'Generate exceptions
+      on a range of dates' choosing one of these options will allow you to
+      make it so that this date is not closed even though the library is
       usually closed on this date.
 
    -  All actions require that you click 'Save' before the change
@@ -3034,7 +3034,7 @@ To add a CSV profile,
 
          |addcsv-sql|
 
-   -  Usage: this field is used to indicate what type of report this CSV 
+   -  Usage: this field is used to indicate what type of report this CSV
       profile is used with:
 
       -  Export records (only available with MARC profile type): this is used
@@ -3043,7 +3043,7 @@ To add a CSV profile,
       -  Late serial issues claims (only available with SQL profile type): this
          is used to :ref:`export late issues of serial subscriptions <claim-late-serials-label>`
 
-      -  Export late orders (only available with SQL profile type): this is 
+      -  Export late orders (only available with SQL profile type): this is
          used to :ref:`export late orders in the acquisitions module <claims-and-late-orders-label>`.
 
       -  Basket export in acquisition (only available with SQL profile type):
@@ -3082,8 +3082,8 @@ To add a CSV profile,
       the file.
 
    -  Only available on the staff interface (only available with MARC profile
-      type): check this box to limit this CSV profile to the staff interface 
-      only, meaning patrons will not be able to use this profile to export 
+      type): check this box to limit this CSV profile to the staff interface
+      only, meaning patrons will not be able to use this profile to export
       their cart or lists from the OPAC.
 
    -  Profile MARC fields (only available with MARC profile type): enter the
@@ -3347,7 +3347,7 @@ depending on their usage.
 -  'Late serial issues claims' CSV profiles will appear at the bottom of the
    :ref:`late issues <claim-late-serials-label>` table in the serials module.
 
--  'Export late orders' CSV profiles will appear at the bottom of the  
+-  'Export late orders' CSV profiles will appear at the bottom of the
     :ref:`late orders <claims-and-late-orders-label>` table in the acquisitions
     module.
 
@@ -3428,15 +3428,15 @@ receipt:
 
       |newsdisplaylocations|
 
-      -  Librarian and OPAC interfaces: content will appear on the staff 
+      -  Librarian and OPAC interfaces: content will appear on the staff
          interface main page as well as in the news block on the OPAC
-      
-      -  Librarian interface: content will appear on the staff interface 
+
+      -  Librarian interface: content will appear on the staff interface
          main page
 
          |staffnews|
 
-      -  OPAC: content will appear in the top middle part of the OPAC 
+      -  OPAC: content will appear in the top middle part of the OPAC
          page
 
          -  Below the news in the OPAC there will be an RSS icon allowing you
@@ -3444,7 +3444,7 @@ receipt:
 
             |newsrss|
 
-         -  You can allow your users to choose to see branch-specific news 
+         -  You can allow your users to choose to see branch-specific news
             with the :ref:`OpacNewsLibrarySelect <opacnewslibraryselect-label>` system preference
 
       -  Slip: content will appear on the circulation receipts
@@ -3453,7 +3453,7 @@ receipt:
 
          .. Note::
 
-            This can be activated or deactivated in the 
+            This can be activated or deactivated in the
             :ref:`Notices & slips tool <notices-and-slips-label>`
 
    -  Library: choose the library for which this news item will be shown
@@ -3463,7 +3463,7 @@ receipt:
         has configured an 'OPAC_BRANCH_DEFAULT' override in virtual host
         configuration. See :ref:`installation <advanced-configurations-label>` for details.
 
-   -  Publication date: use the publication date field to control from which 
+   -  Publication date: use the publication date field to control from which
       date your news item appears
 
       -  Examples: (these assume today's date as 7 May 2019)
@@ -3474,25 +3474,25 @@ receipt:
 
          -  Backdate the news item: set date earlier than 7 May 2019
 
-   -  Expiration date: use the expiration date field to automatically stop 
-      showing the news item when it is no longer relevant. 
+   -  Expiration date: use the expiration date field to automatically stop
+      showing the news item when it is no longer relevant.
 
-      -  If this field is empty the news item will be shown until you remove 
+      -  If this field is empty the news item will be shown until you remove
          it manually
 
    -  Appear in position: you decide in what order your news items appear
 
       -  If the field is left empty, the news will appear from newest to oldest
 
-      -  In this field, 0 is the top-most position; the larger the number, the 
+      -  In this field, 0 is the top-most position; the larger the number, the
          lower in the list the news will appear
 
-   -  You can enter the news title and text for each language installed 
+   -  You can enter the news title and text for each language installed
 
 .. Note::
 
-      You can choose which type of editor to use here (either a text editor or 
-      a WYSIWYG (what you see is what you get) editor) with the 
+      You can choose which type of editor to use here (either a text editor or
+      a WYSIWYG (what you see is what you get) editor) with the
       :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
 -  After filling in all of the fields, click 'Save' at the top of the page.
@@ -3537,7 +3537,7 @@ To add content:
    -  Code: enter a unique code for this additional content item
 
    -  Display location: choose where to put the content.
-   
+
       -  See the list of all :ref:`display locations <htmlcustomizations-displaylocations>`
          below for details about each one.
 
@@ -3550,7 +3550,7 @@ To add content:
         has configured an 'OPAC_BRANCH_DEFAULT' override in virtual host
         configuration.
 
-   -  Publication date: use the publication date field to control from which 
+   -  Publication date: use the publication date field to control from which
       date your content appears
 
       -  Examples: (these assume today's date as 7 May 2019)
@@ -3561,33 +3561,33 @@ To add content:
 
          -  Backdate the news item: set date earlier than 7 May 2019
 
-   -  Expiration date: use the expiration date field to automatically stop 
+   -  Expiration date: use the expiration date field to automatically stop
       showing the content when it is no longer relevant.
 
-      -  If this field is empty the content will be shown until you remove it 
+      -  If this field is empty the content will be shown until you remove it
          manually
 
-   -  Appear in position: you decide in what order your content appear, when 
+   -  Appear in position: you decide in what order your content appear, when
       there is more than one in the same display location
 
       -  If the field is left empty, the content will appear from oldest to newest
 
-      -  In this field, 0 is the top-most position; the larger the number, the 
+      -  In this field, 0 is the top-most position; the larger the number, the
          lower in the list the content will appear
 
-   -  You can enter the content title and text for each language installed 
+   -  You can enter the content title and text for each language installed
 
       .. Note::
 
-         The title is not shown for additional content. It mostly serves to 
-         know at a glance what the content is about when looking at the list of 
-         additional content items. If you want a title to appear, you must add 
+         The title is not shown for additional content. It mostly serves to
+         know at a glance what the content is about when looking at the list of
+         additional content items. If you want a title to appear, you must add
          it in the text portion.
 
 .. Note::
 
-      You can choose which type of editor to use here (either a text editor or 
-      a WYSIWYG (what you see is what you get) editor) with the 
+      You can choose which type of editor to use here (either a text editor or
+      a WYSIWYG (what you see is what you get) editor) with the
       :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
 -  After filling in all of the fields, click 'Save' at the top of the page.
@@ -3658,12 +3658,12 @@ Display locations
          to have line breaks in your text.
 
    -  CookieConsentBar: content will appear on the banner displayed when
-      the :ref:`CookieConsent system preference <cookieconsent-syspref>` is enabled. 
+      the :ref:`CookieConsent system preference <cookieconsent-syspref>` is enabled.
 
       .. Admonition:: Version
 
          The CookieConsentBar display location was added in version 23.11 of Koha.
-      
+
       .. Note::
 
          The CookieConsentBar content will appear on the cookie banner in both the OPAC
@@ -3671,18 +3671,18 @@ Display locations
 
    -  CookieConsentPopup: content will be used as the main body for the Cookies policy
       that pops up when clicking 'More information' on the cookie banner.
-      
+
       -  Choices for non-essential cookies are added to the Cookies policy via the
          :ref:`CookieConsentedJS system preference <cookieconsentedjs-syspref>`.
 
       .. Admonition:: Version
 
          The CookieConsentPopup display location was added in version 23.11 of Koha.
-      
+
       .. Note::
 
          The CookieConsentPopup content is used in both the OPAC and the staff interface.
-   
+
    -  ILLModuleCopyrightClearance: content will appear when
       :ref:`creating an interlibrary loan request on the OPAC <your-interlibrary-loan-requests-label>`.
 
@@ -3882,10 +3882,10 @@ Pages
 
 -  *Get there:* More > Tools > Additional tools > Pages
 
-The pages tool is a tool to create custom additional pages in the OPAC and in 
-the staff interface. It is based on the same tool as the 
-:ref:`news <news-label>` and the 
-:ref:`HTML customizations<html-customizations-label>`, therefore it works in the 
+The pages tool is a tool to create custom additional pages in the OPAC and in
+the staff interface. It is based on the same tool as the
+:ref:`news <news-label>` and the
+:ref:`HTML customizations<html-customizations-label>`, therefore it works in the
 same way.
 
 |pages|
@@ -3899,7 +3899,7 @@ To add a new page:
    -  Display location: choose the interface from which this page should be
       accessed
 
-      -  Librarian and OPAC interfaces: two links will be created, one for the 
+      -  Librarian and OPAC interfaces: two links will be created, one for the
          OPAC and one for the staff interface
 
       -  Librarian interface: a link for the staff interface will be created
@@ -3908,41 +3908,41 @@ To add a new page:
 
    -  Library: choose the library for which this page will be available
 
-      - If an OPAC page is limited to a library, only logged in users whose 
+      - If an OPAC page is limited to a library, only logged in users whose
         home library matches the page library will be able to access the page.
-        
-      - Pages limited to a library will not be accessible to OPAC users who are 
-        not logged in, unless your system administrator has configured an 
+
+      - Pages limited to a library will not be accessible to OPAC users who are
+        not logged in, unless your system administrator has configured an
         'OPAC_BRANCH_DEFAULT' override in virtual host configuration.
-        
-      - If a staff interface page is limited to a library, only staff logged 
+
+      - If a staff interface page is limited to a library, only staff logged
         into that library will be able to access the page.
 
-   -  Publication date: use the publication date field to control from which 
-      date your page is accessible, if it should only be accessed at a future 
+   -  Publication date: use the publication date field to control from which
+      date your page is accessible, if it should only be accessed at a future
       date.
-      
-      .. -  If the publication date is set to today, before today or is left blank, 
+
+      .. -  If the publication date is set to today, before today or is left blank,
          the page will be immediately accessible.
-         
-      .. -  If the publication date is set in the future, the page will only be 
+
+      .. -  If the publication date is set in the future, the page will only be
          accessible at that date or later.
          This currently doesn't work. See bug 32020.
 
-   -  Expiration date: use the expiration date field to remove the page after a 
+   -  Expiration date: use the expiration date field to remove the page after a
       specific date.
 
-      -  If this field is empty the page will be available until you remove it 
+      -  If this field is empty the page will be available until you remove it
          manually
 
          .. This currently doesn't work. See bug 32020.
 
-   -  You can enter the page title and content for each language installed 
+   -  You can enter the page title and content for each language installed
 
 .. Note::
 
-      You can choose which type of editor to use here (either a text editor or 
-      a WYSIWYG (what you see is what you get) editor) with the 
+      You can choose which type of editor to use here (either a text editor or
+      a WYSIWYG (what you see is what you get) editor) with the
       :ref:`AdditionalContentsEditor <additionalcontentseditor-label>` system preference.
 
 -  After filling in all of the fields, click 'Save' at the top of the page.
@@ -3951,10 +3951,10 @@ To add a new page:
       'Save and continue editing' if you need to stay on this page to continue
       editing the news item.
 
--  In the table, a link will be generated for the OPAC or the staff interface 
-   or both. Use this link in HTML customizations, news or system preferences 
-   such as :ref:`IntranetNav<intranetnav-label>` or 
-   :ref:`IntranetmainUserBlock<intranetmainuserblock-label>` so that the 
+-  In the table, a link will be generated for the OPAC or the staff interface
+   or both. Use this link in HTML customizations, news or system preferences
+   such as :ref:`IntranetNav<intranetnav-label>` or
+   :ref:`IntranetmainUserBlock<intranetmainuserblock-label>` so that the
    patrons or staff members can access the new page.
 
    .. Note::
@@ -3980,8 +3980,8 @@ To add a new page:
 
 To use a custom page
 
-Once the page has been developed and saved, you will see a summary table of all custom pages. 
-This table also displays the generated links to access these custom pages. The links will be available in both the default 
+Once the page has been developed and saved, you will see a summary table of all custom pages.
+This table also displays the generated links to access these custom pages. The links will be available in both the default
 language, and the installed language currently in use by the logged in staff member.
 
 |pages|
@@ -3994,8 +3994,8 @@ Now the page has been created, there are a number of ways to make the page acces
 
 |pageexample|
 
-One option is to use an HTML customization to add the link to the page to a section of the OPAC. The page can be added as 
-a navigation link (in OpacNav, OpacNavBottom, or OpacNavRight). Depending on the page, it may be more suitable in the header 
+One option is to use an HTML customization to add the link to the page to a section of the OPAC. The page can be added as
+a navigation link (in OpacNav, OpacNavBottom, or OpacNavRight). Depending on the page, it may be more suitable in the header
 (opacheader), footer (opaccredits), or main section of the homepage (OpacMainUserBlock).
 
 HTML customizations are only displayed on the OPAC, so News items would be the appropriate tool to add the link to
@@ -4010,28 +4010,28 @@ Those more proficient in writing code could use jQuery (Javascript) to insert th
 
 |opacuserjsexample|
 
-Using jQuery, the pages could be added to either interface as simple text links, or as more advanced button links or image links. Add code 
+Using jQuery, the pages could be added to either interface as simple text links, or as more advanced button links or image links. Add code
 to the OPACUserJS system preference to apply jQuery to the OPAC, or to the IntranetUserJS system preference to apply jQuery to the staff interface.
 
 
 Clever ways to use custom pages:
 
-There are many interesting ways to use custom pages in a Koha library. We’ve heard discussion of pages being used for tables of contents, 
+There are many interesting ways to use custom pages in a Koha library. We’ve heard discussion of pages being used for tables of contents,
 frequently asked questions pages for the library, and enquiry forms.
 
 |pageexample-form|
 
-Another way to make custom Koha page content accessible for users, would be to catalog those pages so 
+Another way to make custom Koha page content accessible for users, would be to catalog those pages so
 they pop in in Koha search results, for example library tutorials that patrons may be looking for.
 
 |pageexample-record|
 
-Once the page has been created, it can be cataloged in the URI field of a record (856$u). Alternatively, it could 
+Once the page has been created, it can be cataloged in the URI field of a record (856$u). Alternatively, it could
 be cataloged in the URI field of an item attached to a record (952$u). Both of these fields get converted into hyperlinks
 by Koha. If cataloged in a record or item, it would then be indexed and become searchable.
 
-Once cataloged, these pages could be used in other ways that are typically reserved for books and other records. The records 
-representing pages can be added to lists, or stored in virtual collections or locations that make them easier to find in the catalog. 
+Once cataloged, these pages could be used in other ways that are typically reserved for books and other records. The records
+representing pages can be added to lists, or stored in virtual collections or locations that make them easier to find in the catalog.
 They could even be captured and displayed in carousels!
 
 
@@ -4107,21 +4107,21 @@ Quote editor
 
 -  *Get there:* More > Tools > Additional Tools > Quote editor
 
-This tool will allow you to add and edit quotes to show on the OPAC or the 
+This tool will allow you to add and edit quotes to show on the OPAC or the
 staff interface.
 
 |qotdeditor|
 
 To turn this feature on set the :ref:`QuoteOfTheDay <quoteoftheday-label>` system preference to
-either 'OPAC', 'staff interface', or both, and add at least one quote using this 
-tool. 
+either 'OPAC', 'staff interface', or both, and add at least one quote using this
+tool.
 
-In the OPAC, the quotes will appear above the 'OpacMainUserBlock' 
+In the OPAC, the quotes will appear above the 'OpacMainUserBlock'
 :ref:`news block <news-label>`.
 
 |image1069|
 
-In the staff interface, the quotes will appear under the news on the left side. 
+In the staff interface, the quotes will appear under the news on the left side.
 
 |staffnews|
 
@@ -4135,14 +4135,14 @@ To add a quote:
 -  Click the 'New quote' button in the toolbar at the top of the page.
 
    |qotdeditor|
-   
+
 -  Fill out the form.
 
    |newquote|
 
-   -  Source: enter the source of the quote, e.g. the name of the person who 
+   -  Source: enter the source of the quote, e.g. the name of the person who
       said the quote
-      
+
    -  Text: enter the text of the quote
 
    .. Warning::
@@ -4159,7 +4159,7 @@ The new quote should now be visible in the list.
 Importing quotes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can import a batch of quotes as a CSV file. Your file must contain two 
+You can import a batch of quotes as a CSV file. Your file must contain two
 columns in the form: "source","text" with no header row.
 
 .. Note::
@@ -4329,23 +4329,23 @@ This tool is used to manage the problem reports sent by patrons via the OPAC.
    :ref:`OPACReportProblem <opacreportproblem-label>` system preference is
    enabled.
 
-From this tool, you will see all the problems that were reported by patrons on 
+From this tool, you will see all the problems that were reported by patrons on
 the OPAC.
 
 |opacproblemreports|
 
 From the 'Actions' column, you can
 
--  'Mark viewed': mark this problem report as viewed, this will change the 
+-  'Mark viewed': mark this problem report as viewed, this will change the
    status of the problem report to 'Viewed'
 
--  'Mark closed': close this problem report, this will change the status of the 
+-  'Mark closed': close this problem report, this will change the status of the
    problem report to 'Closed'
 
--  'Mark new': mark this problem as new (i.e. not viewed), this will revert the 
+-  'Mark new': mark this problem as new (i.e. not viewed), this will revert the
    status back to 'New'.
 
-You can also batch change statuses by checking the boxes next to the problem 
+You can also batch change statuses by checking the boxes next to the problem
 reports you want to change and use the button at the top of the page.
 
 .. _cash-management-label:
@@ -4353,7 +4353,7 @@ reports you want to change and use the button at the top of the page.
 Cash management
 ---------------
 
-Koha includes a number of options for dealing with monetary transactions and 
+Koha includes a number of options for dealing with monetary transactions and
 actions to allow for fine grained tracking of these processes for audit and
 analytic processes.
 
@@ -4364,16 +4364,16 @@ Cash registers
 
 Cash registers can be used to track transactions to a specific location in your
 library. This can be especially helpful for detailing where cash has been taken
-for payments and then when this cash is subsequently removed and taken to the 
+for payments and then when this cash is subsequently removed and taken to the
 bank.
 
 Setup
 ^^^^^
 
 To enable the use of cash registers, you must turn on the :ref:`UseCashRegisters <usecashregisters-label>`
-system preference. 
+system preference.
 
-You can then configure cash registers for your library from the 
+You can then configure cash registers for your library from the
 :ref:`cash registers <cashregisters-label>` page in the administration module.
 
 .. _cash-management-register-cashup-label:
@@ -4388,19 +4388,19 @@ Cashup
    :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will be able to perform cashups.
 
-The action of 'cashing up' can be recorded against a cash register from both 
-the :ref:`library details <cash-management-library-details-label>` and 
+The action of 'cashing up' can be recorded against a cash register from both
+the :ref:`library details <cash-management-library-details-label>` and
 :ref:`register details <cash-management-register-details-label>` pages.
 
 Clicking the `Record cashup` button will simply record the date and time that
-the action has taken place and is intended to allow the regular record of when 
+the action has taken place and is intended to allow the regular record of when
 money is collected from the cash register and taken to the bank.
 
-Both of the above pages utilize the cashup record to limit the display of 
+Both of the above pages utilize the cashup record to limit the display of
 transactions/summaries to only pertinent information, since the last cashup.
 
 Once a cashup has taken place, a summary of the transactions taken during that
-cashup period is available for display, and printing, via the `Summary` link 
+cashup period is available for display, and printing, via the `Summary` link
 found next to the last cashup date on the register details page.
 
 |image1515|
@@ -4412,11 +4412,11 @@ Cash summary for *library*
 
 - *Get there:* Home > Tools > Cash summary for *library*
 
-A summary of transaction amounts associated to a libraries cash registers can 
-be found under the 'Cash summary for *library*' page tool. 
+A summary of transaction amounts associated to a libraries cash registers can
+be found under the 'Cash summary for *library*' page tool.
 
-The summary will list registers associated with your logged in branch alongside 
-information about how much money should be found in each register, what is 
+The summary will list registers associated with your logged in branch alongside
+information about how much money should be found in each register, what is
 available to take to the bank and a breakdown of income vs outgoings.
 
 *Note:* You can also access this page from the left hand menu available on the
@@ -4429,8 +4429,8 @@ Transaction history for *register*
 
 - *Get there:* Home > Tools > Cash management > Transaction history for *register*
 
-A list of all transactions to have taken place at a register is available by 
-clicking on the cash register name from the 
+A list of all transactions to have taken place at a register is available by
+clicking on the cash register name from the
 :ref:`library details <cash-management-library-details-label>` page.
 
 If you have the correct permissions, you can re-print receipts, issue refunds

@@ -295,8 +295,8 @@ Values:
 
 Description:
 
--  This system preference is used to show or hide the format, audience and 
-   material type information pulled from the control fields of the MARC 21 
+-  This system preference is used to show or hide the format, audience and
+   material type information pulled from the control fields of the MARC 21
    bibliographic record.
 
    |DisplayOPACiconsXSLT|
@@ -305,7 +305,7 @@ Description:
 
    See the :ref:`XSLT material type icons <material-type-cataloging-guide-label>`
    for more information on these icons.
-  
+
 .. Warning::
 
    This is only used in XSLT displays, so :ref:`OPACXSLTResultsDisplay <OPACXSLTResultsDisplay-label>` and/or
@@ -397,8 +397,8 @@ Asks: Show \_\_\_ as the name of the library on the OPAC.
 
     **Note**
 
-    Add a news item with the opacheader display location with the 
-    :ref:`news tool <news-label>` if you'd like to add a library name above 
+    Add a news item with the opacheader display location with the
+    :ref:`news tool <news-label>` if you'd like to add a library name above
     your search box on the OPAC
 
 |image64|
@@ -647,14 +647,14 @@ Description:
 -  The favicon is the little icon that appears next to the page title in the
    tab in most browsers. The default value for this field (if
    left blank) is the small 'K' of the Koha logo on a white background.
-   
-   |OpacFavicon|   
-   
+
+   |OpacFavicon|
+
 -  Enter a complete URL (starting with http:// or https://) to your image
- 
+
 .. Note::
 
-   Turn your logo into a favicon with the 
+   Turn your logo into a favicon with the
    `Favicon Generator <http://antifavicon.com/>`__.
 
 .. _opachighlightedwords-and-nothighlightedwords-label:
@@ -1021,15 +1021,15 @@ Values:
 
 -  Show
 
-Description: 
+Description:
 
 -  This system preference allows the system administrator to determine if users will
    be able to set and see an item type icon in the catalog in the OPAC.
 
--  If images of item types are disabled, text labels for item types will still 
+-  If images of item types are disabled, text labels for item types will still
    appear in the OPAC.
 
--  The :ref:`noItemTypeImages <noItemTypeImages-label>` system preference is used to show or hide the 
+-  The :ref:`noItemTypeImages <noItemTypeImages-label>` system preference is used to show or hide the
    itemtype images in the staff interface.
 
 .. _opacnoresultsfound-label:
@@ -1059,7 +1059,7 @@ OPACPlayMusicalInscripts
 
 Default: Don't play
 
-Asks: \_\_\_ MIDI representation of musical inscripts on the OPAC record 
+Asks: \_\_\_ MIDI representation of musical inscripts on the OPAC record
 details page.
 
 Values:
@@ -1073,11 +1073,11 @@ Description:
 -  This system preference controls whether a short audio clip is available to play
    when musical inscripts are added to the detailed view of a bibliographic
    record.
-   
+
     **Note**
 
-    The :ref:`OPACShowMusicalInscripts <OPACShowMusicalInscripts-label>` preference must be set to 'Show' 
-    for these clips to display.   
+    The :ref:`OPACShowMusicalInscripts <OPACShowMusicalInscripts-label>` preference must be set to 'Show'
+    for these clips to display.
 
 .. _opacpublic-label:
 
@@ -1438,7 +1438,7 @@ Description:
 
 -  This system preference allows musical inscripts to be displayed in the detailed
    view of a bibliographic record on the OPAC. MARC data for the inscripts is
-   added to the 031 MARC21 tag of the record. Audio clips can also be displayed 
+   added to the 031 MARC21 tag of the record. Audio clips can also be displayed
    if the :ref:`OPACPlayMusicalInscripts <OPACPlayMusicalInscripts-label>` preference set to 'Play'.
 
 .. _opacshowrecentcomments-label:
@@ -1821,26 +1821,26 @@ See also:
 Reference_NFL_Statuses
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: List the following not for loan statuses as available for reference in 
-OPAC search results: \_\_\_ 
+Asks: List the following not for loan statuses as available for reference in
+OPAC search results: \_\_\_
 
 Default: 1|2
 
 Description:
 
--  This system preference is used to specify which not for loan statuses should 
+-  This system preference is used to specify which not for loan statuses should
    appear as 'Available for reference'
-   
+
    |Reference_NFL_Statuses-Available-for-reference|
-   
-   When the not for loan status is in the Reference\_NFL\_Statuses list, it will 
+
+   When the not for loan status is in the Reference\_NFL\_Statuses list, it will
    appear as 'Available for reference' in green text in the OPAC.
-   
+
    -  The other not for loan statuses will appear as 'Not available'
-   
+
       |Reference_NFL_Statuses-Not-available|
-      
-      When the not for loan status is NOT in the Reference\_NFL\_Statuses list, 
+
+      When the not for loan status is NOT in the Reference\_NFL\_Statuses list,
       it will appear as 'Not available' in red text in the OPAC.
 
 -  The values for the not for loan statuses are found in the
@@ -2165,9 +2165,9 @@ OpacBrowseSearch
 Asks: \_\_\_ interface for browsing all holdings (Elasticsearch only).
 
 Values:
-  
+
 -  Disable
-  
+
 -  Enable
 
 Default: Disable
@@ -2236,7 +2236,7 @@ OPACDetailQRCode
 
 Default: Don't enable
 
-Asks: \_\_\_ the option to show a QR Code on the OPAC bibliographic detail 
+Asks: \_\_\_ the option to show a QR Code on the OPAC bibliographic detail
 page.
 
 Values:
@@ -2247,9 +2247,9 @@ Values:
 
 Description:
 
--  With this preference enabled a new option 'Send to device' displays in the 
-   list of options on the OPAC details page. When this link is clicked a 
-   QR code will be displayed which can be scanned using a compatible device 
+-  With this preference enabled a new option 'Send to device' displays in the
+   list of options on the OPAC details page. When this link is clicked a
+   QR code will be displayed which can be scanned using a compatible device
    in order to save the bibliographic details to that device.
 
 .. _opacfinestab-label:
@@ -2446,7 +2446,7 @@ Description:
 OPACReportProblem
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ patrons to submit problem reports for OPAC pages to the library 
+Asks: \_\_\_ patrons to submit problem reports for OPAC pages to the library
 or Koha administrator.
 
 Default: Allow
@@ -2623,8 +2623,8 @@ Values:
 
 Description:
 
--  This system preference allows you to choose where the quotes from the 
-   :ref:`quote of the day editor <quote-of-the-day-(qotd)-editor-label>` tool 
+-  This system preference allows you to choose where the quotes from the
+   :ref:`quote of the day editor <quote-of-the-day-(qotd)-editor-label>` tool
    will appear.
 
 .. _opacholdrequests-label:
@@ -2666,9 +2666,9 @@ Values:
 
 Description:
 
--  This system preference determines if patrons are allowed to submit comments 
-   on titles they have read on the OPAC. If this preference is set to "Allow" 
-   reviews are first sent to the staff interface for staff approval before the 
+-  This system preference determines if patrons are allowed to submit comments
+   on titles they have read on the OPAC. If this preference is set to "Allow"
+   reviews are first sent to the staff interface for staff approval before the
    review is displayed in the OPAC. The staff member who reviews and approves
    comments may find the pending comments on the
    :ref:`comments tool <comments-label>`. The staff member can then choose to
@@ -3321,7 +3321,7 @@ suggestions and reading history)
 
     **Important**
 
-    Remember to use the borrowernumber not the patron's cardnumber for
+    Remember to use the borrowernumber not the patron's card number for
     this value. The borrowernumber can be found on the patron record
     under 'Library use' on the right.
 
@@ -3347,7 +3347,7 @@ Values:
 OPACHoldsHistory
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ patrons to see the list of their past holds. 
+Asks: \_\_\_ patrons to see the list of their past holds.
 
 Default: Don't allow
 
@@ -3359,7 +3359,7 @@ Values:
 
 Description:
 
--  This system preference determines if patrons are allowed to see their 
+-  This system preference determines if patrons are allowed to see their
    :ref:`holds history on the OPAC <your-holds-history-label>`.
 
 .. _opacprivacy-label:
@@ -3740,10 +3740,10 @@ Values:
 
 Description:
 
--  If this preference is set to 'Require', users will have to enter their email 
+-  If this preference is set to 'Require', users will have to enter their email
    address twice.
 
--  Make sure to enable this system preference if 
+-  Make sure to enable this system preference if
    :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>` is enabled.
 
 .. _patronselfregistrationdefaultcategory-label:
@@ -3779,10 +3779,10 @@ Description:
 
     Patrons registering via the OPAC will not need to be approved by a
     librarian. For this reason it is recommended that you set up a
-    provisional :ref:`patron category <patron-categories-label>` with no 
-    :ref:`circulation rights <circulation-and-fines-rules-label>`. That way, 
-    patrons will have to come in to the library to verify their identity 
-    before being given circulation rights at the library. Once the patron 
+    provisional :ref:`patron category <patron-categories-label>` with no
+    :ref:`circulation rights <circulation-and-fines-rules-label>`. That way,
+    patrons will have to come in to the library to verify their identity
+    before being given circulation rights at the library. Once the patron
     confirms their identity, the library staff can change the category to one
     with permissions to check items out and place holds.
 
@@ -3813,17 +3813,17 @@ Default: Don't consider
 
 Description:
 
--  If "Consider" is selected, this system preference will prevent the user from creating several 
+-  If "Consider" is selected, this system preference will prevent the user from creating several
    accounts with the same email address. An error message will appear at the top of the self-registration page.
 
 |emailmustbeunique|
-   
+
 .. _patronselfregistrationexpiretemporaryaccountsdelay-label:
 
 PatronSelfRegistrationExpireTemporaryAccountsDelay
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Delete patrons still in the category indicated by 
+Asks: Delete patrons still in the category indicated by
 :ref:`PatronSelfRegistrationDefaultCategory <PatronSelfRegistrationDefaultCategory-label>` \_\_\_ days after account creation.
 
 Default: 0
@@ -3831,9 +3831,9 @@ Default: 0
 Description:
 
 -  This system preference links to the
-   :ref:`cleanup\_database cron job <cron-clean-up-database-label>`. If that 
-   cron is set to run nightly with the --del-exp-selfreg parameter, it will clean 
-   up any registrations that have not been verified via email in the number of 
+   :ref:`cleanup\_database cron job <cron-clean-up-database-label>`. If that
+   cron is set to run nightly with the --del-exp-selfreg parameter, it will clean
+   up any registrations that have not been verified via email in the number of
    days entered on this preference.
 
 -  This system preference is dependent on the :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>`
@@ -3851,7 +3851,7 @@ libraries.
 Description:
 
 -  If only some libraries in your system are accepting self-registered patrons,
-   enter the list of :ref:`codes <libraries-label>` here and separate each with 
+   enter the list of :ref:`codes <libraries-label>` here and separate each with
    a pipe (\|).
 
 -  If this system preference is left empty, all libraries will be listed.
@@ -3873,7 +3873,7 @@ Values:
 
 Description:
 
--  This system preference is used to prefill (or not) the login form on the 
+-  This system preference is used to prefill (or not) the login form on the
    OPAC after :ref:`self-registration<opac-self-registration-label>`, so the
    patron doesn't have to type in the information.
 
@@ -3909,9 +3909,9 @@ Description:
 
     **Important**
 
-    If you require email verification, also set 
+    If you require email verification, also set
     :ref:`PatronSelfRegistrationConfirmEmail <PatronSelfRegistrationConfirmEmail-label>` to 'Require' to prevent patrons
-    from entering an erroneous email address and never being able to confirm 
+    from entering an erroneous email address and never being able to confirm
     their account.
 
 .. _shelf-browser-label:

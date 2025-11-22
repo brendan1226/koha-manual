@@ -5,7 +5,7 @@
 Patrons
 ===============================================================================
 
-Before importing or adding patrons be sure to set up your 
+Before importing or adding patrons be sure to set up your
 :ref:`patron categories <patron-categories-label>`.
 
 .. _add-a-new-patron-label:
@@ -94,7 +94,7 @@ Once there you can add a new patron.
       This field can be made mandatory with the
       :ref:`ChildNeedsGuarantor <childneedsguarantor-label>` system preference.
 
-   -  If the guarantor is a patron of the library, click 'Add guarantor' to 
+   -  If the guarantor is a patron of the library, click 'Add guarantor' to
       search your system for an existing patron
 
    -  Click 'Select' to choose the patron
@@ -116,7 +116,7 @@ Once there you can add a new patron.
          A patron who is a guarantee cannot be a guarantor to someone else and
          vice versa.
 
-   -  If the guarantor is not a patron, you can still add their information in 
+   -  If the guarantor is not a patron, you can still add their information in
       the 'Non-patron guarantor' section.
 
 -  Next enter the main address and contact information
@@ -130,7 +130,7 @@ Once there you can add a new patron.
 
    |addcontact|
 
-   -  For contact information, note that the primary phone number and primary 
+   -  For contact information, note that the primary phone number and primary
       email address are the ones that appear on notices and slips printed
       during circulation (receipts, transfer slips and hold slips). The
       primary email is also the one that overdue notices and other
@@ -139,12 +139,12 @@ Once there you can add a new patron.
    -  The 'Main contact method' can be used in reports and for staff to know
       which method to use first when trying to contact the patron.
 
--  You can also record an alternate address for each patron. This could be used 
+-  You can also record an alternate address for each patron. This could be used
    in an academic setting to store the patron's home address for example.
 
    |addaltaddress|
 
--  Each patron can have an alternate contact. An alternate contact could be a 
+-  Each patron can have an alternate contact. An alternate contact could be a
    parent or guardian, for example.
 
    |addaltcontact|
@@ -193,10 +193,10 @@ Once there you can add a new patron.
 
          The 'Protected' option was added in version 23.11 of Koha.
 
-   -  'Check for previous checkouts' is used to set the patron's personal 
-      preference regarding checking their circulation history to see if they 
-      have borrowed This item in the past. This overrides the setting of the 
-      :ref:`patron category <adding-a-patron-category-label>` and of the 
+   -  'Check for previous checkouts' is used to set the patron's personal
+      preference regarding checking their circulation history to see if they
+      have borrowed This item in the past. This overrides the setting of the
+      :ref:`patron category <adding-a-patron-category-label>` and of the
       :ref:`CheckPrevCheckout <CheckPrevCheckout-label>` system preference.
 
    -  Preferred language for notices: if :ref:`TranslateNotices <translatenotices-label>`
@@ -211,10 +211,10 @@ Once there you can add a new patron.
    -  The registration date will automatically be filled in with today's
       date
 
-   -  The expiry date will automatically be calculated based on your 
+   -  The expiry date will automatically be calculated based on your
       :ref:`patron category settings <patron-categories-label>`
 
-   -  The OPAC note is a note for the patron, it will appear in the patron's 
+   -  The OPAC note is a note for the patron, it will appear in the patron's
       online account on the OPAC
 
       |opacnote|
@@ -229,32 +229,32 @@ Once there you can add a new patron.
 
       |circnote|
 
--  The 'OPAC/Staff interface login' section asks for the username and 
-   password to be used by the patron (or staff member) to log into their 
+-  The 'OPAC/Staff interface login' section asks for the username and
+   password to be used by the patron (or staff member) to log into their
    account in the OPAC and for staff to log in to the staff interface.
 
    -  Staff will only be able to use this login information to log in to
-      the staff interface if they have at least the 
+      the staff interface if they have at least the
       :ref:`catalogue permission <permission-catalogue-label>`.
 
--  If you have enabled the housebound module (with the :ref:`HouseboundModule <HouseboundModule-label>` 
-   system preference), you will be able to choose a 
+-  If you have enabled the housebound module (with the :ref:`HouseboundModule <HouseboundModule-label>`
+   system preference), you will be able to choose a
    :ref:`housebound role <housebound-patrons-label>` for this patron.
 
    |addhouseboundroles|
 
--  If you have set :ref:`additional patron attributes <patron-attribute-types-label>` 
+-  If you have set :ref:`additional patron attributes <patron-attribute-types-label>`
    in the administration module, these will appear next
 
    |addattributes|
 
--  Finally, if you have the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system 
-   preference set to 'allow,' you can choose the messaging preferences for 
+-  Finally, if you have the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system
+   preference set to 'allow,' you can choose the messaging preferences for
    this patron.
 
    |addpatronmsg|
 
-   See the definition of each notice in the 
+   See the definition of each notice in the
    :ref:`advance notices and hold notices <advance-notices-and-hold-notices-label>`
    section
 
@@ -288,8 +288,8 @@ have selected:
 
 |patronagelimit|
 
-If the patron's :ref:`category <patron-categories-label>` has an enrollment 
-fee, the fee will be charged to the patron's account when the account is 
+If the patron's :ref:`category <patron-categories-label>` has an enrollment
+fee, the fee will be charged to the patron's account when the account is
 created. You can then manage the charge in the patron's :ref:`accounting tab <fines-label>`.
 
 .. _quick-add-patron-label:
@@ -687,8 +687,8 @@ The renewal date of the patron account will be visible on the details tab.
 
 |account_renewal_date|
 
-If the patron is in a :ref:`patron category <patron-categories-label>` with a 
-membership fee, the charge will also be added upon renewal. You can then manage 
+If the patron is in a :ref:`patron category <patron-categories-label>` with a
+membership fee, the charge will also be added upon renewal. You can then manage
 the charge in the patron's :ref:`accounting tab <fines-label>`.
 
 .. _delete-patron-account-label:
@@ -696,7 +696,7 @@ the charge in the patron's :ref:`accounting tab <fines-label>`.
 Deleting a patron account
 ----------------------------------
 
-From the 'More' drop-down, the patron account can be deleted. 
+From the 'More' drop-down, the patron account can be deleted.
 
 |image1469|
 
@@ -707,9 +707,9 @@ From the 'More' drop-down, the patron account can be deleted.
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will be able to delete patrons.
 
-There will be an alert if the patron has checkouts, holds, fines or credits. 
+There will be an alert if the patron has checkouts, holds, fines or credits.
 
--  If a patron has current checkouts, the deletion will not be possible. 
+-  If a patron has current checkouts, the deletion will not be possible.
 
    |image1470|
 
@@ -717,14 +717,14 @@ There will be an alert if the patron has checkouts, holds, fines or credits.
 
    |image1468|
 
--  If a patron has unused credits, the option to delete the patron is possible 
+-  If a patron has unused credits, the option to delete the patron is possible
    but there will be a warning.
 
    |image1471|
 
--  If a patron has existing holds on their account, the option to delete the 
-   patron is possible. The hold will be cancelled and moved to the old\_reserves 
-   table. 
+-  If a patron has existing holds on their account, the option to delete the
+   patron is possible. The hold will be cancelled and moved to the old\_reserves
+   table.
 
    |image1462|
 
@@ -796,7 +796,7 @@ or holds.
    |image1327|
 
 
--  If necessary, click the 'Compare patrons' button to see the differences 
+-  If necessary, click the 'Compare patrons' button to see the differences
    between the different accounts.
 
    |mergepatrons-compare|
@@ -1650,8 +1650,8 @@ This permission grants the ability to manage
 :ref:`item templates <item-templates-label>` created by other users.
 
 .. Note::
-   
-   Anyone who has the :ref:`edit\_items permission <permission-edit-items-label>` 
+
+   Anyone who has the :ref:`edit\_items permission <permission-edit-items-label>`
    can create and share item templates, and delete their own templates.
 
 .. _permission-manage-item-groups-label:
@@ -1858,7 +1858,7 @@ This permission grants the ability to edit fund information and amounts.
 Manage contracts (contracts\_manage)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-This permission grants the ability to add, edit and delete 
+This permission grants the ability to add, edit and delete
 :ref:`contracts with vendors<vendor-contracts-label>`.
 
 .. _permission-currencies-manage-label:
@@ -1904,7 +1904,7 @@ This permission grants the ability to access the
     ..
        This sentence was left unfinished, but I'm not sure what other permission
        is needed (CCLR 2022-06-20)
-       In order to be able to send orders via EDI, your staff member also needs the 
+       In order to be able to send orders via EDI, your staff member also needs the
 
 .. _permission-edit-invoices-label:
 
@@ -2015,7 +2015,7 @@ duplicate, edit, and delete budgets.
 Manage budget plannings (planning\_manage)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-This permission grants the ability to access the 
+This permission grants the ability to access the
 :ref:`budget planning <budget-planning-label>` page.
 
 .. Important::
@@ -3126,11 +3126,11 @@ will be displayed in the tab title.
 Charges
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The Charges tab will only show in the patron accounts that have unpaid amounts 
+The Charges tab will only show in the patron accounts that have unpaid amounts
 or unused credits. The total amount of unpaid charges or unused credits will be
 displayed in the tab title.
 
-The tab will show the total amount, without any details. To see the details, 
+The tab will show the total amount, without any details. To see the details,
 go to the :ref:`accounting tab <fines-label>`.
 
 |finescharges|
@@ -3273,7 +3273,7 @@ you need to put manually on a patron record.
 
 -  Type: if the :ref:`PatronRestrictionTypes <patronrestrictiontypes-label>`
    system preference is enabled, you will have a choice of restriction types.
-   This list can be managed from the 
+   This list can be managed from the
    :ref:`patron restriction types administration page <patron-restriction-types-label>`
 
 -  Comment: enter a comment to explain the restriction
@@ -3422,24 +3422,24 @@ Accounting
 
    Staff members must have the
    :ref:`updatecharges permission <permission-updatecharges-label>` or at least
-   have the 
+   have the
    :ref:`remaining\_permissions permission <permission-remaining-permissions-label>`
-   under :ref:`updatecharges <permission-updatecharges-label>` 
+   under :ref:`updatecharges <permission-updatecharges-label>`
    (or the
    :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    in order to have access to this tab.
 
 The patron's complete accounting history will appear on the Accounting tab.
-The Accounting tab will show all types of charges and credits: overdue fines, 
-membership fees, rental fees, hold fees and any other charge you may have 
+The Accounting tab will show all types of charges and credits: overdue fines,
+membership fees, rental fees, hold fees and any other charge you may have
 for patrons.
 
 |patronaccount|
 
 .. Note::
 
-   You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   You can customize the columns of this table in the
+   :ref:`'Table settings'<column-settings-label>` section of the
    Administration module (table id: account-fines).
 
 .. Note::
@@ -3474,7 +3474,7 @@ The Transactions tab will show you the following columns:
       customize this by editing the OVERDUE\_FINE\_DESC template in the
       :ref:`Notices and slips tool <notices-and-slips-label>`.
 
--  Barcode: if the charge is linked to a particular item, the barcode is 
+-  Barcode: if the charge is linked to a particular item, the barcode is
    displayed
 
 -  Call number: if the charge is linked to a particular item, the item's call
@@ -3512,7 +3512,7 @@ to find a specific charge or payment.
 Actions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Action buttons will be available for the different account lines depending on 
+Action buttons will be available for the different account lines depending on
 the user's permissions and the account type and status.
 
 -  A button to print or email a receipt or invoice for that line item
@@ -3582,7 +3582,7 @@ Charging fines/fees
 
 Most fees and fines will be charged automatically if the :ref:`fines cron
 job <cron-fines-label>` is running. Fines will also be charged when an overdue item is checked
-in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system preference is enabled. 
+in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system preference is enabled.
 
 -  Fines will be charged based on your :ref:`circulation and fines
    rules <circulation-and-fines-rules-label>`
@@ -3596,10 +3596,10 @@ in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system pr
 -  Marking an item 'Lost' via the cataloging module will automatically
    charge the patron the replacement cost for that item
 
--  Creating a patron in a :ref:`category <patron-categories-label>` 
+-  Creating a patron in a :ref:`category <patron-categories-label>`
    with an enrollment fee.
 
--  Renewing a patron account in a :ref:`category <patron-categories-label>` 
+-  Renewing a patron account in a :ref:`category <patron-categories-label>`
    with an enrollment fee.
 
 -  Article request fees will be charged based on the
@@ -3773,7 +3773,7 @@ tendered' fields.
 
 The charge's outstanding amount will be set to zero (fully paid), and a payment
 line will be added in the patron's transactions.
- 
+
 .. Note::
 
    If the :ref:`FinePaymentAutoPopup <FinePaymentAutoPopup-label>` system
@@ -4283,7 +4283,7 @@ transactions.
 Cancel fines or fees
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-If a user was charged for something and it's an error, you can cancel the fee 
+If a user was charged for something and it's an error, you can cancel the fee
 by clicking the 'Cancel charge' button in the Actions column.
 
 |cancelcharge|
@@ -4454,8 +4454,8 @@ out items.
 
      **Note**
 
-     -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
+     -  You can customize the columns of this table in the
+        :ref:`'Table settings'<column-settings-label>` section of the
         Administration module (table id: checkouthistory-table).
 
 To see when an item was renewed and by whom, click ‘View’ in the Number of renewals column.
@@ -4864,7 +4864,7 @@ Alert subscriptions
 
 .. Note::
 
-   Only staff with any one of the 
+   Only staff with any one of the
    :ref:`serial permissions <permission-serials-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will be able to see the patron's email alert subscriptions.
@@ -4989,7 +4989,7 @@ by their name or their card number.
    patron's card number. You can use the
    :ref:`DefaultPatronSearchMethod <defaultpatronsearchmethod-label>` system
    preference to change the patron search method to a 'Contains' search to be
-   able to search for any part of the patron's name or cardnumber.
+   able to search for any part of the patron's name or card number.
 
 Clicking the 'More options' symbol to the right of the search box will
 open up an advanced patron search with more filters including the
@@ -5091,8 +5091,8 @@ letters across the top.
 
 |patronbrowse|
 
-If your search only returns one result, you will be taken directly to the 
-patron's file. If your search returns more than one result, you will be given 
+If your search only returns one result, you will be taken directly to the
+patron's file. If your search returns more than one result, you will be given
 a list from which to choose.
 
 |patronsearchresults|
@@ -5125,7 +5125,7 @@ in the leftmost column will show other features you can use for the selected pat
 Communicating with patrons
 -------------------------------------------------------------------------------
 
-Koha offers several options for communicating with patrons, some of which have 
+Koha offers several options for communicating with patrons, some of which have
 already been covered in this chapter.
 
 .. _opac-notes-label:
@@ -5133,19 +5133,19 @@ already been covered in this chapter.
 OPAC notes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-OPAC notes are added to the patron's file through the 
-:ref:`add patron form<add-a-new-patron-label>` or the 
-:ref:`edit patron form <editing-patrons-label>`, in the 'Library set-up' 
+OPAC notes are added to the patron's file through the
+:ref:`add patron form<add-a-new-patron-label>` or the
+:ref:`edit patron form <editing-patrons-label>`, in the 'Library set-up'
 section.
 
 |addlibsetup|
 
-They show up in the :ref:`'Your summary' section <your-summary-label>` of the 
+They show up in the :ref:`'Your summary' section <your-summary-label>` of the
 patron's online account in the OPAC.
 
 |opacnote|
 
-In the staff interface, OPAC notes will be in the 'Library use' section of the 
+In the staff interface, OPAC notes will be in the 'Library use' section of the
 patron's file.
 
 |libraryusesection|
@@ -5159,8 +5159,8 @@ OPAC messages are added to the patron's file using the 'Add message' button.
 
 |patronedit|
 
-To leave a message that the patron will be able to see in the OPAC, choose 
-"OPAC - Patron's name" in the 'Add a message for' field. Enter your message 
+To leave a message that the patron will be able to see in the OPAC, choose
+"OPAC - Patron's name" in the 'Add a message for' field. Enter your message
 in the box, or choose a predefined message in the drop-down menu.
 
 |opacmessage|
@@ -5170,16 +5170,16 @@ in the box, or choose a predefined message in the drop-down menu.
    Predefined messages are added in the
    :ref:`BOR\_NOTES authorized value category <bornotes-av-category-label>`.
 
-Once saved, the patron will be able to see the message in the 
+Once saved, the patron will be able to see the message in the
 :ref:`'Your summary' section <your-summary-label>` of their online account.
-The patron will also be able to see the date on which the message was added as 
+The patron will also be able to see the date on which the message was added as
 well as the name of the branch. They will have the option to dismiss the message.
 This will hide the message from their OPAC account and mark it as read, but it
 will not delete the message.
 
 |opacmessage2|
 
-In the staff interface, OPAC messages are shown on the patron's detail page, 
+In the staff interface, OPAC messages are shown on the patron's detail page,
 at the top of the page just under the row of action buttons.
 
 |opacmessage3|
@@ -5207,29 +5207,29 @@ message was read by the patron.
 Advance notices and hold notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you have enabled the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system preference, 
-you can set advance notices as well as hold notices when 
-:ref:`adding a new patron <add-a-new-patron-label>` or 
+If you have enabled the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system preference,
+you can set advance notices as well as hold notices when
+:ref:`adding a new patron <add-a-new-patron-label>` or
 :ref:`editing a patron <editing-patrons-label>`.
 
-If the :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>` system preference is set to 
-'show', patrons will be able to modify their messaging preferences in their 
+If the :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>` system preference is set to
+'show', patrons will be able to modify their messaging preferences in their
 online account.
 
 |addpatronmsg|
 
 -  Item due: A notice on the day and item is due back at the library
 
-   -  Customize this notice by editing the DUE or DUEDGST notices in the 
+   -  Customize this notice by editing the DUE or DUEDGST notices in the
       :ref:`Notices and slips tool <notices-and-slips-label>`
 
--  Advance notice: A notice in advance of the patron's items being due (the 
+-  Advance notice: A notice in advance of the patron's items being due (the
    patron can choose the number of days in advance)
 
-   -  Customize this notice by editing the PREDUE or PREDUEDGST notices 
+   -  Customize this notice by editing the PREDUE or PREDUEDGST notices
       in the :ref:`Notices and slips tool <notices-and-slips-label>`
 
--  Hold filled: A notice when you have confirmed the hold is waiting for the 
+-  Hold filled: A notice when you have confirmed the hold is waiting for the
    patron, and when a curbside pickup is scheduled.
 
    -  Customize the hold filled notice by editing the HOLD or HOLDDGST templates
@@ -5239,17 +5239,17 @@ online account.
       NEW\_CURBSIDE\_PICKUP template in the
       :ref:`Notices and slips tool <notices-and-slips-label>`.
 
--  Item check-in: A notice that lists all the of the items the patron has just 
+-  Item check-in: A notice that lists all the of the items the patron has just
    checked in
 
-   -  Customize this notice by editing the CHECKIN notice in the 
+   -  Customize this notice by editing the CHECKIN notice in the
       :ref:`Notices & slips tool <notices-and-slips-label>`
 
--  Item checkout: A notice that lists all the of the items the patron has just 
-   checked out and/or renewed, this is an electronic form of the checkout 
+-  Item checkout: A notice that lists all the of the items the patron has just
+   checked out and/or renewed, this is an electronic form of the checkout
    receipt
 
-   -  Customize this notice by editing the CHECKOUT notice in the 
+   -  Customize this notice by editing the CHECKOUT notice in the
       :ref:`Notices and slips tool <notices-and-slips-label>`
 
    .. Note::
@@ -5277,14 +5277,14 @@ online account.
    -  This option will only appear if the :ref:`ILLModule <illmodule-label>`
       system preference is enabled.
 
--  Auto renewal: A notice that notifies the patron that their checkouts have 
-   been automatically renewed, or if there was a problem with their automatic 
+-  Auto renewal: A notice that notifies the patron that their checkouts have
+   been automatically renewed, or if there was a problem with their automatic
    renewal.
 
-   -  Customize this notice by editing the AUTO\_RENEWAL or AUTO\_RENEWAL\_DGST 
+   -  Customize this notice by editing the AUTO\_RENEWAL or AUTO\_RENEWAL\_DGST
       notice in the :ref:`Notices & slips tool <notices-and-slips-label>`
 
-   -  This option will only appear if the :ref:`AutoRenewalNotices <AutoRenewalNotices-label>` is set to 
+   -  This option will only appear if the :ref:`AutoRenewalNotices <AutoRenewalNotices-label>` is set to
       "according to patrons messaging preferences"
 
 -  Hold reminder: A notice that is sent a certain number of days after the
@@ -5306,22 +5306,22 @@ online account.
    -  This option will only appear if the :ref:`ILLModule <illmodule-label>`
       system preference is enabled.
 
-Patrons can choose to receive their notices as a digest by checking the 
-'Digest only' box along with the delivery method. A digest is a combination of 
-all the messages of that type (so all items due in 3 days in one email) in to 
+Patrons can choose to receive their notices as a digest by checking the
+'Digest only' box along with the delivery method. A digest is a combination of
+all the messages of that type (so all items due in 3 days in one email) in to
 one email instead of multiple emails for each alert.
 
-The delivery methods currently supported are: 
+The delivery methods currently supported are:
 
 -  Email
 -  SMS (text messages)
 -  Automated phone call system
 -  Print
 
-To generate the advance notices (advance notice and item due), you need to run the 
-:ref:`advance\_notices.pl cronjob <cron-advanced-notice-label>`. Then, the 
-:ref:`process\_message\_queue.pl cronjob <cron-message-queue-label>` will send 
-the notices or the :ref:`gather\_print\_notices.pl cronjob <cron-print-hold-notices-label>` 
+To generate the advance notices (advance notice and item due), you need to run the
+:ref:`advance\_notices.pl cronjob <cron-advanced-notice-label>`. Then, the
+:ref:`process\_message\_queue.pl cronjob <cron-message-queue-label>` will send
+the notices or the :ref:`gather\_print\_notices.pl cronjob <cron-print-hold-notices-label>`
 will gather them in a nice file you can print out and send out via regular mail.
 
 .. _overdue-notices-label:
@@ -5329,17 +5329,17 @@ will gather them in a nice file you can print out and send out via regular mail.
 Overdue notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Overdue notices are managed in :ref:`Notices & slips <notices-and-slips-label>` 
-and when they are sent is managed in 
+Overdue notices are managed in :ref:`Notices & slips <notices-and-slips-label>`
+and when they are sent is managed in
 :ref:`Overdue notice/status triggers <overdue-notice/status-triggers-label>`.
 
-Patrons cannot opt out of receiving overdue notices like they can other 
+Patrons cannot opt out of receiving overdue notices like they can other
 notices (such as :ref:`advance notices or hold notices <advance-notices-and-hold-notices-label>`)
 
-To generate the overdue notices , you need to run the 
-:ref:`overdue\_notices.pl cronjob <cron-overdue-notice-label>`. Then, the 
-:ref:`process\_message\_queue.pl cronjob <cron-message-queue-label>` will send 
-the notices or the :ref:`gather\_print\_notices.pl cronjob <cron-print-hold-notices-label>` 
+To generate the overdue notices , you need to run the
+:ref:`overdue\_notices.pl cronjob <cron-overdue-notice-label>`. Then, the
+:ref:`process\_message\_queue.pl cronjob <cron-message-queue-label>` will send
+the notices or the :ref:`gather\_print\_notices.pl cronjob <cron-print-hold-notices-label>`
 will gather them in a nice file you can print out and send out via regular mail.
 
 .. _patron-emails-label:
