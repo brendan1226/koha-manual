@@ -775,7 +775,9 @@ See also:
 displayFacetCount
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ facet counts.
+Asks: \_\_\_ facet counts. The relevance of these numbers highly depends on the 
+value of the :ref:`maxRecordsForFacets <maxrecordsforfacets-label>` preference. 
+Applies to OPAC and staff interface.
 
 Default: Don't show
 
@@ -799,6 +801,11 @@ Description:
 -  Showing these numbers can potentially affect the performance of your
    searching, so test your system with different values for this preference to
    see what works best.
+
+.. Warning::
+
+   This preference only works with Zebra. Elasticsearch shows the facet count 
+   by default, and does not affect search performance.
 
 .. _displaylibraryfacets-label:
 
@@ -848,7 +855,7 @@ Description:
 
 .. Warning::
 
-   This preference only works with Zebra. When using ElasticSearch, facets 
+   This preference only works with Zebra. When using Elasticsearch, facets 
    cannot be truncated, they will be displayed in full.
 
 .. _facetmaxcount-label:
@@ -916,16 +923,18 @@ Default: 20
 
 Description:
 
--  By default, Koha only bases :ref:`facets<search-results-facets-label>` on the
-   first twenty :ref:`search results<search-results-label>`. This system
+-  By default, Koha only bases :ref:`facets <search-results-facets-label>` on the
+   first twenty :ref:`search results <search-results-label>`. This system
    preference lets you tell Koha to base the facet descriptions and numbers on
    any number of search results returned.
 
 .. Warning::
 
-   The higher this number the longer it will take for your search results to
-   return, so test with various different values to find the best balance
-   according to your resources.
+   This system preference only works with Zebra. The higher this number the 
+   longer it will take for your search results to return, so test with various 
+   different values to find the best balance according to your resources. 
+
+   Elasticsearch shows the total number of facets by default.
 
 .. _maxsearchresultsitemsperrecordstatuscheck-label:
 
