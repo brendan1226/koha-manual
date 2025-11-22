@@ -3114,7 +3114,7 @@ Default: Don't hide
 Description:  
 
 -  This system preference controls hiding or displaying a bibliographic record if all linked
-   items are hidden by criteria defined in ref:`OpacHiddenItems <opachiddenitems-label>`.
+   items are hidden by criteria defined in :ref:`OpacHiddenItems <opachiddenitems-label>`.
 
 .. _opacrenewalallowed-label:
 
