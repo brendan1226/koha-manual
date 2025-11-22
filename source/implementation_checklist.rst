@@ -295,7 +295,7 @@ rules and preferences for circulation.
          by the staff and/or patron
 
    -  :ref:`OnSiteCheckouts <OnSiteCheckouts-label>` : Decide if you want to allow items to be checked 
-       out for use within the library
+      out for use within the library
 
    -  :ref:`RecordLocalUseOnReturn <RecordLocalUseOnReturn-label>` : Set this to record local use of items 
       when you check them in
