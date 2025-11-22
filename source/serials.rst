@@ -1017,6 +1017,16 @@ was for 16 issues, it will be renewed for another 16 issues).
 
 |batchrenew|
 
+.. _closing-serials-label:
+
+Closing a subscription
+-------------------------------------------------------------------------------
+
+When a subscription has expired, you can close it using the Close button.
+Once closed, you can't receive or renew a subscription anymore. You can only reopen it.
+
+Note that you can also close a subscription before it has expired.
+
 .. _renewing-serials-label:
 
 Renewing subscriptions
@@ -1029,9 +1039,6 @@ Renewing subscriptions
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will be able to renew existing serial subscriptions.
 
-If your serial subscription has expired you won't be able to receive
-issues. To renew your subscription you can click the 'Renew' button at
-the top of your subscription detail page.
 
 |subscriptiondetails|
 
@@ -1053,6 +1060,8 @@ renewal options.
    :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` is set to 'Add'
 
 Click 'Submit'.
+
+If your serial subscription has been closed, you can't renew a subscription.
 
 If your :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` system preference is enabled, renewing 
 a subscription will create a purchase suggestion in the 
