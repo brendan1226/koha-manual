@@ -65,3 +65,5 @@ subtrees:
       - file: third_party_software
       - file: webservices
   - file: how-tos/index
+    entries:
+      - file: how-tos/howto_templibclosure

@@ -1,14 +1,17 @@
-.. include:: images.rst
+.. include:: ../images.rst
 
 .. _howto_templibclosure-label:
 
-Last updated: August 2025, Koha version 24.11.
+Last updated: November 2025, Koha version 24.11.
 
 Temporarily close a library
 ===============================================================================
 
-You may need to temporarily close a library. This is a non-exhaustive list of
-suggestions for managing a temporary closure in Koha.
+As your organisation evolves, you may need to temporarily close a library. Here 
+is a non-exhaustive list of suggestions for managing the closure in Koha.
+
+Follow the links to more detailed explanations in other sections of the Koha 
+documentation.
 
 .. contents:: :local:
 
@@ -101,13 +104,14 @@ can add information to the library page:
 Update notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You can add information about the closure, and what patrons should do while the library is closed, to email, print, and SMS notices.
+You can add information about the closure, and what patrons should do while the
+library is closed, to email, print, and SMS notices.
 
 To check for notices that may require amending:
 
 #. Go to Tools > :ref:`Notices and slips <notices-and-slips-label>`.
 
-#. Select the libray to show the notices received by patrons of the 
+#. Select the library to show the notices received by patrons of the
    closing library.
 
    |library-specificnotices|
@@ -127,8 +131,9 @@ To check for notices that may require amending:
 
    #. Make your changes and save.
 
-#. If you do not have library-specific notices, or if you do but have
-   finished amending them, switch 'Select a library' back to 'All libraries'.
+#. If you do not have library-specific notices (or if you do, but have
+   finished amending them), switch 'Select a library' back to 'All libraries'
+   and review those notices
 
 Some common notices you may wish to amend:
 

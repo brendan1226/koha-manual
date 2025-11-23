@@ -5,8 +5,6 @@ How-tos
 
 .. Note::
 
-   This is a new section for the manual and is currently under development.
-
    Got an idea for a how-to?
 
    -  Use the :ref:`how-to template <how-to-template-label>` and 
@@ -15,4 +13,11 @@ How-tos
    -  Chat with the Documentation Team in the Koha Community Mattermost 
       `documentation channel <https://chat.koha-community.org/koha-community/channels/documentation>`_.
 
-We currently don't have any how-tos!
+.. grid:: 1 1 2 3 
+   :gutter: 4 
+
+   .. grid-item-card:: Temporarily close a library
+      :link: howto_templibclosure
+      :link-type: any 
+
+      Suggestions for managing the temporary closure of a library.
