@@ -128,6 +128,18 @@ version 25.05.
 
 -  StaffLoginInstructions
 
+.. _whats-new-25-05-new-system-preferences-label:
+
+New system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**CardnumberLog**
+
+Use :ref:`CardnumberLog <cardnumberlog-label>` to log changes to the patron's
+card number separately from other changes to the patron account. This can be
+used when the :ref:`BorrowersLog <borrowerslog-label>` system preference is
+disabled or to make it easier to search logs for changes in card numbers.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences

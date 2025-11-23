@@ -388,6 +388,48 @@ Description:
    Enabling this system preference allows the tracking of card number changes
    for patrons.
 
+.. _cardnumberlog-label:
+
+CardnumberLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was first introduced in version 25.05 of Koha.
+
+Asks: \_\_\_ changes to patron cardnumbers.
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Default: Log
+
+Description:
+
+-  This system preference controls whether or not changes to the patron's card
+   number are logged separately from other changes to the patron's details.
+
+-  When enabled, a new line will be created in the logs with the action 'Modify
+   cardnumber' every time a patron's card number is updated.
+
+.. Tip::
+
+   When a patron card is found, staff will first use the patron search to
+   identify the card's owner. If no results are found, one explanation is that
+   the card number has been superseded. When CardnumberLog is enabled, you can
+   use the :ref:`Log viewer <log-viewer-label>` tool to easily find the patron:
+   tick Action 'Modify cardnumber' and enter the card's number in the Info field.
+
+-  The :ref:`BorrowersLog <borrowerslog-label>` preference also logs changes to
+   the patron's card number. When both BorrowersLog and CardnumberLog are
+   enabled and a card number is changed, two lines will be created in the logs:
+   one with action 'Modify' and one with 'Modify cardnumber'.
+
+-  CardnumberLog can be used without BorrowersLog being enabled.
+ 
 .. _cataloguinglog-label:
 
 CataloguingLog
