@@ -2460,6 +2460,17 @@
 .. |viewILLrequests| image:: /images/illrequests/viewILLrequests.png
         :alt: Part of the ILL module homepage, showing a list of ILL requests.
 
+.. HOW TO
+
+.. |librarypage_tempclosuremessage| image:: images/opac/librarypage_tempclosuremessage.png
+        :alt: Riverside Library page on the OPAC. Underneath the address is the message: 'Riverside Library will be closed for refurbishment from 30th June to 18th July. During this time do use other libraries! Your nearest from Riverside are Fairfield and Pleasant Valley. Please do not worry about your loans: they have been extended and your items are now due back after the library reopens.'
+
+.. |opacnews_tempclosuremessage| image:: images/opac/opacnews_tempclosuremessage.png
+        :alt: In the OPAC homepage main body is the message: 'Riverside Library will be closed for refurbishment from 30th June to 18th July. If you are a Riverside Library member, please do not worry about your loans! They have been extended and your items are now due back after the library reopens. Your nearest libraries while Riverside is closed are Fairfield and Pleasant Valley. See you there :smile:'
+
+.. |library-specificnotices| image:: images/tools/notices/library-specificnotices.png
+        :alt: On the Notices and slips page, the Select a library drop-down is set to Riverside. The table lists three notices which all have Riverside in the Library column.
+
 .. INSTALLER
 
 .. |staffinterface| image:: /images/installer/staffinterface.png
