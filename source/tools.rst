@@ -4403,22 +4403,115 @@ Cashup
    :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will be able to perform cashups.
 
-The action of 'cashing up' can be recorded against a cash register from both
-the :ref:`library details <cash-management-library-details-label>` and
+The action of 'cashing up' records when money is counted, reconciled, and
+removed from a cash register to be taken to the bank. Koha supports two cashup
+workflows:
+
+- **Quick cashup**: Record a cashup immediately in a single step
+- **Two-phase cashup**: Start a cashup to lock in transaction totals, then
+  complete it later after physically counting the cash
+
+.. _cash-management-quick-cashup-label:
+
+Quick cashup
+""""""""""""
+
+A quick cashup can be recorded against a cash register from both the
+:ref:`library details <cash-management-library-details-label>` and
 :ref:`register details <cash-management-register-details-label>` pages.
 
-Clicking the `Record cashup` button will simply record the date and time that
-the action has taken place and is intended to allow the regular record of when
-money is collected from the cash register and taken to the bank.
+Clicking the 'Record cashup' button will display a modal dialog showing:
 
-Both of the above pages utilize the cashup record to limit the display of
-transactions/summaries to only pertinent information, since the last cashup.
+- The expected cash amount (total of CASH and SIP00 transactions since the last cashup)
+- An input field to enter the actual amount counted in the register
+- A reconciliation note field (appears if amounts differ, or if required by preference)
 
-Once a cashup has taken place, a summary of the transactions taken during that
-cashup period is available for display, and printing, via the `Summary` link
-found next to the last cashup date on the register details page.
+If the actual amount differs from the expected amount, Koha will automatically:
+
+- Create a surplus credit if more cash was found than expected
+- Create a deficit debit if less cash was found than expected
+- Prompt for a reconciliation note explaining the discrepancy (if :ref:`CashupReconciliationNoteRequired <CashupReconciliationNoteRequired-label>` is enabled)
+
+.. Note::
+
+   Reconciliation notes can be restricted to a predefined list by configuring
+   the :ref:`CashupReconciliationNoteAuthorisedValue <CashupReconciliationNoteAuthorisedValue-label>`
+   system preference with an authorized value category such as CASHUP_NOTE.
+
+Once confirmed, the cashup is recorded with the date, time, manager, and amount.
+The register's display of transactions resets to show only new transactions
+since this cashup.
+
+.. _cash-management-two-phase-cashup-label:
+
+Two-phase cashup
+""""""""""""""""
+
+The two-phase cashup workflow is useful when you need to separate the process
+of recording what should be in the register from physically counting the cash.
+This is common in busy libraries where the till cannot be closed immediately
+for counting.
+
+**Phase 1: Start cashup**
+
+From the register details page, click 'Start cashup'. This will:
+
+- Record the current timestamp and expected cash amount
+- Lock in the transaction totals for this cashup period
+- Display a summary of what should be in the register
+- Allow transactions to continue on the register
+- Show a "Cashup in progress" indicator
+
+.. Note::
+
+   Once a cashup is started, all new transactions after the start time will be
+   counted toward the next cashup period, even if the current cashup has not
+   been completed.
+
+While a cashup is in progress, you can view a summary of the expected amounts
+by clicking the 'View summary' button. This preview shows:
+
+- Expected cash amount for the cashup period
+- Breakdown of transactions by type
+- List of individual transactions included in this cashup
+
+This summary can be printed to accompany the cash when it's physically counted
+or transferred to the bank.
+
+**Phase 2: Complete cashup**
+
+After physically counting the cash, click 'Complete cashup' to finalize the
+cashup. This will display the same reconciliation modal as the quick cashup,
+showing:
+
+- The expected amount (locked in when cashup was started)
+- An input field to enter the actual amount counted
+- A reconciliation note field (if amounts differ or if required)
+
+The reconciliation works exactly as described in the quick cashup section
+above, creating surplus/deficit transactions as needed.
+
+.. _cash-management-cashup-summaries-label:
+
+Cashup summaries
+""""""""""""""""
+
+Once a cashup has been completed (either quick or two-phase), a summary of the
+transactions taken during that cashup period is available for display and
+printing via the 'Summary' link found next to the cashup date on the register
+details page.
 
 |image1515|
+
+The summary includes:
+
+- Cashup period (start and end timestamps)
+- Manager who performed the cashup
+- Expected vs. actual amounts
+- Any surplus or deficit
+- Reconciliation note (if provided)
+- Breakdown of transactions by payment type
+- List of all individual transactions in the period
 
 .. _cash-management-library-details-label:
 
