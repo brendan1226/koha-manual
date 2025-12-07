@@ -941,15 +941,27 @@ Here are some of what those notices do:
 
    -  This notice is sent for each
       :ref:`payment transaction <pay-and-writeoff-fines-label>` in a patron's
-      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system
+      account if the
+      :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
       preference is set to 'Send'.
+
+   -  This is also the notice sent for
+      :ref:`payment transactions <pay-and-writeoff-fines-label>` in a patron's
+      account if the staff member manually sends the receipt by email using the
+      :ref:`'Email' button on the transaction line <charging-fines/actions-label>`.
 
 -  ACCOUNT\_WRITEOFF
 
    -  This notice is sent for each
       :ref:`writeoff transaction <pay-and-writeoff-fines-label>` in a patron's
-      account if the :ref:`UseEmailReceipts <useemailreceipts-label>` system
+      account if the
+      :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
       preference is set to 'Send'.
+
+   -  This is also the notice sent for
+      :ref:`writeoff transaction <pay-and-writeoff-fines-label>` in a patron's
+      account if the staff member manually sends the receipt by email using the
+      :ref:`'Email' button on the transaction line <charging-fines/actions-label>`.
 
 -  ACQCLAIM (Acquisition claim)
 

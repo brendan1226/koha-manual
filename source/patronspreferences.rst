@@ -809,6 +809,43 @@ Description:
 -  The welcome notice is sent to the email address specified in the
    :ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference.
 
+.. _automaticemailreceipts-label:
+
+AutomaticEmailReceipts
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   Prior to Koha version 25.05, this system preference was named
+   :ref:`UseEmailReceipts <useemailreceipts-label>`.
+
+Asks: \_\_\_ email receipts to patrons for payments and writeoffs.
+
+Values:
+
+-  Don't send
+
+-  Send
+
+Default: Don't send
+
+Description:
+
+-  If set to 'Send', Koha will automatically send emails to the patrons for
+   each payment or writeoff done in their account.
+
+-  Note that it is always possible to manually send the receipt to a patron if
+   they have an email address in their account by using the
+   :ref:`'Email' button on the transaction line <charging-fines/actions-label>`.
+   This system preference only controls the *automatic* sending of receipts.
+
+.. Note::
+
+   The letters used are ACCOUNT\_PAYMENT and ACCOUNT\_WRITEOFF.
+
+   You can edit them in the :ref:`Notices & slips <notices-and-slips-label>`
+   tool.
+
 .. _autorenewalnotices-label:
 
 AutoRenewalNotices
@@ -1260,6 +1297,12 @@ See also: :ref:`PhoneNotification <phonenotification-label>`
 
 UseEmailReceipts
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference was renamed to
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` as of Koha
+   version 25.05.
 
 Asks: \_\_\_ email receipts to patrons for payments and writeoffs.
 

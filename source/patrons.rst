@@ -3783,11 +3783,12 @@ line will be added in the patron's transactions.
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _partial-pay-fine-label:
 
@@ -3879,11 +3880,12 @@ outstanding, and a payment line will be added in the patron's transactions.
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _pay-amount-label:
 
@@ -3970,11 +3972,12 @@ oldest charges first, and a payment line will be added in the patron's transacti
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _pay-selected-label:
 
@@ -4065,11 +4068,12 @@ transactions.
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_PAYMENT letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _writeoff-all-label:
 
@@ -4148,11 +4152,12 @@ and a writeoff line will be added in the patron's transactions.
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _partial-writeoff-single-fine-label:
 
@@ -4208,11 +4213,12 @@ outstanding, and a writeoff line will be added in the patron's transactions.
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _writeoff-selected-fine-label:
 
@@ -4272,11 +4278,12 @@ transactions.
    given for this transaction the details will be included when using this
    system preference.
 
-   In addition to printing receipts you can enable email receipts for payment
-   and writeoff transactions with the
-   :ref:`UseEmailReceipts <UseEmailReceipts-label>` system preference.
-   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in the
-   :ref:`Notices and slips tool <notices-and-slips-label>`.
+   In addition to printing receipts, you can automatically email receipts for
+   payment and writeoff transactions to the patron with the
+   :ref:`AutomaticEmailReceipts <automaticemailreceipts-label>` system
+   preference.
+   The email sent uses the ACCOUNT\_WRITEOFF letter, which can be modified in
+   the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _cancel-charges-label:
 
