@@ -649,7 +649,8 @@ choose to accept or reject the suggestion on an individual basis.
          is necessary to generate these notices.
 
       -  The notice used is :ref:`TO\_PROCESS<existing-notices-and-slips-label>`, 
-         it can be edited in the :ref:`Notices & slips tool<notices-and-slips-label>`.
+         it can be edited in the
+         :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _archiving-suggestions-label:
 
@@ -2045,7 +2046,8 @@ There are several options for claiming late orders.
         
          The default notice is 
          :ref:`'Acquisition claim' (code ACQCLAIM)<existing-notices-and-slips-label>`. 
-         It can be modified in the :ref:`Notices & slips tool<notices-and-slips-label>`.
+         It can be modified in the
+         :ref:`Notices and slips tool <notices-and-slips-label>`.
          
          You can :ref:`add different notices<adding-notices-and-slips-label>`. 
          When creating a new notice, choose 'Claim acquisition'.

@@ -843,8 +843,8 @@ Description:
 
    The letters used are ACCOUNT\_PAYMENT and ACCOUNT\_WRITEOFF.
 
-   You can edit them in the :ref:`Notices & slips <notices-and-slips-label>`
-   tool.
+   You can edit them in the
+   :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _autorenewalnotices-label:
 
@@ -1323,7 +1323,8 @@ Description:
 
      -  The letters used are ACCOUNT\_PAYMENT and ACCOUNT\_WRITEOFF
 
-     -  You can edit them in the :ref:`Notices & slips <notices-and-slips-label>` tool.
+     -  You can edit them in the
+        :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. _patrons-patron-forms-prefs-label:
 

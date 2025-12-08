@@ -5250,7 +5250,7 @@ online account.
    checked in
 
    -  Customize this notice by editing the CHECKIN notice in the
-      :ref:`Notices & slips tool <notices-and-slips-label>`
+      :ref:`Notices and slips tool <notices-and-slips-label>`
 
 -  Item checkout: A notice that lists all the of the items the patron has just
    checked out and/or renewed, this is an electronic form of the checkout
@@ -5289,7 +5289,7 @@ online account.
    renewal.
 
    -  Customize this notice by editing the AUTO\_RENEWAL or AUTO\_RENEWAL\_DGST
-      notice in the :ref:`Notices & slips tool <notices-and-slips-label>`
+      notice in the :ref:`Notices and slips tool <notices-and-slips-label>`
 
    -  This option will only appear if the :ref:`AutoRenewalNotices <AutoRenewalNotices-label>` is set to
       "according to patrons messaging preferences"
@@ -5336,7 +5336,7 @@ will gather them in a nice file you can print out and send out via regular mail.
 Overdue notices
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Overdue notices are managed in :ref:`Notices & slips <notices-and-slips-label>`
+Overdue notices are managed in :ref:`Notices and slips <notices-and-slips-label>`
 and when they are sent is managed in
 :ref:`Overdue notice/status triggers <overdue-notice/status-triggers-label>`.
 
