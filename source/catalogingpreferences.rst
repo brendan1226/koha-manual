@@ -37,6 +37,35 @@ Description:
 
    |AcquisitionDetails|
 
+.. _alwaysshowholdingstablefilters-label:
+
+AlwaysShowHoldingsTableFilters
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ always show filters by default on the holdings table in the record
+details page in the staff interface.
+
+Values:
+
+-  Don't
+
+-  Do
+
+Default: Don't
+
+Description:
+
+-  This system preference controls whether the filters at the top of each
+   column in the holdings table in the record details page of the staff
+   interface are displayed by default.
+
+-  The filters can always be toggled on or off by clicking on 'Show filters'
+   or 'Hide filters'. This system preference only determines the default
+
 .. _authorityseparator-label:
 
 AuthoritySeparator

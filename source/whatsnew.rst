@@ -133,6 +133,14 @@ version 25.05.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+**AlwaysShowHoldingsTableFilters**
+
+The new
+:ref:`AlwaysShowHoldingsTableFilters <alwaysshowholdingstablefilters-label>`
+system preference determines whether the filters are shown by default at the
+top of each column in the holdings table in the record details page of the
+staff interface.
+
 **CardnumberLog**
 
 Use :ref:`CardnumberLog <cardnumberlog-label>` to log changes to the patron's
