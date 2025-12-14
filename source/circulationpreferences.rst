@@ -3382,6 +3382,31 @@ Values:
 
 -  Don't allow
 
+.. _holdcancellationrequestsip-label:
+
+HoldCancellationRequestSIP
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ set holds cancelled via SIP as cancellation requests.
+
+Values :
+
+-  Don't
+
+-  Do
+
+Default : Don't
+
+Description:
+
+-  This system preference controls whether holds cancelled via SIP are
+   cancelled directly or sent in the
+   :ref:`'Holds with cancellation requests report' <holds-awaiting-pickup-label>`.
+
 .. _holdratiodefault-label:
 
 HoldRatioDefault
