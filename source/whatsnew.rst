@@ -55,6 +55,15 @@ version 25.11.
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _whats-new-25-11-new-system-preference-facetsortinglocale-label:
+
+FacetSortingLocale
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The new :ref:`FacetSortingLocale <facetsortinglocale-label>` system preference
+is used when the :ref:`FacetOrder <facetorder-label>` system preference is set
+to Alphabetical making sure the facets are correctly ordered.
+
 ShowPatronFirstnameIfDifferentThanPreferredname
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 

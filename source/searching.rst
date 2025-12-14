@@ -816,7 +816,10 @@ You can change the number of character after which a facet is truncated with the
    users.
 
 By default, facets in each category are ordered alphabetically. You can change
-the order with the :ref:`FacetOrder <FacetOrder-label>` system preference.
+the order with the :ref:`FacetOrder <FacetOrder-label>` system preference. If
+the alphabetical order is incorrectly sorting the diacritics, you can use the
+:ref:`FacetSortingLocale <facetsortinglocale-label>` system preference to set
+your locale and ensure facets are in the correct order.
 
 When using UNIMARC, the default separator for authors' last and first names in
 the facets is a comma, but you can change this using the

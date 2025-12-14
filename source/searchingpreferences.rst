@@ -897,6 +897,10 @@ Description:
    them by the one with the most occurrences to the one with the least
    occurrences.
 
+-  If using the alphabetical order, make sure to set the locale in
+   :ref:`FacetSortingLocale <facetsortinglocale-label>` to ensure diacritics
+   are sorted correctly.
+
 .. _maxitemsinsearchresults-label:
 
 maxItemsInSearchResults

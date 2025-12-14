@@ -116,6 +116,36 @@ Description:
 -  The ISO format would primarily be used by libraries with locations in multiple nations that may use different date formats, to have a
    single display type.
 
+.. _facetsortinglocale-label:
+
+FacetSortingLocale
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.11.
+
+Asks: Sort facet names using \_\_\_ locale when
+:ref:`FacetOrder <facetorder-label>` is set to Alphabetical. This enables
+proper Unicode-aware sorting of accented characters and locale-specific
+alphabetical ordering.
+
+Values:
+
+- Default Unicode collation
+
+- The other values are taken dynamically from the system
+
+Default: Default Unicode collation
+
+Description:
+
+-  This system preference is used when the :ref:`FacetOrder <facetorder-label>`
+   system preference is set to Alphabetical. It allows the alphabetical order
+   to follow the language's rules. For example, in some languages, letters with
+   diacritics may be placed at the end of the alphabet, or be ignored,
+   depending on the letter and the diacritic.
+
 .. _language-label:
 
 language
