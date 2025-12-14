@@ -198,6 +198,45 @@ Description:
    for headings that don't have any authority link when saving a bibliographic
    record.
 
+.. _considerheadinguse-label:
+
+ConsiderHeadingUse
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ consider the intended use of MARC21 authority records (008/14-16)
+during cataloging and linking.
+
+Values:
+
+-  Don't
+
+-  Do
+
+Default: Don't
+
+Description:
+
+-  This system preference is used to restrict the use of authority records
+   in cataloging to their intended use, which is coded in 008/14-16.
+
+-  When set to 'Do', the search results for authority records in the cataloging
+   module will be automatically filtered to only show authority records that
+   can be used.
+
+.. Warning::
+
+   If this system preference is turned on, the records that have "|" (No attempt
+   to code) in 008/14-16 will not show up in search results.
+
+.. Important::
+
+   This system preference is limited to MARC21 systems. The feature is not
+   implemented for UNIMARC.
+
 .. _defaultauthoritytab-label:
 
 DefaultAuthorityTab

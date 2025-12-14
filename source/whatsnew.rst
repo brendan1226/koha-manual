@@ -148,6 +148,13 @@ card number separately from other changes to the patron account. This can be
 used when the :ref:`BorrowersLog <borrowerslog-label>` system preference is
 disabled or to make it easier to search logs for changes in card numbers.
 
+**ConsiderHeadingUse**
+
+The new :ref:`ConsiderHeadingUse <considerheadinguse-label>` system preference
+can be turned on to restrict the authority records search results in the
+cataloging module to only those where the value in 008/14-16 allows their use
+for this type of heading.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences
