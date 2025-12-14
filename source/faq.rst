@@ -1172,8 +1172,9 @@ are the possible actions for each?
 
 -  NEWS
 
-   -  Records changes to :ref:`news<news-label>` and
-      :ref:`HTML customizations<html-customizations-label>`.
+   -  Records changes to :ref:`news <news-label>`,
+      :ref:`HTML customizations <html-customizations-label>`, and
+      :ref:`page <additional-content-pages-label>`.
 
    -  Possible actions
 
@@ -1183,7 +1184,8 @@ are the possible actions for each?
 
       -  MODIFY: a news item or HTML customization was edited
 
-   -  Enabled by the :ref:`NewsLog <NewsLog-label>` system preference.
+   -  Enabled by the :ref:`AdditionalContentsLog <additionalcontentlog-label>`
+      system preference.
 
 - NOTICES
 

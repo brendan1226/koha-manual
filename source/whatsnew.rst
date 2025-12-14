@@ -71,6 +71,21 @@ The :ref:`ShowPatronFirstnameIfDifferentThanPreferredname <showpatronfirstnameif
 system preference enables showing a patron's first name beside their 
 preferred name in patron serach results, if they are different.
 
+.. _whats-new-25-11-modified-system-preferences-label:
+
+Modified system preferences
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**NewsLog / AdditionalContentLog**
+
+The NewsLog system preference was renamed
+:ref:`AdditionalContentsLog <additionalcontentlog-label>` to better describe
+what is logged. NewsLog already logged all additional content changes,
+including :ref:`HTML customizations <html-customizations-label>`, and
+:ref:`pages <additional-content-pages-label>`, not just
+:ref:`news <news-label>`. The new name makes this explicit. The logging itself
+is not affected by the change.
+
 .. _whats-new-25-11-deprecated-system-preferences-label:
 
 Deprecated system preferences

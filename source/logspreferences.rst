@@ -224,6 +224,49 @@ Description:
 
       -  UPDATE\_INVOICE\_ADJUSTMENT: an adjustment to an invoice was edited
 
+.. _additionalcontentlog-label:
+
+AdditionalContentLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Attention::
+
+   This system preference was named :ref:`NewsLog <newslog-label>` prior to
+   Koha 25.11.
+
+Asks: \_\_\_ changes to HTML customizations, news entries, pages, and other
+content managed in the additional content tools.
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Default: Don't log
+
+Description:
+
+-  This system preference controls whether or not Koha should log when a
+   :ref:`news item <news-label>`,
+   :ref:`HTML customization <html-customizations-label>`, or
+   :ref:`page <additional-content-pages-label>` is created, modified or
+   deleted.
+
+-  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'NEWS'.
+
+   -  Possible actions are
+
+      -  ADD: a new news item or HTML customization was created
+
+      -  DELETE: a news item or HTML customization was deleted
+
+      -  MODIFY: a news item or HTML customization was edited
+
 .. _authfailurelog-label:
 
 AuthFailureLog
@@ -675,22 +718,28 @@ Description:
 NewsLog
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Attention::
+
+   This system preference was renamed
+   :ref:`AdditionalContentsLog <additionalcontentlog-label>` as of Koha 25.11.
+
 Asks: \_\_\_ changes to news entries and other contents managed in the news
 tool.
-
-Default: Don't log
 
 Values:
 
 -  Don't log
 
-- Log
+-  Log
+
+Default: Don't log
 
 Description:
 
 -  This system preference controls whether or not Koha should log when a
-   :ref:`news item<news-label>` or
-   :ref:`HTML customization<html-customizations-label>` is created, modified or
+   :ref:`news item <news-label>`,
+   :ref:`HTML customization <html-customizations-label>`, or
+   :ref:`page <additional-content-pages-label>` is created, modified or
    deleted.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
