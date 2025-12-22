@@ -192,6 +192,12 @@ can be turned on to restrict the authority records search results in the
 cataloging module to only those where the value in 008/14-16 allows their use
 for this type of heading.
 
+**ElasticsearchBoostFieldMatch**
+
+The new :ref:`ElasticsearchBoostFieldMatch <elasticsearchboostfieldmatch-label>`
+system preference can be used to boost exact matches to the top of the search
+results.
+
 **HoldCancellationRequestSIP**
 
 The new :ref:`HoldCancellationRequestSIP <holdcancellationrequestsip-label>`

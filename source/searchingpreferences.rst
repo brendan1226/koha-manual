@@ -69,6 +69,48 @@ Description:
 -  Enabling this system preference makes a button appear in the staff interface
    :ref:`search results page<search-results-label>` to browse the selected records.
 
+.. _elasticsearchboostfieldmatch-label:
+
+ElasticsearchBoostFieldMatch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ adding a second 'match' field search to the ES query to boost
+relevancy.
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Default: Disable
+
+Description:
+
+-  When enabled, this system preference automatically makes a second search to
+   find exact matches to the search terms entered by the user. This effectively
+   boosts exact matches to the top of the list.
+
+-  Keyword and title searches will be boosted with the title-cover index.
+   Other fields will boost directly.
+
+.. Important::
+
+   This system preference only works if
+   :ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>`
+   are set to 'relevance' and 'descending'.
+
+.. Important::
+
+   This will not boost
+   :ref:`CCL style searches <common-command-language-searching-label>`. Only
+   :ref:`standard <basic-searching-label>` or
+   :ref:`advanced searches <advanced-searching-label>` are affected.
+
 .. _elasticsearchcrossfields-label:
 
 ElasticsearchCrossFields

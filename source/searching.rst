@@ -688,6 +688,14 @@ By default, search results will be sorted based on the
 system preference values. To change this you can choose another sorting
 method from the drop down menu on the right.
 
+.. Note::
+
+   If using Elasticsearch in :ref:`searchengine <searchengine-label>`, and the
+   results are sorted by relevancy, you can use the
+   :ref:`ElasticsearchBoostFieldMatch <elasticsearchboostfieldmatch-label>`
+   system preference to automatically and transparently do a second
+   'exact match' search to boost exact results to the top of the results list.
+
 Each search result is displayed in a table with bibliographic information in
 the left column and item information in the right column.
 
