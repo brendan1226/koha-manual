@@ -204,6 +204,13 @@ The new :ref:`HoldCancellationRequestSIP <holdcancellationrequestsip-label>`
 system preference controls whether holds cancelled via SIP are cancelled
 directly or sent as hold cancellation requests.
 
+**OPACDisableSendList**
+
+The new :ref:`OPACDisableSendList <opacdisablesendlist-label>` system
+preference determines whether a 'Send list' button appears in
+:ref:`OPAC lists <viewing-lists-contents-label>` allowing OPAC users to send
+lists by email.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences

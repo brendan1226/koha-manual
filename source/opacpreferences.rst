@@ -2254,6 +2254,31 @@ Description:
    QR code will be displayed which can be scanned using a compatible device
    in order to save the bibliographic details to that device.
 
+.. _opacdisablesendlist-label:
+
+OPACDisableSendList
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ OPAC users to email lists via a 'Send list' button.
+
+Values:
+
+-  Allow
+
+-  Don't allow
+
+Default: Allow
+
+Description:
+
+-  This system preference determines whether a 'Send list' button appears in
+   :ref:`OPAC lists <viewing-lists-contents-label>` allowing OPAC users to send
+   lists by email.
+
 .. _opacfinestab-label:
 
 OPACFinesTab

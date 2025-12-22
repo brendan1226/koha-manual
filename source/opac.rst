@@ -531,6 +531,12 @@ hold, download the list contents, email the list or print the list out.
 
       The message sent when emailing the list is LIST, which can be customized
       in the :ref:`Notices and slips tool <notices-and-slips-label>`.
+   
+   .. Note::
+
+      The 'Send list' option will only appear if the
+      :ref:`OPACDisableSendList <opacdisablesendlist-label>` system preference
+      is set to 'Allow.'
 
 -  To print the contents of your list out click the 'Print list' link
 
