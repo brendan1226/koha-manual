@@ -150,11 +150,9 @@ GoogleOpenIDConnect
 
 Asks: Use Google OpenID Connect login in the OPAC: \_\_\_
 
-Default: No
-
 .. Note::
 
-   You will need to select OAuth2 when creating an app in the google
+   You will need to select OAuth2 when creating an app in the Google
    cloud console, and set the web origin to your\_opac\_url and the
    redirect url to
    your\_opac\_url/cgi-bin/koha/svc/auth/googleopenidconnect .
@@ -166,6 +164,8 @@ Values:
 -  No
 
 -  Yes
+
+Default: No
 
 Description:
 
@@ -182,13 +182,13 @@ GoogleOpenIDConnectAutoRegister
 
 Asks: \_\_\_ patrons logging in with Google Open ID to automatically register.
 
-Default: Don't Allow
-
 Values:
 
--  Don't Allow
+-  Don't allow
 
 -  Allow
+
+Default: Don't allow
 
 Description:
 
@@ -251,7 +251,7 @@ domain): \_\_\_
 
 .. Note::
 
-   Leave blank for all google domains
+   Leave blank for all Google domains.
    
 Description:
 
@@ -705,17 +705,17 @@ Description:
 IndependentBranchesPatronModifications
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: No
-
 Asks: Prevent staff (but not superlibrarians) from viewing and
 approving/denying patron modification requests for patrons
-belonging to other libraries. \_\_\_
+belonging to other libraries: \_\_\_
 
 Values:
 
 -  No
 
 -  Yes
+
+Default: No
 
 .. _sessionrestrictionbyip-label:
 
@@ -988,10 +988,10 @@ Description:
    `Hea Koha community website <http://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
-    **Important**
+.. Warning::
 
-    This system preference depends on the `UsageStats <#usagestats>`__
-    preference. Set that to 'Share' to share your information.
+   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
+   preference is set to "No" (don't share).
 
 .. _usagestatsgeolocation-label:
 
@@ -1004,36 +1004,41 @@ Default: blank
 
 Description:
 
--  Note that this value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to 'Don't share'.
-
 -  The information in this system preference is populated by the geolocation 
    information on the :ref:`usage statistics administration page<share-your-usage-statistics-label>`.
+
+.. Warning::
+
+   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
+   preference is set to "No" (don't share).
 
 .. _usagestatslibrariesinfo-label:
 
 UsageStatsLibrariesInfo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not Share
-
-Asks: \_\_\_ libraries information (name, url, country) Note that this value
-has no effect if the :ref:`UsageStats <UsageStats-label>` system preference is set to
-"Don't share"
+Asks: \_\_\_ libraries information (name, URL, country). 
 
 Values:
 
--  Do not Share
+-  Don't share
 
 -  Share
+
+Default: Don't share
+
+.. Warning::
+
+   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
+   preference is set to "No" (don't share).
 
 .. _usagestatslibraryname-label:
 
 UsageStatsLibraryName
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The library name \_\_\_ will be shown on the `Hea Koha community
-website <http://hea.koha-community.org>`__.
+Asks: Use the following library name to be shown on the `Hea Koha community
+website <http://hea.koha-community.org>`__: \_\_\_.
 
 Description:
 
@@ -1041,23 +1046,21 @@ Description:
    you choose to share your information, it will be published on the
    `Hea Koha community website <http://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron job.
+-  If this field is empty, data will be sent anonymously if you choose 'Share' 
+   for the `UsageStats <#usagestats>`__ preference.
 
-    **Important**
+.. Warning::
 
-    This system preference depends on the `UsageStats <#usagestats>`__
-    preference. Set that to 'Share' to share your information. If this
-    field is empty data will be sent anonymously if you choose 'Share'
-    for the `UsageStats <#usagestats>`__ preference.
+   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
+   preference is set to "No" (don't share).
 
 .. _usagestatslibrarytype-label:
 
 UsageStatsLibraryType
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: public
-
-Asks: The library type \_\_\_ will be shown on the `Hea Koha community
-website <http://hea.koha-community.org>`__.
+Asks: The library type to be shown on the `Hea Koha community
+website <http://hea.koha-community.org>`__: \_\_\_.
 
 Values:
 
@@ -1081,6 +1084,8 @@ Values:
 
 -  subscription
 
+Default: public
+
 Description:
 
 -  This data is stored to help track usage of Koha around the world. If
@@ -1088,18 +1093,18 @@ Description:
    `Hea Koha community website <http://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
-    **Important**
+.. Warning::
 
-    This system preference depends on the `UsageStats <#usagestats>`__
-    preference. Set that to 'Share' to share your information.
+   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
+   preference is set to "No" (don't share).
 
 .. _usagestatslibraryurl-label:
 
 UsageStatsLibraryUrl
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The library URL \_\_\_ will be shown on the `Hea Koha community
-website <http://hea.koha-community.org>`__.
+Asks: The library URL to be shown on the `Hea Koha community
+website <http://hea.koha-community.org>`__:  \_\_\_.
 
 Description:
 
@@ -1108,9 +1113,9 @@ Description:
    `Hea Koha community website <http://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
-    **Important**
+.. Warning::
 
-    This system preference depends on the `UsageStats <#usagestats>`__
-    preference. Set that to 'Share' to share your information.
+   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
+   preference is set to "No" (don't share).
 
 

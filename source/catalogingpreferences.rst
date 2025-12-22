@@ -244,7 +244,7 @@ Description:
 MergeReportFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Display the following fields for deleted records after merge: \_\_\_
+Asks: Show the following fields for deleted records after a merge: \_\_\_
 
 Description:
 
@@ -684,14 +684,14 @@ Exporting
 BibtexExportAdditionalFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Include following fields when exporting BibTeX
+Asks: Include the following fields when exporting BibTeX
 
 Description:
 
 -  Use one line per tag in the format BT\_TAG: TAG$SUBFIELD ( e.g. lccn:
    010$a )
 
--  To specify multiple marc tags/subfields as targets for a repeating
+-  To specify multiple MARC tags/subfields as targets for a repeating
    BibTex tag, use the following format: BT\_TAG: [TAG2$SUBFIELD1,
    TAG2$SUBFIELD2] ( e.g. notes: [501$a, 505$g] )
 
@@ -721,14 +721,14 @@ Description:
 RisExportAdditionalFields
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Include following fields when exporting RIS
+Asks: Include the following fields when exporting RIS
 
 Description:
 
 -  Use one line per tag in the format RIS\_TAG: TAG$SUBFIELD ( e.g. LC:
    010$a )
 
--  To specify multiple marc tags/subfields as targets for a repeating
+-  To specify multiple MARC tags/subfields as targets for a repeating
    RIS tag, use the following format: RIS\_TAG: [TAG2$SUBFIELD1,
    TAG2$SUBFIELD2] ( e.g. NT: [501$a, 505$g] )
 
@@ -1517,9 +1517,9 @@ Description:
 SubfieldsToAllowForRestrictedBatchmod
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Define a list of subfields for which editing is authorized when
+Asks: List of subfields for which editing is authorized when
 :ref:`items\_batchmod\_restricted permission <permission-items-batchmod-restricted-label>`
-is enabled, separated by spaces. \_\_\_
+is enabled, separated by spaces: \_\_\_
 
 Examples:
 
@@ -1536,7 +1536,7 @@ Description:
 
        **Note**
 
-       The FA framework is excluded from the permission. If the pref is
+       The FA framework is excluded from the permission. If the system preference is
        empty, no fields are restricted.
 
 .. _subfieldstoallowforrestrictedediting-label:
@@ -1544,9 +1544,9 @@ Description:
 SubfieldsToAllowForRestrictedEditing
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Define a list of subfields for which editing is authorized when
+Asks: List of subfields for which editing is authorized when
 :ref:`edit\_items\_restricted permission <permission-edit-items-restricted-label>`
-is enabled, separated by spaces. \_\_\_
+is enabled, separated by spaces: \_\_\_
 
 Examples:
 
@@ -1564,7 +1564,7 @@ Description:
        **Note**
 
        The Fast Add (FA) framework is excluded from the permission. If
-       the pref is empty, no fields are restricted.
+       the system preference is empty, no fields are restricted.
 
 .. _subfieldstousewhenprefill-label:
 

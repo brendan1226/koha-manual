@@ -102,11 +102,11 @@ AuthorityControlledIndicators
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Use the following text to edit how authority records control indicators
-of attached biblio fields (and possibly subfield $2). Lines starting with a
+of attached bibliographic fields (and possibly subfield $2). Lines starting with a
 comment symbol (#) are skipped. Each line should be of the form: (marc21|unimarc),
 tag, ind1:(auth1|auth2|some_value), ind2:(auth1|auth2|thesaurus|some_value).
 Here auth1 and auth2 refer to the indicators of the authority record, tag is a
-biblio field number or an asterisk (*), and some_value is a fixed value
+bibliographic field number or an asterisk (*), and some_value is a fixed value
 (one character). The MARC21 option thesaurus refers to indicators controlled by
 authority field 008/11 and 040$f.
 
@@ -115,10 +115,10 @@ Description:
 -  Used when merging authorities.
 
 -  Controls how the indicators of linked authority records affect the
-   corresponding biblio indicators. Currently, the default value is fine-tuned
+   corresponding bibliograpic indicators. Currently, the default value is fine-tuned
    for MARC21 and copies the authority indicators for UNIMARC.
 
--  For example, a MARC21 field 100 in a biblio record should pick its first
+-  For example, a MARC21 field 100 in a bibliographic record should pick its first
    indicator from the linked authority record. The second indicator is not
    controlled by the authority. This report supports such MARC conventions.
 
@@ -576,8 +576,6 @@ Description:
 LinkerKeepStale
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not
-
 Asks: \_\_\_ keep existing links to authority records for headings where
 the linker is unable to find a match.
 
@@ -585,7 +583,10 @@ Values:
 
 -  Do
 
--  Do not
+-  Don't
+
+Default: Don't
+
 
 Description:
 
@@ -668,8 +669,6 @@ Description:
 LinkerRelink
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do
-
 Asks: \_\_\_ relink headings that have previously been linked to
 authority records.
 
@@ -677,13 +676,15 @@ Values:
 
 -  Do
 
--  Do not
+-  Don't
+
+Default: Do
 
 Description:
 
 -  When set to 'Do', the linker will confirm the links for headings that
    have previously been linked to an authority record when it runs,
-   correcting any incorrect links it may find. When set to 'Do not', any
+   correcting any incorrect links it may find. When set to 'Don't', any
    heading with an existing link will be ignored, even if the existing
    link is invalid or incorrect.
 

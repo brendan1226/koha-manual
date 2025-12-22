@@ -405,16 +405,16 @@ Description:
 HidePersonalPatronDetailOnCirculation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ hide patrons phone number, email address, street address
-and city in the circulation page
-
-Default: Don't
+Asks: \_\_\_ a patron's phone number, email address, street address
+and city on the circulation page.
 
 Values:
 
--  Don't
+-  Don't hide
 
--  Do
+-  Hide
+
+Default: Don't hide
 
 Description:
 
@@ -423,7 +423,7 @@ Description:
    (under their picture, if they have one) on the
    :ref:`circulation page <checking-items-out-label>`.
 
--  When set to 'Do', this information will only be visible on the patron's
+-  When set to 'Hide', this information will only be visible on the patron's
    detail page.
 
 .. _holdsautofill-label:
@@ -781,10 +781,10 @@ Description:
 AllFinesNeedOverride
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Require
-
-Asks: \_\_\_ staff to manually override all fines, even fines less than
-:ref:`noissuescharge <noissuescharge-label>`.
+Asks: \_\_\_ staff to manually override all fines, even fines less than set in the
+:ref:`noissuescharge <noissuescharge-label>` system preference. Enabling this system 
+preference will block all checkouts for patrons with fines both via the web-based 
+self-checkout system and via SIP.
 
 Values:
 
@@ -792,12 +792,14 @@ Values:
 
 -  Require
 
+Default: Require
+
 Description:
 
 -  This preference let's you decide if you want to always be warned that
    the patron has fines when checking out. If you have it set to
    'Require' then no matter how much money the patron owes a message
-   will pop up warning you that the patron owes money.
+   will pop up warning you that the patron owes money.  
 
 .. _allowfineoverride-label:
 
@@ -807,7 +809,7 @@ AllowFineOverride
 Default: Don't allow
 
 Asks: \_\_\_ staff to manually override and check out items to patrons
-who have more than :ref:`noissuescharge <noissuescharge-label>` in fines.
+who have more in fines than set in the :ref:`noissuescharge <noissuescharge-label>` system preference.
 
 Values:
 
@@ -983,7 +985,9 @@ AllowRenewalLimitOverride
 Default: Allow
 
 Asks: \_\_\_ staff to manually override the renewal limit and renew a
-checkout when it would go over the renewal limit.
+checkout when it would go over the renewal limit or be premature for the 
+"No renewal before" setting in the circulation policy or has been scheduled 
+for automatic renewal.
 
 Values:
 
@@ -1034,27 +1038,27 @@ AllowReturnToBranch
 
 Default: to any library
 
-Asks: Allow materials to be returned to \_\_\_
+Asks: Allow items to be checked in \_\_\_
 
 Values:
 
--  either the library the item is from or the library it was checked out
+-  either at the library the item is from or the library it was checked out
    from.
 
--  only the library the item is from.
+-  only at the library the item is from.
 
--  only the library the item was checked out from.
+-  only at the library the item was checked out from.
 
--  to any library.
+-  at any library.
 
 Description:
 
 -  This preference lets the library system decide how they will accept
    returns. Some systems allow for items to be returned to any library
    in the system (the default value of this preference) others want to
-   limit item returns to only specific branches. This preference will
-   allow you to limit item returns (checkins) to the branch(es) set in
-   the value.
+   limit item returns to only specific libraries. This preference will
+   allow you to limit item returns (checkins) to the library (libraries) 
+   set in the value.
 
 .. _allowtoomanyoverride-label:
 
@@ -1125,8 +1129,8 @@ AutomaticItemReturn
 
 Default: Do
 
-Asks: \_\_\_ automatically transfer items to their home branch when they
-are returned.
+Asks: \_\_\_ automatically transfer items to their home library when they
+are checked in.
 
 Values:
 
@@ -1137,13 +1141,13 @@ Values:
 Description:
 
 -  This preference is a binary setting which determines whether an item
-   is returned to its home branch automatically or not. If set to
+   is returned to its home library automatically or not. If set to
    "Don't", the staff member checking an item in at a location other
-   than the item's home branch will be asked whether the item will
-   remain at the non-home branch (in which case the new location will be
+   than the item's home library will be asked whether the item will
+   remain at the non-home library (in which case the new location will be
    marked as a holding location) or returned. Setting it to "Do" will
-   ensure that items checked in at a branch other than their home branch
-   will be sent to that home branch.
+   ensure that items checked in at a library other than their home library
+   will be sent to that home library.
 
 .. _autoreturncheckedoutitems-label:
 
@@ -1619,7 +1623,7 @@ Description:
 NoticeBcc
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Send all notices as a BCC to this email address \_\_\_
+Asks: Send all notices as a BCC to this email address: \_\_\_
 
 This preference makes it so that a librarian can get a copy of every
 notice sent out to patrons.
@@ -1636,7 +1640,7 @@ OnSiteCheckoutAutoCheck
 
 Default: Don't enable
 
-Asks: \_\_\_ onsite checkout by default if last checkout was an onsite one.
+Asks: \_\_\_ on-site checkout by default if last checkout was an on-site one.
 
 Values:
 
@@ -1646,7 +1650,7 @@ Values:
 
 Description:
 
--  This preference allows you specify that if a preceding checkout was an onsite
+-  This preference allows you specify that if a preceding checkout was an on-site
    checkout, then the 'On-site checkout' checkbox will be ticked
    ready for the next checkout.
 
@@ -1680,10 +1684,8 @@ Description:
 OnSiteCheckoutsForce
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Disable
-
-Asks: \_\_\_ the on-site for all cases (Even if a user is debarred,
-etc.).
+Asks: \_\_\_ the on-site checkout for all cases (even if a patron is debarred
+or under similar restrictions).
 
 Values:
 
@@ -1692,6 +1694,8 @@ Values:
 -  Enable
 
    |image31|
+
+Default: Disable
 
 Description:
 
@@ -1708,7 +1712,7 @@ OPACFineNoRenewalsBlockAutoRenew
 Default: Allow
 
 Asks: If a patron owes more than the value of :ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`,
-\_\_\_ his/her auto renewals.
+\_\_\_ their auto-renewals.
 
 Values:
 
@@ -1721,7 +1725,7 @@ Values:
 OverdueNoticeCalendar
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ when working out the period for overdue notices
+Asks: \_\_\_ when working out the period for overdue notices.
 
 Default: Ignore calendar
 
@@ -1793,8 +1797,8 @@ OverduesBlockCirc
 
 Default: Ask for confirmation
 
-Asks: \_\_\_ when checking out to a borrower that has overdues
-outstanding
+Asks: \_\_\_ when checking out to a patron that has overdues
+outstanding.
 
 Values:
 
@@ -1906,7 +1910,7 @@ Description:
 RenewAccruingItemWhenPaid
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: If a patron pays off all fines on an overdue item that is accruing fines
+Asks: If a patron pays off all fines on an overdue item that is accruing fines, 
 \_\_\_  the item automatically.
 
 Default: Don't renew
@@ -1949,8 +1953,8 @@ RenewalSendNotice
 
 Default: Don't send
 
-Asks: \_\_\_\_ a renewal notice according to patron checkout alert
-preferences.
+Asks: \_\_\_\_ a renewal notice according to patron's messaging preferences for 
+'Item checkout'.
 
 Values:
 
@@ -1978,8 +1982,6 @@ Description:
 RentalFeesCheckoutConfirmation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: do not ask
-
 Asks: When checking out an item with rental fees, \_\_\_ for
 confirmation.
 
@@ -1989,7 +1991,9 @@ Values:
 
   |image1183|
 
--  do not ask
+-  don't ask
+
+Default: don't ask
 
 Description:
 
@@ -2004,7 +2008,7 @@ ReturnBeforeExpiry
 
 Default: Don't require
 
-Asks: \_\_\_ patrons to return books before their accounts expire (by
+Asks: \_\_\_ patrons to return items before their accounts expire (by
 restricting due dates to before the patron's expiration date).
 
 Values:
@@ -2027,16 +2031,15 @@ Description:
 StaffSearchResultsDisplayBranch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: the library the item is held by
-
-Asks: For search results in the staff client, display the branch of
-\_\_\_
+Asks: For search results in the staff interface, display \_\_\_
 
 Values:
 
 -  the library the item is from
 
 -  the library the items is held by
+
+Default: the library the item is held by
 
 .. _switchonsitecheckouts-label:
 
@@ -2306,7 +2309,7 @@ UseTransportCostMatrix
 Default: Don't use
 
 Asks: \_\_\_ Transport Cost Matrix for calculating optimal holds filling
-between branches.
+between libraries.
 
 Values:
 
@@ -2319,13 +2322,13 @@ Description:
 -  If the system is configured to use the :ref:`Transport cost
    matrix <transport-cost-matrix-label>` for filling holds, then when
    attempting to fill a hold, the system will search for the lowest cost
-   branch, and attempt to fill the hold with an item from that branch
-   first. Branches of equal cost will be selected from randomly. The
-   branch or branches of the next highest cost shall be selected from
-   only if all the branches in the previous group are unable to fill the
+   library, and attempt to fill the hold with an item from that library
+   first. Libraries of equal cost will be selected from randomly. The
+   library or libraries of the next highest cost shall be selected from
+   only if all the libraries in the previous group are unable to fill the
    hold.
 
-   The system will use the item's current holding branch when
+   The system will use the item's current holding library when
    determining whether the item can fulfill a hold using the Transport
    Cost Matrix.
 
@@ -3477,7 +3480,7 @@ HoldsSplitQueue
 
 Default: nothing
 
-Asks: In the staff client, split the holds queue into separate tables by \_\_\_
+Asks: In the staff interface, split the holds queue into separate tables by \_\_\_
 
 Values:
 
@@ -4025,15 +4028,15 @@ Housebound module
 HouseboundModule
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Disable
-
-Asks: \_\_\_ housebound module
+Asks: \_\_\_ housebound module.
 
 Values:
 
 -  Disable
 
 -  Enable
+
+Default: Disable
 
 Description:
 
@@ -4218,7 +4221,7 @@ CircSidebar
 
 Default: Deactivate
 
-Asks: \_\_\_ the navigation sidebar on all Circulation pages.
+Asks: \_\_\_ the navigation sidebar on all circulation pages.
 
 Values:
 
@@ -4400,6 +4403,10 @@ Description:
    filtering holds placed 2 days ago. This preference allows you to set
    this default filter to any number of days.
 
+.. Note::
+
+   The default end date is controlled by the system preference :ref:`ConfirmFutureHolds <confirmfutureholds-label>`.
+
 .. _itembarcodefallbacksearch-label:
 
 itemBarcodeFallbackSearch
@@ -4451,7 +4458,7 @@ Values:
 
 -  Don't filter
 
--  EAN-13 or zero-padded UPC-A from
+-  EAN-13 or zero-padded UPC-A form
 
 -  Remove spaces from
 
@@ -4459,6 +4466,11 @@ Values:
 
    -  This format is common among those libraries migrating from Follett
       systems
+
+.. Warning::
+
+   Mind that any leading or trailing whitespace in a barcode gets removed before 
+   this filter.
 
 .. _noticecss-label:
 
@@ -4571,8 +4583,6 @@ Description:
 ShowAllCheckins
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not show
-
 Asks: \_\_\_ all items in the "Checked-in items" list, even items that
 were not checked out.
 
@@ -4581,6 +4591,8 @@ Values:
 -  Don't show
 
 -  Show
+
+Default: Don't show
 
 Description:
 
@@ -4669,21 +4681,21 @@ Description:
 UpdateTotalIssuesOnCirc
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Do not
-
-Asks: \_\_\_ update a bibliographic record's total issues count whenever
-an item is issued
+Asks: \_\_\_ update a bibliographic record's total checkouts count whenever
+an item is checked out.
 
 Values:
 
 -  Do
 
-       **Important**
+   .. Important::
 
-       This increases server load significantly; if performance is a
-       concern, use the :ref:`cron job <cron-track-total-checkouts-label>` to update the total issues count instead.
+   This increases server load significantly; if performance is a concern, use the 
+   :ref:`cron job <cron-track-total-checkouts-label>` to update the total issues count instead.
 
--  Do not
+-  Don't
+
+Default: Don't
 
 Description:
 
@@ -4853,8 +4865,8 @@ Lost item policy
 DefaultLongOverdueChargeValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Charge a lost item to the borrower's account when the
-:ref:`LOST authorized value <lost-av-category-label>` of the item changes to
+Asks: Charge a lost item to the patron's account when the
+:ref:`LOST authorized value <lost-av-category-label>` of the item changes to: 
 \_\_\_
 
 Values:
@@ -5191,9 +5203,7 @@ Description:
 RestrictionBlockRenewing
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Allow
-
-Asks: If patron is restricted, \_\_\_ renewing of items from the staff
+Asks: If a patron is restricted, \_\_\_ renewing of items from the staff
 interface and via the
 :ref:`misc/cronjobs/automatic_renewals.pl <cron-automatic-renewal-label>`
 cronjob.
@@ -5202,6 +5212,8 @@ Values:
 
 - Allow
 - Block
+
+Default: Allow
 
 Description:
 
@@ -5351,7 +5363,7 @@ ClaimReturnedLostValue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Use the :ref:`LOST authorized value <lost-av-category-label>` \_\_\_ to
-represent returns claims.
+represent 'claims returned'.
 
 Values:
 
@@ -5364,6 +5376,10 @@ Description:
 -  This system preference enables the :ref:`return claims feature <return-claim-label>`
 
 -  This will be the status assigned to items that have been claimed as returned.
+
+.. Warning::
+
+   This will not update the lost status of the item if there is already an existing lost status set.
 
 .. Attention::
 
@@ -5622,16 +5638,16 @@ Description:
 SelfCheckInModule
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't enable
-
 Asks: \_\_\_ the standalone self check-in module (available at:
-/cgi-bin/koha/sci/sci-main.pl
+/cgi-bin/koha/sci/sci-main.pl).
 
 Values:
 
 -  Don't enable
 
 -  Enable
+
+Default: Don't enable
 
 Description:
 
@@ -5694,7 +5710,7 @@ AutoSelfCheckAllowed, AutoSelfCheckID and AutoSelfCheckPass
    machine with a staff username and password by storing the username
    and password for automatic login.
 
-Asks: \_\_\_ the web-based self checkout system to automatically login
+Asks: \_\_\_ the web-based self-checkout system to automatically log in
 with this staff login \_\_\_ and this password \_\_\_.
 
 AutoSelfCheckAllowed default: Don't allow
@@ -5987,15 +6003,15 @@ Description:
 WebBasedSelfCheck
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the web-based self checkout system.
-
-Default: Don't enable
+Asks: \_\_\_ the web-based self-checkout system.
 
 Values:
 
 -  Don't enable
 
 -  Enable
+
+Default: Don't enable
 
 Description:
 
@@ -6015,15 +6031,15 @@ Stock rotation module
 StockRotation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the stock rotation module
-
-Default: Disable
+Asks: \_\_\_ the stock rotation module.
 
 Values:
 
 -  Disable
 
 -  Enable
+
+Default: Disable
 
 Description:
 

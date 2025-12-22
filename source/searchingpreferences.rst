@@ -362,7 +362,7 @@ Description:
 QueryRegexEscapeOptions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ regular expressions within strings.
+Asks: \_\_\_ regular expressions within query strings.
 
 Default: Escape
 
@@ -1108,7 +1108,8 @@ Description:
 PassItemMarcToXSLT
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ make item MARC tags available to XSLT stylesheets.
+Asks: \_\_\_ make item MARC fields (MARC21 952, UNIMARC 995) available to XSLT 
+stylesheets for OPAC and staff interface results pages.
 
 Default: Don't
 

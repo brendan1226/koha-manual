@@ -479,8 +479,7 @@ Description:
 patronimages
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ images to be uploaded and shown for patrons on the staff
-client.
+Asks: \_\_\_ images to be uploaded and shown for patrons on the staff interface.
 
 Default: Allow
 
@@ -506,7 +505,7 @@ Description:
 PatronsPerPage
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: By default, show \_\_\_ results per page in the staff client.
+Asks: By default, show \_\_\_ results per page in the staff interface.
 
 Default: 20
 
@@ -1070,16 +1069,16 @@ Description:
 FallbackToSMSIfNoEmail
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ Send purchase suggestion messages by SMS if no patron email is 
+Asks: \_\_\_ sending purchase suggestion messages by SMS if no patron email is 
 defined.
-
-Default: Disable
 
 Values:
 
 -  Disable
 
 -  Enable
+
+Default: Disable
 
 Description:
 
@@ -1450,7 +1449,7 @@ CollapseFieldsPatronAddForm
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When adding new patrons or editing existing patrons, collapse the 
-following fields from the full form (can still be expanded later)
+following fields from the full form (can still be expanded later): \_\_\_
 
 Values:
 
@@ -1472,9 +1471,9 @@ Values:
 
 -  Main address
 
--  OPAC/Staff login
+-  OPAC/Staff interface login
 
--  Organization/Patron identity
+-  Patron identity
 
 -  Patron account flags (existing patrons)
 
@@ -1681,7 +1680,7 @@ Default:
 
 -  Main address - ZIP/Postal code
 
--  Main address - street number
+-  Main address - Street number
 
 Description:
 

@@ -33,7 +33,8 @@ FRBRizeEditions
 
 Default: Don't show
 
-Asks: \_\_\_ other editions of an item on the staff client
+Asks: \_\_\_ other editions of an item on the staff interface (if found by one 
+of the services below).
 
 Values:
 
@@ -270,7 +271,7 @@ Values:
 Babeltheque\_url\_js
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ Defined the url for the Babelthèque javascript file (for example 
+Asks: Use this URL for the Babelthèque javascript file: \_\_\_ (e.g.  
 http://www.babeltheque.com/bw\_XX.js)
 
 .. _babeltheque-url-update-label:
@@ -278,8 +279,8 @@ http://www.babeltheque.com/bw\_XX.js)
 Babeltheque\_url\_update
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ Defined the url for the Babelthèque update periodically
-(eq. http://www.babeltheque.com/.../file.csv.bz2).
+Asks: Use this URL for the Babelthèque periodic update: \_\_\_ (e.g. 
+http://www.babeltheque.com/.../file.csv.bz2).
 
 .. _baker-and-taylor-label:
 
@@ -987,7 +988,7 @@ NovelistSelectStaffEnabled
 
 Default: Don't add
 
-Asks: \_\_\_ Novelist Select content to the Staff client (requires that
+Asks: \_\_\_ Novelist Select content to the staff interface (requires that
 you have entered in a user profile and password, which can be seen in
 image links).
 
@@ -1002,12 +1003,12 @@ Values:
 NovelistSelectStaffProfile
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Access Novelist Select using user profile \_\_\_ on the staff client
+Asks: Access Novelist Select using user profile \_\_\_ on the staff interface.
 
 Description:
 
 -  Without this value being set, Novelist features will be disabled on the staff
-   client until a correct profile is obtained from Novelist and entered into
+   interface until a correct profile is obtained from Novelist and entered into
    the field.
 
       **Note**
@@ -1021,7 +1022,7 @@ NovelistSelectStaffView
 
 Default: in a tab
 
-Asks: Display Novelist Select staff content \_\_\_.
+Asks: Display Novelist Select staff interface content \_\_\_.
 
 Values:
 

@@ -282,13 +282,13 @@ SubscriptionDuplicateDroppedInput
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: List of fields which must not be rewritten when a subscription is
-duplicated (Separated by pipe \|) \_\_\_
+duplicated (separated by pipe \|) \_\_\_
 
 Description:
 
 -  When duplicating a subscription (new as duplicate) sometimes you don't want 
-   all of the fields duplicated. Using this preference you can list the fields 
-   that you don't want to be duplicated. These field names come from the
+   all of the fields duplicated. Using this system preference you can list the 
+   fields that you don't want to be duplicated. These field names come from the
    subscription table in the Koha database. Learn what fields are in
    that table on the `Koha DB
    Schema <http://schema.koha-community.org/main/tables/subscription.html>`__

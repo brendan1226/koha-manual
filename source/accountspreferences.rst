@@ -130,13 +130,13 @@ AccountAutoReconcile
 
 Asks: \_\_\_ reconcile patron balances automatically on each transaction adding debits or credits.
 
-Default: Do not
-
 Values:
 
 -  Do
 
--  Do not
+-  Don't
+
+Default: Don't
 
 Description:
 

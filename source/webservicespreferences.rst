@@ -70,16 +70,16 @@ IdRef
 IdRef
 ^^^^^^^^^^^^^^^^^^
 
-Default: Disable
-
 Asks: \_\_\_ the IdRef webservice from the OPAC detail page. IdRef
-allows to request authorities from the Sudoc database.
+allows requests for authorities from the Sudoc database.
 
 Values:
 
 -  Disable
 
 -  Enable
+
+Default: Disable
 
 Description:
 
@@ -240,7 +240,7 @@ OAI-PMH:AutoUpdateSets
 
 Default: Disable
 
-Asks: \_\_\_ automatic update of OAI-PMH sets when a bibliographic
+Asks: \_\_\_ automatic update of OAI-PMH sets when a bibliographic or item 
 record is created or updated.
 
 Values:

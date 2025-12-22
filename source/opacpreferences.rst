@@ -408,7 +408,7 @@ Asks: Show \_\_\_ as the name of the library on the OPAC.
 OpacAdditionalStylesheet
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Include the additional CSS stylesheet \_\_\_ to override specified
+Asks: Include the additional CSS stylesheet \_\_\_ to override specific
 settings from the default stylesheet.
 
 Description:
@@ -667,7 +667,7 @@ OpacHighlightedWords Default: Don't highlight
 NotHighlightedWords Default: and\|or\|not
 
 Asks: \_\_\_ words the patron searched for in their search results and
-detail pages; To prevent certain words from ever being highlighted,
+detail pages. To prevent certain words from ever being highlighted,
 enter a list of stopwords here \_\_\_ (separate columns with \|)
 
 OpacHighlightedWords Values:
@@ -909,14 +909,14 @@ OpacMaxItemsToDisplay
 
 Default: 50
 
-Asks: Display up to \_\_\_ items on the bibliographic record detail page
+Asks: Display up to \_\_\_ items on the bibliographic record detail page.
 
 Description:
 
 -  This system preference will help with slow load times on the bibliographic
    detail pages by limiting the number of items to display by default.
    If the bibliographic record has more items than this, a link is displayed instead
-   that allows the user to choose to display all items.
+   that allows the patron to choose to display all items.
 
 .. _opacmetadescription-label:
 
@@ -1316,7 +1316,7 @@ OpacSeparateHoldings default: Don't separate
 OpacSeparateHoldingsBranch default: home library
 
 Asks: \_\_\_ items display into two tabs, where the first tab contains
-items whose \_\_\_ is the logged in user's library. The second tab will
+items whose \_\_\_ is the logged in patron's library. The second tab will
 contain all other items.
 
 OpacSeparateHoldings values:
@@ -1476,14 +1476,14 @@ Asks: \_\_\_ unused authorities in the OPAC authority browser.
 
 Values:
 
--  Do not show
+-  Don't show
 
 -  Show
+   
+   .. Warning::
 
-   -  **Important**
-
-          Requires that the :ref:`OpacAuthorities <OpacAuthorities-label>`
-          preference is set to 'Allow'
+   Requires that the :ref:`OpacAuthorities <OpacAuthorities-label>` preference is set 
+   to 'Allow'.
 
 Description:
 
@@ -1647,11 +1647,13 @@ OPACUserSummary
 
 Default: Show
 
-Asks: \_\_\_ a summary of a logged in user's checkouts, overdues, holds and fines on the mainpage
+Asks: \_\_\_ a summary of a logged in patron's checkouts, overdues, holds and charges 
+on the OPAC start page
 
 Description:
 
--  When activated, this preference system replaces the login form on the OPAC main page by a summary when the user is logged in.
+-  When activated, this preference system replaces the login form on the OPAC main page 
+   by a summary when the patron is logged in.
 
 .. _opacxsltdetailsdisplay-label:
 
@@ -2121,7 +2123,7 @@ OpacBrowser
 
 Default: Don't allow
 
-Asks: \_\_\_ patrons to browse subject authorities on OPAC
+Asks: \_\_\_ patrons to browse subject authorities on the OPAC.
 
 Values:
 
@@ -2216,7 +2218,7 @@ OpacCloud
 
 Default: Don't show
 
-Asks: \_\_\_ a subject cloud on OPAC
+Asks: \_\_\_ a subject cloud on the OPAC.
 
 Values:
 
@@ -2234,16 +2236,16 @@ Values:
 OPACDetailQRCode
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't enable
-
 Asks: \_\_\_ the option to show a QR Code on the OPAC bibliographic detail
 page.
 
 Values:
 
--  Don't enable
+-  Disable
 
 -  Enable
+
+Default: Disable
 
 Description:
 
@@ -2257,10 +2259,7 @@ Description:
 OPACFinesTab
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Allow
-
-Asks: \_\_\_ patrons to access the Fines tab on the 'your summary' page on
-the OPAC.
+Asks: \_\_\_ patrons to access the charges tab on their account page on the OPAC.
 
 Values:
 
@@ -2269,6 +2268,8 @@ Values:
    -  :ref:`opacuserlogin <opacuserlogin-label>` needs to be set to 'allow'
 
 -  Don't allow
+
+Default: Allow
 
 .. _opacholdnotes-label:
 
@@ -2932,7 +2933,7 @@ OpacAllowPublicListCreation
 
 Default: Allow
 
-Asks: \_\_\_ opac users to create public lists.
+Asks: \_\_\_ OPAC users to create public lists.
 
 Values:
 
@@ -3016,7 +3017,7 @@ OPACFineNoRenewalsIncludeCredits
 Default: Include
 
 Asks: \_\_\_ outstanding/unapplied credits when applying the OPACFineNoRenewals
-rule to users
+rule to patrons.
 
 Values:
 
@@ -3370,7 +3371,7 @@ OPACPrivacy
 Default: Don't allow
 
 Asks: \_\_\_ patrons to choose their own privacy settings for their
-reading history.
+checkout history.
 
     **Important**
 
@@ -3728,19 +3729,19 @@ See also:
 PatronSelfRegistrationConfirmEmail
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ users to confirm their email address by entering it twice.
-
-Default: Do not require
+Asks: \_\_\_ patrons to confirm their email address by entering it twice.
 
 Values:
 
--  Do not require
+-  Don't require
 
 -  Require
 
+Default: Don't require
+
 Description:
 
--  If this preference is set to 'Require', users will have to enter their email
+-  If this preference is set to 'Require', patrons will have to enter their email
    address twice.
 
 -  Make sure to enable this system preference if
@@ -3813,7 +3814,7 @@ Default: Don't consider
 
 Description:
 
--  If "Consider" is selected, this system preference will prevent the user from creating several
+-  If "Consider" is selected, this system preference will prevent the patron from creating several
    accounts with the same email address. An error message will appear at the top of the self-registration page.
 
 |emailmustbeunique|
