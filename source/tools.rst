@@ -3410,8 +3410,9 @@ The criteria:
 -  Interface: allow to limit for example to the actions done by the REST API of by SIP
 -  Display from / Display to: allow to see only the actions done up to, from, or between dates
 
-To see the possible values for the Actions related to a module, the kind of Object per module, and what is displayed as Info, check the table in `the wiki <https://wiki.koha-community.org/wiki/SQL_Reports_Library#action_logs>_.
-
+To see the possible values for the Actions related to a module, the kind of
+Object per module, and what is displayed as Info, check the table in
+`the wiki <https://wiki.koha-community.org/wiki/SQL_Reports_Library#action_logs>`_.
 
 A query for all logs related to the Circulation module produces a result
 
