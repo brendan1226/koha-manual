@@ -820,17 +820,15 @@ See also:
 displayFacetCount
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ facet counts. The relevance of these numbers highly depends on the 
-value of the :ref:`maxRecordsForFacets <maxrecordsforfacets-label>` preference. 
-Applies to OPAC and staff interface.
-
-Default: Don't show
+Asks: \_\_\_ facet counts.
 
 Values:
 
 -  Don't show
 
 -  Show
+
+Default: Don't show
 
 Description:
 
@@ -840,17 +838,17 @@ Description:
 
    |searchresults-facets|
 
--  The relevance of these numbers highly depends on the value of the
-   :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` preference.
+-  The relevance of these numbers depends on the value of
+   :ref:`maxRecordsForFacets <maxRecordsForFacets-label>`.
 
 -  Showing these numbers can potentially affect the performance of your
-   searching, so test your system with different values for this preference to
-   see what works best.
+   searching, so test your system with different values for this system
+   preference to see what works best.
 
 .. Warning::
 
-   This preference only works with Zebra. Elasticsearch shows the facet count 
-   by default, and does not affect search performance.
+   This system preference only works with Zebra. Elasticsearch shows the facet
+   count by default, and does not affect search performance.
 
 .. _displaylibraryfacets-label:
 
@@ -980,8 +978,8 @@ Description:
 .. Warning::
 
    This system preference only works with Zebra. The higher this number the 
-   longer it will take for your search results to return, so test with various 
-   different values to find the best balance according to your resources. 
+   longer it will take for your search results to return, so test with different
+   values to find the best balance according to your system resources.
 
    Elasticsearch shows the total number of facets by default.
 

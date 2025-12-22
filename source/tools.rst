@@ -3374,22 +3374,23 @@ depending on their usage.
 .. _log-viewer-label:
 
 Log viewer
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. Note::
 
    Only staff with the
    :ref:`view\_system\_logs permission <permission-view-system-logs-label>`
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
-   will have access to this tool.
+   have access to the log viewer.
 
 -  *Get there:* More > Tools > Additional tools > Log viewer
 
-Actions within the Koha system are tracked in log files. Your :ref:`Logs <logs-label>` system
-preferences can be changed to prevent the logging of
-different actions. These logs can be viewed using the log viewer.
+Actions in Koha are tracked in log files. The
+:ref:`log system preferences <logs-label>` determine what actions are logged.
+These logs are viewed using the log viewer.
 
-Some actions are tracked by default, such as system preferences modifications, or search engine mappings updates.
+Some actions are tracked by default, such as changes to system preferences and
+search engine mappings.
 
 |logviewer|
 
@@ -3399,24 +3400,25 @@ Some actions are tracked by default, such as system preferences modifications, o
    module are not logged. Change your :ref:`logs preferences<logging-label>`
    to log actions from a module.
 
-Choosing different combinations of menu options will produce the log
-file for that query.
+Use the log viewer options to filter the log entry results:
 
-The criteria: 
+:Librarian: a staff member that performed an action (0 if done by Koha)
+:Modules: select a specific module
+:Actions: the type of action, such as modify and add
+:Object: the identifier for the object the action was performed on, for
+         example the biblionumber, itemnumber, or borrowernumber
+:Info: additional information about an action, such as a system preference
+       name (or partial name) or a barcode
+:Interface: where the action originated from, such as the staff interface,
+            REST API, or SIP
+:Display from: show log entries from this date
+:Display to: show log entries to this date
 
--  Librarian: the borrowernumber of the staff member having done the action (or 0 if done by Koha)
--  Modules: the module(s) for which one wish to see the logs (this may be useful to avoid some noise in the results)
--  Actions: limit by the wished actions (for example update, creation).
--  Object: depending on the module, it could be biblionumber, itemnumber, borrowernumber... 
--  Info: description of the action. A word included in the description can be added if it is known (for example, a system preference name, or part of a system preference name)
--  Interface: allow to limit for example to the actions done by the REST API of by SIP
--  Display from / Display to: allow to see only the actions done up to, from, or between dates
+The values for actions, object, and info depend on the module. The
+`action logs table in the wiki <https://wiki.koha-community.org/wiki/SQL_Reports_Library#action_logs>`_
+lists some of the available values.
 
-To see the possible values for the Actions related to a module, the kind of
-Object per module, and what is displayed as Info, check the table in
-`the wiki <https://wiki.koha-community.org/wiki/SQL_Reports_Library#action_logs>`_.
-
-A query for all logs related to the Circulation module produces a result
+Example of the log viewer results for the circulation module:
 
 |logresults|
 

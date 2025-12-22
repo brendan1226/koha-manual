@@ -164,6 +164,7 @@ Site map
 ----
 
 -  :ref:`How-tos <how-tos-label>`
+
    -  :ref:`Temporarily close a library <howto_templibclosure-label>`
 
 ----

@@ -539,12 +539,13 @@ See more about indexes and which MARC fields are indexed in each in the
 
 .. _elasticsearch-searching-label:
 
-Elasticsearch advanced search
--------------------------------------------------------------------------------
+Elasticsearch advanced search syntax
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you use Elasticsearch as search engine, you can use the following advanced syntax:
+If you use the Elasticsearch search engine, you can use the following advanced
+search syntax:
 
--  Fuzzy (Spellchecker) : add a tilde (~)  to the end of each word you want to spellcheck: 
+-  Fuzzy: add a tilde (~) to the end of each word
 
    -  wierd~ searches for wired, weird
 
@@ -558,28 +559,28 @@ If you use Elasticsearch as search engine, you can use the following advanced sy
 
    -  c?at searches for chat, coat
 
--  Asterisk (\*) stands in for 0 or more characters
+-  Asterisk (\*): stands in for zero or more characters
 
-   -  c\*t searches for ct, cat, cot, coat, cut, connecticut, court, cormorant, etc.
+   -  c\*t searches for ct, cat, cot, coat, cut, connecticut, court, cormorant
 
-   -  c\*at searches for cat, chat, coat, cheat, etc.
+   -  c\*at searches for cat, chat, coat, cheat
 
-   -  cat\* searches for cat, cats, catapult, catastrophe, caterer, etc.
+   -  cat\* searches for cat, cats, catapult, catastrophe, caterer
 
-   - \*cat searches for scat, wildcat, bobcat, etc.
+   -  \*cat searches for scat, wildcat, bobcat
 
 -  Phrases: surround a phrase with quotation marks (“”) to force an exact match
 
-   -  “Pete the cat” only shows titles that have the exact phrase Pete the cat in the record
+   -  “Pete the cat” only shows titles that have the exact phrase Pete the cat
+      in the record
 
    -  “The Road” only shows titles where the is directly left of road
 
--  add minus sign (\-) to the start of each word you want to remove
+-  Minus sign (\-): add to the start of each word you want to remove
 
    -  cat -dog searches for titles with cat but not dog
 
    -  fantasy -romance searches for fantasy titles without romance in the record
-
 
 .. _item-searching-label:
 
