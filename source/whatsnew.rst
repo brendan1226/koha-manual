@@ -211,6 +211,22 @@ preference determines whether a 'Send list' button appears in
 :ref:`OPAC lists <viewing-lists-contents-label>` allowing OPAC users to send
 lists by email.
 
+**PatronSelfRegistrationAgeRestriction**
+
+The new :ref:`PatronSelfRegistrationAgeRestriction <patronselfregistrationagerestriction-label>`
+system preference allows libraries to limit the age of patrons
+:ref:`self-registering on the OPAC <opac-self-registration-label>`. This avoids
+having errors in birth years, such as 1894 instead of 1984.
+
+**PatronSelfRegistrationAlert**
+
+The new :ref:`PatronSelfRegistrationAlert <patronselfregistrationalert-label>`
+system preference determines whether a message is displayed on the staff
+interface main page to alert staff members that a new patron
+:ref:`registered on the OPAC <opac-self-registration-label>`. This is useful
+for libraries who need to check self-registered patron accounts and validate
+them.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences

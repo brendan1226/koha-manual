@@ -1095,6 +1095,12 @@ preferences.
 
 |patronregistration|
 
+.. Note::
+
+   To prevent errors in birth years, you can enable the
+   :ref:`PatronSelfRegistrationAgeRestriction <patronselfregistrationagerestriction-label>`
+   system preference. This adds a maximum age check to the self-registration.
+
 Once the patron has submitted their registration they will
 either be sent an email to confirm their account (if you have the
 :ref:`PatronSelfRegistrationVerifyByEmail <PatronSelfRegistrationVerifyByEmail-label>`
@@ -1108,7 +1114,11 @@ You can add additional instructions on this page by creating an
 :ref:`HTML customization <html-customizations-label>` with the display location
 'PatronSelfRegistrationAdditionalInstructions'.
 
-To be notified when a patron registers via the OPAC, use the :ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>` system preference.
+To be notified when a patron registers via the OPAC, use the
+:ref:`EmailPatronRegistrations <emailpatronregistrations-and-emailaddressforpatronregistrations-label>`
+system preference, or the
+:ref:`PatronSelfRegistrationAlert <patronselfregistrationalert-label>` system
+preference.
 
 Patrons registered in this way will not have a card number until assigned
 one by the library, but will have access to all OPAC functionality

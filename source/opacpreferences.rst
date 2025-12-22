@@ -3696,6 +3696,59 @@ Description:
 -  This system preference takes any HTML you'd like to display on the page the
    patron sees after successfully registering for their library card.
 
+.. _patronselfregistrationagerestriction-label:
+
+PatronSelfRegistrationAgeRestriction
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: Patron's maximum age when registering: \_\_\_
+
+Default: empty
+
+Description:
+
+-  This system preference allows libraries to limit the age of patrons
+   :ref:`self-registering on the OPAC <opac-self-registration-label>`. This
+   avoids having errors in birth years, such as 1894 instead of 1984.
+
+-  To enable the system preference, enter a numeric value, such as '100.'
+
+-  If the system preference is empty, there will be no age limit when
+   self-registering on the OPAC.
+
+.. _patronselfregistrationalert-label:
+
+PatronSelfRegistrationAlert
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ an alert on staff interface home page when there are patrons in
+the category defined by
+:ref:`PatronSelfRegistrationDefaultCategory <patronselfregistrationdefaultcategory-label>`.
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Default: Don't show
+
+Description:
+
+-  This system preference determines whether a message is displayed on the
+   staff interface main page to alert staff members that a new patron
+   :ref:`registered on the OPAC <opac-self-registration-label>`. This is useful
+   for libraries who need to check self-registered patron accounts and validate
+   them.
+
 .. _patronselfregistrationborrowermandatoryfield-label:
 
 PatronSelfRegistrationBorrowerMandatoryField
