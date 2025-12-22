@@ -496,6 +496,9 @@
 .. |defaultarticlerequestfee| image:: /images/admin/patroncirc/defaultarticlerequestfee.webp
         :alt: Default article request fee by patron category form in the circulation and fines rules page
 
+.. |defaultcheckholds| image:: /images/admin/patroncirc/defaultcheckholds.webp
+        :alt: Default checkout, hold and return policy table in the circulation and fine rules page.
+
 .. |defaultlostitemfeerefund| image:: /images/admin/patroncirc/defaultlostitemfeerefund.webp
         :alt: Default lost item fee refund on return policy, options to set the refund policy for the replacement fee as well as the processing fee
 
@@ -3916,7 +3919,6 @@
         :alt: Drop-down menu 'Clone these rules to' next to the library selection
 .. |image160| image:: /images/admin/patroncirc/rulescloned.webp
         :alt: Confirmation message that says 'The rules have been cloned.'
-.. |image161| image:: /images/admin/patroncirc/defaultcheckholds.webp
 .. |image162| image:: /images/admin/patroncirc/checkoutsperpatron.webp
 .. |image171| image:: /images/admin/patroncirc/librarytransferselect.webp
 .. |image172| image:: /images/admin/patroncirc/collectcodes.webp

@@ -2814,44 +2814,42 @@ After choosing to clone you will be presented with a confirmation message.
 .. _default-checkouts-and-hold-policy-label:
 
 Default checkout, hold, and return policy
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-You can set a default maximum number of checkouts, a default maximum number
-of holds and a hold policy that
-will be used if none is defined below for a particular item type or
-category. This is the fall back rule for defaults.
+You can set a default maximum number of checkouts, a default maximum number of
+holds and a hold policy that will be used if none is defined below for a
+particular item type or category. This is the fall back rule for defaults.
 
-|image161|
+|defaultcheckholds|
 
-From this menu you can set a default to apply to all item types and
-patrons in the library if no other option is set in the forms below.
+From this menu you can set a default to apply to all item types and patrons in
+the library if no other option is set in the forms below.
 
--  In 'Total current checkouts allowed' enter the total number of items
-   patrons can have checked out at one time
+-  Total current checkouts allowed: enter the total number of items patrons can
+   have checked out at one time
 
--  In 'Total current on-site checkouts allowed' enter the total number
-   of items patrons can have checked out on site at a time
-   (:ref:`OnSiteCheckouts <OnSiteCheckouts-label>` needs to be set to 'Enable')
+-  Total current on-site checkouts allowed: enter the total number of items
+   patrons can have checked out on site at a time
+   (:ref:`OnSiteCheckouts <onsitecheckouts-label>` needs to be set to 'Enable')
 
--  In 'Maximum total holds allowed (count)' enter the total number
-   of pending holds patrons can have at the same time.
+-  Maximum total holds allowed (count): enter the total number of pending
+   holds patrons can have at the same time.
 
--  Control where patrons can place holds from using the 'Hold Policy'
-   menu
+-  Hold policy: control where patrons can place holds from
 
-   -  From Any Library: Patrons from any library may put this item on
-      hold. (default if none is defined)
+   -  From any library: patrons from any library may put items on hold
+      (default if none is defined)
 
-   -  From Local Hold Group: Only patrons from a library in the item home
-      library’s local hold group may put this book on hold.
+   -  From local hold group: only patrons from a library in the item home
+      library's local hold group may put this book on hold
 
-   -  From Home Library: Only patrons from the item's home library may
-      put this book on hold.
+   -  From home library: only patrons from the item's home library may put
+      items on hold.
 
-   -  No Holds Allowed: No patron may put this book on hold.
+   -  No holds allowed: no patron may put items on hold.
 
--  Control where patron can pick up holds using the “Hold Pickup Library
-   Match” menu
+-  Hold and booking pickup library match: control where patron can pick up
+   holds and bookings
 
    -  any library
 
@@ -2863,17 +2861,30 @@ patrons in the library if no other option is set in the forms below.
 
    -  item's holding library
 
+-  Booking pre-processing (days): enter a number of days to prevent a new
+   booking from starting too soon after an existing booking ends. This gives
+   staff time to prepare the item between two bookings.
 
--  Control where the item returns to once it is checked in
+   .. Admonition:: Version
+
+      This option was added to Koha in version 24.11.
+
+-  Booking post-processing (days): enter a number of days to prevent a new
+   booking from ending too close to the start of an existing booking. This
+   gives staff time to receive and process the item between two bookings.
+
+   .. Admonition:: Version
+
+      This option was added to Koha in version 24.11.
+
+-  Return policy: control where the item returns to once it is checked in
 
    -  Item returns home
 
    -  Item returns to issuing branch
 
-   -  Item floats
-
-      -  When an item floats it stays where it was checked in and does
-         not ever return 'home'
+   -  Item floats: when an item floats, it stays where it was checked in and
+      does not ever return 'home'
 
    -  Item floats by library group: The item will not be transferred and will
       stay at the library it was checked in at, if the check-in library is
@@ -2881,8 +2892,8 @@ patrons in the library if no other option is set in the forms below.
       as the item's home library. If the library is not in the same float group,
       the item will be transferred back to its home library.
 
--  Once your policy is set, you can unset it by clicking the 'Unset'
-   link to the right of the rule
+Once your policy is set, you can unset it by clicking the 'Unset' button to
+the right of the rule.
 
 .. _default-checkouts-and-hold-by-category-label:
 

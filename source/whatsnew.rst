@@ -288,7 +288,8 @@ Additional features for bookings
    :ref:`item type level <item-types-label>`.
 
 -  You can define a number of booking pre-processing and post-processing
-   days in the :ref:`Default holds and bookings policies by item type <item-hold-policies-label>`.
+   days in the :ref:`Default checkout, hold, and return policy <default-checkouts-and-hold-policy-label>`
+   or in the :ref:`Default holds and bookings policies by item type <item-hold-policies-label>`.
 
 -  Use the Circulation > :ref:`Bookings to collect <bookings-to-collect-label>`
    report to check upcoming bookings at your library.
