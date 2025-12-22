@@ -1335,6 +1335,39 @@ Descriptions:
    :ref:`advanced search <advanced-searching-label>`, when using the ISSN index,
    and in the :ref:`orders advanced search in acquisitions <searching-orders-label>`.
 
+.. _showheadinguse-label:
+
+ShowHeadingUse
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ whether a MARC21 authority record contains an established heading
+that conforms to descriptive cataloguing rules, and can therefore be used as a
+main/added entry, or subject, or series title.
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Default: Don't show
+
+Description:
+
+-  When this system preference is enabled, the intended use of the authority
+   record will be shown in an authority search.
+
+   |showheadinguse|
+
+-  This is based on
+   `MARC21 field 008 <https://www.loc.gov/marc/authority/ad008.html>`_,
+   positions 14 to 16, that indicate if an authority record is appropriate for
+   use in a main or added entry heading, a subject heading, or a series heading.
+
+.. Important::
+
+   This system preference only works in MARC21 systems.
+
 .. _unimarcauthorsfacetsseparator-label:
 
 UNIMARCAuthorsFacetsSeparator

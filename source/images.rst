@@ -1023,6 +1023,9 @@
 .. |authorityimported| image:: /images/cataloging/authorityimported.webp
         :alt: Authority record cataloging form showing data imported from a Z39.50/SRU search
 
+.. |authorityresults| image:: /images/cataloging/authorityresults.webp
+        :alt: Authority search results. Columns are summary (showing the record's main heading), heading type, used in (showing the number of bibliographic records linked to the authority record), and an action button.
+
 .. |authoritysettings| image:: /images/cataloging/authoritysettings.webp
         :alt: 'Settings' dropdown menu for setting the authority record type during creation of an authority record
 
@@ -1118,6 +1121,12 @@
 
 .. |catalogingtoolbar-witherrors| image:: /images/cataloging/catalogingtoolbar-witherrors.webp
         :alt: Toolbar at the top of the cataloging form, the buttons are Save (with down arrow for more save options), Z39.50/SRU search, Link authorities automatically, Settings, Cancel and Errors. Also shown are the tabs of the form, tab 2 is selected and the field numbers in that tab are also displayed.
+
+.. |catauthoritysearch| image:: /images/cataloging/catauthoritysearch.webp
+        :alt: Authority search form in the cataloging module.
+
+.. |catauthoritysearchresults| image:: /images/cataloging/catauthoritysearchresults.webp
+        :alt: Authority search results in the cataloging module. Columns are summary (showing the records' main heading), heading type, used (showing the number of bibliographic records the record is linked to), get it (a button to link the record to the current bibliographic record), and other action (a button to edit the authority record).
 
 .. |cleanbatch| image:: /images/cataloging/marcimport/cleanbatch.webp
         :alt: Dialog message saying 'Clear all reservoir records staged in this batch? This cannot be undone.'
@@ -1529,6 +1538,9 @@
 
 .. |ShowComponentRecordsStaffInterface| image:: /images/cataloging/ShowComponentRecordsStaffInterface.webp
         :alt: Record with component records shown in the 'Component' tab, in the staff interface
+
+.. |showheadinguse| image:: images/cataloging/showheadinguse.webp
+        :alt: Authority search results table for 'poetry'. Columns are summary, heading type, used in, and heading use. The heading use column shows if the records is appropriate for use in main/added entry, subject, or series title. If it is appropriate, there is a check mark, if not, there is an X.
 
 .. |showtags| image:: /images/cataloging/showtags.webp
         :alt: The basic cataloging editor, the Settings button is open and the mouse cursor is on the Show tags option. Other options are Switch to advanced editor, Show MARC tag documentation links, and Change framework with the list of existing frameworks.
@@ -4035,8 +4047,6 @@
 .. |image624| image:: /images/circ/offlinesummary.webp
 .. |image625| image:: /images/circ/offlinecirclog.webp
 .. |image626| image:: /images/circ/offlinecircsuccess.webp
-.. |image634| image:: /images/cataloging/catauthoritysearch.webp
-.. |image635| image:: /images/cataloging/catauthoritysearchresults.webp
 .. |image636| image:: /images/cataloging/dupfield.webp
 .. |image637| image:: /images/cataloging/clonesubfield.webp
 .. |image640| image:: /images/cataloging/savecataloging.webp
@@ -4055,7 +4065,6 @@
 .. |image657| image:: /images/cataloging/hostrecords.webp
 .. |image658| image:: /images/cataloging/analyticdelink.webp
 .. |image701| image:: /images/cataloging/itemspecifichistory.webp
-.. |image710| image:: /images/cataloging/authorityresults.webp
 .. |image711| image:: /images/cataloging/authrecord.webp
 .. |image712| image:: /images/cataloging/authoritiesseealso.webp
 .. |image714| image:: /images/cataloging/dupauth.webp

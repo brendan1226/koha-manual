@@ -203,12 +203,21 @@ cataloging
    -  If this icon appears you must click the icon to the right of the
       field to search for an existing authority.
 
-      |image634|
+      |catauthoritysearch|
 
    -  From the results list click 'Choose authority' to bring that into
       your catalog record
 
-      |image635|
+      |catauthoritysearchresults|
+
+      .. Note::
+
+         In MARC21 systems, if the :ref:`ShowHeadingUse <showheadinguse-label>`
+         system preference is enabled, there will be an additional column
+         showing the appropriate use of the authority record in main or added
+         entries, subject headings, or series titles.
+
+         |showheadinguse|
 
 -  To duplicate a field click on the 'repeat this tag' icon to the right
    of the tag
@@ -3930,7 +3939,16 @@ the ability to :ref:`edit <editing-authorities-label>`, :ref:`merge <merging-aut
 and :ref:`delete <editing-authorities-label>` (if there are no bibliographic records
 attached).
 
-|image710|
+|authorityresults|
+
+.. Note::
+
+   In MARC21 systems, if the :ref:`ShowHeadingUse <showheadinguse-label>`
+   system preference is enabled, there will be an additional column showing the
+   appropriate use of the authority record in main or added entries, subject
+   headings, or series titles.
+
+   |showheadinguse|
 
 Clicking on the 'Details' link to the right of the authority record
 summary will open the full record and the option to edit the record.
