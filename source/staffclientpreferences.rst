@@ -998,6 +998,34 @@ Description :
    This feature is not supported by all browsers. Requires an HTML5 compliant 
    browser.
 
+.. _filtersearchresultsbyloggedinbranch-label:
+
+FilterSearchResultsByLoggedInBranch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.11.
+
+Asks: \_\_\_ add a filter to the location column on staff interface search
+results to filter items by the library the user is currently logged into.
+
+Values:
+
+-  Don't
+
+-  Do
+
+Default: Don't
+
+Description:
+
+-  When set to 'Do', this system preference adds a button at the top of the
+   'Location' column in the staff interface search results that allows the user
+   to toggle the view of items and only show availability for the items from
+   the library where they are logged in. The items from other libraries will
+   show as unavailable.
+
 .. _hidepatronname-label:
 
 HidePatronName

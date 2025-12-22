@@ -64,6 +64,19 @@ The new :ref:`FacetSortingLocale <facetsortinglocale-label>` system preference
 is used when the :ref:`FacetOrder <facetorder-label>` system preference is set
 to Alphabetical making sure the facets are correctly ordered.
 
+.. _whats-new-25-11-new-system-preference-filtersearchresultsbyloggedinbranch-label:
+
+FilterSearchResultsByLoggedInBranch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The new :ref:`FilterSearchResultsByLoggedInBranch <filtersearchresultsbyloggedinbranch-label>`
+system preference may be used to add a button at the top of the 'Location'
+column in the staff interface search results that allows the user to toggle
+the view of items and only show availability for the items from the library
+where they are logged in.
+
+.. _whats-new-25-11-new-system-preference-showpatronfirstnameifdifferentthanpreferredname-label:
+
 ShowPatronFirstnameIfDifferentThanPreferredname
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 

@@ -885,6 +885,12 @@ actions on selected records.
 
    |searchresultssort|
 
+If the :ref:`FilterSearchResultsByLoggedInBranch <filtersearchresultsbyloggedinbranch-label>`
+system preference is set to 'Do,' a button will appear at the top of the
+'Location' column to allow the user to toggle the view of items and only show
+availability for the items from the library where they are logged in. The items
+from other libraries will show as unavailable.
+
 Under each record, at the bottom, there are more action links:
 
 -  Holds: links to that record's
