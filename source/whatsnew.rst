@@ -75,6 +75,15 @@ column in the staff interface search results that allows the user to toggle
 the view of items and only show availability for the items from the library
 where they are logged in.
 
+.. _whats-new-25-11-new-system-preference-preventwithdrawingitemsstatus-label:
+
+PreventWithdrawingItemsStatus
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The new :ref:`PreventWithdrawingItemsStatus <preventwithdrawingitemsstatus-label>`
+system preference can be used to prevent library staff from marking items as
+withdrawn if the items are either checked out or in transit.
+
 .. _whats-new-25-11-new-system-preference-showpatronfirstnameifdifferentthanpreferredname-label:
 
 ShowPatronFirstnameIfDifferentThanPreferredname

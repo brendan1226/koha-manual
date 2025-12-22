@@ -489,6 +489,32 @@ Description:
 -  This system preference controls whether or not holds are automatically filled
    by items returned via SIP (sorter, auto check-in stations, etc.)
 
+.. _preventwithdrawingitemsstatus-label:
+
+PreventWithdrawingItemsStatus
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.11.
+
+Asks: Prevent the ability to withdraw items with the following statuses: \_\_\_
+
+Values:
+
+-  [Select all]
+
+-  Checked out
+
+-  In transit
+
+Default: none
+
+Description:
+
+-  This system preference can be used to prevent library staff from marking
+   items as withdrawn if the items are either checked out or in transit.
+
 .. _skipholdtraponnotforloanvalue-label:
 
 SkipHoldTrapOnNotForLoanValue

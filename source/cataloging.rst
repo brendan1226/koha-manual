@@ -2299,6 +2299,13 @@ damaged and withdrawn statuses.
 
 |itemstab-statuses|
 
+.. Note::
+
+   If the
+   :ref:`PreventWithdrawingItemsStatus <preventwithdrawingitemsstatus-label>`
+   system preference is enabled, staff members will not be able to withdraw
+   items that are either checked out or in transit.
+
 .. _duplicating-items-label:
 
 Duplicating items
@@ -2360,6 +2367,13 @@ You can also click the 'RegEx' link to change the text field to a regular
 expression substitution. This is used to change only a part of a text string.
 
 |batchmod_regex|
+
+.. Note::
+
+   If the
+   :ref:`PreventWithdrawingItemsStatus <preventwithdrawingitemsstatus-label>`
+   system preference is enabled, you will not be able to withdraw
+   items that are either checked out or in transit using the batch item editor.
 
 Once the changes are made, the job will be enqueued in the background jobs.
 
