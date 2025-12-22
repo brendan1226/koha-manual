@@ -236,6 +236,13 @@ interface main page to alert staff members that a new patron
 for libraries who need to check self-registered patron accounts and validate
 them.
 
+**TransfersLog**
+
+The new :ref:`TransfersLog <TransfersLog-label>` system preference controls
+whether :ref:`item transfers between libraries <transfers-label>` should be
+logged into the action_logs table. Library staff can view these logs in the
+:ref:`log viewer tool <log-viewer-label>`.
+
 .. _whats-new-25-05-modified-system-preferences-label:
 
 Modified system preferences

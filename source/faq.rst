@@ -1277,6 +1277,19 @@ are the possible actions for each?
          :ref:`Automatic item modifications by age<automatic-item-modifications-by-age-label>`
          for example), records were reindexed
 
+-  TRANSFERS
+
+   -  Records changes to
+      :ref:`item transfers between libraries <transfers-label>`
+
+   -  Possible actions
+
+      -  CREATE: a new transfer was created
+
+      -  UPDATE: a transfer was modified (it was sent, it arrived, or was cancelled)
+
+   -  Enabled by the :ref:`TransfersLog <transferslog-label>` system preference
+
 .. _faq-runtime-parameters-label:
 
 Runtime parameters

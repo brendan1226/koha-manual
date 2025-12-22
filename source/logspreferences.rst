@@ -990,3 +990,40 @@ Description:
       -  MODIFY: a suggestion was edited (includes updated and archived);
 
       -  DELETE: a suggestion was deleted.
+
+.. _transferslog-label:
+
+TransfersLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 25.05.
+
+Asks: \_\_\_ item transfers.
+
+Values:
+
+-  Don't log
+
+-  Log
+
+Default: Don't log
+
+Description:
+
+-  This system preference controls whether Koha should keep a log of
+   :ref:`item transfers between library branches <transfers-label>`.
+
+-  These logs are searchable through the
+   :ref:`log viewer tool <log-viewer-label>`.
+
+-  These logs are kept in the action\_logs table in the database.
+
+   -  The module is 'TRANSFERS'.
+
+   -  Possible actions are:
+
+      -  CREATE: a new transfer was created;
+
+      -  UPDATE: a transfer was modified (it was sent, it arrived, or was cancelled).
