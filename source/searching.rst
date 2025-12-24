@@ -1978,8 +1978,8 @@ Table: Indexes
 Elasticsearch indexes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The indexes for elasticsearch are available in the mappings.yaml file in 
-:: admin/searchengine/elasticsearch.
+The Elasticsearch indexes are available in
+``admin/searchengine/elasticsearch/mappings.yaml``
 
 They are copied here for easier reference.
 

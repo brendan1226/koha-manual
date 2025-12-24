@@ -98,6 +98,13 @@ preferred name in patron serach results, if they are different.
 Modified system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+ESPreventAutoTruncate renamed to ElasticsearchPreventAutoTruncate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The ESPreventAutoTruncate system preference was renamed to
+:ref:`ElasticsearchPreventAutoTruncate <espreventautotruncate-label>` for
+consistency with other Elasticsearch system preferences.
+
 **NewsLog / AdditionalContentLog**
 
 The NewsLog system preference was renamed
@@ -871,7 +878,8 @@ preference, in conjunction with a new 'selected addresses' option in the
 used to send email notices to multiple email addresses. For example, a library
 could choose to send notices to a patron's home and work email addresses.
 
-**ESPreventAutoTruncate**
+**ESPreventAutoTruncate** (renamed to ElasticsearchPreventAutoTruncate in 
+Koha 25.11)
 
 The new :ref:`ESPreventAutoTruncate <espreventautotruncate-label>` system
 preference determines which Elasticsearch indexes are not autotruncated. This

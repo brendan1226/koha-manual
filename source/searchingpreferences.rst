@@ -162,6 +162,41 @@ Description:
 -  Visit https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields
    for more information on this option.
 
+.. _espreventautotruncate-label:
+
+ElasticsearchPreventAutoTruncate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was added to Koha in version 24.05.
+
+   It was renamed from ESPreventAutoTruncate to ElasticsearchPreventAutoTruncate
+   in Koha 25.11.
+
+Asks: List of search fields (separated by \| or ,) that should not be
+autotruncated by Elasticsearch even if
+:ref:`QueryAutoTruncate <queryautotruncate-label>` is set to 'Yes': \_\_\_
+
+Values: any :ref:`Elasticsearch index name <elasticsearch-indexes-label>`
+
+Default: barcode\|control-number\|control-number-identifier
+\|date-of-acquisition\|date-of-publication\|date-time-last-modified
+\|identifier-standard\|isbn\|issn\|itype\|lc-card-number
+\|number-local-acquisition\|other-control-number\|record-control-number
+
+Description:
+
+-  This system preference determines which Elasticsearch indexes are not
+   automatically truncated. This is useful for identifier indexes, such as
+   barcode and control-number, as truncating an identifier can return many
+   irrelevant results.
+
+-  This system preference is only used when Elasticsearch is the search engine
+   (:ref:`SearchEngine <searchengine-label>` system preference) and the
+   :ref:`QueryAutoTruncate <queryautotruncate-label>` system preference is set
+   to 'automatically'.
+
 .. _enablesearchhistory-label:
 
 EnableSearchHistory
@@ -185,38 +220,6 @@ Description:
    link to your account at the top right of the staff interface.
 
 |searchhistory|
-
-.. _espreventautotruncate-label:
-
-ESPreventAutoTruncate
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-.. Admonition:: Version
-
-   This system preference was added to Koha in version 24.05.
-
-Asks: List of search fields (separated by \| or ,) that should not be
-autotruncated by Elasticsearch even if
-:ref:`QueryAutoTruncate <queryautotruncate-label>` is set to 'Yes': \_\_\_
-
-Default: barcode\|control-number\|control-number-identifier
-\|date-of-acquisition\|date-of-publication\|date-time-last-modified
-\|identifier-standard\|isbn\|issn\|itype\|lc-card-number
-\|number-local-acquisition\|other-control-number\|record-control-number
-
-Values: any :ref:`Elasticsearch index name <elasticsearch-indexes-label>`
-
-Description:
-
--  This system preference is used to determine which Elasticsearch indexes are
-   not to be autotruncated. In most cases, those are identifiers such as barcode
-   and control-number. Truncating identifiers in the search can return too many
-   results that are not relevant.
-
--  This system preference is only useful if the
-   :ref:`SearchEngine <searchengine-label>` system preference is set to
-   'Elasticsearch' and the :ref:`QueryAutoTruncate <queryautotruncate-label>`
-   system preference is set to 'automatically'.
 
 .. _includeseealsofrominsearches-label:
 
