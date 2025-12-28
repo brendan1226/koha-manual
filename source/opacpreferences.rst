@@ -1470,8 +1470,6 @@ Description:
 OPACShowUnusedAuthorities
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Show
-
 Asks: \_\_\_ unused authorities in the OPAC authority browser.
 
 Values:
@@ -1482,8 +1480,10 @@ Values:
    
    .. Warning::
 
-   Requires that the :ref:`OpacAuthorities <OpacAuthorities-label>` preference is set 
-   to 'Allow'.
+      Requires that the :ref:`OpacAuthorities <OpacAuthorities-label>` 
+      system preference is set to 'Allow'.
+
+Default: Show
 
 Description:
 

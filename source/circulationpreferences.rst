@@ -4716,8 +4716,9 @@ Values:
 
    .. Important::
 
-   This increases server load significantly; if performance is a concern, use the 
-   :ref:`cron job <cron-track-total-checkouts-label>` to update the total issues count instead.
+      This increases server load significantly. If performance is a concern,
+      use the :ref:`cron job <cron-track-total-checkouts-label>` to update the
+      total issues count.
 
 -  Don't
 
@@ -4729,8 +4730,8 @@ Description:
    that on the item record in the database. This information is not
    stored by default. Setting this preference to 'Do' will tell Koha to
    track that info every time the item is checked out in real time.
-   Otherwise you could use the :ref:`cron job <cron-track-total-checkouts-label>` to have
-   Koha update that field nightly.
+   Otherwise you could use the :ref:`cron job <cron-track-total-checkouts-label>`
+   to have Koha update that field nightly.
 
 .. _usecirculationdesks-label:
 

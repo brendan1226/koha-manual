@@ -1542,7 +1542,7 @@
 .. |ShowComponentRecordsStaffInterface| image:: /images/cataloging/ShowComponentRecordsStaffInterface.webp
         :alt: Record with component records shown in the 'Component' tab, in the staff interface
 
-.. |showheadinguse| image:: images/cataloging/showheadinguse.webp
+.. |showheadinguse| image:: /images/cataloging/showheadinguse.webp
         :alt: Authority search results table for 'poetry'. Columns are summary, heading type, used in, and heading use. The heading use column shows if the records is appropriate for use in main/added entry, subject, or series title. If it is appropriate, there is a check mark, if not, there is an X.
 
 .. |showtags| image:: /images/cataloging/showtags.webp
