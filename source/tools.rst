@@ -855,10 +855,10 @@ want to review the `Customising notices and slips
 <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
 wiki page for information on formatting item information in these notices.
 
-    **Important**
+.. Important::
 
-    These new tags only work on the overdue notices, not other
-    circulation related notices at this time.
+   These new tags only work on the overdue notices, not other
+   circulation related notices at this time.
 
 These tags are <item> and </item> which should enclose all fields from
 the biblio, biblioitems, and items tables.
@@ -899,6 +899,13 @@ Among the default notices are notices for several common actions within
 Koha. All of these notices can be customized by altering their text via
 the Notices and slips tool and their style using the
 :ref:`NoticeCSS <noticecss-label>` system preference to define a stylesheet.
+
+.. Important::
+
+   New notices are only included by default in new installations.
+   If you have upgraded from a previous version and need a new notice that was only added
+   in the newer version you have upgraded to, you will have to manually 
+   :ref:`add that notice <adding-notices-and-slips-label>`.
 
 .. Tip::
 
@@ -1759,11 +1766,6 @@ Here are some of what those notices do:
 
       This notice was added to Koha in version 24.11.
 
-   .. Important::
-
-      This notice is only included in new installations of versions 24.11 and
-      above.
-
    .. Tip::
 
          If you have upgraded from a previous version and need this notice,
@@ -1942,18 +1944,18 @@ In order to send the overdue notices that you defined using the
 :ref:`Notices and slips tool <notices-and-slips-label>`, you need to first set
 the triggers to have these messages.
 
-    **Important**
+   .. Important::
 
-    In order to have overdue notices sent to your patrons, you need to
-    :ref:`set that patron category <adding-a-patron-category-label>` to require overdue
-    notices.
+      In order to have overdue notices sent to your patrons, you need to
+      :ref:`set that patron category <adding-a-patron-category-label>` to require overdue
+      notices.
 
-    **Important**
+   .. Important::
 
-    Depending on the value of your
-    :ref:`OverdueNoticeCalendar <overduenoticecalendar-label>` preference the
-    delay may or may not include days the library is closed based on the
-    :ref:`holiday calendar <calendar-label>`.
+      Depending on the value of your
+      :ref:`OverdueNoticeCalendar <overduenoticecalendar-label>` preference the
+      delay may or may not include days the library is closed based on the
+      :ref:`holiday calendar <calendar-label>`.
 
 The Overdue notice/status triggers tool gives the librarian the power to
 send up to three notices to each patron type notifying them of overdue
@@ -1964,10 +1966,10 @@ items
 -  Delay is the number of days after an issue is due before an action is
    triggered.
 
-   -  **Important**
+   .. Important::
 
-          If you want Koha to trigger an action (send a letter or
-          restrict member), a delay value is required.
+      If you want Koha to trigger an action (send a letter or
+      restrict member), a delay value is required.
 
 -  To send additional notices, click on the tabs for 'Second' and
    'Third' notice
