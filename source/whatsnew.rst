@@ -93,7 +93,7 @@ ShowPatronFirstnameIfDifferentThanPreferredname
 
 The :ref:`ShowPatronFirstnameIfDifferentThanPreferredname <showpatronfirstnameifdifferentthanpreferredname-label>`
 system preference enables showing a patron's first name beside their 
-preferred name in patron serach results, if they are different.
+preferred name in patron search results, if they are different.
 
 .. _whats-new-25-11-modified-system-preferences-label:
 
@@ -221,7 +221,7 @@ results.
 **HoldCancellationRequestSIP**
 
 The new :ref:`HoldCancellationRequestSIP <holdcancellationrequestsip-label>`
-system preference controls whether holds cancelled via SIP are cancelled
+system preference controls whether holds canceled via SIP are canceled
 directly or sent as hold cancellation requests.
 
 **OPACDisableSendList**
@@ -313,7 +313,7 @@ Additional features for bookings
    BOOKING\_MODIFICATION notice. The notice text can be edited in the
    :ref:`Notices and slips tool <notices-and-slips-label>`.
 
--  When :ref:`cancelling a booking <cancel-booking-label>`, you can add a
+-  When :ref:`canceling a booking <cancel-booking-label>`, you can add a
    cancellation reason.
 
 -  When you cancel a booking, the patron is sent the BOOKING\_CANCELLATION notice.
@@ -392,7 +392,7 @@ New notices
 
 These new notices were added to Koha in version 24.11:
 
--  BOOKING\_CANCELLATION: sent to a patron when their booking is cancelled.
+-  BOOKING\_CANCELLATION: sent to a patron when their booking is canceled.
 
    -  If manually adding the notice after an upgrade, create it in the 'Bookings'
       type and make sure to use the code BOOKING\_CANCELLATION.
@@ -571,8 +571,8 @@ an email or SMS notice intended for them fails to send.
 
 The :ref:`SearchCancelledAndInvalidISBNandISSN <searchcancelledinvalidISBNISSN>`
 system preference controls whether an ISBN or ISSN search will return records
-that have the search term in the 020$z MARC field (Cancelled/invalid ISBN) or
-022$z (Cancelled ISSN) respectively.
+that have the search term in the 020$z MARC field (Canceled/invalid ISBN) or
+022$z (Canceled ISSN) respectively.
 
 **SMSSendMaxChar**
 
@@ -1114,7 +1114,7 @@ library. Two new fields were added to the
 -  UserCSS
 
 This code will be used when a patron logs in to the OPAC, or if the system has
-more than one OPAC (through apache configuration files).
+more than one OPAC (through Apache configuration files).
 
 .. _whats-new-23-11-offline-circulation-label:
 
@@ -1382,7 +1382,7 @@ reflection of the amounts actually available.
 
 The new :ref:`CancelOrdersInClosedBaskets <cancelordersinclosedbaskets-label>`
 system preference can be set to allow
-:ref:`cancelling acquisitions orders <cancelling-an-order-label>` in baskets
+:ref:`canceling acquisitions orders <cancelling-an-order-label>` in baskets
 that are closed. This is useful if something cannot be delivered and you don't
 want to reopen the basket or go through the receive shipment process.
 

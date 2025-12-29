@@ -1646,7 +1646,7 @@ club name, and click the 'Place hold' button.
 Managing holds
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Holds can be altered and cancelled from the holds tab found on the left
+Holds can be altered and canceled from the holds tab found on the left
 of the bibliographic record.
 
 |holdtab|
@@ -1668,7 +1668,7 @@ the hold.
 
    If the :ref:`AllowHoldDateInFuture <AllowHoldDateInFuture-label>` system
    preference is set to "Don't allow", you will not have the option to edit the
-   date the hold was placed (the column labelled Date).
+   date the hold was placed (the column labeled Date).
 
 .. Note::
 
@@ -1777,7 +1777,7 @@ bottom of the list.
 
 |cancelholds|
 
-Alternatively, you can select the holds to be cancelled and click the 'Cancel
+Alternatively, you can select the holds to be canceled and click the 'Cancel
 selected' button.
 
 .. _receiving-holds-label:
@@ -1849,7 +1849,7 @@ The item record will also show that the item is on hold.
 |holditem|
 
 In some cases, a patron may come in to pick up a hold on behalf of someone else.
-In this case, make sure that the hold is cancelled when you check the item
+In this case, make sure that the hold is canceled when you check the item
 out to someone else. Alternatively, a check out might be attempted in error for
 an item that is already waiting for someone else. In this case you will be
 presented with a warning message.
@@ -1867,7 +1867,7 @@ presented with a warning message.
 -  Yes, check out: this option will check the item out to the current patron.
 
 -  Don't check out and print slip: this option will open the print window to
-   print the hold slip, the check out will be cancelled and the hold will
+   print the hold slip, the check out will be canceled and the hold will
    remain.
 
 -  No, don't check out: this option will cancel the check out, the hold will
@@ -1895,7 +1895,7 @@ to cancel the hold and choose a hold cancellation reason.
    -  If you cancel the hold and further holds exist for the item you will be
       presented with a new option to confirm the hold for the next patron.
    -  A reason can be allocated to the cancellation of the hold. A notice can be sent to the patron
-      explaining why this hold was cancelled.
+      explaining why this hold was canceled.
 
 .. Warning::
 
@@ -2068,12 +2068,12 @@ Manage bookings
 A list of all upcoming bookings can be viewed using the :ref:`Bookings to collect <bookings-to-collect-label>`
 report in the Circulation module.
 
-Individual bookings can be viewed, altered and cancelled from the Bookings link
+Individual bookings can be viewed, altered and canceled from the Bookings link
 in the left-hand menu of the bibliographic record.
 
 |bibrecbookingstab|
 
-Use the buttons above the table to display expired, cancelled and completed bookings.
+Use the buttons above the table to display expired, canceled and completed bookings.
 
 .. _edit-booking-label:
 
@@ -2128,14 +2128,14 @@ select one from the dropdown menu.
    Values for the dropdown menu are managed in the
    :ref:`BOOKING\_CANCELLATION authorized value category <bookingcancellation-av-category-label>`.
 
-After confirmation, the cancelled booking will be hidden from both the calendar
+After confirmation, the canceled booking will be hidden from both the calendar
 and the list of bookings. Use the 'Include cancelled' filter above the table to
 see those bookings in the list.
 
-|bookingsincludecancelled|
+|bookingsincludecanceled|
 
-Cancelling a booking triggers the BOOKING\_CANCELLATION notice. This notice is
-sent to the patron to inform them their booking has been cancelled. The notice
+Canceling a booking triggers the BOOKING\_CANCELLATION notice. This notice is
+sent to the patron to inform them their booking has been canceled. The notice
 can be edited in the :ref:`Notices and slips tool <notices-and-slips-label>`.
 
 .. Admonition:: Version
@@ -2303,7 +2303,7 @@ transfer the curbside pickup appointment to the 'Delivered today' tab.
 
 .. _curbsidepickup-cancel-label:
 
-Cancelling curbside pickups
+Canceling curbside pickups
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 -  *Get there*: Circulation > Curbside pickups > To be staged
@@ -2484,14 +2484,14 @@ The possible statuses for recalls are the following:
 
 -  Cancelled
 
-   -  The recall request was cancelled.
+   -  The recall request was canceled.
 
-   -  Cancelled recalls appear in
+   -  Canceled recalls appear in
 
       -  the :ref:`old recalls list<recalls-old-label>`
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 .. _recalls-receive-label:
 
@@ -2546,12 +2546,12 @@ If the patron asked to pick up their recalled item at a different library, a
 
 .. _recalls-cancel-label:
 
-Cancelling recalls
+Canceling recalls
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. Note::
 
-   Only requested or overdue recalls can be cancelled.
+   Only requested or overdue recalls can be canceled.
 
    It is not possible to cancel a recall that is currently awaiting pickup
 
@@ -2720,7 +2720,7 @@ Staff can pick up these items from the shelves and
 From the recalls to pull list, staff can cancel recalls if needed, by clicking
 the 'Cancel recall' button on the right.
 
-If the item is currently in transit, cancelling the recall will also trigger a
+If the item is currently in transit, canceling the recall will also trigger a
 transfer back the the item's home library.
 
 |recallstopulltransfer|
@@ -2777,7 +2777,7 @@ on the 'Expire recall' button on the far right.
 Old recalls
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The old recalls list shows all the inactive recalls (completed, cancelled and
+The old recalls list shows all the inactive recalls (completed, canceled and
 expired).
 
 |oldrecalls|
@@ -3477,12 +3477,12 @@ This removes the article request from the processing tab.
      notification can be customized in the
      :ref:`Notices and slips tool <notices-and-slips-label>`.
 
-If, for any reason, an article request must be cancelled, staff can choose the
+If, for any reason, an article request must be canceled, staff can choose the
 'Cancel request' option from the 'Actions' button.
 
   .. Note::
 
-     Cancelling an article request will send a notification to the patron.
+     Canceling an article request will send a notification to the patron.
      The notice sent is based on the AR\_CANCELED template. The content of this
      notification can be customized in the
      :ref:`Notices and slips tool <notices-and-slips-label>`.

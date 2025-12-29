@@ -296,7 +296,7 @@ To manually set a longer renewal period:
 
 #. Go to a patron's checkouts (Patrons > search for the patron > Checkouts tab).
 
-#. In the renew colum, select the individual items or select all.
+#. In the renew column, select the individual items or select all.
 
 #. Set a :ref:`renewal due date <renewing-patron-checkout-summary-label>`.
 

@@ -115,7 +115,7 @@ Description:
 -  Used when merging authorities.
 
 -  Controls how the indicators of linked authority records affect the
-   corresponding bibliograpic indicators. Currently, the default value is fine-tuned
+   corresponding bibliographic indicators. Currently, the default value is fine-tuned
    for MARC21 and copies the authority indicators for UNIMARC.
 
 -  For example, a MARC21 field 100 in a bibliographic record should pick its first

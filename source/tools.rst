@@ -1012,7 +1012,7 @@ Here are some of what those notices do:
 -  AR\_CANCELED
 
    -  This notice is sent to the patron when an
-      :ref:`article request <managing-article-requests-label>` is cancelled by
+      :ref:`article request <managing-article-requests-label>` is canceled by
       staff.
 
 -  AR\_COMPLETED
@@ -1371,7 +1371,7 @@ Here are some of what those notices do:
 
    -  This notice is sent to the patron when the
       :ref:`inter-library loan <ill-requests-label>` they requested has been
-      cancelled because it was unavailable.
+      canceled because it was unavailable.
 
    -  Staff can select this notice for a patron in their
       :ref:`messaging preferences <advance-notices-and-hold-notices-label>`.

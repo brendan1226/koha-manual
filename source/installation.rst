@@ -45,7 +45,7 @@ server-based application such as Koha. These include:
    securing services and hardening the server.
 -  Web server administration: configuring and managing the Apache web server.
 -  Database administration: configuring and managing a MariaDB or MySQL database
-   server, including basic SQL and server optimisation.
+   server, including basic SQL and server optimization.
 -  Search engine: configuring and managing the search engine used by Koha, such 
    as Zebra (the default search engine), and Elasticsearch or Open Search 
    (requires separate installation).

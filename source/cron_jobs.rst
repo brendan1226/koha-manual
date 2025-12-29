@@ -1856,7 +1856,7 @@ Import webservice batch
 
 Script path: misc/cronjobs/import\_webservice\_batch.pl
 
-Does: processes import bach queues of type 'webservice'.
+Does: processes import batch queues of type 'webservice'.
 Batches can also be processed through the UI.
 
     **Note**

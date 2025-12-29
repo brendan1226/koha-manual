@@ -540,10 +540,10 @@ Default: Don't
 Description:
 
 -  This system preference controls whether an ISBN or ISSN search will return
-   records that have the search term in the 020$z MARC field (Cancelled/invalid ISBN)
-   or 022$z (Cancelled ISSN) respectively.
+   records that have the search term in the 020$z MARC field (Canceled/invalid ISBN)
+   or 022$z (Canceled ISSN) respectively.
 
--  Cancelled or invalid ISBN or ISSN will be returned by a keyword search regardless.
+-  Canceled or invalid ISBN or ISSN will be returned by a keyword search regardless.
    This system preference applies solely when searching the ISBN or ISSN fields.
 
 -  This system preference is only relevant if using Elasticsearch as the Koha search

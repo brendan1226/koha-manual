@@ -4148,7 +4148,7 @@ information, click the 'Export bibliographic records' tab.
         no items attached will not be exported. 
 
         To get bibliographic records with no items, 'clear all' selected 
-        libraries (i.e. de-select all libraries).
+        libraries (that is, deselect all libraries).
 
    -  Call number range: limit to a call number range
 

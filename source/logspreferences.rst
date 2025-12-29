@@ -163,7 +163,7 @@ Description:
 
    -  Creating a new order line
 
-   -  Cancelling an order line
+   -  Canceling an order line
 
    -  Adding an invoice adjustment
 
@@ -191,7 +191,7 @@ Description:
 
       -  APPROVE\_BASKET: an EDI basket was approved
 
-      -  CANCEL\_ORDER: an order was cancelled
+      -  CANCEL\_ORDER: an order was canceled
 
       -  CLOSE\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`
 
@@ -637,7 +637,7 @@ Description:
 
    -  Possible actions are
 
-      -  CANCEL: a hold was cancelled
+      -  CANCEL: a hold was canceled
 
       -  CREATE: a hold was placed
 
@@ -818,7 +818,7 @@ Description:
 
    -  Possible actions are
 
-      -  CANCEL: a recall was cancelled
+      -  CANCEL: a recall was canceled
 
       -  EXPIRE: a recall expired
 
@@ -1026,4 +1026,4 @@ Description:
 
       -  CREATE: a new transfer was created;
 
-      -  UPDATE: a transfer was modified (it was sent, it arrived, or was cancelled).
+      -  UPDATE: a transfer was modified (it was sent, it arrived, or was canceled).

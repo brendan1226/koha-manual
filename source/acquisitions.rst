@@ -1742,7 +1742,7 @@ Once you have chosen you will be presented with a confirmation message.
 You will see transferred orders with the canceled orders when viewing the 
 basket.
 
-|cancelledorders|
+|canceledorders|
 
 .. Note::
 
@@ -1789,7 +1789,7 @@ This will prompt you to enter your reason and confirm cancellation.
 
 You will also see that the item is canceled if you view the basket.
 
-|cancelledorders|
+|canceledorders|
 
 .. Admonition:: Version
 

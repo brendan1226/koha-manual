@@ -723,7 +723,7 @@ There will be an alert if the patron has checkouts, holds, fines or credits.
    |image1471|
 
 -  If a patron has existing holds on their account, the option to delete the
-   patron is possible. The hold will be cancelled and moved to the old\_reserves
+   patron is possible. The hold will be canceled and moved to the old\_reserves
    table.
 
    |image1462|
@@ -3541,7 +3541,7 @@ the user's permissions and the account type and status.
 -  A button to cancel (remove) a charge/debit
 
    -  This button will only appear on a charge/debit line that has not already
-      had any payment/credits applied to it. Upon cancelling the line it will
+      had any payment/credits applied to it. Upon canceling the line it will
       be marked as 'Cancelled' and a `CANCELLATION` line will be added and offset
       against it. This action is most commonly used to correct cases where a
       charge was made mistakenly.
@@ -4301,13 +4301,13 @@ the charge.
 |cancelchargemodal|
 
 Once confirmed, a new line will be added to the account for a 'Cancelled
-charge' of the same amount as the cancelled charge. The charge that was
-cancelled will now have the 'Cancelled' status and the amount outstanding will
+charge' of the same amount as the canceled charge. The charge that was
+canceled will now have the 'Cancelled' status and the amount outstanding will
 be 0.
 
-|cancelledcharge|
+|canceledcharge|
 
-If you cancelled a charge by mistake, you can void the cancellation (see
+If you canceled a charge by mistake, you can void the cancellation (see
 :ref:`Void payments <void-payments-label>` below).
 
 .. _void-payments-label:
@@ -5276,7 +5276,7 @@ online account.
       system preference is enabled.
 
 -  Interlibrary loan unavailable: A notice that is sent when an inter-library
-   loan the patron requested has been cancelled because it was unavailable.
+   loan the patron requested has been canceled because it was unavailable.
 
    -  Customize this notice by editing the ILL\_REQUEST\_UNAVAIL notice in the
       :ref:`Notices and slips tool <notices-and-slips-label>`

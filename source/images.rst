@@ -59,11 +59,11 @@
 .. |basketwithreceived| image:: /images/acquisitions/basketwithreceived.webp
         :alt: A received order in a basket
 
-.. |cancelledorders| image:: /images/acquisitions/cancelledorders.webp
+.. |canceledorders| image:: /images/acquisitions/cancelledorders.webp
         :alt: A list of canceled or transferred orders in a basket
 
 .. |cancelorder| image:: /images/acquisitions/cancelorder.webp
-        :alt: Warning message that says 'Are you sure you want to cancel this order, Bibliographic record will not be deleted' followed by a drop down menu for cancelation reasons and the options are 'Yes, cancel (Y)' or 'No, don't cancel (N)'
+        :alt: Warning message that says 'Are you sure you want to cancel this order, Bibliographic record will not be deleted' followed by a dropdown menu for cancellation reasons and the options are 'Yes, cancel (Y)' or 'No, don't cancel (N)'
 
 .. |cantdeleteorderline| image:: /images/acquisitions/cantdeleteorderline.webp
         :alt: Cancel order link followed by a message Can't cancel order and delete catalog record 1 item(s) left
@@ -1718,7 +1718,7 @@
 .. |bookingearlycollection| image:: /images/circ/bookings/bookingearlycollection.webp
         :alt: Check out warning on a yellow background. The message says: 'Please confirm checkout. Patron has this item booked for checkout on 01/13/2025. Allow early collection?' The options are: Remember for the session for this patron; Yes, check out (Y); No, don't check out (N).
 
-.. |bookingsincludecancelled| image:: /images/circ/bookings/bookingsincludecancelled.webp
+.. |bookingsincludecanceled| image:: /images/circ/bookings/bookingsincludecancelled.webp
         :alt: A list of bookings, with columns for Status, Item, Patron, Pickup library, Start date, End date, Actions. One of the bookings has the status 'Cancelled: The item is missing'. Above the table are action buttons to filter it further: Include expired, Exclude cancelled, Include completed.
 
 .. |bookingstocollect| image:: /images/circ/bookings/bookingstocollect.webp
@@ -1848,7 +1848,7 @@
         :alt: Alert message upon checkout that says "Please confirm checkout High demand item Loan period shortened to 7 days (due 08/04/2022). Check out anyway?"
 
 .. |editbookingmodal| image:: /images/circ/bookings/editbookingmodal.webp
-        :alt: Edit booking modal, with input fields labelled: Patron, Pickup at, Itemtype, Item, Booking dates. The fields for Patron, Pickup and Item are already filled.
+        :alt: Edit booking modal, with input fields labeled: Patron, Pickup at, Itemtype, Item, Booking dates. The fields for Patron, Pickup and Item are already filled.
 
 .. |editbookingyellow| image:: /images/circ/bookings/editbookingyellow.webp
         :alt: A booking's placeholder on the calendar view is highlighted in yellow, with a red cross icon to the side of it.
@@ -2007,7 +2007,7 @@
         :alt: Curbside pickup management page, the Schedule pickup tab is selected, a patron and a date have been entered, all the possible time slots are displayed, in 10-minute intervals, most have (0) underneath the time, some have (1) or (2), one has (3) and is displayed in red
 
 .. |placebookingmodal| image:: /images/circ/bookings/placebookingmodal.webp
-        :alt: Place booking modal, with input fields labelled: Patron, Pickup at, Itemtype, Item, Booking dates.
+        :alt: Place booking modal, with input fields labeled: Patron, Pickup at, Itemtype, Item, Booking dates.
 
 .. |placeclubhold| image:: /images/circ/placeclubhold.webp
         :alt: Club search box when placing a hold for a patron club
@@ -2690,7 +2690,7 @@
         :alt: Warning message saying Please note You cannot renew your books online. Reason: Your fines exceed 1.00.
 
 .. |OpacHoldNotes| image:: /images/opac/OpacHoldNotes.webp
-        :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labelled 'Hold notes'
+        :alt: Screen when placing a hold in the OPAC, the 'Show more options' section is open and there is a text field labeled 'Hold notes'
 
 .. |opacholdshistory| image:: /images/opac/opacholdshistory.webp
         :alt: Screenshot of the holds history table in the patron's account on the OPAC.
@@ -2928,7 +2928,7 @@
 .. |cancelchargemodal| image:: /images/patrons/cancelchargemodal.webp
         :alt: Pop-up modal window to cancel a charge. There is a text box where the staff member can enter a note. The buttons at the bottom are 'Confirm' and 'Cancel'.
 
-.. |cancelledcharge| image:: /images/patrons/cancelledcharge.webp
+.. |canceledcharge| image:: /images/patrons/cancelledcharge.webp
         :alt: Two lines in the patron's account. The first is for a 'Cancelled charge', the amount is -5. The second is for a 'Manual fee (Cancelled)', the amount is 5 and the outstanding amount is 0.
 
 .. |changetogive| image:: /images/patrons/changetogive.webp

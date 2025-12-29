@@ -1022,8 +1022,7 @@ command line to produce an RSS XML document.
 The output should be placed in a directory accessible to the OPAC (or
 staff) web interface so that users can download the RSS feed.
 
-An example of usage can be found at: misc/cronjobs/rss.pl
-lastAcquired.conf
+An example of usage can be found at: misc/cronjobs/rss/lastAcquired.conf
 
 Normally the RSS cron job should be run periodically (e.g., daily) to keep the
 feed up-to-date.

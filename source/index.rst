@@ -27,7 +27,7 @@ Koha Manual (en)
       :link: implementing-koha
       :link-type: any 
 
-      A guide to implementing Koha—from intial planning to go live.
+      A guide to implementing Koha—from initial planning to go live.
 
    .. grid-item-card:: Administration
       :link: administration

@@ -7,7 +7,7 @@ ERM (Electronic resource management)
 
 The E-resource management (ERM) module is used to track the selection,
 acquisition, licensing, access, maintenance, usage, evaluation, retention, and
-de-selection of a library’s electronic information resources. These resources
+deselection of a library’s electronic information resources. These resources
 can include electronic journals, electronic books, streaming media, databases,
 datasets and computer software.
 

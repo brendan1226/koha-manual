@@ -936,7 +936,7 @@ needs.
     month through the first day of the next month. For example, 10/1 to
     11/1 to find statistics for the month of October.
 
-    -  To find daily statistics, set your date range.</br> Example: "I
+    -  To find daily statistics, set your date range. Example: "I
        want circulation data starting with date XXX up to, but not
        including, date XXX."
 
@@ -996,7 +996,7 @@ Holds statistics
     official end of the year statistics.
 
 Using the form provided you can see statistics for holds placed, filled,
-cancelled and more at your library. From the form choose what value you
+canceled and more at your library. From the form choose what value you
 want to display in the column and what value to show in the row. You can
 also choose from the filters on the far right of the form.
 

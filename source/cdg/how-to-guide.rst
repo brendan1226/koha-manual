@@ -139,7 +139,7 @@ Some examples:
    tools.
 -  This guide explains how to temporarily close a library. Temporarily closing 
    a library may require making several changes in Koha, such as informing 
-   staff and patrons, updating notcies, and extending loan due dates.
+   staff and patrons, updating notices, and extending loan due dates.
 
 .. _about-the-before-you-begin-section-label:
 

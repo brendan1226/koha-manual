@@ -183,7 +183,7 @@ To add a new library:
 
    -  UserJS: use this field to add custom JavaScript to the OPAC of this
       library (when patrons are logged in, or if there is a
-      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the Apache configuration file)
 
       .. Admonition:: Version
 
@@ -196,7 +196,7 @@ To add a new library:
 
    -  UserCSS: use this field to add custom CSS to the OPAC of this
       library (when patrons are logged in, or if there is a
-      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the apache configuration file)
+      :code:`SetEnv OPAC_BRANCH_DEFAULT` entry in the Apache configuration file)
 
       .. Admonition:: Version
 
@@ -1412,7 +1412,7 @@ You can change those to suit your organization's needs.
 ORDER\_CANCELLATION\_REASON
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-These values are reasons why an order might have been cancelled. They are used
+These values are reasons why an order might have been canceled. They are used
 in :ref:`acquisitions <cancelling-an-order-label>`.
 
 If you chose to install the default values for this category, you will have
@@ -3889,7 +3889,7 @@ automatic credits that are added according to the policies you set up
 elsewhere in Koha. They can not be deleted.
 
 -  CANCELLATION (Canceled charge): this is used when 
-   :ref:`cancelling a charge in a patron's account <charging-fines/actions-label>`
+   :ref:`canceling a charge in a patron's account <charging-fines/actions-label>`
 
 -  CREDIT (Credit): this is used for :ref:`manual credits <creating-manual-credits-label>` 
    to give to your patrons.
@@ -4277,7 +4277,7 @@ To the right of each job, there are action buttons.
          batch of items to be deleted.
 
       -  Batch hold cancellation: a batch of holds to be
-         :ref:`cancelled <cancel-holds-label>` (when using the 'Cancel selected'
+         :ref:`canceled <cancel-holds-label>` (when using the 'Cancel selected'
          button).
 
       -  Create eHoldings titles: titles to be

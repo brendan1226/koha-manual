@@ -3284,7 +3284,7 @@ Description:
 -  If set to 'allow' this will cancel holds that have been waiting for
    longer than the number of days specified in the
    :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>` system
-   preference. Holds will only be cancelled if the :ref:`Expire Holds cron
+   preference. Holds will only be canceled if the :ref:`Expire Holds cron
    job <cron-expired-holds-label>` is running.
 
 .. _expirereservesautofill-label:
@@ -3306,10 +3306,10 @@ Description:
 
 -  If :ref:`ExpireReservesMaxPickUpDelay <expirereservesmaxpickupdelay-label>`
    is set to 'Allow', you can choose to automatically fill the next hold when
-   a hold is cancelled.
+   a hold is canceled.
 
 -  If this system preference is set to "Don't", the expired hold will be
-   cancelled, but the item will not be used to fill the next hold, if there is
+   canceled, but the item will not be used to fill the next hold, if there is
    one. Staff must manually
    :ref:`check in the item in order to trigger the next hold <receiving-holds-label>`.
 
@@ -3386,7 +3386,7 @@ Description:
    this preference to charge the patron for not picking up their hold.
    If you don't charge patrons for items that aren't picked up you can
    leave this set to the default which is 0. Holds will only be
-   cancelled and charged if the :ref:`Expire Holds cron
+   canceled and charged if the :ref:`Expire Holds cron
    job <cron-expired-holds-label>` is running.
 
 .. Note::
@@ -3432,8 +3432,8 @@ Default : Don't
 
 Description:
 
--  This system preference controls whether holds cancelled via SIP are
-   cancelled directly or sent in the
+-  This system preference controls whether holds canceled via SIP are
+   canceled directly or sent in the
    :ref:`'Holds with cancellation requests report' <holds-awaiting-pickup-label>`.
 
 .. _holdratiodefault-label:
@@ -3993,7 +3993,7 @@ Description:
    where the holds were awaiting pickup, without any further instruction
    to staff as to what items are at the library or where they need to
    go. When that system preference set to "Transfer", branch transfers
-   are created, so the holds may be cancelled.
+   are created, so the holds may be canceled.
 
 .. _updateitemwhenlostfromholdlist-label:
 

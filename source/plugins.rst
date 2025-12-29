@@ -29,8 +29,10 @@ your install.
 
 -  Change <enable\_plugins>0</enable\_plugins> to
    <enable\_plugins>1</enable\_plugins> in your koha-conf.xml file
-- If you want to allow plugin upload in the admin interface you also have to 
-   disable plugins\_restricted, ie you have to set <plugins\_restricted>0</plugins\_restricted>   
+
+-  If you want to allow plugin upload in the admin interface you also have to
+   disable plugins\_restricted, that is, you have to set
+   <plugins\_restricted>0</plugins\_restricted>   
 
 -  Restart your webserver
 

@@ -947,9 +947,9 @@ recalls table?
 
 -  cancelled
 
-   -  The recall request was cancelled.
+   -  The recall request was canceled.
 
-   -  Only requested or overdue recalls can be cancelled.
+   -  Only requested or overdue recalls can be canceled.
 
 .. _faq-action-logs-modules:
 
@@ -973,7 +973,7 @@ are the possible actions for each?
 
       -  APPROVE\_BASKET: an EDI basket was approved
 
-      -  CANCEL\_ORDER: an order was cancelled
+      -  CANCEL\_ORDER: an order was canceled
 
       -  CLOSE\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`
 
@@ -1113,7 +1113,7 @@ are the possible actions for each?
 
    -  Possible actions
 
-      -  CANCEL: a hold was cancelled
+      -  CANCEL: a hold was canceled
 
       -  CREATE: a hold was placed
 
@@ -1209,7 +1209,7 @@ are the possible actions for each?
 
    -  Possible actions
 
-      -  CANCEL: a recall was cancelled
+      -  CANCEL: a recall was canceled
 
       -  EXPIRE: a recall expired
 
@@ -1286,7 +1286,7 @@ are the possible actions for each?
 
       -  CREATE: a new transfer was created
 
-      -  UPDATE: a transfer was modified (it was sent, it arrived, or was cancelled)
+      -  UPDATE: a transfer was modified (it was sent, it arrived, or was canceled)
 
    -  Enabled by the :ref:`TransfersLog <transferslog-label>` system preference
 
