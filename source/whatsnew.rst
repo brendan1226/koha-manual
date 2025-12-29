@@ -22,8 +22,10 @@ earlier version than indicated throughout these pages.
 25.11
 -------------------------------------------------------------------------------
 
-Koha version 25.11 is set to be released in November 2025. Here's a sneak peek
-of what is coming.
+.. Tip::
+
+   While waiting for 25.11 features to be documented by fellow community members,
+   you can `read the full release notes for Koha 25.11.00 <https://koha-community.org/koha-25-11-00-is-here/>`_.
 
 .. _whats-new-25-11-checkprevcheckout-itemtype-label:
 
@@ -34,7 +36,7 @@ This enhancement extends the :ref:`CheckPrevCheckout <checkprevcheckout-label>`
 functionality to :ref:`item types <adding-item-types-label>`. If the
 :ref:`CheckPrevCheckout <checkprevcheckout-label>` system preference is set to
 either 'Unless overridden by patron category or by item type, do' or 'Unless
-overridden by patron category or by item type, do not', an new option will
+overridden by patron category or by item type, do not', a new option will
 appear in the :ref:`item type settings <adding-item-types-label>`. This lets
 libraries to customize whether Koha should warn staff when a patron has already
 checked out the same title, on a per-item type basis.
@@ -44,9 +46,9 @@ checked out the same title, on a per-item type basis.
 New display locations for HTML customizations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The move of system preferences to HTML customizations continues. These were
-moved to the :ref:`HTML customization tool <html-customizations-label>` in
-version 25.11.
+Moving system preferences to HTML customizations continues. These system
+preferences were moved to the
+:ref:`HTML customization tool <html-customizations-label>` in Koha 25.11:
 
 -  IntranetReportsHomeHTML
 
@@ -62,7 +64,7 @@ FacetSortingLocale
 
 The new :ref:`FacetSortingLocale <facetsortinglocale-label>` system preference
 is used when the :ref:`FacetOrder <facetorder-label>` system preference is set
-to Alphabetical making sure the facets are correctly ordered.
+to 'alphabetically', to make sure the facets are correctly ordered.
 
 .. _whats-new-25-11-new-system-preference-filtersearchresultsbyloggedinbranch-label:
 
@@ -105,9 +107,10 @@ The ESPreventAutoTruncate system preference was renamed to
 :ref:`ElasticsearchPreventAutoTruncate <espreventautotruncate-label>` for
 consistency with other Elasticsearch system preferences.
 
-**NewsLog / AdditionalContentLog**
+NewsLog renamed to AdditionalContentLog
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The NewsLog system preference was renamed
+The NewsLog system preference was renamed to
 :ref:`AdditionalContentsLog <additionalcontentlog-label>` to better describe
 what is logged. NewsLog already logged all additional content changes,
 including :ref:`HTML customizations <html-customizations-label>`, and
@@ -120,7 +123,8 @@ is not affected by the change.
 Deprecated system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**IntranetReportsHomeHTML**
+IntranetReportsHomeHTML
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 This system preference was moved to the
 :ref:`HTML customization <html-customizations-label>` tool.
