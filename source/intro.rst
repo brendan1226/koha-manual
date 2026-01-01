@@ -15,7 +15,7 @@ Development is sponsored by libraries of varying types
 and sizes, volunteers, and support companies from around the world.
 
 Learn more about Koha by visiting the official Koha website:
-http://koha-community.org
+https://koha-community.org
 
 .. _using-this-manual-label:
 
@@ -23,14 +23,15 @@ Using this manual
 ------------------------------------
 
 This manual is always changing and suggestions for edits can be sent to
-the Koha documentation team as a merge request via gitlab or via the
-`koha-docs mailing list
-<https://lists.koha-community.org/cgi-bin/mailman/listinfo/koha-docs>`__.
+the Koha documentation team as a merge request using GitLab.
 
 If you see an error or something missing, please file a bug report on
 `bugzilla <https://bugs.koha-community.org>`__ using the module
-'Documentation'. You can also post a message in the Koha Community's 
-`Mattermost documentation channel <https://chat.koha-community.org/koha-community/channels/documentation>`_.
+'Documentation'.
+
+You can also post a message in the Koha Community's 
+`Mattermost documentation channel <https://chat.koha-community.org/koha-community/channels/documentation>`_
+(registration required).
 
 The manual is organized by Koha module. At the start of most sections
 (and throughout) you will find 'Get there' tips. These lines tell you

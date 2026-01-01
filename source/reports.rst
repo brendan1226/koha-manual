@@ -125,11 +125,10 @@ Report from SQL
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 In addition to the report wizard, you have the option to write your own
-queries using SQL. To find reports written by other Koha users, visit
-the Koha wiki: http://wiki.koha-community.org/wiki/SQL_Reports_Library.
-You can also find your database structure in
-/installer/data/mysql/kohastructure.sql or online at:
-`http://schema.koha-community.org <http://schema.koha-community.org/>`__.
+queries using SQL. You can find reports written by other Koha Community
+members at https://wiki.koha-community.org/wiki/SQL_Reports_Library. You can
+also find the database structure in /installer/data/mysql/kohastructure.sql or
+at https://schema.koha-community.org.
 
 To add your query, click the link to 'Create from SQL' on the main
 reports module

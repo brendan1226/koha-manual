@@ -474,18 +474,17 @@ Asks: The OPAC is located at \_\_\_
 
 Description:
 
--  This system preference is looking for the URL of your public catalog (OPAC)
-   with the http:// in front of it (enter http://www.mycatalog.com
-   instead of www.mycatalog.com). Once it is filled in Koha will use it
-   to generate permanent links in your RSS feeds, for your social
+-  This system preference is looking for the complete URL of your public catalog
+   (OPAC) starting with http:// or https://. Once it is filled in Koha will use
+   it to generate permanent links in your RSS feeds, for your social
    network share buttons and in your staff interface when generating links
    to bibliographic records in the OPAC.
 
     **Important**
 
     Do not include a trailing slash in the URL this will break links
-    created using this URL. (example: http://www.google.com not
-    http://www.google.com/)
+    created using this URL. (Example: https://www.google.com not
+    https://www.google.com/)
 
     **Important**
 
@@ -495,7 +494,7 @@ Description:
     **Important**
 
     This must be filled in with the URL of your public catalog to show
-    'OPAC View' links from bibliographic records in the staff interface:
+    'OPAC view' links from bibliographic records in the staff interface:
 
 |image67|
 
@@ -651,11 +650,6 @@ Description:
    |OpacFavicon|
 
 -  Enter a complete URL (starting with http:// or https://) to your image
-
-.. Note::
-
-   Turn your logo into a favicon with the
-   `Favicon Generator <http://antifavicon.com/>`__.
 
 .. _opachighlightedwords-and-nothighlightedwords-label:
 
@@ -996,11 +990,11 @@ Description:
 
    |image78|
 
-Sample Data:
+Example:
 
 ::
 
-    <p><a href="http://www.facebook.com/sharer.php?u=http://YOUROPAC.ORG/cgi-bin/koha/opac-detail.pl?biblionumber={BIBLIONUMBER}">Share on Facebook</a>
+    <p><a href="https://www.facebook.com/sharer.php?u=https://YOUROPAC.ORG/cgi-bin/koha/opac-detail.pl?biblionumber={BIBLIONUMBER}">Share on Facebook</a>
     <br />TITLE: {TITLE}
     <br />AUTHOR: {AUTHOR}
     <br />ISBN: {ISBN}
@@ -1633,7 +1627,7 @@ Description:
    interactive sections of Koha, customizing the text for the login
    prompts, for example. Sample JQuery scripts used by Koha libraries
    can be found on the wiki:
-   http://wiki.koha-community.org/wiki/JQuery_Library.
+   https://wiki.koha-community.org/wiki/JQuery_Library.
 
 .. Note::
 
@@ -2761,7 +2755,7 @@ Description:
 
    |ShowReviewerPhoto|
 
--  These avatars are pulled from the `Libravatar <https://www.libravatar.org>`_
+-  These avatars are pulled from the `Libravatar <https://libravatar.org>`_
    library, an open source powered product that allows Internet users to choose
    a small icon to display next to their name on various different websites.
 
@@ -3609,9 +3603,8 @@ Description:
 PatronSelfModificationBorrowerUnwantedField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The following `database
-columns <http://schema.koha-community.org/main/tables/borrowers.html>`__ will
-not appear on the patron self-modification screen: \_\_\_
+Asks: The following `database columns <https://schema.koha-community.org/main/tables/borrowers.html>`__
+will not appear on the patron self-modification screen: \_\_\_
 
 Description:
 
@@ -3625,8 +3618,9 @@ Description:
 PatronSelfModificationMandatoryField
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The following `database
-columns <http://schema.koha-community.org/main/tables/borrowers.html>`__ must be filled in on the patron self-modification screen: \_\_\_
+Asks: The following 
+`database columns <https://schema.koha-community.org/main/tables/borrowers.html>`__
+must be filled in on the patron modification screen: \_\_\_
 
 Description:
 
@@ -3771,10 +3765,9 @@ Description:
 
     **Note**
 
-    For help with field names, ask your system administrator or `view
-    the database
-    structure <http://schema.koha-community.org/main/tables/borrowers.html>`__
-    associated with the borrowers table.
+    For help with field names, ask your system administrator or 
+    `view the database structure <https://schema.koha-community.org/main/tables/borrowers.html>`__
+    for the borrowers table.
 
     **Note**
 

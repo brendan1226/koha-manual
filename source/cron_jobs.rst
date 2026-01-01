@@ -82,7 +82,7 @@ Sitemap
 Script path: misc/cronjobs/sitemap.pl
 
 Does: processes all biblio records from a Koha instance and generates sitemap files
-complying with the protocol as described on http://sitemaps.org. The goal of this
+complying with the protocol as described on https://sitemaps.org. The goal of this
 script is to be able to provide to search engines direct access to biblio records.
 It avoids leaving search engines browsing Koha's OPAC which would generate a lot
 of site traffic and server workload.
@@ -2220,7 +2220,7 @@ Clean up database
 Script path: misc/cronjobs/cleanup\_database.pl
 
 Does: truncates Koha database tables, cleaning out old entries and files. See the
-`Koha database schema <https://schema.koha-community.org/>`_ for details of each
+`Koha database structure <https://schema.koha-community.org/>`_ for details of each
 of the tables mentioned in the script parameters.
 
 Frequency suggestion: nightly
@@ -2585,8 +2585,7 @@ Share usage stats
 
 Script path: misc/cronjobs/share\_usage\_with\_koha\_community.pl
 
-Does: sends your info to the `Hea
-website <http://hea.koha-community.org/>`__
+Does: sends your info to the `Hea Koha community website <https://hea.koha-community.org/>`__
 if you're sharing information via the :ref:`UsageStats <UsageStats-label>`
 feature
 

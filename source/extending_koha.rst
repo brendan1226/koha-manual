@@ -8,37 +8,6 @@ Extending Koha
 This chapter shows how you can add various enhancements and customizations
 in and around Koha by using mostly the existing configuration options.
 
-.. _amazon-lookup-script-for-koha-libraries-label:
-
-Amazon lookup script for Koha libraries
---------------------------------------------------------
-
-We order most of our materials from Amazon, so I've been looking for a
-convenient way to tell if a book under consideration is in our catalog
-already.
-
-Greasemonkey & a custom user script fit the bill nicely:
-
--  https://addons.mozilla.org/en-US/firefox/addon/748
-
--  http://userscripts.org/scripts/show/56847
-
-A few caveats:
-
--  Like most scripts, this one was designed to work with Firefox; I
-   haven't explored getting it to work with other browsers.
-
--  I'm not a JavaScript programmer -- this was adapted from others'
-   work. Just a few lines would have to be changed to get the script to
-   work with your catalog.
-
--  It depends on the existence of ISBN for the item in question, so
-   movies, older books, etc. would not work.
-
-Others have added all sorts of bells & whistles: custom messages based on the status of items (on
-order, on hold, etc.), ... just search the UserScripts site for Amazon +
-library. For a later date!
-
 .. _keyword-clouds-label:
 
 Keyword clouds
@@ -147,9 +116,7 @@ These options each include the string "mc-itype:" which tells Koha to do
 an item type search.
 
 Once you have all of that in place you can copy and paste the form to
-somewhere on your OPAC. The `Farmington Public Libraries
-OPAC <http://catalog.farmingtonlibraries.org>`__ has a few examples of
-this on the left.
+somewhere on your OPAC.
 
 .. _new-titles-slider-for-opac-label:
 
@@ -157,14 +124,10 @@ New titles slider for OPAC
 --------------------------
 
 Often times libraries will want to add a flowing widget with new
-materials at the library to their main public catalog page. To do this
+materials at the library on their main public catalog page. To do this
 you can use a widget from any number of services (usually for a cost) or
-you can `enable plugins <#pluginsystem>`__ in Koha and use the `Cover
-Flow
-plugin <http://git.bywatersolutions.com/koha-plugins.git/shortlog/refs/heads/cover_flow>`__
-which is based on the
-`Flipster <https://github.com/drien/jquery-flipster>`__, a responsive
-jQuery coverflow plugin.
+you can `enable plugins <plugin-system-label>` in Koha and use the
+`Cover Flow plugin <https://github.com/bywatersolutions/koha-plugin-coverflow>`__.
 
 Once the plugin is installed, the steps to get your coverflow to show up
 are as follows:

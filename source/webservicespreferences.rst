@@ -84,7 +84,7 @@ Default: Disable
 Description:
 
 -  IdRef is a French service for Sudoc authorities. Using the `Sudoc
-   database <http://www.sudoc.abes.fr/>`__, it allows to request /
+   database <https://www.sudoc.abes.fr/>`__, it allows to request /
    modify / add authorities. If a record comes from the Sudoc (so 009 is
    filled with an integer), at the OPAC you will see "Author: Idref" if
    a 7..$3 (unimarc author) if filled with a ppn. On clicking on the
@@ -99,7 +99,7 @@ Description:
 
    There is 1 line / record and 2 links at the end. 1 will request Koha
    (cgi-bin/koha/opac-search.pl?q=ident:003381862), the other one will
-   redirect to the sudoc page (http://www.sudoc.fr/003381862).
+   redirect to the Sudoc page (https://www.sudoc.fr/003381862).
 
 -  **Important**
 
@@ -141,9 +141,9 @@ Description:
 
 -  All content shared with Mana KB is shared under the CC0 license, meaning
    that there is no (zero) copyright. Anyone using Mana KB can copy, reuse
-   and change (their copy of) your content. Read more on CC0 on the `Creative
-   Commons Website <https://creativecommons.org/choose/zero/>`__. This will in
-   no way change your data in your Koha installation.
+   and change (their copy of) your content. Read more about CC0 on the
+   `Creative Commons website <https://creativecommons.org/publicdomain/zero/1.0/>`__.
+   This will in no way change your data in your Koha installation.
 
 .. _mana-pref-label:
 
@@ -222,7 +222,7 @@ Description:
    other repositories is that MARC is the only metadata format that Koha
    indexes natively.
 
-Learn more about OAI-PMH at: http://www.openarchives.org/pmh/
+Learn more about OAI-PMH at https://www.openarchives.org/pmh/
 
 .. _oai-pmh-archiveid-label:
 

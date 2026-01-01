@@ -45,11 +45,11 @@ Description:
 
 -  In a multi-language system, use :code:`{langcode}` in the file path or
    external URL to tell Koha to look in the right language folder, e.g.
-   :code:`http://mykohaopac.org/{langcode}/stylesheet.xsl`
+   :code:`https://mykohaopac.org/{langcode}/stylesheet.xsl`
 
 -  If you have different stylesheets for different authority types, use the
    :code:`{authtypecode}` placeholder for the authority type code in the file
-   path or external URL, e.g. :code:`http://mykohaopac.org/{authtypecode}/stylesheet.xsl`
+   path or external URL, e.g. :code:`https://mykohaopac.org/{authtypecode}/stylesheet.xsl`
 
 See also:
 
@@ -95,7 +95,7 @@ Description:
 
 -  If you have different stylesheets for different authority types, use the
    :code:`{authtypecode}` placeholder for the authority type code in the file
-   path or external URL, e.g. :code:`http://mykohaopac.org/{authtypecode}/stylesheet.xsl`
+   path or external URL, e.g. :code:`https://mykohaopac.org/{authtypecode}/stylesheet.xsl`
 
 See also:
 
@@ -332,11 +332,6 @@ Asks: Use the image at \_\_\_ for the staff interface's favicon.
 
    This should be a complete URL, starting with http:// or https://
 
-.. Note::
-
-   Turn your logo into a favicon with the 
-   `Favicon Generator <http://antifavicon.com/>`__.
-
 Description:
 
 -  The favicon is the little icon that appears next to the page name on the 
@@ -401,7 +396,7 @@ Description:
    ::
 
     <li class="nav-item">
-        <a class="nav-link" href="http://localhost:8080/" target="_blank">OPAC</a>
+        <a class="nav-link" href="https://localhost:8080/" target="_blank">OPAC</a>
     </li>
     <li class="nav-item">
         <a class="nav-link" href="https://example.com/" target="_blank">Example</a>
@@ -449,15 +444,8 @@ Asks: Use the following JavaScript for printing slips.
 
 Description:
 
-..
-  This link doesn't work anymore. I don't know enough about this feature to
-  find with what it should be replaced CCLR 2022-07-26
-  -  The most logical use of this preference is in conjunction with the
-     `jsPrintSetup <http://jsprintsetup.mozdev.org/>`__ Firefox add-on.
-
 -  Learn more about this preference and the add-on setup on the Koha
-   wiki at
-   http://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently.
+   wiki at https://wiki.koha-community.org/wiki/Setting_up_slip_printer_to_print_silently.
 
 See also:
 
@@ -548,7 +536,7 @@ Description:
    prompts, for example.
 
 -  Sample JQuery scripts used by Koha libraries can be found on the wiki:
-   http://wiki.koha-community.org/wiki/JQuery_Library.
+   https://wiki.koha-community.org/wiki/JQuery_Library.
 
 See also:
 
@@ -756,11 +744,11 @@ Values:
       -  For example,
          /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/intranetDetail.xsl
 
-      -  For example, http://mykohaopac.org/{langcode}/stylesheet.xsl
+      -  For example, https://mykohaopac.org/{langcode}/stylesheet.xsl
 
 -  Enter an URL to an external stylesheet
 
-   -  For example, http://mykohaopac.org/stylesheet.xsl
+   -  For example, https://mykohaopac.org/stylesheet.xsl
 
 Default: default
 
@@ -811,11 +799,11 @@ Values:
       -  For example,
          /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/intranetDetail.xsl
 
-      -  For example, http://mykohaopac.org/{langcode}/stylesheet.xsl
+      -  For example, https://mykohaopac.org/{langcode}/stylesheet.xsl
 
 -  Enter an URL to an external stylesheet
 
-   -  For example, http://mykohaopac.org/stylesheet.xsl
+   -  For example, https://mykohaopac.org/stylesheet.xsl
 
 Default: default
 
@@ -864,11 +852,11 @@ Values:
       -  For example,
          /home/koha/src/koha-tmpl/intranet-tmpl/prog/{langcode}/xslt/intranetDetail.xsl
 
-      -  For example, http://mykohaopac.org/{langcode}/stylesheet.xsl
+      -  For example, https://mykohaopac.org/{langcode}/stylesheet.xsl
 
 -  Enter an URL to an external stylesheet
 
-   -  For example, http://mykohaopac.org/stylesheet.xsl
+   -  For example, https://mykohaopac.org/stylesheet.xsl
 
 Default: default
 

@@ -2080,8 +2080,8 @@ at the top of the page there is still the 'New layout' button.
 
    -  **Note**
 
-          A full list of field names can be found in the database schema
-          at http://schema.koha-community.org
+          A full list of field names can be found in the database structure
+          at https://schema.koha-community.org
 
 -  For each line of text, you can choose your font, font size and the
    location of the text on the card using the lower X and Y coordinates

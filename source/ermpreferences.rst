@@ -52,7 +52,7 @@ Asks: API key for EBSCO HoldingsIQ \_\_\_
 Description:
 
 -  This preference allows libraries to integrate with the EBSCO global
-    knowledge base using their `HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq>`__
+    knowledge base using their `HoldingsIQ <https://developer.ebsco.com/knowledge-services/docs/holdingsiq-overview>`__
     tool. The library will need to ask EBSCO for both
     an API key and a Customer ID (see :ref:`ERMProviderEbscoCustomerID <erm-ermproviderebscocustomerid-label>` below).
     Once correctly configured the EBSCO knowledge base will be accessible via the :ref:`eHoldings <erm-eholdings-label>` menu option in

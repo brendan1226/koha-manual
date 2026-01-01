@@ -1130,7 +1130,7 @@ elect to use are those that become the indexing rules for your database.
 The other five attribute sets define the various ways that a search can
 be further defined, and will not specifically be addressed in this
 document. For a complete list of the standard Bib-1 attributes, go to
-http://www.loc.gov/z3950/agency/defns/bib1.html.
+https://www.loc.gov/z3950/agency/defns/bib1.html.
 
 The second file is
 etc/zebradb/marc\_defs/[marc21\|unimarc]/biblios/record.abs if you use
@@ -1232,7 +1232,7 @@ The CCL standard itself doesn't specify a particular set of qualifiers
 customize that set by adding needed indexes based on local requirements.
 A qualifier (index) maps to a particular use-attribute within the Z39.50
 BIB-1 attribute set. The complete Z39.50 Bib-1 Attribute can be viewed
-at http://www.loc.gov/z3950/agency/defns/bib1.html.
+at https://www.loc.gov/z3950/agency/defns/bib1.html.
 
 The standard Koha set of indexes is a fairly common example of MARC21
 indexing rules. The indexes that are defined in Koha are indexes

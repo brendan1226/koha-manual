@@ -111,8 +111,7 @@ Search RSS feeds
 
 You will be able to subscribe to your search results as an RSS feed by
 clicking the RSS icon in your address bar or next to the number of
-results. To learn more about what RSS feeds are check out `this tutorial
-video <http://www.youtube.com/watch?v=0klgLsSxGsU>`__.
+results.
 
 |opacsearchresults|
 
@@ -902,7 +901,7 @@ see that there are no comments on the item.
 Once the comment is approved the patron will see the number of comments
 on the 'Comments' tab and their comment labeled among the other
 comments. If the :ref:`ShowReviewerPhoto <ShowReviewerPhoto-label>` system preference is set to 'Show',
-the patron's photo pulled from the `Libravatar <https://www.libravatar.org>`_
+the patron's photo pulled from the `Libravatar <https://libravatar.org/>`_
 library will be displayed next to their comment.
 
 |yourcomment|
@@ -993,9 +992,8 @@ record detail page.
 Zotero
 ~~~~~~~~~~~~~~~~~~~~
 
-Zotero is a Firefox add on that allows for the saving and generating of
-a bibliography. Learn more about and download Zotero at
-http://zotero.org.
+Zotero is an open source reference manager for saving and managing a
+bibliography. Learn more about and download Zotero at https://www.zotero.org.
 
 When on the search results in the Koha OPAC, if you have Zotero
 installed, you will see a folder icon in the address bar to the right of

@@ -3213,8 +3213,8 @@ Using the form that appears, decide what appears on your labels.
    .. Note::
 
       In 'List fields', you can specify any database field from the following
-      tables (use the schema viewer (http://schema.koha-community.org) to find
-      the field names):
+      tables (use the database structure at https://schema.koha-community.org to
+      find the field names):
 
       -  items
 
@@ -4338,7 +4338,7 @@ inventory it is possible to use reports to identify items that were not scanned
 and can therefore be assumed missing (you can use the 
 :ref:`batch item modification tool <batch-item-modification-label>` to change 
 the LOST status of these items). There are sample reports you can use on the 
-`Koha SQL Reports Library <https://wiki.koha-community.org/wiki/SQL_Reports_Library#Inventory.2F_Shelflists>`_.
+`Koha SQL Reports Library <https://wiki.koha-community.org/wiki/Collection_Development#Inventory_.26_Accession_Registers>`_.
 
 .. _comparing-scanned-barcodes-to-a-shelf-list-label:
 
@@ -6773,7 +6773,7 @@ holds on those books, you may need to add item records to the \*.mrc
 file before importing.
 
 The easiest way to import your latest order is to first run your records
-through `MARCEdit <http://marcedit.reeset.net/>`__. Download your MARC
+through `MARCEdit <https://marcedit.reeset.net/>`__. Download your MARC
 records, saving them to your desktop or some other location you use/will
 remember. If you have MARCEdit already installed you should simply have
 to double click on your MARC records, and they will automatically open

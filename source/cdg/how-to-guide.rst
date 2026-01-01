@@ -295,9 +295,9 @@ Additional resources
 * `Diátaxis <https://diataxis.fr/>`_. 2017. A systematic framework for 
   technical documentation authoring.
 * Carey, M., et.al. 2014. `Developing Quality Technical Information: A Handbook for Writers and Editors <https://www.amazon.com/Developing-Quality-Technical-Information-Handbook/dp/0133118975/ref=sr_1_1?crid=ZJR527VZPRL6&keywords=developing+quality+technical+information&qid=1662901229&sprefix=developing+quality+t%2Caps%2C196&sr=8-1>`_.
-* `Google Developer's Style Guide <https://developers.google.com/style>`_.
+* `Google developer documentation style guide <https://developers.google.com/style>`_.
 
 ----
 
 Explore other guides and templates from `The Good Docs Project 
-<https://thegooddocsproject.dev/>`_.
+<https://www.thegooddocsproject.dev/>`_.

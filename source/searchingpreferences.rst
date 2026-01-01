@@ -24,7 +24,7 @@ Description:
 
 -  Use this system preference to enable the LIBRIS spellchecking service.
 
--  You can obtain you API key at http://api.libris.kb.se/bibspell
+-  You can obtain you API key at http://api.libris.kb.se/bibspell/
 
 .. _librisurl-label:
 
@@ -159,7 +159,7 @@ Description:
 
        - *In the tall grass* by Stephen King (grass in title/king in author)
 
--  Visit https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-multi-match-query.html#type-cross-fields
+-  Visit https://www.elastic.co/docs/reference/query-languages/query-dsl/query-dsl-multi-match-query#type-cross-fields
    for more information on this option.
 
 .. _espreventautotruncate-label:
@@ -1407,8 +1407,8 @@ Description:
    OPAC and the staff interface.
 
 -  If this preference is left blank, all languages will show. To
-   limit the languages that are shown enter their `ISO 639-2 language
-   codes <http://www.loc.gov/standards/iso639-2/php/code_list.php>`__
+   limit the languages that are shown enter their
+   `ISO 639-2 language codes <https://loc.gov/standards/iso639-2/php/code_list.php>`__
    separated by comma ( , ) or pipe ( \| ). For example to limit listing
    to French and Italian, enter ita\|fre.
 

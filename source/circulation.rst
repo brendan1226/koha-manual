@@ -3951,7 +3951,7 @@ Firefox plugin
 
 There is an offline circulation tool that you can add to your Firefox
 browser as an add-on. To do so, just go to
-https://addons.mozilla.org/en/firefox/addon/koct/ page and click on the
+https://addons.mozilla.org/en-US/firefox/addon/koct/ page and click on the
 "install now" button. You may have to confirm the installation, just
 click on "install now" and then restart Firefox to complete the
 installation.

@@ -166,7 +166,7 @@ Default: English (en)
 
 .. Note::
 
-    To install additional languages, please refer to the Koha Wiki page `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
+    To install additional languages, please refer to the Koha Wiki page `Installation of additional languages for the OPAC and staff interface <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_staff_interface>`_.
     Once an additional language is installed, it will show as an option in this preference.
 
 Description:
@@ -213,7 +213,7 @@ Description:
    .. Note::
 
       To install additional languages, please refer to the Koha Wiki page
-      `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
+      `Installation of additional languages for the OPAC and staff interface <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_staff_interface>`_.
       Once a new language is installed, it will show as an option in this preference.
 
 -  Tick a language and save the system preference to enable that language; untick
@@ -285,7 +285,7 @@ Description:
    .. Note::
 
       To install additional languages, please refer to the Koha Wiki page
-      `Installation of additional languages for OPAC and INTRANET staff client <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_INTRANET_staff_client>`_.
+      `Installation of additional languages for the OPAC and staff interface <https://wiki.koha-community.org/wiki/Installation_of_additional_languages_for_OPAC_and_staff_interface>`_.
       Once a new language is installed, it will show as an option in this preference.
 
 -  Tick a language and save the system preference to enable that language; untick

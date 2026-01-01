@@ -153,7 +153,7 @@ To add a new library:
          system preferences.
 
    -  MARC organization code: if this library has a specific
-      `MARC organization code <http://www.loc.gov/marc/organizations/orgshome.html>`_,
+      `MARC organization code <https://www.loc.gov/marc/organizations/orgshome.html>`_,
       you can enter it here.
 
       .. Note::
@@ -7448,8 +7448,8 @@ To add an identity provider, click the 'New identity provider' button.
 
       .. Note::
 
-         You can find all fields of the borrowers table in the
-         `database schema <https://schema.koha-community.org/>`_.
+         You can find all fields for the borrowers table in the
+         `database structure <https://schema.koha-community.org/>`_.
 
       You can click on the 'Add default OAuth mapping' button or the 'Add
       default OIDC mapping' button to prefill the field with some default
@@ -7648,9 +7648,9 @@ add to, edit or delete.
 Adding a Z39.50 target
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To find additional Z39.50 targets, you can use IndexData's IRSpy:
+To find additional Z39.50 targets, you can use Index Data's IRSpy 
 `https://irspy.indexdata.com <https://irspy.indexdata.com/>`__ or the
-Library of Congress's list of targets http://www.loc.gov/z3950/. You can also
+Library of Congress's list of targets https://www.loc.gov/z3950/. You can also
 contact individual libraries and ask for their Z39.50 information.
 
 -  From the main Z39.50 page, click 'New Z39.50 server'.

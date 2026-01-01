@@ -233,7 +233,7 @@ MARCFieldDocURL
 
 Default: blank
 
-Asks: Use \_\_\_ as the URL for MARC field documentation. Possible substitutions are {MARC} (marc flavor, e.g. "MARC21" or "UNIMARC"), {FIELD} (field number, e.g. "000" or "048"), {LANG} (user language, e.g. "en" or "fi-FI"). If left empty, the format documentation on http://loc.gov (MARC21) or http://archive.ifla.org (UNIMARC) is used. For example http://fielddoc.example.com/?marc={MARC}&field={FIELD}&language={LANG}
+Asks: Use \_\_\_ as the URL for MARC field documentation.
 
 Description:
 
@@ -1230,7 +1230,7 @@ Description:
 -  This system preference will allow you to set the country code for your MARC21
    008 field by default. If this is left empty it will default to
    United States (xxu). See the `MARC Code List for
-   Countries <http://www.loc.gov/marc/countries/countries_code.html>`__
+   Countries <https://www.loc.gov/marc/countries/countries_code.html>`__
    for additional values for this preference.
 
     **Note**
@@ -1253,7 +1253,7 @@ Description:
 -  This system preference will allow you to set the language for your MARC21
    008 field by default. If this is left empty it will default to
    English (eng). See the `MARC Code List for
-   Languages <http://www.loc.gov/marc/languages/language_code.html>`__
+   Languages <https://www.loc.gov/marc/languages/language_code.html>`__
    for additional values for this preference.
 
     **Note**
@@ -1408,7 +1408,7 @@ Description:
 
 Learn more and find your library's MARC21 code on the `MARC Code list
 for
-Organizations <http://www.loc.gov/marc/organizations/orgshome.html>`__
+Organizations <https://www.loc.gov/marc/organizations/orgshome.html>`__
 or in Canada on the `Canadian Symbols
 Directory <https://sigles-symbols.bac-lac.gc.ca/eng/Search>`__.
 

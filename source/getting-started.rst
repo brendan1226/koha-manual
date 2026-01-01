@@ -48,9 +48,9 @@ Selected community resources:
 
 -  Cataloging:
 
-   -  `Cataloguing: What you can do with Koha <https://www.youtube.com/watch?v=y2JWlNvwVEw&list=PLrt7hXjyXrkDZQunNwxnjmHPa4n7JnUSp&index=25&t=17s>`_: An 
-      overview of the cataloguing functionality, features and integrations for
-      Koha from Open Fifth. (YouTube, February 2025, 25 minutes.)
+   -  `Cataloguing: What you can do with Koha <https://www.youtube.com/watch?v=y2JWlNvwVEw>`_:
+      An overview of the cataloguing functionality, features, and integrations
+      for Koha from Open Fifth. (YouTube, February 2025, 25 minutes.)
 
 -  Customizing the OPAC:
 

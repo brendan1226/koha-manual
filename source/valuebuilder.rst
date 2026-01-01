@@ -65,7 +65,7 @@ MARC21 bibliographic frameworks.
 |leaderbuilder|
 
 The values in this builder are based on the
-`leader values in MARC21 (bibliographic) <https://loc.gov/marc/bibliographic/bdleader.html>`_.
+`leader values in MARC21 (bibliographic) <https://www.loc.gov/marc/bibliographic/bdleader.html>`_.
 
 -  00-04 - Record size: this will be filled automatically by Koha.
 

@@ -5,7 +5,7 @@
 General writing guidelines
 ==========================
 
-Follow these writing guidelines when developing content using `The Good Docs Project templates. <https://thegooddocsproject.dev/>`_
+Follow these writing guidelines when developing content using `The Good Docs Project templates. <https://www.thegooddocsproject.dev/>`_
 
 .. _language-and-tone-label:
 
@@ -44,7 +44,7 @@ steps:
    and remember, and gives the reader a sense of accomplishment after
    each chunk is completed. Chunking is recommended by major companies,
    such as in `Microsoft’s writing style
-   guide <https://docs.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions#complex-procedures>`__,
+   guide <https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions>`__,
    and from the Nielsen Norman Group’s `research on chunking and
    usability <https://www.nngroup.com/articles/short-term-memory-and-web-usability/>`__.
 -  Each step is a single sentence (you should be able to read it aloud,
@@ -72,9 +72,8 @@ steps:
    -  If you are a Windows user, then install the VM VirtualBox software
       on your machine.
 
-For more information on writing procedures, see the `Google developer
-documentation style
-guide. <https://developers.google.com/style/procedures>`__
+For more information on writing procedures, see the 
+`Google developer documentation style guide <https://developers.google.com/style/procedures>`__.
 
 .. _page-structure-label:
 
@@ -129,5 +128,5 @@ article.
 
 ----
 
-Explore other guides and templates from `The Good Docs Project 
-<https://thegooddocsproject.dev/>`_.
+Explore other guides and templates from
+`The Good Docs Project <https://www.thegooddocsproject.dev/>`_.

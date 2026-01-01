@@ -23,7 +23,7 @@ metadata. Note that this means that there are no live search requests to
 the Data Providers; rather, services are based on the harvested data via
 OAI-PMH.
 
-Learn more about OAI-PMH at: http://www.openarchives.org/pmh/
+Learn more about OAI-PMH at https://www.openarchives.org/pmh/
 
 Koha at present can only act as a Data Provider. It can not harvest from
 other repositories. The biggest stumbling block to having Koha harvest
@@ -59,18 +59,18 @@ Sample OAI conf file
       xsl_file: /usr/local/koha/xslt/vs.xsl
     marc21:
        metadataPrefix: marc21
-       metadataNamespace: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim
-       schema: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd
+       metadataNamespace: https://www.loc.gov/MARC21/slim https://www.loc.gov/standards/marcxml/schema/MARC21slim
+       schema: https://www.loc.gov/MARC21/slim https://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd
        include_items: 1
     marcxml:
        metadataPrefix: marcxml
-       metadataNamespace: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim
-       schema: http://www.loc.gov/MARC21/slim http://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd
+       metadataNamespace: https://www.loc.gov/MARC21/slim https://www.loc.gov/standards/marcxml/schema/MARC21slim
+       schema: https://www.loc.gov/MARC21/slim https://www.loc.gov/standards/marcxml/schema/MARC21slim.xsd
        include_items: 1
     oai_dc:
        metadataPrefix: oai_dc
-       metadataNamespace: http://www.openarchives.org/OAI/2.0/oai_dc/
-       schema: http://www.openarchives.org/OAI/2.0/oai_dc.xsd
+       metadataNamespace: https://www.openarchives.org/OAI/2.0/oai_dc/
+       schema: https://www.openarchives.org/OAI/2.0/oai_dc.xsd
        xsl_file: /usr/local/koha/koha-tmpl/intranet-tmpl/xslt/UNIMARCslim2OAIDC.xsl
 
 The options are:
@@ -97,7 +97,7 @@ SRU server
 
 Koha implements the Search/Retrieve via URL (SRU) protocol. More
 information about the protocol itself can be found at
-http://www.loc.gov/standards/sru/. The version implemented is version
+https://www.loc.gov/standards/sru/. The version implemented is version
 1.1.
 
 .. _explain-label:
@@ -375,7 +375,7 @@ OAuth2 client credentials grant
 Koha supports the OAuth2 client credentials grant as a means to secure the API
 for using it from other systems to adhere to current industry standards.
 More information on the OAuth2 client credentials grant standard `can be found
-here <https://auth0.com/docs/api-auth/grant/client-credentials>`_.
+here <https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-credentials-flow>`_.
 
 API key management interface for patrons
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

@@ -20,10 +20,6 @@ In the print driver
 
 For these instructions, we are using version 5,0,3,0 of the Epson
 TM-T88III print driver; the EPSON TM-T88IV version is ReceiptE4.
-Register at the `EpsonExpert Technical Resource Center
-website <https://www.epsonexpert.com/login>`__ to gain access to the
-drivers; go to Technical Resources, then choose the printer model from
-the Printers drop-down list.
 
 Click Start > Printers and Faxes > Right click the receipt printer >
 Properties:
@@ -104,11 +100,6 @@ dialog:
 
 For Epson TM-T88II (2) printers
 ---------------------------------------------
-
-Register at the `EpsonExpert Technical Resource Center
-website <https://www.epsonexpert.com/login>`__ to gain access to the
-drivers; go to Technical Resources, then choose the printer model from
-the Printers drop-down list.
 
 .. _in-firefox-2-label:
 
@@ -195,9 +186,6 @@ printer -> Ports", then check the appropriate port.
 
 A reboot may be required, even if not indicated by the installation
 software or the operating system.
-
-**Windows 7** users should refer to this page:
-http://www.starmicronics.com/supports/win7.aspx.
 
 .. _configuring-firefox-to-print-to-receipt-printer-label:
 

@@ -70,8 +70,8 @@ Asks: The CAS Authentication Server can be found at \_\_\_
 Google OpenID Connect
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Visit the `Google Developers
-Console <https://console.developers.google.com/>`__ to obtain OAuth 2.0
+Log in to your Google account and visit the `Google Cloud
+Console <https://console.cloud.google.com/>`__ to obtain OAuth 2.0
 credentials such as a client ID and client secret that are known to both
 Google and your application.
 
@@ -948,7 +948,7 @@ As an open source project Koha is used all over the world. These
 system preferences will help us keep more accurate statistics on where Koha is
 being used. If you choose to share your information, it will be
 published on the `Hea Koha community
-website <http://hea.koha-community.org>`__. You will need to enable the
+website <https://hea.koha-community.org/>`__. You will need to enable the
 :ref:`share usage stats <cron-share-usage-stats-label>` cronjob to send this information at regular
 intervals to the community.
 
@@ -971,7 +971,7 @@ Description:
 
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
-   `Hea Koha community website <http://hea.koha-community.org>`__. This
+   `Hea Koha community website <https://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
 .. _usagestatscountry-label:
@@ -985,7 +985,7 @@ Description:
 
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
-   `Hea Koha community website <http://hea.koha-community.org>`__. This
+   `Hea Koha community website <https://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
 .. Warning::
@@ -1037,14 +1037,13 @@ Default: Don't share
 UsageStatsLibraryName
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the following library name to be shown on the `Hea Koha community
-website <http://hea.koha-community.org>`__: \_\_\_.
+Asks: Use the following library name to be shown on the Hea Community website: \_\_\_.
 
 Description:
 
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
-   `Hea Koha community website <http://hea.koha-community.org>`__. This
+   `Hea Koha community website <https://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron job.
 -  If this field is empty, data will be sent anonymously if you choose 'Share' 
    for the `UsageStats <#usagestats>`__ preference.
@@ -1059,8 +1058,7 @@ Description:
 UsageStatsLibraryType
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The library type to be shown on the `Hea Koha community
-website <http://hea.koha-community.org>`__: \_\_\_.
+Asks: The library type to be shown on the Hea Koha community website: \_\_\_.
 
 Values:
 
@@ -1090,7 +1088,7 @@ Description:
 
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
-   `Hea Koha community website <http://hea.koha-community.org>`__. This
+   `Hea Koha community website <https://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
 .. Warning::
@@ -1103,19 +1101,17 @@ Description:
 UsageStatsLibraryUrl
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The library URL to be shown on the `Hea Koha community
-website <http://hea.koha-community.org>`__:  \_\_\_.
+Asks: The library URL to be shown on the Hea Koha community
+website:  \_\_\_.
 
 Description:
 
 -  This data is stored to help track usage of Koha around the world. If
    you choose to share your information, it will be published on the
-   `Hea Koha community website <http://hea.koha-community.org>`__. This
+   `Hea Koha community website <https://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
 
 .. Warning::
 
    This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
    preference is set to "No" (don't share).
-
-

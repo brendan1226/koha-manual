@@ -74,4 +74,4 @@ limitation details if any.
 ----
 
 Explore other guides and templates from `The Good Docs Project 
-<https://thegooddocsproject.dev/>`_.
+<https://www.thegooddocsproject.dev/>`_.

@@ -13,7 +13,7 @@ MarcEdit
 Many libraries like to use MarcEdit for modifications or data cleanup
 such as converting records in spreadsheet data formats to MARC records.
 If you'd like to do this you will need to download it at:
-http://marcedit.reeset.net/ 
+https://marcedit.reeset.net/
 
     .. Note::
 
@@ -123,12 +123,12 @@ or https://wiki.koha-community.org/wiki/OCLC_Worldshare_Collection_Manager
 
 .. _talking-tech-label:
 
-Talking Tech
+i-tiva
 -------------------------------------------------
 
-Talking Tech i-tiva is a third party, proprietary, product that
-libraries can subscribe to. Learn more here:
-http://www.talkingtech.com/solutions/library.
+i-tiva from illion Digital Tech Solutions (previously Talking Tech) is a third
+party, proprietary, product that libraries can subscribe to. Learn more at
+https://www.illiondts.com/solutions/i-tiva-for-libraries/.
 
 .. _installation-and-setup-instructions-label:
 

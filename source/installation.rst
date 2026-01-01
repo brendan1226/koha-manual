@@ -96,7 +96,7 @@ Server install
 -------------------------------------------------------------------------------
 
 The current instructions to install Koha on a Debian or Ubuntu server are 
-available on the Koha wiki at https://wiki.koha-community.org/wiki/Koha_on_Debian
+available on the Koha wiki at https://wiki.koha-community.org/wiki/Koha_on_Debian_and_Ubuntu
 
 .. _web-installer-label:
 

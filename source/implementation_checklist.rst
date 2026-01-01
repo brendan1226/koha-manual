@@ -687,7 +687,7 @@ bibliographic records. All of this content can be toggled on and off using the
       other FRBR preferences and then the ISBN service :ref:`ThingISBN <ThingISBN-label>`.
 
 -  :ref:`Amazon <amazon-system-preferences-label>` : This service is free and 
-   just requires that you visit http://aws.amazon.com to sign up
+   just requires that you visit https://aws.amazon.com to sign up
 
    -  Using the Amazon preferences you can choose to show cover images
       from Amazon.

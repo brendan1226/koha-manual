@@ -30,7 +30,7 @@ It will look something like:
 is the easiest way to install Koha, and provides many commands to help manage
 your Koha installation.
 
-Use the `Koha on Debian instructions <https://wiki.koha-community.org/wiki/Koha_on_Debian>`_ 
+Use the `Koha on Debian and Ubuntu instructions <https://wiki.koha-community.org/wiki/Koha_on_Debian_and_Ubuntu>`_
 on the Wiki to install Koha on Debian-based systems (including Debian, Ubuntu, and Mint).
 
 The `package commands <https://wiki.koha-community.org/wiki/Commands_provided_by_the_Debian_packages>`_ 
@@ -374,25 +374,11 @@ SMS notices/messages
 **Question**: I want Koha to send notices via SMS, what do I need to do?
 
 **Answer**: First you need to choose a SMS service to use with Koha.
-There is a list available here:
-http://search.cpan.org/search?query=sms%3A%3Asend&mode=all Not all SMS
-services available to libraries have Perl drivers, so be sure to check
+There is a list available at https://metacpan.org/search?q=sms%3A%3Asend Not all
+SMS services available to libraries have Perl drivers, so be sure to check
 this list to see if the provider you're considering is listed. If not
 you want to ask your provider if they have a Perl module, if not you
-should consider another service. Some common options in the US (that
-have Perl drivers) are:
-
--  AQL (`www.aql.com <http://www.aql.com>`__)
-
--  Wadja (`wadja.com <http://wadja.com>`__)
-
--  Ipipi (`ipipi.com <http://ipipi.com>`__)
-
--  T-mobile
-
--  SMSDiscount (`smsdiscount.com <http://smsdiscount.com>`__)
-
--  Clickatell
+should consider another service.
 
 Alternatively you can configure Koha to send SMS via Email. In order
 to use this feature you need to set the :ref:`SMSSendDriver <SMSSendDriver-label>` system
@@ -407,9 +393,7 @@ legal in your location.
 **Answer**: India does not yet have too many options here. This is
 partly due to the Telecom regulatory authority's (TRAI) stipulations
 about transactional SMSes and limits on the number of SMSes that may be
-sent/received per users per day. India specific drivers include:
-
--  Unicel Technologies Pvt Ltd (`unicel.in <http://unicel.in>`__)
+sent/received per users per day.
 
 .. _faq-email_notices-messages-label:
 
@@ -633,7 +617,7 @@ Can you tell me how?
 and contains a lot of SQL reports shared by other libraries that can be
 reused and adapted.
 
-`Koha's database schema <https://schema.koha-community.org>`_ is also publicly documented and contains helpful
+`Koha's database structure <https://schema.koha-community.org>`_ is also publicly documented and contains helpful
 notes on how the columns in the various tables are used.
 
 If you get stuck people on the community mailing lists will often be
@@ -1637,11 +1621,5 @@ Braille support
 **Question**: Are there any braille embossers or printers which have
 inbuilt braille converters and are accessible within the UNIX environment?
 
-**Answer**: You may want to look into `BRLTTY <http://mielke.cc/brltty/>`_.
+**Answer**: You may want to look into `BRLTTY <https://brltty.app/>`_.
 
-.. _faq-additional-support-label:
-
-Additional information
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
--  http://www.nexpresslibrary.org/go-live/configure-your-receipt-printers/

@@ -894,7 +894,7 @@ Description:
 
 -  Any field from the borrowers table in the database can be used, as long as
    it contains an email address or is empty. Find the database columns in the
-   database schema: https://schema.koha-community.org/
+   database structure at https://schema.koha-community.org/
 
 .. _emailfieldprimary-label:
 
@@ -1193,7 +1193,7 @@ Description:
          Only drivers available as Perl modules will work in this preference, so make
          sure a Perl module is available before choosing an SMS service.
    
-      A full list of available drivers can be found at: http://search.cpan.org/search?query=sms%3A%3Asend&mode=all
+      A full list of available drivers can be found at https://metacpan.org/search?q=sms%3A%3Asend
       
       Here are some examples values for the driver:
 
@@ -1378,9 +1378,9 @@ Description:
 
 .. Note::
 
-   For help with field names, ask your system administrator or `view the
-   database structure <http://schema.koha-community.org/>`__
-   associated with the borrowers table.
+   For help with field names, ask your system administrator or
+   `view the database structure <https://schema.koha-community.org/>`__
+   for the borrowers table.
 
 .. Note::
 
@@ -1424,9 +1424,9 @@ Description:
 
 .. Note::
 
-   For help with field names, ask your system administrator or `view the
-   database structure <http://schema.koha-community.org/>`__
-   associated with the borrowers table.
+   For help with field names, ask your system administrator or
+   `view the database structure <https://schema.koha-community.org/>`__
+   for the borrowers table.
 
 .. _cardnumberlength-label:
 
@@ -1529,9 +1529,9 @@ Description:
 
 .. Note::
 
-   For help with field names, ask your system administrator or `view the
-   database structure <http://schema.koha-community.org/>`__
-   associated with the borrowers table.
+   For help with field names, ask your system administrator or 
+   `view the database structure <https://schema.koha-community.org/>`__
+   for the borrowers table.
 
 .. Note::
 

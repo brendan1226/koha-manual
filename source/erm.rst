@@ -413,8 +413,7 @@ EBSCO
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The integration with the EBSCO global knowledge base is facilitated via
-their
-`HoldingsIQ <https://developer.ebsco.com/knowledge-services/holdingsiq/reference>`__
+their `HoldingsIQ <https://developer.ebsco.com/knowledge-services/docs/holdingsiq-overview>`__
 tool. This is a bidirectional API that allows you to update or read
 from EBSCO’s knowledge base of millions of titles. Your instance of the
 EBSCO knowledge base becomes searchable and manageable via Koha using
@@ -739,8 +738,7 @@ Import a new local title record from a List
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you want to quickly add multiple title records to your Local holdings,
-then you have the option to import from a Koha
-`List <https://koha-community.org/manual/latest/en/html/lists.html>`__.
+then you have the option to import from a :ref:`Koha list <column-settings-label>`.
 
 |localtitlesimportfromlist|
 
@@ -794,9 +792,8 @@ progress but, once completed, the titles will appear in your Local title list.
 
 Some useful resources:
 
-`KBART Standard <https://www.niso.org/standards-committees/kbart>`__
-`NISO KBART Registry (good source for KBART files) <https://sites.google.com/niso.org/kbart-registry>`__ 
-`Useful information on KBART format etc. <https://www.uksg.org/kbart/s5/guidelines>`__
+-  `KBART Guidelines <https://www.uksg.org/guidelines/>`__
+-  `NISO KBART Registry (good source for KBART files) <https://sites.google.com/niso.org/kbart-registry>`__
 
 .. Note::
    The imported KBART file should be in TSV or CSV format
@@ -899,7 +896,7 @@ Definitions:
 
 -  COUNTER provides the standard that enables the knowledge community to count
    the use of electronic resources. Known as the
-   `Code of Practice <https://www.projectcounter.org/code-of-practice-five-zero-two/>`_,
+   `Code of Practice <https://www.countermetrics.org/code-of-practice/>`_,
    the standard ensures vendors and publishers can provide their library
    customers with consistent, credible and comparable usage data.
    Koha currently only supports version 5 of the COUNTER standard. 
@@ -929,12 +926,12 @@ Use the 'New data provider' button at the top of the Data Providers table.
 
 You are required to give the Data provider a name and list of report type(s).
 Koha, by default, will search the
-`Project Counter Registry <https://registry.projectcounter.org/>`_ and add the
+`COUNTER Registry <https://registry.countermetrics.org/>`_ and add the
 provider details automatically for you unless you select the 'Create manually'
 button.
 
 Start typing in the Data provider name box to see a list of providers registered
-on the `Project Counter Registry <https://registry.projectcounter.org/>`_.
+on the `COUNTER Registry <https://registry.countermetrics.org/>`_.
 
 |adddataprovidername|
 
@@ -942,13 +939,13 @@ By setting the Harvester status to 'Active' it will be picked up by the
 background harvesting cronjob (*erm_run_harvester.pl*).
 
 Report types is a required field and this defines which report type data is
-harvested from the provider. If you have created the provider from the Project
-Counter Registry then the report types supported will be automatically pulled
+harvested from the provider. If you have created the provider from the
+COUNTER Registry then the report types supported will be automatically pulled
 through to the report types list and you can choose to select from that list or
 Select All. For more information about the report types, see
-`here <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_. If you
+`4. COUNTER reports, COUNTER Code of Practice <https://cop5.countermetrics.org/en/>`_. If you
 are unsure which report types your provider supports, and you are creating your
-provider manually, check the Project Counter Registry and search for the
+provider manually, check the COUNTER Registry and search for the
 provider.
 
 |counterregistrywiley|
@@ -956,7 +953,7 @@ provider.
 |adddataproviderreporttype|
 
 If you do not create the provider manually, the SUSHI credentials will be
-completed with information from the Registry. The 'Credentials information' is
+completed with information from the COUNTER Registry. The 'Credentials information' is
 also pulled through to assist you with the information you need to request from
 the provider. This may include a Customer Id, Requester Id or API key. You may
 also be required to provide a requester name and email.
@@ -1202,7 +1199,7 @@ etc.
 
 |eusagereportcolumns|
 
-Check the `COUNTER documentation <https://cop5.projectcounter.org/en/5.1/04-reports/index.html>`_
+Check the `section 4. COUNTER reports, COUNTER Code of Practice <https://cop5.countermetrics.org/en/>`_
 for information about all the COUNTER reports.
 
 .. _erm-select-date-display-method-label:

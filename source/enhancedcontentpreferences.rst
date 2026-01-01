@@ -86,7 +86,7 @@ Description:
    type. Items will appear under an 'Editions' tab on the detail page
    for the title in question.. According to *Libraries Unlimited's
    Online Dictionary for Library and Information Science*
-   (http://lu.com/odlis/), FRBRizing the catalog involves collating MARC
+   (https://odlis.abc-clio.com/), FRBRizing the catalog involves collating MARC
    records of similar materials. FRBRization brings together entities
    (sets of Works, Expressions, or Manifestations), rather than just
    sets of Items. It can aid patrons in selecting related items,
@@ -141,7 +141,7 @@ Description:
    website, https://affiliate-program.amazon.com/. Before a tag can be
    obtained, however, the library must first apply for an Amazon Web
    Services (AWS) account. Applications are free of charge and can be
-   made at http://aws.amazon.com. Once an AWS account has been
+   made at https://aws.amazon.com. Once an AWS account has been
    established, the library can then obtain the Amazon Associates Tag.
 
 Sign up at: https://affiliate-program.amazon.com/
@@ -246,17 +246,15 @@ Babelthèque in item detail pages on the OPAC.
 
 Description:
 
--  This preference makes it possible to display a Babelthèque tab in the
-   OPAC, allowing patrons to access tags, reviews, and additional title
-   information provided by Babelthèque. The information which
-   Babelthèque supplies is drawn from the French language-based
-   `Babelio.com <http://www.babelio.com/>`__, a French service similar
-   to LibraryThing for Libraries. More information about Babelthèque is
-   available through its website,
-   `http://www.babeltheque.com <http://www.babeltheque.com/>`__.
+-  This preference makes it possible to display a Babelthèque tab in the OPAC,
+   allowing patrons to access tags, reviews, and additional title information
+   provided by Babelthèque. The information which Babelthèque supplies is drawn
+   from the French language-based `Babelio <https://www.babelio.com/>`__, a
+   French service similar to LibraryThing for Libraries. For more information,
+   visit `Babelthèque's website <https://www.babeltheque.com/index__.php>`__.
    Libraries that wish to allow access to this information must first
-   register for the service at http://www.babeltheque.com. Please note
-   that this information is only provided in French.
+   register for the service. Please note that this information is only provided
+   in French.
 
 Values:
 
@@ -310,7 +308,7 @@ Description:
    this program, the library must first register and pay for the service
    with Baker & Taylor. Additional information about this and other
    services provided by Baker & Taylor is available at the Baker &
-   Taylor website, https://www.baker-taylor.com/. The BakerTaylorBookstoreURL
+   Taylor website. The BakerTaylorBookstoreURL
    preference establishes the URL in order to link to the library's
    Baker & Taylor-backed online bookstore, if such a bookstore has been
    established. The default for this field is left blank; if no value is
@@ -319,9 +317,6 @@ Description:
    Number in the appropriate location within the URL. The "key" value
    (key=) should be appended to the URL, and https:// should be
    prepended.
-
-This should be filled in with something like
-koha.mylibrarybookstore.com/MLB/actions/searchHandler.do?nextPage=bookDetails&parentNum=10923&key=
 
     **Note**
 
@@ -355,7 +350,7 @@ Description:
    (book reviews, descriptions, cover images, etc.) in both the Staff
    Client and the OPAC. Libraries that wish to display Baker & Taylor
    content must first register and pay for this service with Baker &
-   Taylor (https://www.baker-taylor.com/). If Baker & Taylor content is enabled be
+   Taylor. If Baker & Taylor content is enabled be
    sure to turn off other cover and review services to prevent
    interference.
 
@@ -382,8 +377,7 @@ Descriptions:
    set. The Content Café service is a feed of enhanced content such as
    cover art, professional reviews, and summaries that is displayed
    along with Staff Client/OPAC search results. For more information on
-   this service please see the Baker & Taylor website:
-   https://www.baker-taylor.com/
+   this service please see the Baker & Taylor website.
 
     **Important**
 
@@ -604,7 +598,7 @@ LibraryThing
 
 LibraryThing for Libraries is a pay service. You must first contact
 LibraryThing directly for pricing and subscription information. Learn
-more at http://www.librarything.com/forlibraries. Also, for further
+more at https://www.librarything.com/forlibraries/. Also, for further
 configuration instructions please see the LibraryThing Wiki:
 https://wiki.librarything.com/index.php/Koha
 
@@ -1223,7 +1217,7 @@ Description:
 
 -  OverDrive customers can get this information by visiting the
    `OverDrive Developer
-   Portal <https://developer.overdrive.com/docs/getting-started>`__ and
+   Portal <https://developer.overdrive.com/>`__ and
    following the instructions found there to apply as an API developer.
    Once this data and the :ref:`OverDriveLibraryID <OverDriveLibraryID-label>`
    are populated you will see OverDrive results on your OPAC searches.
@@ -1239,7 +1233,7 @@ Description:
 
 -  OverDrive customers can get this information by visiting the
    `OverDrive Developer
-   Portal <https://developer.overdrive.com/docs/getting-started>`__ and
+   Portal <hhttps://developer.overdrive.com/>`__ and
    following the instructions found there to apply as an API developer.
    Once this data and the :ref:`OverDriveClientKey and
    OverDriveClientSecret <overdriveclientkey-and-overdriveclientsecret-label>` are populated you will
@@ -1262,8 +1256,11 @@ Description:
 Syndetics
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Syndetics is a pay service. You must first contact Syndetics directly
-for pricing and subscription information.
+Proquest Syndetics is a paid service. Contact them for pricing and subscription
+information at https://proquest.syndetics.com/.
+
+Displaying the enhanced content provided by Proquest Syndetics' services
+requires ISBNs in your MARC records.
 
 .. _syndeticsauthornotes-label:
 
@@ -1283,12 +1280,11 @@ Values:
 
 Description:
 
--  When this option is set to "Show", Syndetics provides notes and short
-   author biographies for more that 300,000 authors, in both fiction and
-   nonfiction. With this option enabled the library can display
-   Syndetics Author Notes on the OPAC. According to the Syndetics
-   Solutions website (http://www.bowker.com/syndetics/), Author Notes
-   include lists of contributors for many multi-author texts and
+-  When this option is set to "Show", Proquest Syndetics provides notes and
+   short author biographies for more that 300,000 authors, in both fiction and
+   nonfiction. With this option enabled the library can display Proquest
+   Syndetics' author notes on the OPAC. According to Proquest Syndetics, authors
+   notes include lists of contributors for many multi-author texts and
    compilations. The :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must
    be entered and the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option
    must be activated before this service can be used.
@@ -1311,7 +1307,7 @@ Values:
 
 Description:
 
--  When this option is set to "Show", Syndetics provides its clients
+-  When this option is set to "Show", Proquest Syndetics provides its clients
    with a list of awards that any title has won. With this service
    enabled the library can display those awards for each book on its
    website. For each book or item that comes up during a user search,
@@ -1334,15 +1330,15 @@ Asks: Use the client code \_\_\_ to access Syndetics.
 
 Description:
 
--  Once the library signs up for Syndetics' services, Syndetics will
-   provide the library with an access code. (Visit the Syndetics
-   homepage at http://www.bowker.com/syndetics/ for more information.)
-   This is the code that must be entered to access Syndetics'
-   subscription services. Syndetics is a paid subscription service. This
+-  Once the library signs up for Proquest Syndetics' services, they
+   provide the library with an access code. (Visit the Proquest Syndetics
+   website at https://proquest.syndetics.com/ for more information.)
+   This is the code that must be entered to access Proquest Syndetics'
+   subscription services. Is a paid subscription service. This
    value must be entered before
    :ref:`SyndeticsEditions <SyndeticsEditions-label>` can be enabled. If the
    code is lost, corrupted, or forgotten, a new one can be obtained from
-   http://www.bowker.com/syndetics/.
+   Proquest Synetics.
 
     **Important**
 
@@ -1363,14 +1359,14 @@ detail pages on the OPAC in a \_\_\_ size.
 Descriptions:
 
 -  When enabled, SyndeticsCoverImages, allows libraries to display
-   Syndetics' collection of full-color cover images for books, videos,
+   Proquest Syndetics' collection of full-color cover images for books, videos,
    DVDs and CDs on their OPAC. For each book or item that comes up
    during a user search, the cover image for that title will be
    displayed. Since these cover images come in three sizes, the optimum
    size must be selected using the SyndeticsCoverImageSize preference
-   after SyndeticsCoverImages are enabled. Syndetics cover images come
+   after SyndeticsCoverImages are enabled. The cover images come
    in two sizes: mid-size (187 x 187 pixels), and large (400 x 400
-   pixels). Syndetics is a paid subscription service. The
+   pixels). Proquest Syndetics is a paid subscription service. The
    :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must be entered and
    the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option must be activated
    before this service can be used. Other cover image preferences should
@@ -1400,12 +1396,11 @@ on item detail pages on the OPAC
 
 Description:
 
--  When enabled this option shows information on other editions of a
-   title from Syndetics on the item detail pages of the OPAC. Syndetics
-   is a paid subscription service. The
-   :ref:`SyndeticsClientCode <SyndeticsClientCode-label>` must be entered and
-   the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>` option must be activated
-   before this service can be used.
+-  When enabled this option shows information on other editions of a title from
+   Proquest Syndetics on the item detail pages of the OPAC. It is a paid
+   subscription service. The :ref:`SyndeticsClientCode <SyndeticsClientCode-label>`
+   must be entered and the :ref:`SyndeticsEnabled <SyndeticsEnabled-label>`
+   option must be activated before this service can be used.
 
 Values:
 
@@ -1435,7 +1430,7 @@ Values:
 
 Description:
 
--  When this option is enabled any of the Syndetics options can be used.
+-  When this option is enabled any of the Proquest Syndetics options can be used.
 
     **Important**
 
@@ -1461,14 +1456,10 @@ Values:
 
 Description:
 
--  This preference allows Syndetics to display excerpts given to them
+-  This preference allows Proquest Syndetics to display excerpts given to them
    from selected publishers. The excerpts are available from prominently
    reviewed new titles, both fiction and non-fiction. The excerpts
-   include poems, essays, recipes, forwards and prefaces. Automatic
-   links provided by the ISBNs within local MARC records are required to
-   integrate Syndetics secured, high-speed Internet servers to the
-   library OPACs. For more information see
-   (http://www.bowker.com/syndetics/).
+   include poems, essays, recipes, forwards and prefaces.
 
 .. _syndeticsreviews-label:
 
@@ -1488,15 +1479,12 @@ Values:
 
 Description:
 
--  Syndetics Reviews is an accumulation of book reviews available from a
-   variety of journals and serials. The reviews page displays colored
+-  Proquest Syndetics Reviews is an accumulation of book reviews available from
+   a variety of journals and serials. The reviews page displays colored
    images of reviewed books dust jackets, partnered with the names of
    the journal or serial providing the review. Clicking on an icon opens
    a window revealing the book title, author's name, book cover icon and
-   the critic's opinion of the book. Automatic links provided by the
-   ISBNs within local MARC records are required to integrate Syndetics
-   secured, high-speed Internet servers to the library OPACs. For more
-   information see (http://www.bowker.com/syndetics/).
+   the critic's opinion of the book.
 
 .. _syndeticsseries-label:
 
@@ -1519,10 +1507,7 @@ Description:
 -  Each fiction title within a series is linked to the complete series
    record. The record displays each title in reading order and also
    displays the publication order, if different. Alternate series titles
-   are also displayed. Automatic links provided by the ISBNs within
-   local MARC records are required to integrate Syndetics secured, high-
-   speed Internet servers to the library OPACs. For more information see
-   (http://www.bowker.com/syndetics/).
+   are also displayed.
 
 .. _syndeticssummary-label:
 
@@ -1546,8 +1531,7 @@ Description:
    from book jackets, edited publisher copy, or independently written
    annotations from Book News, Inc. Covering fiction and non-fiction,
    this summaries option provides annotations on both trade and
-   scholarly titles. For more information see
-   (http://www.bowker.com/syndetics/).
+   scholarly titles.
 
 .. _syndeticstoc-label:
 
@@ -1573,10 +1557,7 @@ Description:
    main purpose for this option, allowing patrons guidance to their
    preferred section of the book. Special arrangements with selected
    book services are used to obtain the table of contents for new
-   publications each year. Automatic links provided by the ISBNs within
-   local MARC records are required to integrate Syndetics secured,
-   high-speed Internet servers to the library OPACs. For more
-   information see (http://www.bowker.com/syndetics/).
+   publications each year.
 
 .. _tagging-label:
 
@@ -1624,7 +1605,7 @@ Description:
    dictionary allows for accurately spelled obscenities, the library's
    policy may dictate that modifications are made to the Ispell
    dictionary if this system preference is used. For more information about
-   Ispell http://www.gnu.org/software/ispell/ispell.html. Enter the path
+   Ispell https://www.cs.hmc.edu/~geoff/ispell.html. Enter the path
    on your server to a local Ispell executable, used to set
    $Lingua::Ispell::path.
 
