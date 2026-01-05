@@ -2759,7 +2759,7 @@
         :alt: A small box with the number of checkouts, overdues, holds and pending charges has replaced the login fields
 
 .. |opacvirtualcard| image:: /images/opac/opacvirtualcard.webp
-        :alt: The 'My virtual card' tab of the patron's OPAC account, showing a large barcode above the text 'Library: Riverside'.
+        :alt: The 'Library card' tab of the patron's OPAC account, showing a large barcode above the text 'Library: Riverside'.
 
 .. |overdrivesearchresults| image:: /images/opac/overdrivesearchresults.webp
         :alt: OPAC OverDrive search for 'garden', with the mention 'Found 692 results in the library's OverDrive collection' above a list of titles.
