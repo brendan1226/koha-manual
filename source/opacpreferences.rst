@@ -4331,7 +4331,7 @@ OPACVirtualCard and OPACVirtualCardBarcode
 
    This feature was first introduced in version 24.11 of Koha.
 
-Asks: \_\_\_ patrons to access the 'My virtual card' tab on their account page
+Asks: \_\_\_ patrons to access the 'Library card' tab on their account page
 on the OPAC. If set to allow, show a \_\_\_ barcode in the patron's virtual card.
 
 OPACVirtualCard values:
@@ -4386,7 +4386,7 @@ Description:
    devices can read.
 
 -  The barcode is generated from the patron's cardnumber field and displayed in
-   the OPAC in the 'My virtual card' tab.
+   the OPAC in the 'Library card' tab.
 
 .. _suggestion-label:
 
