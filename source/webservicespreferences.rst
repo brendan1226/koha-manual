@@ -455,12 +455,12 @@ Description:
 .. _reporting-label:
 
 Reporting
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _svcmaxreportrows-label:
 
 SvcMaxReportRows
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Default: 10
 
@@ -469,5 +469,5 @@ service.
 
 Description:
 
--  This value will be used to limit the number of results returned by
-   `public reports <#publicreport>`__.
+-  This value is used to limit the number of results returned in
+   :ref:`public reports <json-reports-services-label>`.

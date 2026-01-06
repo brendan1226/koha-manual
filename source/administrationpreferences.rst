@@ -469,31 +469,42 @@ Description:
 .. _replytodefault-label:
 
 ReplytoDefault
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use \_\_\_ as the email address that will be set as the replyto in
-emails
+Asks: Email address to be set as the replyto in emails: \_\_\_
 
 Description:
 
--  By default replies to notice emails will go to the `library email
-   address <#libraries-groups>`__, if you would like to specify a default
-   email address for all replies to notices you can do that here.
+-  This sets the default Reply-To email address for emails. If set, any replies
+   to emails are sent to this email address.
+
+-  Use the :ref:`library settings <libraries-label>` Reply-To field to set a
+   library-specific email address.
+
+-  If no default or library-specific Reply-To address is set, then replies are
+   sent to the library's email address. If a library email address is not
+   set, then replies are sent to the
+   :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`.
 
 .. _returnpathdefault-label:
 
 ReturnpathDefault
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use \_\_\_ as the email address set as the return path, if you
-leave this empty the KohaAdminEmailAddress will be used.
+Asks: Return path or bounce address for undeliverable mail messages: \_\_\_
 
 Description:
 
--  The return path is the email address that bounces will be delivered
-   to. By default bounced notices will go to the `library email
-   address <#libraries-groups>`__, if you would like to specify a default
-   email address for bounces to go to then fill in this system preference.
+-  This sets the default Return-Path email address for emails. If set,
+   bounced or undeliverable email messages are sent to this email address.
+
+-  Use the :ref:`library settings <libraries-label>` Return-Path field to set a
+   library-specific email address.
+
+-  If no default or library-specific Return-Path address is set, then bounced or
+   undeliverable email messages are sent to the library's email address. If a
+   library email address is not set, then they are sent to the
+   :ref:`KohaAdminEmailAddress <kohaadminemailaddress-label>`.
 
 .. _sendallemailsto-label:
 
@@ -1044,8 +1055,9 @@ Description:
    you choose to share your information, it will be published on the
    `Hea Koha community website <https://hea.koha-community.org>`__. This
    information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron job.
--  If this field is empty, data will be sent anonymously if you choose 'Share' 
-   for the `UsageStats <#usagestats>`__ preference.
+
+-  If this field is empty, data is sent anonymously if you choose "Yes" (share)
+   for the :ref:`UsageStats <UsageStats-label>` system preference.
 
 .. Warning::
 
