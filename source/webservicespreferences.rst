@@ -47,7 +47,7 @@ Values:
 .. _ils-di-authorizedips-label:
 
 ILS-DI:AuthorizedIPs
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Allow IP addresses \_\_\_ to use the ILS-DI services (when enabled).
 
@@ -63,14 +63,14 @@ Asks: Allow IP addresses \_\_\_ to use the ILS-DI services (when enabled).
 .. _idref-pref-label:
 
 IdRef
-~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. _idref-label:
 
 IdRef
-^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ the IdRef webservice from the OPAC detail page. IdRef
+Asks: \_\_\_ the IdRef web service from the OPAC detail page. IdRef
 allows requests for authorities from the Sudoc database.
 
 Values:
@@ -83,33 +83,34 @@ Default: Disable
 
 Description:
 
--  IdRef is a French service for Sudoc authorities. Using the `Sudoc
-   database <https://www.sudoc.abes.fr/>`__, it allows to request /
-   modify / add authorities. If a record comes from the Sudoc (so 009 is
-   filled with an integer), at the OPAC you will see "Author: Idref" if
-   a 7..$3 (unimarc author) if filled with a ppn. On clicking on the
-   Idref link, a popup will display.
+-  IdRef is a French service for Sudoc authorities that allows libraries to use
+   the `Sudoc database <https://www.sudoc.abes.fr/>`__ to view authority
+   records, and add and modify them in Koha.
 
-    |image1201|
+-  If an authority record comes from Sudoc (the 009 has a PPN number), the
+   OPAC shows "Author: IdRef" if the 7XX$3 (UNIMARC author) has a PPN.
 
-   The Idref webservice is requested and all records (by roles) for this
-   author will be displayed
+-  Clicking the IdRef link makes a request to the IdRef web service and a dialog
+   box opens with the author's records (by roles).
+
+   |image1201|
+
+-  In the citation section there are two links:
+
+   - Koha: searches Koha for the record (for example, cgi-bin/koha/opac-search.pl?q=ident:003381862)
+
+   - Sudoc: opens the Sudoc database page (for example, https://www.sudoc.fr/003381862)
 
    |image1202|
 
-   There is 1 line / record and 2 links at the end. 1 will request Koha
-   (cgi-bin/koha/opac-search.pl?q=ident:003381862), the other one will
-   redirect to the Sudoc page (https://www.sudoc.fr/003381862).
+.. Important::
 
--  **Important**
+   This feature is only available for libraries using UNIMARC.
 
-       Please note that this feature is available only for libraries
-       using UNIMARC.
+.. Note::
 
--  **Note**
-
-       The French Sudoc database should not be confused with the US
-       Superintendent of Documents (SuDocs) Classification Scheme.
+   The French Sudoc database is different from the US Superintendent of
+   Documents (SuDocs) Classification Scheme.
 
 .. _mana-prefs-label:
 
@@ -236,9 +237,7 @@ Asks: Identify records at this site with the prefix \_\_\_ :
 .. _oai-pmh-autoupdatesets-label:
 
 OAI-PMH:AutoUpdateSets
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Disable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ automatic update of OAI-PMH sets when a bibliographic or item 
 record is created or updated.
@@ -248,6 +247,8 @@ Values:
 -  Disable
 
 -  Enable
+
+Default: Disable
 
 .. _oai-pmh-autoupdatesetsembeditemdata-label:
 

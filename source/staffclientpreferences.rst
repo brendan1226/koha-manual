@@ -920,8 +920,6 @@ TwoFactorAuthentication
 
 Asks: \_\_\_ two-factor authentication (2FA) for staff members.
 
-Default: Don't enable
-
 Values:
 
 -  Don't enable
@@ -930,29 +928,30 @@ Values:
 
 -  Enforce
 
+Default: Don't enable
+
 Description:
 
--  This system preference can be used to turn on two-factor authentication
+-  This system preference is used to turn on two-factor authentication
    (2FA) to improve security when logging into the staff interface.
 
 -  The two-factor authentication uses a time-based, one-time password (TOTP) as
    the second factor.
 
 -  Once this system preference is enabled, staff members must
-   :ref:`enable the two-factor authentication in their account<two-factor-authentication-staff-label>`
+   :ref:`enable two-factor authentication for their account <two-factor-authentication-staff-label>`
    using a third-party authenticator app.
 
 -  After they have
-   :ref:`enabled the two-factor authentication in their account<two-factor-authentication-staff-label>`,
+   :ref:`enabled two-factor authentication for their account <two-factor-authentication-staff-label>`,
    staff members will need to generate a time-based, one-time password every
-   time they need to log into the staff interface.
+   time they log into the staff interface.
 
--  See the section
-   :ref:`Two factor authentication in the staff interface<two-factor-authentication-staff-label>`
+-  See :ref:`two factor authentication in the staff interface<two-factor-authentication-staff-label>`
    for more information.
 
--  If this system preference is set to 'Enforce', staff will no longer be able
-   to log into the staff interface without setting up and using two-factor
+-  If this system preference is set to 'Enforce', staff are no longer able to
+   log into the staff interface without setting up and using two-factor
    authentication.
 
 .. _staff-client-options-preferences-label:

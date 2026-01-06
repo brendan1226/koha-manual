@@ -243,9 +243,9 @@ Description:
 .. _mergereportfields-label:
 
 MergeReportFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Show the following fields for deleted records after a merge: \_\_\_
+Asks: Show the following fields for deleted records after a merge: \_\_\_.
 
 Description:
 
@@ -253,13 +253,15 @@ Description:
    process once it's done. This system preference lets you set the default
    values for this report.
 
-Example: '001,245ab,600' displays:
+Example:
 
--  value of 001
+-  '001,245ab,600' displays:
 
--  subfields a and b of fields 245
+   -  value of 001
 
--  all subfields of fields 600
+   -  subfields a and b of fields 245
+
+   -  all subfields of fields 600
 
 .. _notestohide-label:
 
@@ -683,78 +685,76 @@ Exporting
 .. _bibtexexportadditionalfields-label:
 
 BibtexExportAdditionalFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Include the following fields when exporting BibTeX
 
 Description:
 
--  Use one line per tag in the format BT\_TAG: TAG$SUBFIELD ( e.g. lccn:
-   010$a )
+-  Use one line per tag in the format BT\_TAG: TAG$SUBFIELD (for example, lccn:
+   010$a).
 
--  To specify multiple MARC tags/subfields as targets for a repeating
+-  To specify multiple MARC tags and subfields as targets for a repeating
    BibTex tag, use the following format: BT\_TAG: [TAG2$SUBFIELD1,
-   TAG2$SUBFIELD2] ( e.g. notes: [501$a, 505$g] )
+   TAG2$SUBFIELD2] (for example, notes: [501$a, 505$g]).
 
--  All values of repeating tags and subfields will be printed with the
+-  All values of repeating tags and subfields are printed with the
    given BibTeX tag.
 
--  Use ^@^ ( with quotes ) as the BT\_TAG to replace the bibtex record
+-  Use '@' (with quotes) as the BT\_TAG to replace the BibTex record
    type with a field value of your choosing.
 
 .. Warning::
 
-   Requires YAML syntax to work
+   Use YAML syntax.
 
-   This means
+   This means:
 
-   -  Make sure there is NO space between the field name and the colon
+   -  Make sure there is **NO space** between the field name and the colon.
 
-   -  Make sure there IS a space between the colon and the value
+   -  Make sure there **IS a space** between the colon and the value.
 
-   -  If there are more than one values for the same field, put them in
-      square brackets, separated by comma and space
+   -  If there are more than one value for the same field, put them in
+      square brackets, separated by a comma and a space.
 
-   -  Make sure each pair is on its own line
+   -  Make sure each pair is on its own line.
 
 .. _risexportadditionalfields-label:
 
 RisExportAdditionalFields
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Include the following fields when exporting RIS
 
 Description:
 
--  Use one line per tag in the format RIS\_TAG: TAG$SUBFIELD ( e.g. LC:
-   010$a )
+-  Use one line per tag in the format RIS\_TAG: TAG$SUBFIELD (for example, LC:
+   010$a).
 
--  To specify multiple MARC tags/subfields as targets for a repeating
+-  To specify multiple MARC tags and subfields as targets for a repeating
    RIS tag, use the following format: RIS\_TAG: [TAG2$SUBFIELD1,
-   TAG2$SUBFIELD2] ( e.g. NT: [501$a, 505$g] )
+   TAG2$SUBFIELD2] (for example, NT: [501$a, 505$g]).
 
 -  All values of repeating tags and subfields will be printed with the
    given RIS tag.
 
--  Use of TY ( record type ) as a key will *replace* the default TY with
+-  Use of TY (record type) as a key will **replace** the default TY with
    the field value of your choosing.
 
 .. Warning::
 
-   Requires YAML syntax to work
+   Use YAML syntax.
 
-   This means
+   This means:
 
-   -  Make sure there is NO space between the field name and the colon
+   -  Make sure there is **NO space** between the field name and the colon.
 
-   -  Make sure there IS a space between the colon and the value
+   -  Make sure there **IS a space** between the colon and the value.
 
-   -  If there are more than one values for the same field, put them in
-      square brackets, separated by comma and space
+   -  If there are more than one value for the same field, put them in
+      square brackets, separated by a comma and a space.
 
-   -  Make sure each pair is on its own line
-
-Requires YAML syntax to work
+   -  Make sure each pair is on its own line.
 
 .. _importing-label:
 
@@ -1533,10 +1533,9 @@ Description:
    :ref:`items\_batchmod\_restricted permission <permission-items-batchmod-restricted-label>`
    is enabled.
 
-       **Note**
+.. Note::
 
-       The FA framework is excluded from the permission. If the system preference is
-       empty, no fields are restricted.
+   The FA framework is excluded from the items_batchmod_restricted permission.
 
 .. _subfieldstoallowforrestrictedediting-label:
 
@@ -1560,10 +1559,9 @@ Description:
    :ref:`edit\_items\_restricted permission <permission-edit-items-restricted-label>`
    is enabled.
 
-       **Note**
+.. Note::
 
-       The Fast Add (FA) framework is excluded from the permission. If
-       the system preference is empty, no fields are restricted.
+   The FA framework is excluded from the items_batchmod_restricted permission.
 
 .. _subfieldstousewhenprefill-label:
 

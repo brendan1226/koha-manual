@@ -826,7 +826,7 @@ Description:
 -  This preference let's you decide if you want to always be warned that
    the patron has fines when checking out. If you have it set to
    'Require' then no matter how much money the patron owes a message
-   will pop up warning you that the patron owes money.  
+   will pop up warning you that the patron owes money.
 
 .. _allowfineoverride-label:
 
@@ -1007,14 +1007,17 @@ Description:
 .. _allowrenewallimitoverride-label:
 
 AllowRenewalLimitOverride
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Allow
+Asks: \_\_\_ staff to manually override renewal blocks and renew a checkout when
+it:
 
-Asks: \_\_\_ staff to manually override the renewal limit and renew a
-checkout when it would go over the renewal limit or be premature for the 
-"No renewal before" setting in the circulation policy or has been scheduled 
-for automatic renewal.
+-  would go over the renewal limit, or
+
+-  would be premature for the "No renewal before" setting in the circulation
+   policy, or,
+
+-  is scheduled for automatic renewal
 
 Values:
 
@@ -1022,16 +1025,17 @@ Values:
 
 -  Don't allow
 
+Default: Allow
+
 Description:
 
--  This preference is a binary setting which controls the ability of
-   staff to override the limits placed on the number of times an item
-   can be renewed. Setting it to "Allow" would allow such limits to be
-   overridden, setting it to "Don't allow" would prevent this. This is a
-   preference in which if it is set to "allow" it would allow the
-   library staff to use their judgment for overriding the renew limit
-   for special cases, setting it to "Don't allow" prevents an
-   opportunity for abuse by the library staff.
+-  This system preference controls staff's ability to override the limits
+   placed on the number of times an item can be renewed. Setting it to "Allow"
+   overrides these limits, setting it to "Don't allow" prevents this.
+
+-  When set to "allow", library staff are required to use their judgment when
+   overriding the renewal limit in special cases. Setting it to "don't allow"
+   prevents library staff from using their discretion.
 
 .. _allowrenewalonholdoverride-label:
 
@@ -1061,29 +1065,29 @@ Description:
 .. _allowreturntobranch-label:
 
 AllowReturnToBranch
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: to any library
-
-Asks: Allow items to be checked in \_\_\_
+Asks: Allow items to be checked in \_\_\_.
 
 Values:
 
+-  at any library
+
+-  only at the library the item is from
+
+-  only at the library the item was checked out from
+
 -  either at the library the item is from or the library it was checked out
-   from.
+   from
 
--  only at the library the item is from.
-
--  only at the library the item was checked out from.
-
--  at any library.
+Default: at any library
 
 Description:
 
 -  This preference lets the library system decide how they will accept
    returns. Some systems allow for items to be returned to any library
-   in the system (the default value of this preference) others want to
-   limit item returns to only specific libraries. This preference will
+   in the system (the default value of this system preference) others want to
+   limit item returns to only specific libraries. This system preference will
    allow you to limit item returns (checkins) to the library (libraries) 
    set in the value.
 
@@ -1663,9 +1667,7 @@ notice sent out to patrons.
 .. _onsitecheckoutautocheck-label:
 
 OnSiteCheckoutAutoCheck
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't enable
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ on-site checkout by default if last checkout was an on-site one.
 
@@ -1675,11 +1677,13 @@ Values:
 
 -  Enable
 
+Default: Don't enable
+
 Description:
 
--  This preference allows you specify that if a preceding checkout was an on-site
-   checkout, then the 'On-site checkout' checkbox will be ticked
-   ready for the next checkout.
+-  This system preference allows you to specify that if a preceding checkout was
+   an on-site checkout, then the 'On-site checkout' checkbox is ticked ready
+   for the next checkout.
 
 .. _onsitecheckouts-label:
 
@@ -1734,18 +1738,18 @@ Description:
 .. _opacfinenorenewalsblockautorenew-label:
 
 OPACFineNoRenewalsBlockAutoRenew
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Allow
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: If a patron owes more than the value of :ref:`OPACFineNoRenewals <OPACFineNoRenewals-label>`,
 \_\_\_ their auto-renewals.
 
 Values:
 
--  Allow
+-  allow
 
--  Block
+-  block
+
+Default: allow
 
 .. _overduenoticecalendar-label:
 
@@ -1938,25 +1942,24 @@ RenewAccruingItemWhenPaid
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: If a patron pays off all fines on an overdue item that is accruing fines, 
-\_\_\_  the item automatically.
-
-Default: Don't renew
+\_\_\_ the item automatically.
 
 Values:
 
--  Don't renew
+-  don't renew
 
--  Renew
+-  renew
+
+Default: don't renew
 
 Description:
 
 -  This system preference allows you to control whether or not overdue items
-   are renewed if the fine is paid in the staff interface.
+   are automatically renewed if the patron has paid the fines for the overdue
+   items.
 
-     **Note**
-
-     If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference is set to 'due date',
-     renewed items may still be overdue even after renewal.
+-  If the :ref:`RenewalPeriodBase <RenewalPeriodBase-label>` system preference
+   is set to 'due date', renewed items may still be overdue even after renewal.
 
 .. _renewalperiodbase-label:
 
@@ -2031,9 +2034,7 @@ Description:
 .. _returnbeforeexpiry-label:
 
 ReturnBeforeExpiry
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't require
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ patrons to return items before their accounts expire (by
 restricting due dates to before the patron's expiration date).
@@ -2044,13 +2045,15 @@ Values:
 
 -  Require
 
+Default: Don't require
+
 Description:
 
--  This is preference may prevent a patron from having items checked out
+-  This system preference may prevent a patron from having items checked out
    after their library card has expired. If this is set to "Require",
    then a due date of any checked out item can not be set for a date
    which falls after the patron's card expiration. If the setting is
-   left "Don't require" then item check out dates may exceed the
+   left as "Don't require", then item check out dates may exceed the
    expiration date for the patron's library card.
 
 .. _staffsearchresultsdisplaybranch-label:
@@ -2331,11 +2334,9 @@ section of this manual.
 .. _usetransportcostmatrix-label:
 
 UseTransportCostMatrix
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't use
-
-Asks: \_\_\_ Transport Cost Matrix for calculating optimal holds filling
+Asks: \_\_\_ the transport cost matrix for calculating optimal holds filling
 between libraries.
 
 Values:
@@ -2343,6 +2344,8 @@ Values:
 -  Don't use
 
 -  Use
+
+Default: Don't use
 
 Description:
 
@@ -2356,8 +2359,8 @@ Description:
    hold.
 
    The system will use the item's current holding library when
-   determining whether the item can fulfill a hold using the Transport
-   Cost Matrix.
+   determining whether the item can fulfill a hold using the transport
+   cost matrix.
 
 .. _course-reserves-system-preferences-label:
 
@@ -3505,30 +3508,30 @@ Description:
 .. _holdssplitqueue-label:
 
 HoldsSplitQueue
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: nothing
-
-Asks: In the staff interface, split the holds queue into separate tables by \_\_\_
+Asks: In the staff interface, split the holds queue into separate tables by \_\_\_.
 
 Values:
 
 -  pickup library
 
--  pickup library and itemtype
+-  pickup library and item type
 
--  hold itemtype
+-  hold item type
 
 -  nothing
 
+Default: nothing
+
 Description:
 
--  This feature allows you to separate holds by pickup library or itemtype in the
-   holds page of a record (not in the global holds queue found on the circulation
-   page).
+-  This feature allows you to separate holds by pickup library or item type in
+   the holds page of a record (not in the global holds queue found on the
+   circulation page).
 
--  When using the up and down arrows the priorities will be changed only
-   in the group the holds belongs to.
+-  When using the up and down arrows, the priorities are only changed in the
+   group the holds belongs to.
 
 .. _holdssplitqueuenumbering-label:
 

@@ -1450,9 +1450,11 @@ CollapseFieldsPatronAddForm
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: When adding new patrons or editing existing patrons, collapse the 
-following fields from the full form (can still be expanded later): \_\_\_
+following fields from the full form (can still be expanded later): \_\_\_.
 
 Values:
+
+-  [Select all]
 
 -  Additional attributes and identifiers
 
@@ -1462,8 +1464,6 @@ Values:
 
 -  Contact information
 
--  Guarantor information
-
 -  Housebound roles
 
 -  Library management
@@ -1472,23 +1472,29 @@ Values:
 
 -  Main address
 
+-  Non-patron guarantor
+
 -  OPAC/Staff interface login
 
--  Patron identity
-
 -  Patron account flags (existing patrons)
+
+-  Patron guarantor
+
+-  Patron identity
 
 -  Patron messaging preferences
 
 -  Patron restrictions (existing patrons)
 
+Default: none
+
 Description:
 
 -  This system preference allows you to temporarily hide sections from the 
-   patron add form and the patron editing form. The sections will be collapsed 
-   and staff will be able to expand them if needed.
+   patron add form and the patron editing form. The sections are collapsed 
+   and staff can expand them if needed.
 
--  If you would rather completely hide sections, without the possibility of 
+-  If you want to completely hide sections, without the possibility of 
    expanding them, enter the field names in :ref:`BorrowerUnwantedField <BorrowerUnwantedField-label>`.
 
 .. _patronduplicatematchingaddfields-label:
@@ -1665,6 +1671,78 @@ Asks: When adding a guarantee to a guarantor, whether it's from the guarantor's
 form or the guarantee's form, fill the following fields in the guarantee's
 member entry form from the guarantors record: \_\_\_
 
+Values:
+
+-  Alternate address - Address
+
+-  Alternate address - Address 2
+
+-  Alternate address - City
+
+-  Alternate address - Contact note
+
+-  Alternate address - Country
+
+-  Alternate address - Email
+
+-  Alternate address - Phone
+
+-  Alternate address - State
+
+-  Alternate address - Street number
+
+-  Alternate address - Street type
+
+-  Alternate address - ZIP/Postal code
+
+-  Alternate contact - Address
+
+-  Alternate contact - Address 2
+
+-  Alternate contact - City
+
+-  Alternate contact - Country
+
+-  Alternate contact - First name
+
+-  Alternate contact - Phone
+
+-  Alternate contact - State
+
+-  Alternate contact - Surname
+
+-  Alternate contact - ZIP/Postal code
+
+-  Contact - Fax
+
+-  Contact - Other phone
+
+-  Contact - Primary email
+
+-  Contact - Primary phone
+
+-  Contact - Secondary email
+
+-  Contact - Secondary phone
+
+-  Main address - Address
+
+-  Main address - Address 2
+
+-  Main address - City
+
+-  Main address - Country
+
+-  Main address - State
+
+-  Main address - Street number
+
+-  Main address - Street type
+
+-  Main address - ZIP/Postal code
+
+-  Surname
+
 Default:
 
 -  Contact - Primary email
@@ -1679,13 +1757,13 @@ Default:
 
 -  Main address - State
 
--  Main address - ZIP/Postal code
-
 -  Main address - Street number
+
+-  Main address - ZIP/Postal code
 
 Description:
 
--  This system preference is used to copy information from a guarantor account 
+-  Use this system preference to copy information from a guarantor account
    to a guarantee account when using the 'Add guarantee' button, or when
    adding a guarantor to an existing patron.
 

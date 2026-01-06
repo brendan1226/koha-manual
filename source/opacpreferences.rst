@@ -637,7 +637,7 @@ Description:
 .. _opacfavicon-label:
 
 OpacFavicon
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Use the image at \_\_\_ for the OPAC's favicon.
 
@@ -654,21 +654,21 @@ Description:
 .. _opachighlightedwords-and-nothighlightedwords-label:
 
 OpacHighlightedWords and NotHighlightedWords
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-OpacHighlightedWords Default: Don't highlight
-
-NotHighlightedWords Default: and\|or\|not
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ words the patron searched for in their search results and
 detail pages. To prevent certain words from ever being highlighted,
-enter a list of stopwords here \_\_\_ (separate columns with \|)
+enter a list of stopwords here: \_\_\_ (separate columns with \|).
 
-OpacHighlightedWords Values:
+OpacHighlightedWords values:
 
 -  Don't highlight
 
 -  Highlight
+
+OpacHighlightedWords default: Don't highlight
+
+NotHighlightedWords default: and\|or\|not
 
 .. _opacholdingsdefaultsortfield-label:
 
@@ -1637,17 +1637,23 @@ Description:
 .. _opacusersummary-label:
 
 OPACUserSummary
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ a summary of a logged in patron's checkouts, overdues, holds and
+charges on the OPAC start page.
+
+Values:
+
+-  Don't show
+
+-  Show
 
 Default: Show
 
-Asks: \_\_\_ a summary of a logged in patron's checkouts, overdues, holds and charges 
-on the OPAC start page
-
 Description:
 
--  When activated, this preference system replaces the login form on the OPAC main page 
-   by a summary when the patron is logged in.
+-  When activated, this system preference replaces the login form on the OPAC
+   main page by a summary when the patron is logged in.
 
 .. _opacxsltdetailsdisplay-label:
 
