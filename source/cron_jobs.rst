@@ -2655,7 +2655,7 @@ Share usage stats
 Script path: misc/cronjobs/share\_usage\_with\_koha\_community.pl
 
 Does: sends your info to the `Hea Koha community website <https://hea.koha-community.org/>`__
-if you're sharing information via the :ref:`UsageStats <UsageStats-label>`
+if you're sharing information via the :ref:`UsageStats <usagestats-label>`
 feature
 
 Frequency: monthly

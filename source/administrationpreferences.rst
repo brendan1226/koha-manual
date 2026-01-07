@@ -953,81 +953,77 @@ Values:
 .. _share-anonymous-usage-statistics-label:
 
 Share anonymous usage statistics
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-As an open source project Koha is used all over the world. These
-system preferences will help us keep more accurate statistics on where Koha is
-being used. If you choose to share your information, it will be
-published on the `Hea Koha community website <https://hea.koha-community.org/>`__.
-You will need to enable the :ref:`share usage stats <cron-share-usage-stats-label>`
-cronjob to send this information at regular intervals to the community.
+Koha is free and open source software used around the world. The anonymous data
+from the usage statistics helps the Koha community track and understand how Koha
+is used.
+
+Use the :ref:`usage statistics configuration page <share-your-usage-statistics-label>`
+to set these system preferences.
+
+Use the :ref:`share usage stats <cron-share-usage-stats-label>` cron job to
+share your usage information.
+
+The usage data is published on the
+`Hea Koha Community Statistics website <https://hea.koha-community.org/>`__.
+
+None of the usage statistic system preferences have any effect if the
+:ref:`UsageStats <usagestats-label>` system preference is set to "No" (don't
+share).
 
 .. _usagestats-label:
 
 UsageStats
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Default: Don't share
-
-Asks: \_\_\_ anonymous Koha usage data with the Koha community.
+Asks: Share anonymous Koha usage data with the Koha community: \_\_\_.
 
 Values:
 
--  Don't share
+-  No
 
--  Share
+-  Yes
 
-Description:
+-  No, let me think about it
 
--  This data is stored to help track usage of Koha around the world. If
-   you choose to share your information, it will be published on the
-   `Hea Koha community website <https://hea.koha-community.org>`__. This
-   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
+Default: No, let me think about it
+
+-  Use the :ref:`usage statistics configuration page <share-your-usage-statistics-label>`
+   to set and edit the statistics you share.
 
 .. _usagestatscountry-label:
 
 UsageStatsCountry
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The country where your library is located: \_\_\_
+Asks: The country where your library is located to be shown on the Hea Community
+website: \_\_\_.
 
-Description:
+Values: a dropdown list of countries
 
--  This data is stored to help track usage of Koha around the world. If
-   you choose to share your information, it will be published on the
-   `Hea Koha community website <https://hea.koha-community.org>`__. This
-   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
-
-.. Warning::
-
-   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to "No" (don't share).
+Default: [None selected]
 
 .. _usagestatsgeolocation-label:
 
 UsageStatsGeolocation
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Geolocation of the main library: \_\_\_ 
+Asks: Geolocation of the main library: \_\_\_
 
-Default: blank
+Default: [Empty]
 
 Description:
 
--  The information in this system preference is populated by the geolocation 
-   information on the :ref:`usage statistics administration page <share-your-usage-statistics-label>`.
-
-.. Warning::
-
-   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to "No" (don't share).
+-  Use the :ref:`usage statistics configuration page <share-your-usage-statistics-label>`
+   to set and edit the coordinates for the main library.
 
 .. _usagestatslibrariesinfo-label:
 
 UsageStatsLibrariesInfo
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ libraries information (name, URL, country). 
+Asks: \_\_\_ libraries information (name, URL, country).
 
 Values:
 
@@ -1037,39 +1033,22 @@ Values:
 
 Default: Don't share
 
-.. Warning::
-
-   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to "No" (don't share).
-
 .. _usagestatslibraryname-label:
 
 UsageStatsLibraryName
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: Use the following library name to be shown on the Hea Community website: \_\_\_.
+Asks: Use the following library name to be shown on the Hea Community website:
+\_\_\_.
 
-Description:
-
--  This data is stored to help track usage of Koha around the world. If
-   you choose to share your information, it will be published on the
-   `Hea Koha community website <https://hea.koha-community.org>`__. This
-   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cron job.
-
--  If this field is empty, data is sent anonymously if you choose "Yes" (share)
-   for the :ref:`UsageStats <UsageStats-label>` system preference.
-
-.. Warning::
-
-   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to "No" (don't share).
+Default: [Empty]
 
 .. _usagestatslibrarytype-label:
 
 UsageStatsLibraryType
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The library type to be shown on the Hea Koha community website: \_\_\_.
+Asks: The library type to be shown on the Hea Koha Community website: \_\_\_
 
 Values:
 
@@ -1093,36 +1072,13 @@ Values:
 
 -  subscription
 
-Default: public
-
-Description:
-
--  This data is stored to help track usage of Koha around the world. If
-   you choose to share your information, it will be published on the
-   `Hea Koha community website <https://hea.koha-community.org>`__. This
-   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
-
-.. Warning::
-
-   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to "No" (don't share).
+Default: [None selected]
 
 .. _usagestatslibraryurl-label:
 
 UsageStatsLibraryUrl
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: The library URL to be shown on the Hea Koha community
-website:  \_\_\_.
+Asks: The library URL to be shown on the Hea Community website: \_\_\_.
 
-Description:
-
--  This data is stored to help track usage of Koha around the world. If
-   you choose to share your information, it will be published on the
-   `Hea Koha community website <https://hea.koha-community.org>`__. This
-   information is sent using the :ref:`share usage stats <cron-share-usage-stats-label>` cronjob.
-
-.. Warning::
-
-   This value has no effect if the :ref:`UsageStats <UsageStats-label>` system 
-   preference is set to "No" (don't share).
+Default: [Empty]
