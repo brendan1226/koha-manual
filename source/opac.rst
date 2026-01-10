@@ -20,7 +20,7 @@ If Elasticsearch is used and the :ref:`OpacBrowseSearch system preference <opacb
 
 .. Note::
 
-   For more on searching check the :ref:`Searching<searching-label>` chapter in
+   For more on searching check the :ref:`Searching <searching-label>` chapter in
    this manual.
 
 .. _results-overview-label:
@@ -145,8 +145,9 @@ will take you directly to the authority record.
 
 If you have your :ref:`DisplayOPACiconsXSLT <DisplayOPACiconsXSLT-label>`
 preference set to 'show' you will see a material type that is determined
-by values in your fixed fields (learn more in the :ref:`XSLT material
-type icons <material-type-cataloging-guide-label>` cataloging guide.
+by values in your fixed fields (learn more in the
+:ref:`XSLT material type icons <material-type-cataloging-guide-label>`
+cataloging guide).
 
 |image949|
 
@@ -182,7 +183,7 @@ In the tabs below the details you will find your holdings data
      **Note**
 
      -  You can customize the columns of this table in the
-        :ref:`'Table settings'<column-settings-label>` section of the
+        :ref:`Table settings <column-settings-label>` section of the
         Administration module (table id: holdingst).
 
 Any notes (5xx fields) that have been cataloged will appear under 'Title
@@ -191,7 +192,7 @@ notes'
 |image956|
 
 If the bibliographic record is linked to a subscription in the
-:ref:`Serials module<serials-label>`, there will be a 'Subscriptions' tab
+:ref:`Serials module <serials-label>`, there will be a 'Subscriptions' tab
 with the subscription and issues information.
 
 |subscriptiontab|
@@ -199,7 +200,7 @@ with the subscription and issues information.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: subscriptionst).
 
 .. Note::
@@ -243,7 +244,7 @@ device (using a QR code).
 Another option that will appear on this right hand side bar, if a library is
 allowing purchase suggestions (see the :ref:`suggestion <suggestion-label>` system preference),
 is the ability to 'Suggest for Purchase'. Clicking this link will bring the
-user to the :ref:`purchase suggestion form<purchase-suggestions-opac-label>` to
+user to the :ref:`purchase suggestion form <purchase-suggestions-opac-label>` to
 fill out.
 
 |biboptions|
@@ -826,7 +827,7 @@ Requesting recalls
 -------------------------------------------------------------------------------
 
 If your library accepts recalls (see
-:ref:`setting up recalls<recalls-setup-label>` for more information), patrons
+:ref:`setting up recalls <recalls-setup-label>` for more information), patrons
 will be able to place recalls on items.
 
 The option to request a recall appears in various places in the OPAC:
@@ -850,7 +851,7 @@ Either of those links will lead to the recall form.
 
 -  Recall not needed after: if the patron not need this item after a certain
    date, they can enter it here. The recall will be automatically expired
-   (with the :ref:`expire\_recalls.pl cronjob<cron-expire-recalls-label>`) after
+   (with the :ref:`expire\_recalls.pl cronjob <cron-expire-recalls-label>`) after
    that date.
 
 -  Recall next available item or Recall a specific item: the patron can choose
@@ -1367,7 +1368,7 @@ of libraries that allow hold pickups.
 
 |myholds-changepickuplibrary-modal|
 
-If your library :ref:`allows recalls<recalls-label>`, the patron can see the
+If your library :ref:`allows recalls <recalls-label>`, the patron can see the
 recalls they have requested and their various statuses in the 'Recalls' tab.
 
 |myrecalls|
@@ -1596,9 +1597,10 @@ The patron can choose from three options:
 -  Never: Delete my reading history immediately. This will delete all
    record of the item that was checked-out upon check-in.
 
-Depending on the patron's suggestions the contents of the ':ref:`Your reading
-history <your-checkout-history-label>`' tab and the ':ref:`Circulation
-History <circulation-history-label>`' tab in the staff client may change.
+Depending on the patron's suggestions the contents of the
+':ref:`Your reading history <your-checkout-history-label>`' tab and the
+':ref:`Circulation History <circulation-history-label>`' tab in the staff client
+may change.
 
 Regardless of the patron's choice they can delete their reading history
 in bulk at any time by clicking the 'Immediate deletion' button.
@@ -1677,14 +1679,13 @@ and a field for a cell (or SMS) number.
 If you are using the Email protocol for sending text messages set with
 the :ref:`SMSSendDriver <SMSSendDriver-label>` preference, you will see an
 additional column to receive these messages as SMS (or text messages), a
-field for a cell (or SMS) number, and a pull down listing :ref:`cellular
-providers entered in administration <sms-cellular-providers-label>`.
+field for a cell (or SMS) number, and a pull down listing
+:ref:`cellular providers entered in administration <sms-cellular-providers-label>`.
 
 |image1029|
 
-If you are using the :ref:`i-tiva Talking
-Tech <talkingtechitivaphonenotification-label>` service you will see an
-additional column to receive these messages via Phone.
+If you are using the :ref:`i-tiva Talking Tech <talkingtechitivaphonenotification-label>`
+service you will see an additional column to receive these messages via Phone.
 
 |image1311|
 
@@ -1888,7 +1889,7 @@ can then be removed by library staff.
 Your recalls history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If your library :ref:`allows recalls<recalls-label>`, the patron can see all
+If your library :ref:`allows recalls <recalls-label>`, the patron can see all
 their past and current recalls they have requested and their various statuses
 in the 'your recalls history' tab.
 
@@ -1945,7 +1946,7 @@ patron will be able to schedule their own curbside pickup appointment.
       The number in parentheses under each time slot is the number of available
       appointments for that time. If the maximum number of appointments has been
       reached, based on the 'Maximum patrons per interval' setting in the
-      :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`,
+      :ref:`curbside pickup configuration <curbside-pickup-configuration-label>`,
       the time slot will be grayed out and the patron will not be able to select
       it.
 
@@ -1987,7 +1988,7 @@ Clicking any one of these links will open the purchase suggestion form.
 |newsuggestion|
 
 -  The informational text at the top of the form can be replaced using the
-   :ref:`HTML customizations tool<html-customizations-label>`, display location
+   :ref:`HTML customizations tool <html-customizations-label>`, display location
    OpacSuggestionInstructions.
 
 -  From the form only the 'Title' is required by default.
@@ -2003,10 +2004,10 @@ Clicking any one of these links will open the purchase suggestion form.
    from Google Books.
 
 -  The item type list can be edited by editing the SUGGEST\_FORMAT
-   :ref:`authorized value list<authorized-values-label>`.
+   :ref:`authorized value list <authorized-values-label>`.
 
 -  The 'Reason for suggestion' list can be edited by editing the OPAC\_SUG
-   :ref:`authorized value list<authorized-values-label>`.
+   :ref:`authorized value list <authorized-values-label>`.
 
 If the item already exists in the catalog, the patron will see a message with
 what Koha thinks is the corresponding title. Matches are made on the title/
@@ -2016,11 +2017,11 @@ they can click 'Confirm your suggestion', to suggest it anyway.
 |suggestionmatch|
 
 Once the form is submitted the purchase suggestion will appear in the
-:ref:`acquisitions module<managing-purchase-suggestions-label>` for the
+:ref:`acquisitions module <managing-purchase-suggestions-label>` for the
 librarians to manage.
 
 If a purchase suggestion has been ordered through the
-:ref:`acquisitions module<managing-purchase-suggestions-label>`, the patron's
+:ref:`acquisitions module <managing-purchase-suggestions-label>`, the patron's
 purchase suggestion title will be clickable and bring the patron directly to
 the ordered record in the OPAC.
 

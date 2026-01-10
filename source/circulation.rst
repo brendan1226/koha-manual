@@ -12,10 +12,10 @@ listing of Circulation functions you can visit the Circulation page
 which is linked from the top left of every page or from the center of
 the main page.
 
-Before circulating your collection you will want to set your :ref:`Global
-system preferences <global-system-preferences-label>`, :ref:`Basic
-parameters <basic-parameters-label>` and :ref:`Patrons and circulation
-rules <patrons-and-circulation-label>`.
+Before circulating your collection you will want to set your
+:ref:`Global system preferences <global-system-preferences-label>`,
+:ref:`Basic parameters <basic-parameters-label>` and
+:ref:`Patrons and circulation rules <patrons-and-circulation-label>`.
 
 While in Circulation you can jump between the tabs on the quick search
 box at the top of the screen by using the following hot keys:
@@ -74,7 +74,7 @@ patron to check out to.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module, under the patrons tab (table id: memberresultst).
 
 Clicking on a patron search result will bring you to the patron's file, on the
@@ -110,7 +110,7 @@ current checkouts below the check out box.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module, under the circulation tab (table id: issues-table).
 
 .. Note::
@@ -129,8 +129,8 @@ barcode into.
    making it so that the 'Check out' button is automatically clicked.
 
 -  If the barcode is not found you will be prompted to use fast
-   cataloging to add the item. Learn more about :ref:`fast
-   cataloging <fast-add-cataloging-label>` later in this manual.
+   cataloging to add the item. Learn more about
+   :ref:`fast cataloging <fast-add-cataloging-label>` later in this manual.
 
 -  If the :ref:`itemBarcodeFallbackSearch <itemBarcodeFallbackSearch-label>` system preference is set to
    'Enable', you can enter a keyword search in this box instead of
@@ -147,7 +147,7 @@ expand the checkout area.
 
 -  Specify due date: this option can be used to override the default due date
    for the item, as defined in the
-   :ref:`circulation and fines rules<circulation-and-fines-rules-label>`.
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>`.
 
    .. Note::
 
@@ -156,7 +156,7 @@ expand the checkout area.
 
    -  The red 'X' is used to clear the date. If the 'specify due date' field is
       empty, the default due date, as defined in the
-      :ref:`circulation and fines rules<circulation-and-fines-rules-label>` is
+      :ref:`circulation and fines rules <circulation-and-fines-rules-label>` is
       used.
 
    -  Remember for this session: check this box to use the same date for all
@@ -171,7 +171,7 @@ expand the checkout area.
       -  the :ref:`automatic\_renewals cron job <cron-automatic-renewal-label>`
          must be running
 
-      -  the :ref:`circulation and fines rules<circulation-and-fines-rules-label>`
+      -  the :ref:`circulation and fines rules <circulation-and-fines-rules-label>`
          regarding automatic renewals must be defined
 
    -  Just like regular renewals, the checkouts will not be automatically
@@ -286,7 +286,7 @@ circulation information.
    The summary cannot be customized.
 
    However, the tables for the checkouts, holds, and charges are customizable in
-   the :ref:`'Table settings'<column-settings-label>` section of the
+   the :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: print-summary-checkouts,
    print-summary-holds, and print-summary-fines).
 
@@ -494,8 +494,8 @@ notifying the librarian of why the patron cannot check items out.
    |image500|
 
    -  This can be set by the librarian editing a patron record and
-      adding a :ref:`restriction <patron-restrictions-label>` or by the :ref:`Overdue/Notice
-      Status Triggers <overdue-notice/status-triggers-label>`
+      adding a :ref:`restriction <patron-restrictions-label>` or by the
+      :ref:`Overdue/Notice Status Triggers <overdue-notice/status-triggers-label>`
 
    -  Staff with the
       :ref:`force\_checkout permission <permission-force-checkout-label>`
@@ -928,7 +928,7 @@ A summary of all items checked in will appear below the check-in box.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: checkedintable).
 
 Check-in settings are available by clicking on the settings icon in the barcode
@@ -1175,19 +1175,19 @@ Configuration
 First you need to make some configuration choices.
 
 Item types - you may want to
-:ref:`create a separate item type<adding-item-types-label>` to identify
+:ref:`create a separate item type <adding-item-types-label>` to identify
 your bundles.
 
 Circulation rules - you can optionally
-:ref:`create circulation rules<defining-circulation-rules-label>` for your
+:ref:`create circulation rules <defining-circulation-rules-label>` for your
 bundle item type.
 
 There are two system preferences which control the status values used
 with bundles:
 
--  :ref:`BundleNotLoanValue<bundlenotloanvalue-label>`.
+-  :ref:`BundleNotLoanValue <bundlenotloanvalue-label>`.
 
--  :ref:`BundleLostValue<bundlelostvalue-label>`.
+-  :ref:`BundleLostValue <bundlelostvalue-label>`.
 
 Creating bundles
 ~~~~~~~~~~~~~~~~
@@ -1249,10 +1249,10 @@ if required.
    Items added to bundles are still attached to their permanent
    catalog record, however, they cannot be checked out individually. When
    added to a bundle an item’s
-   :ref:`Not for Loan status<9527-notforloan-status-label>` is updated and can
+   :ref:`Not for Loan status <9527-notforloan-status-label>` is updated and can
    be viewed in the holdings table of the permanent record along with a link
    to the bundle. The Not for Loan status can be defined in the
-   :ref:`BundleNotLoanValue system preference<bundlenotloanvalue-label>`.
+   :ref:`BundleNotLoanValue system preference <bundlenotloanvalue-label>`.
 
    |bundleditemnotforloan|
 
@@ -1439,8 +1439,8 @@ Holds
 -------------------------------------------------------------------------------
 
 Koha allows patrons to put things on hold. A 'Hold' is a way to reserve
-an item. Depending on your :ref:`circulation and fines
-rules <circulation-and-fines-rules-label>` and
+an item. Depending on your
+:ref:`circulation and fines rules <circulation-and-fines-rules-label>` and
 :ref:`hold system preference <holds-policy-label>` settings, patrons will be
 able to place items on hold for pickup at the library at a later date and time.
 
@@ -1840,7 +1840,7 @@ When the hold is confirmed, if
    window to print the hold or transfer slip will open automatically.
 
 Once confirmed, the hold will show as 'waiting' on the patron record and on the
-checkout screen under the :ref:`'Holds' tab<holds-summary-label>`.
+checkout screen under the :ref:`'Holds' tab <holds-summary-label>`.
 
 |holdssummary|
 
@@ -1873,7 +1873,7 @@ presented with a warning message.
 -  No, don't check out: this option will cancel the check out, the hold will
    remain.
 
-If you :ref:`check in<check-in-(returning)-label>` an item that is
+If you :ref:`check in <check-in-(returning)-label>` an item that is
 already waiting to be picked up, a pop up indicating that a hold was found and
 the item is already waiting will appear. In addition to this, there is an option to allow staff
 to cancel the hold and choose a hold cancellation reason.
@@ -1899,8 +1899,9 @@ to cancel the hold and choose a hold cancellation reason.
 
 .. Warning::
 
-   If you want to send a notice with the cancellation reason, you will need to :ref:`add a new notice     
-   <adding-notices-and-slips-label>` with code "HOLD_CANCELLATION" if you do not have one already.
+   If you want to send a notice with the cancellation reason, you will need to
+   :ref:`add a new notice <adding-notices-and-slips-label>` with code
+   "HOLD_CANCELLATION" if you do not have one already.
    
 .. _bookings-label:
 
@@ -2208,7 +2209,7 @@ To schedule a pickup,
    .. Warning::
 
       If 'Enable for waiting holds only' is set in the
-      :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`
+      :ref:`curbside pickup configuration <curbside-pickup-configuration-label>`
       for your library, and the patron has no waiting holds, there will be an
       error message.
 
@@ -2230,7 +2231,7 @@ To schedule a pickup,
       who are currently scheduled for a pickup at that time. If the maximum
       number of appointments has been reached, based on the 'Maximum patrons
       per interval' setting in the
-      :ref:`curbside pickup configuration<curbside-pickup-configuration-label>`,
+      :ref:`curbside pickup configuration <curbside-pickup-configuration-label>`,
       the time slot will be displayed in red and you will not be able to select
       it.
 
@@ -2278,7 +2279,7 @@ ready' tab.
 .. Note::
 
    There is no need to checkout the item or items to the patron at this point.
-   When :ref:`delivering curbside pickups<curbsidepickup-delivery-label>`, the
+   When :ref:`delivering curbside pickups <curbsidepickup-delivery-label>`, the
    module will automatically check the items out.
 
 You have the option to refresh the list manually by clicking the 'Refresh'
@@ -2328,7 +2329,7 @@ return their item. Once recalled items are returned, the recall requester will
 be notified that their item is awaiting pickup at their specified pickup
 location.
 
-See the :ref:`requesting recalls<request-recalls-opac-label>` section to learn
+See the :ref:`requesting recalls <request-recalls-opac-label>` section to learn
 how to place a recall in the OPAC.
 
 .. _recalls-setup-label:
@@ -2345,7 +2346,7 @@ To use this feature:
 -  Optionally, enable the :ref:`RecallsLog <RecallsLog-label>` system preference
 
 -  Modify the following sections in the relevant
-   :ref:`circulation rules<defining-circulation-rules-label>`
+   :ref:`circulation rules <defining-circulation-rules-label>`
 
    -  Recalls allowed (count)
 
@@ -2363,9 +2364,9 @@ To use this feature:
    :ref:`manage\_recalls permission <permission-manage-recalls-label>` (or the
    :ref:`superlibrarian permission <permission-superlibrarian-label>`).
 
--  Schedule the :ref:`recalls cronjobs<cron-recalls-label>`
+-  Schedule the :ref:`recalls cronjobs <cron-recalls-label>`
 
--  Review the :ref:`recalls notices and slips<existing-notices-and-slips-label>`
+-  Review the :ref:`recalls notices and slips <existing-notices-and-slips-label>`
    to make sure they have all the information needed
 
 .. _recalls-manage-label:
@@ -2396,18 +2397,18 @@ The possible statuses for recalls are the following:
 
    -  Requested recalls appear in
 
-      -  the :ref:`recalls queue<recalls-queue-label>`
+      -  the :ref:`recalls queue <recalls-queue-label>`
 
       -  the :ref:`recalls to pull list <recalls-to-pull-label>`, if an
          available item can fulfill the recall
 
       -  the 'Recalls' tab of the bibliographic record
 
-      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
-         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+      -  the :ref:`'Recalls' tab of the patron's file <patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC <your-summary-label>`)
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 -  Waiting
 
@@ -2415,15 +2416,15 @@ The possible statuses for recalls are the following:
 
    -  Waiting recalls appear in
 
-      -  the :ref:`recalls awaiting pickup list<recalls-awaiting-pickup-label>`
+      -  the :ref:`recalls awaiting pickup list <recalls-awaiting-pickup-label>`
 
-      -  the :ref:`recalls queue<recalls-queue-label>`
+      -  the :ref:`recalls queue <recalls-queue-label>`
 
-      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
-         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+      -  the :ref:`'Recalls' tab of the patron's file <patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC <your-summary-label>`)
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 -  In transit
 
@@ -2432,13 +2433,13 @@ The possible statuses for recalls are the following:
 
    -  In transit recalls appear in
 
-      -  the :ref:`recalls queue<recalls-queue-label>`
+      -  the :ref:`recalls queue <recalls-queue-label>`
 
-      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
-         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+      -  the :ref:`'Recalls' tab of the patron's file <patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC <your-summary-label>`)
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 -  Overdue
 
@@ -2447,15 +2448,15 @@ The possible statuses for recalls are the following:
 
    -  Overdue recalls appear in
 
-      -  the :ref:`overdue recalls list<recalls-overdue-label>`
+      -  the :ref:`overdue recalls list <recalls-overdue-label>`
 
-      -  the :ref:`recalls queue<recalls-queue-label>`
+      -  the :ref:`recalls queue <recalls-queue-label>`
 
-      -  the :ref:`'Recalls' tab of the patron's file<patron-recalls-label>`
-         (and :ref:`its equivalent in the OPAC<your-summary-label>`)
+      -  the :ref:`'Recalls' tab of the patron's file <patron-recalls-label>`
+         (and :ref:`its equivalent in the OPAC <your-summary-label>`)
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 -  Fulfilled
 
@@ -2464,10 +2465,10 @@ The possible statuses for recalls are the following:
 
    -  Fulfilled recalls appear in
 
-      -  the :ref:`old recalls list<recalls-old-label>`
+      -  the :ref:`old recalls list <recalls-old-label>`
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 -  Expired
 
@@ -2477,10 +2478,10 @@ The possible statuses for recalls are the following:
 
    -  Expired recalls appear in
 
-      -  the :ref:`old recalls list<recalls-old-label>`
+      -  the :ref:`old recalls list <recalls-old-label>`
 
-      -  the :ref:`'Recalls history' tab of a patron's file<patron-recall-history-label>`
-         (and :ref:`its equivalent in the OPAC<your-recalls-history-label>`)
+      -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
+         (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
 
 -  Cancelled
 
@@ -2488,7 +2489,7 @@ The possible statuses for recalls are the following:
 
    -  Canceled recalls appear in
 
-      -  the :ref:`old recalls list<recalls-old-label>`
+      -  the :ref:`old recalls list <recalls-old-label>`
 
       -  the :ref:`'Recalls history' tab of a patron's file <patron-recall-history-label>`
          (and :ref:`its equivalent in the OPAC <your-recalls-history-label>`)
@@ -2498,7 +2499,7 @@ The possible statuses for recalls are the following:
 Receiving recalled items
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Upon :ref:`checkin in<check-in-(returning)-label>` an item that has been
+Upon :ref:`checkin in <check-in-(returning)-label>` an item that has been
 recalled, a pop up will appear asking the staff member to confirm or ignore the
 recall.
 
@@ -2511,7 +2512,7 @@ recall.
    .. Note::
 
       The notice sent is PICKUP\_RECALLED\_ITEM. You can modify it's content
-      in the :ref:`notices and slips tool<notices-and-slips-label>`
+      in the :ref:`notices and slips tool <notices-and-slips-label>`
 
 -  Print slip and confirm: this option will print a slip you can attach to the
    item (similar to a hold slip) in addition to everything the 'confirm recall'
@@ -2520,13 +2521,13 @@ recall.
    .. Note::
 
       The slip is RECALL\_REQUESTER\_DET. You can modify it's content
-      in the :ref:`notices and slips tool<notices-and-slips-label>`
+      in the :ref:`notices and slips tool <notices-and-slips-label>`
 
 -  Ignore: this option will check in the item, but the recall will not be set
    as awaiting pickup and the patron will not be notified.
 
 If the patron asked to pick up their recalled item at a different library, a
-:ref:`transfer<transfers-label>` will be triggered.
+:ref:`transfer <transfers-label>` will be triggered.
 
 |transferrecall|
 
@@ -2557,7 +2558,7 @@ Canceling recalls
 
 Staff can cancel recalls from various screen in the staff interface.
 
--  Cancel from the :ref:`recalls queue<recalls-queue-label>` either
+-  Cancel from the :ref:`recalls queue <recalls-queue-label>` either
    individually by clicking the 'Actions' button and selecting the 'Cancel'
    option.
 
@@ -2571,7 +2572,7 @@ Staff can cancel recalls from various screen in the staff interface.
 
    |canceltransferrecallsqueue|
 
--  Cancel from the :ref:`recalls to pull<recalls-to-pull-label>` by clicking
+-  Cancel from the :ref:`recalls to pull <recalls-to-pull-label>` by clicking
    the 'Cancel recall' button on the right
 
    |recallstopull|
@@ -2581,7 +2582,7 @@ Staff can cancel recalls from various screen in the staff interface.
 
    |recallstopulltransfer|
 
--  Cancel from the :ref:`overdue recalls list<recalls-overdue-label>` either
+-  Cancel from the :ref:`overdue recalls list <recalls-overdue-label>` either
    individually by clicking the 'Actions' button and selecting the 'Cancel'
    option.
 
@@ -2617,13 +2618,13 @@ If a recall is currently awaiting pickup and for some reason the staff needs to
 change this status (for example, the requesting patron called and they won't be
 picking up the recall), it is possible to revert the waiting status.
 
--  Revert the status from the :ref:`recalls queue<recalls-queue-label>` by
+-  Revert the status from the :ref:`recalls queue <recalls-queue-label>` by
    clicking the 'Actions' button and selecting the 'Revert waiting' option.
 
    |revertwaitingrecallsqueue|
 
 -  Revert the status from the
-   :ref:`Recalls awaiting pickup list<recalls-awaiting-pickup-label>` by
+   :ref:`Recalls awaiting pickup list <recalls-awaiting-pickup-label>` by
    clicking the 'Revert waiting status' button on the right.
 
    |recallsawaitingpickup|
@@ -2634,15 +2635,15 @@ Marking recalls as overdue
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 If a recall is not checked in by the new due date, it should be marked as
-overdue by the :ref:`overdue\_recalls cronjob<cron-overdue-recalls-label>`.
+overdue by the :ref:`overdue\_recalls cronjob <cron-overdue-recalls-label>`.
 However, it is possible to mark recalls as overdue manually.
 
-From the :ref:`recalls queue<recalls-queue-label>`, click the 'Actions' button
+From the :ref:`recalls queue <recalls-queue-label>`, click the 'Actions' button
 and selecting the 'Mark as overdue' option.
 
 |markoverduerecallsqueue|
 
-Overdue recalls appear in the :ref:`Overdue recalls list<recalls-overdue-label>`.
+Overdue recalls appear in the :ref:`Overdue recalls list <recalls-overdue-label>`.
 
 .. _recalls-expire-label:
 
@@ -2651,10 +2652,10 @@ Expiring recalls
 
 If a recall as been awaiting pickup for longer than the allowed period defined
 in :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>`, it should be expired automatically by the
-:ref:`expire\_recalls cronjob<cron-expire-recalls-label>`. However, it is
+:ref:`expire\_recalls cronjob <cron-expire-recalls-label>`. However, it is
 possible to expire recalls manually.
 
-From the :ref:`recalls awaiting pickup list<recalls-awaiting-pickup-label>`,
+From the :ref:`recalls awaiting pickup list <recalls-awaiting-pickup-label>`,
 click the 'Expire recall' button on the right.
 
 |recallsawaitingpickup|
@@ -2664,7 +2665,7 @@ click the 'Expire recall' button on the right.
 Recalls reports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Once :ref:`recalls are set up<recalls-setup-label>`, new sections will appear
+Once :ref:`recalls are set up <recalls-setup-label>`, new sections will appear
 in the circulation module.
 
 -  *Get there*: Circulation > Recalls
@@ -2715,7 +2716,7 @@ have available items that could fulfill the request.
 |recallstopull|
 
 Staff can pick up these items from the shelves and
-:ref:`check them in<check-in-(returning)-label>` to fulfill the requests.
+:ref:`check them in <check-in-(returning)-label>` to fulfill the requests.
 
 From the recalls to pull list, staff can cancel recalls if needed, by clicking
 the 'Cancel recall' button on the right.
@@ -2734,8 +2735,8 @@ This list shows the items that have been recalled but have not been returned
 by the new due date.
 
 Recalls can be marked as overdue automatically through the
-:ref:`overdue\_recalls cronjob<cron-overdue-recalls-label>` or
-:ref:`manually<recalls-mark-overdue-label>`.
+:ref:`overdue\_recalls cronjob <cron-overdue-recalls-label>` or
+:ref:`manually <recalls-mark-overdue-label>`.
 
 |overduerecalls|
 
@@ -2766,10 +2767,10 @@ This list is divided in two tabs:
    system preference.
 
 From this list, staff can
-:ref:`revert waiting recalls<recalls-revert-waiting-label>` by clicking on the
+:ref:`revert waiting recalls <recalls-revert-waiting-label>` by clicking on the
 'Revert waiting status' button on the right.
 
-Staff can also manually :ref:`expire recalls<recalls-expire-label>` by clicking
+Staff can also manually :ref:`expire recalls <recalls-expire-label>` by clicking
 on the 'Expire recall' button on the far right.
 
 .. _recalls-old-label:
@@ -2971,11 +2972,11 @@ Then, the report will be displayed.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: holds-table).
 
-To generate this report, you must either have the :ref:`Build holds queue cron
-job <cron-holds-queue-report-label>` running, or the
+To generate this report, you must either have the
+:ref:`Build holds queue cron job <cron-holds-queue-report-label>` running, or the
 :ref:`RealTimeHoldsQueue <realtimeholdsqueue-label>` system preference must be
 set to 'Enable'. Either of these will run a script that decides which library
 should be responsible for fulfilling a given hold request. This should
@@ -3044,7 +3045,7 @@ the hold to pull until one library :ref:`triggers the hold <receiving-holds-labe
 .. Note::
 
   You can customize the columns of this table in the
-  :ref:`'Table settings'<column-settings-label>` section of the
+  :ref:`Table settings <column-settings-label>` section of the
   Administration module (table id: holds-to-pull).
 
 Depending on the value of the :ref:`CanMarkHoldsToPullAsLost <CanMarkHoldsToPullAsLost-label>`
@@ -3089,7 +3090,7 @@ pick them up.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: holdst).
 
 You can cancel individual holds manually by clicking the 'Cancel hold' button
@@ -3107,7 +3108,7 @@ appear on the 'Holds waiting past their expiration date' tab.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: holdso).
 
 These holds will not automatically be canceled unless the
@@ -3154,7 +3155,7 @@ additional items need to be purchased to meet this quota.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: holds-ratios).
 
 .. _bookings-to-collect-label:
@@ -3174,7 +3175,7 @@ collected at the selected library for the specified dates.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings' <column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: bookings-to-collect).
 
 By default:
@@ -3266,9 +3267,9 @@ The :ref:`ArticleRequestsSupportedFormats <ArticleRequestsSupportedFormats-label
 various formats patrons can request their articles in (either photocopy or
 scan).
 
-Next you will want to go into your :ref:`circulation and fines rules
-matrix <circulation-and-fines-rules-label>` and select each rule for which
-you want to allow requests.
+Next you will want to go into your
+:ref:`circulation and fines rules matrix <circulation-and-fines-rules-label>`
+and select each rule for which you want to allow requests.
 
 You can allow requests to be made at the record level, item level,
 yes (which means both) and no (which means no article requests may
@@ -3280,7 +3281,7 @@ time by patron category in the
 section of the circulation rules page.
 
 You can set up a fee for each article request in the
-:ref:`Default article request fees<default-article-request-fees-label>` section
+:ref:`Default article request fees <default-article-request-fees-label>` section
 of the circulation rules page.
 
 .. _placing-article-requests-label:
@@ -3522,7 +3523,7 @@ This report will list all items that are overdue at your library.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: circ-overdues).
 
 The report can be filtered using the menu options found on the left of
@@ -3556,13 +3557,14 @@ fines on them.
 
 If you would like to limit the report you can use the pull down menu at
 the top to limit to a specific shelving location at your branch. To see
-overdues with fines at other branches you will have to :ref:`change your
-branch <set-library-label>` or log in at that branch.
+overdues with fines at other branches you will have to
+:ref:`change your branch <set-library-label>` or log in at that branch.
 
     **Important**
 
-    If you do not charge fines and/or don't have the :ref:`fines cron
-    job <cron-fines-label>` running you will see no data on this report.
+    If you do not charge fines and/or don't have the
+    :ref:`fines cron job <cron-fines-label>` running you will see no data on
+    this report.
 
 .. _pending-on-site-checkouts-label:
 
@@ -4129,8 +4131,7 @@ The Offline circulation utility can be downloaded at:
 https://github.com/bywatersolutions/koha-offline-circulation/releases
 
 To generate a borrowers.db file for loading in to the Windows tool you
-will need to run the :ref:`file generator via a cron
-job <cron-generate-patron-file-for-offline-circulation-label>`.
+will need to run the :ref:`file generator via a cron job <cron-generate-patron-file-for-offline-circulation-label>`.
 
 .. _upload-offline-circ-file-label:
 

@@ -31,8 +31,8 @@ system preference.
 Make sure you :ref:`configure your cash registers <cashregisters-label>` in the 
 administration module.
 
-Finally, you must add items that you will be selling in the :ref:`debit types 
-<debit-types-label>` section of the administration module.
+Finally, you must add items that you will be selling in the
+:ref:`debit types <debit-types-label>` section of the administration module.
 
 .. _making-a-sale-label:
 
@@ -53,7 +53,7 @@ marked as 'Can be sold'.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: invoices).
 
 On the right side is the current sale.

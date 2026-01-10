@@ -109,7 +109,7 @@ all other saved reports.
      **Note**
 
      -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
+        :ref:`Table settings <column-settings-label>` section of the 
         Administration module (table id: table_reports).
 
 From here you can make edits, run the report, or schedule a time to have
@@ -210,7 +210,7 @@ Once a report is saved, you do not have to recreate it, it will appear on the
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: table_reports).
 
 From the 'Saved reports' page, you can :ref:`make edits <edit-custom-reports-label>`,
@@ -632,7 +632,7 @@ reports already stored in Koha, click 'Use saved.'
      **Note**
 
      -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
+        :ref:`Table settings <column-settings-label>` section of the 
         Administration module (table id: table_reports).
 
 To find the report you'd like to edit you can sort by any of the columns
@@ -1115,7 +1115,7 @@ Once you have chosen parameters, you will see the corresponding list of items.
      **Note**
 
      -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
+        :ref:`Table settings <column-settings-label>` section of the 
         Administration module (table id: lostitems-table).
 
 .. _orders-by-fund-label:
@@ -1123,7 +1123,7 @@ Once you have chosen parameters, you will see the corresponding list of items.
 Orders by fund
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If you use the :ref:`Acquisitions module<acquisitions-label>`, you will be able 
+If you use the :ref:`Acquisitions module <acquisitions-label>`, you will be able 
 to see all the items that were ordered in each fund.
 
 |image1499|
@@ -1137,7 +1137,7 @@ list of orders.
      **Note**
 
      -  You can customize the columns of this table in the 
-        :ref:`'Table settings'<column-settings-label>` section of the 
+        :ref:`Table settings <column-settings-label>` section of the 
         Administration module (table id: funds-table).
 
 .. _average-loan-time-label:

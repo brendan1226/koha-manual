@@ -814,7 +814,7 @@ created local packages.
 
    You can customize the columns of this table by clicking the 'Configure' button.
    It will take you to the Administration module and specifically to the 'table id: packages'
-   section of the :ref:`Table settings<column-settings-label>`.
+   section of the :ref:`Table settings <column-settings-label>`.
 
 Clicking on a package name will take you through to the full view.
 

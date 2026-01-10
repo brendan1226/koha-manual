@@ -7,7 +7,7 @@ Logs
 
 Logs keep track of transactions in the system. You can decide which
 actions you want to log and which you don't using these preferences.
-Logs can then be viewed in the :ref:`Log viewer tool<log-viewer-label>`.
+Logs can then be viewed in the :ref:`Log viewer tool <log-viewer-label>`.
 
 *Get there:* More > Administration > System preferences > Logs
 
@@ -144,7 +144,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha will log various actions
-   done in the :ref:`acquisitions module<acquisitions-label>`. These actions
+   done in the :ref:`acquisitions module <acquisitions-label>`. These actions
    include:
 
    -  Adding new baskets
@@ -187,25 +187,25 @@ Description:
 
    -  Possible actions are
 
-      -  ADD\_BASKET: a :ref:`new basket was created<create-a-basket-label>`
+      -  ADD\_BASKET: a :ref:`new basket was created <create-a-basket-label>`
 
       -  APPROVE\_BASKET: an EDI basket was approved
 
       -  CANCEL\_ORDER: an order was canceled
 
-      -  CLOSE\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`
+      -  CLOSE\_BASKET: a :ref:`basket was closed <ordering-closing-basket-label>`
 
-      -  CREATE\_FUND: a :ref:`fund was created<add-a-fund-label>`
+      -  CREATE\_FUND: a :ref:`fund was created <add-a-fund-label>`
 
       -  CREATE\_INVOICE\_ADJUSTMENT: an adjustment was added to an invoice
 
-      -  CREATE\_ORDER: an :ref:`order was added to a basket<add-to-basket-label>`
+      -  CREATE\_ORDER: an :ref:`order was added to a basket <add-to-basket-label>`
 
       -  DELETE\_FUND: a fund was deleted
 
       -  DELETE\_INVOICE\_ADJUSTMENT: an adjustment was deleted from an invoice
 
-      -  MODIFY\_BASKET: a :ref:`basket was edited<edit-basket-label>` (adding or modifying orders)
+      -  MODIFY\_BASKET: a :ref:`basket was edited <edit-basket-label>` (adding or modifying orders)
 
       -  MODIFY\_BASKET\_HEADER: a basket's information (such as the basket
          name or billing place) was edited
@@ -218,7 +218,7 @@ Description:
 
       -  MODIFY\_ORDER: an order was edited
 
-      -  RECEIVE\_ORDER: an :ref:`order was received<receiving-orders-label>`
+      -  RECEIVE\_ORDER: an :ref:`order was received <receiving-orders-label>`
 
       -  REOPEN\_BASKET: a closed basket was reopened
 
@@ -314,7 +314,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when an
-   :ref:`authority record<authorities-label>` is created, modified or deleted.
+   :ref:`authority record <authorities-label>` is created, modified or deleted.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -392,7 +392,7 @@ Description:
 
       -  CHANGE PASS: a patron's password was changed
 
-      -  CREATE: a :ref:`new patron was added<add-a-new-patron-label>`
+      -  CREATE: a :ref:`new patron was added <add-a-new-patron-label>`
 
       -  CREATE\_RESTRICITON : a :ref:`restriction <patron-restrictions-label>`
          was added to a patron's account
@@ -404,7 +404,7 @@ Description:
 
       -  DELCIRCMESSAGE: an internal message or OPAC message was deleted
 
-      -  DELETE: a :ref:`patron's account was deleted<delete-patron-account-label>`
+      -  DELETE: a :ref:`patron's account was deleted <delete-patron-account-label>`
 
       -  DELETE_RESTRICTION : a :ref:`restriction <patron-restrictions-label>`
          was removed from a patron's account
@@ -414,7 +414,7 @@ Description:
             The ability to log changes to patron restrictions was added to Koha
             in version 24.05.
 
-      -  MODIFY: a :ref:`patron's account was edited<editing-patrons-label>`
+      -  MODIFY: a :ref:`patron's account was edited <editing-patrons-label>`
 
       -  MODIFY_RESTRICTION : a :ref:`restriction <patron-restrictions-label>`
          in a patron's account was changed
@@ -424,7 +424,7 @@ Description:
             The ability to log changes to patron restrictions was added to Koha
             in version 24.05.
 
-      -  RENEW: a :ref:`patron's membership was renewed<renew-patron-account-label>`
+      -  RENEW: a :ref:`patron's membership was renewed <renew-patron-account-label>`
 
 .. Note::
 
@@ -532,8 +532,8 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when a notice
-   is sent for a :ref:`late order<claims-and-late-orders-label>` or a
-   :ref:`late serial issue<claim-late-serials-label>`.
+   is sent for a :ref:`late order <claims-and-late-orders-label>` or a
+   :ref:`late serial issue <claim-late-serials-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -561,7 +561,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when a
-   :ref:`cron job<cron-jobs-label>` is run.
+   :ref:`cron job <cron-jobs-label>` is run.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -589,7 +589,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log actions done
-   on :ref:`charges<fines-label>` in patrons' accounts.
+   on :ref:`charges <fines-label>` in patrons' accounts.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -607,7 +607,7 @@ Description:
       -  UPDATE: a charge was updated (only in the case of fines that are still
          accruing)
 
-      -  VOID: a :ref:`payment was voided<void-payments-label>`
+      -  VOID: a :ref:`payment was voided <void-payments-label>`
 
 .. _holdslog-label:
 
@@ -627,7 +627,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log actions done
-   on :ref:`holds<holds-circulation-label>`.
+   on :ref:`holds <holds-circulation-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -644,7 +644,7 @@ Description:
       -  DELETE: a hold was deleted, an item on hold was checked out by the
          patron
 
-      -  FILL: a hold was :ref:`confirmed and put aside to await pickup<receiving-holds-label>`
+      -  FILL: a hold was :ref:`confirmed and put aside to await pickup <receiving-holds-label>`
 
       -  MODIFY: a hold was modified (the priority was changed, the expiration
          date changed, etc.)
@@ -671,7 +671,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log changes on
-   :ref:`ILL requests<ill-requests-label>`
+   :ref:`ILL requests <ill-requests-label>`
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -703,7 +703,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when
-   :ref:`an item is checked out<check-out-(issuing)-label>`.
+   :ref:`an item is checked out <check-out-(issuing)-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -774,7 +774,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log changes to
-   :ref:`notice or slip templates<notices-and-slips-label>`.
+   :ref:`notice or slip templates <notices-and-slips-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -784,7 +784,7 @@ Description:
 
    -  Possible actions are
 
-      -  CREATE: a :ref:`new notice or slip template was created<adding-notices-and-slips-label>`
+      -  CREATE: a :ref:`new notice or slip template was created <adding-notices-and-slips-label>`
 
       -  DELETE: a notice or slip template was deleted
 
@@ -844,7 +844,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when a
-   :ref:`checkout is renewed<renewing-label>`.
+   :ref:`checkout is renewed <renewing-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -872,7 +872,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log changes to
-   :ref:`reports<reports-label>`.
+   :ref:`reports <reports-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -906,7 +906,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log when an
-   :ref:`item is checked in<check-in-(returning)-label>`
+   :ref:`item is checked in <check-in-(returning)-label>`
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -934,7 +934,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not Koha should log changes to
-   :ref:`serial subscriptions<serials-label>`.
+   :ref:`serial subscriptions <serials-label>`.
 
 -  These logs are searchable through the :ref:`log viewer tool <log-viewer-label>`.
 
@@ -944,13 +944,13 @@ Description:
 
    -  Possible actions are
 
-      -  ADD: a new :ref:`serial subscription was created<add-a-subscription-label>`
+      -  ADD: a new :ref:`serial subscription was created <add-a-subscription-label>`
 
       -  DELETE: a serial subscription was deleted
 
-      -  MODIFY: a :ref:`serial subscription was edited<edit-subscription-label>`
+      -  MODIFY: a :ref:`serial subscription was edited <edit-subscription-label>`
 
-      -  RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`
+      -  RENEW: a :ref:`serial subscription was renewed <renewing-serials-label>`
 
 .. _suggestionslog-label:
 

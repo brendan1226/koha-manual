@@ -698,8 +698,8 @@ Generate patron file for offline circulation
 
 Script path: misc/cronjobs/create\_koc\_db.pl
 
-Does: generates the borrowers.db file for use with the :ref:`Koha offline
-circulation <offline-circ-tool-for-windows-label>` tool
+Does: generates the borrowers.db file for use with the
+:ref:`Koha offline circulation <offline-circ-tool-for-windows-label>` tool
 
 Frequency suggestion: weekly
 
@@ -778,7 +778,7 @@ Does: automatically marks as expired recalls that
       expiry date
 
    -  recalls that have been awaiting pickup longer than the pickup period in
-      the :ref:`circulation rules<defining-circulation-rules-label>` or the
+      the :ref:`circulation rules <defining-circulation-rules-label>` or the
       period set in the :ref:`RecallsMaxPickUpDelay <RecallsMaxPickUpDelay-label>` system preference
 
 Frequency suggestion: nightly
@@ -988,11 +988,11 @@ Update patrons' messaging preferences
 Script path: misc/maintenance/borrowers-force-messaging-defaults.pl
 
 Does: updates patrons' messaging preferences to the default values set in the
-:ref:`patron categories<patron-categories-label>`.
+:ref:`patron categories <patron-categories-label>`.
 
 Messaging preferences defaults are automatically set when
 :ref:`adding a new patron <add-a-new-patron-label>` or when
-:ref:`importing patrons with the patron import tool<patron-import-label>`.
+:ref:`importing patrons with the patron import tool <patron-import-label>`.
 However, if you import patrons directly in the database, these messaging
 preferences will not be set.
 
@@ -1260,7 +1260,7 @@ Frequency suggestion: nightly
 
     This script creates and queues the overdue notices according to the
     parameters set in the
-    :ref:`overdue notice/status triggers tool<overdue-notice/status-triggers-label>`.
+    :ref:`overdue notice/status triggers tool <overdue-notice/status-triggers-label>`.
 
     **PARAMETERS**
 
@@ -1276,7 +1276,7 @@ Frequency suggestion: nightly
        -  Maximum days overdue to deal with.
 
        -  Items overdue since longer than max days are assumed to be handled
-          somewhere else, probably the :ref:`longoverdues<cron-long-overdues-label>`
+          somewhere else, probably the :ref:`longoverdues <cron-long-overdues-label>`
           script. They are therefore ignored by this script. No notices are
           sent for them, and they are not added to any CSV files.
 
@@ -1353,7 +1353,7 @@ Frequency suggestion: nightly
 
        -  This option causes a notice to be generated if and only if an item is
           overdue by the number of days defined in the
-          :ref:`overdue notice trigger<overdue-notice/status-triggers-label>`.
+          :ref:`overdue notice trigger <overdue-notice/status-triggers-label>`.
 
        -  By default, a notice is sent each time the script runs, which is
           suitable for less frequent run cron script, but requires syncing
@@ -1431,11 +1431,11 @@ Frequency suggestion: nightly
 
    See also:
 
-   The :ref:`misc/cronjobs/advance\_notices.pl<cron-advanced-notice-label>`
+   The :ref:`misc/cronjobs/advance\_notices.pl <cron-advanced-notice-label>`
    script allows you to send messages to patrons in advance of their items
    becoming due, or to alert them of items that have just become due.
 
-   The :ref:`misc/cronjobs/process\_message\_queue.pl<cron-message-queue-label>`
+   The :ref:`misc/cronjobs/process\_message\_queue.pl <cron-message-queue-label>`
    script sends the emails.
 
 .. _cron-holdsreminder-label:
@@ -2063,7 +2063,7 @@ Stock rotation
 
 Script path: misc/cronjobs/stockrotation.pl
 
-Does: moves items from one :ref:`stock rotation<stock-rotation-label>` stage to
+Does: moves items from one :ref:`stock rotation <stock-rotation-label>` stage to
 the next, if they are available for processing.
 
 Each library will receive a report with "items of interest" for them for
@@ -2092,7 +2092,7 @@ Upon check-in,
 -  items that are already at the correct library will be checked in and no
    message will pop up.
 
-Required by: :ref:`Stock rotation<stock-rotation-label>` tool
+Required by: :ref:`Stock rotation <stock-rotation-label>` tool
 
 Frequency suggestion: nightly
 
@@ -2361,7 +2361,7 @@ Frequency suggestion: nightly
 
          -  This option is repeatable.
 
-         -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
+         -  See :ref:`action logs modules and actions <faq-action-logs-modules>`
             for the module names.
 
       -  :code:`--preserve-log`
@@ -2370,7 +2370,7 @@ Frequency suggestion: nightly
 
          -  This option is repeatable.
 
-         -  See :ref:`action logs modules and actions<faq-action-logs-modules>`
+         -  See :ref:`action logs modules and actions <faq-action-logs-modules>`
             for the module names.
 
       -  :code:`-m` or :code:`--mail`

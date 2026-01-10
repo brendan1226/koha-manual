@@ -81,8 +81,8 @@ To catalog a record using a blank template in the basic editor:
 
    .. Note::
 
-      You can create or modify frameworks in the :ref:`Administration
-      module <marc-bibliographic-frameworks-label>`.
+      You can create or modify frameworks in the
+      :ref:`Administration module <marc-bibliographic-frameworks-label>`.
 
 To catalog a record using a blank template in the advanced editor:
 
@@ -144,7 +144,7 @@ or advanced editor:
    .. Note::
 
       You can customize the columns of this table in the
-      :ref:`'Table settings'<column-settings-label>` section of the
+      :ref:`Table settings <column-settings-label>` section of the
       Administration module (table id: resultst).
 
    -  MARC preview: this option will open the record in plain MARC format.
@@ -548,11 +548,11 @@ Koha. The files to import can be either in MARC or MARCXML format.
 Importing records into Koha includes two steps. 
 
 1. The first is to 
-   :ref:`stage records for import<stage-marc-records-for-import-label>`, which 
+   :ref:`stage records for import <stage-marc-records-for-import-label>`, which 
    prepares the records, and imports them in the reservoir.
 
 2. The second step is to 
-   :ref:`import the prepared, or "staged", files<staged-marc-record-management-label>` 
+   :ref:`import the prepared, or "staged", files <staged-marc-record-management-label>` 
    from the reservoir into the catalog.
 
 .. _stage-marc-records-for-import-label:
@@ -707,13 +707,13 @@ Staging records for import
 
       -  Number of items staged 
 
--  To complete the process, continue to the :ref:`Manage staged records
-   tool <staged-marc-record-management-label>` by clicking on the 'View batch' 
-   link.
+-  To complete the process, continue to the
+   :ref:`Manage staged records tool <staged-marc-record-management-label>`
+   by clicking on the 'View batch' link.
 
    -  If these records are to be used in acquisitions, you can stop here 
       and add these records to a basket by 
-      :ref:`ordering from a staged file<order-from-a-staged-file-label>`
+      :ref:`ordering from a staged file <order-from-a-staged-file-label>`
 
 .. _staged-marc-record-management-label:
 
@@ -729,7 +729,7 @@ Managing staged records
 
 -  *Get there:* More > Cataloging > Import > Manage staged records
 
-Once you have :ref:`staged your records for import<stage-marc-records-for-import-label>` 
+Once you have :ref:`staged your records for import <stage-marc-records-for-import-label>` 
 you can complete the import using this tool.
 
    |managestaged|
@@ -743,7 +743,7 @@ you can complete the import using this tool.
    .. Note::
 
       If you're coming directly from the 
-      :ref:`Stage records for import tool<stage-marc-records-for-import-label>`
+      :ref:`Stage records for import tool <stage-marc-records-for-import-label>`
       you will not see this list of staged files, you will be taken automatically 
       to the right file summary
 
@@ -786,14 +786,14 @@ you can complete the import using this tool.
       |multiplematches|
 
       If 'Ignore matches' is selected, the action chosen in 'Action if no match 
-      is found' from the :ref:`staging step<stage-marc-records-for-import-label>` 
+      is found' from the :ref:`staging step <stage-marc-records-for-import-label>` 
       will be applied.
 
       .. Note::
 
          Here are the different behaviors depending on the 'Action if matching 
          record found' choice from the 
-         :ref:`staging step<stage-marc-records-for-import-label>` and if a match 
+         :ref:`staging step <stage-marc-records-for-import-label>` and if a match 
          is selected or if 'Ignore matches' is selected.
 
          +----------------------------------------------+---------------------------------------------------+------------------------------------------+
@@ -840,9 +840,9 @@ you can complete the import using this tool.
 Records imported using this tool remain in the 'reservoir' until they
 are cleaned either through the 'Clean' button in the Staged MARC record 
 management home page (see below) or through the 
-:ref:`cleanup\_database cronjob<cron-clean-up-database-label>`. Reservoir records 
+:ref:`cleanup\_database cronjob <cron-clean-up-database-label>`. Reservoir records 
 will appear when searching the catalog from the 
-:ref:`cataloging module<cataloging-label>`
+:ref:`cataloging module <cataloging-label>`
 
 |reservoirresults|
 
@@ -890,9 +890,9 @@ easier. The first thing you need to do is set the
 'Show' and the :ref:`UseControlNumber <UseControlNumber-label>` preference to
 'Don't use.'
 
-After cataloging your analytic record (see :ref:`adding
-records <adding-records-label>` for more on creating records) click 'Edit' from
-the normal view and choose to 'Link to host item'
+After cataloging your analytic record (see 
+:ref:`adding records <adding-records-label>` for more on creating records) click
+'Edit' from the normal view and choose to 'Link to host item'
 
 |image646|
 
@@ -944,9 +944,9 @@ you need to do is set the
 show' and the :ref:`UseControlNumber <UseControlNumber-label>` preference to
 'Use.'
 
-After cataloging your original record (see :ref:`adding
-records <adding-records-label>` for more on creating records) click 'New' from
-the normal view and choose to 'New child record.'
+After cataloging your original record (see
+:ref:`adding records <adding-records-label>` for more on creating records) click
+'New' from the normal view and choose to 'New child record.'
 
 |image653|
 
@@ -1077,7 +1077,7 @@ Batch record modification
 This tool is used to edit batches of bibliographic and authority records 
 using :ref:`MARC modification templates <marc-modification-templates-label>`. 
 Before visiting this tool you will need to set up at least one 
-:ref:`MARC modification template<marc-modification-templates-label>`.
+:ref:`MARC modification template <marc-modification-templates-label>`.
 
 |batchbibmod1|
 
@@ -1132,8 +1132,8 @@ MARC modification templates
 -  *Get there:* More > Cataloging > Batch editing > MARC modification templates
 
 The MARC modification templates system gives Koha users the power to
-make alterations to MARC records automatically while :ref:`staging MARC
-records for import <stage-marc-records-for-import-label>`
+make alterations to MARC records automatically while
+:ref:`staging MARC records for import <stage-marc-records-for-import-label>`
 or :ref:`making batch record modifications <batch-record-modification-label>`.
 
 This tool is useful for altering MARC records from various vendors or sources.
@@ -1406,7 +1406,7 @@ images for your catalog, such as :ref:`Amazon <amazon-system-preferences-label>`
 :ref:`Google books <googlejackets-label>`,
 :ref:`NovelList Select <novelist-select-label>`,
 :ref:`Open Library <openlibrarycovers-label>`, and 
-:ref:`Syndetics<syndeticscoverimages-and-syndeticscoverimagesize-label>`. Check
+:ref:`Syndetics <syndeticscoverimages-and-syndeticscoverimagesize-label>`. Check
 the corresponding system preferences to enable the service of your choice.
 
 There are other options such as a
@@ -2051,9 +2051,10 @@ to authorized value categories such as Shelving location (subfield$c) or Collect
 -  Click on this option to display a pop-up window where you can create you new authorized value.  
 
 -  The authorized value category will be pre-populated from the field you are using, for example LOC for Shelving location, CCODE 
-   for Collection code. Take care when choosing your authorized value code. Refer to the notes on :ref:`adding new authorized 
-   values <add-new-authorized-value-label>` for the correct format of these codes. Use the Description field for the actual value that 
-   will be displayed
+   for Collection code. Take care when choosing your authorized value code. Refer to the notes on
+   :ref:`adding new authorized values <add-new-authorized-value-label>` for the
+   correct format of these codes. Use the Description field for the actual value
+   that will be displayed
 
 |addauthvalue|
 
@@ -2095,7 +2096,7 @@ Your added items will appear above the add form once submitted
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: Items Editor).
 
 Your items will also appear below the bibliographic details on the record
@@ -2402,15 +2403,15 @@ bibliographic record and clicking Edit > Edit items in batch.
 |editrecord-edititemsinbatch|
 
 This will bring you to the same 
-:ref:`batch item modification tool as above<batch-item-modification-label>`.
+:ref:`batch item modification tool as above <batch-item-modification-label>`.
 
 .. _batch-edit-items-from-reports-label:
 
 Batch editing items from a report
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The :ref:`batch item modification tool<batch-item-modification-label>` is also 
-available from :ref:`reports<reports-label>` results when the results contain 
+The :ref:`batch item modification tool <batch-item-modification-label>` is also 
+available from :ref:`reports <reports-label>` results when the results contain 
 itemnumbers.
 
 |batchitemmodificationwithreportresults|
@@ -2460,7 +2461,7 @@ available item of "Vol. 4".
    in order to create, edit, and delete item groups.
 
 You need to first enable the item groups feature with the
-:ref:`EnableItemGroups<enableitemgroups-label>` system preference.
+:ref:`EnableItemGroups <enableitemgroups-label>` system preference.
 
 Once the system preference is enabled, a new 'Item groups' tab will appear in
 the detailed record in the staff interface.
@@ -2571,7 +2572,8 @@ Adding cover images for items
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will be able to add cover images to items.
 
-If you have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` or :ref:`LocalCoverImages <LocalCoverImages-label>` set
+If you have either :ref:`OPACLocalCoverImages <OPACLocalCoverImages-label>` or
+:ref:`LocalCoverImages <LocalCoverImages-label>` set
 to 'Show', you can upload cover images for individual item records from the
 'Upload image' option from the Edit button on the right of the Holdings table.
 
@@ -2622,8 +2624,9 @@ you will be presented with a button to delete the original host record.
 |attachlastitem|
 
 If you want to move all items to a new record creating only one
-bibliographic record you can use the :ref:`merge records
-tool <merging-bibliographic-records-via-lists-label>` instead.
+bibliographic record you can use the
+:ref:`merge records tool <merging-bibliographic-records-via-lists-label>`
+instead.
 
 .. _deleting-items-label:
 
@@ -2749,7 +2752,7 @@ To delete a new batch of items, click 'New batch item deletion'.
 Batch deleting items from the bibliographic record
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The :ref:`batch item deletion tool<batch-item-deletion-label>` is also available 
+The :ref:`batch item deletion tool <batch-item-deletion-label>` is also available 
 from the bibliographic record details page.
 
 From the bibliographic record details page, click the 'Edit' button and choose 
@@ -2757,7 +2760,7 @@ the 'Delete items in a batch' option.
 
 |editrecord-deleteitemsinbatch|
 
-This will open the :ref:`batch item deletion tool<batch-item-deletion-label>` 
+This will open the :ref:`batch item deletion tool <batch-item-deletion-label>` 
 for the items of the specific record.
 
 .. _batch-delete-items-from-reports-label:
@@ -2765,8 +2768,8 @@ for the items of the specific record.
 Batch deleting items from a report
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-The :ref:`batch item deletion tool<batch-item-deletion-label>` is also available 
-from :ref:`reports<reports-label>` results when the results contain itemnumbers.
+The :ref:`batch item deletion tool <batch-item-deletion-label>` is also available 
+from :ref:`reports <reports-label>` results when the results contain itemnumbers.
 
 |batchitemdeletionwithreportresults|
 
@@ -2833,8 +2836,8 @@ certain age.
 
 .. Note::
 
-   The settings in this tool will be acted upon by the :ref:`corresponding
-   cron job <cron-automatic-item-update-label>`.
+   The settings in this tool will be acted upon by the
+   :ref:`corresponding cron job <cron-automatic-item-update-label>`.
 
 If you haven't created any rules, you will see the option to 'Add rules'
 on the page. Click this button to create rules.
@@ -2937,15 +2940,15 @@ use often tails off over time. This tool empowers librarians to automate the
 movement of items on to another branch before usage declines and thereby
 extend the items' useful life.
 
-Library staff :ref:`create rotation plans (rotas)<stock-rotation-new-rota-label>`
-and then :ref:`assign items to them<stock-rotation-add-items-label>`. A
-:ref:`cronjob<cron-stockrotation-label>` is then used to cycle these items
+Library staff :ref:`create rotation plans (rotas) <stock-rotation-new-rota-label>`
+and then :ref:`assign items to them <stock-rotation-add-items-label>`. A
+:ref:`cronjob <cron-stockrotation-label>` is then used to cycle these items
 round the specified libraries on the rotation plan, moving them to the next
 stage after the prescribed period of time has passed at the current stage.
 
 .. Note::
 
-  For this tool to work as intended, the :ref:`stockrotation.pl cron job<cron-stockrotation-label>`
+  For this tool to work as intended, the :ref:`stockrotation.pl cron job <cron-stockrotation-label>`
   needs to be configured to run on a daily basis.
 
 Email notices may be used to provide the libraries with a list of items on the shelf to be put in transit
@@ -2957,7 +2960,7 @@ displayed when it is next returned.
    The notice used is SR\_SLIP. It can be customized with the
    :ref:`Notices and slips tool <notices-and-slips-label>`.
 
-From the stock rotation page you can :ref:`add new rotation plans (rotas)<stock-rotation-new-rota-label>` and see a
+From the stock rotation page you can :ref:`add new rotation plans (rotas) <stock-rotation-new-rota-label>` and see a
 summary of your currently configured rotas. For each existing rota, there are buttons to: edit, manage stages and items,
 activate or deactivate, delete.
 
@@ -2966,7 +2969,7 @@ activate or deactivate, delete.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the Administration
+   :ref:`Table settings <column-settings-label>` section of the Administration
    module (table id: stock_rotation).
 
 .. _stock-rotation-new-rota-label:
@@ -3000,8 +3003,8 @@ stock rotation page.
 -  Description: optionally add an expanded description of the rota for display
    in summary views
 
-Once the rota is complete with :ref:`stages<stock-rotation-add-stage-label>`
-and :ref:`items<stock-rotation-add-items-label>`, activate it to
+Once the rota is complete with :ref:`stages <stock-rotation-add-stage-label>`
+and :ref:`items <stock-rotation-add-items-label>`, activate it to
 begin cycling the items through the rotation: on the stock rotation summary, click the 'Activate' button next to the rota.
 
 |sr_summary|
@@ -3087,7 +3090,7 @@ mark items as 'in demand' and remove an item from rotation.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: stock_rotation_manage_items).
 
 -  Move to next stage: progress the item directly to the next stage even if the
@@ -3243,8 +3246,8 @@ Using the form that appears, decide what appears on your labels.
 
    .. Note::
 
-      Call number splitting rules are managed under :ref:`Administration >
-      Classification sources <classification-sources-label>`.
+      Call number splitting rules are managed under
+      :ref:`Administration > Classification sources <classification-sources-label>`.
 
 -  'Text justification': choose the text alignment (left, center or right)
 
@@ -3416,8 +3419,9 @@ packaging, on the vendor's website or they can be measured manually.
       you can easily define a profile that is right for your
       printer/template combination.
 
-   -  After finding any anomalies in the printed document, :ref:`create a
-      profile <label-add-a-profile-label>` and assign it to the template.
+   -  After finding any anomalies in the printed document,
+      :ref:`create a profile <label-add-a-profile-label>` and assign it to
+      the template.
 
 Click 'Save' to save the new template.
 
@@ -3529,7 +3533,7 @@ After saving, your profiles will appear under Manage > Printer profiles.
 |manageprofiles|
 
 Once you have saved your new profile, you can return to the list of
-templates and :ref:`edit the template<label-edit-template-label>` that this
+templates and :ref:`edit the template <label-edit-template-label>` that this
 profile is for.
 
 .. _label-edit-profile-label:
@@ -4516,14 +4520,14 @@ Koha-specific fields
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Koha uses three fields to store information specific to it.
 
-At the record level, :ref:`942 (MARC21) or 942 and 099 (UNIMARC)<942-added-entry-elements-label>` is used to 
+At the record level, :ref:`942 (MARC21) or 942 and 099 (UNIMARC) <942-added-entry-elements-label>` is used to 
 store information such as record-level item type, record-level call number and 
 classification scheme.
 
 The item (holding) information is stored in :ref:`952 (MARC21) or 995 (UNIMARC) <952-location-item-information-label>`.
 
 System control numbers for Koha are stored in 
-:ref:`999 (MARC21) or 001 and 090 (UNIMARC)<999-system-control-numbers-label>`.
+:ref:`999 (MARC21) or 001 and 090 (UNIMARC) <999-system-control-numbers-label>`.
 
 .. _942-added-entry-elements-label:
 
@@ -4541,7 +4545,7 @@ UNIMARC: 099$x
 
 This field contains the total number of issues/checkouts of all items of this 
 record. It is populated using the 
-:ref:`update\_totalissues.pl<cron-track-total-checkouts-label>` cronjob.
+:ref:`update\_totalissues.pl <cron-track-total-checkouts-label>` cronjob.
 
 Mapped to: biblioitems.totalissues
 
@@ -4562,7 +4566,7 @@ UNIMARC: 942$2
 
 This field contains the source of classification used by the record's call 
 number (:ref:`942$h <942h-call-number-classification-part-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>` (MARC21)).
+:ref:`942$i <942i-call-number-item-part-label>` (MARC21)).
 
 There is a choice of :ref:`classification sources <classification-sources-label>` 
 as they are defined in administration. If no classification scheme is entered, 
@@ -4570,8 +4574,8 @@ the system will use the value entered in the :ref:`DefaultClassificationSource <
 preference.
 
 The source of classification will be used, along with the call number itself 
-(:ref:`942$h<942h-call-number-classification-part-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>` (MARC21)) to create the normalized call 
+(:ref:`942$h <942h-call-number-classification-part-label>` and 
+:ref:`942$i <942i-call-number-item-part-label>` (MARC21)) to create the normalized call 
 number used when sorting by call number.
 
 Mapped to: biblioitems.cn\_source
@@ -4589,8 +4593,8 @@ UNIMARC: 942$6
 
 This field contains the normalized call number used for sorting, based on the 
 record-level call number 
-(:ref:`942$h<942h-call-number-classification-part-label>` and 
-:ref:`942$i<942i-call-number-item-part-label>` (MARC21)) and the classification source 
+(:ref:`942$h <942h-call-number-classification-part-label>` and 
+:ref:`942$i <942i-call-number-item-part-label>` (MARC21)) and the classification source 
 (:ref:`942$2 <9422-classification-source-label>`).
 
 Mapped to: biblioitems.cn\_sort
@@ -4618,25 +4622,25 @@ The record-level item type is used in various places in Koha.
    new item to that record
   
 -  The record-level item type can be used for the circulation rules if the
-   :ref:`item-level\_itypes<item-level_itypes-label>` system preference allows 
+   :ref:`item-level\_itypes <item-level_itypes-label>` system preference allows 
    it (this system preference lets you choose between using the record-level or 
    item-level item type for the circulation rules, among other things)
 
--  The record-level item type is :ref:`indexed<koha-search-indexes-label>` and 
-   used in the :ref:`search<advanced-searching-label>` (see also the 
+-  The record-level item type is :ref:`indexed <koha-search-indexes-label>` and 
+   used in the :ref:`search <advanced-searching-label>` (see also the 
    :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
-   :ref:`facets<search-results-label>` (this is useful to find records that 
+   :ref:`facets <search-results-label>` (this is useful to find records that 
    don't have items, like records for online resources, ebooks, pdf files, etc.)
 
 -  The record-level item type is used for record-level/"next available" 
-   :ref:`holds<holds-circulation-label>`
+   :ref:`holds <holds-circulation-label>`
    
 -  The record-level item type is used for record-level 
-   :ref:`article requests<article-requests-circulation-label>` 
+   :ref:`article requests <article-requests-circulation-label>` 
    
 -  The record-level item type is displayed in various tables in the staff 
    interface, in the circulation module among other places (it is possible to 
-   hide unwanted columns in the :ref:`'Table settings'<column-settings-label>` 
+   hide unwanted columns in the :ref:`Table settings <column-settings-label>` 
    section of the Administration module)
 
 Mapped to: biblioitems.itemtype
@@ -4664,9 +4668,9 @@ MARC21: 942$h
 UNIMARC: N/A
 
 This field contains classification part of the call number. It is used, along 
-with :ref:`942$2<9422-classification-source-label>` and 
-:ref:`942$i (MARC21)<942i-call-number-item-part-label>` to create the normalized call 
-number (:ref:`942$6<9426-normalized-classification-label>`) used when sorting by 
+with :ref:`942$2 <9422-classification-source-label>` and 
+:ref:`942$i (MARC21) <942i-call-number-item-part-label>` to create the normalized call 
+number (:ref:`942$6 <9426-normalized-classification-label>`) used when sorting by 
 call number.
 
 Mapped to: biblioitems.cn\_class
@@ -4683,9 +4687,9 @@ MARC21: 942$i
 UNIMARC: N/A
 
 This field contains item part of the call number. It is used, along 
-with :ref:`942$2<9422-classification-source-label>` and 
-:ref:`942$h (MARC21)<942h-call-number-classification-part-label>` to create the 
-normalized call number (:ref:`942$6<9426-normalized-classification-label>`) used 
+with :ref:`942$2 <9422-classification-source-label>` and 
+:ref:`942$h (MARC21) <942h-call-number-classification-part-label>` to create the 
+normalized call number (:ref:`942$6 <9426-normalized-classification-label>`) used 
 when sorting by call number.
 
 Mapped to: biblioitems.cn\_item
@@ -4783,7 +4787,7 @@ Uses
 
 -  You can use the withdrawn status to weed items without deleting the items.
 
--  In the :ref:`search results<search-results-label>`, the withdrawn item will 
+-  In the :ref:`search results <search-results-label>`, the withdrawn item will 
    be marked as unavailable.
 
 Effects on circulation
@@ -4809,7 +4813,7 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>` (withdrawn items will be 
+   -  :ref:`Search results <search-results-label>` (withdrawn items will be 
       marked as unavailable)
    
    -  Holdings table in the record's detail page
@@ -4819,7 +4823,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (withdrawn items will be 
+   -  :ref:`Search results <search-results-label>` (withdrawn items will be 
       marked as unavailable)
 
    -  Holdings table in the record's detail page
@@ -4846,16 +4850,16 @@ Uses
 
 -  You can use the lost status to mark items as lost or missing
 
--  In the :ref:`search results<search-results-label>`, the lost item will be 
+-  In the :ref:`search results <search-results-label>`, the lost item will be 
    marked as unavailable.
 
 -  Marking an item lost while it is checked out can charge the replacement cost 
-   (:ref:`952$v (MARC21) or 995$g (UNIMARC)<952v-replacement-cost-label>`) to the patron (see 
+   (:ref:`952$v (MARC21) or 995$g (UNIMARC) <952v-replacement-cost-label>`) to the patron (see 
    :ref:`WhenLostChargeReplacementFee <WhenLostChargeReplacementFee-label>`), as well as a processing fee (the 
-   processing fee is set at the :ref:`item type<item-types-label>` level)
+   processing fee is set at the :ref:`item type <item-types-label>` level)
    
 -  The lost status can be changed automatically after a number of days overdue 
-   with the :ref:`longoverdue.pl cronjob<cron-long-overdues-label>` 
+   with the :ref:`longoverdue.pl cronjob <cron-long-overdues-label>` 
 
 Effects on circulation 
 
@@ -4898,7 +4902,7 @@ Display
 
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (lost items will be marked 
+   -  :ref:`Search results <search-results-label>` (lost items will be marked 
       as unavailable)
 
    -  Holdings table in the record's detail page
@@ -4922,11 +4926,11 @@ UNIMARC: 995$4
 Uses 
 
 -  This field contains the source of classification used by the record's call 
-   number (:ref:`952$o (MARC21) or 995$k (UNIMARC)<952o-callnumber-label>`).
+   number (:ref:`952$o (MARC21) or 995$k (UNIMARC) <952o-callnumber-label>`).
    
 -  The source of classification will be used, along with the call number itself 
-   (:ref:`952$o (MARC21) or 995$k (UNIMARC)<952o-callnumber-label>`) to create the normalized call number 
-   (:ref:`952$6 (MARC21) or 995$s (UNIMARC)<9526-normalized-classification-label>`) used when sorting by 
+   (:ref:`952$o (MARC21) or 995$k (UNIMARC) <952o-callnumber-label>`) to create the normalized call number 
+   (:ref:`952$6 (MARC21) or 995$s (UNIMARC) <9526-normalized-classification-label>`) used when sorting by 
    call number.
 
 Values
@@ -4971,7 +4975,7 @@ Effects on circulation
 Values
 
 -  This is a free text field, but it is possible to associate it to an authorized 
-   value category in the :ref:`MARC framework<edit-a-marc-subfield-label>` to make 
+   value category in the :ref:`MARC framework <edit-a-marc-subfield-label>` to make 
    it into a drop-down menu.
 
 Display 
@@ -4984,7 +4988,7 @@ Display
    
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and\/or otherholdings\_table
@@ -4999,7 +5003,7 @@ Display
    
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to show 
+         Use :ref:`Table settings <column-settings-label>` if you want to show 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -5022,7 +5026,7 @@ Uses
 
 -  This field is used to set the damaged status of the item. 
 
--  In the :ref:`search results<search-results-label>`, the damaged item will be
+-  In the :ref:`search results <search-results-label>`, the damaged item will be
    marked as unavailable.
 
 Effects on circulation 
@@ -5083,7 +5087,7 @@ Uses
 
 -  This field is used to set the restricted status of the item.
 
--  In the :ref:`search results<search-results-label>`, the restricted item will 
+-  In the :ref:`search results <search-results-label>`, the restricted item will 
    be marked as available.
 
 
@@ -5113,14 +5117,14 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>` (restricted items will be 
+   -  :ref:`Search results <search-results-label>` (restricted items will be 
       marked as available)
 
    -  Holdings table in the record's detail page
 
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (restricted items will be 
+   -  :ref:`Search results <search-results-label>` (restricted items will be 
       marked as available)
 
    -  Holdings table in the record's detail page
@@ -5171,7 +5175,7 @@ Uses
 
 -  This field is used to set the not for loan status of the item.
 
--  In the :ref:`search results<search-results-label>`, the not for loan item 
+-  In the :ref:`search results <search-results-label>`, the not for loan item 
    will be marked as unavailable or for reference use only (see 
    :ref:`Reference_NFL_Statuses <Reference_NFL_Statuses-label>`)
 
@@ -5230,7 +5234,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (not for loan item will be 
+   -  :ref:`Search results <search-results-label>` (not for loan item will be 
       marked as unavailable or for reference use only (see 
       :ref:`Reference_NFL_Statuses <Reference_NFL_Statuses-label>`))
 
@@ -5261,13 +5265,13 @@ Uses
    An example of a collection could be 'Local authors'.
    
 -  Collections can also be used to limit transfers in multi-branch systems (see 
-   the :ref:`Library transfer limits<library-transfer-limits-label>` section of 
-   the administration) if :ref:`BranchTransferLimitsType<usebranchtransferlimits-and-branchtransferlimitstype-label>` is set to 'collection 
+   the :ref:`Library transfer limits <library-transfer-limits-label>` section of 
+   the administration) if :ref:`BranchTransferLimitsType <usebranchtransferlimits-and-branchtransferlimitstype-label>` is set to 'collection 
    code'
 
--  The collection of an item is used in the :ref:`search<advanced-searching-label>` 
+-  The collection of an item is used in the :ref:`search <advanced-searching-label>` 
    (see the :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
-   :ref:`facets<search-results-label>`.
+   :ref:`facets <search-results-label>`.
    
 Values 
 
@@ -5286,7 +5290,7 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>`
+   -  :ref:`Search results <search-results-label>`
    
    -  The collections will be part of the 
       :ref:`facets in the search results <search-results-label>`
@@ -5295,7 +5299,7 @@ Display
    
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column 
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -5305,7 +5309,7 @@ Display
    
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Circulation and Patrons
          -  Table id: issues-table
@@ -5315,7 +5319,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>`, if :ref:`OpacItemLocation <OpacItemLocation-label>` 
+   -  :ref:`Search results <search-results-label>`, if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it
    
    -  The collections will be part of the 
@@ -5325,7 +5329,7 @@ Display
       
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -5386,8 +5390,8 @@ Uses
    
    -  :ref:`transfer limits <library-transfer-limits-label>`
    
--  The home library of an item is used in the :ref:`search<advanced-searching-label>` 
-   as well as the :ref:`facets<search-results-label>` (see the 
+-  The home library of an item is used in the :ref:`search <advanced-searching-label>` 
+   as well as the :ref:`facets <search-results-label>` (see the 
    :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference)
 
 Effects on circulation 
@@ -5405,7 +5409,7 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>`
+   -  :ref:`Search results <search-results-label>`
    
    -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the home 
       library may be part of the 
@@ -5415,7 +5419,7 @@ Display
    
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -5428,7 +5432,7 @@ Display
    
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Circulation and Patrons
          -  Table id: issues-table
@@ -5438,7 +5442,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
+   -  :ref:`Search results <search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it)
    
    -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the home 
@@ -5450,7 +5454,7 @@ Display
       
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -5483,8 +5487,8 @@ Uses
    
    -  :ref:`transfer limits <library-transfer-limits-label>`
    
--  The current library of an item is used in the :ref:`search<advanced-searching-label>` 
-   as well as the :ref:`facets<search-results-label>` (see the 
+-  The current library of an item is used in the :ref:`search <advanced-searching-label>` 
+   as well as the :ref:`facets <search-results-label>` (see the 
    :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference)
 
 Effects on circulation 
@@ -5502,7 +5506,7 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>`
+   -  :ref:`Search results <search-results-label>`
    
    -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the holding 
       library may be part of the 
@@ -5512,7 +5516,7 @@ Display
    
       .. Note:: 
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -5525,7 +5529,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
+   -  :ref:`Search results <search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it)
    
    -  Depending on the :ref:`DisplayLibraryFacets <DisplayLibraryFacets-label>` system preference, the holding 
@@ -5537,7 +5541,7 @@ Display
       
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -5565,9 +5569,9 @@ Uses
 -  Shelving locations in Koha are used to group items physically. An example of 
    a shelving location could be 'Children's section'.
 
--  The location of an item is used in the :ref:`search<advanced-searching-label>` 
+-  The location of an item is used in the :ref:`search <advanced-searching-label>` 
    (see the :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
-   :ref:`facets<search-results-label>`.
+   :ref:`facets <search-results-label>`.
 
 -  The :ref:`UpdateItemLocationOnCheckin <UpdateItemLocationOnCheckin-label>` system preference can be used to 
    automatically change location values upon checkin
@@ -5624,7 +5628,7 @@ Display
    
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Circulation and Patrons 
          -  Table id: issues-table
@@ -5634,7 +5638,7 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
+   -  :ref:`Search results <search-results-label>` (if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it)
    
    -  The locations will be part of the 
@@ -5646,7 +5650,7 @@ Display
       
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          
@@ -5693,7 +5697,7 @@ Display
 
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -5831,7 +5835,7 @@ Display
       
       .. Note:: 
             
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -5846,7 +5850,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -5886,7 +5890,7 @@ Display
       
       .. Note:: 
             
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6005,7 +6009,7 @@ Uses
 -  This field contains the total number of past and present holds on this item 
 
 -  The number of holds is used to 
-   :ref:`create a RSS feed<custom-rss-feeds-label>` for items with the most
+   :ref:`create a RSS feed <custom-rss-feeds-label>` for items with the most
    holds
    
 Display 
@@ -6029,7 +6033,7 @@ Uses
 
 -  This field is used to store the item's call number
 
--  The call number of an item can used in the :ref:`search<advanced-searching-label>` 
+-  The call number of an item can used in the :ref:`search <advanced-searching-label>` 
    
 Values 
 
@@ -6041,13 +6045,13 @@ Display
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>`
+   -  :ref:`Search results <search-results-label>`
    
    -  Holdings table in the record's detail page
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6060,7 +6064,7 @@ Display
    
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Circulation and Patrons 
          -  Table id: issues-table
@@ -6070,14 +6074,14 @@ Display
    
 -  OPAC 
 
-   -  :ref:`Search results<search-results-label>`, if :ref:`OpacItemLocation <OpacItemLocation-label>` 
+   -  :ref:`Search results <search-results-label>`, if :ref:`OpacItemLocation <OpacItemLocation-label>` 
       allows it
 
    -  Holdings table in the record's detail page
       
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -6106,7 +6110,7 @@ Uses
 
 -  This field is used to store the item's barcode
 
--  The barcode of an item can used in the :ref:`search<advanced-searching-label>` 
+-  The barcode of an item can used in the :ref:`search <advanced-searching-label>` 
 
 Effects on circulation 
 
@@ -6131,7 +6135,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6202,7 +6206,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6239,7 +6243,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6278,7 +6282,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6292,7 +6296,7 @@ Display
       
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -6332,7 +6336,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6344,7 +6348,7 @@ Display
       
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -6389,7 +6393,7 @@ Display
    
       .. Note::
         
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Circulation and Patrons 
          -  Table id: issues-table
@@ -6459,7 +6463,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          
@@ -6490,15 +6494,15 @@ Uses
 -  The item-level item type is used in various places in Koha.
   
    -  The item-level item type is generally used for the circulation rules 
-      unless the :ref:`item-level\_itypes<item-level_itypes-label>` system 
+      unless the :ref:`item-level\_itypes <item-level_itypes-label>` system 
       preference is set to use the record-level item type (this system 
       preference lets you choose between using the record-level or 
       item-level item type for the circulation rules, among other things)
 
-   -  The item-level item type is :ref:`indexed<koha-search-indexes-label>` and 
-      used in the :ref:`search<advanced-searching-label>` (see also the 
+   -  The item-level item type is :ref:`indexed <koha-search-indexes-label>` and 
+      used in the :ref:`search <advanced-searching-label>` (see also the 
       :ref:`AdvancedSearchTypes <AdvancedSearchTypes-label>` system preference) as well as the 
-      :ref:`facets<search-results-label>` 
+      :ref:`facets <search-results-label>` 
 
 Effects on circulation
 
@@ -6508,13 +6512,13 @@ Effects on circulation
    
 Values 
 
--  The values are managed in :ref:`item types<item-types-label>`
+-  The values are managed in :ref:`item types <item-types-label>`
 
 Display 
 
 -  Staff interface 
 
-   -  :ref:`Search results<search-results-label>`
+   -  :ref:`Search results <search-results-label>`
    
    -  The itemtypes will be part of the 
       :ref:`facets in the search results <search-results-label>`
@@ -6523,7 +6527,7 @@ Display
    
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column 
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6536,7 +6540,7 @@ Display
    
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Circulation and Patrons
          -  Table id: issues-table
@@ -6553,7 +6557,7 @@ Display
       
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst
@@ -6590,7 +6594,7 @@ Display
    
       .. Note::
      
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: Catalog
          -  Table id: holdings\_table and/or otherholdings\_table
@@ -6604,7 +6608,7 @@ Display
       
       .. Note::
          
-         Use :ref:`'Table settings'<column-settings-label>` if you want to hide 
+         Use :ref:`Table settings <column-settings-label>` if you want to hide 
          that column
          -  Module: OPAC
          -  Table id: holdingst

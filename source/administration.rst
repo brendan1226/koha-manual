@@ -42,7 +42,7 @@ have already been added to the system.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: libraries).
 
 Clicking on the library's name will bring you to a detailed view of the
@@ -440,7 +440,7 @@ but can be used in any way that works for your library.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: table_item_type).
 
 .. _adding-item-types-label:
@@ -1939,7 +1939,7 @@ roles, age groups, and patron types.
 .. Note:: 
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: patron_categories).
 
 .. Note::
@@ -2080,7 +2080,7 @@ To add a new patron category click 'New category' at the top of the page
 
 -  Can be guarantee: if the patrons of this category can have guarantors, choose
    yes. This will make the 'Patron guarantor' and 'Non-patron guarantor'
-   sections appear in the :ref:`patron form<add-a-new-patron-label>`.
+   sections appear in the :ref:`patron form <add-a-new-patron-label>`.
 
 -  Library limitations: if necessary, limit this patron category to only some
    libraries in your library system. Select 'All libraries' if any library
@@ -2989,7 +2989,7 @@ category (or any category) needs to pay in order to request the article.
 
 -  Click 'Add'
 
-The fee is charged to the patron :ref:`when the request is placed<placing-article-requests-label>`.
+The fee is charged to the patron :ref:`when the request is placed <placing-article-requests-label>`.
 
 When placing the request, either through the staff interface or the OPAC, a
 message appears to inform the staff member or the patron that the patron will
@@ -3206,8 +3206,8 @@ type' button at the top of the page
 -  Unique identifier: check this box if a value is given to a patron record, the
    same value cannot be given to a different record.
 
-   -  Unique attributes can be used as match points on the :ref:`patron
-      import tool <patron-import-label>`
+   -  Unique attributes can be used as match points on the
+      :ref:`patron import tool <patron-import-label>`
 
    .. Warning::
 
@@ -3257,13 +3257,13 @@ type' button at the top of the page
    value list.
 
    -  You will first need to
-      :ref:`add an authorized value list<add-new-authorized-value-category-label>`
+      :ref:`add an authorized value list <add-new-authorized-value-category-label>`
       for it to appear in this menu
 
    .. Warning::
 
       An authorized value list is not enforced during
-      :ref:`batch patron import<patron-import-label>`.
+      :ref:`batch patron import <patron-import-label>`.
 
 -  Library limitations: if you would like this attribute to only be used by
    specific branches you can choose those branches from this list. Choose 'All
@@ -3293,7 +3293,7 @@ type' button at the top of the page
 Click 'Save' to save your new attribute.
 
 Once added, your attribute will appear on the list of attributes and also
-on the :ref:`patron record add/edit form<add-a-new-patron-label>`
+on the :ref:`patron record add/edit form <add-a-new-patron-label>`
 
 |addattributes|
 
@@ -3694,18 +3694,18 @@ elsewhere in Koha.
    item in their file is declared lost. The amount depends on the 
    :ref:`item's 'replacement cost' field <adding-items-label>` or on 
    the :ref:`item type's default replacement cost <adding-item-types-label>`. 
-   It can also be added manually in the :ref:`manual invoices 
-   <creating-manual-invoices-label>` tab.
+   It can also be added manually in the
+   :ref:`manual invoices <creating-manual-invoices-label>` tab.
 
 -  MANUAL (Manual fee): this is the default manual fee installed with 
    Koha. This is not charged automatically by Koha, but can be added 
-   to a patron's account manually in the :ref:`manual invoices 
-   <creating-manual-invoices-label>` tab.
+   to a patron's account manually in the
+   :ref:`manual invoices <creating-manual-invoices-label>` tab.
 
 -  NEW\_CARD (New card fee): this is another default manual fee installed 
    with Koha. This will not be charged automatically by Koha, but can 
-   be added to a patron's account manually in the :ref:`manual invoices 
-   <creating-manual-invoices-label>` tab.
+   be added to a patron's account manually in the
+   :ref:`manual invoices <creating-manual-invoices-label>` tab.
 
 -  OVERDUE (Overdue fine): this is charged automatically to the patron's 
    account when they have overdue items. The amount for overdue fines are 
@@ -3732,8 +3732,8 @@ elsewhere in Koha.
    :ref:`item type <adding-item-types-label>` has a daily rental charge.
 
 -  RENT\_RENEW (Renewal of rental item): this is charged automatically 
-   to the patron's account upon renewal if the :ref:`item type 
-   <adding-item-types-label>` has a rental charge.
+   to the patron's account upon renewal if the
+   :ref:`item type <adding-item-types-label>` has a rental charge.
 
 -  RESERVE (Hold fee): this is charged automatically to the patron's 
    account upon placing a hold. The amount depends on the 'Hold fee' 
@@ -3901,8 +3901,8 @@ elsewhere in Koha. They can not be deleted.
    to give to your patrons.
 
 -  LOST\_FOUND (Lost item fee refund): this is used when a previously 
-   lost item is returned. If you refund the lost fees (see :ref:`Default 
-   lost item fee refund on return policy <item-fee-refund-on-return-label>`), 
+   lost item is returned. If you refund the lost fees (see
+   :ref:`Default lost item fee refund on return policy <item-fee-refund-on-return-label>`), 
    this credit will be applied to refund the fee.
 
 -  OVERPAYMENT (Over payment refund): this is automatically applied to a 
@@ -3913,12 +3913,12 @@ elsewhere in Koha. They can not be deleted.
    :ref:`fee payments <pay-and-writeoff-fines-label>`.
 
 -  PURCHASE (Purchase): this is used when a payment is made through 
-   the :ref:`point of sale module<point-of-sale-label>`.
+   the :ref:`point of sale module <point-of-sale-label>`.
 
 -  REFUND (A refund applied to a patrons fine): this is used when 
    :ref:`refunding the payment of a fine or charge <charging-fines/actions-label>`.
 
--  WRITEOFF (Writeoff): this is used when :ref:`writing off a fine or charge<pay-and-writeoff-fines-label>`.
+-  WRITEOFF (Writeoff): this is used when :ref:`writing off a fine or charge <pay-and-writeoff-fines-label>`.
 
 .. _add-credit-type-label:
 
@@ -4034,10 +4034,11 @@ In the 'Actions' columns, you can choose to edit your cash registers, make one
 of them default or remove the default status, and archive or restore an 
 archived register.
 
-The default status is only useful in libraries that have more than one register 
-per branch. The default register will be preselected when :ref:`entering a 
-payment <pay-and-writeoff-fines-label>`. If there is only one cash register per 
-branch, the branch's cash register will be selected when paying.
+The default status is only useful in libraries that have more than one register
+per branch. The default register will be preselected when
+:ref:`entering a payment <pay-and-writeoff-fines-label>`. If there is only one
+cash register per branch, the branch's cash register will be selected when
+paying.
 
 .. _addnewcashregister-label:
 
@@ -4385,8 +4386,8 @@ To add a new framework
    |startnewframework|
 
 -  Once your framework appears on the screen you can edit or delete each
-   field by following the instructions for :ref:`editing fields and
-   subfields <edit-framework-fields-and-subfields-label>`
+   field by following the instructions for
+   :ref:`editing fields and subfields <edit-framework-fields-and-subfields-label>`
 
 .. _edit-existing-frameworks-label:
 
@@ -4545,7 +4546,7 @@ constraints and Other options.
 
       .. Warning::
 
-         When :ref:`importing records<stage-marc-records-for-import-label>`, or
+         When :ref:`importing records <stage-marc-records-for-import-label>`, or
          editing existing records, subfields that are managed in tab 'ignore'
          will be deleted. If you still wish to keep the subfields, but hide
          them, use the 'Visibility' options below.
@@ -4654,8 +4655,7 @@ constraints and Other options.
 
          -  If you'd like to let file uploads via cataloging you can
             choose the upload.pl plugin and this will allow you to
-            :ref:`upload files to Koha to link to your
-            records <attaching-files-to-records-label>`.
+            :ref:`upload files to Koha to link to your records <attaching-files-to-records-label>`.
 
          -  In UNIMARC there are plugins for every 1xx fields that are
             coded fields. The plugin is a huge help for cataloger! There
@@ -4741,12 +4741,14 @@ Import framework
 
 An easy way to create a new framework is to import one created for your
 or another Koha installation. This framework would need to be exported
-from the other system :ref:`using the instructions
-above <export-framework-label>` to be available for import here.
+from the other system
+:ref:`using the instructions above <export-framework-label>`
+to be available for import here.
 
-To import a framework you first need to create :ref:`a new
-framework <add-new-framework-label>`. Once you have that framework, click
-'Actions' then 'Import' to the right of the new framework.
+To import a framework you first need to create
+:ref:`a new framework <add-new-framework-label>`.
+Once you have that framework, click 'Actions' then 'Import' to the right of the
+new framework.
 
 |frameworkactions|
 
@@ -4859,11 +4861,13 @@ Authority types
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Authority types are basically MARC frameworks for authority records and
-because of that they follow the same editing rules found in the :ref:`MARC
-bibliographic frameworks <marc-bibliographic-frameworks-label>` section of this manual.
-Koha comes with many of the necessary authority frameworks already
-installed. To learn how to add and edit authority types, simply review
-the :ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>` section of this manual.
+because of that they follow the same editing rules found in the
+:ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>`
+section of this manual. Koha comes with many of the necessary authority
+frameworks already installed. To learn how to add and edit authority types,
+simply review the
+:ref:`MARC bibliographic frameworks <marc-bibliographic-frameworks-label>`
+section of this manual.
 
 -  *Get there:* More > Administration > Catalog > Authority types
 
@@ -5147,8 +5151,8 @@ Record matching rules are used when importing MARC records into Koha.
    (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
    will have access to this section.
 
-The rules that you set up here will be referenced with you :ref:`Stage MARC
-records for import <stage-marc-records-for-import-label>`.
+The rules that you set up here will be referenced with you
+:ref:`Stage MARC records for import <stage-marc-records-for-import-label>`.
 
 It is important to understand the difference between 'Match points' and
 'Match checks' before adding new matching rules to Koha.
@@ -5941,8 +5945,8 @@ Item search fields
 
 -  *Get there:* More > Administration > Catalog > Item search fields
 
-This section allows you to add custom search fields to the :ref:`item
-search <item-searching-label>` option in the staff interface.
+This section allows you to add custom search fields to the
+:ref:`item search <item-searching-label>` option in the staff interface.
 
 .. Note::
 
@@ -6482,7 +6486,7 @@ calculate totals.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: currency).
 
 -  Currency: this is the code for the currency. For default currencies, the
@@ -6835,9 +6839,9 @@ Closing a budget
 
 Close a budget to move or roll over unreceived orders and if desired
 unspent funds from a previous budget to a new budget. Before closing
-your budget you might want to :ref:`duplicate the previous year's
-budget <duplicate-a-budget-label>` so that you have somewhere for the
-unreceived orders to roll to.
+your budget you might want to
+:ref:`duplicate the previous year's budget <duplicate-a-budget-label>`
+so that you have somewhere for the unreceived orders to roll to.
 
 .. Note::
 
@@ -7312,15 +7316,15 @@ acquisitions vendors.
 
 .. Note::
 
-   Before you begin you will need at least one :ref:`vendor set up in
-   acquisitions <add-a-vendor-label>`.
+   Before you begin you will need at least one
+   :ref:`vendor set up in acquisitions <add-a-vendor-label>`.
 
 To add account information click the 'New account' button.
 
 Enter your vendor's information in the form.
 
-See the :ref:`EDI questions for vendors<edi-accounts-for-vendors-label>` section 
-of the :ref:`acquisitions module chapter<acquisitions-label>` for a description 
+See the :ref:`EDI questions for vendors <edi-accounts-for-vendors-label>` section 
+of the :ref:`acquisitions module chapter <acquisitions-label>` for a description 
 of each field.
 
 Each vendor will have one account.
@@ -7350,8 +7354,8 @@ To add an EAN click the 'New EAN' button.
 
 In the form that appears enter the information provided by your vendor.
 
-See the :ref:`EDI questions for vendors<library-ean-buyer-identifier-label>` 
-section of the :ref:`acquisitions module chapter<acquisitions-label>` for a 
+See the :ref:`EDI questions for vendors <library-ean-buyer-identifier-label>` 
+section of the :ref:`acquisitions module chapter <acquisitions-label>` for a 
 description of each field.
 
 .. _additional-parameters-label:
@@ -8076,7 +8080,7 @@ page. It will not affect any other user.
 +-----------------------+----------------------------------------------------------------------------------------------------------+
 | Module                | Tables                                                                                                   |
 +=======================+==========================================================================================================+
-| Acquisitions          | - :ref:`Funds table on the main acquisition page<acquisitions-label>` (accounts)                         |
+| Acquisitions          | - :ref:`Funds table on the main acquisition page <acquisitions-label>` (accounts)                        |
 |                       | - :ref:`Basket summary <create-a-basket-label>` (orders)                                                 |
 |                       | - :ref:`Order search results <searching-orders-label>` (histsearcht)                                     |
 |                       | - :ref:`Late orders <claims-and-late-orders-label>` (late\_orders)                                       |
@@ -8419,7 +8423,7 @@ To add a new field, first choose which table you want to add it to.
 -  Order baskets (aqbasket): a field added to aqbasket will appear upon
    the :ref:`creation of a new order basket <create-a-basket-label>`
    or the modification of an existing order basket in the
-   :ref:`acquisitions module<acquisitions-label>`.
+   :ref:`acquisitions module <acquisitions-label>`.
 
    |addfieldsorderbasket|
 

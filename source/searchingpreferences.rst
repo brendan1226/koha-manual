@@ -67,7 +67,7 @@ Values:
 Description:
 
 -  Enabling this system preference makes a button appear in the staff interface
-   :ref:`search results page<search-results-label>` to browse the selected records.
+   :ref:`search results page <search-results-label>` to browse the selected records.
 
 .. _elasticsearchboostfieldmatch-label:
 
@@ -215,8 +215,8 @@ Values:
 Description:
 
 -  This system preference controls whether the staff interface keeps
-   :ref:`search history<search-history-label>` for logged in users.
-   :ref:`Search history<search-history-label>` will be accessible under the
+   :ref:`search history <search-history-label>` for logged in users.
+   :ref:`Search history <search-history-label>` will be accessible under the
    link to your account at the top right of the staff interface.
 
 |searchhistory|
@@ -808,12 +808,12 @@ Description:
    searches in the staff interface.
 
 -  Regardless of this setting, the other sort options are still available in
-   the :ref:`advanced search form<advanced-search-sort-label>` and the
-   :ref:`search results page<search-results-actions-labels>`.
+   the :ref:`advanced search form <advanced-search-sort-label>` and the
+   :ref:`search results page <search-results-actions-labels>`.
 
 See also:
 
--  :ref:`OPACdefaultSortField and OPACdefaultSortOrder<opacdefaultsortfield-and-opacdefaultsortorder-label>`
+-  :ref:`OPACdefaultSortField and OPACdefaultSortOrder <opacdefaultsortfield-and-opacdefaultsortorder-label>`
 
 .. _displayfacetcount-label:
 
@@ -833,7 +833,7 @@ Default: Don't show
 Description:
 
 -  This system preference lets you decide if you show how many times a
-   :ref:`facet<search-results-facets-label>` is used in your search results in
+   :ref:`facet <search-results-facets-label>` is used in your search results in
    the OPAC and the staff interface.
 
    |searchresults-facets|
@@ -870,7 +870,7 @@ Values:
 Description:
 
 -  This system preference controls the 'libraries' facet that displays on the
-   :ref:`search results page<search-results-facets-label>` in the staff
+   :ref:`search results page <search-results-facets-label>` in the staff
    interface and the OPAC. The value selected here will determine
    which libraries show in the facets when a search is run.
 
@@ -914,7 +914,7 @@ Description:
 
 -  This system preference allows you to control how many possible limits show
    under each heading (Author, Series, Topics, etc) in the
-   :ref:`facets<search-results-facets-label>` in the staff interface and OPAC.
+   :ref:`facets <search-results-facets-label>` in the staff interface and OPAC.
 
 .. _facetorder-label:
 
@@ -956,7 +956,7 @@ Default: 20
 Description:
 
 -  This system preference will let you set how many items are displayed for each
-   record in the :ref:`search results<search-results-label>` in the staff
+   record in the :ref:`search results <search-results-label>` in the staff
    interface.
 
 .. _maxrecordsforfacets-label:
@@ -996,7 +996,7 @@ Default: 20
 Description:
 
 -  Availability statuses may show incorrectly in
-   :ref:`search results<search-results-label>` if a record has more items than
+   :ref:`search results <search-results-label>` if a record has more items than
    the limit set.
 
 .. Note::
@@ -1017,7 +1017,7 @@ Default: 20
 Description: 
 
 -  This system preference allows you to choose the default number of results 
-   per page in :ref:`search results<search-results-label>` in the staff
+   per page in :ref:`search results <search-results-label>` in the staff
    interface.
 
 -  If you want users to be able to change that number, enable the 
@@ -1044,7 +1044,7 @@ Values:
 Description:
 
 -  If set to 'Show' this system preference will make a drop down menu appear in 
-   the :ref:`search results<search-results-label>` allowing the user to choose
+   the :ref:`search results <search-results-label>` allowing the user to choose
    how many results they want to see per page.
 
 -  Use :ref:`numSearchResults <numSearchResults-label>` to determine what is the default value.
@@ -1098,7 +1098,7 @@ Description:
 
 See also:
 
--  :ref:`defaultSortField and defaultSortOrder<defaultsortfield-and-defaultsortorder-label>`
+-  :ref:`defaultSortField and defaultSortOrder <defaultsortfield-and-defaultsortorder-label>`
 
 .. _opacnumsearchresults-label:
 
@@ -1286,7 +1286,7 @@ Values:
 Description:
 
 -  This system preference lets you decide which library is used when
-   :ref:`limiting by library<advanced-search-location-availability-label>`
+   :ref:`limiting by library <advanced-search-location-availability-label>`
 
 .. _searchwithisbnvariations-label:
 
@@ -1381,7 +1381,7 @@ Default: , (comma, space)
 Description:
 
 -  When using UNIMARC, the default separator for authors' last and first names
-   in the :ref:`facets<search-results-facets-label>` is a comma followed by a
+   in the :ref:`facets <search-results-facets-label>` is a comma followed by a
    space.
 
 .. _search-form-label:
@@ -1401,7 +1401,7 @@ Description:
 
 -  This system preference will allow you to decide which languages show in the
    drop down menu on the
-   :ref:`advanced search page<advanced-search-date-lang-limits-label>` in the
+   :ref:`advanced search page <advanced-search-date-lang-limits-label>` in the
    OPAC and the staff interface.
 
 -  If this preference is left blank, all languages will show. To
@@ -1468,7 +1468,7 @@ Values:
 Description:
 
 -  This system preference lets you decide if the 'More options' search options
-   (such as :ref:`date and language limits<advanced-search-date-lang-limits-label>`)
+   (such as :ref:`date and language limits <advanced-search-date-lang-limits-label>`)
    are displayed by default of if the user has to click 'More options' to access
    them.
 

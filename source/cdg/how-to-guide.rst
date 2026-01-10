@@ -290,8 +290,7 @@ An example might be setting up an email client, which requires working credentia
 Additional resources
 -------------------------------------------------------------------------------
 
-* Bhatti, J., et.al. 2021. `Docs for Developers: An Engineer's Field Guide to 
-  Technical Writing 1st ed. Edition <https://docsfordevelopers.com/>`_.
+* Bhatti, J., et.al. 2021. `Docs for Developers: An Engineer's Field Guide to Technical Writing 1st ed. Edition <https://docsfordevelopers.com/>`_.
 * `Diátaxis <https://diataxis.fr/>`_. 2017. A systematic framework for 
   technical documentation authoring.
 * Carey, M., et.al. 2014. `Developing Quality Technical Information: A Handbook for Writers and Editors <https://www.amazon.com/Developing-Quality-Technical-Information-Handbook/dp/0133118975/ref=sr_1_1?crid=ZJR527VZPRL6&keywords=developing+quality+technical+information&qid=1662901229&sprefix=developing+quality+t%2Caps%2C196&sr=8-1>`_.
@@ -299,5 +298,4 @@ Additional resources
 
 ----
 
-Explore other guides and templates from `The Good Docs Project 
-<https://www.thegooddocsproject.dev/>`_.
+Explore other guides and templates from `The Good Docs Project <https://www.thegooddocsproject.dev/>`_.

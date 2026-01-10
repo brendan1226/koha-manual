@@ -21,14 +21,14 @@ have completed all of the set up.
 First, set your :ref:`acquisitions system preferences <acquisitions-system-preferences-label>` 
 and :ref:`acquisitions administration <acquisitions-module-label>` to match 
 your library's workflow. Before setting your 
-:ref:`EDI accounts<edi-accounts-label>` and :ref:`library EANs<library-eans-label>`, 
+:ref:`EDI accounts <edi-accounts-label>` and :ref:`library EANs <library-eans-label>`, 
 you will need to have :ref:`entered your vendors <add-a-vendor-label>`.
 
 On the main acquisitions page you will see your library's funds listed.
 
 |acqfunds|
 
-Learn more in the :ref:`Budget/fund tracking<budget-fund-tracking-label>` 
+Learn more in the :ref:`budget/fund tracking <budget-fund-tracking-label>` 
 section.
 
 .. _vendors-label:
@@ -97,14 +97,14 @@ contacts and ordering information.
 
         -  Contact when ordering? check this box if you want to be able to 
            send your orders by email directly to this person (see the 
-           :ref:`editing baskets section below<edit-basket-label>`)
+           :ref:`editing baskets section below <edit-basket-label>`)
 
         -  Contact about late orders? check this box if you want to be able to 
-           send your :ref:`acquisitions claims<claims-and-late-orders-label>` 
+           send your :ref:`acquisitions claims <claims-and-late-orders-label>` 
            by email directly to this person
 
         -  Contact about late issues? check this box if you want to be able to 
-           send your :ref:`serials claims<claim-late-serials-label>` by email 
+           send your :ref:`serials claims <claim-late-serials-label>` by email 
            directly to this person
 
    -  You can add more than one contact per vendor by clicking on the 
@@ -186,7 +186,7 @@ contacts and ordering information.
       .. Note::
         
          You can enter item specific discounts when 
-         :ref:`placing an order<accounting-details-orders-label>`
+         :ref:`placing an order <accounting-details-orders-label>`
 
       .. Note::
 
@@ -200,7 +200,7 @@ contacts and ordering information.
    -  If you know how long it usually takes orders to arrive from
       this vendor you can enter a delivery time. This will allow Koha to
       estimate when orders will arrive at your library on the 
-      :ref:`late orders report<claims-and-late-orders-label>`.
+      :ref:`late orders report <claims-and-late-orders-label>`.
 
    -  Notes are for internal use
 
@@ -237,10 +237,10 @@ In the results, you can see all the currently open baskets. You can click on
 
 There are action buttons under each vendor:
 
--  'New' can be used to :ref:`create a new basket<create-a-basket-label>`, or 
-   :ref:`add a new contract<add-a-contract-label>` to that vendor.
+-  'New' can be used to :ref:`create a new basket <create-a-basket-label>`, or 
+   :ref:`add a new contract <add-a-contract-label>` to that vendor.
    
--  'Edit vendor' is used to :ref:`edit the vendor information<edit-vendor-label>`.
+-  'Edit vendor' is used to :ref:`edit the vendor information <edit-vendor-label>`.
 
 -  'Receive shipments' will appear when a vendor has baskets with orders.
 
@@ -252,7 +252,7 @@ Viewing a vendor
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 To view a vendor's information page, 
-:ref:`search for the vendor<vendor-search-label>` from the acquisitions home 
+:ref:`search for the vendor <vendor-search-label>` from the acquisitions home 
 page. 
 
 |vendorsearch|
@@ -273,7 +273,7 @@ Editing vendor information
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in order
    to edit existing vendors.
 
-To make changes to a vendor :ref:`search for the vendor<vendor-search-label>` 
+To make changes to a vendor :ref:`search for the vendor <vendor-search-label>` 
 from the acquisitions home page. 
 
 Click the 'Edit vendor' button on the results page 
@@ -307,12 +307,12 @@ Adding a contract
    order to add contracts to vendors.
 
 You can add a contract to a vendor by 
-:ref:`searching for the vendor<vendor-search-label>`, clicking the 'New' button 
+:ref:`searching for the vendor <vendor-search-label>`, clicking the 'New' button
 and choosing the 'Contract' option.
 
 |newcontractfromvendorresults|
 
-Alternatively, you can :ref:`access the vendor page<view-vendor-label>` and 
+Alternatively, you can :ref:`access the vendor page <view-vendor-label>` and
 click 'New' and choose 'Contract' from there.
 
 |newcontractfromvendorpage|
@@ -328,11 +328,11 @@ contract
    be before today's date.
 
 Once the contract is saved it will appear on the 
-:ref:`vendor page<view-vendor-label>`.
+:ref:`vendor page <view-vendor-label>`.
 
 |vendorpage|
 
-It will also be an option when :ref:`creating a basket<create-a-basket-label>`.
+It will also be an option when :ref:`creating a basket <create-a-basket-label>`.
 
 |addbasket|
 
@@ -444,7 +444,7 @@ Acquisitions module home page.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: suggestions).
 
 Your suggestions will be sorted into several tabs: Pending, Accepted, Checked, 
@@ -504,7 +504,7 @@ Approving or rejecting purchase suggestions
 When changing the status of a purchase suggestion (pending, accepted, rejected, 
 checked, or ordered), the suggestion will be moved to the matching tab. The 
 status will also be updated on the 
-:ref:`patron's account in the OPAC<your-purchase-suggestions-label>` and an 
+:ref:`patron's account in the OPAC <your-purchase-suggestions-label>` and an 
 :ref:`email notice <notices-and-slips-label>` will be sent to the patron
 using the template that matches the status you have chosen.
 
@@ -557,7 +557,7 @@ made the suggestion. The notices can be edited in the
    .. Note::
      
       The 'Ordered' status will automatically be set when 
-      :ref:`ordering from a suggestion<order-from-purchase-suggestion-label>` 
+      :ref:`ordering from a suggestion <order-from-purchase-suggestion-label>` 
       and the corresponding notice will also be sent at that time.
       
       Change to this status manually only if you don't use the acquisitions 
@@ -624,7 +624,7 @@ choose to accept or reject the suggestion on an individual basis.
    the patron.
 
    -  This information will be used to create a bibliographic record should you 
-      :ref:`order this title from the suggestion<order-from-purchase-suggestion-label>`.
+      :ref:`order this title from the suggestion <order-from-purchase-suggestion-label>`.
 
 -  In the 'Suggestion management' section, you can edit the status, add a 
    reason for accepting or rejecting the suggestion, or adjust the dates if 
@@ -636,7 +636,7 @@ choose to accept or reject the suggestion on an individual basis.
 -  The 'Notify manager' checkbox can be used to send a notice to the staff 
    member who previously managed the suggestion to inform them the suggestion 
    was modified. The notice sent is 
-   :ref:`NOTIFY\_MANAGER notice<existing-notices-and-slips-label>`.
+   :ref:`NOTIFY\_MANAGER notice <existing-notices-and-slips-label>`.
 
 -  In the 'Acquisitions information' section, you can edit the fund, price, 
    currency, etc.
@@ -645,10 +645,10 @@ choose to accept or reject the suggestion on an individual basis.
       the fund owner to inform them that there is a suggestion ready for them 
       to manage. 
 
-      -  The :ref:`notice\_unprocessed\_suggestions.pl cronjob<cron-email-suggestions-to-process-label>` 
+      -  The :ref:`notice\_unprocessed\_suggestions.pl cronjob <cron-email-suggestions-to-process-label>` 
          is necessary to generate these notices.
 
-      -  The notice used is :ref:`TO\_PROCESS<existing-notices-and-slips-label>`, 
+      -  The notice used is :ref:`TO\_PROCESS <existing-notices-and-slips-label>`, 
          it can be edited in the
          :ref:`Notices and slips tool <notices-and-slips-label>`.
 
@@ -684,7 +684,7 @@ information when they are viewed.
 .. Note::
   
    Archived suggestions will disappear from the
-   :ref:`'Your purchase suggestions' section of the patron's file on the OPAC<your-purchase-suggestions-label>`.
+   :ref:`'Your purchase suggestions' section of the patron's file on the OPAC <your-purchase-suggestions-label>`.
 
 .. _deleting-suggestions-label:
 
@@ -718,7 +718,7 @@ button from there.
 |suggestiondetails|
 
 Old purchase suggestions can be automatically deleted using the 
-:ref:`purge\_suggestions.pl cronjob<cron-clean-up-old-suggestions-label>`.
+:ref:`purge\_suggestions.pl cronjob <cron-clean-up-old-suggestions-label>`.
 
 .. _placing-orders-label:
 
@@ -727,12 +727,12 @@ Placing orders
 
 To place an order you must first 
 :ref:`search for the vendor or bookseller <vendor-search-label>` and 
-:ref:`create a basket<create-a-basket-label>`.
+:ref:`create a basket <create-a-basket-label>`.
 
 .. Warning::
 
    If you are planning on using EDIFACT to submit your order you will
-   need to first set up your library's :ref:`EDI accounts<edi-accounts-label>`
+   need to first set up your library's :ref:`EDI accounts <edi-accounts-label>`
    and :ref:`EANs <library-eans-label>`.
 
 .. _create-a-basket-label:
@@ -753,7 +753,7 @@ Creating a basket
    order record from your vendor before starting the process in Koha.
 
 To create a basket you must first 
-:ref:`search for the vendor<vendor-search-label>` you're ordering from. From 
+:ref:`search for the vendor <vendor-search-label>` you're ordering from. From 
 the vendor search results, click the 'New' button and choose 'Basket'.
 
 |newbasketfromvendorresults|
@@ -852,7 +852,7 @@ for the record in your system.
       listed under 'Catalog details.'
 
 -  Fill out the rest of the order form, including 
-   :ref:`patron notifications<order-patron-notifications-label>`, 
+   :ref:`patron notifications <order-patron-notifications-label>`, 
    :ref:`items <add-item-orders-label>`, and 
    :ref:`accounting details <accounting-details-orders-label>`.
 
@@ -1177,7 +1177,7 @@ Accounting information.
 
       If the item is created upon ordering, you will not be able to edit the 
       quantity manually, you must 
-      :ref:`add items to the order<add-item-orders-label>` by clicking 'Add 
+      :ref:`add items to the order <add-item-orders-label>` by clicking 'Add 
       item' below the item form to add as many items as you're ordering.
 
 -  Fund: choose the fund that will be used to buy this title.
@@ -1248,9 +1248,8 @@ Accounting information.
    :ref:`vendor information <vendors-label>`. This date is used when managing
    :ref:`late orders <claims-and-late-orders-label>`
 
--  If you added statistical categories when :ref:`creating the
-   fund <add-a-fund-label>`, those values will appear in the two
-   statistics fields.
+-  If you added statistical categories when :ref:`creating the fund <add-a-fund-label>`,
+   those values will appear in the two statistics fields.
 
 -  If you have :ref:`additional fields for order lines <additional-fields-label>`,
    they will appear here.
@@ -1276,7 +1275,7 @@ the OPAC, if the :ref:`OPACAcquisitionDetails <OPACAcquisitionDetails-label>` sy
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: acquisitiondetails-table).
 
 .. _edit-basket-label:
@@ -1299,7 +1298,7 @@ summary.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: orders).
 
 From the basket, you can edit or remove the items that you have added.
@@ -1337,7 +1336,7 @@ at the top of the basket header.
 
 |basketbuttons|
 
-  -  Add to basket: :ref:`add orders to the basket<add-to-basket-label>`
+  -  Add to basket: :ref:`add orders to the basket <add-to-basket-label>`
   
   -  Edit basket: edit the basket information, such as the name or the billing
      place.
@@ -1356,9 +1355,9 @@ at the top of the basket header.
         ones which can't be deleted because they have remaining items, orders
         or subscriptions attached).
 
-  -  Close basket: :ref:`closing the basket<ordering-closing-basket-label>` will 
-     enable you to :ref:`add it to a basket group<create-a-basket-group-label>` 
-     (this is optional) and :ref:`receive its items<receiving-orders-label>`.
+  -  Close basket: :ref:`closing the basket <ordering-closing-basket-label>` will 
+     enable you to :ref:`add it to a basket group <create-a-basket-group-label>` 
+     (this is optional) and :ref:`receive its items <receiving-orders-label>`.
 
   -  Export as CSV: this will create a CSV file with all your orders from this 
      basket. You can add several CSV profiles options by going to the 
@@ -1530,7 +1529,7 @@ the title or vendor name.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: histsearcht).
 
 Clicking the plus sign to the right of the vendor search box will expand
@@ -1552,7 +1551,7 @@ Receiving orders
 
 .. Warning::
 
-   You must :ref:`close the basket<ordering-closing-basket-label>` to be able 
+   You must :ref:`close the basket <ordering-closing-basket-label>` to be able 
    to receive items when they arrive. Only items in closed baskets will show 
    as ready to receive.
 
@@ -1720,8 +1719,8 @@ Transferring orders
 
 If the item is no longer available from this vendor you can transfer the
 order to another vendor's basket by clicking the 'Transfer' link to the
-right of the title on the :ref:`basket page<edit-basket-label>` or the 
-:ref:`receiving page<receiving-orders-label>`. This will pop up a vendor search 
+right of the title on the :ref:`basket page <edit-basket-label>` or the 
+:ref:`receiving page <receiving-orders-label>`. This will pop up a vendor search 
 box.
 
 |transfersearch|
@@ -1747,15 +1746,15 @@ basket.
 .. Note::
 
    Whilst it is possible to re-open your basket (unless it is part of a 
-   :ref:`basket group<create-a-basket-group-label>`, in which case the basket 
+   :ref:`basket group <create-a-basket-group-label>`, in which case the basket 
    cannot be reopened), transfer one or more orders and re-close the basket, 
    this is not recommended. This procedure will update the 'basket closed' date, 
    which in turn will cause your 
-   :ref:`'late order' calculations<claims-and-late-orders-label>` to be 
+   :ref:`'late order' calculations <claims-and-late-orders-label>` to be 
    incorrect.
    
    It is preferable to transfer an order from the 
-   :ref:`receiving page<receiving-orders-label>`.
+   :ref:`receiving page <receiving-orders-label>`.
 
 .. _cancelling-an-order-label:
 
@@ -1771,8 +1770,8 @@ Canceling orders
 
 If the item cannot be found anywhere you can cancel the order by clicking 
 'Cancel order' or 'Cancel order and delete catalog record' to the far right on 
-the :ref:`basket page<edit-basket-label>` or the 
-:ref:`receiving page<receiving-orders-label>`.
+the :ref:`basket page <edit-basket-label>` or the 
+:ref:`receiving page <receiving-orders-label>`.
 
 |finalbasket|
 
@@ -1799,13 +1798,13 @@ You will also see that the item is canceled if you view the basket.
 
    In prior versions, it is not possible to cancel orders when the basket is
    closed. Whilst it is possible to re-open your basket (unless it is part of a
-   :ref:`basket group<create-a-basket-group-label>`, in which case the basket 
+   :ref:`basket group <create-a-basket-group-label>`, in which case the basket 
    cannot be reopened), cancel one or more orders and re-close the basket, this 
    is not recommended. This procedure will update the 'basket closed' date, 
    which in turn will cause your 
-   :ref:`'late order' calculations<claims-and-late-orders-label>` to be 
+   :ref:`'late order' calculations <claims-and-late-orders-label>` to be 
    incorrect. In those cases, it is preferable to cancel an order from the
-   :ref:`receiving page<receiving-orders-label>`.
+   :ref:`receiving page <receiving-orders-label>`.
 
 .. _invoices-label:
 
@@ -1835,7 +1834,7 @@ Invoices
    -  the :ref:`delete\_invoices permission <permission-delete-invoices-label>`
       to delete invoices.
 
-When :ref:`orders are received<receiving-orders-label>` invoices are generated. 
+When :ref:`orders are received <receiving-orders-label>` invoices are generated. 
 Invoices can be searched by clicking on 'Invoices' in the left of the 
 Acquisitions page.
 
@@ -1846,7 +1845,7 @@ After a search, the results will appear to the right of the search options.
 |invoices|
 
 At the bottom of the table, there is a button to 
-:ref:`merge selected invoices<merging-invoices-label>` and a button to close 
+:ref:`merge selected invoices <merging-invoices-label>` and a button to close 
 selected invoices.
 
 The 'Actions' button on the right allows various actions on a single invoice:
@@ -1863,18 +1862,18 @@ The detailed invoice page presents all the information about the invoice.
 |invoice|
 
 -  Invoice number: the invoice number entered upon 
-   :ref:`receiving<receiving-orders-label>` is editable here
+   :ref:`receiving <receiving-orders-label>` is editable here
 
--  Shipment date: date entered upon :ref:`receiving<receiving-orders-label>` is 
+-  Shipment date: date entered upon :ref:`receiving <receiving-orders-label>` is 
    editable here
 
 -  Billing date: enter the billing date of the invoice
 
 -  Shipping cost: the shipping cost entered upon 
-   :ref:`receiving<receiving-orders-label>` is editable here
+   :ref:`receiving <receiving-orders-label>` is editable here
 
 -  Shipping fund: the fund from which to subtract the shipping cost chosen 
-   upon :ref:`receiving<receiving-orders-label>` is editable here 
+   upon :ref:`receiving <receiving-orders-label>` is editable here 
 
 -  Status: the status of the invoice, either open or closed; if closed, the 
    closing date will also appear
@@ -1902,7 +1901,7 @@ or adding a credit to the invoice, for example.
    .. Note::
 
       The reasons are populated by the ADJ\_REASON 
-      :ref:`authorized values category<authorized-values-label>`.
+      :ref:`authorized values category <authorized-values-label>`.
 
 -  Note: enter a note, if needed
 
@@ -2002,14 +2001,14 @@ side. These filters will be applied only closed baskets.
    .. Note::
      
       The order date is the date the 
-      :ref:`basket was closed<ordering-closing-basket-label>`.
+      :ref:`basket was closed <ordering-closing-basket-label>`.
 
 -  Estimated delivery date from ... to ...: this filter limits the results to 
    orders estimated to be delivered between two dates. The estimated delivery 
    date is either the date entered in the 'Estimated delivery date' field in the
    :ref:`accounting details section of the order <accounting-details-orders-label>`,
    or it is calculated as order date (date the basket was closed) +
-   delivery time entered when :ref:`creating the vendor<add-a-vendor-label>`.
+   delivery time entered when :ref:`creating the vendor <add-a-vendor-label>`.
 
    .. Note::
 
@@ -2029,13 +2028,13 @@ late you will be presented with a list of these items.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: late_orders).
 
 There are several options for claiming late orders.
 
 -  If you have entered in an email address for a 
-   :ref:`contact at the vendor's<add-a-vendor-label>` in your system you can 
+   :ref:`contact at the vendor's <add-a-vendor-label>` in your system you can 
    send them claim emails when an order is late.
 
    -  Choose the notice to be sent in the 'Claim using notice' drop down menu
@@ -2045,11 +2044,11 @@ There are several options for claiming late orders.
       .. Note::
         
          The default notice is 
-         :ref:`'Acquisition claim' (code ACQCLAIM)<existing-notices-and-slips-label>`. 
+         :ref:`'Acquisition claim' (code ACQCLAIM) <existing-notices-and-slips-label>`. 
          It can be modified in the
          :ref:`Notices and slips tool <notices-and-slips-label>`.
          
-         You can :ref:`add different notices<adding-notices-and-slips-label>`. 
+         You can :ref:`add different notices <adding-notices-and-slips-label>`. 
          When creating a new notice, choose 'Claim acquisition'.
   
     
@@ -2090,7 +2089,7 @@ system preference.
 .. Note::
 
    You can customize the columns of this table in the 
-   :ref:`'Table settings'<column-settings-label>` section of the 
+   :ref:`Table settings <column-settings-label>` section of the 
    Administration module (table id: accounts).
    
 -  Use the 'Expand all' link to see all your funds and sub-funds.
@@ -2154,7 +2153,7 @@ Setting up EDI in Koha
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In order to use EDIFACT in Koha, the 
-   :ref:`EDIFACT system preference<edifact-syspref-label>` must be enabled.
+   :ref:`EDIFACT system preference <edifact-syspref-label>` must be enabled.
    
 Before you begin ordering using EDI you will need to take the following steps:
 
@@ -2185,13 +2184,13 @@ Before you begin ordering using EDI you will need to take the following steps:
 
    -  Fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference with 
       values for order files (see the 
-      :ref:`MARC order fields<marc-order-fields-edi-label>` section below) if your vendor will be 
+      :ref:`MARC order fields <marc-order-fields-edi-label>` section below) if your vendor will be 
       sending you files of MARC records for you to import manually.  If the vendor will be sending
       automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.
 
--  Enter your :ref:`EDI Accounts<edi-accounts-label>`
+-  Enter your :ref:`EDI Accounts <edi-accounts-label>`
 
--  Enter your :ref:`Library EANs<library-eans-label>`
+-  Enter your :ref:`Library EANs <library-eans-label>`
 
 -  Turn on the :ref:`EDI cron <cron-edi-message-processing-label>` so that EDI files can be processed.
 
@@ -2209,7 +2208,7 @@ EDI accounts
 *******************************************************************************
 
 EDI accounts: This is the basic connection information for your
-vendor. It will be used to fill in the :ref:`EDI accounts<edi-accounts-label>`
+vendor. It will be used to fill in the :ref:`EDI accounts <edi-accounts-label>`
 section.
 
 -  Vendor: The name of the vendor
@@ -2341,7 +2340,7 @@ The first step in ordering using EDI happens on the book vendor's
 website. Each seller will use different language, but you will need to
 place your order on their site. Some language that you might see included "basket", "order", "cart",
 and/or "MARC order". The vendor will then either send you a file of MARC records to import into Koha OR
-the vendor will send a QUOTE file if you have this enabled in your :ref:`EDI accounts<edi-accounts-label>` settings.
+the vendor will send a QUOTE file if you have this enabled in your :ref:`EDI accounts <edi-accounts-label>` settings.
 
 .. _working-with-a-marc-file-label:
 
@@ -2352,8 +2351,8 @@ Once you have this MARC file downloaded to your
 computer you will want to log in to Koha and continue the process there.
 
 In Acquisitions :ref:`create a basket <create-a-basket-label>` for the vendor
-you ordered from. Add your file to the basket by :ref:`ordering from a new
-file <order-from-a-new-file-label>`.
+you ordered from. Add your file to the basket by
+:ref:`ordering from a new file <order-from-a-new-file-label>`.
 
 From the confirmation screen you will see all of the data in the MARC
 file related to your order. If you are not seeing fields such as fund
@@ -2365,7 +2364,8 @@ Once you have added all of the items to the basket you can click the
 
 .. Note::
   
-  The 'Create EDIFACT order' button only displays is you have enabled the :ref:`EDIFACT system preference<edifact-syspref-label>`.
+   The 'Create EDIFACT order' button only displays is you have enabled the
+   :ref:`EDIFACT system preference <edifact-syspref-label>`.
 
 You will be asked if you wish to create the EDI order and close the basket.
 

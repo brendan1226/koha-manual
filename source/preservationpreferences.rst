@@ -56,7 +56,7 @@ Description:
 
 -  If left empty, the item's 'Not for loan' status will not be updated when it moves to a preservation train.
 
--  This system preference corresponds to the :ref:`Preservation module setting<preservation-general-settings>`
+-  This system preference corresponds to the :ref:`Preservation module setting <preservation-general-settings>`
    'Default status for item added to train'. Updating one will update the other. 
 
 
@@ -77,5 +77,5 @@ Description:
 
 -  If left empty, the item's 'Not for loan' status will not be updated when it is added to the preservation waiting list.
 
--  This system preference corresponds to the :ref:`Preservation module setting<preservation-general-settings>`
+-  This system preference corresponds to the :ref:`Preservation module setting <preservation-general-settings>`
    'Status for item added to waiting list'. Updating one will update the other. 

@@ -92,7 +92,7 @@ Description:
 -  In the :ref:`batch item modification tool <batch-item-modification-label>`
    this will prevent the display of more than the items you entered in this
    preference, but you will be able to modify more than the number you
-   enter here (see :ref:`MaxItemsToProcessForBatchMod<maxitemsforbatchmod-label>`).
+   enter here (see :ref:`MaxItemsToProcessForBatchMod <maxitemsforbatchmod-label>`).
 
 .. Note::
 

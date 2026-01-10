@@ -12,7 +12,7 @@ of journals, newspapers and other items that come on a regular schedule.
 
 As with all modules, make sure you go through the related
 :ref:`implementation checklist <serials-configuration-label>` and 
-:ref:`system preferences<serials-system-preferences-label>` before using the 
+:ref:`system preferences <serials-system-preferences-label>` before using the 
 serials module.
 
 -  *Get there:* More > Serials
@@ -62,7 +62,7 @@ To add a new frequency, click on the 'New frequency' button.
    is published.
 
 -  Display order: this is the display order in the drop-down menu when
-   :ref:`creating a new subscription<add-a-subscription-label>` (you may want
+   :ref:`creating a new subscription <add-a-subscription-label>` (you may want
    to put the most used frequencies at the top and the less frequent at the
    bottom; the top-most position is 0). Several frequencies can have the same
    display order value. If this is the case, they will appear in the order they
@@ -146,12 +146,12 @@ To add new new pattern click the 'New numbering pattern' button.
 |newnumpattern|
 
 -  Name: this is the name that will appear in the drop-down menu
-   when :ref:`creating a new serial subscription<add-a-subscription-label>`;
+   when :ref:`creating a new serial subscription <add-a-subscription-label>`;
    make sure it is descriptive.
 
 -  Description: this is to further describe the numbering pattern; this does
    not appear when creating a new subscription, it only displays in the
-   :ref:`numbering patterns table (see above)<manage-serial-numbering-patterns-label>`.
+   :ref:`numbering patterns table (see above) <manage-serial-numbering-patterns-label>`.
 
 -  Numbering formula: this is what is used to create the number for each issue.
    You can use placeholders for up to three variables {X}, {Y}, and {Z} (which
@@ -205,7 +205,7 @@ To add new new pattern click the 'New numbering pattern' button.
       -  {X} {Y}
 
 -  Display order: this is the display order in the drop-down menu when
-   :ref:`creating a new subscription<add-a-subscription-label>` (you may want
+   :ref:`creating a new subscription <add-a-subscription-label>` (you may want
    to put the most used frequencies at the top and the less frequent at the
    bottom; the top-most position is 0). Several frequencies can have the same
    display order value. If this is the case, they will appear in the order they
@@ -576,7 +576,7 @@ pattern information.
    predefined options all of which are visible alongside your own custom
    frequencies in ':ref:`manage frequencies <manage-serial-frequencies-label>`'.
    If the frequency you are looking for is not there, you can
-   :ref:`add a custom frequency<adding-serial-frequency-label>`.
+   :ref:`add a custom frequency <adding-serial-frequency-label>`.
 
 -  Subscription length: enter the number of issues, weeks, or months in the
    subscription. This is also used for setting up renewal alerts.
@@ -594,7 +594,7 @@ pattern information.
    -  If the numbering pattern you need has not been created yet, you can 
       create a new one by clicking on 'Show advanced pattern' and then 'Modify 
       pattern'. This is be the same as 
-      :ref:`adding a numbering pattern<adding-serial-numbering-pattern-label>`
+      :ref:`adding a numbering pattern <adding-serial-numbering-pattern-label>`
       (see section above).
 
       |advancedpattern|
@@ -807,7 +807,7 @@ mark the previously expected issue as ‘Late’ automatically.
 
 Check the box in the Edit column for one or more previous issues and
 then click the Edit serials button. This will bring you to the same screen as 
-when you are :ref:`receiving issues<receive-issues-label>`. From there, you can 
+when you are :ref:`receiving issues <receive-issues-label>`. From there, you can 
 edit the numbering, dates, status, and add notes.
 
 .. _create-a-routing-list-label:
@@ -892,7 +892,7 @@ will see an extra 'Acquisition details' tab in your subscription details.
 .. Note::
 
     You can customize the columns of this table in the 
-    :ref:`'Table settings'<column-settings-label>` section of the 
+    :ref:`Table settings <column-settings-label>` section of the 
     Administration module (table id: orders).
 
 .. _subscriptions-in-opac-label:
@@ -962,7 +962,7 @@ page
 
 If you don't have a claim notice defined yet you will see a warning
 message that you need to first define a notice in the 
-:ref:`Notices and slips tool<notices-and-slips-label>`.
+:ref:`Notices and slips tool <notices-and-slips-label>`.
 
 |noclaimnotice|
 
@@ -1065,7 +1065,7 @@ If your serial subscription has been closed, you can't renew a subscription.
 
 If your :ref:`RenewSerialAddsSuggestion <RenewSerialAddsSuggestion-label>` system preference is enabled, renewing 
 a subscription will create a purchase suggestion in the 
-:ref:`acquisitions module<acquisitions-label>` so that your acquisitions staff 
+:ref:`acquisitions module <acquisitions-label>` so that your acquisitions staff 
 can manage it.
 
 .. _searching-serials-label:
@@ -1089,7 +1089,7 @@ serials.
 
 .. Note::
    
-   If you have :ref:`additional fields<additional-fields-label>` that are
+   If you have :ref:`additional fields <additional-fields-label>` that are
    searchable, they will appear in this advanced search form.
 
 From your results you can filter by using the search boxes at the bottom

@@ -123,7 +123,7 @@ Asks: Google OAuth2 Client ID: \_\_\_
 Description:
 
 -  Enter the client ID provided when setting up the Google API (see 
-   :ref:`Google OpenID Connect<google-openid-connect-label>` above)
+   :ref:`Google OpenID Connect <google-openid-connect-label>` above)
    
 -  You will also need to enter the client secret in :ref:`GoogleOAuth2ClientSecret <GoogleOAuth2ClientSecret-label>` 
    and enable :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` to use Google Open ID in the OPAC.
@@ -138,7 +138,7 @@ Asks: Google OAuth2 Client Secret: \_\_\_
 Description:
 
 -  Enter the client ID provided when setting up the Google API (see 
-   :ref:`Google OpenID Connect<google-openid-connect-label>` above)
+   :ref:`Google OpenID Connect <google-openid-connect-label>` above)
    
 -  You will also need to enter the client secret in :ref:`GoogleOAuth2ClientID <GoogleOAuth2ClientID-label>` 
    and enable :ref:`GoogleOpenIDConnect <GoogleOpenIDConnect-label>` to use Google Open ID in the OPAC.
@@ -214,7 +214,7 @@ Description:
    are enabled, this system preference determines the default home library for
    those patrons created automatically.
 
--  Enter a branchcode. Branchcodes can be found in the :ref:`libraries<libraries-label>` 
+-  Enter a branchcode. Branchcodes can be found in the :ref:`libraries <libraries-label>` 
    section of the administration module.
    
 -  Make sure to fill out :ref:`GoogleOpenIDConnectDefaultCategory <GoogleOpenIDConnectDefaultCategory-label>` also.
@@ -947,10 +947,9 @@ Share anonymous usage statistics
 As an open source project Koha is used all over the world. These
 system preferences will help us keep more accurate statistics on where Koha is
 being used. If you choose to share your information, it will be
-published on the `Hea Koha community
-website <https://hea.koha-community.org/>`__. You will need to enable the
-:ref:`share usage stats <cron-share-usage-stats-label>` cronjob to send this information at regular
-intervals to the community.
+published on the `Hea Koha community website <https://hea.koha-community.org/>`__.
+You will need to enable the :ref:`share usage stats <cron-share-usage-stats-label>`
+cronjob to send this information at regular intervals to the community.
 
 .. _usagestats-label:
 
@@ -1005,7 +1004,7 @@ Default: blank
 Description:
 
 -  The information in this system preference is populated by the geolocation 
-   information on the :ref:`usage statistics administration page<share-your-usage-statistics-label>`.
+   information on the :ref:`usage statistics administration page <share-your-usage-statistics-label>`.
 
 .. Warning::
 

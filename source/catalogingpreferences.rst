@@ -189,8 +189,9 @@ Description:
 ISBD
 ^^^^^^^^^^^^^^^^^^^^
 
-Default: See `ISBD view configuration
-<https://wiki.koha-community.org/wiki/ISBD_view_configuration>` on the wiki.
+Default: See
+`ISBD view configuration <https://wiki.koha-community.org/wiki/ISBD_view_configuration>`
+on the wiki.
 
 Asks: Use the following as the ISBD template:
 
@@ -1016,10 +1017,10 @@ Description:
    cataloging, analytic entries may be made for chapters in books or
    special issues of articles in periodicals. In archival cataloging,
    analytic entries may be made for series or items within a collection.
-   This feature in Koha allows for an :ref:`easy way of linking analytic
-   entries to the host records<easy-analytics-label>`, and this system
-   preference adds several new menu options to the staff cataloging detail
-   pages to allow that to happen.
+   This feature in Koha allows for an
+   :ref:`easy way of linking analytic entries to the host records <easy-analytics-label>`,
+   and this system preference adds several new menu options to the staff
+   cataloging detail pages to allow that to happen.
 -  Choosing 'Don't show' will result in the linked item record from the host
    record not displaying as the analytic's item in the catalog details display.
 -  Choosing 'Show' will result in the linked item record from the host 
@@ -1152,8 +1153,9 @@ Description:
    field in the framework. Set the plugin for 952$p (if using MARC21 or
    equivalent field mapped to items.barcode in your local MARC format)
    for your frameworks to barcode\_manual.pl instead of barcode.pl.
-   Learn more about editing frameworks under the :ref:`MARC Bibliographic
-   Frameworks <marc-bibliographic-frameworks-label>` section of this manual.
+   Learn more about editing frameworks under the
+   :ref:`MARC Bibliographic Frameworks <marc-bibliographic-frameworks-label>`
+   section of this manual.
 
 .. _autocontrolnumber-label:
 
@@ -1229,8 +1231,7 @@ Description:
 
 -  This system preference will allow you to set the country code for your MARC21
    008 field by default. If this is left empty it will default to
-   United States (xxu). See the `MARC Code List for
-   Countries <https://www.loc.gov/marc/countries/countries_code.html>`__
+   United States (xxu). See the `MARC Code List for Countries <https://www.loc.gov/marc/countries/countries_code.html>`__
    for additional values for this preference.
 
     **Note**
@@ -1252,8 +1253,7 @@ Description:
 
 -  This system preference will allow you to set the language for your MARC21
    008 field by default. If this is left empty it will default to
-   English (eng). See the `MARC Code List for
-   Languages <https://www.loc.gov/marc/languages/language_code.html>`__
+   English (eng). See the `MARC Code List for Languages <https://www.loc.gov/marc/languages/language_code.html>`__
    for additional values for this preference.
 
     **Note**
@@ -1278,7 +1278,7 @@ Description:
 
 -  This system preference enables the item groups feature.
 
--  It can be used with :ref:`EnableItemGroupHolds<enableitemgroupholds-label>`
+-  It can be used with :ref:`EnableItemGroupHolds <enableitemgroupholds-label>`
    to allow holds on item groups.
 
 .. _item-level_itypes-label:
@@ -1406,11 +1406,10 @@ Description:
 -  The MARC Organization Code is used to identify libraries with
    holdings of titles and more.
 
-Learn more and find your library's MARC21 code on the `MARC Code list
-for
-Organizations <https://www.loc.gov/marc/organizations/orgshome.html>`__
-or in Canada on the `Canadian Symbols
-Directory <https://sigles-symbols.bac-lac.gc.ca/eng/Search>`__.
+Learn more and find your library's MARC21 code on the
+`MARC Code list for Organizations <https://www.loc.gov/marc/organizations/orgshome.html>`__
+or in Canada on the
+`Canadian Symbols Directory <https://sigles-symbols.bac-lac.gc.ca/eng/Search>`__.
 
     **Note**
 
@@ -1708,5 +1707,5 @@ Description:
    |SpineLabelShowPrintOnBibDetails|
 
 -  This button opens the
-   :ref:`Quick spine label creator tool<quick-spine-label-creator-label>`.
+   :ref:`Quick spine label creator tool <quick-spine-label-creator-label>`.
 

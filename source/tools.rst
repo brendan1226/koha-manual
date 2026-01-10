@@ -101,7 +101,7 @@ The added patrons will be displayed in the list table.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: patron-list-table).
 
 To delete a list, click the 'Actions' button and choose the 'Delete list' option.
@@ -554,7 +554,7 @@ predefined templates that will appear when you first visit this tool.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: lettert).
 
 Each notice can be edited, but only a few can be deleted, this is to
@@ -606,7 +606,7 @@ To add a new notice or slip
       :ref:`serials module <serials-label>`
 
    -  Holds: notice or slip to be used in the
-      :ref:`holds<holds-circulation-label>` process
+      :ref:`holds <holds-circulation-label>` process
 
    -  Interlibrary loans: notice to be used in the
       :ref:`ILL request process <ill-requests-label>`
@@ -851,8 +851,7 @@ Overdue notice markup
 
 When creating your overdue notices there are two tags in addition to the
 various database fields that you can use in your notices. You will also
-want to review the `Customising notices and slips
-<https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
+want to review the `Customising notices and slips <https://wiki.koha-community.org/wiki/Customising_Notices_and_Slips>`_
 wiki page for information on formatting item information in these notices.
 
 .. Important::
@@ -1469,8 +1468,9 @@ Here are some of what those notices do:
 
 -  NOTIFY\_MANAGER
 
-   -  This notice is sent to a staff member when they are :ref:`assigned as manager of
-      a suggestion <managing-purchase-suggestions-label>` in the acquisitions module.
+   -  This notice is sent to a staff member when they are
+      :ref:`assigned as manager of a suggestion <managing-purchase-suggestions-label>`
+      in the acquisitions module.
 
 -  ODUE (Overdue notice)
 
@@ -1480,8 +1480,8 @@ Here are some of what those notices do:
       any code and define multiple different messages for different
       patron categories and notice levels
 
-   -  Requires that you set :ref:`Overdue notice/status
-      triggers <overdue-notice/status-triggers-label>`
+   -  Requires that you set
+      :ref:`Overdue notice/status triggers <overdue-notice/status-triggers-label>`
 
 -  OPAC\_REG
 
@@ -1985,9 +1985,9 @@ items
       preference.
 
 -  Next you can choose the delivery method for the overdue notice. You
-   can choose from Email, Phone (if you are using the :ref:`i-tiva Talking
-   Tech service <talkingtechitivaphonenotification-label>`), Print and SMS
-   (if you have set your :ref:`SMSSendDriver <smssenddriver-label>`).
+   can choose from Email, Phone (if you are using the
+   :ref:`i-tiva Talking Tech service <talkingtechitivaphonenotification-label>`),
+   Print and SMS (if you have set your :ref:`SMSSendDriver <smssenddriver-label>`).
 
 .. _patron-card-creator-label:
 
@@ -2098,9 +2098,9 @@ at the top of the page there is still the 'New layout' button.
       can resize to meet your needs.
 
    -  The other image can be something like a library logo or symbol
-      that you uploaded using the ':ref:`manage
-      images <manage-images-label>`' module of the patron card creator
-      Tool.
+      that you uploaded using the
+      ':ref:`manage images <manage-images-label>`' module of the patron card
+      creator Tool.
 
     **Important**
 
@@ -2550,9 +2550,10 @@ Batch patron modification
    modification
 
 With this tool you can make edits to a batch of patron records. Simply
-load in a file of card numbers (one per line), choose from a :ref:`list of
-patrons <patron-lists-label>` or scan patron card numbers in to the box
-provided.
+load in a file of card numbers (one per line), choose from a
+:ref:`list of patrons <patron-lists-label>` or scan patron card numbers in to
+the box provided.
+
 All options are also available for use with borrowernumbers instead of
 card numbers.
 
@@ -2720,9 +2721,10 @@ Upload patron images
 -  *Get there:* More > Tools > Patrons and circulation > Upload patron
    images
 
-Patron images can be uploaded in bulk if you are :ref:`allowing patron
-images <patronimages-label>` to be attached to patron records. These images
-can also be used when creating :ref:`patron cards <patron-card-creator-label>`.
+Patron images can be uploaded in bulk if you are
+:ref:`allowing patron images <patronimages-label>` to be attached to patron
+records. These images can also be used when creating
+:ref:`patron cards <patron-card-creator-label>`.
 
 -  Create a txt file and title it "DATALINK.TXT" or "IDLINK.TXT"
 
@@ -3397,7 +3399,7 @@ search engine mappings.
 .. Note::
 
    The warning sign next to a module name indicates that the actions in this
-   module are not logged. Change your :ref:`logs preferences<logging-label>`
+   module are not logged. Change your :ref:`logs preferences <logging-label>`
    to log actions from a module.
 
 Use the log viewer options to filter the log entry results:
@@ -3425,7 +3427,7 @@ Example of the log viewer results for the circulation module:
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: logst).
 
 .. _news-label:
@@ -3917,7 +3919,7 @@ Pages
 The pages tool is a tool to create custom additional pages in the OPAC and in
 the staff interface. It is based on the same tool as the
 :ref:`news <news-label>` and the
-:ref:`HTML customizations<html-customizations-label>`, therefore it works in the
+:ref:`HTML customizations <html-customizations-label>`, therefore it works in the
 same way.
 
 |pages|
@@ -3985,8 +3987,8 @@ To add a new page:
 
 -  In the table, a link will be generated for the OPAC or the staff interface
    or both. Use this link in HTML customizations, news or system preferences
-   such as :ref:`IntranetNav<intranetnav-label>` or
-   :ref:`IntranetmainUserBlock<intranetmainuserblock-label>` so that the
+   such as :ref:`IntranetNav <intranetnav-label>` or
+   :ref:`IntranetmainUserBlock <intranetmainuserblock-label>` so that the
    patrons or staff members can access the new page.
 
    .. Note::

@@ -131,8 +131,8 @@ system, but there are a few that you might want to customize.
    actions you want to keep track of in the :ref:`logs <log-viewer-label>`
 
 -  Decide if you'd like to share your library's information with the
-   Koha community by setting the :ref:`sharing system
-   preferences <share-anonymous-usage-statistics-label>`.
+   Koha community by setting the
+   :ref:`sharing system preferences <share-anonymous-usage-statistics-label>`.
 
 -  Decide what :ref:`cron jobs <cron-jobs-label>` you need to run and when.
 

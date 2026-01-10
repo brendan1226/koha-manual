@@ -35,10 +35,10 @@ Description:
 
 -  If this preference is enabled, the not for loan status and the item type 
    of the previous issue will be automatically changed when 
-   :ref:`receiving a new issue<receive-issues-label>`.
+   :ref:`receiving a new issue <receive-issues-label>`.
 
 -  The item type of new issues and item type for previous issues are set when 
-   :ref:`creating the serial subscription<add-a-subscription-label>`.
+   :ref:`creating the serial subscription <add-a-subscription-label>`.
 
 -  This is useful for libraries that don't circulate the latest issue of a 
    serial, but circulate previous issues.
@@ -115,7 +115,7 @@ Description:
    system preference.
 
 -  The number of issues shown can also be set for individual subscriptions when 
-   :ref:`creating or editing serial subscriptions<add-a-subscription-label>`.
+   :ref:`creating or editing serial subscriptions <add-a-subscription-label>`.
 
 .. _preserveserialnotes-label:
 
@@ -137,7 +137,7 @@ Description
 
 -  This system preference allows you to choose whether or not you want to copy 
    notes from the previous issue of a serial to a new issue, when 
-   :ref:`receiving a new issue<receive-issues-label>`, saving time for staff.
+   :ref:`receiving a new issue <receive-issues-label>`, saving time for staff.
 
 .. _renewserialaddssuggestion-label:
 
@@ -157,9 +157,9 @@ Values:
 Description:
 
 -  If set to 'Add', this preference will automatically add a serial to
-   the :ref:`purchase suggestions page in the acquisitions module<managing-purchase-suggestions-label>` 
-   when :ref:`clicking the 'renew' option on a serial subscription<renewing-serials-label>`. 
-   If you don't use the :ref:`acquisitions module<acquisitions-label>` to 
+   the :ref:`purchase suggestions page in the acquisitions module <managing-purchase-suggestions-label>` 
+   when :ref:`clicking the 'renew' option on a serial subscription <renewing-serials-label>`. 
+   If you don't use the :ref:`acquisitions module <acquisitions-label>` to 
    manage serials purchases it's best to leave this set as 'Don't add'.
 
 .. _routinglistaddreserves-label:
@@ -179,7 +179,7 @@ Values:
 
 Description: 
 
--  When using the :ref:`routing list feature<routingserials-label>`, items for 
+-  When using the :ref:`routing list feature <routingserials-label>`, items for 
    issues to be routed can be placed on hold for each user on the routing list.
 
 .. _routinglistnote-label:
@@ -274,7 +274,7 @@ Description:
     displayed in the 'Subscriptions' tab.
 
 -  The number of issues shown can also be set for individual subscriptions when 
-   :ref:`creating or editing serial subscriptions<add-a-subscription-label>`.
+   :ref:`creating or editing serial subscriptions <add-a-subscription-label>`.
 
 .. _subscriptionduplicatedroppedinput-label:
 

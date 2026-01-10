@@ -356,8 +356,9 @@ Description:
 
     **Important**
 
-    To use this you will need to also set the :ref:`BakerTaylorUsername and
-    BakerTaylorPassword <bakertaylorusername-and-bakertaylorpassword-label>` system preferences
+    To use this you will need to also set the
+    :ref:`BakerTaylorUsername and BakerTaylorPassword <bakertaylorusername-and-bakertaylorpassword-label>`
+    system preferences
 
 .. _bakertaylorusername-and-bakertaylorpassword-label:
 
@@ -1216,8 +1217,7 @@ Asks: Include OverDrive availability information with the client key
 Description:
 
 -  OverDrive customers can get this information by visiting the
-   `OverDrive Developer
-   Portal <https://developer.overdrive.com/>`__ and
+   `OverDrive Developer Portal <https://developer.overdrive.com/>`__ and
    following the instructions found there to apply as an API developer.
    Once this data and the :ref:`OverDriveLibraryID <OverDriveLibraryID-label>`
    are populated you will see OverDrive results on your OPAC searches.
@@ -1235,9 +1235,8 @@ Description:
    `OverDrive Developer
    Portal <hhttps://developer.overdrive.com/>`__ and
    following the instructions found there to apply as an API developer.
-   Once this data and the :ref:`OverDriveClientKey and
-   OverDriveClientSecret <overdriveclientkey-and-overdriveclientsecret-label>` are populated you will
-   see OverDrive results on your OPAC searches.
+   Once this data and the :ref:`OverDriveClientKey and OverDriveClientSecret <overdriveclientkey-and-overdriveclientsecret-label>`
+   are populated you will see OverDrive results on your OPAC searches.
 
 .. _overdrivewebsiteid-label:
 

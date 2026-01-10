@@ -345,8 +345,9 @@ Add a statistical patron
 One way to track use of in house items is to "check out" the materials
 to a statistical patron. The "check out" process doesn’t check the book
 out, but instead tracks an in house use of the item. To use this method
-for tracking in house use you first will need a :ref:`patron
-category <patron-categories-label>` set up for your statistical patron.
+for tracking in house use you first will need a
+:ref:`patron category <patron-categories-label>` set up for your statistical
+patron.
 
 |image420|
 
@@ -354,10 +355,10 @@ Next, you will need to create a new patron of the statistical type.
 
 |add_statistical_patron|
 
-Next, follow the steps put forth in the ':ref:`Add a new
-patron <add-a-new-patron-label>`' section of this manual. Since this patron is
-not a real person, simply fill in the required fields, the correct
-library and nothing else.
+Next, follow the steps put forth in the
+':ref:`Add a new patron <add-a-new-patron-label>`' section of this manual. Since
+this patron is not a real person, simply fill in the required fields, the
+correct library and nothing else.
 
 To learn about other methods of tracking in house use visit the
 :ref:`tracking inhouse use <tracking-in-house-use-label>` section of this manual.
@@ -497,7 +498,7 @@ click the 'Change password' button.
    Note that changing *your own* username here will log you out of Koha.
 
 Changing the password through this form will also update the password expiry
-date, as set in the :ref:`patron category<patron-categories-label>`.
+date, as set in the :ref:`patron category <patron-categories-label>`.
 
 If the :ref:`NotifyPasswordChange <notifypasswordchange-label>` system
 preference is enabled, the patron will receive a notification indicating their
@@ -593,7 +594,7 @@ Circulation notes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Circulation notes are added to the patron's file through the
-:ref:`add patron form<add-a-new-patron-label>` or the
+:ref:`add patron form <add-a-new-patron-label>` or the
 :ref:`edit patron form <editing-patrons-label>`, in the 'Library set-up'
 section.
 
@@ -1859,7 +1860,7 @@ Manage contracts (contracts\_manage)
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 This permission grants the ability to add, edit and delete
-:ref:`contracts with vendors<vendor-contracts-label>`.
+:ref:`contracts with vendors <vendor-contracts-label>`.
 
 .. _permission-currencies-manage-label:
 
@@ -3030,8 +3031,8 @@ from one of many tabs found on the left hand side of the record.
 Check out
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-For instruction on checking items out, view the :ref:`Checking
-out <check-out-(issuing)-label>` section of this manual.
+For instruction on checking items out, view the
+:ref:`Checking out <check-out-(issuing)-label>` section of this manual.
 
 Staff members can access their own check out screen by clicking their
 username in the top right of the staff client and choosing 'My
@@ -3095,7 +3096,7 @@ of current checkouts will be displayed in the tab title.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: issues-table, under Patrons).
 
    Click 'Configure' at the top right of the table to access the administration
@@ -3115,7 +3116,7 @@ will be displayed in the tab title.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: relatives-issues-table, under Patrons).
 
    Click 'Configure' at the top right of the table to access the administration
@@ -3178,8 +3179,8 @@ cancel or suspend holds.
 
    If, when suspending a hold, you want to be able to set a date at which to
    automatically resume the hold, set the :ref:`AutoResumeSuspendedHolds <AutoResumeSuspendedHolds-label>`
-   system preference to "Allow" and make sure the :ref:`unsuspend_holds cron
-   job <cron-unsuspend-holds-label>` is activated.
+   system preference to "Allow" and make sure the
+   :ref:`unsuspend_holds cron job <cron-unsuspend-holds-label>` is activated.
 
 .. _patron-bookings-label:
 
@@ -3199,14 +3200,14 @@ in the Actions column.
 Recalls
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-If :ref:`recalls are enabled<recalls-label>`, currently active
-:ref:`recalls requested by the patron<request-recalls-opac-label>` will appear
+If :ref:`recalls are enabled <recalls-label>`, currently active
+:ref:`recalls requested by the patron <request-recalls-opac-label>` will appear
 in this tab. The number of active recalls will be displayed in the tab title.
 
 |patronrecalls|
 
 From here staff members can see the status of each recall and
-:ref:`manage them<recalls-manage-label>`.
+:ref:`manage them <recalls-manage-label>`.
 
 .. _article-requests-label:
 
@@ -3439,7 +3440,7 @@ for patrons.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: account-fines).
 
 .. Note::
@@ -3580,18 +3581,21 @@ the user's permissions and the account type and status.
 Charging fines/fees
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Most fees and fines will be charged automatically if the :ref:`fines cron
-job <cron-fines-label>` is running. Fines will also be charged when an overdue item is checked
-in if the :ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system preference is enabled.
+Most fees and fines will be charged automatically if the
+:ref:`fines cron job <cron-fines-label>` is running. Fines will also be charged
+when an overdue item is checked in if the
+:ref:`CalculateFinesOnReturn <CalculateFinesOnReturn-label>` system preference
+is enabled.
 
--  Fines will be charged based on your :ref:`circulation and fines
-   rules <circulation-and-fines-rules-label>`
+-  Fines will be charged based on your
+   :ref:`circulation and fines rules <circulation-and-fines-rules-label>`
 
--  Hold fees will be charged based on the rules you set in the :ref:`Patron
-   types and categories <patron-categories-label>` administration area
+-  Hold fees will be charged based on the rules you set in the
+   :ref:`Patron types and categories <patron-categories-label>` administration
+   area
 
--  Rental fees will be charged based on the settings in your :ref:`Item
-   iypes <item-types-label>` administration area
+-  Rental fees will be charged based on the settings in your
+   :ref:`Item iypes <item-types-label>` administration area
 
 -  Marking an item 'Lost' via the cataloging module will automatically
    charge the patron the replacement cost for that item
@@ -3687,7 +3691,7 @@ tab.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: pay-fines-table).
 
 Each account line can be paid in full, partially paid, or written off.
@@ -4462,7 +4466,7 @@ out items.
      **Note**
 
      -  You can customize the columns of this table in the
-        :ref:`'Table settings'<column-settings-label>` section of the
+        :ref:`Table settings <column-settings-label>` section of the
         Administration module (table id: checkouthistory-table).
 
 To see when an item was renewed and by whom, click ‘View’ in the Number of renewals column.
@@ -4498,7 +4502,7 @@ their status.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the Administration
+   :ref:`Table settings <column-settings-label>` section of the Administration
    module (table id: holdshistory-table).
 
 .. Note::
@@ -4851,14 +4855,14 @@ Fill out the information :
 Recalls history
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-If :ref:`recalls are enabled<recalls-label>`, active and past
-:ref:`recalls requested by the patron<request-recalls-opac-label>` will appear
+If :ref:`recalls are enabled <recalls-label>`, active and past
+:ref:`recalls requested by the patron <request-recalls-opac-label>` will appear
 in this tab.
 
 |patronrecallshistory|
 
 From here staff members can see the status of each recall and
-:ref:`manage them<recalls-manage-label>`.
+:ref:`manage them <recalls-manage-label>`.
 
 .. _patron-alert-subscriptions-label:
 
@@ -5107,7 +5111,7 @@ a list from which to choose.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module, under the patrons tab (table id: memberresultst).
 
 Selecting one or more patrons from the list of results by using the checkbox
@@ -5117,11 +5121,11 @@ in the leftmost column will show other features you can use for the selected pat
 
 -  Add to patron list:
 
-   -  Add the selected patrons to an existing :ref:`'patron list'<patron-lists-label>` or create a new list
+   -  Add the selected patrons to an existing :ref:`patron list <patron-lists-label>` or create a new list
 
 -  Merge selected patrons:
 
-   -  Allows you to :ref:`'merge the selected patrons'<merge-patron-records-label>`
+   -  Allows you to :ref:`merge the selected patrons <merge-patron-records-label>`
 
 -  Batch patron modification:
 
@@ -5141,7 +5145,7 @@ OPAC notes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 OPAC notes are added to the patron's file through the
-:ref:`add patron form<add-a-new-patron-label>` or the
+:ref:`add patron form <add-a-new-patron-label>` or the
 :ref:`edit patron form <editing-patrons-label>`, in the 'Library set-up'
 section.
 

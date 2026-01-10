@@ -55,7 +55,7 @@ them into the persistent search box.
 
 |searchterms|
 
-Koha will perform the search and :ref:`return the results<search-results-label>`.
+Koha will perform the search and :ref:`return the results <search-results-label>`.
 
 |searchresults|
 
@@ -134,7 +134,7 @@ Boolean operators broaden or narrow searches.
 
 The indexes available in the advanced search form are the following (see more
 about indexes and which MARC fields are indexed in each in the
-:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+:ref:`Koha search indexes <koha-search-indexes-label>` section below):
 
 +---------------------------+----------------------+--------------+
 | Index option              | Index searched       | Search type  |
@@ -199,7 +199,7 @@ about indexes and which MARC fields are indexed in each in the
 .. Note::
 
    If using :ref:`LOC authorized values <loc-av-category-label>` in the
-   :ref:`item location field<adding-items-label>`, the location indexed is the
+   :ref:`item location field <adding-items-label>`, the location indexed is the
    authorized value code.
 
 ..
@@ -239,7 +239,7 @@ this: (Books OR Reference) AND (Children's area OR General stacks).
 
 For each tab, the following indexes are searched (see more
 about indexes and which MARC fields are indexed in each in the
-:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+:ref:`Koha search indexes <koha-search-indexes-label>` section below):
 
 +---------------------------+----------------------+
 | Tab                       | Index searched       |
@@ -297,7 +297,7 @@ in specific languages or translated from specific languages.
 
 For each search field, the following indexes are searched (see more
 about indexes and which MARC fields are indexed in each in the
-:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+:ref:`Koha search indexes <koha-search-indexes-label>` section below):
 
 +---------------------------+----------------------+
 | Search field              | Index searched       |
@@ -426,7 +426,7 @@ results to a specific type of content.
 
 For each search field, the following indexes are searched (see more
 about indexes and which MARC fields are indexed in each in the
-:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+:ref:`Koha search indexes <koha-search-indexes-label>` section below):
 
 +---------------------------+----------------------+
 | Search field              | Index searched       |
@@ -471,7 +471,7 @@ in the results.
 The 'Individual libraries' drop down menu can be used to limit the search to a
 specific library.
 
-If you have :ref:`library groups<library-groups-label>` that are selected to be
+If you have :ref:`library groups <library-groups-label>` that are selected to be
 search groups, they will appear under 'Groups of libraries'.
 
 .. Note::
@@ -481,7 +481,7 @@ search groups, they will appear under 'Groups of libraries'.
 
 For each search field, the following indexes are searched (see more
 about indexes and which MARC fields are indexed in each in the
-:ref:`Koha search indexes<koha-search-indexes-label>` section below):
+:ref:`Koha search indexes <koha-search-indexes-label>` section below):
 
 +---------------------------+----------------------+
 | Search field              | Index searched       |
@@ -535,7 +535,7 @@ the information on total issues found in the items table).
 -  Title: this sort uses the title index
 
 See more about indexes and which MARC fields are indexed in each in the
-:ref:`Koha search indexes<koha-search-indexes-label>` section below.
+:ref:`Koha search indexes <koha-search-indexes-label>` section below.
 
 .. _elasticsearch-searching-label:
 
@@ -606,8 +606,9 @@ Either of those links will lead to the item search.
 Using the search form that is presented you can find a list of specific
 items that can be output to the screen, to a CSV file or to a barcode file.
 
-You can add more search fields to this form by going to the :ref:`item search
-fields <item-search-fields-label>` section in the Administration module.
+You can add more search fields to this form by going to the
+:ref:`item search fields <item-search-fields-label>` section in the
+Administration module.
 
 If your results are printed to the screen you will have the option to narrow
 your search further using filters at the top.
@@ -719,7 +720,7 @@ appear as available:
 
 -  Available (not checked out, no particular status)
 
--  :ref:`Restricted<9525-use-restrictions-label>`
+-  :ref:`Restricted <9525-use-restrictions-label>`
 
 -  On hold
 
@@ -737,13 +738,13 @@ The following will appear as unavailable:
 
 -  In transit
 
--  :ref:`Lost<9521-lost-status-label>`
+-  :ref:`Lost <9521-lost-status-label>`
 
--  :ref:`Withdrawn<9520-withdrawn-status-label>`
+-  :ref:`Withdrawn <9520-withdrawn-status-label>`
 
--  :ref:`Damaged<9524-damaged-status-label>`
+-  :ref:`Damaged <9524-damaged-status-label>`
 
--  :ref:`Not for loan<9527-notforloan-status-label>`
+-  :ref:`Not for loan <9527-notforloan-status-label>`
 
 The availability of items is displayed only for the first twenty items in the
 record. This number can be changed with the
@@ -800,7 +801,7 @@ Currently available facets include:
 .. Note::
 
    When using Elasticsearch, it is possible to remove facets and reorder them
-   from the :ref:`search engine configuration page<search-engine-configuration-label>`.
+   from the :ref:`search engine configuration page <search-engine-configuration-label>`.
 
 By default, facets are constructed using the first twenty records. You can
 customize this with the :ref:`maxRecordsForFacets <maxRecordsForFacets-label>` system preference.
@@ -883,7 +884,7 @@ actions on selected records.
 -  Edit: batch edit, batch delete or merge selected records.
 
 -  Sort: changes the sorting field and order. The options are the same as the
-   ones described in the :ref:`sorting section<advanced-search-sort-label>`
+   ones described in the :ref:`sorting section <advanced-search-sort-label>`
    above.
 
    .. Note::

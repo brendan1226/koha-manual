@@ -32,7 +32,7 @@ Description:
 -  This preference controls whether or not patrons can request articles.
 
 -  This is the main switch for the
-   :ref:`article request<article-requests-circulation-label>` functionality.
+   :ref:`article request <article-requests-circulation-label>` functionality.
 
 .. _articlerequestslinkcontrol-label:
 
@@ -230,7 +230,7 @@ Values:
 Description:
 
 -  This system preference is the main switch for the
-   :ref:`batch checkout<batch-checkouts-label>` functionality
+   :ref:`batch checkout <batch-checkouts-label>` functionality
 
 -  Make sure to add the patron categories allowed to have batch checkouts in
    :ref:`BatchCheckoutsValidCategories <BatchCheckoutsValidCategories-label>`
@@ -382,10 +382,10 @@ Values:
 
 Description:
 
--  If this preference is set to "Do" and the :ref:`fines cron
-   job <cron-fines-label>` is off then Koha will calculate fines only
-   when items are returned. If you have the fines cron job on and this
-   preference set to "Do" then this preference will calculate fines
+-  If this preference is set to "Do" and the
+   :ref:`fines cron job <cron-fines-label>` is off then Koha will calculate
+   fines only when items are returned. If you have the fines cron job on and
+   this preference set to "Do" then this preference will calculate fines
    based on the cron (usually run nightly) and then again when you check
    the item in. This option is best for those who are doing hourly
    loans. If this preference is set to "Don't" then fines will only be
@@ -763,17 +763,18 @@ Description:
    by an age number, and so on. These values can appear in any MARC
    field, but Library of Congress recommends the 521$a (Target Audience
    Note). Whatever field you decide to use you must map the word
-   agerestriction in the biblioitems table to that field in the :ref:`Koha to
-   MARC Mapping <koha-to-marc-mapping-label>`. When cataloging you can enter
-   values like PG 13 or E 10 in the 521$a and Koha will then notify
+   agerestriction in the biblioitems table to that field in the
+   :ref:`Koha to MARC Mapping <koha-to-marc-mapping-label>`. When cataloging you
+   can enter values like PG 13 or E 10 in the 521$a and Koha will then notify
    circulation librarians that the material may not be recommended for
    the patron based on their age.
 
        **Important**
 
        You must map the word agerestriction in the biblioitems table to
-       the MARC field where this information will appear via the :ref:`Koha
-       to MARC Mapping <koha-to-marc-mapping-label>` administration area.
+       the MARC field where this information will appear via the
+       :ref:`Koha to MARC Mapping <koha-to-marc-mapping-label>` administration
+       area.
 
 .. _agerestrictionoverride-label:
 
@@ -1431,10 +1432,10 @@ Description:
 -  This preference does several things.
 
    -  If :ref:`CircControl <CircControl-label>` is set to 'the library the item
-      is from' then the :ref:`circulation and fines
-      policies <circulation-and-fines-rules-label>` will be determined by the item's
-      library where HomeOrHoldingBranch chooses if item's home library
-      is used or holding library is used.
+      is from' then the
+      :ref:`circulation and fines policies <circulation-and-fines-rules-label>`
+      will be determined by the item's library where HomeOrHoldingBranch chooses
+      if item's home library is used or holding library is used.
 
    -  If :ref:`IndependentBranches <IndependentBranches-label>` is set to
       'Prevent' then the value of this preference is used in figuring
@@ -1794,17 +1795,17 @@ Description:
 
 -  This system preference determines which library's information will be used
    in the overdue notices (if there is information in the
-   :ref:`notice template<notices-and-slips-label>` such as
+   :ref:`notice template <notices-and-slips-label>` such as
    \<\<branches.branchname\>\> or \<\<branches.branchphone\>\>, or, in the new
    syntax, \[\% branch.branchname \%\] or \[\% branch.branchphone \%\]) and
    which email address will be used to send the notices.
 
 -  This system preference overrides the --frombranch parameter in the
-   :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>`.
+   :ref:`overdue\_notices.pl cronjob <cron-overdue-notice-label>`.
 
 -  When set to "command-line option", the library information will be that of
    the --frombranch parameter in the
-   :ref:`overdue\_notices.pl cronjob<cron-overdue-notice-label>` or the
+   :ref:`overdue\_notices.pl cronjob <cron-overdue-notice-label>` or the
    checkout library if the parameter is absent.
 
 -  When set to "item home library", the library information will be that of the
@@ -2324,7 +2325,7 @@ Example:
       open day.
 
 The calendar is defined on a branch by branch basis. To learn more about
-the calendar, check out the :ref:`Calendar<calendar-label>`
+the calendar, check out the :ref:`Calendar <calendar-label>`
 section of this manual.
 
 .. _usetransportcostmatrix-label:
@@ -2345,10 +2346,10 @@ Values:
 
 Description:
 
--  If the system is configured to use the :ref:`Transport cost
-   matrix <transport-cost-matrix-label>` for filling holds, then when
-   attempting to fill a hold, the system will search for the lowest cost
-   library, and attempt to fill the hold with an item from that library
+-  If the system is configured to use the
+   :ref:`Transport cost matrix <transport-cost-matrix-label>` for filling holds,
+   then when attempting to fill a hold, the system will search for the lowest
+   cost library, and attempt to fill the hold with an item from that library
    first. Libraries of equal cost will be selected from randomly. The
    library or libraries of the next highest cost shall be selected from
    only if all the libraries in the previous group are unable to fill the
@@ -2380,7 +2381,7 @@ Values:
 
 Description:
 
--  The :ref:`course reserves module<course-reserves-label>` in Koha allows you
+-  The :ref:`course reserves module <course-reserves-label>` in Koha allows you
    to temporarily move items to 'reserve' and assign different
    circulation rules to these items while they are being used for a
    specific course.
@@ -2408,7 +2409,7 @@ Default: Disable
 Description:
 
 -  This system preference is the main switch for the
-   :ref:`curbside pickup module<curbside-pickup-configuration-label>`.
+   :ref:`curbside pickup module <curbside-pickup-configuration-label>`.
 
 .. _fines-policy-label:
 
@@ -2445,7 +2446,7 @@ Description:
   **Important**
 
   To make use of this setting your system administrator must first access
-  Koha's :ref:`calendar<calendar-label>` and mark closed days as 'holidays'
+  Koha's :ref:`calendar <calendar-label>` and mark closed days as 'holidays'
   ahead of time.
 
 The calendar is defined on a branch by branch basis. To learn more about
@@ -2547,7 +2548,8 @@ Description:
 
 -  Enter a number to start using this system preference.
 
--  If the preference is empty, lost fees will be refunded according to the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`,
+-  If the preference is empty, lost fees will be refunded according to the
+   :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`,
    no matter how old the payment is.
 
 See also:
@@ -2576,7 +2578,8 @@ Description:
 
 -  Enter a number to start using this system preference.
 
--  If the preference is empty, lost fees will be refunded according to the :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`,
+-  If the preference is empty, lost fees will be refunded according to the
+   :ref:`default lost item fee refund on return policy <item-fee-refund-on-return-label>`,
    no matter how long ago the item was marked lost.
 
 See also:
@@ -3069,7 +3072,7 @@ Description:
 
 -  This system preference lets you determine which library is the default
    pickup location while
-   :ref:`placing holds in the staff interface<placing-holds-in-staff-client-label>`.
+   :ref:`placing holds in the staff interface <placing-holds-in-staff-client-label>`.
 
 .. Warning::
 
@@ -3159,9 +3162,9 @@ Description:
 
     **Important**
 
-    This notice will only be sent if the :ref:`process\_message\_queue.pl
-    cron job <cron-message-queue-label>` is being run periodically to send the
-    messages.
+    This notice will only be sent if the
+    :ref:`process\_message\_queue.pl cron job <cron-message-queue-label>`
+    is being run periodically to send the messages.
 
 .. _emailpatronwhenholdisplaced-label:
 
@@ -3212,7 +3215,7 @@ Description:
 -  This is useful if you need to place holds on a subset of items on a
    bibliographic record, rather than a specific item or the next available item.
 
--  Requires :ref:`EnableItemGroups<enableitemgroups-label>`
+-  Requires :ref:`EnableItemGroups <enableitemgroups-label>`
 
 EnableItemGroups
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -3231,7 +3234,7 @@ Description:
 
 -  This system preference enables the item groups feature.
 
--  It can be used with :ref:`EnableItemGroupHolds<enableitemgroupholds-label>`
+-  It can be used with :ref:`EnableItemGroupHolds <enableitemgroupholds-label>`
    to allow holds on item groups.
 
 .. _excludeholidaysfrommaxpickupdelay-label:
@@ -3252,7 +3255,7 @@ Values:
 Description:
 
 -  This system preference determines whether or not closed days in the
-   :ref:`calendar<calendar-label>` are taken into account when calculating the
+   :ref:`calendar <calendar-label>` are taken into account when calculating the
    time period for patrons to pick up their holds (see
    :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>`).
 
@@ -3284,8 +3287,8 @@ Description:
 -  If set to 'allow' this will cancel holds that have been waiting for
    longer than the number of days specified in the
    :ref:`ReservesMaxPickUpDelay <ReservesMaxPickUpDelay-label>` system
-   preference. Holds will only be canceled if the :ref:`Expire Holds cron
-   job <cron-expired-holds-label>` is running.
+   preference. Holds will only be canceled if the
+   :ref:`Expire Holds cron job <cron-expired-holds-label>` is running.
 
 .. _expirereservesautofill-label:
 
@@ -3386,8 +3389,8 @@ Description:
    this preference to charge the patron for not picking up their hold.
    If you don't charge patrons for items that aren't picked up you can
    leave this set to the default which is 0. Holds will only be
-   canceled and charged if the :ref:`Expire Holds cron
-   job <cron-expired-holds-label>` is running.
+   canceled and charged if the
+   :ref:`Expire Holds cron job <cron-expired-holds-label>` is running.
 
 .. Note::
 
@@ -3884,9 +3887,9 @@ RandomizeHoldsQueueWeight Values:
 
 Descriptions:
 
--  These system preferences control how the :ref:`Holds Queue
-   report <holds-queue-label>` is generated using :ref:`a cron
-   job <cron-holds-queue-report-label>`.
+-  These system preferences control how the
+   :ref:`Holds Queue report <holds-queue-label>` is generated using
+   :ref:`a cron job <cron-holds-queue-report-label>`.
 
    If you do not want all of your libraries to participate in the
    on-shelf holds fulfillment process, you should list the libraries
@@ -4132,12 +4135,12 @@ Values:
 
 Description:
 
--  Setting this system preference to 'Enable' allows you to use the Koha
+-  Setting this system preference to 'Enable' allows you to use the Koha 
    interface for :ref:`offline circulation <offline-circulation-utilities-label>`. This system
-   preference does not affect the :ref:`Firefox
-   plugin <firefox-plugin-label>` or the :ref:`desktop
-   application <offline-circ-tool-for-windows-label>`, any of these three options can
-   be used for offline circulation without affecting the other.
+   preference does not affect the :ref:`Firefox plugin <firefox-plugin-label>`
+   or the :ref:`desktop application <offline-circ-tool-for-windows-label>`, any
+   of these three options can be used for offline circulation without affecting
+   the other.
 
 .. _autoswitchpatron-label:
 
@@ -4910,8 +4913,9 @@ Description:
    :ref:`DefaultLongOverdueLostValue <defaultlongoverduelostvalue-and-defaultlongoverduedays-label>`
    preference.
 
--  This preference is used when the :ref:`longoverdue cron
-   job <cron-long-overdues-label>` is called without the --charge parameter.
+-  This preference is used when the
+   :ref:`longoverdue cron job <cron-long-overdues-label>` is called without
+   the --charge parameter.
 
 .. Attention::
 
@@ -5194,7 +5198,7 @@ Values:
 Description:
 
 -  This system preference controls whether or not
-   :ref:`restriction<patron-restrictions-label>` periods should be served
+   :ref:`restriction <patron-restrictions-label>` periods should be served
    concurrently or consecutively.
 
 -  If set to "Don't cumulate", the patron will be restricted only for the
@@ -5273,7 +5277,7 @@ Description:
    will be highlighted in the circulation module.
 
 -  This preference is applied if there is no defined waiting period in the
-   :ref:`circulation rules<circulation-and-fines-rules-label>`.
+   :ref:`circulation rules <circulation-and-fines-rules-label>`.
 
 .. _userecalls-label:
 

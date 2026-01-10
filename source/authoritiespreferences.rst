@@ -129,7 +129,7 @@ AuthorityMergeLimit
 
 Asks: When modifying an authority record, do not update attached bibliographic
 records if the number exceeds \_\_\_ records. (Above this limit, the 
-:ref:`merge_authority cron job<cron-update-authorities-label>` will update them.)
+:ref:`merge_authority cron job <cron-update-authorities-label>` will update them.)
 
 Default: 50
 
@@ -141,7 +141,7 @@ Description:
 -  This helps prevent overusing resources if an authority record is linked to 
    many bibliographic records.
 
--  Make sure to enable the :ref:`merge_authority cron job<cron-update-authorities-label>` 
+-  Make sure to enable the :ref:`merge_authority cron job <cron-update-authorities-label>` 
    to catch the updates that wouldn't otherwise be transferred to bibliographic 
    records.
 

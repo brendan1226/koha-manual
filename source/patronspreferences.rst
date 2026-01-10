@@ -253,8 +253,8 @@ Values:
 
    -  Define attributes in Koha administration
 
-   -  Get there: More > Administration > :ref:`Patron Attribute
-      Types <patron-attribute-types-label>`
+   -  Get there: More > Administration >
+      :ref:`Patron Attribute Types <patron-attribute-types-label>`
 
 Description:
 
@@ -440,7 +440,7 @@ Description:
 .. Note::
 
    This system preference requires the 
-   :ref:`misc/cronjobs/cleanup_database.pl<cron-clean-up-database-label>` 
+   :ref:`misc/cronjobs/cleanup_database.pl <cron-clean-up-database-label>` 
    cronjob (no parameter necessary other than :code:`--confirm`)
 
 .. Note::
@@ -492,11 +492,11 @@ Values:
 Description:
 
 -  If this preference is set to 'Allow' the staff will be able to upload
-   images of patrons either :ref:`one by one <add-patron-images-label>` or :ref:`in
-   bulk <upload-patron-images-label>`. Patrons images will show on the detail
-   page to the left of the patron information. They can also show in the
-   OPAC if you set the :ref:`OPACpatronimages <OPACpatronimages-label>` preference
-   or in the self check out module if you set the
+   images of patrons either :ref:`one by one <add-patron-images-label>` or
+   :ref:`in bulk <upload-patron-images-label>`. Patrons images will show on the
+   detail page to the left of the patron information. They can also show in the
+   OPAC if you set the :ref:`OPACpatronimages <OPACpatronimages-label>`
+   preference or in the self check out module if you set the
    :ref:`ShowPatronImageInWebBasedSelfCheck <ShowPatronImageInWebBasedSelfCheck-label>`
    preference.
 
@@ -749,8 +749,9 @@ Description:
 
 -  If you would like to notify patrons that their accounts are about to
    expire then you can enter a number of days before expiration in this
-   preference. The notice text can be customized in the :ref:`Notices and
-   slips <notices-and-slips-label>` tool, the letter code is MEMBERSHIP\_EXPIRY.
+   preference. The notice text can be customized in the
+   :ref:`Notices and slips <notices-and-slips-label>` tool, the letter code
+   is MEMBERSHIP\_EXPIRY.
 
 .. Important::
 
@@ -803,7 +804,7 @@ Description:
 -  This system preference determines if library users are sent a welcome email 
 
 -  The notice used is the WELCOME, it can be edited in the 
-   :ref:`notices and slips tool<notices-and-slips-label>`
+   :ref:`notices and slips tool <notices-and-slips-label>`
 
 -  The welcome notice is sent to the email address specified in the
    :ref:`EmailFieldPrimary <emailfieldprimary-label>` system preference.
@@ -1387,7 +1388,7 @@ Description:
    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or 
    :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
    (or both) is set, a button labeled 
-   :ref:`"Quick add new patron"<quick-add-patron-label>` will be displayed
+   :ref:`"Quick add new patron" <quick-add-patron-label>` will be displayed
    in the :ref:`patrons toolbar <patrons-label>`.
 
 .. _borrowerstitles-label:
@@ -1521,9 +1522,9 @@ Default: blank
 Description:
 
 -  This system preference can be used to add fields to the
-   :ref:`"Quick add new patron" form<quick-add-patron-label>`.
+   :ref:`"Quick add new patron" form <quick-add-patron-label>`.
 
--  The :ref:`"Quick add new patron" form<quick-add-patron-label>` only shows
+-  The :ref:`"Quick add new patron" form <quick-add-patron-label>` only shows
    fields specified in this system preference and in 
    :ref:`BorrowerMandatoryField <borrowermandatoryfield-label>`
 
@@ -1538,7 +1539,7 @@ Description:
    If either :ref:`PatronQuickAddFields <PatronQuickAddFields-label>` or 
    :ref:`BorrowerMandatoryField <BorrowerMandatoryField-label>`
    (or both) is set, a button labeled 
-   :ref:`"Quick add new patron"<quick-add-patron-label>` will be displayed
+   :ref:`"Quick add new patron" <quick-add-patron-label>` will be displayed
    in the :ref:`patrons toolbar <patrons-label>`.
 
 .. _uppercasesurnames-label:
@@ -2060,7 +2061,7 @@ Default: 8
 .. Note ::
 
    Password length can also be set by 
-   :ref:`patron category<patron-categories-label>`.
+   :ref:`patron category <patron-categories-label>`.
 
 .. _pseudonymization-prefs:
 
@@ -2149,7 +2150,7 @@ Description:
 
 -  Values in the pseudonymization tables are recorded "as they are" at the time of the transaction. These tables are not affected by the deletion of patrons or items.
 
--  Older entries in the pseudonymization tables can be deleted using the :ref:`clean up database script<cron-clean-up-database-label>`.
+-  Older entries in the pseudonymization tables can be deleted using the :ref:`clean up database script <cron-clean-up-database-label>`.
 
 .. Note ::
 
@@ -2182,4 +2183,4 @@ Description:
 .. Note ::
 
    Password strength can also be set by 
-   :ref:`patron category<patron-categories-label>`.
+   :ref:`patron category <patron-categories-label>`.

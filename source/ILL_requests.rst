@@ -104,8 +104,10 @@ From the main ILL requests screen you can view, filter and sort your ILL request
 
 |viewILLrequests|
 
-There is a large amount of data available in the Requests table; scroll right to see all the columns. You can customize the columns of this table in the :ref:`'Table settings'<column-settings-label>` section of the 
-Administration module (table id: ill-requests).
+There is a large amount of data available in the Requests table; scroll right to
+see all the columns. You can customize the columns of this table in the
+:ref:`Table settings <column-settings-label>` section of the Administration
+module (table id: ill-requests).
 
 You can use the :ref:`ILLHiddenRequestStatuses <ILLHiddenRequestStatuses-label>` 
 preference to hide requests with completed statuses by default. Use the filters on the left of the page to display a subset of requests based on your chosen criteria.

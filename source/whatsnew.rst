@@ -583,7 +583,8 @@ length of the message.
 **SuggestionsLog**
 
 Set the new :ref:`SuggestionsLog <suggestionslog-label>` system preference to 'Log'
-to start logging the creation, modifications and deletion of :ref:`purchase suggestions <managing-purchase-suggestions-label>`.
+to start logging the creation, modifications and deletion of
+:ref:`purchase suggestions <managing-purchase-suggestions-label>`.
 
 **z3950Status**
 
@@ -1029,7 +1030,7 @@ The brand new :ref:`Preservation module <preservation-label>` is used for integr
 preservation treatments into the Koha workflow and keep track of them. For every single
 step of the preservation workflow, data is attached to the Koha items.
 
-The module comes with its own set of :ref:`system preferences<preservation-system-preferences-label>`.
+The module comes with its own set of :ref:`system preferences <preservation-system-preferences-label>`.
 
 .. _whats-new-23-11-bookings-label:
 

@@ -17,8 +17,8 @@ keep track of them. For every single step of the preservation workflow, data is 
 For each workflow, items go to a waiting list before being added to a train.
 
 In order to use the module, you will first need to enable it using the  
-:ref:`PreservationModule system preference<preservationmodule-syspref-label>`. Second,
-:ref:`add the statuses<add-new-authorized-value-label>` you will need to track your items
+:ref:`PreservationModule system preference <preservationmodule-syspref-label>`. Second,
+:ref:`add the statuses <add-new-authorized-value-label>` you will need to track your items
 throughout your workflow to the NOT_LOAN authorized value category.
 
 - *Get there:* More > Preservation
@@ -80,9 +80,10 @@ To add a new processing, click on the 'Add new processing' button.
 
    -  You can use the default Train item slip (PRES_TRAIN_ITEM notice) or :ref:`create a new notice <adding-notices-and-slips-label>`.
 
-   -  If you choose to :ref:`create a new notice <adding-notices-and-slips-label>`, make sure you
-      select the module as Preservation. It may be easier to start by :ref:`copying the PRES_TRAIN_ITEM
-      notice <copying-notices-and-slips>` rather than starting from scratch.
+   -  If you choose to :ref:`create a new notice <adding-notices-and-slips-label>`,
+      make sure you select the module as Preservation. It may be easier to start
+      by :ref:`copying the PRES_TRAIN_ITEM notice <copying-notices-and-slips>`
+      rather than starting from scratch.
 
 Each processing owns a list of attributes. To add a new attribute, click on the 'Add new attribute' button. 
 
@@ -274,8 +275,8 @@ You can also change the fields you need for this specific item by switching to a
 Adding items from the waiting list
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-To gain time, you can add items to a train immediately after :ref:`adding them to the waiting
-list <addto-waitinglist-label>`.
+To gain time, you can add items to a train immediately after
+:ref:`adding them to the waiting list <addto-waitinglist-label>`.
 
 Click on the 'Add last x items to a train' button (where x refers to the number of items you just added).
 

@@ -180,9 +180,9 @@ checked out.
 
 **Answer**: Not by default, but with a few edits to the patron record
 you can make a barcode column appear on the patron's check out summary
-in the OPAC. You can set up a :ref:`patron
-attribute <patron-attribute-types-label>` with the value of SHOW\_BCODE and
-:ref:`authorized value <authorized-values-label>` of YES\_NO to make this happen.
+in the OPAC. You can set up a :ref:`patron attribute <patron-attribute-types-label>`
+with the value of SHOW\_BCODE and :ref:`authorized value <authorized-values-label>`
+of YES\_NO to make this happen.
 
 |SHOW_BCODEadd|
 
@@ -248,9 +248,9 @@ accordingly.
 Holds to pull and holds queue
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Question**: What is the difference between the :ref:`Holds
-queue <holds-queue-label>` and :ref:`Holds to pull <holds-to-pull-label>`
-reports?
+**Question**: What is the difference between the
+:ref:`Holds queue <holds-queue-label>` and
+:ref:`Holds to pull <holds-to-pull-label>` reports?
 
 **Answer**: The holds to pull report gives a simple list of what holds
 need to be filled with available items. It shows the 'live' data of your
@@ -948,30 +948,30 @@ are the possible actions for each?
 -  ACQUISITIONS
 
    -  Records changes to orders and baskets in
-      :ref:`acquisitions<acquisitions-label>` as well as
-      :ref:`budget adminitration<budgets-label>`
+      :ref:`acquisitions <acquisitions-label>` as well as
+      :ref:`budget adminitration <budgets-label>`
 
    -  Possible actions
 
-      -  ADD\_BASKET: a :ref:`new basket was created<create-a-basket-label>`
+      -  ADD\_BASKET: a :ref:`new basket was created <create-a-basket-label>`
 
       -  APPROVE\_BASKET: an EDI basket was approved
 
       -  CANCEL\_ORDER: an order was canceled
 
-      -  CLOSE\_BASKET: a :ref:`basket was closed<ordering-closing-basket-label>`
+      -  CLOSE\_BASKET: a :ref:`basket was closed <ordering-closing-basket-label>`
 
-      -  CREATE\_FUND: a :ref:`fund was created<add-a-fund-label>`
+      -  CREATE\_FUND: a :ref:`fund was created <add-a-fund-label>`
 
       -  CREATE\_INVOICE\_ADJUSTMENT: an adjustment was added to an invoice
 
-      -  CREATE\_ORDER: an :ref:`order was added to a basket<add-to-basket-label>`
+      -  CREATE\_ORDER: an :ref:`order was added to a basket <add-to-basket-label>`
 
       -  DELETE\_FUND: a fund was deleted
 
       -  DELETE\_INVOICE\_ADJUSTMENT: an adjustment was deleted from an invoice
 
-      -  MODIFY\_BASKET: a :ref:`basket was edited<edit-basket-label>` (adding
+      -  MODIFY\_BASKET: a :ref:`basket was edited <edit-basket-label>` (adding
          or modifying orders)
 
       -  MODIFY\_BASKET\_HEADER: a basket's information (such as the basket
@@ -985,7 +985,7 @@ are the possible actions for each?
 
       -  MODIFY\_ORDER: an order was edited
 
-      -  RECEIVE\_ORDER: an :ref:`order was received<receiving-orders-label>`
+      -  RECEIVE\_ORDER: an :ref:`order was received <receiving-orders-label>`
 
       -  REOPEN\_BASKET: a closed basket was reopened
 
@@ -1009,7 +1009,7 @@ are the possible actions for each?
 
 -  AUTHORITIES
 
-   -  Records changes to :ref:`authority records<authorities-label>`
+   -  Records changes to :ref:`authority records <authorities-label>`
 
    -  Possible actions
 
@@ -1024,7 +1024,7 @@ are the possible actions for each?
 -  CATALOGUING
 
    -  Records changes to
-      :ref:`bibliographic records and items<bibliographic-records-label>`
+      :ref:`bibliographic records and items <bibliographic-records-label>`
 
    -  Possible actions
 
@@ -1039,35 +1039,35 @@ are the possible actions for each?
 
 -  CIRCULATION
 
-   -  Records :ref:`checkouts<check-out-(issuing)-label>`,
-      :ref:`checkins<check-in-(returning)-label>` and
-      :ref:`renewals<renewing-label>`
+   -  Records :ref:`checkouts <check-out-(issuing)-label>`,
+      :ref:`checkins <check-in-(returning)-label>` and
+      :ref:`renewals <renewing-label>`
 
    -  Possible actions
 
-      -  ISSUE: an :ref:`item was checked out<check-out-(issuing)-label>`
+      -  ISSUE: an :ref:`item was checked out <check-out-(issuing)-label>`
 
-      -  RETURN: an :ref:`item was checked in<check-in-(returning)-label>`
+      -  RETURN: an :ref:`item was checked in <check-in-(returning)-label>`
 
-      -  RENEWAL: a :ref:`checkout was renewed<renewing-label>`
+      -  RENEWAL: a :ref:`checkout was renewed <renewing-label>`
 
    -  Enabled by the :ref:`IssueLog <IssueLog-label>`, :ref:`RenewalLog <RenewalLog-label>`, and :ref:`ReturnLog <ReturnLog-label>`
       system preferences
 
 -  CLAIMS
 
-   -  Records when :ref:`late orders are claimed<claims-and-late-orders-label>`
+   -  Records when :ref:`late orders are claimed <claims-and-late-orders-label>`
 
    -  Possible actions
 
       -  ACQUISITION CLAIM: a
-         :ref:`late order was claimed<claims-and-late-orders-label>`
+         :ref:`late order was claimed <claims-and-late-orders-label>`
 
    -  Enabled by the :ref:`ClaimsLog <ClaimsLog-label>` system preference
 
 -  CRONJOBS
 
-   -  Records when a :ref:`cronjob<cron-jobs-label>` is run
+   -  Records when a :ref:`cronjob <cron-jobs-label>` is run
 
    -  Possible actions
 
@@ -1075,7 +1075,7 @@ are the possible actions for each?
 
 -  FINES
 
-   -  Records changes to :ref:`charges<fines-label>`
+   -  Records changes to :ref:`charges <fines-label>`
 
    -  Possible actions
 
@@ -1087,13 +1087,13 @@ are the possible actions for each?
       -  UPDATE: a charge was updated (only in the case of fines that are still
          accruing)
 
-      -  VOID: a :ref:`payment was voided<void-payments-label>`
+      -  VOID: a :ref:`payment was voided <void-payments-label>`
 
    -  Enabled by the :ref:`FinesLog <FinesLog-label>` system preference
 
 -  HOLDS
 
-   -  Records changes to :ref:`holds<holds-circulation-label>`
+   -  Records changes to :ref:`holds <holds-circulation-label>`
 
    -  Possible actions
 
@@ -1105,7 +1105,7 @@ are the possible actions for each?
          patron
 
       -  FILL: a hold was
-         :ref:`confirmed and put aside to await pickup<receiving-holds-label>`
+         :ref:`confirmed and put aside to await pickup <receiving-holds-label>`
 
       -  MODIFY: a hold was modified (the priority was changed, the expiration
          date changed, etc.)
@@ -1118,7 +1118,7 @@ are the possible actions for each?
 
 -  ILL
 
-   -  Records changes to :ref:`ILL requests<ill-requests-label>`.
+   -  Records changes to :ref:`ILL request <ill-requests-label>`.
 
    -  Possible actions
 
@@ -1131,7 +1131,7 @@ are the possible actions for each?
 
 -  MEMBERS
 
-   -  Records changes to the :ref:`patron files<patrons-label>`
+   -  Records changes to the :ref:`patron files <patrons-label>`
 
    -  Possible actions
 
@@ -1140,17 +1140,17 @@ are the possible actions for each?
 
       -  CHANGE PASS: a patron's password was changed
 
-      -  CREATE: a :ref:`new patron was added<add-a-new-patron-label>`
+      -  CREATE: a :ref:`new patron was added <add-a-new-patron-label>`
 
       -  DELCIRCMESSAGE: an internal message or OPAC message was deleted
 
       -  DELETE: a
-         :ref:`patron's account was deleted<delete-patron-account-label>`
+         :ref:`patron's account was deleted <delete-patron-account-label>`
 
-      -  MODIFY: a :ref:`patron's account was edited<editing-patrons-label>`
+      -  MODIFY: a :ref:`patron's account was edited <editing-patrons-label>`
 
       -  RENEW: a
-         :ref:`patron's membership was renewed<renew-patron-account-label>`
+         :ref:`patron's membership was renewed <renew-patron-account-label>`
 
    -  Enabled by the :ref:`BorrowersLog <BorrowersLog-label>` system preference
 
@@ -1174,12 +1174,12 @@ are the possible actions for each?
 - NOTICES
 
    -  Records changes to
-      :ref:`notice and slips templates<notices-and-slips-label>`.
+      :ref:`notice and slips templates <notices-and-slips-label>`.
 
    -  Possible actions
 
       -  CREATE: a
-         :ref:`new notice or slip template was created<adding-notices-and-slips-label>`
+         :ref:`new notice or slip template was created <adding-notices-and-slips-label>`
 
       -  DELETE: a notice or slip template was deleted
 
@@ -1206,7 +1206,7 @@ are the possible actions for each?
 
 -  REPORTS
 
-   -  Records changes to :ref:`reports<reports-label>`
+   -  Records changes to :ref:`reports <reports-label>`
 
    -  Possible actions
 
@@ -1235,20 +1235,20 @@ are the possible actions for each?
    -  Possible actions
 
       -  ADD: a new
-         :ref:`serial subscription was created<add-a-subscription-label>`
+         :ref:`serial subscription was created <add-a-subscription-label>`
 
       -  DELETE: a serial subscription was deleted
 
-      -  MODIFY: a :ref:`serial subscription was edited<edit-subscription-label>`
+      -  MODIFY: a :ref:`serial subscription was edited <edit-subscription-label>`
 
-      -  RENEW: a :ref:`serial subscription was renewed<renewing-serials-label>`
+      -  RENEW: a :ref:`serial subscription was renewed <renewing-serials-label>`
 
    -  Enabled by the :ref:`SubscriptionLog <SubscriptionLog-label>` system preference
 
 -  SYSTEMPREFERENCE
 
    -  Records changes to the
-      :ref:`system preferences<global-system-preferences-label>`
+      :ref:`system preferences <global-system-preferences-label>`
 
    -  Possible actions
 
@@ -1258,7 +1258,7 @@ are the possible actions for each?
 
       -  MODIFY: a system preference was edited, a configuration was added (in
          the case of
-         :ref:`Automatic item modifications by age<automatic-item-modifications-by-age-label>`
+         :ref:`Automatic item modifications by age <automatic-item-modifications-by-age-label>`
          for example), records were reindexed
 
 -  TRANSFERS

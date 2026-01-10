@@ -3647,8 +3647,8 @@ Values:
 Description:
 
 -  Setting this preference to 'Allow' will provide a link on the OPAC to
-   register for a new account. Using the other :ref:`self
-   registration <self-registration-label>` system preferences you
+   register for a new account. Using the other
+   :ref:`self registration <self-registration-label>` system preferences you
    can control how this preference will function.
 
    |opachomeloginform|
@@ -3665,12 +3665,12 @@ Description:
 
     Patrons registering via the OPAC will not need to be approved by a
     librarian. For this reason it is recommended that you set up a
-    provisional :ref:`patron category <patron-categories-label>` with no :ref:`circulation
-    rights <circulation-and-fines-rules-label>`. That way patrons will have to come in to
-    the library to verify their identity before being given circulation rights
-    at the library. Once the patron confirms their identity the library
-    staff can change the category to one with permissions to check items
-    out and place holds.
+    provisional :ref:`patron category <patron-categories-label>` with no
+    :ref:`circulation rights <circulation-and-fines-rules-label>`. That way
+    patrons will have to come in to the library to verify their identity before
+    being given circulation rights at the library. Once the patron confirms
+    their identity the library staff can change the category to one with
+    permissions to check items out and place holds.
 
 .. _patronselfregistrationadditionalinstructions-label:
 
@@ -3787,7 +3787,7 @@ self-registration screen \_\_\_
 Description:
 
 -  Using this preference, you can hide fields from the
-   :ref:`patron registration form in the OPAC<opac-self-registration-label>`.
+   :ref:`patron registration form in the OPAC <opac-self-registration-label>`.
 
 See also:
 
@@ -3946,7 +3946,7 @@ Values:
 Description:
 
 -  This system preference is used to prefill (or not) the login form on the
-   OPAC after :ref:`self-registration<opac-self-registration-label>`, so the
+   OPAC after :ref:`self-registration <opac-self-registration-label>`, so the
    patron doesn't have to type in the information.
 
 .. _patronselfregistrationverifybyemail-label:
@@ -4219,11 +4219,11 @@ Values:
 
 Description:
 
--  If you're :ref:`allowing patrons to make purchase
-   suggestions <suggestion-label>`, they will see the 'your purchase
-   suggestions' tab when logged in. By default, this tab displays the name of
-   the staff member who approved or rejected the purchase suggestion. This
-   preference controls if the patron sees the staff member's name or not.
+-  If you're :ref:`allowing patrons to make purchase suggestions <suggestion-label>`,
+   they will see the 'your purchase suggestions' tab when logged in. By default,
+   this tab displays the name of the staff member who approved or rejected the
+   purchase suggestion. This preference controls if the patron sees the staff
+   member's name or not.
 
 .. _opacsuggestionmandatoryfields-label:
 

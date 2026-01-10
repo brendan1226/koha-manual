@@ -22,8 +22,9 @@ First you will need to enable course reserves by setting the
 Next you will need to have all of your course instructors :ref:`added as
 patrons <add-a-new-patron-label>`.
 
-Next you will want to add a couple of new :ref:`authorized
-values <add-new-authorized-value-label>` for Departments and Terms.
+Next you will want to add a couple of new
+:ref:`authorized values <add-new-authorized-value-label>`
+for Departments and Terms.
 
 You may also want to create new :ref:`item types <adding-item-types-label>`,
 :ref:`collection codes (CCODE) <add-new-authorized-value-label>` or
@@ -81,7 +82,7 @@ and be searchable by any field in the course.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: courses page, course_reserves_table).
 
 .. _adding-reserve-materials-label:
@@ -126,7 +127,7 @@ see them on the course page.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: reserves page, course_reserves_table).
 
 You also have the possibility of adding several items at the same time.
@@ -155,7 +156,7 @@ have only one course, you will just see the contents of that one course).
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: course_reserves_table).
 
 You can search course reserves by any field (course number, course name,
@@ -167,5 +168,5 @@ Clicking a course name will show you the details and reserve items.
 .. Note::
 
    You can customize the columns of this table in the
-   :ref:`'Table settings'<column-settings-label>` section of the
+   :ref:`Table settings <column-settings-label>` section of the
    Administration module (table id: course-items-table).
