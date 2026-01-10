@@ -3343,9 +3343,7 @@ See also:
 .. _trackclicks-label:
 
 TrackClicks
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-Default: Don't track
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: \_\_\_ links that patrons click on.
 
@@ -3357,21 +3355,30 @@ Values:
 
 -  Track anonymously
 
+Default: Don't track
+
 Description:
 
--  By setting this preference to one of the track options you will allow
-   Koha to track every link clicked in Koha. This data will be stored in
-   a database table so that you can run reports against that data. If
-   you choose to 'Track' clicks then Koha will record both the link
-   clicked and the logged in user who clicked the link. If you choose to
-   'Track anonymously' then the borrowernumber will not be recorded, but
-   the rest of the data will.
+-  Setting this system preference to one of the tracking options allows Koha
+   to track links clicked on OPAC record detail pages. This includes links to
+   online resources (856$u) and item URLs (952$u) (MARC21).
 
-       **Note**
+-  You can run reports using the data stored in the :code:`linktracker` database
+   table.
 
-       Remember to update your local privacy policies and link to them
-       from the OPAC to notify your users that you are tracking their
-       information.
+-  If you choose to track link clicks, then Koha records the bibliographic
+   record number, item number, borrower number for any logged in patron, the
+   link, and the date and time.
+
+-  If you choose to track link clicks anonymously, then the borrower number
+   for any logged in patron is not recorded.
+
+.. Note::
+
+   Remember to update your local privacy policies and link to them from the
+   OPAC. Consider setting the :ref:`PrivacyPolicyURL <privacy-policy-url-label>`
+   and enabling the :ref:`PrivacyPolicyConsent <privacypolicyconsent-label>`
+   system preference.
 
 .. _restricted-page-label:
 
