@@ -1277,6 +1277,10 @@ and NEW DVDS item types in the advanced search form by 'NEW'. When a patron
 chooses the searched for the category 'NEW', they will search multiple item
 types with a single search.
 
+.. Note::
+
+   Search categories are used in the OPAC only.
+
 .. _lang-av-category-label:
 
 LANG
