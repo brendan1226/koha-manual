@@ -1125,11 +1125,12 @@ for example), you can add it to your crontab.
 
     **DESCRIPTION**
 
-    If the :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system preference is enabled after borrowers have
-    been created in the DB, those borrowers won't have messaging transport
-    preferences default values as defined for their borrower category. So you would
-    have to modify each borrower one by one if you would like to send them 'Hold
-    Filled' notice for example.
+    If the :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
+    system preference is enabled after borrowers have been created in the DB,
+    those borrowers won't have messaging transport preferences default values as
+    defined for their borrower category. So you would have to modify each
+    borrower one by one if you would like to send them 'Hold Filled' notice
+    for example.
 
     This script creates/overwrites messaging preferences for all borrowers and sets
     them to default values defined for the category they belong to (unless you
@@ -1283,12 +1284,6 @@ patrons. Messages are queued in the message queue by other scripts, such as
 :ref:`overdue\_notices.pl <cron-overdue-notice-label>`, and
 :ref:`holds\_reminder.pl <cron-holdsreminder-label>`.
 
-.. Note::
-
-   Requires that
-   :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` be
-   set to 'Allow'.
-
 Frequency suggestion: 1-4 hours
 
     **DESCRIPTION**
@@ -1349,23 +1344,23 @@ Frequency suggestion: 1-4 hours
 
 .. _cron-advanced-notice-label:
 
-Advanced notice
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Advance notices
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Script path: misc/cronjobs/advance\_notices.pl
 
 Does: prepares "pre-due" notices and "item due" notices for patrons who
-request them prepares notices for patrons for items just due or coming
-due soon. requires
-:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` to be
-on
+request them, prepares notices for patrons for items just due or coming
+due soon, requires setting
+:ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` to
+'Allow'
 
 Frequency suggestion: nightly
 
-    **Note**
+.. Note::
 
-    This script does not actually send the notices. It queues them in
-    the :ref:`message queue <cron-message-queue-label>` for later
+   This script does not actually send the notices. It queues them in
+   the :ref:`message queue <cron-message-queue-label>` for later.
 
 .. _cron-overdue-notice-label:
 

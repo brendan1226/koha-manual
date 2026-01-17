@@ -2004,7 +2004,7 @@ Description:
        **Important**
 
        This preference requires that you have
-       :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
+       :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
        set to 'Allow'
 
 .. _rentalfeescheckoutconfirmation-label:

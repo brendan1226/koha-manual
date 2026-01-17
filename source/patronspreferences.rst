@@ -980,56 +980,44 @@ EnhancedMessagingPreferences
 Asks: \_\_\_ staff to manage which notices patrons will receive and when
 they will receive them.
 
-Default: Allow
-
 Values:
-
--  Allow
 
 -  Don't allow
 
-    **Important**
+-  Allow
 
-    This only applies to certain kinds of notices, overdue notices will
-    be sent based on the :ref:`library's rules <overdue-notice/status-triggers-label>`, 
-    not the patron's choice.
+Default: Allow
 
-    **Note**
+.. Important::
 
-    To manage if patrons have also access to these settings, use
-    :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`.
+   This only applies to courtesy notices. Overdue notices are sent based on the
+   :ref:`library's rules <overdue-notice/status-triggers-label>`, not the
+   patron's choice.
 
 Description:
 
--  These messages are in addition to the overdue notices that the
-   library sends. The difference between these notices and overdues is
-   that the patron can opt-in and out of these. Setting this preference
-   to 'Allow' will allow staff to choose for patrons to receive any one
-   of the following messages:
+-  Lets staff configure what notices are sent to patrons, apart from overdue
+   notices.
+  
+-  The default patron messaging preferences are set for each
+   :ref:`patron category <patron-categories-label>`. Staff can also set
+   individual patron messaging preferences when
+   :ref:`adding a new patron <add-a-new-patron-label>` or
+   :ref:`editing an existing patron <editing-patrons-label>`.
 
-   -  Item checkout: A notice that lists all the of the items the
-      patron has just checked out and/or renewed, this is an electronic
-      form of the checkout receipt
+-  See :ref:`patron messages <advance-notices-and-hold-notices-label>` for a
+   list of the available notices.
 
-   -  Item due: A notice on the day an item is due back at the library
-
-   -  Hold filled: A notice when you have confirmed the hold is waiting
-      for the patron
-
-   -  Item checkin: A notice that lists all the of the items the patron
-      has just checked in
-
-   -  Advanced notice: A notice in advance of the patron's items being
-      due (staff can choose the number of days in advance)
+-  To let patrons choose what notices they receive, set the 
+   :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+   system preference to 'Show'.
 
 .. _enhancedmessagingpreferencesopac-label:
 
 EnhancedMessagingPreferencesOPAC
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ patron messaging setting on the OPAC
-
-Default: Show
+Asks: \_\_\_ patron messaging setting on the OPAC.
 
 Values:
 
@@ -1037,33 +1025,20 @@ Values:
 
 -  Show
 
-    **Important**
+Default: Show
 
-    :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
-    must be enabled for messaging options to show in the OPAC
+.. Important::
+
+   :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
+   must be enabled for messaging settings to show in the OPAC.
 
 Description:
 
--  These messages are in addition to the overdue notices that the
-   library sends. The difference between these notices and overdues is
-   that the patron can opt-in and out of these. Setting this preference
-   to 'Allow' will allow patrons to choose to receive any one of the
-   following messages:
+-  Lets patrons choose what courtesy notices they receive, apart from overdue
+   notices.
 
-   -  Item checkout: A notice that lists all the of the items the
-      patron has just checked out and/or renewed, this is an electronic
-      form of the checkout receipt
-
-   -  Item due: A notice on the day and item is due back at the library
-
-   -  Hold filled: A notice when you have confirmed the hold is waiting
-      for the patron
-
-   -  Item checkin: A notice that lists all the of the items the patron
-      has just checked in
-
-   -  Advanced notice: A notice in advance of the patron's items being
-      due (The patron can choose the number of days in advance)
+-  See :ref:`patron messages <advance-notices-and-hold-notices-label>` for a
+   list of the available notices.
 
 .. _fallbacktosmsifnoemail-label:
 
@@ -1143,7 +1118,7 @@ See also: :ref:`TalkingTechItivaPhoneNotification <talkingtechitivaphonenotifica
 .. Note::
 
    This system preference requires that the
-   :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` be
+   :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` be
    set to 'Allow'.
 
 .. Warning::
@@ -1283,7 +1258,7 @@ See also: :ref:`PhoneNotification <phonenotification-label>`
 .. Note::
 
    This system preference requires that the
-   :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` be
+   :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` be
    set to 'Allow'.
 
 .. Warning::

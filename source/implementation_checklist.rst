@@ -326,7 +326,7 @@ rules and preferences for circulation.
    -  Set up :ref:`hold notices that didn't send for printing <cron-print-hold-notices-label>` 
       (daily after overdues and message queue)
 
-   -  Decide when the system :ref:`queues the advanced notice of items due <cron-advanced-notice-label>` 
+   -  Decide when the system :ref:`queues the advance notice of items due <cron-advanced-notice-label>` 
       (daily)
 
    -  Find holds that need to be :ref:`resumed and remove suspension <cron-unsuspend-holds-label>` 
@@ -372,10 +372,10 @@ accounts.
    -  :ref:`AutoEmailNewUser <autoemailnewuser-label>` : Determine if the patrons get an email
       confirming the creation of their account
 
-   -  :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` : Decide if staff can choose from a 
+   -  :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` : Decide if staff can choose from a 
       series of notices (other than overdues) for patrons
 
-   -  :ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`: Decide if patrons can choose 
+   -  :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`: Decide if patrons can choose 
       from a series of notices (other than overdues) for themselves
 
    -  :ref:`patronimages <patronimages-label>` : Decide if you want to save patron pictures in your 

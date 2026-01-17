@@ -1532,7 +1532,7 @@ Here are some of what those notices do:
 -  PREDUE
 
    -  This notice is sent as the
-      :ref:`'Advanced notice' <advance-notices-and-hold-notices-label>` when an
+      :ref:`'advance notice' <advance-notices-and-hold-notices-label>` when an
       item is due
 
    -  This notice is used if two criteria are met:
@@ -1554,7 +1554,7 @@ Here are some of what those notices do:
 -  PREDUEDGST
 
    -  This notice is sent as the
-      :ref:`'Advanced notice' digest <advance-notices-and-hold-notices-label>`
+      :ref:`'advance notice' digest <advance-notices-and-hold-notices-label>`
       for all items that are due
 
    -  This notice is used if two criteria are met:
@@ -1566,7 +1566,7 @@ Here are some of what those notices do:
       #. The patron has requested to receive this notice as a digest
 
          -  If :ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
-            is set to 'Show', patrons will be able to choose their messaging
+            is set to 'Show', patrons can choose their messaging
             preferences in their online account in the
             :ref:`Messaging tab <your-messaging-label>`.
 

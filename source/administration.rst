@@ -2305,7 +2305,7 @@ To add a new patron category click 'New category' at the top of the page
    .. Note::
 
       This requires that you have
-      :ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
+      :ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
       system preference set to 'Allow'.
 
    .. Warning::
@@ -8291,8 +8291,8 @@ to save.
     |image1216|
 
 These options will appear in the OPAC for patrons to choose from on the
-:ref:`messaging tab <your-messaging-label>` if you have
-:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>`
+:ref:`Messaging tab <your-messaging-label>` if you have
+:ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>`
 enabled.
 
     |image1217|

@@ -1658,29 +1658,30 @@ top of this list.
 .. _your-messaging-label:
 
 Messaging
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If your library has the
-:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` and the
-:ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`
-preferences set to 'Allow' then your patrons will be able to choose
-which messages they receive from the library (with the exception of
-overdue notices which the library controls).
+:ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` system
+preference set to 'Allow' and the
+:ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
+system preference set to 'Show', then patrons are able to choose
+the messages they receive from the library (with the exception of
+overdue notices, which the library controls).
 
 |image1027|
 
-If you use an outside driver for sending text messages set with the
-:ref:`SMSSendDriver <SMSSendDriver-label>` preference, you will see an
-additional column to receive these messages as SMS (or text messages)
-and a field for a cell (or SMS) number.
+If you use an SMS driver for sending text messages set with the
+:ref:`SMSSendDriver <SMSSendDriver-label>` system preference, you will see an
+additional column to select these messages as SMS (or text messages)
+and a field for a mobile phone (or SMS) number.
 
 |image1028|
 
-If you are using the Email protocol for sending text messages set with
-the :ref:`SMSSendDriver <SMSSendDriver-label>` preference, you will see an
+If you are using the Email protocol for sending text messages set with the
+:ref:`SMSSendDriver <SMSSendDriver-label>` system preference, you will see an
 additional column to receive these messages as SMS (or text messages), a
-field for a cell (or SMS) number, and a pull down listing
-:ref:`cellular providers entered in administration <sms-cellular-providers-label>`.
+field for a mobile phone (or SMS) number, and a pull down listing
+:ref:`cellular providers <sms-cellular-providers-label>`.
 
 |image1029|
 
@@ -1689,64 +1690,22 @@ service you will see an additional column to receive these messages via Phone.
 
 |image1311|
 
--  These notices are:
+See :ref:`patron messages <advance-notices-and-hold-notices-label>` for a list
+of the available notices.
 
-   -  Advanced notice: A notice in advance of the patron's items being
-      due (The patron can choose the number of days in advance)
+Patrons can choose to receive notices as a digest by checking the 'Digests only'
+checkbox, along with the delivery method. A digest combines all the messages for
+a notice type into one email (for example, all items due in three days), instead
+of sending multiple emails.
 
-   -  Item checkout: A notice that lists all the of the items the
-      patron has just checked out and/or renewed, this is an electronic
-      form of the checkout receipt
+If the :ref:`TranslateNotices <TranslateNotices-label>` system preference is set
+to 'Allow', the patron will also see an option to choose 'Preferred language for
+notices' with a dropdown list of available languages.
 
-   -  Hold filled: A notice when you have confirmed the hold is waiting
-      for the patron
+.. Important::
 
-   -  Item due: A notice on the day and item is due back at the library
-
-   -  Item check-in: A notice that lists all the of the items the
-      patron has just checked in
-
-      .. Note::
-
-        This notice can be customized by editing the CHECKIN notice in the
-        :ref:`Notices and slips tool <notices-and-slips-label>`.
-
-   -  Item checkout: A notice that lists all the of the items the patron has just
-      checked out and/or renewed, this is an electronic form of the checkout
-      receipt
-
-      .. Note::
-
-         This notice can be customized by editing the CHECKOUT notice in the
-         :ref:`Notices and slips tool <notices-and-slips-label>`.
-
-   -  Auto renewal: A notice that notifies the patron that their checkouts have
-      been automatically renewed, or if there was a problem with their automatic
-      renewal.
-
-      .. Note::
-
-         This notice can be customized by editing the AUTO\_RENEWAL or
-         AUTO\_RENEWAL\_DGST notices in the
-         :ref:`Notices and slips tool <notices-and-slips-label>`.
-
-      -  This option will only appear if the
-         :ref:`AutoRenewalNotices <AutoRenewalNotices-label>` is set to
-         "according to patrons messaging preferences".
-
-Patrons can choose to receive their notices as a digest by checking the
-'Digest only?' box along with the delivery method. A digest is a
-combination of all the messages of that type (so all items due in 3 days
-in one email) in to one email instead of multiple emails for each alert.
-
-If the :ref:`TranslateNotices <TranslateNotices-label>` preference is set to Allow the patron will also see
-an option to choose 'Preferred language for notices' with a dropdown list of available languages.
-
-    **Important**
-
-    You must choose a delivery method (SMS or email or phone) along with
-    'Digest only?' if you would like to receive a digest of the
-    messages.
+   You must choose a delivery method (SMS or email or phone) along with
+   'Digests only' if you would like to receive a digest of the messages.
 
 .. _your-lists-label:
 

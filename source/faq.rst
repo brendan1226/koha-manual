@@ -881,7 +881,7 @@ field in the borrower\_message\_preferences table?
 
 **Answer**:
 
--  2 = advanced notice
+-  2 = advance notice
 
 -  6 = item checkout
 

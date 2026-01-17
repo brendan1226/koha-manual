@@ -1610,7 +1610,7 @@ For libraries that use
 HOLDDGST and can be customized in the
 :ref:`notices and slips tool <notices-and-slips-label>`. Staff can choose the
 'Digests only' option in patron files. If the
-:ref:`EnhancedMessagingPreferencesOPAC <EnhancedMessagingPreferencesOPAC-label>`
+:ref:`EnhancedMessagingPreferencesOPAC <enhancedmessagingpreferencesopac-label>`
 system preference is set to 'show', patrons will be able to modify their
 messaging preferences in their online account.
 

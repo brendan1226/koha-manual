@@ -145,7 +145,7 @@ To use,
 system preference must be turned on.
 
 If you wish to process PREOVERDUE or RESERVES messages, you'll need the
-:ref:`EnhancedMessagingPreferences <EnhancedMessagingPreferences-label>` system
+:ref:`EnhancedMessagingPreferences <enhancedmessagingpreferences-label>` system
 preference turned on, and patrons to have filled in a preference for
 receiving these notices by phone.
 
