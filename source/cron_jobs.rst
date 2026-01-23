@@ -2351,7 +2351,8 @@ Frequency suggestion: nightly
 
          -  Followed by a number of days.
 
-         -  To purge entries from the action\_logs table older than the number of days specified.
+         -  To purge entries from the action\_logs table older than the number
+            of days specified.
 
          -  Defaults to 180 days if no number specified.
 
@@ -2363,6 +2364,20 @@ Frequency suggestion: nightly
 
          -  See :ref:`action logs modules and actions <faq-action-logs-modules>`
             for the module names.
+      
+      -  :code:`--log-action`
+
+         -  Specify which actions to purge from the logs.
+
+         -  This option is repeatable.
+
+         -  See :ref:`action logs modules and actions <faq-action-logs-modules>`
+            for the action names.
+         
+         -  This parameter can be used in conjunction with :code:`--log-module`.
+            E.g. :code:`--logs 30 --log-module=MEMBERS --log-action=CREATE` will
+            remove from the action\_logs table the CREATE action entries related
+            to the MEMBERS module and older than 30 days.
 
       -  :code:`--preserve-log`
 
