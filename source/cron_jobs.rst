@@ -2358,7 +2358,7 @@ Frequency suggestion: nightly
 
       -  :code:`--log-module`
 
-         -  Specify which action\_log modules to purge.
+         -  To specify which action\_log modules to purge.
 
          -  This option is repeatable.
 
@@ -2367,7 +2367,7 @@ Frequency suggestion: nightly
       
       -  :code:`--log-action`
 
-         -  Specify which actions to purge from the logs.
+         -  To specify which actions to purge from the logs.
 
          -  This option is repeatable.
 
@@ -2381,7 +2381,7 @@ Frequency suggestion: nightly
 
       -  :code:`--preserve-log`
 
-         -  Specify which action\_log modules to exclude.
+         -  To specify which action\_log modules to exclude.
 
          -  This option is repeatable.
 
@@ -2495,13 +2495,67 @@ Frequency suggestion: nightly
 
          -  Followed by a number of days.
 
-         -  To purge entries from the statistics tables that are older than the specified number of
-            days.
+         -  To purge entries from the statistics tables that are older than the
+            specified number of days.
 
          .. Note::
 
-            The statistics table is often used in reports. Make sure you are aware of the
-            consequences before using this parameter.
+            The statistics table is often used in reports. Make sure you are
+            aware of the consequences before using this parameter.
+      
+      -  :code:`--statistics-type`
+
+         -  To specify which types of statistics to purge, e.g. localuse, issue,
+            return, renew, writeoff, payment. This corresponds to values stored
+            in the statistics.type column of the `Koha database <https://schema.koha-community.org/>` .
+
+         -  This option is repeatable.
+
+         -  This parameter should be used in conjunction with :code:`--statistics`.
+            E.g. :code:`--statistics 365 --statistics-type writeoff --statistics-type payment`
+            will remove from the statistics table any entries with type
+            writeoff or payment older than a year.
+         
+         -  If :code:`--statistics` is used without :code:`--statistics-type`,
+            all statistics types will be purged.
+         
+         .. Admonition:: Version
+
+            The :code:`--statistics-type` parameter was first introduced in
+            version 25.05 of Koha.
+
+      -  :code:`--statistics-type-pseudo`
+
+         -  To purge from the statistics table all entries with statistics types
+            that are being stored as pseudonymized transactions.
+
+         -  When :ref:`pseudonymization <pseudonymization-prefs>` is in use,
+            transactions are stored in both the statistics table and the
+            pseudonymized_transactions table. This parameter allows you to purge
+            the statistics table of entries that you can query using the
+            pseudonymized_transactions table instead.
+
+         -  This parameter should be used in conjunction with :code:`--statistics`.
+            E.g. :code:`--statistics 365 --statistics-type-pseudo`
+            will remove from the statistics tables any entries older than a year
+            with a type that is being stored in pseudonymized_transactions.
+         
+         -  This parameter can be used alongside :code:`--statistics-type`. E.g.
+            :code:`--statistics 365 --statistics-type-pseudo --statistics-type payment`
+            will remove from the statistics tables any entries older than a year
+            that either have a type being stored in pseudonymized_transactions
+            or the type payment.
+
+         -  See also the :code:`--pseudo-transactions` parameter.
+
+         .. Admonition:: Version
+
+            The :code:`--statistics-type-pseudo` parameter was first introduced
+            in version 25.05 of Koha.
+            
+            At this time, the pseudonymized_transactions table only stores
+            statistics of types issue, localuse, return and renew so only
+            those would be purged from the statistics table.
 
       -  :code:`--temp-uploads`
 

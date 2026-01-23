@@ -281,6 +281,23 @@ This system preference was moved to the
 This system preference was moved to the
 :ref:`HTML customization <html-customizations-label>` tool.
 
+.. _whats-new-25-05-command-line-tools-label:
+
+New and improved command-line tools
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**cleanup\_database.pl**
+
+New parameters were added to the :ref:`cleanup\_database.pl <cron-clean-up-database-label>`
+script.
+
+-  :code:`--statistics-type`: to specify which types of statistics to purge,
+   e.g. localuse, issue, return, renew, writeoff, payment.
+
+-  :code:`--statistics-type-pseudo`: to purge from the statistics table all
+   entries with statistics types that are also being stored as pseudonymized
+   transactions.
+
 .. _whats-new-24-11-label:
 
 24.11
