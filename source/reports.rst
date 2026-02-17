@@ -802,8 +802,13 @@ Library limitations for saved reports
       (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`) 
       can set or change report library limits.
 
+   -  Staff with the 
+      :ref:`manage_report_limits permission <permission-manage-report-limits-label>`
+      (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`) 
+      have access to a Show reports option in the Filter pane on the leftside of the screen. Selecting 'Show all reports' from this option will show all reports regardless of limits placed on the reports.
+
    -  Other staff will only see and run reports that include their home library 
-      in the report's library limitation list.
+      in the report's library limitation list and reports that have no library limits set.
 
    -  If a staff member has report permissions but is not included in a report's 
       library limitation list, they will see an "access denied" message for that 
