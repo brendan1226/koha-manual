@@ -787,6 +787,27 @@ the page.
 -  Fetch all data for chart: make all the data visible to make a chart with all
    the data.
 
+.. _library-limitations-saved-reports-label:
+
+Library limitations for saved reports
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Note::
+
+   -  If the :ref:`LimitReportsByBranch <limitreportsbybranch-label>` system 
+      preference is enabled, saved reports can be limited to specific libraries.
+
+   -  Only staff with the 
+      :ref:`manage_report_limits permission <permission-manage-report-limits-label>`
+      (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`) 
+      can set or change report library limits.
+
+   -  Other staff will only see and run reports that include their home library 
+      in the report's library limitation list.
+
+   -  If a staff member has report permissions but is not included in a report's 
+      library limitation list, they will see an "access denied" message for that 
+      report.
 
 .. _send-report-output-to-batch-modification-tools-label:
 
