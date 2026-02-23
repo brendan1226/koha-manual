@@ -807,55 +807,109 @@ Batch delete patrons
 
 Script path: misc/cronjobs/delete\_patrons.pl
 
-Does: deletes patron records in batch based on date not borrowed since,
-expired before, last seen, category code, or library branch.
+Does: deletes patron records in batch based on specified parameters. This script
+will delete patrons even if they have holds, ILL requests, suggestions or
+restrictions. It will not delete and instead skip patrons who are guarantors for
+other accounts, have loans, have money owing or in credit, are marked as
+protected, have staff permissions.
 
-     **Note**
+Frequency suggestion: nightly for regular removal of patrons based on date
+periods.
 
-     Dates should be in ISO format, e.g., 2013-07-19, and can be
-     generated with date -d '-3 month' "+%Y-%m-%d".
+.. Tip::
 
-     **Important**
+   The options to select the patron records to delete are cumulative. For
+   example, supplying both :code:`--expired_before` and :code:`--library`
+   specifies that patron records must meet *both* conditions to be selected for
+   deletion.
 
-     The options to select the patron records to delete are **cumulative**.
-     For example, supplying both --expired_before and --library specifies
-     that patron records must meet *both* conditions to be selected for deletion.
+**PARAMETERS**
 
-     **PARAMETERS**
+-  :code:`-h` or :code:`--help`
 
-     -  --not_borrowed_since
-        Delete patrons who have not borrowed since this date.
+   -  Display help message.
 
-        .. Warning::
+-  :code:`-v` or :code:`--verbose`
 
-           Patrons who have all their old checkouts anonymized will have an
-           empty circulation history and be deleted if this option is used.
-           Anonymization can happen because the patron has borrowers.privacy = 2,
-           through :ref:`cronjobs doing anonymization <cron-anonymize-patron-data-label>`
-           or by the :ref:`patron choosing to anonymize their history in the OPAC <your-privacy-label>`.
+   -  Verbose mode.
 
+-  :code:`-c` or :code:`--confirm`
 
-     -  --expired_before
-        Delete patrons with an account expired before this date.
+   -  Add this option after your other parameters to actually delete patrons.
 
-     -  --last_seen
-        Delete patrons who have not been connected since this date.
-        The system preference :ref:`TrackLastPatronActivity <TrackLastPatronActivity-label>` must be
-        enabled to use this option.
+   -  Without it, the script will only report on the patron records it would
+      have deleted.
 
-     -  --category_code
-        Delete patrons who have this category code.
+.. Note::
 
-     -  --library
-        Delete patrons in this library.
+   All dates should be in ISO format, e.g., 2024-07-22. Periods can be generated
+   with :code:`date -d '-3 month' --iso-8601`.
 
-     -  -c|--confirm
-        This flag must be provided in order for the script to actually
-        delete patron records. If it is not supplied, the script will
-        only report on the patron records it would have deleted.
+-  :code:`--not_borrowed_since`
 
-     -  -v|--verbose
-        Verbose mode.
+   -  Delete patrons who have not borrowed since this date.
+
+   .. Warning::
+
+      Patrons who have all their old checkouts anonymized will have an
+      empty circulation history; they will be deleted if this option is used.
+      Anonymization can happen because the patron has borrowers.privacy = 2,
+      through :ref:`cronjobs doing anonymization <cron-anonymize-patron-data-label>`
+      or by the :ref:`patron choosing to anonymize their history in the OPAC <your-privacy-label>`.
+
+-  :code:`--expired_before`
+
+   -  Delete patrons whose account expiration date is before this date.
+
+-  :code:`--last_seen`
+
+   -  Delete patrons whose borrowers.lastseen date is before this date.
+   
+   -  For this parameter to have an effect, the system preference :ref:`TrackLastPatronActivityTriggers <tracklastpatronactivitytriggers-label>`
+      must be in use.
+
+-  :code:`--category_code`
+
+   -  Delete patrons who have this category code.
+
+   -  This parameter can be used multiple times for additional category codes,
+      e.g. :code:`--category_code AB --category_code CD`
+
+-  :code:`--library`
+
+   -  Delete patrons at this library.
+
+-  :code:`--without_restriction_type`
+
+   .. Admonition:: Version
+
+      This parameter was first introduced in version 25.05 of Koha.
+
+   -  Delete patrons who do not have a restriction of the type specified.
+      
+      -  In effect, the script will not delete patrons who have restrictions of
+         this type. It will delete patrons with any other type of restrictions.
+   
+   -  This parameter is repeatable, so multiple restriction types can be
+      specified.
+
+**USAGE EXAMPLES**
+
+.. code-block::
+
+   delete_patrons.pl --category_code AB --library PVL
+   --expired_before 2026-01-01 --confirm
+
+Will delete patrons in category code AB from library PVL whose accounts expired
+before 1 January 2026.
+
+.. code-block::
+
+   delete_patrons.pl --last_seen `date -d '-12 month' --iso-8601`
+   --without_restriction_type RETAIN --confirm
+
+Will delete patrons whose last seen date is more than 12 months ago and who do
+not have a restriction of type RETAIN.
 
 .. _cron-anonymize-patron-data-label:
 

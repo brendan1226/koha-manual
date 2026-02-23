@@ -298,6 +298,16 @@ script.
    entries with statistics types that are also being stored as pseudonymized
    transactions.
 
+**delete\_patrons.pl**
+
+A new parameter was added to the :ref:`delete\_patrons.pl <cron-delete-patrons-label>`
+script:
+
+-  :code:`--without_restriction_type`: to only delete patrons who do not have a
+   restriction of the type specified. In effect, the script will not delete
+   patrons who have restrictions of this type. It will delete patrons with any
+   other type of restrictions.
+
 .. _whats-new-24-11-label:
 
 24.11
