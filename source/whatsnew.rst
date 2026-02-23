@@ -1017,8 +1017,18 @@ have texts in different languages in a multilingual OPAC.
 
 .. _whats-new-24-05-command-line-tools-label:
 
-Improved command-line tools
+New and improved command-line tools
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**pseudonymize\_statistics.pl**
+
+The new :ref:`pseudonymize\_statistics.pl <cron-pseudonymize-existing-statistics-label>`
+script allows you to backfill the pseudonymized_transactions table with older
+transactions from the statistics table.
+
+This is useful if your library wants to use pseudonymized transactions from the
+time before the :ref:`Pseudonymization system preference <pseudonymization-prefs>`
+was enabled.
 
 **search\_for\_data\_inconsistencies.pl**
 

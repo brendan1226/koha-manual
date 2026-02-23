@@ -2108,7 +2108,7 @@ PseudonymizationPatronFields values:
 
 -  Zipcode
 
-PseudonymizationPatronFields default: none selected
+PseudonymizationPatronFields default: [None selected]
 
 PseudonymizationTransactionFields values:
 
@@ -2134,31 +2134,52 @@ PseudonymizationTransactionFields values:
 
 -  Transaction type
 
-PseudonymizationTransactionFields default: none selected
+PseudonymizationTransactionFields default: [None selected]
 
 Description:
 
--  These system preferences add a way to pseudonymize patron data while keeping useful transaction information for reporting. Pseudonymization can be part of the library's security and data protection practices, enabling the librarians to shorten the time they retain personal data in other Koha tables.
+-  These system preferences add a way to pseudonymize patron data while keeping
+   useful transaction information for reporting. Pseudonymization can be part of
+   the library's security and data protection practices, enabling the librarians
+   to shorten the time they retain personal data in other Koha tables.
 
--  Pseudonymized data is stored in database tables pseudonymized_transactions (for transactions and patron data) and pseudonymized_borrower_attributes (for patron attributes).
+-  Pseudonymized data is stored in database tables pseudonymized_transactions
+   (for transactions and patron data) and pseudonymized_borrower_attributes (for
+   patron attributes).
 
--  No direct identifiers for the patron are recorded; the pseudonymized_transactions table uses an encrypted version of the borrowernumber.
+-  No direct identifiers for the patron are recorded; the
+   pseudonymized_transactions table uses an encrypted version of the
+   borrowernumber.
 
--  After enabling the Pseudonymization system preference, edit the :ref:`patron attribute types <patron-attribute-types-label>` you want to record in the pseudonymized_borrower_attributes table. Mark those attributes as "Keep for pseudonymization".
+-  After enabling the Pseudonymization system preference, edit the :ref:`patron attribute types <patron-attribute-types-label>`
+   you want to record in the pseudonymized_borrower_attributes table. Mark those
+   attributes as "Keep for pseudonymization".
 
--  When Pseudonymization is enabled, data from fields selected in PseudonymizationPatronFields and PseudonymizationTransactionFields is recorded in the pseudonymized_transactions and pseudonymized_borrower_attributes tables. Entries are added for each new transaction (checkout, checkin, renew, on-site checkout). This is on top of transactions data being recorded in the usual database tables, e.g., issues and statistics.
+-  When Pseudonymization is enabled, data from fields selected in
+   PseudonymizationPatronFields and PseudonymizationTransactionFields is
+   recorded in the pseudonymized_transactions and pseudonymized_borrower_attributes
+   tables. Entries are added for each new transaction (checkout, checkin, renew,
+   on-site checkout). This is on top of transactions data being recorded in the
+   usual database tables, e.g., issues and statistics.
 
--  Values in the pseudonymization tables are recorded "as they are" at the time of the transaction. These tables are not affected by the deletion of patrons or items.
+-  Values in the pseudonymization tables are recorded "as they are" at the time
+   of the transaction. These tables are not affected by the deletion of patrons
+   or items.
 
--  Older entries in the pseudonymization tables can be deleted using the :ref:`clean up database script <cron-clean-up-database-label>`.
+-  Older entries in the pseudonymization tables can be deleted using the
+   :ref:`clean up database script <cron-clean-up-database-label>`.
 
-.. Note ::
+.. Note::
 
-	Data is not retrospectively added to the tables: only new transactions performed after Pseudonymization is enabled are recorded.
+	Data is not retrospectively added to the tables: only new transactions
+   performed after Pseudonymization is enabled are recorded. If you need older
+   transactions to be pseudonymized, use the :ref:`pseudonymize\_statistics.pl <cron-pseudonymize-existing-statistics-label>`
+   script.
 	
-.. Warning ::
+.. Warning::
 
-   For pseudonymization to work, :ref:`Bcrypt_settings <bcrypt-settings-faq>` must be filled in the Koha configuration file.
+   For pseudonymization to work, :ref:`Bcrypt_settings <bcrypt-settings-faq>`
+   must be filled in the Koha configuration file.
 
 .. _requirestrongpassword-label:
 

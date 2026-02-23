@@ -868,6 +868,75 @@ Does: removes borrowernumbers
 from circulation history so that the stats are kept, but the patron
 information is removed for privacy reasons.
 
+.. _cron-pseudonymize-existing-statistics-label:
+
+Pseudonymize existing statistics
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+	This script was first introduced in version 24.05 of Koha.
+
+Script path: misc/maintenance/pseudonymize\_statistics.pl 
+
+Does: backfills the pseudonymized_transactions table with older transactions
+from the statistics table.
+
+The pseudonymized_transactions table starts filling when the :ref:`Pseudonymization system preference <pseudonymization-prefs>`
+is enabled. If your library wants to use pseudonymized transactions from the
+time before the system preference was enabled, you can use this script to
+pseudonymize existing (previous) statistics.
+
+Frequency: rather than being run regularly, this script is more useful as a
+one-off. Once pseudonymization is enabled and the script has run once, there
+should be no need to run it again.
+
+**PARAMETERS**
+
+-  :code:`-h` or :code:`--help`
+
+   -  Display help message.
+
+-  :code:`-v` or :code:`--verbose`
+
+   -  Verbose mode.
+
+-  :code:`-c` or :code:`--confirm`
+
+   -  Confirm flag: add this option after your other parameters. Without it,
+      the script will run in test mode and no changes will be made.
+
+-  :code:`-b` or :code:`--before`
+
+   -  Specify a date and time. Any transactions performed at this time or before
+      will be pseudonymized.
+
+      -  The date and time should be in the format `"YYYY-MM-DD HH:MM:SS"`.
+
+      -  If using only a date, you can format it as `YYYY-MM-DD`.
+   
+   -  This is useful if you have had pseudonymization running for a while and
+      just need to pseudonymize transactions dating from before you enabled it.
+   
+   -  If you run the script without this parameter, all statistics dated from
+      just before the current time will be pseudonymized.
+
+.. Tip::
+
+   Check how far back entries date to in your statistics table before using this
+   script. If necessary, trim statistics with the
+   :ref:`cleanup\_database.pl script <cron-clean-up-database-label>`.
+
+**USAGE EXAMPLE**
+
+   .. code-block::
+
+      pseudonymize_statistics.pl --before "2024-12-31 23:59:59" --confirm
+
+   Creates transactions in the pseudonymized_transactions table from
+   transactions in the statistics table dated 31 December 2024 at 23:59:59 or
+   before.
+
 .. _cron-restrict-patrons-failed-notices-label:
 
 Restrict patrons with failed notices
