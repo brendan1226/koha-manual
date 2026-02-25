@@ -456,6 +456,9 @@ These staff permissions were added in version 24.11:
 -  :ref:`create\_public\_lists <permission-create-public-lists-label>`: ability
    to create public lists.
 
+-  :ref:`merge\_borrowers <permission-merge-borrowers-label>`: ability to
+   merge patron records.
+
 -  :ref:`suggestions\_create <permission-suggestions-create-label>`: ability to
    create new purchase suggestions.
 

@@ -783,6 +783,11 @@ If you accidentally end up with one patron with two cards it is possible
 to merge their records together so that you don't lose their loan history
 or holds.
 
+.. Note::
+
+   Merging patrons requires the
+   :ref:`merge\_borrowers permission <permission-merge-borrowers-label>`.
+
 -  In the patron list, check the boxes next to the records you want to
    merge and click on the 'Merge selected patrons' button.
 
@@ -1428,6 +1433,14 @@ search for and view patron files.
    Staff members with this permission, but without the
    :ref:`edit\_borrowers permission <permission-edit-borrowers-label>` will be
    able to view patrons, but not add new patrons or edit existing patrons.
+
+.. _permission-merge-borrowers-label:
+
+Merge patrons (merge\_borrowers)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission grants the right to
+:ref:`merge patron records <merge-patron-records-label>`.
 
 .. _permission-send-messages-to-borrowers-label:
 
