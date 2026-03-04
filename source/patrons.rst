@@ -3505,10 +3505,6 @@ The Transactions tab will show you the following columns:
 
 -  Note: any notes about this charge/payment
 
-   -  If you're allowing patrons to pay fines via the OPAC with PayPal
-      (:ref:`EnablePayPalOpacPayments <enablepaypalopacpayments-and-paypalsandboxmode-label>`) you
-      will see a Note that says 'PayPal' for items paid this way
-
 -  Amount: the total amount of the payment or charge
 
 -  Outstanding: the amount still due on charge

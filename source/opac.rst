@@ -1432,27 +1432,6 @@ accounting at the library.
 
 |image1014|
 
-If you are allowing patrons to pay their fines using PayPal with the
-:ref:`EnablePayPalOpacPayments <enablepaypalopacpayments-and-paypalsandboxmode-label>` preference
-there will be checkboxes to the left of each fine with an outstanding
-amount.
-
-|image1306|
-
-At the bottom the patron will see the option to pay with PayPal for the
-items they have checked.
-
-|image1015|
-
-After paying they will be presented with a confirmation
-
-|image1307|
-
-And you will see that the fine was paid using PayPal on the staff
-side.
-
-|image1308|
-
 .. _your-details-label:
 
 Your personal details
