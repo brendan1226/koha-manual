@@ -2224,11 +2224,11 @@ Description:
 
 .. Note::
 
-	Data is not retrospectively added to the tables: only new transactions
+   Data is not retrospectively added to the tables: only new transactions
    performed after Pseudonymization is enabled are recorded. If you need older
    transactions to be pseudonymized, use the :ref:`pseudonymize\_statistics.pl <cron-pseudonymize-existing-statistics-label>`
    script.
-	
+
 .. Warning::
 
    For pseudonymization to work, :ref:`Bcrypt_settings <bcrypt-settings-faq>`
