@@ -898,9 +898,7 @@ Authentication
 staffShibOnly
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Asks: \_\_\_ staff to login by means other than Shibboleth.
-
-Default: Allow
+Asks: \_\_\_ staff to log in by means other than Shibboleth.
 
 Values:
 
@@ -908,10 +906,12 @@ Values:
 
 -  Don't allow
 
+Default: Allow
+
 Description:
 
--  This system preference allows you to limit the login to the staff interface 
-   to login through Shibboleth.
+-  This system preference allows you to limit logging in to the staff interface
+   to Shibboleth.
 
 .. _twofactorauthentication-label:
 
