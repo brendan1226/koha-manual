@@ -267,6 +267,40 @@ See also:
 
 -  :ref:`SCOBatchCheckoutsValidCategories <scobatchcheckoutsvalidcategories-label>`
 
+.. _booking-module-label:
+
+Booking module
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. _enablebooking-label:
+
+EnableBooking
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was first introduced in version 25.11 of Koha.
+   In previous versions, there is no off switch for bookings; the elements
+   relating to this feature are always visible.
+
+Asks: \_\_\_ the booking module.
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Default: Enable
+
+Description:
+
+-  This system preference controls whether elements part of the :ref:`bookings <bookings-label>`
+   feature appear in the staff interface.
+
+-  It is useful for libraries that do not use bookings and want to hide all
+   mentions of the feature. To achieve this, set the system preference to 'Disable'.
+
 .. _checkin-policy-label:
 
 Checkin policy

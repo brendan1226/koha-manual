@@ -57,6 +57,15 @@ preferences were moved to the
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _whats-new-25-11-new-system-preference-enablebooking-label:
+
+EnableBooking
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you do not use :ref:`bookings <bookings-label>`, disable the feature with the
+new :ref:`EnableBooking <enablebooking-label>` system preference. Doing this will
+hide all mentions of bookings in the staff interface.
+
 .. _whats-new-25-11-new-system-preference-facetsortinglocale-label:
 
 FacetSortingLocale
