@@ -57,6 +57,15 @@ preferences were moved to the
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _whats-new-25-11-new-system-preference-displaypublisheddate-label:
+
+DisplayPublishedDate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you have serial subscriptions set to create items when receiving issues, you
+can use the :ref:`DisplayPublishedDate <displaypublisheddate-label>` system
+preference to hide or show the publication date on the item record.
+
 .. _whats-new-25-11-new-system-preference-enablebooking-label:
 
 EnableBooking
