@@ -3744,11 +3744,19 @@ elsewhere in Koha.
    amount in the :ref:`patron's category <adding-a-patron-category-label>` 
    settings.
 
--  RESERVE\_EXPIRED (Hold waiting too long): this is charged automatically 
-   to the patron's account if they haven't picked up their hold after the 
-   number of days defined in the :ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>` 
-   system preference. The amount is set in the :ref:`ExpireReservesMaxPickUpDelayCharge <ExpireReservesMaxPickUpDelayCharge-label>` 
+-  RESERVE\_EXPIRED (Hold waiting too long): this is charged automatically
+   to the patron's account if they haven't picked up their hold after the
+   number of days defined in the :ref:`ExpireReservesMaxPickUpDelay <ExpireReservesMaxPickUpDelay-label>`
+   system preference. The amount is set in the :ref:`ExpireReservesMaxPickUpDelayCharge <ExpireReservesMaxPickUpDelayCharge-label>`
    system preference.
+
+-  CASHUP\_DEFICIT (Cash register deficit): this is charged automatically
+   during a :ref:`cashup <cash-management-register-cashup-label>` when the
+   actual cash counted in the register is less than the expected amount. The
+   amount represents the missing cash and is backdated to just before the
+   cashup period to ensure it's included in the cashup reconciliation. This
+   debit is not linked to any patron account and serves as an audit record for
+   the cash register.
 
 .. _add-debit-type-label:
 
@@ -3923,6 +3931,14 @@ elsewhere in Koha. They can not be deleted.
    :ref:`refunding the payment of a fine or charge <charging-fines/actions-label>`.
 
 -  WRITEOFF (Writeoff): this is used when :ref:`writing off a fine or charge <pay-and-writeoff-fines-label>`.
+
+-  CASHUP\_SURPLUS (Cash register surplus): this is applied automatically
+   during a :ref:`cashup <cash-management-register-cashup-label>` when the
+   actual cash counted in the register is more than the expected amount. The
+   amount represents the extra cash found and is backdated to just before the
+   cashup period to ensure it's included in the cashup reconciliation. This
+   credit is not linked to any patron account and serves as an audit record for
+   the cash register.
 
 .. _add-credit-type-label:
 

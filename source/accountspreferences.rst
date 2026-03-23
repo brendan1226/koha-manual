@@ -118,6 +118,77 @@ Description:
 -  This preference enables the :ref:`cash registers <cashregisters-label>`
    feature in the administration module.
 
+.. _cashupreconciliationnoteauthorisedvalue-label:
+
+CashupReconciliationNoteAuthorisedValue
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: Use authorized value category \_\_\_ for reconciliation notes during
+cashup.
+
+Default: (empty - allow free text entry)
+
+Description:
+
+-  This system preference allows you to restrict cashup reconciliation notes to
+   a predefined list of authorized values for standardization and consistency.
+
+-  When configured with an authorized value category (e.g. CASHUP_NOTE), staff
+   performing a :ref:`cashup <cash-management-register-cashup-label>` will see
+   a dropdown menu with predefined note options instead of a free text field.
+
+-  If left empty, staff can enter free text notes during cashup reconciliation.
+
+-  Example authorized values for CASHUP_NOTE category might include:
+
+   -  Till count error
+   -  Cash removed during shift
+   -  Foreign currency accepted
+   -  Petty cash withdrawal
+   -  Training/practice transaction
+
+.. Note::
+
+   This preference only affects the input method. Both dropdown selections and
+   free text entries are stored identically in the database.
+
+.. _cashupreconciliationnoterequired-label:
+
+CashupReconciliationNoteRequired
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ a reconciliation note when completing cashup with discrepancies
+between expected and actual amounts.
+
+Default: Don't require
+
+Values:
+
+-  Don't require
+
+-  Require
+
+Description:
+
+-  This system preference controls whether staff must provide an explanation
+   when completing a :ref:`cashup <cash-management-register-cashup-label>` where
+   the actual cash counted differs from the expected amount.
+
+-  When set to 'Require', staff will not be able to complete a cashup with a
+   discrepancy unless they provide a reconciliation note explaining the
+   difference.
+
+-  When set to 'Don't require', providing a note is optional even when there is
+   a surplus or deficit.
+
+-  The reconciliation note will be stored with the cashup record and displayed
+   in the cashup summary, regardless of this setting.
+
+.. Note::
+
+   This requirement only applies when there is a discrepancy between expected
+   and actual amounts. Notes are always optional when the amounts match exactly.
+
 .. _accounting-policy-label:
 
 Policy
