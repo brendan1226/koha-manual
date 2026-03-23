@@ -21,7 +21,7 @@ Language and tone
    -  Tools like Grammarly help you identify grammar issues
    -  Tools like ``Vale`` help you identify style issues.
    -  `This article <https://hackernoon.com/lint-lint-and-away-linters-for-the-english-language-70f4b22cc73c>`__
-      includes a list of other linter tools.)
+      includes a list of other linter tools.
 
 -  Avoid colloquialisms and jargon because it makes it harder for a
    non-native English speaker to understand your words.
