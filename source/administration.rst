@@ -7909,6 +7909,43 @@ Adding an SRU target
 
 .. _smtp-servers-label:
 
+OAI repositories
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-  *Get there:* More > Administration > Additional parameters > OAI repositories
+This section is used to define which OAI repositories to harvest data from
+OAI-PMH harvesting is a prootocol to retrieve records from a OAI-PMH repository.
+Adding an OAI repository to harvest
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+You will need to add a new OAI repository for each set you want to harvest 
+Click on the button + New OAI repository
+|newOAIrepository|
+   -  Repository name: enter a name that will help you identify the source
+   -  Endpoint: type the URL (before ?verb)
+   -  Set: the name of the set you want to harvest (usually you can find all the 
+      sets with the verb ?verb=ListSets)
+   -  Data format: choose the format to harvest in the list (you can find all the 
+      formats with the verb ?verb=ListMetadataFormats)
+   -  Record type: choose if you will harvest biblio or authority records in this set
+   -  XSLT file for transforming results: type the path of the xslt file you want to
+      apply to transform Dublin Core XML to MARC
+Several xslt files are provided by default : 
+For biblio:
+   <path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/OAIDCtoUNIMARCXML.xsl
+   or
+   <path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/OAIDCtoMARC21XML.xsl
+For autority:
+<path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/AuthOAIDCtoUNIMARCXML.xsl
+   or
+<path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/AuthOAIDCtoMARC21XML.xsl
+- Click ‘Save’.
+
+
+
+
+   
+
+
+
 SMTP servers
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
