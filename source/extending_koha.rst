@@ -126,7 +126,7 @@ New titles slider for OPAC
 Often times libraries will want to add a flowing widget with new
 materials at the library on their main public catalog page. To do this
 you can use a widget from any number of services (usually for a cost) or
-you can `enable plugins <plugin-system-label>` in Koha and use the
+you can :ref:`enable plugins <plugin-system-label>` in Koha and use the
 `Cover Flow plugin <https://github.com/bywatersolutions/koha-plugin-coverflow>`__.
 
 Once the plugin is installed, the steps to get your coverflow to show up
