@@ -738,7 +738,7 @@ Import a new local title record from a List
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 If you want to quickly add multiple title records to your Local holdings,
-then you have the option to import from a :ref:`Koha list <column-settings-label>`.
+then you have the option to import from a :ref:`Koha list <lists-label>`.
 
 |localtitlesimportfromlist|
 
