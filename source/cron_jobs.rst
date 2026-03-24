@@ -1983,6 +1983,42 @@ Batches can also be processed through the UI.
 
 .. _cron-delete-items-label:
 
+OAI-PMH harvesting batch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Script path: misc/cronjobs\_harvest_oai.pl
+Does: processes the harvesting of records for the repository described in 
+the administration
+
+   **PARAMETERS**
+
+    -  :code:`-h|--help`
+
+       -  Prints a brief help message.
+
+    -  :code:`-l|--list`
+
+       -  Lists the repositories.
+
+   -  :code:`-r|--repository`
+
+       -  id of the repository you want to harvest
+       
+
+    -  :code:`-d|-–days`
+    
+       -  number of days from which to harvest (example: harvest records 
+            updated or created since 10 days on the remote repository).
+
+    -  :code:`-v|-–verbose`
+
+    -  :code:`-f|-–force`
+
+       -  force the harvesting without taking into account the datestamp 
+       of the notices (ie the date of modification of the notices in the 
+       remote repository)
+
+
 Batch item deletion
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
