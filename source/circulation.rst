@@ -1928,6 +1928,9 @@ memory boxes, etc. that are used for events and programs at specific dates.
 
 .. Note::
 
+   Enable the bookings feature using the :ref:`EnableBookings <enablebooking-label>`
+   system preference.
+   
    Staff members must have the
    :ref:`manage\_bookings permission <permission-manage-bookings-label>` (or the
    :ref:`superlibrarian permission <permission-superlibrarian-label>`) in

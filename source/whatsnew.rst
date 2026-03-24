@@ -57,6 +57,24 @@ preferences were moved to the
 New system preferences
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _whats-new-25-11-new-system-preference-displaypublisheddate-label:
+
+DisplayPublishedDate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you have serial subscriptions set to create items when receiving issues, you
+can use the :ref:`DisplayPublishedDate <displaypublisheddate-label>` system
+preference to hide or show the publication date on the item record.
+
+.. _whats-new-25-11-new-system-preference-enablebooking-label:
+
+EnableBooking
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If you do not use :ref:`bookings <bookings-label>`, disable the feature with the
+new :ref:`EnableBooking <enablebooking-label>` system preference. Doing this will
+hide all mentions of bookings in the staff interface.
+
 .. _whats-new-25-11-new-system-preference-facetsortinglocale-label:
 
 FacetSortingLocale

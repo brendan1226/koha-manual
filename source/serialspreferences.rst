@@ -12,6 +12,35 @@ Serials
 Features
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. _displaypublisheddate-label:
+
+DisplayPublishedDate
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This system preference was first introduced in version 25.11 of Koha.
+
+Asks: \_\_\_ date published for a serial issue (item) on OPAC or staff detail
+page.
+
+Values:
+
+-  Don't show
+
+-  Show
+
+Default: Show
+
+Description:
+
+-  This system preference controls whether the serial issue's publication date
+   is displayed on the item record.
+
+-  If set to 'Show', the publication date appears in the holdings table: in the
+   Serial enumeration / chronology column in the staff interface and in the Vol
+   info column in the OPAC.
+
 .. _makepreviousserialavailable-label:
 
 makePreviousSerialAvailable
