@@ -2185,7 +2185,7 @@ Before you begin ordering using EDI you will need to take the following steps:
    -  Fill in the :ref:`MarcFieldsToOrder <MarcFieldsToOrder-label>` system preference with 
       values for order files (see the 
       :ref:`MARC order fields <marc-order-fields-edi-label>` section below) if your vendor will be 
-      sending you files of MARC records for you to import manually.  If the vendor will be sending
+      sending you files of MARC records for you to import manually. If the vendor will be sending
       automated EDI QUOTE files the MarcFieldsToOrder system preference does not need to be filled.
 
 -  Enter your :ref:`EDI Accounts <edi-accounts-label>`
