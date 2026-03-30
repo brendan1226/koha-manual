@@ -374,7 +374,7 @@ SMS notices/messages
 **Question**: I want Koha to send notices via SMS, what do I need to do?
 
 **Answer**: First you need to choose a SMS service to use with Koha.
-There is a list available at https://metacpan.org/search?q=sms%3A%3Asend Not all
+There is a list available at https://metacpan.org/search?q=sms%3A%3Asend. Not all
 SMS services available to libraries have Perl drivers, so be sure to check
 this list to see if the provider you're considering is listed. If not
 you want to ask your provider if they have a Perl module, if not you

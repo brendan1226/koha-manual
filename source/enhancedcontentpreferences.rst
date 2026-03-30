@@ -1136,7 +1136,7 @@ OPACOverDrive
 
    This feature was first introduced in version 24.11 of Koha.
 
-Asks: \_\_\_  OverDrive integration in the OPAC.
+Asks: \_\_\_ OverDrive integration in the OPAC.
 
 Values:
 
@@ -1212,7 +1212,7 @@ OverDriveClientKey and OverDriveClientSecret
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Asks: Include OverDrive availability information with the client key
-\_\_ and client secret \_\_\_
+\_\_\_ and client secret \_\_\_
 
 Description:
 
@@ -1333,7 +1333,7 @@ Description:
    provide the library with an access code. (Visit the Proquest Syndetics
    website at https://proquest.syndetics.com/ for more information.)
    This is the code that must be entered to access Proquest Syndetics'
-   subscription services. Is a paid subscription service. This
+   subscription services. This is a paid subscription service. This
    value must be entered before
    :ref:`SyndeticsEditions <SyndeticsEditions-label>` can be enabled. If the
    code is lost, corrupted, or forgotten, a new one can be obtained from
@@ -1671,7 +1671,7 @@ Values:
 
 Description:
 
--  When set to 'Require,^ all tags to be first filtered by the tag
+-  When set to 'Require, all tags to be first filtered by the tag
    moderator. Only approved tags will be visible to patrons. When set to
    'Don't require' tags will bypass the tag moderator and patrons' tags
    to be immediately visible. When this preference is enabled the
