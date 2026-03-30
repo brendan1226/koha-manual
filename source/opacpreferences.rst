@@ -3613,7 +3613,7 @@ Description:
    :ref:`self-registering on the OPAC <opac-self-registration-label>`. This
    avoids having errors in birth years, such as 1894 instead of 1984.
 
--  To enable the system preference, enter a numeric value, such as '100.'
+-  To enable the system preference, enter a numeric value, such as '100'.
 
 -  If the system preference is empty, there will be no age limit when
    self-registering on the OPAC.
