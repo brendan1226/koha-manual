@@ -2619,6 +2619,13 @@ This permission gives the ability to
 :ref:`run custom SQL reports <running-custom-reports-label>`, but not create or
 edit them.
 
+.. _permission-manage-report-limits-label:
+
+Manage report limits (manage\_report\_limits)
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+This permission gives the ability to set and modify library limitations on saved reports when the :ref:`LimitReportsByBranch` system preference is enabled.
+
 .. _permission-staffaccess-label:
 
 Allow staff members to modify permissions, usernames, and passwords for other staff members (staffaccess)
