@@ -583,6 +583,27 @@ For example:
    The support for the coded_location_qualifier, barcode, and enumchron fields
    was added to Koha in version 24.05.
 
+.. _marcorderingautomation-label:
+
+MarcOrderingAutomation
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Asks: \_\_\_ automatic order line creation from MARC records.
+
+Default: Disable
+
+Values:
+
+-  Disable
+
+-  Enable
+
+Description:
+
+-  This system preference determines whether MARC Order Accounts is enabled in administration.
+
+-  MARC Order Accounts create a process for automatically creating order lines from a MARC record. Administrators can create an SFTP directory for a particular vendor and then set a cronjob to periodically check that directory for new files. The cronjob will then stage the file, import biblios/items as required and then create basket / order lines.
+
 .. _orderpricerounding-label:
 
 OrderPriceRounding
