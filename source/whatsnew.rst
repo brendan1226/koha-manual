@@ -52,6 +52,15 @@ preferences were moved to the
 
 -  IntranetReportsHomeHTML
 
+.. _whats-new-25-11-record-display-customization-label:
+
+Record display customization with Template Toolkit
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The new :ref:`record display customization tool <record-display-customizations-label>` 
+allows additional custom MARC fields to be easily added to bibliographic record display
+pages in the OPAC and in the staff interface using Template Toolkit instead of XSLT.
+
 .. _whats-new-25-11-new-system-preferences-label:
 
 New system preferences
