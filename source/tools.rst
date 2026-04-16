@@ -4091,11 +4091,6 @@ interface or in the OPAC using custom Template Toolkit code. With this tool, you
 display custom additional fields in the detail view of a MARC record without having to make 
 changes in an XSLT stylesheet.
 
-It is based on the same tool as the other additional contents tools such as  
-:ref:`news <news-label>` and 
-:ref:`HTML customizations <html-customizations-label>`, therefore it works in the
-same way.
-
 |recorddisplaycustomizations|
 
 To add a new record display customization:
@@ -4105,32 +4100,32 @@ To add a new record display customization:
    |addrecorddisplaycustomization|
 
    -  Display location: choose the page that you want the customization to be displayed 
-      on
+      on.
 
       -  StaffDetailPage: the record customization will be displayed in the staff interface 
-      on the :ref:`bibliographic record's detail page <bibliographic-records-label>` 
+      on the :ref:`bibliographic record's detail page <bibliographic-records-label>`.
 
       -  StaffListPage: the record customization will be displayed in the staff interface 
-      in :ref:`lists of records <lists-label>`
+      in :ref:`lists of records <lists-label>`.
 
-      - StaffResultsPage: the record customization will be displayed in the staff interface 
-      in the results list of a search
+      -  StaffResultsPage: the record customization will be displayed in the staff interface 
+      in the results list of a search.
 
-      - OPACDetailPage: the record customization will be displayed in the OPAC 
-      on the :ref:`bibliographic record's detail page <bibliographic-record-label>`
+      -  OPACDetailPage: the record customization will be displayed in the OPAC 
+      on the :ref:`bibliographic record's detail page <bibliographic-record-label>`.
 
-      - OPACListPage: the record customization will be displayed in the OPAC  
-      in both public and private :ref:`lists of records <lists-opac-label>`
+      -  OPACListPage: the record customization will be displayed in the OPAC  
+      in both public and private :ref:`lists of records <lists-opac-label>`.
 
-   -  Library: choose the library for which this record customization will be shown
+   -  Library: choose the library for which this record customization will be shown.
 
-      - If a record customization for the staff interface is limited to a library, only staff
-      logged into that library will see the customization
+      -  If a record customization for the staff interface is limited to a library, only staff
+      logged into that library will see the customization.
 
-      - If a record customization for the OPAC is limited to a library, only OPAC users 
-      who are logged in to that library will see the customization
+      -  If a record customization for the OPAC is limited to a library, only logged in OPAC
+      users whose home library is the selected one will see the customization.
 
-      - OPAC record customizations limited to a library will not be accessible to OPAC users
+      -  OPAC record customizations limited to a library will not be accessible to OPAC users
       who are not logged in unless your system administrator has configured an 
       'OPAC_BRANCH_DEFAULT' override in virtual host configuration.
 
@@ -4148,12 +4143,18 @@ To add a new record display customization:
       specific date.
 
       -  If this field is empty, the record customization will be shown until you remove it
-         manually
+         manually.
 
-   -  You can enter record customization contents separately for each language installed in Koha
+   -  Appear in position: this field is not currently in use.
 
-See the wiki page `Record customizations with Template Toolkit <https://wiki.koha-community.org/wiki/Record_customizations_with_Template_Toolkit>`_ for some record customization examples.
+-  Enter your title and content for the record customization.
 
+   .. Tip::
+
+         See the wiki page `Record customizations with Template Toolkit <https://wiki.koha-community.org/wiki/Record_customizations_with_Template_Toolkit>`_ for some record customization examples.
+
+   -  You can enter record customization contents separately for each language installed in Koha.
+      
 -  After filling in all of the fields, click 'Save' at the top of the page.
 
    -  Alternatively, click the arrow next to the 'Save' button and choose
