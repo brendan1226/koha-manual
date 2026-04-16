@@ -1986,6 +1986,10 @@ Batches can also be processed through the UI.
 OAI-PMH harvesting batch
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+.. Admonition:: Version
+
+   This script was first introduced in version 24.11 of Koha.
+
 Script path: misc/cronjobs/harvest\_oai.pl
 
 Does: processes the harvesting of records for the :ref:`OAI repositories <oai-repositories-label>`
