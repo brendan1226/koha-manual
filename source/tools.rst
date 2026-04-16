@@ -4151,7 +4151,7 @@ To add a new record display customization:
 
    .. Tip::
 
-         See the wiki page `Record customizations with Template Toolkit <https://wiki.koha-community.org/wiki/Record_customizations_with_Template_Toolkit>`_ for some record customization examples.
+      See the wiki page `Record customizations with Template Toolkit <https://wiki.koha-community.org/wiki/Record_customizations_with_Template_Toolkit>`_ for some record customization examples.
 
    -  You can enter record customization contents separately for each language installed in Koha.
       
