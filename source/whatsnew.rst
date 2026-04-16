@@ -409,6 +409,18 @@ currency are displayed with the currency symbol before or after the value.
 For example, USD prices could have the symbol preceding the value ($10.99) and
 EUR prices could have the symbol after the value (10.99€).
 
+.. _whats-new-24-11-oai-harvester-label:
+
+OAI harvester
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Koha can now harvest records from remote repositories using the OAI-PMH protocol.
+
+-  Set up your :ref:`OAI repositories <oai-repositories-label>` in Koha administration.
+
+-  Run the :ref:`harvest_oai.pl <cron-oai-pmh-harvesting-label>` script to harvest
+   records into Koha.
+
 .. _whats-new-24-11-additional-fields-label:
 
 New locations for additional fields

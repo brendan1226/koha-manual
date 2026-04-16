@@ -7907,6 +7907,71 @@ Adding an SRU target
 
 -  Click 'Save'.
 
+.. _oai-repositories-label:
+
+OAI repositories
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
+-  *Get there:* More > Administration > Additional parameters > OAI repositories
+
+This section is used to define which OAI repositories to harvest metadata from in
+order to create records in Koha.
+
+OAI-PMH harvesting is a protocol to retrieve records from an OAI-PMH repository.
+OAI-PMH repositories may be used by libraries for local history collections,
+thesis repositories... This functionality allows you to host and manage a
+collection outside of Koha but include the records in your Koha catalogue.
+
+Once one or more OAI repositories are set up, use the :ref:`harvest_oai.pl cronjob <cron-oai-pmh-harvesting-label>`
+to harvest the records.
+
+.. _add-oai-repository-to-harvest-label:
+
+Adding an OAI repository to harvest
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+You will need to add a new OAI repository for each set you want to harvest. 
+Click on the button '+ New OAI repository'.
+
+|newOAIrepository|
+
+-  Repository name: enter a name that will help you identify the source
+
+-  Endpoint: enter the URL.
+   
+   -  The repository should provide you with its base endpoint; for example
+      :code:`https://doaj.org/oai?verb=Identify` for the Directory of Open
+      Access Journals. In the Koha endpoint field, simply enter the information
+      before :code:`?verb`, e.g. :code:`https://doaj.org/oai`.
+
+-  Set: the name of the set you want to harvest.
+
+   -  You can usually find all the sets available by adding :code:`?verb=ListSets`
+      to the endpoint you entered in the previous field.
+
+-  Data format: choose the format to harvest in the list.
+
+   -  You can check the formats available for a repository by adding
+      :code:`?verb=ListMetadataFormats` to the endpoint you entered previously.
+
+-  Record type: choose if you will harvest bibliographic or authority records in this set.
+
+-  XSLT file for transforming results: type the path of the XSLT file you want to
+   apply to transform Dublin Core XML to MARC. Several XSLT files are provided by
+   default:
+
+   -  For bibliographic records: :code:`<path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/OAIDCtoUNIMARCXML.xsl`
+      or :code:`<path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/OAIDCtoMARC21XML.xsl`
+
+   -  For authority records: :code:`<path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/AuthOAIDCtoUNIMARCXML.xsl`
+      or :code:`<path_to_src>/koha-tmpl/intranet-tmpl/prog/en/xslt/AuthOAIDCtoMARC21XML.xsl`
+
+-  Click 'Save' to save the new OAI repository.
+
 .. _smtp-servers-label:
 
 SMTP servers

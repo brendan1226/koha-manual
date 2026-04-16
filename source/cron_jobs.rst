@@ -1981,6 +1981,57 @@ Batches can also be processed through the UI.
 
     This script is used for OCLC Connexion
 
+.. cron-oai-pmh-harvesting-label:
+
+OAI-PMH harvesting batch
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. Admonition:: Version
+
+   This script was first introduced in version 24.11 of Koha.
+
+Script path: misc/cronjobs/harvest\_oai.pl
+
+Does: processes the harvesting of records for the :ref:`OAI repositories <oai-repositories-label>`
+described in Administration.
+
+Frequency suggestion: weekly; though this will depend on how often records
+are created or updated in the repositories you are harvesting.
+
+**PARAMETERS**
+
+-  :code:`-h` or :code:`--help`
+
+   -  Prints a brief help message.
+
+-  :code:`-l` or :code:`--list`
+
+   -  Lists the repositories.
+
+-  :code:`-r` or :code:`--repository`
+
+   -  ID of the repository you want to harvest. You will find this
+      information in Koha administration > :ref:`OAI repositories <oai-repositories-label>`.
+       
+-  :code:`-d` or :code:`-–days`
+    
+   -  Number of days from which to harvest. For example: harvest records 
+      updated or created on the remote repository in the last 10 days).
+
+-  :code:`-v` or :code:`-–verbose`
+
+   -  Verbose mode.
+
+-  :code:`-f` or :code:`-–force`
+
+   -  Forces the harvesting without taking into account the datestamp of the records
+      (the date the records were created or last updated).
+   
+.. Tip::
+   
+   When harvesting records from a repository for the very first time, run the script
+   once with the :code:`-–force` parameter to harvest all existing records.
+
 .. _cron-delete-items-label:
 
 Batch item deletion
