@@ -4092,7 +4092,7 @@ display custom additional fields in the detail view of a MARC record without hav
 changes in an XSLT stylesheet.
 
 It is based on the same tool as the other additional contents tools such as  
-:ref:`news <news-label>` and the
+:ref:`news <news-label>` and 
 :ref:`HTML customizations <html-customizations-label>`, therefore it works in the
 same way.
 
@@ -4105,7 +4105,7 @@ To add a new record display customization:
    |addrecorddisplaycustomization|
 
    -  Display location: choose the page that you want the customization to be displayed 
-   on
+      on
 
       -  StaffDetailPage: the record customization will be displayed in the staff interface 
       on the :ref:`bibliographic record's detail page <bibliographic-records-label>` 
