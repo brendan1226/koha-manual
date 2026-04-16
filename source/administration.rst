@@ -7912,6 +7912,10 @@ Adding an SRU target
 OAI repositories
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. Admonition:: Version
+
+   This feature was first introduced in version 24.11 of Koha.
+
 -  *Get there:* More > Administration > Additional parameters > OAI repositories
 
 This section is used to define which OAI repositories to harvest metadata from in
