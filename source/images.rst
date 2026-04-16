@@ -383,6 +383,9 @@
 .. |newidentityprovider| image:: /images/admin/additional/newidentityprovider.webp
         :alt: New identity provider form
 
+.. |newOAIrepository| image:: /images/admin/additional/newOAIrepository.webp
+        :alt: New OAI repository form
+
 .. |newsmtpserver| image:: /images/admin/additional/newsmtpserver.webp
         :alt: New SMTP server form
 
