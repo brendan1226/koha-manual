@@ -1981,43 +1981,54 @@ Batches can also be processed through the UI.
 
     This script is used for OCLC Connexion
 
-.. _cron-delete-items-label:
+.. cron-oai-pmh-harvesting-label:
 
 OAI-PMH harvesting batch
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Script path: misc/cronjobs\_harvest_oai.pl
-Does: processes the harvesting of records for the repository described in 
-the administration
+Script path: misc/cronjobs/harvest\_oai.pl
 
-   **PARAMETERS**
+Does: processes the harvesting of records for the :ref:`OAI repositories <oai-repositories-label>`
+described in Administration.
 
-    -  :code:`-h|--help`
+Frequency suggestion: weekly; though this will depend on how often records
+are created or updated in the repositories you are harvesting.
 
-       -  Prints a brief help message.
+**PARAMETERS**
 
-    -  :code:`-l|--list`
+-  :code:`-h` or :code:`--help`
 
-       -  Lists the repositories.
+   -  Prints a brief help message.
 
-   -  :code:`-r|--repository`
+-  :code:`-l` or :code:`--list`
 
-       -  id of the repository you want to harvest
+   -  Lists the repositories.
+
+-  :code:`-r` or :code:`--repository`
+
+   -  ID of the repository you want to harvest. You will find this
+      information in Koha administration > :ref:`OAI repositories <oai-repositories-label>`.
        
-
-    -  :code:`-d|-–days`
+-  :code:`-d` or :code:`-–days`
     
-       -  number of days from which to harvest (example: harvest records 
-            updated or created since 10 days on the remote repository).
+   -  Number of days from which to harvest. For example: harvest records 
+      updated or created on the remote repository in the last 10 days).
 
-    -  :code:`-v|-–verbose`
+-  :code:`-v` or :code:`-–verbose`
 
-    -  :code:`-f|-–force`
+   -  Verbose mode.
 
-       -  force the harvesting without taking into account the datestamp 
-       of the notices (ie the date of modification of the notices in the 
-       remote repository)
+-  :code:`-f` or :code:`-–force`
 
+   -  Forces the harvesting without taking into account the datestamp of the records
+      (the date the records were created or last updated).
+   
+.. Tip::
+   
+   When harvesting records from a repository for the very first time, run the script
+   once with the :code:`-–force` parameter to harvest all existing records.
+
+.. _cron-delete-items-label:
 
 Batch item deletion
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
