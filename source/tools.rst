@@ -4068,7 +4068,98 @@ Once cataloged, these pages could be used in other ways that are typically reser
 representing pages can be added to lists, or stored in virtual collections or locations that make them easier to find in the catalog.
 They could even be captured and displayed in carousels!
 
+.. _record-display-customizations-label:
 
+Record display customizations
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. Admonition:: Version
+
+   This feature was first introduced in version 25.11 of Koha.
+
+.. Note::
+
+   Only staff with the
+   :ref:`edit\_additional\_contents permission <permission-edit-additional-contents-label>`
+   (or the :ref:`superlibrarian permission <permission-superlibrarian-label>`)
+   will have access to this tool.
+
+-  *Get there:* More > Tools > Additional tools > Record display customizations
+
+This tool allows you to make changes to the way records are displayed in the staff 
+interface or in the OPAC using custom Template Toolkit code. With this tool, you can easily 
+display custom additional fields in the detail view of a MARC record without having to make 
+changes in an XSLT stylesheet.
+
+|recorddisplaycustomizations|
+
+To add a new record display customization:
+
+-  Click 'New entry'
+
+   |addrecorddisplaycustomization|
+
+   -  Display location: choose the page that you want the customization to be displayed 
+      on.
+
+      -  StaffDetailPage: the record customization will be displayed in the staff interface 
+      on the :ref:`bibliographic record's detail page <bibliographic-records-label>`.
+
+      -  StaffListPage: the record customization will be displayed in the staff interface 
+      in :ref:`lists of records <lists-label>`.
+
+      -  StaffResultsPage: the record customization will be displayed in the staff interface 
+      in the results list of a search.
+
+      -  OPACDetailPage: the record customization will be displayed in the OPAC 
+      on the :ref:`bibliographic record's detail page <bibliographic-record-label>`.
+
+      -  OPACListPage: the record customization will be displayed in the OPAC  
+      in both public and private :ref:`lists of records <lists-opac-label>`.
+
+   -  Library: choose the library for which this record customization will be shown.
+
+      -  If a record customization for the staff interface is limited to a library, only staff
+      logged into that library will see the customization.
+
+      -  If a record customization for the OPAC is limited to a library, only logged in OPAC
+      users whose home library is the selected one will see the customization.
+
+      -  OPAC record customizations limited to a library will not be accessible to OPAC users
+      who are not logged in unless your system administrator has configured an 
+      'OPAC_BRANCH_DEFAULT' override in virtual host configuration.
+
+   -  Publication date: use the publication date field to control from which
+      date the record customization should be shown, if it should only be shown at a future
+      date.
+
+      -  If the publication date is set to today, before today or is left blank,
+         the record customization will be shown immediately.
+
+      -  If the publication date is set in the future, the record customization will only be
+         shown at that date or later.
+
+   -  Expiration date: use the expiration date field to remove the customization after a
+      specific date.
+
+      -  If this field is empty, the record customization will be shown until you remove it
+         manually.
+
+   -  Appear in position: this field is not currently in use.
+
+-  Enter your title and content for the record customization.
+
+   .. Tip::
+
+      See the wiki page `Record customizations with Template Toolkit <https://wiki.koha-community.org/wiki/Record_customizations_with_Template_Toolkit>`_ for some record customization examples.
+
+   -  You can enter record customization contents separately for each language installed in Koha.
+      
+-  After filling in all of the fields, click 'Save' at the top of the page.
+
+   -  Alternatively, click the arrow next to the 'Save' button and choose
+      'Save and continue editing' if you need to stay on this page to continue
+      editing the record customization.
 
 .. _task-scheduler-label:
 
