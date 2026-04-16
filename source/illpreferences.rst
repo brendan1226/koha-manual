@@ -208,7 +208,7 @@ Description:
 -  Refer to the backend configuration guidance for the correct terminology
    to enter here.
 
--  If this system preference is left empty, all installed backends will be<
+-  If this system preference is left empty, all installed backends will be 
    enabled for :ref:`OPAC requests <your-interlibrary-loan-requests-label>`.
 
 .. _ill-workflow-label:
