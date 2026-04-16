@@ -3644,6 +3644,9 @@
 .. |addpatrontolist| image:: /images/tools/patronlists/addpatrontolist.webp
         :alt: View of patron list. "mar" is typed in the patron search in the Add patrons section, and a list of patrons whose name contains "mar" is displayed under the field.
 
+.. |addrecorddisplaycustomization| image:: /images/tools/additionalcontent/addrecorddisplaycustomization.webp
+        :alt: Form to add a record display customization content showing Display location, Library, Publication Date, Expiration Date, Appear in Position number and a text field for adding a title and content.
+
 .. |addtopatronlist| image:: /images/tools/patronlists/addtopatronlist.webp
         :alt: View of patrons in the list and search form to add new patrons to the list
 
@@ -3838,6 +3841,9 @@
 
 .. |qotdeditor| image:: /images/tools/qotd/qotdeditor.webp
         :alt: Main page of the quote of the day editor
+
+.. |recorddisplaycustomizations| image:: /images/tools/additionalcontent/recorddisplaycustomizations.webp
+        :alt: View of all record display customizations showing two record display customizations, one for the staff interface and one for the OPAC
 
 .. |units| image:: /images/tools/patroncards/units.webp
         :alt: Dropdown list of measurement units used in the patron card creator tool, PostScript Points, Agates, US Inches, SI Millimeters, and SI Centimeters
