@@ -17,7 +17,7 @@
 # add these directories to sys.path here. If the directory is relative to the
 # documentation root, use os.path.abspath to make it absolute, like shown here.
 #
-# import os
+import os
 import sys; sys.setrecursionlimit(3000)
 
 from datetime import date
@@ -43,6 +43,7 @@ extensions = [
     'sphinx_rtd_theme',
     'sphinx_design',
     'sphinx_external_toc',
+    'sphinx_typesense',
 ]
 
 # Spelling options
@@ -472,3 +473,20 @@ latex_elements = {
   'classoptions': ',oneside',
   'babel': '\\usepackage[english]{babel}'
 }
+
+# Backend selection: "auto", "typesense", or "pagefind"
+typesense_backend = "auto"  # Uses Typesense if configured, falls back to Pagefind
+typesense_host = os.environ.get("TYPESENSE_HOST", "typesense.test.koha-community.org")
+typesense_port = os.environ.get("TYPESENSE_PORT", "443")
+typesense_protocol = os.environ.get("TYPESENSE_PROTOCAL", "https")
+typesense_collection_name = "koha-manual"
+typesense_search_api_key = os.environ.get("TYPESENSE_SEARCH_API_KEY", "9ZnNpr2wd2B6CnsewMqJZ9CMiNHBkAC3")
+
+typesense_enable_indexing = os.environ.get("TYPESENSE_ENABLE_INDEXING", "false") == "true"
+typesense_api_key = os.environ.get("TYPESENSE_API_KEY")
+
+def setup(app):
+    app.connect("config-inited", set_typesense_filter_by)
+
+def set_typesense_filter_by(app, config):
+    config.typesense_filter_by = f"language:={config.language}"
